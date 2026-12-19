@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chỗ dựa trong nhà hình thành từ những việc nhỏ",
+    "coreMeaning": "Một việc trong nhà từng cần người thân nhắc nhở nhiều lần, nay bạn tự lo được cả khi lịch sinh hoạt thay đổi. Qua những lần như thế, người thân dần bớt đi một mối bận tâm. Khả năng gánh vác của bạn lớn lên từ những việc đều đặn ít ai để ý.",
+    "shadow": "Bạn dễ coi việc cả nhà hỏi ý mình trong chuyện lớn là dấu hiệu mình đã đủ sức quán xuyến. Trong khi đó, những việc bạn nhận lời lo vẫn có thể đang khiến một người thân phải âm thầm trông chừng và làm thay.",
+    "distilledWisdom": "Bạn gánh được một phần việc nhà khi người thân thực sự được nghỉ tay ở phần việc ấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Được người nhà tin tưởng là dịp học cách gánh vác",
+      "interpretation": "Có người thân sẵn lòng để bạn lo việc chung dù bạn còn vụng về. Sự tin tưởng ấy cho bạn cơ hội bắt đầu. Bạn vẫn cần học cho rõ nhu cầu của người mình chăm lo để họ dần yên tâm giao việc."
+    },
+    {
+      "position": 2,
+      "title": "Lời hứa nhỏ giữ cho người thân được yên lòng",
+      "interpretation": "Khi bạn hứa đỡ đần một việc, người thân có thể đã dành thời gian ấy cho việc riêng của họ. Có mặt đúng lúc đã hẹn thường giúp họ nhiều hơn một lời hứa lo toan mọi thứ vào dịp thuận tiện cho bạn."
+    },
+    {
+      "position": 3,
+      "title": "Càng có tiếng nói trong nhà, càng cần biết ai sẽ vất vả",
+      "interpretation": "Khi cả nhà thuận theo đề nghị của bạn, một người thân có thể phải đổi nếp sinh hoạt để lo việc chung. Trách nhiệm của bạn bao gồm cả việc tính đến sức của người sẽ phải duy trì sự thay đổi ấy mỗi ngày."
+    },
+    {
+      "position": 4,
+      "title": "Nhớ phần việc người nhà từng âm thầm gánh giúp",
+      "interpretation": "Để bạn có thời gian lo trọn một việc lớn, có người trong nhà đã lặng lẽ nhận thêm nhiều việc nhỏ. Nếu chỉ kể đến phần mình đã làm, bạn dễ coi sự nhường nhịn và công sức của họ là điều đương nhiên."
+    },
+    {
+      "position": 5,
+      "title": "Muốn quán xuyến việc nhà, cần biết chia việc cho vừa sức",
+      "interpretation": "Tự mình làm giỏi chưa đủ để thu xếp việc cho cả nhà. Bạn cần hiểu mỗi người đang gánh những gì mới biết phần nào họ còn sức nhận thêm. Trách nhiệm càng lớn, bạn càng cần để người thân nói thật về giới hạn của họ."
+    },
+    {
+      "position": 6,
+      "title": "Mải giữ vai trò trụ cột dễ quên người cần chăm sóc",
+      "interpretation": "Khi muốn mọi việc trong nhà đều phải qua tay mình, bạn dễ gạt đi cả những cách chăm sóc hợp ý người thân hơn. Nếu họ phải chiều bạn để được giúp đỡ, mong muốn trở thành người không thể thiếu đã lấn át sự quan tâm."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "1.1"
+  }
+}

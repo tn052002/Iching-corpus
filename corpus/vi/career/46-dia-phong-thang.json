@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Năng lực lớn lên ngay trong phần việc quen thuộc",
+    "coreMeaning": "Cùng một việc từng cần người khác theo sát, nay bạn tự nhận ra chỗ dễ sai và biết xử lý trước khi ảnh hưởng đến người cùng làm. Đó là một bước tiến trong nghề dù vai trò của bạn vẫn vậy. Phần việc quen thuộc còn đáng để bạn trau dồi chừng nào nó còn giúp bạn xử lý những tình huống khó hơn.",
+    "shadow": "Bạn dễ sốt ruột khi thấy người khác được giao việc lớn hơn. Nếu chỉ lo giành lấy vai trò ấy, bạn dễ bỏ qua những chỗ mình vẫn phải nhờ người khác giải quyết mỗi khi công việc gặp trục trặc.",
+    "distilledWisdom": "Bạn đã tiến bộ khi người khác có thể yên tâm giao cho bạn phần việc từng khiến họ phải theo sát."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Được tin giao việc là cơ hội để học nghề",
+      "interpretation": "Đôi khi người khác nhận ra khả năng của bạn trước khi bạn đủ tự tin nhận việc. Sự tín nhiệm ấy cho bạn cơ hội học ngay trong công việc. Phần bạn cần tự làm là học cho đến khi xử lý được cả những chỗ mình còn lúng túng."
+    },
+    {
+      "position": 2,
+      "title": "Giữ một lời hẹn cũng là giữ uy tín trong nghề",
+      "interpretation": "Người cùng làm thường sắp xếp công việc của họ dựa vào điều bạn đã hứa. Họ có lý do để tin bạn hơn khi bạn nhận vừa sức và giao đúng hẹn, nhất là khi một lần bạn trễ hẹn khiến họ phải làm bù."
+    },
+    {
+      "position": 3,
+      "title": "Quyền quyết định đi cùng trách nhiệm về kết quả",
+      "interpretation": "Khi được tự quyết cách làm, bạn cũng nhận phần trách nhiệm trước đây thuộc về người duyệt việc. Nếu lựa chọn của bạn khiến người khác phải làm lại, khả năng đứng ra giải quyết hậu quả cũng thuộc về năng lực làm nghề."
+    },
+    {
+      "position": 4,
+      "title": "Thành quả của bạn có công của người mở đường",
+      "interpretation": "Khi đã làm việc thành thạo, bạn dễ quên ai từng bỏ thời gian chỉ dẫn hay đứng ra bảo đảm để bạn được giao việc. Ghi nhận phần đóng góp ấy giúp người khác hiểu đúng công sức đằng sau kết quả bạn đạt được."
+    },
+    {
+      "position": 5,
+      "title": "Muốn điều phối công việc, bạn cần biết phối hợp",
+      "interpretation": "Bạn khó sắp xếp việc chung cho hợp lý nếu chưa hiểu một thay đổi nhỏ trong phần việc của mình khiến người khác vất vả ra sao. Càng có nhiều quyền phân công, bạn càng cần giữ thói quen lắng nghe người trực tiếp làm."
+    },
+    {
+      "position": 6,
+      "title": "Mải tìm vị thế dễ làm bạn bỏ bê nghề",
+      "interpretation": "Nếu bạn chỉ còn chọn những việc dễ được chú ý, phần việc quyết định chất lượng cuối cùng dễ bị bỏ mặc. Khi cái giá của việc tiến thân là phải làm ẩu điều mình từng coi trọng, điều cần xét lại là đích đến trong nghề."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "1.1"
+  }
+}

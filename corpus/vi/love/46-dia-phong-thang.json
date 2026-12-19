@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sự gần gũi lớn dần qua những lần được lắng nghe",
+    "coreMeaning": "Có những chuyện trước đây bạn ngại nói vì sợ người kia phật lòng. Khi cả hai dần biết nghe nhau cả lúc bất đồng, bạn thấy mình ít phải giấu đi những điều ấy. Tình cảm đã có thêm chiều sâu dù hai người vẫn gọi mối quan hệ bằng cái tên cũ.",
+    "shadow": "Bạn dễ mong một lời xác nhận sẽ xóa đi cảm giác bấp bênh. Nhưng nếu một người vẫn phải lựa lời để được yên thân, lời hứa gắn bó càng lớn càng khiến họ ngại nói ra điều mình thực sự muốn.",
+    "distilledWisdom": "Hai người gần nhau hơn khi mỗi người dần nói được cả những điều khó nghe mà vẫn thấy mình được tôn trọng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự mở lòng của người kia cho bạn thêm can đảm",
+      "interpretation": "Có khi bạn chỉ dám bày tỏ tình cảm vì người kia đã chân thành nói trước. Sự đón nhận ấy giúp bạn bớt sợ bị từ chối. Bạn vẫn cần tự học cách nói thật lòng mình, kể cả khi cảm xúc hai bên chưa giống nhau."
+    },
+    {
+      "position": 2,
+      "title": "Lời quan tâm có sức nặng khi bạn giữ lời",
+      "interpretation": "Một cử chỉ lãng mạn dễ làm người kia xúc động. Nhưng đến lúc họ cần được lắng nghe, điều giúp họ tin vào tình cảm của bạn là bạn có dành cho họ khoảng thời gian mình đã hứa hay không."
+    },
+    {
+      "position": 3,
+      "title": "Được nghe chuyện riêng cũng là nhận trách nhiệm giữ kín",
+      "interpretation": "Khi người kia kể điều ít ai biết, bạn được bước sâu hơn vào đời sống của họ. Dù hai người đã thân đến đâu, quyền quyết định ai được biết câu chuyện ấy vẫn thuộc về người đã kể cho bạn."
+    },
+    {
+      "position": 4,
+      "title": "Sự kiên nhẫn của người kia giúp bạn dám sống thật",
+      "interpretation": "Bạn dễ cho rằng mình đã tự vượt qua nỗi ngại ngùng khi yêu. Cũng cần nhìn nhận sự kiên nhẫn của người kia qua những lần họ nghe bạn nói hết lòng mà không vội phán xét hay thúc ép bạn đáp lại."
+    },
+    {
+      "position": 5,
+      "title": "Cam kết sâu hơn cần chỗ cho những khác biệt",
+      "interpretation": "Hai người khó cùng quyết định chuyện lâu dài nếu trong những lựa chọn nhỏ, một người luôn phải nhường để giữ hòa khí. Ngay cả khi đã gắn bó sâu đậm, mỗi người vẫn cần được nói lời từ chối mà tình cảm không bị đem ra nghi ngờ."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để mong muốn tiến xa lấn át sự tự nguyện",
+      "interpretation": "Khi chỉ còn bận tâm bao giờ mối quan hệ tiến thêm một bước, bạn dễ coi sự do dự của người kia là trở ngại phải vượt qua. Càng cố thuyết phục cho bằng được, bạn càng khó nghe ra họ thực sự muốn ở bên bạn đến đâu."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn trưởng thành từ lúc nhận ra phản ứng quen thuộc",
+    "coreMeaning": "Có khi bạn vẫn nổi nóng nhưng đã nhận ra mình đang cao giọng ngay trong lúc nói. Trước kia, phải đến khi nguôi giận bạn mới thấy điều ấy. Khoảng thời gian nhận ra sớm hơn tưởng như rất nhỏ, nhưng qua nhiều lần, chính khoảng ấy cho bạn cơ hội chọn cách đáp lại.",
+    "shadow": "Bạn dễ coi vẻ bình thản là bằng chứng mình đã làm chủ cảm xúc. Nếu bạn chỉ giỏi giấu cơn giận hơn mà vẫn để nó chi phối từng lời nói, người khác khó nhận ra bạn đang giận, còn bạn vẫn bị cuốn đi.",
+    "distilledWisdom": "Bạn có thêm tự chủ mỗi khi nhận ra một phản ứng quen thuộc đủ sớm để chọn cách đáp lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lòng tin của người khác giúp bạn dám sửa thói quen",
+      "interpretation": "Lời động viên của người từng thấy bạn làm khác đi có thể giúp bạn dám sửa một thói quen đã lâu. Niềm tin vào chính mình lớn dần qua những lần bạn tự nhận ra và thay đổi cách phản ứng trong hoàn cảnh quen thuộc."
+    },
+    {
+      "position": 2,
+      "title": "Thành thật với mình đáng quý hơn vẻ điềm tĩnh",
+      "interpretation": "Bạn dễ hài lòng vì mình vẫn cư xử đúng mực dù bên trong còn ấm ức. Thừa nhận cảm giác ấy, kể cả khi chẳng ai nhìn ra, giúp bạn hiểu điều gì vẫn khiến mình tổn thương và cần được quan tâm."
+    },
+    {
+      "position": 3,
+      "title": "Tự chủ hơn cũng là biết dùng tự do vừa có",
+      "interpretation": "Khi một thói quen không còn thôi thúc bạn như trước, bạn được tự chọn cách dùng khoảng thời gian vừa lấy lại. Nếu bạn lập tức lấp đầy nó bằng một thú vui khác cũng khó dứt, quyền tự chủ vừa có vẫn còn mong manh."
+    },
+    {
+      "position": 4,
+      "title": "Sự kiên nhẫn của người khác cũng giúp bạn đổi thay",
+      "interpretation": "Bạn mất nhiều công sức mới sửa được một phản ứng đã thành thói quen. Cũng có người từng kiên nhẫn nhắc bạn mà không lấy một lần bạn lặp lại thói quen cũ để phủ nhận mọi cố gắng. Sự nâng đỡ ấy đáng được ghi nhận."
+    },
+    {
+      "position": 5,
+      "title": "Muốn làm chủ cảm xúc, trước hết cần nhận ra nó",
+      "interpretation": "Bạn khó điều chỉnh cách phản ứng nếu chỉ nhận ra cơn giận khi nó đã bùng lên. Ngay cả khi đã quen giữ bình tĩnh, bạn vẫn cần chú ý đến những dấu hiệu sớm hơn, như lúc mình bắt đầu mất kiên nhẫn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến việc rèn mình thành cuộc đua chịu đựng",
+      "interpretation": "Khi chỉ còn muốn chứng minh mình kỷ luật hơn hôm qua, bạn dễ coi cả nhu cầu nghỉ ngơi là dấu hiệu yếu đuối. Nếu càng ép mình bạn càng cáu gắt và mất tập trung, sự bền bỉ ấy đang làm hao mòn chính khả năng tự chủ."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "1.1"
+  }
+}

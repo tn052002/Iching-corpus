@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hướng sống thành hình qua những lựa chọn nhỏ",
+    "coreMeaning": "Trước khi có một bước ngoặt rõ rệt, bạn đã nhiều lần phải chọn điều gì đáng dành thời gian và điều gì đành bỏ qua. Mỗi lần chịu được cái giá của một lựa chọn đúng với mình, bạn lại hiểu rõ hơn con đường ấy đòi hỏi gì. Đó là một phần của sự trưởng thành dù cuộc sống bên ngoài chưa đổi khác.",
+    "shadow": "Bạn dễ mong một thay đổi lớn sẽ lập tức đem lại cuộc sống mình muốn. Nếu trong những lựa chọn thường ngày bạn vẫn luôn nhường điều mình quý nhất cho điều được người khác tán thưởng, hướng đi mới cũng dễ lặp lại lối sống cũ.",
+    "distilledWisdom": "Một hướng đi có nền tảng khi bạn đã biết mình sẵn lòng đánh đổi điều gì để theo đuổi nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Người khác có thể nhìn thấy một hướng đi trước bạn",
+      "interpretation": "Đôi khi một người hiểu bạn lên tiếng ủng hộ điều bạn vẫn ngại theo đuổi. Sự tin tưởng ấy cho bạn can đảm bắt đầu. Chỉ qua những trải nghiệm của chính mình, bạn mới biết đời sống trên con đường ấy có hợp với mình hay không."
+    },
+    {
+      "position": 2,
+      "title": "Điều bạn coi trọng hiện rõ khi chẳng ai nhìn thấy",
+      "interpretation": "Những điều bạn tuyên bố trong một dịp quan trọng dễ gây ấn tượng với người khác. Nhưng chính những ngày bình thường, khi chẳng ai khen hay chê, cách bạn dành thời gian cho điều mình tin mới cho thấy bạn đang sống theo giá trị nào."
+    },
+    {
+      "position": 3,
+      "title": "Được tự chọn đường cũng là tự nhận phần đánh đổi",
+      "interpretation": "Khi một ràng buộc được tháo gỡ, bạn có thêm hướng để đi. Quyền tự quyết ấy đi cùng trách nhiệm chấp nhận cả những điều tốt đẹp mình phải từ bỏ vì đã chọn dành đời mình cho một điều khác."
+    },
+    {
+      "position": 4,
+      "title": "Nhớ những người đã giúp bạn có nhiều đường để chọn",
+      "interpretation": "Bạn đã tự quyết định mình đi đâu, nhưng để có được quyền lựa chọn ấy, có người từng mở lối hoặc chấp nhận phần thiệt về mình. Nhìn lại sự nâng đỡ đó giúp bạn hiểu đầy đủ hơn vì sao mình đi được đến hôm nay."
+    },
+    {
+      "position": 5,
+      "title": "Tự chọn trong việc nhỏ là nền cho bước ngoặt lớn",
+      "interpretation": "Nếu bạn luôn để người khác quyết định điều gì đáng ưu tiên trong cuộc sống hằng ngày, quyền tự quyết trước một ngã rẽ lớn dễ khiến bạn lúng túng. Càng đi xa, bạn càng cần giữ khả năng phân biệt mong muốn của mình với kỳ vọng xung quanh."
+    },
+    {
+      "position": 6,
+      "title": "Mải vượt từng cột mốc dễ quên vì sao mình đi",
+      "interpretation": "Nếu mỗi thành tựu chỉ khiến bạn sốt ruột phải tiến xa hơn, bạn dễ hoãn mãi những điều từng khiến con đường ấy đáng đi. Khi càng kiên trì theo đuổi thành công bạn càng ít được sống theo điều mình quý, đã đến lúc xét lại hướng đi."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "1.1"
+  }
+}

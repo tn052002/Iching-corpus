@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khả năng xoay xở lớn dần trước khi thu nhập tăng",
+    "coreMeaning": "Dù thu nhập chưa tăng, bạn vẫn tiến bộ khi tự lo được một khoản chi bất ngờ từng khiến bạn lỡ hẹn thanh toán. Mỗi lần trang trải đủ các khoản đến hạn mà vẫn giữ lại được một ít, bạn đang tích lũy dần để những lúc phát sinh việc cần chi, mình bớt lệ thuộc vào kỳ thu tiếp theo.",
+    "shadow": "Một lần thu được nhiều tiền dễ khiến bạn nâng mức chi thường xuyên. Khi khoản thu ấy không lặp lại, những chi phí mới vẫn đến hạn và có thể ăn dần vào phần tiền dành cho lúc khó khăn.",
+    "distilledWisdom": "Sức tài chính của bạn thể hiện ở khả năng lo việc phát sinh mà vẫn thanh toán đúng hẹn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Được tin giao tiền là cơ hội học cách quản lý",
+      "interpretation": "Khi ai đó tin bạn đủ sức quản một khoản tiền, bạn có dịp học từ những quyết định chi tiêu thực tế. Lòng tin ban đầu cần được đáp lại bằng khả năng giữ đủ phần tiền phải có khi từng nghĩa vụ đến hạn."
+    },
+    {
+      "position": 2,
+      "title": "Giữ đúng cam kết tiền bạc quý hơn tỏ ra dư dả",
+      "interpretation": "Người trông vào khoản tiền bạn đã hứa cần biết họ có thể tính đến bao nhiêu và vào lúc nào. Một cam kết khiêm tốn bạn thực hiện đúng hẹn đáng tin hơn lời hứa hào phóng vượt quá sức chi trả."
+    },
+    {
+      "position": 3,
+      "title": "Nguồn thu mới có thể đi kèm chi phí kéo dài",
+      "interpretation": "Một nguồn thu mới có thể đòi hỏi bạn chịu thêm chi phí ngay cả trong những kỳ thu ít. Khả năng duy trì nguồn thu ấy phụ thuộc cả vào sức trang trải của bạn trong lúc tiền chưa về."
+    },
+    {
+      "position": 4,
+      "title": "Phần tiền bạn giữ được đôi khi có người góp sức",
+      "interpretation": "Nếu có người từng đỡ bạn những khoản chi thiết yếu, một phần tiền bạn tích lũy được cũng nhờ sự hỗ trợ ấy. Quên phần họ đã gánh dễ khiến bạn đánh giá quá cao số tiền mình tự để dành được khi phải lo đủ mọi khoản."
+    },
+    {
+      "position": 5,
+      "title": "Cam kết dài hạn cần khả năng cân đối qua nhiều kỳ",
+      "interpretation": "Khoản tiền còn dư trong một kỳ thuận lợi chưa cho biết bạn gánh được bao nhiêu trong thời gian dài. Khi nghĩa vụ tăng, bạn càng cần giữ được sự cân đối cả vào những kỳ nhiều khoản thiết yếu cùng đến hạn."
+    },
+    {
+      "position": 6,
+      "title": "Mải tích lũy dễ quên tiền dành dụm để làm gì",
+      "interpretation": "Nếu mỗi lần dành dụm đủ số tiền mong muốn, bạn lại đặt ra một mức cao hơn và tiếp tục hoãn việc cần chi, con số đã trở nên quan trọng hơn nhu cầu của bạn. Tiền để dành cho lúc cần chỉ có ích khi bạn sẵn lòng dùng nó đúng lúc."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "1.1"
+  }
+}
