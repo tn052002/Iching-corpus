@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lời với nhau cả khi nếp gần gũi đổi khác",
+    "coreMeaning": "Có những lúc bạn không còn dành được cho người mình thương nhiều thời gian như trước. Điều người ấy trông đợi ở một lời hẹn còn là biết bạn vẫn nhớ tới họ khi bận lòng chuyện khác. Khi phải đổi hẹn, bạn vẫn giữ được lòng tin nếu chủ động dành cho nhau một dịp khác và thực sự có mặt như đã hứa.",
+    "shadow": "Bạn dễ lấy số lần gặp gỡ làm bằng chứng tình cảm vẫn nguyên vẹn. Nếu lần nào ở bên nhau bạn cũng chỉ mong cho xong lời hẹn, người kia có thể thấy cô đơn ngay trong khoảng thời gian hai người dành cho nhau.",
+    "distilledWisdom": "Lòng tin lớn dần qua những lần bạn vẫn tìm cách giữ lời khi việc ấy trở nên bất tiện."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đòi người ấy tin ngay một lời hứa mới",
+      "interpretation": "Dù bạn đã nghĩ rất kỹ trước khi hứa, người kia vẫn cần thời gian để thấy bạn sống với lời hứa ấy ra sao. Trách họ còn dè dặt dễ khiến họ phải giấu cả những băn khoăn đáng được sẻ chia."
+    },
+    {
+      "position": 2,
+      "title": "Khoảng riêng thay đổi vẫn cần sự đồng lòng",
+      "interpretation": "Khi bạn cần thêm thời gian cho riêng mình, cố giữ mọi cuộc hẹn dễ khiến gần gũi thành gánh nặng. Nhưng tự ý thưa dần mà chẳng nói gì lại để người kia phải đoán xem tình cảm của bạn đã đổi đến đâu."
+    },
+    {
+      "position": 3,
+      "title": "Chuyện riêng vẫn cần được giữ kín khi hai người giận nhau",
+      "interpretation": "Khi muốn người khác đứng về phía mình, bạn dễ kể cả điều từng hứa giữ kín cho người ấy. Nếu sự kín đáo của bạn tùy vào việc hai người có đang thuận lòng nhau, lần sau họ khó còn dám thổ lộ."
+    },
+    {
+      "position": 4,
+      "title": "Chiều chuộng thêm chưa chắc giúp hai người hiểu nhau",
+      "interpretation": "Nếu điều người ấy buồn là mỗi lần lên tiếng đều bị bạn gạt đi, bao nhiêu cử chỉ chiều chuộng cũng khó chạm tới nỗi buồn đó. Càng cố làm họ vui cho qua chuyện, bạn càng ít dịp hiểu vì sao họ xa cách."
+    },
+    {
+      "position": 5,
+      "title": "Chỉ bạn biết mình còn muốn gần gũi đến đâu",
+      "interpretation": "Điều đã cùng nhận lời thì cả hai cần bàn lại khi muốn thay đổi. Riêng chuyện bạn còn thấy thoải mái với mức độ thân mật nào, chỉ bạn mới trả lời được. Một lần đồng ý trước đây không buộc bạn phải đồng ý mãi."
+    },
+    {
+      "position": 6,
+      "title": "Lúc kéo lại gần, lúc đẩy ra xa vì sợ mất nhau",
+      "interpretation": "Lo người ấy nguội lòng, bạn muốn gần họ hơn. Vừa thấy mình quá cần họ, bạn lại vội tỏ ra lạnh nhạt. Những lần đổi ý vì sợ bị tổn thương khiến người ấy khó biết lúc nào sự gần gũi của họ được đón nhận."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "1.1"
+  }
+}

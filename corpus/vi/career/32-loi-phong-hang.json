@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tay nghề vững qua những lần đổi cách làm",
+    "coreMeaning": "Người trông vào kết quả công việc của bạn cần biết họ sẽ nhận được gì, kể cả những hôm bạn gặp khó. Muốn giữ chất lượng ổn định, có lúc bạn phải bỏ một cách làm đã rất thạo. Điều đáng giữ là công sức bạn dành cho những chỗ dễ sai, dù việc đã quen đến mức bạn tưởng mình chẳng cần xem lại.",
+    "shadow": "Làm đủ những việc vẫn làm lâu nay dễ cho bạn cảm giác đã tròn trách nhiệm với công việc. Nhưng khi yêu cầu đã khác, chính người nhận kết quả lại phải mất công sửa những chỗ bạn vẫn làm theo lệ cũ.",
+    "distilledWisdom": "Tay nghề vững thể hiện ở chất lượng bạn giữ được qua nhiều lần thay đổi cách làm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tay nghề mới cần thời gian để có kết quả đều",
+      "interpretation": "Khi vừa làm tốt một lần, bạn dễ đòi mình phải giữ ngay mức ấy ở mọi lần sau. Áp lực tỏ ra đã thạo việc khiến bạn ngại hỏi lại chính những chỗ tay nghề còn non."
+    },
+    {
+      "position": 2,
+      "title": "Đổi cách làm vừa đủ với yêu cầu mới",
+      "interpretation": "Một yêu cầu thay đổi chưa hẳn khiến cả cách làm mất tác dụng. Giữ nguyên mọi thứ dễ làm bạn bỏ sót phần việc mới phát sinh, còn làm lại từ đầu dễ phí cả những gì đã cho kết quả tốt."
+    },
+    {
+      "position": 3,
+      "title": "Việc ít đem lại lợi ích cũng cần được giữ lời",
+      "interpretation": "Nếu cứ có việc lợi hơn là bạn đẩy phần đã nhận xuống sau, người cùng làm khó dựa vào lời bạn hẹn. Một lần bạn hết lòng giúp họ khó bù cho nhiều lần họ phải tự xoay xở vào phút cuối."
+    },
+    {
+      "position": 4,
+      "title": "Làm thêm nhiều vẫn có thể sai yêu cầu",
+      "interpretation": "Nếu sau nhiều lần sửa, kết quả vẫn thiếu phần người nhận cần nhất, trau chuốt thêm phần bạn làm giỏi chỉ tốn công. Điều đáng xem lại là cách bạn hiểu yêu cầu của công việc."
+    },
+    {
+      "position": 5,
+      "title": "Biết khi nào công việc đòi bạn tự quyết",
+      "interpretation": "Khi cùng làm, bạn cần theo tiêu chuẩn đã thống nhất để người khác còn tiếp nối phần việc của bạn. Khi gặp trường hợp tiêu chuẩn ấy chưa tính đến và bạn chịu trách nhiệm quyết định, chờ người khác chọn thay cũng là bỏ trống phần việc của mình."
+    },
+    {
+      "position": 6,
+      "title": "Đổi cách làm quá dồn dập khiến bạn khó đánh giá kết quả",
+      "interpretation": "Lo công việc chậm tiến triển, bạn dễ bỏ một cách làm ngay khi mọi người vừa quen tay. Nếu lần nào cũng phải học lại từ đầu, bạn khó biết kết quả kém vì cách làm chưa hợp hay vì chưa ai kịp làm thành thạo."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "1.1"
+  }
+}

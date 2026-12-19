@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Qua nhiều ngã rẽ, bạn còn dành đời mình cho điều gì?",
+    "coreMeaning": "Một hướng sống hiện rõ dần qua những điều bạn nhiều lần chọn giữ dù phải từ bỏ một cơ hội khác. Nếu coi trọng quyền tự quyết, có giai đoạn bạn cần mở thêm lối đi, có giai đoạn bạn cần gắn bó lâu dài với một lựa chọn để gây dựng khả năng tự lập. Hai quyết định khác nhau vẫn có thể cùng đưa bạn tới đời sống mình muốn.",
+    "shadow": "Đổi hướng sau nhiều năm theo đuổi một ước nguyện dễ khiến bạn thấy mình đã phụ lòng mình thời trẻ. Vì tiếc hình dung ban đầu, bạn có thể giữ nguyên một kế hoạch đã dần lấy mất điều từng khiến bạn chọn nó.",
+    "distilledWisdom": "Qua mỗi ngã rẽ, điều bạn vẫn dành thời gian và công sức vun đắp cho thấy chí hướng của bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một hướng vừa chọn chưa cần đúng cho cả đời",
+      "interpretation": "Đòi biết chắc mình sẽ còn muốn gì nhiều năm sau dễ khiến bạn sớm gạt bỏ một lối đi đáng theo đuổi. Có những điều bạn chỉ hiểu được khi đã sống đủ lâu với cái giá của lựa chọn ấy."
+    },
+    {
+      "position": 2,
+      "title": "Cân lại phần đời bạn sẵn lòng đánh đổi",
+      "interpretation": "Một quãng khó khăn chưa đủ để bạn từ bỏ cả chí hướng. Nhưng nếu cái giá của hướng đi ấy đã tăng đến mức bạn phải bỏ cả điều mình từng muốn gìn giữ, tiếp tục như cũ cũng là một lựa chọn cần cân nhắc."
+    },
+    {
+      "position": 3,
+      "title": "Khi nguyên tắc đổi theo cơ hội được trọng vọng",
+      "interpretation": "Bạn nói mình coi trọng tự do lựa chọn, nhưng cứ được hứa hẹn một vị thế tốt hơn là sẵn lòng giao quyền định đoạt cho người khác. Qua nhiều lần như thế, người cùng tính chuyện tương lai khó biết đâu là điều bạn thực sự muốn bảo vệ."
+    },
+    {
+      "position": 4,
+      "title": "Càng theo đuổi tự do lại càng thêm ràng buộc",
+      "interpretation": "Nếu mỗi cột mốc bạn theo đuổi đều buộc bạn giao thêm thời gian và quyền lựa chọn cho người khác, đi xa hơn trên lối ấy chưa chắc giúp bạn tự chủ hơn. Có khi chính con đường tới tự do đang thu hẹp dần những lối bạn còn được chọn."
+    },
+    {
+      "position": 5,
+      "title": "Phân biệt lời hẹn đồng hành với quyền chọn hướng sống",
+      "interpretation": "Khi đã hẹn cùng đi một quãng, bạn có trách nhiệm giữ phần cam kết để người kia còn liệu đường. Đến ngã rẽ mà chính bạn sẽ sống với hệ quả lâu dài, nhường họ quyết định thay dễ khiến bạn oán trách họ về sau."
+    },
+    {
+      "position": 6,
+      "title": "Sợ bỏ lỡ khiến hướng đi nào cũng thành tạm bợ",
+      "interpretation": "Mỗi khi thấy một lối đi khác mở ra, bạn lại lo mình đã chọn nhầm. Nếu lần nào cũng rẽ ngay, bạn khó ở lại đủ lâu để biết mình còn muốn sống như thế hay không khi niềm háo hức ban đầu đã lắng xuống."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "1.1"
+  }
+}

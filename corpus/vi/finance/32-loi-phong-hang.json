@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ đều việc dành dụm khi thu chi thay đổi",
+    "coreMeaning": "Khi có khoản dư lớn, bạn dễ quyết tâm dành dụm lâu dài. Quyết tâm ấy thường khó giữ hơn vào những kỳ chỉ còn dư rất ít. Điều đáng giữ là thói quen tính đến nhu cầu về sau mỗi khi có tiền trong tay, kể cả khi bạn phải dành phần lớn cho sinh hoạt trước mắt.",
+    "shadow": "Cố dành bằng đúng số tiền cũ khi chi phí thiết yếu tăng dễ khiến bạn thiếu tiền cho việc phải lo ngay. Nếu thường xuyên phải vay để giữ nguyên khoản tích lũy, số dư ấy dễ làm bạn đánh giá quá cao sức mình.",
+    "distilledWisdom": "Mức dành dụm vừa sức giúp bạn còn lo được ngày mai mà vẫn trả đủ những khoản đến hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lấy khoản dư ban đầu làm mức phải đạt mãi",
+      "interpretation": "Lần đầu có tiền dư, bạn chưa biết mức ấy có giữ được qua những kỳ nhiều khoản phải trả hay không. Ép mình dành bằng ấy ngay từ đầu dễ khiến bạn sớm nản với việc tích lũy."
+    },
+    {
+      "position": 2,
+      "title": "Mức dành dụm cần theo sát phần dư thực tế",
+      "interpretation": "Một kỳ chi nhiều chưa đủ lý do bỏ hẳn việc để dành. Nếu chi phí tăng đều qua nhiều kỳ, cố giữ mức cũ lại khiến bạn hụt tiền. Điều cần phân biệt là khoản chi nào chỉ phát sinh một lần và khoản nào sẽ còn lặp lại."
+    },
+    {
+      "position": 3,
+      "title": "Đổi hẹn trả tiền vì muốn chi cho mình",
+      "interpretation": "Khi thấy món mình thích, bạn dễ coi việc lùi ngày trả tiền là chuyện nhỏ. Nếu cứ mỗi lần bạn muốn mua thêm thứ gì, người khác lại phải chờ khoản đã hẹn, họ khó dựa vào lời hứa của bạn để liệu việc chi tiêu."
+    },
+    {
+      "position": 4,
+      "title": "Thắt chặt mãi mà khoản thiếu vẫn còn",
+      "interpretation": "Có lúc bạn mất nhiều công cắt những khoản chi nhỏ vốn hiếm khi phát sinh. Nếu phần lớn tiền thiếu mỗi kỳ đến từ một khoản phải trả thường xuyên, chắt bóp thêm ở những dịp hiếm hoi ấy cũng khó bù được chỗ hụt."
+    },
+    {
+      "position": 5,
+      "title": "Giữ đúng mục đích khi được giao quản lý tiền chung",
+      "interpretation": "Khi giữ tiền chung, bạn cần tôn trọng mục đích mọi người đã thống nhất. Nếu cả nhóm đã giao bạn quyền thu xếp một khoản chi trong giới hạn ấy, chờ từng người nhắc mới trả dễ khiến cả nhóm lỡ hạn."
+    },
+    {
+      "position": 6,
+      "title": "Xoay tiền liên tục vì khoản nào cũng thấy thiếu",
+      "interpretation": "Vừa để riêng tiền cho một nhu cầu, bạn lại lo khoản khác chưa đủ nên chuyển tiền sang đó. Nếu nỗi lo đổi nhanh hơn các khoản đến hạn, bạn khó biết việc nào thực sự đã có đủ tiền để lo."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "1.1"
+  }
+}
