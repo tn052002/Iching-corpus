@@ -1,0 +1,51 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi những con đường khác nhau mà vẫn hiểu nhau",
+    "coreMeaning": "Một người cũng quý tự do như bạn lại có thể chọn một cuộc sống rất khác bạn. Điều họ sẵn lòng từ bỏ để được tự do đôi khi lại là điều bạn muốn giữ nhất. Nhìn vào chỗ khác nhau ấy giúp bạn hiểu rõ cái giá mình chấp nhận cho hướng đi riêng mà vẫn trân trọng lựa chọn của người kia.",
+    "shadow": "Nếu cần người từng chung chí hướng tiếp tục chọn giống mình để thấy yên tâm, bạn dễ coi việc họ đổi đường là sự quay lưng. Bạn cũng mất đi dịp nhìn lại những đánh đổi lâu nay mình vẫn xem là đương nhiên.",
+    "distilledWisdom": "Bạn có thể cùng ai đó quý trọng một điều mà dành cuộc đời mình cho nó theo cách khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng níu người đã chọn rẽ sang một hướng khác",
+      "interpretation": "Khi người từng chia sẻ dự định lâu dài muốn đi riêng, bạn dễ vội thuyết phục họ trở về với ước nguyện cũ. Một thời gian tự chọn đường giúp cả hai nhận ra điều gì mình vẫn muốn cùng nhau theo đuổi."
+    },
+    {
+      "position": 2,
+      "title": "Một câu chuyện tình cờ có thể hé lộ điều cùng quý trọng",
+      "interpretation": "Giữa lúc trò chuyện về những gì mỗi người từng bỏ lại ở một ngã rẽ, bạn có thể nhận ra cả hai đều muốn gìn giữ cùng một điều. Sự đồng cảm ấy đôi khi đến dễ hơn lúc cố thuyết phục nhau đâu là lẽ sống đúng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng vội kết luận hai người đã hết đường đồng hành",
+      "interpretation": "Lần đầu bàn chuyện đường dài, hai người dễ chỉ thấy những dự định khó dung hòa. Nếu cả hai còn sẵn lòng xem lại mình đang đòi người kia hy sinh điều gì, vẫn có cơ hội tìm được cách đi cùng mà mỗi người đều tự nguyện."
+    },
+    {
+      "position": 4,
+      "title": "Chọn người tôn trọng quyền định đoạt cuộc đời bạn",
+      "interpretation": "Khi đi một con đường ít người hiểu, bạn dễ gắn bó với bất cứ ai tỏ ý ủng hộ. Người dám nói thật về cái giá của hướng đi ấy và vẫn tôn trọng lựa chọn cuối cùng của bạn mới đáng để bạn tin cậy."
+    },
+    {
+      "position": 5,
+      "title": "Đáp lại người biết dành chỗ cho ước nguyện riêng của bạn",
+      "interpretation": "Dù không cùng chí hướng, một người vẫn điều chỉnh dự định lâu dài của mình để bạn có thời gian theo đuổi điều bạn quý. Khi đứng trước một bước ngoặt chung, bạn cũng có thể dành cho họ quyền tự do ấy."
+    },
+    {
+      "position": 6,
+      "title": "Người hỏi về điều bạn phải từ bỏ chưa hẳn muốn cản đường",
+      "interpretation": "Khi đã quen bị phản đối, bạn dễ nghe mọi câu hỏi về cái giá của lựa chọn như lời can ngăn. Khi hiểu người kia chỉ muốn giúp bạn nhìn rõ những gì mình sẽ phải đánh đổi, bạn lại có thể cùng họ bàn chuyện đường dài."
+    }
+  ],
+  "source": {
+    "file": "38-hoa-trach-khue.json",
+    "reflectionQuestionId": 38,
+    "editorialVersion": "1.1"
+  }
+}

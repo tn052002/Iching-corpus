@@ -1,0 +1,51 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn khoản tiền chung từ cả hai phía",
+    "coreMeaning": "Cùng bỏ ra một khoản tiền, hai người có thể phải đánh đổi rất khác nhau. Bạn thấy khoản ấy vừa sức vì còn tiền xoay xở, người kia lại lo thiếu vào lúc phải chi cho việc thiết yếu. Sự dè dặt của họ giúp bạn thấy một điều dễ bỏ qua khi bàn chuyện tiền chung. Mức đóng góp chỉ hợp lý khi tính đến sức gánh của từng người.",
+    "shadow": "Nếu lấy khả năng chi trả của mình để đo thiện chí của người khác, bạn dễ xem lời đề nghị góp ít đi là sự tính toán hơn thiệt. Áp lực phải góp cho bằng nhau còn khiến người đang thiếu hụt ngại nói thật về tình hình của họ.",
+    "distilledWisdom": "Công bằng trong chuyện tiền chung còn tùy vào phần mỗi người phải bớt đi để góp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Người vừa rút lui cần thời gian cân nhắc chuyện góp tiền",
+      "interpretation": "Khi có bất đồng về cách dùng tiền chung, việc bạn cố thuyết phục người vừa rút lui góp lại ngay dễ làm họ thêm dè chừng. Khoảng lùi cho cả hai thời gian cân nhắc khoản nào mình thực sự sẵn lòng cùng chịu."
+    },
+    {
+      "position": 2,
+      "title": "Chuyện chi tiêu thường ngày giúp hai bên hiểu nỗi lo của nhau",
+      "interpretation": "Đôi khi bạn chỉ hiểu vì sao một người ngại chi thêm khi tình cờ nghe họ kể về những khoản sắp đến hạn. Câu chuyện ấy có thể giúp hai bên tìm ra mức chi chung mà bao lần tranh luận về con số vẫn chưa thống nhất được."
+    },
+    {
+      "position": 3,
+      "title": "Một lần chia chi phí chưa ổn vẫn có thể thu xếp lại",
+      "interpretation": "Có khoản phát sinh khiến phần một người phải trả nặng hơn cả hai dự tính. Nếu đôi bên đều sẵn lòng nhìn lại cách chia và nhận phần trách nhiệm của mình, bạn chưa cần vì lần đầu lúng túng mà từ bỏ mọi dự định chi chung."
+    },
+    {
+      "position": 4,
+      "title": "Người đáng tin nói rõ cả phần thiệt về tiền",
+      "interpretation": "Khi không ai đồng tình với dự tính dùng tiền của bạn, một lời ủng hộ dễ có sức nặng quá lớn. Lời góp ý đáng tin hơn khi người nói thẳng thắn cho bạn biết cả phần lợi của họ lẫn khoản tiền bạn có thể mất."
+    },
+    {
+      "position": 5,
+      "title": "Đáp lại thiện chí san sẻ bằng một cam kết vừa sức",
+      "interpretation": "Có người không tán thành cách bạn chi tiêu nhưng vẫn sẵn lòng gánh thêm lúc bạn thiếu hụt. Nhận lo một khoản vừa sức để họ cũng được nhẹ gánh là cách đáp lại thiện chí ấy mà không cần hứa quá khả năng."
+    },
+    {
+      "position": 6,
+      "title": "Hỏi về khoản chi chung chưa hẳn là nghi bạn gian dối",
+      "interpretation": "Khi đã thấy mình bị xét nét, bạn dễ coi một lời hỏi về khoản chi là lời buộc tội. Nếu người kia cũng công khai phần họ chi và chỉ muốn hai bên hiểu đúng số tiền còn lại, gỡ được hiểu lầm sẽ giúp cả hai dễ bàn bạc hơn."
+    }
+  ],
+  "source": {
+    "file": "38-hoa-trach-khue.json",
+    "reflectionQuestionId": 38,
+    "editorialVersion": "1.1"
+  }
+}

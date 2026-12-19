@@ -1,0 +1,51 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn công việc từ phía người làm khác bạn",
+    "coreMeaning": "Cùng chịu trách nhiệm về một kết quả, mỗi người lại thấy rõ nhất những khó khăn trong phần việc mình làm. Điều bạn cho là thừa có khi giúp người nhận việc sau bạn tránh được một sai sót. Khi hai bên bất đồng về cách làm, điều đáng xem xét là mỗi cách ảnh hưởng thế nào đến công việc của người kia.",
+    "shadow": "Nếu coi mọi ý kiến trái chiều là dấu hiệu thiếu hợp tác, bạn sẽ chỉ còn nghe những lời tán thành. Người biết rõ chỗ khó vẫn phải xoay xở với nó, còn bạn mất cơ hội sửa một cách làm gây trở ngại cho cả hai.",
+    "distilledWisdom": "Hai người vẫn làm việc ăn ý khi mỗi bên hiểu việc mình làm ảnh hưởng đến bên kia ra sao."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng ép người đã rút lui trở lại làm chung",
+      "interpretation": "Khi một người muốn tạm ngừng hợp tác sau bất đồng, càng giục họ nhận việc trở lại, bạn càng khó biết họ thực sự sẵn lòng đến đâu. Một khoảng lùi giúp cả hai bình tâm cân nhắc việc làm chung."
+    },
+    {
+      "position": 2,
+      "title": "Tiếng nói chung đôi khi đến ngay trong lúc làm việc",
+      "interpretation": "Có những điều hai bên tranh luận mãi vẫn chưa ngã ngũ. Một lời hỏi han chân thành ngay lúc cùng làm dễ giúp bạn hiểu vì sao người kia vướng ở một việc mà bạn vẫn cho là đơn giản."
+    },
+    {
+      "position": 3,
+      "title": "Một lần phối hợp trục trặc chưa nói hết khả năng làm chung",
+      "interpretation": "Lần đầu làm chung, hai người dễ hiểu khác nhau về phần trách nhiệm của mình. Nếu cả hai cùng nhìn nhận chỗ mình khiến người kia khó làm việc và sẵn lòng sửa, bạn vẫn có cơ sở để tiếp tục hợp tác."
+    },
+    {
+      "position": 4,
+      "title": "Người đáng tin trong công việc có thể từng phản đối bạn",
+      "interpretation": "Khi chỉ mình bạn lên tiếng phản đối một cách làm, thật dễ quý người đầu tiên ủng hộ bạn. Nhưng chữ tín của một người bộc lộ rõ hơn khi họ bất đồng với bạn mà vẫn làm trọn phần việc đã nhận."
+    },
+    {
+      "position": 5,
+      "title": "Gỡ khó cho nhau dù chưa cùng cách làm",
+      "interpretation": "Một người vẫn giữ ý kiến riêng nhưng đã điều chỉnh cách làm để bạn kịp hoàn thành phần việc của mình. Bạn cũng có thể tháo gỡ một trở ngại cho họ ngay cả khi hai bên còn bất đồng."
+    },
+    {
+      "position": 6,
+      "title": "Đừng vội coi lời chỉ ra sai sót là ý hạ thấp bạn",
+      "interpretation": "Nếu đã nghĩ ai đó muốn làm bạn mất uy tín, bạn dễ nghe cả lời cảnh báo rủi ro thành lời chê bai. Khi hiểu họ muốn giúp bạn tránh một sai sót, hai bên có cơ hội cùng sửa việc mà không phải đề phòng nhau."
+    }
+  ],
+  "source": {
+    "file": "38-hoa-trach-khue.json",
+    "reflectionQuestionId": 38,
+    "editorialVersion": "1.1"
+  }
+}
