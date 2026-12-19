@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Vẻ sung túc và số tiền bạn thực sự làm chủ",
+    "coreMeaning": "Một khoản thu lớn trông rất đáng mừng. Nhưng nếu bạn còn phải dùng phần lớn số tiền ấy để trang trải các khoản đã đến hạn, điều đáng mừng có khi là bạn đã trả được nợ. Cách bạn nhìn lại thu chi có ích khi nó cho thấy đời sống của bạn đã khá lên ở đâu và bạn thực sự còn bao nhiêu tiền để xoay xở.",
+    "shadow": "Mỗi lần thu nhập tăng, bạn dễ thấy mình cần sống sao cho xứng với mức kiếm được. Nếu khoản chi phải duy trì cũng tăng theo, vẻ ngoài ngày càng dư dả vẫn đi cùng nỗi lo thiếu tiền khi nguồn thu chậm lại.",
+    "distilledWisdom": "Bạn thực sự dư dả đến đâu còn tùy vào phần tiền mình được tự do quyết định."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đủ dùng cũng là một lựa chọn đáng giá",
+      "interpretation": "Khi phần chi thêm chỉ giúp người khác thấy bạn đủ sức mua thứ đắt hơn, mức chi vừa đáp ứng nhu cầu giữ lại cho bạn một khoản dành cho những việc quan trọng khác."
+    },
+    {
+      "position": 2,
+      "title": "Con số thu về cần đi cùng chi phí",
+      "interpretation": "Hai nguồn thu đem về cùng một số tiền chưa chắc góp phần như nhau vào cuộc sống của bạn. Nếu một bên đòi hỏi nhiều chi phí hơn để duy trì, chỉ nhìn vào số tiền nhận được sẽ khiến bạn đánh giá quá cao nguồn thu ấy."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiêu quá sức để giữ tiếng rộng rãi",
+      "interpretation": "Khi mọi người quen khen bạn hào phóng, một lần góp ít hơn thường lệ cũng dễ khiến bạn ngại. Giới hạn cho khoản chi ấy vẫn là khả năng lo đủ những khoản bạn đã nhận trả."
+    },
+    {
+      "position": 4,
+      "title": "Lời đề nghị nói rõ chi phí vẫn đáng cân nhắc",
+      "interpretation": "Người nói rõ cả phần chi phí bạn phải chịu dễ khiến đề nghị của họ nghe kém hấp dẫn. Sự thẳng thắn ấy lại giúp bạn biết mình thực nhận bao nhiêu và có đủ sức gánh phần rủi ro đi kèm hay không."
+    },
+    {
+      "position": 5,
+      "title": "Khoản góp nhỏ vẫn có thể đến đúng lúc",
+      "interpretation": "Bạn ngại góp ít vì sợ người nhận cho rằng mình thiếu thành ý. Một khoản vừa sức giúp họ trang trải đúng phần còn thiếu vẫn có giá trị, nhất là khi bạn trao được vào lúc họ cần."
+    },
+    {
+      "position": 6,
+      "title": "Sự tự chủ về tiền bạc ít khi phô ra ngoài",
+      "interpretation": "Khi hiểu giá trị của việc tự lo được những khoản phải trả kể cả lúc thu nhập giảm, bạn bớt cần tiêu tiền để chứng minh mình đang sống tốt. Sự vững vàng ấy hiện rõ nhất lúc bạn gặp khó khăn."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "1.1"
+  }
+}

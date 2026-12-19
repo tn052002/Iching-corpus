@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà có làm người thân thấy được quan tâm?",
+    "coreMeaning": "Có những dịp cả nhà giữ lệ cũ vì đó là cách mọi người nhớ đến nhau. Điều đáng giữ trong một nếp nhà là cảm giác mỗi người đều có phần trong đó. Khi cách sum họp khiến một người phải lo toan đến mức chẳng còn lúc nào ngồi với người thân, gia đình bạn có lý do để giản lược cách tổ chức.",
+    "shadow": "Bạn dễ yên lòng khi thấy việc nhà đâu vào đấy, nhất là khi ai cũng khen gia đình chu đáo. Phần ít ai thấy là có người đã quen giấu sự mệt mỏi để cả nhà được tiếng vẹn toàn.",
+    "distilledWisdom": "Một nếp nhà đáng giữ dành chỗ cho cả người vẫn thường đứng ra lo liệu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sum họp vừa sức để còn có thì giờ cho nhau",
+      "interpretation": "Khi việc chuẩn bị chiếm gần hết thời gian được ở bên nhau, một cuộc gặp giản dị hơn lại hợp với gia đình bạn. Điều khiến người thân muốn trở về đôi khi chỉ là được ngồi thong thả kể chuyện nhà."
+    },
+    {
+      "position": 2,
+      "title": "Lời hỏi han cần chừa chỗ cho câu trả lời",
+      "interpretation": "Nếu bạn chỉ muốn nghe rằng mọi chuyện ở nhà vẫn ổn, người thân sẽ khó nói ra điều họ đang cần. Sự ân cần trong giọng nói có ý nghĩa khi bạn cũng sẵn lòng nghe chuyện khiến mình phải bận tâm."
+    },
+    {
+      "position": 3,
+      "title": "Được tiếng đảm đang dễ khiến bạn ôm việc",
+      "interpretation": "Khi ai cũng khen bạn khéo lo cho gia đình, bạn dễ nhận cả những việc người khác đủ sức chia sẻ. Đừng để lời khen quyết định ai trong nhà được nghỉ và ai lúc nào cũng phải có mặt."
+    },
+    {
+      "position": 4,
+      "title": "Người thân có cách thương khác với điều bạn quen",
+      "interpretation": "Có người ít khi hỏi thăm nhưng hễ biết trong nhà có việc lại thu xếp đỡ đần. Nếu chỉ đo sự quan tâm bằng số lần họ gọi về, bạn dễ bỏ qua phần chăm sóc họ vẫn âm thầm gánh vác."
+    },
+    {
+      "position": 5,
+      "title": "Đỡ đúng một việc cũng là món quà quý",
+      "interpretation": "Khi một người thân đã thấm mệt vì ngày nào cũng phải lo cùng một việc, bạn nhận thay một lần là họ có dịp nghỉ ngơi. Phần giúp đỡ tuy nhỏ lại cho thấy bạn hiểu nỗi vất vả của họ."
+    },
+    {
+      "position": 6,
+      "title": "Tình thân hiện rõ trong nếp sống thường ngày",
+      "interpretation": "Khi người nhà vẫn nghĩ đến nhu cầu của nhau trong những quyết định lớn nhỏ, bạn chẳng cần đợi đến dịp đặc biệt để chứng tỏ gia đình gắn bó. Mỗi người đều biết tiếng nói của mình có trọng lượng."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "1.1"
+  }
+}

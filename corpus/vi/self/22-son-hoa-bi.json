@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Vẻ bình thản có giúp bạn hiểu lòng mình?",
+    "coreMeaning": "Bạn chọn lời lẽ ôn hòa để nói về một điều khiến mình giận. Sự điềm tĩnh ấy đáng quý khi nó giúp bạn nhận ra mình bị tổn thương ở đâu và nói rõ điều đó mà không làm đau người khác. Nếu sau khi lựa lời, chính bạn cũng tin rằng mình chẳng có gì phải buồn, vẻ bình thản đã che mất điều bạn cần hiểu.",
+    "shadow": "Được xem là người biết làm chủ cảm xúc dễ khiến bạn xấu hổ mỗi khi thấy mình tức giận. Càng cố tỏ ra thản nhiên, bạn càng khó nhận ra vì sao một chuyện tưởng đã qua vẫn khiến mình bực bội.",
+    "distilledWisdom": "Bạn hiểu mình hơn khi cách bạn biểu lộ cảm xúc vẫn giữ được điều thật lòng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một cách nghỉ ngơi giản dị hợp với bạn",
+      "interpretation": "Đôi khi điều giúp bạn dịu lại sau một ngày căng thẳng chỉ là một lúc ngồi yên. Bạn không cần biến việc nghỉ ngơi thành một dịp nữa để chứng tỏ mình biết chăm sóc bản thân đến đâu."
+    },
+    {
+      "position": 2,
+      "title": "Chọn lời cho đúng với cảm giác của bạn",
+      "interpretation": "Gọi nỗi thất vọng là chút mệt mỏi nghe có vẻ nhẹ nhàng hơn. Nhưng nếu điều làm bạn buồn là một mong đợi không thành, cách gọi ấy khiến bạn khó hiểu mình vẫn đang tiếc điều gì."
+    },
+    {
+      "position": 3,
+      "title": "Lời khen cũng có thể trói bạn vào một vai",
+      "interpretation": "Khi được quý vì luôn lạc quan, bạn dễ gạt đi cả những mối lo có căn cứ. Sự thành thật với chính mình cho phép bạn thừa nhận nỗi lo dù người khác đã quen thấy bạn vui vẻ."
+    },
+    {
+      "position": 4,
+      "title": "Lời nhận xét khó nghe vẫn có phần đáng ngẫm",
+      "interpretation": "Một người vụng lời khi nhắc đến cách bạn phản ứng dễ khiến bạn thấy mình bị phán xét. Điều đáng xét là bạn có nhận ra ở mình thói quen họ vừa mô tả hay không, kể cả khi cách nói ấy làm bạn khó chịu."
+    },
+    {
+      "position": 5,
+      "title": "Giữ một lời hứa nhỏ với chính mình",
+      "interpretation": "Bạn không cần đợi đến khi làm được điều thật lớn mới công nhận mình biết chăm sóc bản thân. Dành lại cho mình khoảng nghỉ đã hứa giữa lúc bận rộn cũng là cách coi trọng một nhu cầu có thật."
+    },
+    {
+      "position": 6,
+      "title": "Khi bạn không còn phải gồng mình tỏ ra ổn",
+      "interpretation": "Khi đã hiểu và chấp nhận cảm xúc của mình, bạn ít phải bận tâm xem mình trông có đủ mạnh mẽ hay không. Một câu nói thật về nỗi buồn đôi khi cho thấy bạn đã vững lòng đến đâu."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "1.1"
+  }
+}
