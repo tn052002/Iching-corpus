@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Ở bên nhau mà vẫn nói được điều mình mong muốn",
+    "coreMeaning": "Khi tin nhau, bạn dám nói điều mình mong muốn dù chưa biết người ấy có cùng mong muốn với mình hay không. Người ấy cũng đủ yên tâm để nói thật lòng. Chính những lần được nghe nhau nói hết như vậy giúp cả hai hiểu nên yêu thương và nâng đỡ nhau thế nào.",
+    "shadow": "Nỗi sợ cô đơn dễ khiến bạn bằng lòng với bất cứ điều gì miễn là người ấy còn ở bên. Càng quen nói điều người kia muốn nghe, bạn càng khó biết họ có yêu con người thật của mình hay không.",
+    "distilledWisdom": "Bạn có thể tin vào sự gần gũi khi cả hai đều dám nói thật lòng mà vẫn thấy mình được thương."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lời thương đáng tin qua cách người ấy đối xử với bạn",
+      "interpretation": "Một lời bày tỏ chân thành đáng được trân trọng. Bạn có thêm cơ sở để tin khi qua nhiều lần tâm sự, người ấy vẫn giữ kín chuyện riêng của hai người như đã hứa, kể cả những lúc giận nhau."
+    },
+    {
+      "position": 2,
+      "title": "Sự quan tâm tự nguyện có khi đến trước lời nhắc",
+      "interpretation": "Khi cả hai cùng coi trọng những phút gần nhau, mỗi người đều muốn dành thời gian cho người kia. Bạn dễ nhận ra sự khác biệt giữa niềm vui được gặp nhau và cảm giác nhẹ nhõm vì đã làm đủ để khỏi bị trách."
+    },
+    {
+      "position": 3,
+      "title": "Cách người ấy đón nhận lời từ chối rất đáng lưu tâm",
+      "interpretation": "Khi mọi chuyện thuận ý, sự chiều chuộng dễ khiến bạn thấy mình được yêu. Lúc bạn từ chối điều người ấy mong muốn, cách họ cư xử cho thấy họ coi trọng cảm nhận của bạn đến đâu."
+    },
+    {
+      "position": 4,
+      "title": "Một cách bày tỏ khác vẫn có thể khiến bạn thấy được yêu",
+      "interpretation": "Người ít nói lời âu yếm vẫn có thể rất tinh ý với điều khiến bạn vui buồn. Mở lòng với cách yêu khác điều bạn từng quen không buộc bạn phải coi nhẹ nhu cầu được lắng nghe và tôn trọng."
+    },
+    {
+      "position": 5,
+      "title": "Để người mình yêu được tự chọn ở lại",
+      "interpretation": "Khi bạn nhắc mãi những gì mình đã hy sinh để giữ người ấy bên cạnh, lòng biết ơn dễ thành sức ép. Bạn hiểu rõ hơn tình cảm của họ khi họ được tự do lựa chọn mà không phải mang tiếng bạc lòng."
+    },
+    {
+      "position": 6,
+      "title": "Cùng muốn gần nhau chưa chắc đã hiểu giống nhau về cam kết",
+      "interpretation": "Nếu bạn coi một lời hẹn là điều cả hai phải giữ còn người kia chỉ xem đó là mong muốn, mỗi lần lỡ hẹn dễ làm lòng tin vơi đi. Tình yêu cần cả sự đồng thuận về trách nhiệm và cách giải quyết khi hai bên hiểu khác nhau."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "1.1"
+  }
+}

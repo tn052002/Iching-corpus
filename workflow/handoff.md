@@ -1,5 +1,7 @@
-# 07 · Địa Thủy Sư · v1.1
+# 08 · Thủy Địa Tỷ · v1.1
 
-Lượt 0 · PASS G1–G8 · 7/64 quẻ hoàn thành. Claim f617ef98bbdd9ce9444b75a41e663097daefe201. [Nhật ký và bảng đối chiếu](review-log/07.md). Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/07-dia-thuy-su.json.
+Lượt 0 · PASS G1–G8 · 8/64 quẻ hoàn thành. Claim 985e7dac477eaafce60e044f75000379f036a7dd. Sáu bản ở corpus/vi/{career,love,family,finance,self,life-path}/08-thuy-dia-ty.json.
 
-Đã làm rõ giới hạn riêng tư ở Tình yêu 1 và trách nhiệm khi nhận góp ý ở Bản thân 2. Không còn lỗi cần sửa. Hàng đợi vẫn bật. Quẻ 08 chờ tín hiệu từ Actions và cần rà chéo nhóm 01–08. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md.
+Đã rà chéo 01–08, ghi các cặp gần nghĩa trong [nhật ký](review-log/08.md). Đã tách căn cứ tin nhau ở Tình yêu 1 khỏi cách đón lời từ chối ở Tình yêu 3 và làm rõ quyền tự chọn ở Đường đời 5. Không còn lỗi cần sửa. Giữ nguyên 01–07.
+
+Hàng đợi vẫn bật. Quẻ 09 chờ tín hiệu của Actions. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md.

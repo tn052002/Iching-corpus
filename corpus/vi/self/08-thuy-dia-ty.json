@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Ở cạnh ai bạn thấy dễ thành thật với mình hơn?",
+    "coreMeaning": "Có lúc bạn phải kể ra với một người mình tin mới nhận thấy đằng sau cơn giận là cảm giác bị bỏ rơi. Một người biết lắng nghe giúp bạn hiểu rõ hơn điều mình đang trải qua. Nhờ vậy, bạn có thêm khoảng lặng để chọn cách đáp lại phù hợp với con người mình muốn trở thành.",
+    "shadow": "Có lúc bạn tìm đến một người chỉ vì họ luôn bảo bạn đúng. Cảm giác có người đứng về phía mình xoa dịu nỗi cô độc, nhưng nếu thiếu lời bênh vực ấy là bạn bất an, bạn đang dần lệ thuộc vào họ.",
+    "distilledWisdom": "Một người bạn đáng quý giúp bạn nghe rõ lòng mình ngay cả khi họ cảm nhận khác bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bạn được quyền mở lòng dần theo mức độ tin cậy",
+      "interpretation": "Thành thật với cảm xúc của mình không buộc bạn phải kể hết chuyện riêng ngay khi có người muốn nghe. Qua nhiều lần nỗi buồn của bạn được đón nhận mà không bị đem ra chế giễu, bạn mới dần thấy an tâm khi bộc lộ phần yếu đuối."
+    },
+    {
+      "position": 2,
+      "title": "Nếp tốt bạn muốn giữ cả khi chỉ có một mình",
+      "interpretation": "Khi bạn và người cùng rèn một thói quen đều quý cảm giác tự chủ mà thói quen ấy đem lại, hai bên ít phải thúc giục nhau. Ngay cả hôm không có ai nhắc, bạn vẫn muốn giữ nếp ấy cho mình."
+    },
+    {
+      "position": 3,
+      "title": "Có người càng bênh bạn, bạn càng khó nhận ra mình quá lời",
+      "interpretation": "Lúc đang giận, bạn dễ thấy hả dạ khi có người cổ vũ mình đáp trả cho thật đau. Gần gũi với người luôn tán thưởng những lời cay nghiệt của bạn dễ khiến bạn quen trút giận bằng cách làm đau người khác."
+    },
+    {
+      "position": 4,
+      "title": "Bạn học được nhiều từ người đón nhận lời chê khác mình",
+      "interpretation": "Khi bị chê, có người bình tĩnh nghe hết điều bạn thường muốn gạt đi ngay. Gần gũi với họ giúp bạn biết thêm một cách đón nhận lời khó nghe mà vẫn giữ quyền bác bỏ những nhận xét bất công."
+    },
+    {
+      "position": 5,
+      "title": "Nỗi buồn khi bị từ chối không buộc ai phải đổi ý",
+      "interpretation": "Khi ai đó từ chối lời mời, bạn dễ chạnh lòng tưởng mình chẳng còn quan trọng. Khi hiểu mình đang cần được an ủi, bạn ít muốn dùng sự giận dỗi để buộc họ đổi ý. Họ cũng được thoải mái tìm đến bạn vì thực lòng muốn gặp."
+    },
+    {
+      "position": 6,
+      "title": "Tâm sự thường xuyên mà vẫn ngại nói thật với nhau",
+      "interpretation": "Nếu bạn chỉ muốn được an ủi còn người nghe coi trọng việc góp ý thẳng thắn, cả hai dễ hụt hẫng. Khi mỗi bên đều chờ người kia tự hiểu mà ngại nói về chỗ bất đồng, bạn dễ thu mình ngay cả bên người rất thân."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "1.1"
+  }
+}

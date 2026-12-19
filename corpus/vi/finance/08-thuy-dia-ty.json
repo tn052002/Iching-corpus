@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng lo tiền bạc mà vẫn làm chủ phần mình",
+    "coreMeaning": "Có những khoản chi quá sức một người nhưng vừa sức khi nhiều người cùng lo. Muốn dựa vào nhau lâu dài, mỗi bên cần nói thật mình góp được bao nhiêu và tin rằng người khác cũng làm như vậy. Bạn mới có thể tính phần mình nhận gánh mà vẫn giữ đủ tiền cho những nghĩa vụ riêng.",
+    "shadow": "Khi sợ bị gạt ra ngoài, bạn dễ nhận góp ngang với mọi người dù khả năng chi trả khác hẳn. Nếu phải liên tục lấy tiền dành cho nhu cầu thiết yếu để giữ chỗ trong nhóm, sự gắn bó ấy đang khiến bạn lệ thuộc.",
+    "distilledWisdom": "Một cam kết tiền bạc đáng tin cho phép bạn nói rõ cả phần mình góp được lẫn phần mình không kham nổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lòng tin về tiền bạc lớn dần qua từng lần đối chiếu",
+      "interpretation": "Thành thật về khoản tiền mình đang giữ là điều đáng quý. Qua nhiều lần số tiền đã nhận, đã chi và còn lại đều khớp với lời báo của bạn, người cùng góp mới có cơ sở để yên tâm."
+    },
+    {
+      "position": 2,
+      "title": "Bạn sẵn lòng góp tiền khi thấy khoản chi ấy có ý nghĩa",
+      "interpretation": "Khi bạn và người cùng góp đều coi trọng mục đích của khoản chi chung, mỗi người có lý do để chủ động dành tiền cho phần mình đã nhận. Nếu chỉ góp cho khỏi mang tiếng, khoản chi ấy dễ thành gánh nặng mỗi lần có người nhắc."
+    },
+    {
+      "position": 3,
+      "title": "Cách chia phần thiệt cho thấy ai đáng để chung tiền",
+      "interpretation": "Người hứa chia đều phần lợi vẫn có thể muốn bạn một mình bù khoản thiếu. Trước khi gắn trách nhiệm tài chính của mình với họ, điều đáng cân nhắc là họ có sẵn lòng chịu phần thiệt tương ứng với thỏa thuận hay không."
+    },
+    {
+      "position": 4,
+      "title": "Khác thói quen chi tiêu vẫn có thể cùng lo một khoản tiền",
+      "interpretation": "Người quen dành dụm và người sẵn lòng chi nhiều hơn cho nhu cầu hiện tại vẫn có thể góp sức với nhau. Điều bạn cần giữ khi chung tiền với người khác mình là mọi bên đều biết rõ tiền dùng vào đâu và trong giới hạn nào."
+    },
+    {
+      "position": 5,
+      "title": "Đừng lấy mức đóng góp làm thước đo tình nghĩa",
+      "interpretation": "Khi bạn đứng ra vận động mọi người góp tiền, một lời chê người góp ít đủ khiến người khác ngại từ chối. Khoản góp mới thực sự tự nguyện khi mỗi người được quyết định theo khả năng mà vẫn được bạn coi trọng."
+    },
+    {
+      "position": 6,
+      "title": "Có tiền chung mà thiếu cách quyết định khi nhu cầu thay đổi",
+      "interpretation": "Một khoản tiền để dành dễ gây bất hòa nếu bạn muốn giữ cho lúc thiếu hụt còn người cùng góp muốn dùng ngay. Khi chưa thống nhất mục đích ưu tiên và ai được quyết định nếu có ý kiến khác nhau, cả hai đều khó yên tâm trông vào khoản ấy."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "1.1"
+  }
+}

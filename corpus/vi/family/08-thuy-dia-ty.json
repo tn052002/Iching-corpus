@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trong nhà, ai cũng có lúc cần được đỡ đần",
+    "coreMeaning": "Có người trong nhà bạn vẫn quen cậy nhờ mỗi khi có việc. Người ấy cũng cần được yên tâm rằng lúc mình mệt sẽ có người khác đỡ đần. Tình thân thêm bền khi mỗi người đều dám nói mình cần gì và có thể chăm lo cho nhau theo sức của mình mà chẳng ngại bị so bì.",
+    "shadow": "Vì sợ bị coi là người ngoài, bạn dễ nhận mọi việc người nhà nhờ, kể cả khi đã quá sức. Cả nhà thấy bạn vẫn xoay xở được nên càng ít ai nghĩ đến chuyện bạn cũng cần được hỏi han.",
+    "distilledWisdom": "Gia đình là chỗ dựa khi người vẫn thường lo cho cả nhà cũng yên tâm lúc phải nhờ người khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Người nhà yên lòng nhờ những lần bạn giữ hẹn",
+      "interpretation": "Lời hứa chăm nom thường xuất phát từ lòng thương. Qua những lần bạn làm đúng điều đã nhận hoặc báo kịp khi không thu xếp được, người thân mới biết việc gì họ có thể yên tâm trông cậy ở bạn."
+    },
+    {
+      "position": 2,
+      "title": "Sự quan tâm đâu chỉ dành cho những dịp sum họp",
+      "interpretation": "Có những lúc người thân cần bạn nhất lại chẳng trùng với một dịp sum họp nào. Khi thực lòng muốn biết người nhà đang sống ra sao, bạn dễ nhận ra những thay đổi trong sinh hoạt của họ mà không cần ai nhắc."
+    },
+    {
+      "position": 3,
+      "title": "Chọn người cùng chăm lo qua cách họ đối đãi với người cần giúp",
+      "interpretation": "Một cách thu xếp tiện cho bạn và người cùng lo việc nhà đôi khi lại làm đảo lộn sinh hoạt của người cần chăm sóc. Người đáng cậy nhờ là người chịu nghe ý kiến của họ và sẵn lòng nhận phần bất tiện."
+    },
+    {
+      "position": 4,
+      "title": "Cùng chăm lo cho gia đình đâu cần theo một nếp",
+      "interpretation": "Khi chỉ tin người có cùng nếp sinh hoạt với mình mới biết chăm lo cho gia đình, bạn dễ gạt cả người muốn góp sức ra ngoài. Điều đáng giữ là sự tôn trọng ý muốn của người được chăm sóc, dù mỗi người chăm một cách."
+    },
+    {
+      "position": 5,
+      "title": "Để người thân muốn gần nhau vì niềm vui sum họp",
+      "interpretation": "Nếu mỗi lần vắng mặt đều phải nghe trách móc, người thân dễ thu xếp đến gặp nhau chỉ để giữ hòa khí. Khi bạn vẫn ân cần với cả người không đến được, lần gặp sau bớt đi gánh nặng phải chứng tỏ tình thân."
+    },
+    {
+      "position": 6,
+      "title": "Ai cũng thương mà việc chăm nom vẫn có thể bị bỏ ngỏ",
+      "interpretation": "Bạn nghĩ điều cần nhất là có người ở cạnh, người khác lại muốn để người thân tự xoay xở. Nếu cả nhà cứ tránh bàn chỗ bất đồng ấy, mỗi người dễ tưởng đã có người khác lo phần việc cần làm."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "1.1"
+  }
+}
