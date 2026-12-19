@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi một người chủ động, cả hai vẫn cần có tiếng nói",
+    "coreMeaning": "Trong tình yêu, có những lúc bạn là người mở lời và người kia tin bạn đủ để cùng tiến xa hơn. Sự tin cậy ấy đặt lên bạn trách nhiệm hiểu rõ điều cả hai cùng mong muốn. Một lời hứa chỉ có sức gắn kết khi mỗi người biết mình nhận phần nào và cả hai cùng tôn trọng giới hạn đã nói với nhau.",
+    "shadow": "Càng được chiều theo ý mình, bạn càng dễ xem sự im lặng là đồng thuận. Hai người có thể cùng bỏ nhiều tâm sức cho một mối quan hệ mà một người cứ phải nhượng bộ để người kia khỏi thất vọng.",
+    "distilledWisdom": "Sự chủ động của bạn đáng tin khi người kia vẫn được tự do nói điều họ thật sự muốn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chuyện riêng của hai người cần giới hạn từ đầu",
+      "interpretation": "Điều bạn thấy tự nhiên khi kể với người khác có thể là chuyện rất riêng với người mình yêu. Hai người cần thống nhất từ đầu chuyện nào chỉ nên giữ cho nhau. Giới hạn ấy áp dụng như nhau với cả hai."
+    },
+    {
+      "position": 2,
+      "title": "Người chủ động hẹn ước cần biết nhận phần lỗi của mình",
+      "interpretation": "Khi một lời hẹn không thành, người kia cần được lắng nghe về điều họ đã bỏ lỡ vì tin bạn. Nếu chính bạn đã hứa quá sức, nhận trách nhiệm về phần ấy đáng tin hơn việc mong họ cứ thế thông cảm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận hết phần vun đắp nếu bạn không kham nổi",
+      "interpretation": "Khi bạn hứa sẽ luôn thu xếp để hai người được gần nhau, người kia có lý do để trông cậy vào bạn. Nếu bạn thiếu thời gian để giữ lời, họ vừa phải chờ đợi vừa phải lo thay phần bạn đã nhận."
+    },
+    {
+      "position": 4,
+      "title": "Chậm một bước để cả hai khỏi phải gượng ép",
+      "interpretation": "Một bước gắn bó sâu hơn đòi hỏi thời gian và sự hiện diện mà đôi bên chưa chắc đã dành được cho nhau. Nếu bạn là người đề nghị, đừng vì sợ bị hiểu lầm là đổi lòng mà ép cả hai tiến xa hơn sức mình."
+    },
+    {
+      "position": 5,
+      "title": "Chỉ nói thay nhau khi hiểu đúng và tôn trọng ý nhau",
+      "interpretation": "Khi cần nói với người khác về một quyết định chung, người sốt sắng nhất chưa chắc đại diện được cho cả hai. Nếu nhận lời nói thay, bạn cần hiểu điều người kia đồng ý và đủ thành thật để nói rõ cả phần họ còn phân vân."
+    },
+    {
+      "position": 6,
+      "title": "Từng nâng đỡ nhau không cho ai quyền kiểm soát tình yêu",
+      "interpretation": "Bạn có thể biết ơn người từng ở bên mình lúc khó khăn mà vẫn giữ quyền lựa chọn mức độ gần gũi. Nếu họ thường nhắc lại công cũ để buộc bạn nghe lời, sự tận tụy ngày ấy không đủ để bạn giao cho họ quyền quyết định chuyện của hai người."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "1.1"
+  }
+}

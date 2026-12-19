@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn chịu trách nhiệm về từng khoản chi từ tiền chung",
+    "coreMeaning": "Khi nhiều người cùng góp tiền, số tiền lớn hơn mở ra những việc mỗi người khó tự lo nổi. Nếu bạn đứng ra quản lý, điều giữ được lòng tin là dùng tiền đúng mục đích đã thống nhất và chịu trách nhiệm về các khoản mình quyết định chi. Người góp tiền cần biết phần nghĩa vụ của họ dừng ở đâu, nhất là khi phát sinh thiếu hụt.",
+    "shadow": "Cầm trong tay một khoản tiền lớn, bạn dễ tưởng cả nhóm đủ sức chịu một khoản mất mát lớn. Nếu chưa ai nhận trách nhiệm về phần thiếu, một quyết định chi quá tay có thể đẩy người khác vào thế phải dùng cả tiền dành cho nhu cầu thiết yếu.",
+    "distilledWisdom": "Bạn chỉ được dùng tiền chung trong phạm vi những người góp tiền đã đồng ý."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Quyền chi tiền chung cần có giới hạn từ đầu",
+      "interpretation": "Việc bạn giữ tiền không mặc nhiên cho bạn quyền đổi mục đích sử dụng. Ngay từ khi góp tiền, mọi người cần hiểu khoản nào được tự quyết, khoản nào cần hỏi lại và cùng tuân theo giới hạn ấy."
+    },
+    {
+      "position": 2,
+      "title": "Cách bạn giải thích khoản thiếu quyết định lòng tin của người góp tiền",
+      "interpretation": "Khi tiền thực có ít hơn số cần chi, người góp tiền cần biết vì sao. Nếu bạn đã tính thiếu, việc giải thích rõ phần mình chịu trách nhiệm và lắng nghe khả năng đóng góp của từng người giúp giữ được lòng tin."
+    },
+    {
+      "position": 3,
+      "title": "Giao nhầm người tính toán dễ khiến người khác phải góp thêm",
+      "interpretation": "Nếu người tính số tiền còn dư bỏ sót những khoản đã hẹn trả, bạn dễ tưởng mình còn tiền để chi. Giao việc ấy cho người chưa đủ khả năng theo dõi thu chi có thể buộc mọi người góp thêm để trả cho đúng hẹn."
+    },
+    {
+      "position": 4,
+      "title": "Biết dừng khi người góp tiền không còn sức bù lỗ",
+      "interpretation": "Khi phần tiền cần bù bắt đầu lấn vào khoản dành cho sinh hoạt của người khác, bạn cần cân nhắc dừng việc mình đã đề xuất. Cố theo đến cùng để khỏi mang tiếng tính sai chỉ khiến họ phải gánh thêm rủi ro."
+    },
+    {
+      "position": 5,
+      "title": "Người cân nhắc rủi ro cần hiểu tiền và dám nói thật",
+      "interpretation": "Trước một cam kết dùng tiền chung, người hết lòng ủng hộ bạn chưa chắc nhìn rõ nghĩa vụ đi kèm. Người đáng nhờ xem xét là người tính được khoản cả nhóm có thể mất và sẵn lòng nói cả những điều bất lợi cho chính họ."
+    },
+    {
+      "position": 6,
+      "title": "Người tạo ra nguồn thu chưa chắc đáng tin để giữ tiền",
+      "interpretation": "Người từng đem lại nguồn thu lớn xứng đáng hưởng phần công của họ. Nếu họ quen dùng tiền chung cho lợi ích riêng, thành tích tạo ra thu nhập không đủ để bạn giao cho họ quyền quản lý số tiền ấy lâu dài."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Con đường bạn chọn còn có công sức của người đồng hành",
+    "coreMeaning": "Một hướng sống có thể trở nên khả thi nhờ người khác tin bạn và dành một phần đời mình để cùng đi. Khi bạn là người khởi xướng, điều cần giữ là mục đích khiến mọi người tự nguyện đồng hành. Bạn chịu trách nhiệm về những lựa chọn ảnh hưởng đến tương lai của họ, kể cả khi chính bạn muốn đổi hướng.",
+    "shadow": "Được nhiều người ủng hộ dễ khiến bạn coi ước nguyện của mình là lẽ sống chung. Nếu chẳng ai nói rõ sẽ phải từ bỏ điều gì, đến lúc bạn đi được xa, người bên cạnh có khi đã lỡ mất con đường riêng của họ.",
+    "distilledWisdom": "Một hướng đi đáng để cùng theo đuổi phải xứng với những gì mỗi người tự nguyện đánh đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ từ đầu bạn sẵn lòng đi cùng người khác bao xa",
+      "interpretation": "Đồng ý đồng hành một quãng khác với hứa theo nhau suốt đời. Từ lúc chọn đường, bạn và người cùng đi cần hiểu rõ mỗi bên sẵn lòng dành bao nhiêu thời gian và có quyền cân nhắc lại vào lúc nào."
+    },
+    {
+      "position": 2,
+      "title": "Lắng nghe người phải đổi dự định vì lựa chọn của bạn",
+      "interpretation": "Khi hướng đi bạn đề xuất khiến người khác phải gác lại một dự định lớn, họ cần có tiếng nói về phần đời mình. Bạn giữ được lòng tin khi dám nhận phần đánh đổi về mình thay vì mặc nhiên để họ chịu hết."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao tương lai cho người chưa hiểu con đường ấy",
+      "interpretation": "Một người nói rất chắc về đích đến vẫn có thể chưa hiểu những năm tháng cần bỏ ra để tới đó. Nếu bạn để họ quyết định hướng đi cho mình, cả những người đã sắp xếp lại cuộc đời để cùng đi với bạn cũng phải trả giá cho phán đoán ấy."
+    },
+    {
+      "position": 4,
+      "title": "Dám dừng con đường mình từng thuyết phục người khác đi cùng",
+      "interpretation": "Khi việc theo đuổi một mục tiêu dài hạn đòi người đồng hành hy sinh quá sức, bạn dễ ngại quay lại vì từng quả quyết mình đã chọn đúng. Dừng lại kịp thời giữ cho mỗi người cơ hội chọn một hướng sống còn phù hợp."
+    },
+    {
+      "position": 5,
+      "title": "Người góp ý về hướng đi cần hiểu điều bạn muốn giữ",
+      "interpretation": "Khi cân nhắc một ngã rẽ, người thiết tha muốn bạn thành công chưa chắc giúp bạn nhìn rõ điều phải bỏ lại. Người đáng hỏi ý vừa hiểu những đánh đổi trên đường ấy vừa tôn trọng cả những giá trị bạn không muốn đánh đổi."
+    },
+    {
+      "position": 6,
+      "title": "Ơn mở đường không ràng buộc cả quãng đời còn lại",
+      "interpretation": "Người từng mở cho bạn một lối đi có thể muốn dùng ảnh hưởng ấy để hướng bạn về phía có lợi cho họ. Biết ơn cơ hội họ đã trao không buộc bạn phải để họ định đoạt những năm tháng còn lại của mình."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "1.1"
+  }
+}

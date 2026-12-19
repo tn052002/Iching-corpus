@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đứng ra lo việc nhà cũng là lo cho người góp sức",
+    "coreMeaning": "Khi gia đình có việc cần chung tay, người đứng ra thu xếp dễ chỉ nhìn vào việc đã xong hay chưa. Nếu bạn nhận vai trò ấy, điều đáng giữ là một nếp chia việc mà ai cũng hiểu và tin là công bằng. Sức của cả nhà nằm ở chỗ mỗi người biết phần mình và dám lên tiếng khi phần ấy quá nặng.",
+    "shadow": "Thấy nhiều người thân cùng nhận lời giúp, bạn dễ nghĩ việc nhà đã có người lo. Nếu chẳng ai biết rõ mình phải lo đến đâu, những phần còn thiếu thường lại dồn về người ít khi từ chối nhất.",
+    "distilledWisdom": "Việc nhà được thu xếp ổn thỏa khi người cần được chăm lo và người góp sức đều được tính đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ từ đầu mỗi người giúp được đến đâu",
+      "interpretation": "Một lần giúp việc nhà dễ thành bổn phận lâu dài nếu cả nhà ngầm hiểu rằng ai từng làm thì cứ thế làm tiếp. Khi chia việc, bạn cần tôn trọng giới hạn đã thỏa thuận của từng người, kể cả người vốn hay nhường nhịn."
+    },
+    {
+      "position": 2,
+      "title": "Muốn người nhà tin, hãy nghe người trực tiếp gánh việc",
+      "interpretation": "Người thân đang ngày ngày chăm lo cho gia đình thường biết rõ phần nào nặng hơn dự tính. Khi đứng ra chia việc, bạn giữ được lòng tin bằng cách nghe họ, điều chỉnh cho công bằng và nhận trách nhiệm về phần mình đã tính thiếu."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để người nhà phải âm thầm làm thay",
+      "interpretation": "Giao việc chăm sóc vượt quá khả năng của một người dễ khiến cả nhà tưởng đã có chỗ trông cậy. Phần họ không kham nổi có khi buộc một người thân khác phải bỏ dở việc riêng để bù vào mà bạn chẳng hay."
+    },
+    {
+      "position": 4,
+      "title": "Dám đổi nếp sinh hoạt khi người nhà đã đuối sức",
+      "interpretation": "Một nếp sinh hoạt từng thuận tiện cho cả nhà có thể đang lấy hết thời gian nghỉ của người lo liệu. Nếu chính bạn đã đề xướng nếp ấy, dám bỏ bớt những việc quá sức là cách giữ sức cho người thân."
+    },
+    {
+      "position": 5,
+      "title": "Người chăm lo cần biết việc và biết tôn trọng người nhận",
+      "interpretation": "Thương người nhà hết lòng chưa chắc đã biết cách chăm sóc họ. Khi chọn người phụ giúp, điều đáng cân nhắc là họ vừa làm được việc cần làm vừa chịu nghe người được chăm sóc nói về nhu cầu của mình."
+    },
+    {
+      "position": 6,
+      "title": "Công vun vén không cho ai quyền lấn át cả nhà",
+      "interpretation": "Người từng cáng đáng gia đình lúc khó khăn đáng được cả nhà biết ơn. Nhưng nếu họ quen dành phần thuận tiện cho mình và bắt người khác chịu thiệt, bạn càng cần giữ quyền bàn bạc và quyết định nếp sống chung cho mọi thành viên."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "1.1"
+  }
+}

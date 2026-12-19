@@ -1,5 +1,5 @@
-# 06 · Thiên Thủy Tụng · v1.1
+# 07 · Địa Thủy Sư · v1.1
 
-Lượt 0 · PASS G1–G8 · 6/64 quẻ hoàn thành. Claim f667d76b07dca0d722c17e40ac1ebe0d30609544. [Nhật ký và bảng đối chiếu](review-log/06.md). Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/06-thien-thuy-tung.json.
+Lượt 0 · PASS G1–G8 · 7/64 quẻ hoàn thành. Claim f617ef98bbdd9ce9444b75a41e663097daefe201. [Nhật ký và bảng đối chiếu](review-log/07.md). Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/07-dia-thuy-su.json.
 
-Không còn lỗi cần sửa. Đã làm rõ giới hạn của việc đòi quyền lợi trong Tài chính và phân biệt mặt trái với hào 6 trong Công việc. Hàng đợi vẫn bật, quẻ 07 chờ tín hiệu từ Actions. Rà chéo 01–08 khi đến 08. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md.
+Đã làm rõ giới hạn riêng tư ở Tình yêu 1 và trách nhiệm khi nhận góp ý ở Bản thân 2. Không còn lỗi cần sửa. Hàng đợi vẫn bật. Quẻ 08 chờ tín hiệu từ Actions và cần rà chéo nhóm 01–08. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md.

@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhờ người khác nhắc nhở, bạn vẫn chịu trách nhiệm về mình",
+    "coreMeaning": "Khi muốn sửa một thói quen, bạn có thể nhờ người khác nhắc mình vào những lúc dễ buông xuôi. Sự giúp sức ấy có ích khi cả hai hiểu bạn muốn thay đổi điều gì và đồng ý với cách nhắc nhau. Phần khó nhất vẫn thuộc về bạn, nhất là khi cần nghe một nhận xét trái ý và nhận ra cách mình đang phản ứng.",
+    "shadow": "Càng nhiều người để mắt, bạn càng dễ giữ nếp chỉ để khỏi bị chê. Nếu để mỗi người đặt cho mình một yêu cầu, bạn sẽ bận làm vừa lòng họ đến mức quên mất thói quen nào mình thực sự muốn sửa.",
+    "distilledWisdom": "Sự nhắc nhở có ích khi bạn dần tự nhận ra lúc mình sắp lặp lại thói quen cũ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Định rõ giới hạn của lời nhắc ngay từ đầu",
+      "interpretation": "Đồng ý để người khác nhắc một thói quen không có nghĩa là bạn muốn họ phán xét cả con người mình. Giới hạn hai bên cùng hiểu từ đầu giúp lời nhắc hướng vào hành vi cụ thể, kể cả lúc bạn mắc lại lỗi cũ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để cơn nóng giận làm người nhắc bạn ngại nói thật",
+      "interpretation": "Nếu bạn nhờ ai đó giúp mình giữ nếp rồi nổi nóng mỗi khi họ nhắc, lần sau họ dễ chọn im lặng. Biết nghe hết lời và nhận trách nhiệm về phản ứng của mình giúp người góp ý còn muốn nói thật với bạn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhờ người ít hiểu thói quen của bạn đánh giá tiến bộ",
+      "interpretation": "Người chỉ thấy bạn lúc bình tĩnh khó biết bạn đã thay đổi ra sao khi chịu áp lực. Nếu lấy nhận xét ấy làm căn cứ duy nhất, bạn dễ bỏ qua những phản ứng cũ mà người thường xuyên ở bên bạn vẫn phải chịu."
+    },
+    {
+      "position": 4,
+      "title": "Bớt khắt khe khi việc rèn mình làm bạn kiệt sức",
+      "interpretation": "Khi cố giữ một nếp sinh hoạt đến mức thường xuyên mệt mỏi và dễ cáu với người bên cạnh, bạn có lý do để giảm bớt yêu cầu. Giữ lời tuyên bố mình sẽ theo đến cùng không đáng để cả bạn lẫn người gần gũi phải chịu đựng."
+    },
+    {
+      "position": 5,
+      "title": "Chọn người biết nhận xét và giữ kín điều riêng tư",
+      "interpretation": "Khi cần hiểu một phản ứng khó nói của mình, bạn cần hơn cả một người nhiệt tình khuyên bảo. Người phù hợp nhận ra lúc nào phản ứng ấy xuất hiện, nói rõ điều họ thấy và biết giữ kín phần bạn đã tin tưởng kể ra."
+    },
+    {
+      "position": 6,
+      "title": "Người từng giúp bạn thay đổi cũng cần tôn trọng bạn",
+      "interpretation": "Có người từng giúp bạn bỏ được một thói quen xấu nhưng về sau lại dùng chuyện cũ để làm bạn xấu hổ mỗi khi bất đồng. Bạn vẫn có thể ghi nhận công sức của họ mà thôi coi lời họ là thước đo giá trị của mình."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "1.1"
+  }
+}
