@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Từng bước sống được theo điều mình đã chọn",
+    "coreMeaning": "Một hướng sống bắt đầu thành hình khi bạn đủ sức dành cho nó một phần đời sống thường ngày. Nếu điều bạn coi trọng là tự do, mỗi trách nhiệm bạn học cách tự gánh giúp bạn bớt phải để người khác quyết định thay. Ngay cả khi chưa đến được nơi mình muốn, bạn đã có thêm khả năng lựa chọn cách sống.",
+    "shadow": "Bạn dễ gọi những năm tháng chần chừ là thời gian chuẩn bị. Nếu điều bạn muốn theo đuổi vẫn luôn phải nhường chỗ cho những việc bạn coi là thứ yếu, chờ thêm chưa chắc giúp bạn sống gần hơn với điều mình tin.",
+    "distilledWisdom": "Mỗi bước đi có ý nghĩa khi bạn sống được thêm một phần của cuộc đời mình muốn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bỡ ngỡ chưa đủ để kết luận bạn chọn sai đường",
+      "interpretation": "Khi rời một lối sống quen thuộc, bạn còn phải học cách gánh những hệ quả trước đây ít khi phải nghĩ tới. Lời dị nghị dễ khiến bạn ngờ vực lựa chọn của mình. Điều đáng tìm hiểu là bạn còn thiếu kinh nghiệm gì để sống theo hướng mới."
+    },
+    {
+      "position": 2,
+      "title": "Dành thời gian sống với điều bạn vừa giành được",
+      "interpretation": "Nếu đã mất nhiều công sức để được tự quyết một phần thời gian của mình, đừng vội dành hết khoảng ấy cho mục tiêu kế tiếp. Được sống theo ý mình hôm nay cũng giúp bạn nhớ vì sao con đường dài phía trước đáng để đi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đánh mất điều giúp bạn theo đuổi lựa chọn lâu dài",
+      "interpretation": "Một bước ngoặt có thể đưa bạn đến gần điều mình mơ ước nhưng buộc bạn từ bỏ cả kế sinh nhai đang nuôi dưỡng ước mơ ấy. Khi chưa có cách tự nuôi sống mình, bạn dễ phải bỏ cuộc ngay sau bước tiến lớn."
+    },
+    {
+      "position": 4,
+      "title": "Đổi cách đóng góp khi con đường cũ không còn phù hợp",
+      "interpretation": "Khi hoàn cảnh đổi khác, con đường từng cho bạn cơ hội sống có ích có thể không còn phù hợp. Hiểu biết về những người bạn từng giúp vẫn là vốn quý để bạn tìm một cách đóng góp khác vừa sức mình hơn."
+    },
+    {
+      "position": 5,
+      "title": "Có những lựa chọn cần nhiều năm mới đủ sức thực hiện",
+      "interpretation": "Một bước ngoặt còn xa vẫn đáng để bạn kiên nhẫn nếu qua mỗi năm bạn tự đảm đương thêm được một phần cuộc sống mới. Chính những khả năng đang thành hình ấy cho bạn lý do để chờ, dù chưa biết bao giờ điều kiện sẽ cho phép bạn đổi hướng."
+    },
+    {
+      "position": 6,
+      "title": "Người đi sau cần biết cả những gì bạn đã từ bỏ",
+      "interpretation": "Khi chỉ thấy cuộc sống bạn đang có, người khác dễ nghĩ họ cũng muốn đi con đường ấy. Lời kể thành thật của bạn về những điều từng phải từ bỏ giúp họ nhận ra cái giá nào họ sẵn lòng trả cho lựa chọn của riêng mình."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "1.1"
+  }
+}

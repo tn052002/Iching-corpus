@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng uy tín qua từng việc bạn làm đến nơi đến chốn",
+    "coreMeaning": "Có những việc trước đây bạn chỉ làm được khi có người theo sát. Nay bạn đã biết tự nhận ra sai sót và xử lý trước khi chúng ảnh hưởng đến người khác. Đó là một bước tiến trong nghề, dù bạn vẫn đảm nhận chừng ấy việc. Mỗi lần bạn làm chủ thêm một phần công việc, người khác có thêm căn cứ để tin tưởng giao cho bạn trách nhiệm lớn hơn.",
+    "shadow": "Số năm làm việc dễ khiến bạn lầm tưởng mình đã dày dạn. Nếu lần nào gặp cùng một vướng mắc bạn cũng phải chờ người khác giải quyết thay, kinh nghiệm ấy vẫn chưa giúp bạn tự đứng vững trong nghề.",
+    "distilledWisdom": "Thước đo kinh nghiệm là phần việc hôm nay bạn đủ sức tự chịu trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Còn lúng túng với việc mới là điều bình thường",
+      "interpretation": "Khi bạn mới nhận việc, người khác có thể nghi ngờ khả năng của bạn. Lời bàn tán không cho bạn biết cần học gì. Một nhận xét chỉ rõ chỗ kết quả chưa đạt yêu cầu đáng để bạn lưu tâm hơn."
+    },
+    {
+      "position": 2,
+      "title": "Cho mình nghỉ sau một phần việc đã hoàn tất",
+      "interpretation": "Nếu cứ vừa làm xong đã lo ngay mình còn kém ai, bạn khó nhận ra mình vừa làm được việc từng thấy rất khó. Một khoảng nghỉ để tận hưởng thành quả ấy giúp bạn lấy lại sức và lòng tin để theo nghề lâu dài."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đánh đổi chữ tín lấy cơ hội lớn hơn",
+      "interpretation": "Một việc mới hấp dẫn đến đâu cũng có cái giá của nó nếu bạn phải bỏ dở phần việc người khác đang trông cậy. Chính khả năng làm trọn điều đã nhận là lý do để người ta tiếp tục tìm đến bạn."
+    },
+    {
+      "position": 4,
+      "title": "Việc càng gắn với nhau, càng cần báo trước chỗ dễ chậm",
+      "interpretation": "Cách làm từng giúp bạn giải quyết công việc rất nhanh đôi khi lại khiến người cùng làm khó theo kịp. Khi nhiều phần việc phụ thuộc lẫn nhau, kinh nghiệm của bạn còn hữu ích ở chỗ biết báo trước khâu nào dễ bị chậm."
+    },
+    {
+      "position": 5,
+      "title": "Rèn óc phán đoán trong lúc chờ được giao việc khó",
+      "interpretation": "Bạn chưa được giao trọng trách vẫn có thể rèn óc phán đoán ngay với việc thường ngày. Khi bạn nhận ra sớm hơn một sai sót sẽ kéo theo những hậu quả nào, thời gian chờ cơ hội đã đem lại một năng lực đáng giá."
+    },
+    {
+      "position": 6,
+      "title": "Cho người đến sau hiểu vì sao bạn làm như vậy",
+      "interpretation": "Người mới vào nghề dễ nhớ cách bạn giải quyết một việc mà bỏ sót dấu hiệu khiến bạn chọn cách đó. Khi chia sẻ cả căn cứ để quyết định, bạn giúp họ tự xét được những việc sau này khác với việc bạn từng gặp."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "1.1"
+  }
+}

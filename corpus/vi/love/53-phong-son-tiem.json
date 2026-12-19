@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lòng tin lớn dần qua những lần hai người giữ lời",
+    "coreMeaning": "Để nói ra điều khiến mình dễ bị tổn thương, bạn cần biết người kia sẽ đối xử thế nào với điều vừa nghe. Mỗi lần chuyện riêng được giữ kín, mỗi lần lời hứa được thực hiện cả khi bất tiện, hai người lại có thêm lý do để mở lòng. Sự gần gũi ấy thường lớn lên từ lâu trước khi cả hai gọi tên một cam kết lớn hơn.",
+    "shadow": "Bạn dễ lấy thời gian bên nhau làm bằng chứng rằng hai người đã đủ hiểu nhau. Nếu bạn vẫn phải giấu điều mình mong muốn vì sợ người kia đem ra chế giễu, thêm một năm bên nhau cũng khó làm bạn thấy an lòng hơn.",
+    "distilledWisdom": "Tình yêu tiến thêm một bước khi cả hai dám nói thật hơn và biết trân trọng điều được nghe."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội xấu hổ vì một lần bày tỏ vụng về",
+      "interpretation": "Lần đầu nói về một nhu cầu riêng, bạn dễ lúng túng, nhất là khi từng bị chê là khó chiều. Điều đáng học từ cuộc trò chuyện ấy là cách nói để người kia hiểu đúng lòng bạn. Một lần nói chưa khéo chưa đủ để kết luận hai người không hợp."
+    },
+    {
+      "position": 2,
+      "title": "Tận hưởng sự gần gũi hai người vừa có được",
+      "interpretation": "Khi cả hai đã có thể cười với nhau về một chuyện từng rất khó nói, đó là niềm vui đáng được hưởng trọn. Dù còn những dự định xa hơn, hai người vẫn cần những lúc ở bên nhau mà không phải bàn xem bao giờ sẽ tiến tới."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đòi người kia chứng minh tình yêu bằng sự thân mật",
+      "interpretation": "Nếu người kia phải vượt qua giới hạn của mình để bạn yên tâm về tình cảm của họ, lần gần gũi ấy dễ làm họ e ngại bạn hơn. Muốn đi xa cùng nhau, cả hai cần được tự do nói mình chưa sẵn sàng."
+    },
+    {
+      "position": 4,
+      "title": "Giữ sự gần gũi khi thời gian bên nhau ít đi",
+      "interpretation": "Khi hai người không còn nhiều thời gian trùng nhau, cố giữ những cuộc hẹn như trước dễ biến mong nhớ thành trách móc. Điều từng khiến cả hai thấy được yêu có khi là sự chăm chú dành cho nhau mỗi lần gặp mặt, dù ngắn."
+    },
+    {
+      "position": 5,
+      "title": "Chờ một lời cam kết cũng cần sự vun đắp từ hai phía",
+      "interpretation": "Đôi khi một trong hai người còn cần thời gian để hiểu mình muốn gắn bó đến đâu. Bạn có lý do để kiên nhẫn khi cả hai vẫn giữ lời và nói thật về mong muốn của mình. Sự tận tụy của riêng bạn không thể thay cho lựa chọn của người kia."
+    },
+    {
+      "position": 6,
+      "title": "Cách bạn đón nhận lời từ chối cũng dạy người khác cách yêu",
+      "interpretation": "Khi người bạn yêu nói “không” mà vẫn được bạn đối xử ân cần, những người chứng kiến hiểu thêm một điều về tình yêu. Họ có thể mang vào mối quan hệ của mình niềm tin rằng giữ ranh giới riêng vẫn đi cùng sự dịu dàng."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "1.1"
+  }
+}
