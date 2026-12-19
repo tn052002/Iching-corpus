@@ -1,0 +1,51 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu phần tiền mình thực sự được dùng",
+    "coreMeaning": "Một khoản tiền vừa về dễ khiến bạn thấy mình đã dư dả. Nhưng trong số đó có phần phải dành cho những việc đã nhận lời và những ngày chưa có tiền về tiếp. Muốn biết mình còn sức gánh thêm đến đâu, bạn cần nhìn cả phần thu nhập sau này đã bị ràng buộc bởi những cam kết trước đây.",
+    "shadow": "Bạn dễ lấy khoản thu lớn nhất làm mốc khi tính xem mình có thể chi bao nhiêu. Nếu coi mức ấy là thường lệ, bạn dễ nhận những nghĩa vụ kéo dài mà đến kỳ thu thấp hơn mới thấy khó xoay xở.",
+    "distilledWisdom": "Phần tiền bạn chưa tiêu có thể đã có việc phải dùng từ lâu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tiền đang có chưa đủ để hứa gánh lâu dài",
+      "interpretation": "Số tiền trong tay cho bạn biết mình có thể chi ngay bao nhiêu. Khi người khác sẽ dựa vào lời hứa đóng góp của bạn, điều cần biết thêm là bạn còn giữ được lời đến đâu nếu nguồn tiền về chậm."
+    },
+    {
+      "position": 2,
+      "title": "Cùng một khoản chi, mỗi người chịu một sức ép",
+      "interpretation": "Bạn thấy một khoản đóng góp vừa sức vì biết số tiền mình còn lại sau khi lo các khoản thiết yếu. Nếu chưa rõ những nghĩa vụ người khác đang gánh, bạn dễ lấy phần dư của mình để đánh giá sự rộng rãi của họ."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn lại lý do bạn muốn bỏ thêm tiền",
+      "interpretation": "Tiếc số tiền đã bỏ ra dễ khiến bạn muốn chi tiếp. Điều đáng cân nhắc là khoản chi trước đã đem lại giá trị gì và làm thay đổi khả năng trang trải của bạn ra sao. Đó là căn cứ để tiếp tục hay dừng lại."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu nguồn gốc khoản dư trước khi góp thêm",
+      "interpretation": "Thấy một việc chung còn dư tiền, bạn dễ muốn góp thêm để mở rộng. Có khoản dư vì nguồn thu đều đặn vượt chi phí, có khoản dư vì một người vẫn âm thầm trả thay. Hiểu nguồn gốc khoản dư giúp bạn biết tiền mình góp vào đâu sẽ có ích nhất."
+    },
+    {
+      "position": 5,
+      "title": "Lòng tốt cũng có thể để lại một khoản thiếu",
+      "interpretation": "Bạn nhận trả giúp một khoản để người khác bớt lo. Nếu vì thế bạn chậm thanh toán phần mình đã hứa với một người khác, họ phải xoay tiền bù vào. Tác động của lần giúp đỡ ấy bao gồm cả khoản thiếu bạn để lại."
+    },
+    {
+      "position": 6,
+      "title": "Quyền quyết chi dễ khiến bạn xa chuyện xoay tiền",
+      "interpretation": "Khi bạn định mức chi còn người khác trực tiếp lo liệu, con số vừa khít trên giấy dễ khiến bạn yên tâm. Trước khi cho rằng mức ấy đã đủ, bạn cần biết người cầm tiền đã phải cắt bớt những nhu cầu nào."
+    }
+  ],
+  "source": {
+    "file": "20-phong-dia-quan.json",
+    "reflectionQuestionId": 20,
+    "editorialVersion": "1.1"
+  }
+}

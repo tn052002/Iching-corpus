@@ -1,0 +1,51 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn cả những việc người nhà ít kể",
+    "coreMeaning": "Có những việc trong nhà bạn chỉ nhận ra khi người vẫn lo việc ấy vắng mặt. Muốn biết trách nhiệm trong gia đình đã được chia hợp lý chưa, bạn cần nhìn cả công sức nhớ việc, thu xếp và theo sát đến cùng. Phần bạn vẫn yên tâm cho rằng đã có người lo đôi khi chính là phần khiến một người thân mệt mỏi nhất.",
+    "shadow": "Bạn dễ xem sự chu toàn của người thân là dấu hiệu họ còn dư sức. Càng quen thấy mọi việc ổn thỏa, bạn càng dễ mặc nhiên để họ gánh thêm và trách họ thay đổi khi họ lên tiếng kêu mệt.",
+    "distilledWisdom": "Muốn biết ai đang gánh nhiều, đừng bỏ qua những việc bạn chưa từng phải bận tâm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần vắng mặt chưa nói hết trách nhiệm với gia đình",
+      "interpretation": "Thấy người thân vắng mặt khi nhà có việc, bạn khó tránh khỏi chạnh lòng. Nhưng nếu từ đó bạn định gạt họ ra khỏi những việc chung, cần nhìn cả những lần họ đã có mặt và những gì họ vẫn lo từ xa."
+    },
+    {
+      "position": 2,
+      "title": "Việc bạn tận mắt thấy chỉ là một phần",
+      "interpretation": "Bạn biết rõ mình đã dành bao nhiêu thời gian cho gia đình. Phần người khác bỏ ra để hỏi han, dàn xếp hay tìm người chăm nom lại dễ khuất khỏi mắt bạn. Chỉ so những lúc cùng có mặt dễ khiến bạn thấy mình chịu thiệt."
+    },
+    {
+      "position": 3,
+      "title": "Khi nào bạn nên bớt gánh việc thay người thân?",
+      "interpretation": "Có khi bạn làm thay vì không yên lòng để người thân tự lo. Căn cứ để bạn tiếp tục hay lùi lại nằm ở kết quả những lần đã giúp. Người thân đã tự đảm đương được nhiều hơn hay vẫn chờ bạn quyết định?"
+    },
+    {
+      "position": 4,
+      "title": "Điều gì giữ được một nếp nhà đáng quý?",
+      "interpretation": "Một gia đình có thể giữ được sự gần gũi qua nhiều thay đổi nhờ có người vẫn đều đặn nối lại những cuộc hỏi han. Hiểu công sức phía sau nếp nhà bạn quý giúp bạn nhận ra phần mình có thể chung tay gìn giữ."
+    },
+    {
+      "position": 5,
+      "title": "Đỡ việc cho người này, ai đang gánh thay?",
+      "interpretation": "Bạn muốn một người thân được nghỉ ngơi nên thu xếp lại việc chung. Nếu một người khác phải thường xuyên bỏ dở việc riêng để bù vào, sự chăm lo của bạn đã chuyển gánh nặng sang họ. Phần họ mất cũng đáng được tính đến."
+    },
+    {
+      "position": 6,
+      "title": "Càng được cả nhà nể, càng dễ nghe thiếu chuyện",
+      "interpretation": "Khi lời bạn thường định đoạt việc nhà, người thân có thể chỉ kể những điều khiến bạn yên lòng. Trước khi nhận xét ai đã làm tròn bổn phận, bạn cần tính đến cả những khó khăn họ ngại nói với chính bạn."
+    }
+  ],
+  "source": {
+    "file": "20-phong-dia-quan.json",
+    "reflectionQuestionId": 20,
+    "editorialVersion": "1.1"
+  }
+}

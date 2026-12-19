@@ -1,0 +1,51 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn ra điều đứng sau phản ứng của bạn",
+    "coreMeaning": "Bạn có thể nhận ra mình đang bực mà vẫn chưa hiểu vì sao một câu nói lại khiến mình bực đến vậy. Đôi khi điều làm bạn khó chịu là ý chê trách bạn nghe ra trong câu nói ấy. Nhìn sâu vào phản ứng của mình giúp bạn phân biệt điều người khác thực sự nói với điều bạn vẫn sợ phải nghe.",
+    "shadow": "Một khi đã tự nhận mình là người nóng tính, bạn dễ coi mọi lần nổi giận là chuyện đương nhiên. Cách gọi quen thuộc ấy che mất những khác biệt giữa lúc bạn thấy bị coi thường và lúc bạn đã quá mệt để lắng nghe.",
+    "distilledWisdom": "Gọi đúng tên cảm xúc mới là bước đầu để hiểu điều gì khiến bạn phản ứng như vậy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để cảm xúc thoáng qua quyết định cách bạn đối xử với người khác",
+      "interpretation": "Cảm giác khó chịu báo cho bạn biết có điều gì đó trái ý mình. Khi phản ứng của bạn có thể làm tổn thương người khác, chỉ biết mình đang khó chịu là chưa đủ. Bạn còn cần hiểu phần nào trong đó đến từ những ấm ức đã có từ trước."
+    },
+    {
+      "position": 2,
+      "title": "Tâm trạng hôm nay ảnh hưởng đến cách bạn nhớ về mình",
+      "interpretation": "Một lời khen có thể gợi lại cả loạt kỷ niệm đáng tự hào, một lời chê lại khiến bạn chỉ nhớ những lần mình thất bại. Từng ký ức đều có thật. Điều dễ quên là tâm trạng hiện tại đã góp phần chọn ra những gì bạn nhớ."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn lại điều đang thúc bạn ép mình",
+      "interpretation": "Nếu mỗi lần thấy mình thua kém bạn lại đặt ra một kỷ luật khắt khe hơn, hãy nhìn vào kết quả những lần trước. Việc bạn giữ được thói quen đến đâu khi cảm giác tự trách qua đi cho biết có nên tiếp tục ép mình như vậy."
+    },
+    {
+      "position": 4,
+      "title": "Học cách giữ bình tĩnh từ những điều ít ai thấy",
+      "interpretation": "Vẻ điềm tĩnh bạn quý ở một người có khi đến từ khả năng nhận ra cơn nóng giận rất sớm. Hiểu điều họ đã rèn giúp bạn biết mình cần học gì để góp phần làm dịu một cuộc bất đồng mà vẫn nói được điều mình nghĩ."
+    },
+    {
+      "position": 5,
+      "title": "Bạn đã nguôi giận hay chỉ nén lời?",
+      "interpretation": "Bạn giữ im lặng vì muốn tránh làm ai tổn thương. Nếu sau đó cơn giận vẫn lộ ra trong giọng nói lạnh nhạt và cách bạn né tránh, điều cần nhìn lại là cảm xúc ấy còn chi phối cách bạn cư xử đến đâu."
+    },
+    {
+      "position": 6,
+      "title": "Càng được nể, bạn càng dễ tưởng mình biết lắng nghe",
+      "interpretation": "Khi lời bạn có sức nặng, người khác dễ ngại góp ý về cách bạn phản ứng. Càng ít nghe lời trái ý, bạn càng cần tự xét xem mình thực sự biết lắng nghe hay mọi người đã quen lựa lời để bạn vừa lòng."
+    }
+  ],
+  "source": {
+    "file": "20-phong-dia-quan.json",
+    "reflectionQuestionId": 20,
+    "editorialVersion": "1.1"
+  }
+}

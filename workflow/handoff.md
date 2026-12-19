@@ -1,7 +1,7 @@
-# 19 · Địa Trạch Lâm · v1.1
+# 20 · Phong Địa Quán · v1.1
 
-Lượt 0 · PASS G1–G8 · 19/64 quẻ hoàn thành. Claim 03f95f4d56522b8a01ea33b0ae590c1315e55a27.
+Lượt 0 · PASS G1–G8 · 20/64 quẻ hoàn thành. Claim 9703b8a6709f8bb29ab7a057f7709ea27e26e9d8.
 
-Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/19-dia-trach-lam.json. [Nhật ký](review-log/19.md) gồm trục nghĩa, bảng ánh xạ 6 × 6 và các chỉnh sửa. Schema và finish 19 đạt. Không còn lỗi cần làm lại.
+Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/20-phong-dia-quan.json. Đã ghép câu hỏi 20 theo số và dùng tên Quán từ JSON. [Nhật ký](review-log/20.md) có bảng ánh xạ và bằng chứng rà soát. Schema và finish 20 đạt. Không còn lỗi cần sửa.
 
-Hàng đợi vẫn bật. Quẻ 20 chờ tín hiệu từ Actions. Ghép theo số 20 và dùng tên Quán trong JSON theo sources/README.md. Rà chéo nhóm 17–24 ở quẻ 24.
+Hàng đợi vẫn bật. Quẻ 21 chờ tín hiệu từ Actions. Rà chéo nhóm 17–24 ở quẻ 24.
