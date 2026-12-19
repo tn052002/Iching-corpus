@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chờ cả nhà thu xếp, đừng để một người gánh hết",
+    "coreMeaning": "Có những thay đổi trong gia đình cần thời gian để mọi người thu xếp. Trong lúc chờ một cách phân chia lâu dài, việc chăm lo hằng ngày vẫn phải có người làm. Phần bạn nhận và làm đều đặn hôm nay cho người thân biết họ có thể trông cậy vào bạn đến đâu.",
+    "shadow": "Vì ngại nói ra giới hạn của mình, bạn dễ hẹn khi nào cả nhà thuận tiện sẽ bàn. Trong lúc ấy, người vẫn lo liệu mọi việc phải tiếp tục gánh cả phần mà bạn chưa dám nhận hay từ chối.",
+    "distilledWisdom": "Chờ cả nhà thu xếp là hợp lý khi mỗi người vẫn lo phần mình có thể gánh hôm nay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoan đứng giữa chuyện bất hòa của người thân",
+      "interpretation": "Khi những người trong nhà còn có thể tự nói chuyện với nhau, bạn chưa cần nhận lời phân xử. Chỉ nghe được một phía mà đã đứng ra can thiệp, bạn dễ khiến người thân còn lại cảm thấy mình bị cả nhà xét đoán."
+    },
+    {
+      "position": 2,
+      "title": "Phân biệt lời chê với dấu hiệu quá sức",
+      "interpretation": "Lời chê bạn ít đỡ đần có khi chỉ dựa vào những gì người ngoài nhìn thấy. Nhưng nếu người trực tiếp lo việc nhà cho biết họ đã nhiều lần phải gác việc riêng, cách cả nhà chia việc đáng được xem lại."
+    },
+    {
+      "position": 3,
+      "title": "Nhận hết việc dễ khiến cả nhà bị động",
+      "interpretation": "Mỗi lần bạn nhận làm thay, người thân lại có thêm lý do để tin rằng bạn vẫn xoay xở được. Nếu đã nhận quá sức mà không ai khác còn biết việc nào cần lo, chỉ một lần bạn bận cũng đủ làm đảo lộn sinh hoạt chung."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để chuyện hơn thiệt lấn át việc chăm nom",
+      "interpretation": "Khi cả nhà mải tranh cãi ai đã hy sinh nhiều hơn đến mức người cần chăm sóc bị bỏ quên, chuyện phân công có thể bàn lại sau. Tạm dừng tranh cãi lúc ấy giúp bạn dành sức cho việc không thể đợi."
+    },
+    {
+      "position": 5,
+      "title": "Vẫn có thể vui bên nhau khi việc nhà chưa yên",
+      "interpretation": "Nếu đợi mọi nỗi lo trong nhà qua hết mới dành cho nhau một cuộc trò chuyện vui vẻ, bạn dễ chỉ còn liên lạc với người thân để bàn việc phải lo. Sự gần gũi cũng là một phần của việc chăm sóc nhau."
+    },
+    {
+      "position": 6,
+      "title": "Đón nhận sự giúp sức theo cách khác",
+      "interpretation": "Người bạn ít trông đợi đôi khi lại muốn san sẻ việc gia đình theo cách riêng của họ. Khi biết rõ trong nhà đang thiếu người lo việc gì, bạn dễ nhận ra một lời đề nghị tuy khác ý mình vẫn đỡ được cho cả nhà."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "1.1"
+  }
+}

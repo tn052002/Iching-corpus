@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đợi nhau mà vẫn nói thật lòng mình",
+    "coreMeaning": "Lòng tin cần thời gian để lớn lên qua cách hai người đối xử với nhau. Bạn có quyền chờ đến khi thấy đủ tin cậy để gần gũi hơn. Trong khoảng thời gian ấy, nói thật về tình cảm và giới hạn của mình giúp người kia biết họ đang cùng bạn chờ điều gì.",
+    "shadow": "Sợ nghe một câu trả lời trái ý dễ khiến bạn giữ im lặng về điều mình mong muốn. Bạn gọi đó là cho nhau thời gian, trong khi người kia thậm chí còn chưa biết điều gì quan trọng với bạn để tự nói lên lựa chọn của họ.",
+    "distilledWisdom": "Bạn có thể chờ một lời đáp mà vẫn thành thật về điều mình muốn ở mối quan hệ này."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chỉ mở lòng đến mức bạn thấy an tâm",
+      "interpretation": "Bạn không nợ ai một câu chuyện riêng tư để chứng tỏ tình cảm. Khi chưa biết người kia có tôn trọng điều bạn muốn giữ kín hay không, giữ lại phần ấy cho mình là một cách thận trọng."
+    },
+    {
+      "position": 2,
+      "title": "Để ý cách người ấy đối xử với bạn",
+      "interpretation": "Một lời đồn dễ làm bạn nghi ngờ cả những lúc hai người gần gũi. Nhưng nếu ai đó chỉ ra những lần người kia phớt lờ giới hạn bạn đã nói rõ, điều đáng xem xét là chính cách họ đối xử với bạn."
+    },
+    {
+      "position": 3,
+      "title": "Càng ép một lời hứa càng khó biết lòng nhau",
+      "interpretation": "Khi bất an, bạn dễ đòi người kia cam kết ngay để mình yên lòng. Nếu họ nhận lời chỉ để cuộc tranh luận sớm kết thúc, chính sự vội vàng ấy lại khiến bạn khó biết họ thực lòng muốn gì."
+    },
+    {
+      "position": 4,
+      "title": "Dừng trước khi lời nói làm mất lòng tin",
+      "interpretation": "Khi hai người bắt đầu dùng những điều từng tâm sự để làm đau nhau, cố phân thắng thua có thể khiến cả hai ngại mở lòng về sau. Tạm ngừng cuộc cãi vã là cách bảo vệ sự tin cậy còn lại."
+    },
+    {
+      "position": 5,
+      "title": "Đừng dành hết niềm vui cho ngày có lời hứa",
+      "interpretation": "Dù chưa biết tình cảm sẽ đi đến đâu, bạn vẫn có thể vui với sự gần gũi mà cả hai cùng mong muốn hôm nay. Điều giữ cho niềm vui ấy được trọn vẹn là sự chân thành với những gì hai người đã nhận lời với nhau."
+    },
+    {
+      "position": 6,
+      "title": "Tình cảm đôi khi đến bằng cách bạn không ngờ",
+      "interpretation": "Khi chỉ chờ nghe đúng một câu, bạn dễ bỏ qua sự quan tâm trong cách người kia dành thời gian cho bạn. Hiểu điều mình cần ở tình yêu giúp bạn nhận ra một cách bày tỏ khác vẫn chạm đến lòng mình."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "1.1"
+  }
+}

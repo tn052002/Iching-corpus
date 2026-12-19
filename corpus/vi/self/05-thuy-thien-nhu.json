@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn không cần hết sợ mới sẵn sàng",
+    "coreMeaning": "Có những lúc bạn cần đợi cơn xúc động dịu đi để biết mình thực sự muốn làm gì. Khoảng lặng ấy có ích khi bạn dần nhận ra điều gì khiến mình phản ứng mạnh và đâu là cách đáp lại mình sẽ không hối tiếc. Dù còn hồi hộp, bạn vẫn có quyền chọn cách cư xử của mình.",
+    "shadow": "Mỗi lần gác lại một việc khó, bạn thấy nhẹ lòng đôi chút. Cảm giác dễ chịu ấy dễ khiến bạn tưởng mình đang bình tâm hơn, dù chỉ cần nghĩ đến việc phải làm là bạn lại muốn tìm cớ để lùi thêm.",
+    "distilledWisdom": "Bạn đã bình tâm hơn khi có thể chọn cách đáp lại dù cảm xúc vẫn còn nguyên sức nặng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Không cần đến gần điều dễ khiến bạn mất tự chủ",
+      "interpretation": "Khi biết mình dễ bị cuốn vào một thói quen cũ, bạn không cần đặt mình trước cám dỗ chỉ để xem ý chí đã đủ mạnh chưa. Giữ khoảng cách cho bạn thời gian để quen với một cách phản ứng khác."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn vào phản ứng lặp lại sau lời nhận xét",
+      "interpretation": "Một lời khen hay chê dễ khiến bạn nhìn cả con người mình qua mắt người khác. Điều đáng lưu tâm là khi họ chỉ ra một phản ứng cụ thể mà chính bạn cũng nhận thấy mình lặp lại nhiều lần."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chọn lúc kiệt sức để thử lòng kiên nhẫn",
+      "interpretation": "Khi đã mệt lả mà vẫn cố chịu thêm một điều dễ khiến mình nổi nóng, bạn đang tự làm khó mình. Đôi khi bạn mất bình tĩnh vì đã chọn đúng lúc mình ít sức chịu đựng nhất để thử xem mình nhẫn nại đến đâu."
+    },
+    {
+      "position": 4,
+      "title": "Rời cuộc tranh cãi khi cơn giận lấn át",
+      "interpretation": "Khi giận đến mức chỉ còn muốn nói cho hả, bạn dễ thốt ra điều chính mình cũng thấy quá đáng. Lùi lại lúc ấy giúp bạn giữ quyền lựa chọn lời mình nói, dù cơn giận chưa kịp nguôi."
+    },
+    {
+      "position": 5,
+      "title": "Bạn vẫn được vui khi còn điều muốn sửa",
+      "interpretation": "Nếu chỉ cho phép mình nghỉ ngơi khi đã bỏ hẳn một thói quen xấu, bạn dễ biến mỗi ngày thành một lần tự xét lỗi. Bạn vẫn có thể vui với hôm nay và nghiêm túc với điều mình muốn thay đổi."
+    },
+    {
+      "position": 6,
+      "title": "Khi chính bạn bất ngờ vì mình đã khác",
+      "interpretation": "Có khi gặp lại điều từng khiến bạn bực bội, bạn bất ngờ thấy mình muốn hiểu thêm thay vì nổi nóng. Những lần để ý đến cảm xúc của mình giúp bạn nhận ra cả thay đổi nhỏ ấy và đón lấy một cách ứng xử mới."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "1.1"
+  }
+}

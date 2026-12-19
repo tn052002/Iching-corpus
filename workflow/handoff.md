@@ -1,3 +1,5 @@
-# Chạy tự động 05–64 · v1.1
+# 05 · Thủy Thiên Nhu · v1.1
 
-Chủ sở hữu đã chấp nhận pilot Mông v1.1 để tiếp tục. Đã hoàn tất 01–04. Tiếp theo là 05 Thủy Thiên Nhu. Mỗi tín hiệu xử lý một quẻ đủ sáu lĩnh vực. Không đặt mốc dừng. Duy trì hàng đợi đến khi hoàn thành 64 hoặc hết ba lần làm lại theo AGENTS.md. Rà chéo mỗi nhóm tám quẻ. Quẻ 20 ghép theo số như sources/README.md.
+Lượt 0 · PASS G1–G8 · 5/64 quẻ hoàn thành. Claim 219737403d52a06b692b9d051d6fc2883817e664. [Nhật ký và bảng đối chiếu](review-log/05.md). Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/05-thuy-thien-nhu.json.
+
+Không còn lỗi cần sửa. Đã tách rõ giữ đường lui ở Đường đời H1 và tự ép thành công sớm ở H3. Hàng đợi vẫn bật, quẻ 06 chờ tín hiệu từ Actions. Rà chéo 01–08 khi đến 08. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md.
