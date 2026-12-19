@@ -1,0 +1,51 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sống theo điều bạn mong ở người gần mình",
+    "coreMeaning": "Bạn dễ nhận ra mình bị ngắt lời, nhưng lại khó nhận ra lúc chính mình đang nóng ruột muốn nói cho xong ý. Cách bạn phản ứng với người gần mình là nơi dễ thấy nhất khoảng cách giữa điều bạn coi trọng và điều bạn thực sự làm. Sự thay đổi bắt đầu từ việc nhận ra phần của mình trong những lần va chạm quen thuộc.",
+    "shadow": "Vì biết mình không có ý làm ai buồn, bạn dễ bỏ qua giọng cáu kỉnh của chính mình. Nếu lần nào cũng lấy ý tốt để giải thích cho cách cư xử, bạn khó nhận ra một phản ứng nhất thời đã thành thói quen.",
+    "distilledWisdom": "Điều bạn coi trọng hiện rõ nhất trong cách bạn cư xử khi không vừa ý."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tự đặt giới hạn trước khi nổi nóng",
+      "interpretation": "Đợi đến lúc tức giận mới quyết định lời nào được phép nói, bạn dễ thấy câu nào cũng có lý do. Biết trước mình sẽ không đem điểm yếu của người khác ra công kích giúp bạn giữ được sự tôn trọng ngay giữa bất đồng."
+    },
+    {
+      "position": 2,
+      "title": "Rèn sự chú tâm trong những câu chuyện quen",
+      "interpretation": "Khi đã nghe một chuyện nhiều lần, bạn dễ trả lời theo thói quen trước khi người kia nói hết. Khả năng lắng nghe được nuôi từ những lúc rất bình thường như thế, khi bạn nhận ra mình đang sốt ruột và vẫn để tâm nghe tiếp."
+    },
+    {
+      "position": 3,
+      "title": "Nhận lỗi cho đúng mức để còn sửa được",
+      "interpretation": "Tự mắng mình là người tồi tệ dễ khiến bạn chỉ còn nghĩ đến nỗi xấu hổ. Tự nhủ ai cũng thế lại khiến bạn bỏ qua chỗ cần sửa. Nhận ra mình đã nói lời nào làm người khác đau giúp bạn biết chính xác mình cần sửa gì."
+    },
+    {
+      "position": 4,
+      "title": "Đón nhận niềm vui của người khác mà không so bì",
+      "interpretation": "Khi người gần bạn tiến bộ, đôi lúc niềm vui đi kèm cảm giác mình đang tụt lại. Nhận ra nỗi chạnh lòng ấy giúp bạn tránh buông lời xem nhẹ công sức của họ. Cả hai nhờ thế có thể yên tâm chia sẻ và khích lệ nhau."
+    },
+    {
+      "position": 5,
+      "title": "Nhận ra lúc mình chỉ muốn được nghe lời thuận tai",
+      "interpretation": "Nếu bạn chỉ dịu giọng với người đồng ý, người gần bạn sẽ ngại nói điều họ nghĩ. Khi có ảnh hưởng đến người khác, sự công bằng bắt đầu ở cách bạn đón nhận lời trái ý, kể cả từ người thường nể bạn."
+    },
+    {
+      "position": 6,
+      "title": "Biết thương mình mà vẫn giữ lời",
+      "interpretation": "Bạn có quyền thừa nhận mình đã quá mệt để làm điều đã hứa. Sự tử tế với chính mình đi cùng lòng tự trọng khi bạn nói thật về giới hạn ấy và chịu trách nhiệm về điều mình còn nợ người khác."
+    }
+  ],
+  "source": {
+    "file": "37-phong-hoa-gia-nhan.json",
+    "reflectionQuestionId": 37,
+    "editorialVersion": "1.1"
+  }
+}

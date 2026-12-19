@@ -1,0 +1,51 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lời với những khoản tiền người khác trông vào",
+    "coreMeaning": "Khi bạn nhận góp một khoản, người cùng lo chi phí với bạn sẽ tính phần họ phải dành ra dựa trên lời hứa ấy. Sự tin cậy về tiền bạc bắt đầu từ việc mỗi người nói thật về khả năng của mình và chịu trách nhiệm với khoản đã nhận, kể cả giữa những người rất thân.",
+    "shadow": "Bạn dễ nghĩ người thân có sẵn tiền thì ứng giúp mình một thời gian cũng chẳng sao. Nhưng khoản tiền bạn chậm góp có thể là phần họ đã dành cho một nghĩa vụ khác. Sự thân tình dễ che khuất cái giá họ đang chịu thay.",
+    "distilledWisdom": "Lời hứa góp tiền chỉ vững khi bạn tính cả những khoản mình đã có trách nhiệm phải trả."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Rõ phần đóng góp trước khi cùng chi",
+      "interpretation": "Một khoản chi tưởng vừa sức với cả hai lại có thể vượt khả năng của một người nếu mỗi bên hiểu khác nhau về phần mình phải chịu. Thống nhất mức đóng góp từ đầu giúp mỗi người biết mình còn bao nhiêu cho nhu cầu riêng."
+    },
+    {
+      "position": 2,
+      "title": "Giữ đều phần tiền dành cho nghĩa vụ thường xuyên",
+      "interpretation": "Khi một khoản phải trả cứ đến hạn là thiếu, người cùng chịu chi phí phải giữ sẵn tiền để bù. Dành đủ phần của bạn cho những khoản lặp lại cũng là cách tôn trọng kế hoạch chi tiêu của họ."
+    },
+    {
+      "position": 3,
+      "title": "Giữ giới hạn chi tiêu mà vẫn dám nói thật",
+      "interpretation": "Liên tục bù cho phần chi vượt mức khiến giới hạn đã thống nhất mất tác dụng. Nhưng nếu mỗi lần thiếu tiền đều dẫn đến chì chiết, người mắc sai sót dễ giấu khoản thiếu, khiến cả hai khó biết mình thực sự còn bao nhiêu."
+    },
+    {
+      "position": 4,
+      "title": "Khoản dự phòng chung cần bảo vệ được từng người",
+      "interpretation": "Một khoản tích lũy chung có ý nghĩa khi người gặp khó thực sự có thể dùng đến nó. Nếu ai cũng góp mà chỉ nhu cầu của một người được tính đến, những người còn lại vẫn phải tự xoay xở mỗi khi hụt thu."
+    },
+    {
+      "position": 5,
+      "title": "Góp nhiều tiền hơn không có nghĩa là được quyết hết",
+      "interpretation": "Khi bạn lo phần lớn chi phí, ý kiến của bạn thường có sức nặng hơn. Người góp ít hơn vẫn có những nhu cầu thiết yếu và dự định riêng. Cách bạn cân nhắc những nhu cầu ấy quyết định họ có yên tâm góp tiền chung hay không."
+    },
+    {
+      "position": 6,
+      "title": "Giúp người thân trong giới hạn mình gánh được",
+      "interpretation": "Bạn muốn người thân bớt khó, nhưng nếu phải lấy vào khoản đã hẹn trả cho người khác, bạn đang chuyển cái khó ấy sang họ. Nói thật về số tiền mình có thể giúp cũng là giữ chữ tín với những người đang trông vào bạn."
+    }
+  ],
+  "source": {
+    "file": "37-phong-hoa-gia-nhan.json",
+    "reflectionQuestionId": 37,
+    "editorialVersion": "1.1"
+  }
+}

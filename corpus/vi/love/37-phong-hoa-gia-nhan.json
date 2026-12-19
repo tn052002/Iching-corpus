@@ -1,0 +1,51 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Yêu nhau cũng cần giữ điều mình đòi hỏi ở nhau",
+    "coreMeaning": "Bạn mong người mình yêu tôn trọng khoảng riêng của bạn. Nhưng khi thấy bất an, chính bạn lại dễ muốn biết tường tận mọi việc người ấy làm. Lòng tin giữa hai người lớn dần qua những lúc mỗi người vẫn giữ điều mình đã thỏa thuận, ngay cả khi làm vậy khó hơn đòi người kia chiều theo cảm xúc của mình.",
+    "shadow": "Bạn dễ xem việc người kia luôn có mặt là bằng chứng họ yêu mình. Nếu chỉ một người phải đổi kế hoạch mỗi lần người còn lại cần đến, sự gần gũi dần trở thành nghĩa vụ phải sẵn lòng bất cứ lúc nào.",
+    "distilledWisdom": "Tôn trọng khoảng riêng của nhau khó nhất vào lúc bạn cần được trấn an."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ điều mỗi người hiểu về sự gần gũi",
+      "interpretation": "Cùng dành nhiều thời gian cho nhau, một người đã xem đó là lời cam kết, người kia vẫn cần thêm thời gian. Nói rõ từ sớm mình muốn gắn bó đến đâu là cách tôn trọng quyền lựa chọn của cả hai."
+    },
+    {
+      "position": 2,
+      "title": "Giữ những lời hẹn nhỏ giữa hai người",
+      "interpretation": "Một lời hẹn thoáng qua với bạn đôi khi là khoảng thời gian người kia đã dành riêng để gặp bạn. Cách bạn giữ hẹn hay báo khi có thay đổi cho họ biết bạn coi trọng thời gian bên nhau đến đâu."
+    },
+    {
+      "position": 3,
+      "title": "Nói rõ điều làm bạn đau mà không trừng phạt nhau",
+      "interpretation": "Vờ như mình không buồn để giữ hòa khí khiến người kia khó biết điều gì cần thay đổi. Nhưng đem chuyện cũ ra chì chiết mỗi lần bất đồng cũng khiến hai người khó thành thật nhận lỗi và gần lại với nhau."
+    },
+    {
+      "position": 4,
+      "title": "Yêu nhau vẫn có chỗ cho niềm vui riêng",
+      "interpretation": "Khi phải giấu niềm vui riêng vì sợ người yêu thấy mình bị bỏ rơi, một người dần thu hẹp cuộc sống của mình. Tình yêu nâng đỡ cả hai khi mỗi người đều yên tâm theo đuổi sở thích riêng và kể cho nhau nghe về niềm vui ấy."
+    },
+    {
+      "position": 5,
+      "title": "Lắng nghe cả khi người kia thường nhường bạn",
+      "interpretation": "Nếu bạn thường là người quyết định chuyện hai đứa, sự im lặng của người kia rất dễ bị hiểu thành đồng ý. Họ có cơ sở để tin bạn khi mong muốn của họ cũng đủ sức làm thay đổi một dự định chung."
+    },
+    {
+      "position": 6,
+      "title": "Thương nhau cả khi phải nói lời từ chối",
+      "interpretation": "Chiều theo điều khiến bạn không thoải mái chỉ để người kia khỏi buồn dễ để lại ấm ức. Một lời từ chối chân thành vẫn có chỗ cho sự dịu dàng, cũng như nỗi buồn của người bạn yêu vẫn đáng được lắng nghe."
+    }
+  ],
+  "source": {
+    "file": "37-phong-hoa-gia-nhan.json",
+    "reflectionQuestionId": 37,
+    "editorialVersion": "1.1"
+  }
+}

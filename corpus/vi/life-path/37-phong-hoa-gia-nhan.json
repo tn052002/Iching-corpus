@@ -1,0 +1,51 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn hướng đời mình qua cách sống với người thân",
+    "coreMeaning": "Có những điều bạn mong người thân gìn giữ nhưng lại thường gác sang một bên mỗi khi đứng trước cơ hội mới. Một hướng đi đáng theo đuổi cần dành chỗ cho những trách nhiệm bạn thực lòng coi trọng. Cách bạn sống với người gần mình hôm nay cho thấy những giá trị nào đang thực sự dẫn đường cho bạn.",
+    "shadow": "Bạn dễ tin rằng một ngày nào đó, khi đã đạt được điều mình muốn, bạn sẽ sống đúng với những ưu tiên của mình. Nếu mỗi bước tiến đều đòi người thân hoãn dự định của họ, cái giá cho con đường bạn chọn đang rơi vào người khác.",
+    "distilledWisdom": "Điều bạn gọi là ưu tiên cần có chỗ trong cuộc sống mà hướng đi ấy tạo ra."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ điều bạn mong ở người đồng hành từ đầu",
+      "interpretation": "Một lựa chọn lâu dài có thể dựa trên giả định rằng người thân sẽ luôn đi cùng bạn. Làm rõ từ đầu mỗi người sẵn lòng đánh đổi điều gì giúp cả hai tránh đặt tương lai của mình lên một lời hứa chưa từng có."
+    },
+    {
+      "position": 2,
+      "title": "Thời gian bạn dành cho người thân nói lên hướng sống của bạn",
+      "interpretation": "Một điều bạn coi là quan trọng nhưng năm nào cũng để sau dễ chỉ còn là một ý định đẹp. Khoảng thời gian bạn vẫn dành cho người mình muốn gắn bó cho thấy đời sống bạn mong muốn đang thành hình đến đâu."
+    },
+    {
+      "position": 3,
+      "title": "Xét lại một lựa chọn mà không phủ nhận cả chặng đường",
+      "interpretation": "Khi người thân phải hy sinh quá nhiều vì hướng đi của bạn, bỏ qua cái giá ấy là dễ dãi với mình. Nhưng tự kết tội mình đã sống sai cả đời cũng chẳng giúp bạn nhận ra phần trách nhiệm nào cần gánh lại để họ được sống theo ý mình."
+    },
+    {
+      "position": 4,
+      "title": "Dành chỗ cho cả chí hướng của người bên cạnh",
+      "interpretation": "Sự nâng đỡ của người thân có thể cho bạn nhiều năm theo đuổi một ước nguyện. Sự nâng đỡ ấy cần có cả hai chiều để họ cũng được theo đuổi chí hướng riêng, kể cả khi điều ấy đòi bạn điều chỉnh tham vọng của mình."
+    },
+    {
+      "position": 5,
+      "title": "Dùng kinh nghiệm để người khác tự chọn đường",
+      "interpretation": "Khi người thân coi bạn là tấm gương, một lời khuyên của bạn dễ trở thành điều họ thấy buộc phải làm. Hiểu điều họ coi trọng giúp bạn nhìn công bằng hơn vào cả những lối đi rất khác con đường bạn đã chọn."
+    },
+    {
+      "position": 6,
+      "title": "Giữ tình thân khi chọn một lối đi khác",
+      "interpretation": "Đi theo mong muốn của người thân chỉ vì sợ họ buồn dễ khiến bạn oán trách họ về sau. Bạn vẫn có thể trân trọng những gì họ đã làm cho mình, giữ phần trách nhiệm đã nhận và thành thật về hướng sống mình không muốn từ bỏ."
+    }
+  ],
+  "source": {
+    "file": "37-phong-hoa-gia-nhan.json",
+    "reflectionQuestionId": 37,
+    "editorialVersion": "1.1"
+  }
+}
