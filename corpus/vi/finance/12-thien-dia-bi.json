@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi tiền chưa về, giữ lấy khả năng trang trải",
+    "coreMeaning": "Có lúc bạn đã làm đủ phần mình mà tiền vẫn chưa về kịp lúc phải chi. Trong khoảng chờ ấy, lời hứa về một khoản thu dù đáng tin đến đâu cũng chưa thanh toán được những khoản đến hạn. Điều đáng giữ là phần tiền giúp bạn lo những nhu cầu thiết yếu ngay cả khi phải chờ lâu hơn dự tính.",
+    "shadow": "Bạn dễ xem một lần thiếu hụt là dấu hiệu mình kiếm tiền kém. Nóng lòng gỡ lại, bạn có thể đem cả tiền dành cho sinh hoạt vào một việc chưa rõ bao giờ mới có thu. Khi ấy, một lần chậm trễ kéo theo nhiều khoản thiếu.",
+    "distilledWisdom": "Đừng để nỗi sốt ruột vì tiền chưa về lấy mất phần bạn đang cần để sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Người đáng tin vẫn chia phần thiệt công bằng lúc thiếu tiền",
+      "interpretation": "Khi tiền bạc eo hẹp, bạn dễ quý người tìm cách giữ trọn phần của bạn và họ. Điều đáng xét là họ có tôn trọng cả phần tiền đã hứa trả cho người ngoài cuộc hay tìm cách để người ấy chịu hết phần thiếu."
+    },
+    {
+      "position": 2,
+      "title": "Đừng nhận lợi bằng cách giấu rủi ro người khác phải gánh",
+      "interpretation": "Một thỏa thuận giúp bạn có tiền ngay dễ trở nên hấp dẫn khi nguồn thu bị nghẽn. Nếu người cùng góp tiền chỉ nhận lời vì bạn giấu khả năng họ phải bù lỗ, cái lợi ấy dựa vào sự thiếu thông tin của họ."
+    },
+    {
+      "position": 3,
+      "title": "Khoản thu bị chậm dễ che mất phần bạn đã chi quá tay",
+      "interpretation": "Tiền về muộn có thể giải thích vì sao bạn thiếu tiền hôm nay. Nhưng nếu ngay cả khi nhận đủ bạn vẫn không trang trải nổi những khoản đã tự ý chi thêm, thừa nhận phần vượt quá khả năng mới giúp bạn sửa được cách tiêu tiền."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ cam kết phần tiền chung khi đã có sự đồng thuận",
+      "interpretation": "Khi nguồn tiền thực có đã đủ và những người cùng góp đều hiểu, chấp nhận phần mình phải chịu, bạn có cơ sở để dùng tiền cho mục đích chung. Một nhu cầu cấp bách cũng không cho bạn quyền quyết thay người khác."
+    },
+    {
+      "position": 5,
+      "title": "Một khoản tiền về chưa bảo đảm những kỳ sau sẽ đủ",
+      "interpretation": "Khi vừa thanh toán xong những khoản đến hạn, bạn dễ thở phào mà quên vì sao tiền thường cạn sớm. Nếu các khoản chi lặp lại vẫn cao hơn phần thu bạn có thể trông cậy, điều cần thay đổi nằm ở mức chi thường xuyên."
+    },
+    {
+      "position": 6,
+      "title": "Kế hoạch từng phải hoãn nay có thể vừa sức",
+      "interpretation": "Khi một nghĩa vụ chi trả kết thúc, bạn có thể dư ra phần tiền trước đây còn thiếu. Nếu nguồn thu nay đủ duy trì việc bạn đã chuẩn bị mà vẫn lo được chi phí thiết yếu, đó mới là lý do để cân nhắc làm tiếp."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "1.1"
+  }
+}

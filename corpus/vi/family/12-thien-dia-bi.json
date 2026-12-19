@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn không thể một mình giữ cho cả nhà thuận hòa",
+    "coreMeaning": "Khi người cần được chăm lo và người đứng ra lo liệu không còn nghe nhau, bạn dễ nhận thêm việc với hy vọng cả nhà bớt bất hòa. Có những chuyện dù bạn tận tụy đến mấy vẫn cần chính những người liên quan cùng quyết. Phần tình thân bạn giữ được là tiếp tục quan tâm mà vẫn nói thật sức mình đến đâu.",
+    "shadow": "Bạn dễ tự trách mình chưa đủ chu đáo mỗi khi người nhà phàn nàn. Nếu lần nào bạn cũng âm thầm bù vào phần còn thiếu, cả nhà dễ tưởng mọi việc đã ổn cho đến khi bạn chẳng còn sức chăm lo cho ai.",
+    "distilledWisdom": "Bạn vẫn có thể hết lòng với người thân mà để họ tự quyết phần thuộc về họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng lo cho người thân mà không chia phe trong nhà",
+      "interpretation": "Khi trong nhà bất hòa, người đứng về phía bạn dễ khiến bạn bớt cô độc. Điều đáng quý hơn là họ sẵn lòng cùng bạn chăm lo cho cả người thân đang bất đồng với mình, dù đôi bên chưa thể làm lành."
+    },
+    {
+      "position": 2,
+      "title": "Đừng lấy lòng người này bằng công sức của người khác",
+      "interpretation": "Nhận lời giúp một người thân dễ làm bạn được lòng cả nhà. Nhưng nếu bạn biết người phải bỏ thời gian lo liệu lại là người chưa hề nhận lời, sự chu đáo ấy đã đặt họ vào thế khó từ chối."
+    },
+    {
+      "position": 3,
+      "title": "Nhận ra mình đã trách oan người thân",
+      "interpretation": "Khi gánh nhiều việc nhà, bạn dễ cho rằng người ít có mặt là người ít quan tâm. Nếu biết mình đã bỏ sót những gì họ âm thầm lo liệu, đừng lấy nỗi vất vả của mình làm lý do để giữ nguyên lời trách."
+    },
+    {
+      "position": 4,
+      "title": "Việc chăm lo có cơ sở khi người được giúp cũng đồng lòng",
+      "interpretation": "Khi người cần giúp đã nói rõ họ muốn tự lo phần nào và người thân sẵn lòng gánh phần còn lại, cả nhà đã có cơ sở để chia lại việc chăm sóc. Cách chia ấy giữ được quyền tự chủ của người được giúp."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để người từng đỡ việc phải gánh mãi",
+      "interpretation": "Nhà vừa qua lúc rối ren, người thu xếp được thời gian giúp cả nhà thường mặc nhiên phải lo tiếp. Nếu cứ lấy lần họ xoay xở được làm lệ, bạn dễ bỏ qua chính sự quá tải từng khiến gia đình bất hòa."
+    },
+    {
+      "position": 6,
+      "title": "Cách chia việc cũ có thể thay đổi khi hoàn cảnh đổi khác",
+      "interpretation": "Người từng không thể đỡ đần nay có thể đã thu xếp được thời gian. Nếu họ chủ động nhận phần phù hợp và bạn sẵn lòng giao lại, việc nhà có cơ hội được san sẻ. Nhiều năm một mình cáng đáng dễ khiến bạn bỏ qua thay đổi ấy."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "1.1"
+  }
+}

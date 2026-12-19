@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi công việc bế tắc, đừng hứa thay phần người khác",
+    "coreMeaning": "Khi kết quả còn tùy vào một quyết định mà bạn không có quyền đưa ra, làm thêm giờ cũng khó giúp công việc tiến triển. Bạn vẫn chịu trách nhiệm về chất lượng phần việc mình làm và việc báo đúng những gì còn vướng. Đừng vì sốt ruột mà cam đoan cả những điều bạn chưa thể quyết định.",
+    "shadow": "Bạn dễ coi công việc đình trệ là bằng chứng mình kém cỏi. Càng muốn chứng tỏ năng lực, bạn càng dễ nhận thêm những lời hứa khó giữ. Đến lúc ấy, ngay cả người từng tin cậy bạn cũng khó biết họ còn trông đợi được điều gì.",
+    "distilledWisdom": "Uy tín của bạn nằm cả ở việc nói rõ kết quả nào mình chưa thể bảo đảm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Người cùng giữ chuẩn công việc đáng quý hơn người luôn bênh bạn",
+      "interpretation": "Khi công việc gặp trở ngại, người dám chỉ cho bạn chỗ làm chưa đạt vẫn có thể là cộng sự đáng tin nhất. Nếu chỉ lo bảo vệ nhau trước lời phê bình, cả nhóm dễ bỏ qua thiệt hại của người nhận kết quả."
+    },
+    {
+      "position": 2,
+      "title": "Đừng hứa quá khả năng chỉ để được giao việc",
+      "interpretation": "Linh hoạt về cách làm giúp bạn nhận được việc trong lúc khó khăn. Nhưng nếu cơ hội ấy đòi bạn cam đoan điều mình biết là khó thực hiện, người giao việc sẽ dựa vào lời hứa đó để sắp xếp cả phần việc của họ."
+    },
+    {
+      "position": 3,
+      "title": "Việc người khác chậm không xóa phần sai của bạn",
+      "interpretation": "Khi nhiều người cùng làm lỡ việc, bạn dễ kể rất rõ ai đã khiến mình phải chờ. Nếu chính bạn cũng chậm báo tin khiến người khác trở tay không kịp, cảm giác áy náy ấy đáng để bạn nhìn nhận và sửa sai."
+    },
+    {
+      "position": 4,
+      "title": "Khi trách nhiệm đi cùng quyền quyết định, hãy đứng ra tháo gỡ",
+      "interpretation": "Nếu các bên đã thống nhất kết quả cần đạt và giao cho bạn quyền điều phối, bạn có cơ sở để thay đổi cách phối hợp. Quyền ấy đáng dùng ở chỗ giúp mọi người hoàn thành phần việc chung từng bị bỏ dở."
+    },
+    {
+      "position": 5,
+      "title": "Việc vừa xong, chỗ vướng cũ vẫn đáng lo",
+      "interpretation": "Một lần có người đứng ra làm thay đủ để công việc qua được lúc cấp bách. Nếu vẫn chẳng ai chịu trách nhiệm khi phần việc ấy chuyển từ tay người này sang người khác, lần sau bạn lại phải trông vào một người cứu nguy."
+    },
+    {
+      "position": 6,
+      "title": "Việc từng bị gác lại có thể đã đủ điều kiện để làm",
+      "interpretation": "Một đề xuất bị gác lâu dễ khiến bạn tin rằng chẳng ai cần đến công sức của mình. Nếu những người liên quan đã dành thời gian và nguồn lực cho việc ấy, phần chuẩn bị của bạn nay có thể dùng đến. Đó là lý do để đưa đề xuất trở lại."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "1.1"
+  }
+}

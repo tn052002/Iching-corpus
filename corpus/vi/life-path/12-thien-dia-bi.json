@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lấy lý do bạn đã chọn con đường này",
+    "coreMeaning": "Có lúc con đường bạn chọn đòi hỏi những điều kiện mà cố gắng một mình cũng không tạo ra được. Nếu để đi tiếp ngay hôm nay, bạn phải từ bỏ chính điều khiến mình chọn con đường ấy, cái giá đã quá cao. Giữ được quyền sống theo điều bạn coi trọng đôi khi đáng hơn một bước tiến mà ai cũng nhìn thấy.",
+    "shadow": "Bạn dễ xem quãng đời chưa đi được như ý là những năm tháng bỏ phí. Sợ chậm hơn người khác, bạn vội nhận lấy một tương lai có vẻ sáng sủa rồi phải dành những năm sau đó để sống theo ưu tiên của họ.",
+    "distilledWisdom": "Một lối đi chỉ đáng theo khi nó còn dẫn tới cuộc sống bạn muốn sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Người cùng chí hướng vẫn tôn trọng những lối đi khác",
+      "interpretation": "Khi lựa chọn của mình gặp trở ngại, bạn dễ thấy an lòng bên những người có cùng cách sống. Người đồng hành đáng quý giúp bạn nhớ vì sao mình chọn hướng ấy mà chẳng cần chê bai cuộc đời của người đi đường khác."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đổi điều mình coi trọng lấy sự công nhận",
+      "interpretation": "Bạn có thể đổi cách mưu sinh mà vẫn giữ được tự do mình hằng quý. Cái giá trở nên quá đắt khi để được nhìn nhận là thành đạt, bạn phải trao cho người khác quyền quyết định mình sẽ sống ra sao."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn thẳng vào cái giá người khác đã trả thay bạn",
+      "interpretation": "Khi con đường mình chọn gặp khó, bạn dễ tự nhủ ai theo đuổi ước nguyện lớn cũng phải hy sinh. Nếu chính người khác phải từ bỏ dự định của họ vì bạn thất hứa, nỗi áy náy nhắc bạn về trách nhiệm mình còn mang."
+    },
+    {
+      "position": 4,
+      "title": "Khi đã lo được những ràng buộc cũ, bạn có cơ sở đổi hướng",
+      "interpretation": "Khi đã tìm được cách làm tròn những cam kết còn mang, bạn có cơ sở để chọn một hướng sống khác. Điều đáng tin ở lựa chọn ấy là bạn biết mình muốn dành những năm tới cho việc gì, ngay cả khi nỗi sốt ruột muốn thoát cảnh bế tắc đã qua."
+    },
+    {
+      "position": 5,
+      "title": "Khi cuộc sống vừa ổn, giữ chỗ cho điều từng bị bỏ quên",
+      "interpretation": "Nếu bạn từng phải gác điều mình quý nhất vì nhận quá nhiều ràng buộc, một quãng thảnh thơi chưa đủ bảo đảm bạn đã được sống theo ý mình. Cách bạn chọn những cam kết dài lâu từ đây quyết định bạn còn dành được bao nhiêu năm cho điều ấy."
+    },
+    {
+      "position": 6,
+      "title": "Lối đi từng khép lại đáng được nhìn bằng hoàn cảnh hôm nay",
+      "interpretation": "Có những dự định bạn thôi nghĩ tới vì suốt nhiều năm không thể rời một trách nhiệm. Khi ràng buộc ấy đã nhẹ đi và những gì bạn chuẩn bị nay đã đủ, kết luận ngày trước có thể đã cũ. Cơ hội nằm ở điều đã đổi, dù bạn chờ ngắn hay dài."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "1.1"
+  }
+}

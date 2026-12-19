@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn không cần ép mình bình thản khi chuyện còn bế tắc",
+    "coreMeaning": "Có những nỗi lo còn nguyên vì điều khiến bạn lo vẫn nằm ngoài tầm tay. Ép mình phải hết lo dễ khiến bạn quay sang giận chính mình mỗi lần cảm xúc ấy trở lại. Ngay cả khi chưa thay đổi được hoàn cảnh, bạn vẫn có thể thành thật với điều mình đang cảm thấy và chọn cách cư xử khi bất an.",
+    "shadow": "Bạn dễ lấy vẻ bình thản làm thước đo bản lĩnh. Càng cố tỏ ra chẳng có gì làm mình bận lòng, bạn càng khó nhận ra mình đang căng đến mức một chuyện nhỏ cũng đủ khiến bạn nổi nóng.",
+    "distilledWisdom": "Ngay cả khi chưa hết lo, bạn vẫn làm chủ được cách mình cư xử."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ gần người giúp bạn nhìn thẳng vào phản ứng của mình",
+      "interpretation": "Lúc ấm ức, nghe ai đó kể thêm lỗi của người khác dễ khiến bạn thấy mình được hiểu. Người thực lòng giúp bạn còn dám nhắc lúc bạn quá lời mà vẫn tôn trọng cảm giác bị tổn thương của bạn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đổi cảm xúc thật lấy tiếng là người dễ chịu",
+      "interpretation": "Bạn có quyền chọn lúc thích hợp để nói ra điều khiến mình khó chịu. Nhưng nếu vì thích được khen là dễ tính mà lần nào cũng tự nhủ mình chẳng hề phiền, lâu dần bạn khó nhận ra giới hạn của chính mình."
+    },
+    {
+      "position": 3,
+      "title": "Biết vì sao mình nổi nóng chưa đủ để sửa sai",
+      "interpretation": "Mệt mỏi giải thích được vì sao bạn dễ mất bình tĩnh. Nếu lần nào bạn cũng dừng ở lý do ấy, bạn dễ bỏ qua khoảnh khắc mình đã cố tình nói cho hả giận. Biết ngượng về lựa chọn đó giúp bạn còn muốn sửa."
+    },
+    {
+      "position": 4,
+      "title": "Khi đã có khoảng lặng, bạn có thể chọn cách đáp lại",
+      "interpretation": "Nếu hoàn cảnh đã cho phép bạn tạm dừng và bạn nhận ra cơn giận trước khi buột miệng, đó là lúc đổi cách phản ứng. Bạn có đủ khoảng lặng để nói điều mình thực sự muốn người khác hiểu thay vì nói cho hả tức."
+    },
+    {
+      "position": 5,
+      "title": "Khi đã bình tâm, nhìn lại điều khiến bạn dồn nén",
+      "interpretation": "Qua cơn giận, bạn dễ tin rằng mình đã lấy lại tự chủ. Nếu bạn vẫn nuốt mọi bực bội cho đến khi không chịu nổi, điều cần sửa nằm ở cách bạn đối xử với những khó chịu đầu tiên."
+    },
+    {
+      "position": 6,
+      "title": "Phản ứng quen thuộc không nhất thiết sẽ lặp lại",
+      "interpretation": "Có những chuyện chỉ cần nhắc đến là bạn đã vội phân trần. Nếu sức ép phải tự bảo vệ mình đã giảm và bạn đã tập được cách nghe hết lời, bạn có cơ hội hiểu điều người khác muốn nói. Số lần từng thất bại không quyết định cách bạn đáp lại hôm nay."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "1.1"
+  }
+}
