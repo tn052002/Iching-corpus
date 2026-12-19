@@ -1,0 +1,51 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi người nhà ngại mở lời nhờ nhau",
+    "coreMeaning": "Trong nhà, một câu trách móc mỗi lần có người nhờ vả dễ khiến người ấy thà tự xoay xở đến kiệt sức. Nếu bạn muốn người thân còn tìm đến nhau khi cần, điều đáng bỏ là thói quen kể công giúp đỡ mỗi khi có chuyện bất hòa.",
+    "shadow": "Bỏ lệ một người phải lo hết việc nhà dễ khiến cả nhà lúng túng lúc đầu. Nếu ai cũng cho rằng từ nay mỗi người tự lo, người đang cần được chăm nom lại chẳng biết trông cậy vào ai.",
+    "distilledWisdom": "Điều đáng giữ trong gia đình là sự đùm bọc, dù người đứng ra gánh vác có thay đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đỡ đần trước khi người thân thấy mình bị bỏ mặc",
+      "interpretation": "Khi một người vừa phải cáng đáng thêm việc gia đình, những người khác dễ tưởng họ vẫn xoay xở được như thường. Phần việc bạn san sẻ ngay lúc ấy giúp họ biết cả nhà vẫn nhìn thấy công sức của mình."
+    },
+    {
+      "position": 2,
+      "title": "Tin vào người vẫn giữ lời với gia đình",
+      "interpretation": "Khi nếp sinh hoạt thay đổi, bạn dễ muốn người vẫn quen lo việc nhà tiếp tục cáng đáng mọi chuyện. Chỗ dựa lúc này là người hiểu việc cần lo, còn đủ sức và vẫn làm trọn phần đã hứa với gia đình."
+    },
+    {
+      "position": 3,
+      "title": "Thôi so bì công sức để nghe người nhà nói về gánh nặng",
+      "interpretation": "Khi người thân than mệt, kể ra bao nhiêu việc bạn đã làm dễ biến lời nhờ giúp thành cuộc phân bua xem ai vất vả hơn. Bạn có thể công nhận họ đang quá sức mà vẫn nói rõ phần mình không kham nổi."
+    },
+    {
+      "position": 4,
+      "title": "Việc chung trong nhà cần tiếng nói ngoài vòng thân cận",
+      "interpretation": "Nếu chuyện chăm nom người thân chỉ được bàn giữa những người hợp ý bạn, cả nhà dễ bỏ sót nguyện vọng của chính người cần chăm sóc. Mức độ liên quan đến việc chung quan trọng hơn chuyện ai thường đứng về phía ai."
+    },
+    {
+      "position": 5,
+      "title": "Đứng ra thu xếp việc nhà thì cần làm trọn phần mình",
+      "interpretation": "Khi bạn nhận lo liệu việc chung rồi chỉ bảo mọi người cứ yên tâm, người thân vẫn phải đoán ai sẽ có mặt lúc cần. Nói rõ phần bạn đảm nhận và thực sự có mặt như đã hẹn giúp cả nhà bớt lo."
+    },
+    {
+      "position": 6,
+      "title": "Tình thân không buộc bạn phải chịu đựng lời làm nhục",
+      "interpretation": "Nếu mỗi lần gặp gỡ hay chuyện trò với người nhà, bạn lại bị đem ra làm nhục, giữ khoảng cách là điều cần thiết. Bạn có quyền ngừng những cuộc tiếp xúc gây hại ấy dù người khác muốn cả nhà luôn quây quần."
+    }
+  ],
+  "source": {
+    "file": "59-phong-thuy-hoan.json",
+    "reflectionQuestionId": 59,
+    "editorialVersion": "1.1"
+  }
+}

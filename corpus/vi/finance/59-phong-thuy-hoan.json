@@ -1,0 +1,51 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gỡ nghi ngờ quanh những khoản tiền chung",
+    "coreMeaning": "Khi một người nghĩ mình đang trả thay phần của người khác, ngay cả khoản chi cần thiết cũng dễ gây bất hòa. Trước khi đòi mọi người góp thêm, bạn cần làm rõ khoản nào đôi bên đã đồng ý cùng chịu, khoản nào một người tự quyết. Sự phân biệt ấy giúp những người góp tiền biết điều gì còn đáng để cùng lo.",
+    "shadow": "Tách tiền riêng có thể giải tỏa nỗi lo bị chiếm dụng. Nhưng nếu vì thế mà chẳng ai còn nhận trách nhiệm với những khoản đã cùng cam kết, phần còn thiếu dễ dồn lên người phải đứng ra thanh toán.",
+    "distilledWisdom": "Dù giữ tiền chung hay riêng, mỗi người đều cần biết phần mình đã nhận và phần còn phải trả."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Báo sớm khi phần đóng góp của bạn sắp thiếu",
+      "interpretation": "Nếu biết mình khó góp đủ đúng hẹn, báo sớm giúp người cùng chịu khoản chi còn thời gian xoay xở. Đợi đến lúc họ phải bỏ tiền ra bù mới nói dễ khiến họ nghĩ bạn cố tình đẩy trách nhiệm sang họ."
+    },
+    {
+      "position": 2,
+      "title": "Dựa vào phần tiền thực sự còn dùng được",
+      "interpretation": "Khi nguồn thu thay đổi, bạn dễ bám lấy một khoản tiền người khác hứa gửi để giữ mức chi cũ. Căn cứ vững hơn là số tiền bạn thực sự có quyền sử dụng sau khi trừ phần đã dành cho các nghĩa vụ đến hạn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng vì tự ái mà nhận phần chi quá sức",
+      "interpretation": "Ngại bị coi là tính toán dễ khiến bạn im lặng khi phần đóng góp vượt khả năng của mình. Nói rõ giới hạn ấy giúp đôi bên bàn lại mức góp. Bạn không cần nhận một phần thiệt thòi chỉ để chứng tỏ mình rộng rãi."
+    },
+    {
+      "position": 4,
+      "title": "Tính đến cả người phải bù phần thiếu hụt",
+      "interpretation": "Một khoản chi có lợi cho vài người thân thiết với bạn vẫn có thể làm hụt số tiền nhiều người cùng dành cho việc khác. Quyền bàn về khoản chi ấy thuộc cả về những người sẽ phải góp bù, kể cả khi họ ít gần gũi với bạn."
+    },
+    {
+      "position": 5,
+      "title": "Người giữ tiền chung cần giải thích và sửa chỗ sai",
+      "interpretation": "Khi số tiền còn lại ít hơn số mọi người vẫn nghĩ, lời trấn an của bạn khó dẹp được nghi ngờ. Nếu bạn giữ tiền, trách nhiệm của bạn là giải thích khoản chênh lệch và thực hiện điều đã hứa để khắc phục sai sót thuộc phần mình."
+    },
+    {
+      "position": 6,
+      "title": "Ngừng gánh thêm những khoản chi người khác tự quyết",
+      "interpretation": "Khi người khác liên tục dùng tiền của bạn ngoài thỏa thuận khiến bạn thiếu cả tiền sinh hoạt, tiếp tục cho họ quyền sử dụng tiền càng gây hại. Bạn có quyền tách nguồn tiền của mình ra mà vẫn làm trọn nghĩa vụ đã nhận."
+    }
+  ],
+  "source": {
+    "file": "59-phong-thuy-hoan.json",
+    "reflectionQuestionId": 59,
+    "editorialVersion": "1.1"
+  }
+}
