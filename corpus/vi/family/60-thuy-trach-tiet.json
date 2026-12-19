@@ -1,0 +1,51 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chăm lo cho gia đình trong khả năng của mình",
+    "coreMeaning": "Người thân thường dựa vào những gì bạn vẫn làm để thu xếp việc nhà. Nếu bạn chỉ đủ sức giúp trong một thời gian mà mọi người đều nghĩ bạn sẽ lo lâu dài, cả nhà dễ bị động khi bạn quá tải. Nói rõ phần mình có thể đảm đương thường xuyên giúp gia đình chia việc sát với sức của từng người.",
+    "shadow": "Phân chia rạch ròi đến mức ai gặp khó cũng phải tự xoay xở dễ làm người nhà ngại nhờ nhau. Một cách chia việc từng công bằng có thể thành gánh nặng khi sức khỏe hoặc thời gian của một người thay đổi.",
+    "distilledWisdom": "Gia đình dễ nương tựa vào nhau khi mỗi người biết phần mình có thể gánh lâu dài."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội hứa lo thay khi chưa rõ người thân cần gì",
+      "interpretation": "Vì muốn người nhà yên tâm, bạn dễ nhận lo cả một việc khi chưa biết nó đòi hỏi bao nhiêu thời gian. Khi chưa rõ sức mình có đáp ứng được điều họ cần hay không, một lời hứa sớm dễ khiến cả nhà trông cậy quá nhiều vào bạn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chờ cả nhà lên tiếng mới góp sức",
+      "interpretation": "Khi đã thấy rõ người thân đang quá tải và biết phần nào mình lo được, sự dè dặt kéo dài dễ làm lỡ lúc họ cần bạn nhất. Một lời đề nghị san sẻ đúng lúc giúp họ có dịp nghỉ ngơi."
+    },
+    {
+      "position": 3,
+      "title": "Ôm hết việc nhà dễ sinh lòng trách móc",
+      "interpretation": "Nếu bạn thường giành làm cho nhanh rồi tủi thân vì chẳng ai đỡ đần, cách bạn nhận việc cũng góp phần tạo nên nếp ấy. Thay đổi bắt đầu khi bạn chịu để người thân tự lo phần họ đủ sức làm."
+    },
+    {
+      "position": 4,
+      "title": "Việc chăm lo nhẹ hơn khi đã thành nếp chung",
+      "interpretation": "Khi mỗi người biết mình thường lo việc gì cho gia đình, người cần giúp biết có thể nhờ ai. Bạn cũng đỡ phải đứng ra nhắc nhở hay phân công lại từ đầu mỗi khi việc ấy lặp lại."
+    },
+    {
+      "position": 5,
+      "title": "Giữ sức để còn chăm lo cho nhau",
+      "interpretation": "Có những việc người thân cần bạn làm đều đặn trong thời gian dài. Mức chăm lo phù hợp vẫn để bạn được nghỉ ngơi và có đời sống riêng, nhờ vậy sự quan tâm dành cho người nhà ít bị hao mòn vì kiệt sức."
+    },
+    {
+      "position": 6,
+      "title": "Nếp nhà cần thay đổi khi người thân không còn theo nổi",
+      "interpretation": "Một nếp sinh hoạt từng giúp cả nhà gần gũi có thể khiến một người phải gắng sức mỗi lần sum họp. Khi hoàn cảnh đã khác, cách giữ tình thân cũng cần thay đổi để mọi người vẫn muốn về bên nhau."
+    }
+  ],
+  "source": {
+    "file": "60-thuy-trach-tiet.json",
+    "reflectionQuestionId": 60,
+    "editorialVersion": "1.1"
+  }
+}
