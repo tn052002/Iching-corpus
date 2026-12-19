@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng lại khi nỗi sợ thua thiệt đang thúc bạn bỏ tiền",
+    "coreMeaning": "Thấy người khác đã hưởng lợi, bạn dễ coi khoản mình chưa kiếm được như tiền vừa mất. Cảm giác ấy khiến bạn muốn bỏ tiền ngay cho kịp. Khi thôi so phần mình với phần người khác, bạn mới dễ nhìn rõ nếu số tiền ấy chưa về như dự tính thì những khoản nào bạn vẫn phải trả.",
+    "shadow": "Sau một lần suýt mất tiền, bạn dễ thấy yên tâm mỗi khi giữ nguyên số dư. Nhưng nếu một khoản cần chi đã đến hạn và tiền đã dành sẵn, chần chừ chỉ để khỏi thấy tiền vơi đi có thể khiến bạn tốn thêm.",
+    "distilledWisdom": "Một khoản lợi người khác đã nhận không buộc bạn phải đem tiền của mình ra đánh đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng sớm khi phải dùng đến tiền đã có việc",
+      "interpretation": "Nếu một khoản chi mới chỉ vừa túi tiền khi bạn lấy cả phần đã dành cho nghĩa vụ sắp tới, dấu hiệu bất lợi đã rõ. Điều cần cân nhắc là phần tiền thực sự còn dư, dù con số trước mắt lớn hay nhỏ."
+    },
+    {
+      "position": 2,
+      "title": "Bạn có thể góp ý mà không phải gánh thay rủi ro",
+      "interpretation": "Bạn đã nói rõ nguy cơ mất tiền mà người kia vẫn muốn dùng tiền riêng theo ý họ. Nếu đó là quyết định của họ, bạn không phải tự nhận trách nhiệm bù đắp thiệt hại chỉ vì đã không ngăn được."
+    },
+    {
+      "position": 3,
+      "title": "Giữ tiền quá chặt cũng có cái giá của nó",
+      "interpretation": "Nếu ngay cả khoản thiết yếu trong khả năng chi trả cũng khiến bạn thấy có lỗi, nỗi lo thiếu tiền đang chi phối cách bạn tiết kiệm. Một mức chi hợp lý cần dành chỗ cho cả nhu cầu hiện tại lẫn phần để dành."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để lời khích bác quyết định mức chi",
+      "interpretation": "Khi ai đó chê bạn tính toán, bạn dễ chi quá tay để chứng tỏ mình rộng rãi. Dù họ vẫn nghĩ như cũ, bạn có quyền giữ mức chi vừa với số tiền còn lại sau khi đã tính đủ những khoản phải trả."
+    },
+    {
+      "position": 5,
+      "title": "Nói rõ giới hạn trước khi người khác trông vào tiền của bạn",
+      "interpretation": "Một lời hứa giúp lúc người khác đang túng dễ khiến họ tính cả phần còn thiếu vào số tiền bạn sẽ đưa. Nếu chỉ lo được một phần, nói rõ phần ấy ngay từ đầu giúp họ biết còn phải tự thu xếp bao nhiêu."
+    },
+    {
+      "position": 6,
+      "title": "Bình tâm xét cả phần tiền bạn có thể mất",
+      "interpretation": "Một khoản lợi càng hấp dẫn càng dễ khiến bạn chỉ hình dung mình sẽ dùng tiền lãi ra sao. Giữ được bình tĩnh, bạn còn thấy rõ nếu mất cả phần vốn bỏ ra thì mình có đủ tiền trang trải những khoản đến hạn hay không."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "1.1"
+  }
+}

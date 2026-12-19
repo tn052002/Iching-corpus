@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn được nghỉ cả khi chưa làm xong mọi điều",
+    "coreMeaning": "Khi đã quen đo ý chí bằng số việc mình làm được, bạn dễ thấy có lỗi ngay lúc ngồi xuống nghỉ. Càng cố để chứng minh mình chưa đuối sức, bạn càng khó nhận ra mình đang cần gì. Đôi khi chỉ sau một lúc yên, bạn mới phân biệt được điều mình còn muốn làm với điều mình cứ ép bản thân làm cho bằng được.",
+    "shadow": "Nghỉ để lấy lại bình tĩnh khác với chờ cho mọi cảm giác khó chịu biến mất. Nếu bạn đã đủ tỉnh táo để lựa chọn mà vẫn đợi đến khi hết hẳn lo, nỗi lo vẫn đang quyết định thay bạn.",
+    "distilledWisdom": "Bạn làm chủ mình khi cả lúc nghỉ lẫn lúc tiếp tục đều do bạn chọn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra phản ứng quen ngay khi nó vừa bắt đầu",
+      "interpretation": "Khi nhận ra mình sắp đáp lại theo cách đã nhiều lần khiến bạn hối tiếc, dừng trước khi nói hoặc làm thường dễ hơn sửa hậu quả. Bạn vẫn có quyền lên tiếng sau khi đã chọn được cách đáp lại."
+    },
+    {
+      "position": 2,
+      "title": "Đừng tự trách vì không ngăn được người khác",
+      "interpretation": "Khi người bạn quan tâm bỏ qua lời khuyên, bạn dễ nghĩ mãi xem mình đã nói thiếu điều gì. Nỗi lo cho họ là thật, nhưng tự buộc mình phải khiến họ đổi ý chỉ kéo dài cảm giác bất lực."
+    },
+    {
+      "position": 3,
+      "title": "Bạn vẫn được giận khi chọn cách cư xử bình tĩnh",
+      "interpretation": "Cố thuyết phục mình rằng chẳng có gì đáng giận dễ khiến bạn căng thẳng mỗi lần chuyện cũ được nhắc tới. Hiểu điều gì khiến mình bị tổn thương giúp bạn lựa cách bày tỏ mà không phải phủ nhận cơn giận."
+    },
+    {
+      "position": 4,
+      "title": "Bạn có thể thôi tự bào chữa dù vẫn bị hiểu lầm",
+      "interpretation": "Khi người khác nhất quyết nghĩ xấu về mình, bạn dễ dành cả ngày để nghĩ thêm lý lẽ thanh minh. Dù chưa thay đổi được cách họ nhìn bạn, bạn vẫn quyết định được mình có tiếp tục cuộc tranh cãi ấy trong đầu hay không."
+    },
+    {
+      "position": 5,
+      "title": "Nói điều bạn cảm thấy, đừng đoán thay ý người khác",
+      "interpretation": "Lúc đang tủi thân, bạn dễ nói chắc rằng người khác cố tình coi thường mình. Đợi đến khi phân biệt được điều mình cảm thấy với điều mình suy đoán, bạn sẽ dễ nói rõ nỗi buồn mà không kết luận rằng người kia có ác ý."
+    },
+    {
+      "position": 6,
+      "title": "Nghe lời trái ý mà vẫn tự xét được mình",
+      "interpretation": "Một nhận xét khó nghe vẫn có thể làm bạn chạnh lòng dù bạn đã hiểu mình khá rõ. Sự bình thản thể hiện ở chỗ bạn nhận ra phần nào đúng với cách mình cư xử, ngay cả khi vẫn còn khó chịu với người nói."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "1.1"
+  }
+}

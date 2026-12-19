@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm có chỗ để lắng trước một lời cam kết",
+    "coreMeaning": "Khi người kia mong một câu trả lời ngay, bạn dễ xem chút do dự của mình là dấu hiệu tình cảm đang nguội đi. Đôi khi bạn chỉ cần yên tĩnh để nhận ra mình thực sự muốn gần người ấy đến đâu. Một lời đồng ý có giá trị khi bạn vẫn muốn điều đó cả lúc không còn sợ làm người kia thất vọng.",
+    "shadow": "Xin thêm thời gian cũng có thể là cách giữ người kia ở lại mà tránh nói điều bạn đã biết rõ. Khi lòng mình đã có câu trả lời, để họ tiếp tục chờ khiến họ khó tự quyết định chuyện tình cảm của mình.",
+    "distilledWisdom": "Bạn có thể yêu một người mà vẫn cần thời gian trước khi hứa điều họ mong đợi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự miễn cưỡng là lý do để dừng lại",
+      "interpretation": "Nếu bạn nhận ra mình chỉ thuận theo sự gần gũi vì ngại người kia buồn, hãy dừng lại ngay lúc ấy. Hồi hộp trước một điều cả hai cùng muốn khác với cảm giác phải chiều lòng để được yêu."
+    },
+    {
+      "position": 2,
+      "title": "Bạn không thể chọn thay người kia mức độ gắn bó",
+      "interpretation": "Bạn có quyền nói vì sao mình muốn hai người nghĩ lại về một quyết định tình cảm. Dù hiểu hết những điều bạn lo, người kia vẫn có quyền chọn khác. Cố thuyết phục cho đến khi họ đổi ý chỉ khiến bạn gánh cả phần lựa chọn của họ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giấu nỗi nhớ đến mức người kia tưởng bạn muốn xa",
+      "interpretation": "Vì sợ gây áp lực, bạn có thể tỏ ra chẳng cần người kia dành thời gian cho mình. Càng giấu nhu cầu được gần nhau, bạn càng dễ tủi thân vì người ấy tin vào chính điều bạn thể hiện."
+    },
+    {
+      "position": 4,
+      "title": "Ngừng thử lòng khi bạn thấy bất an",
+      "interpretation": "Khi chưa biết mình có được yêu như mong đợi hay không, bạn dễ lạnh nhạt để xem người kia có tìm đến. Dù chưa hết lo, bạn vẫn có quyền chọn cách nói thẳng nỗi bất an của mình thay vì buộc cả hai phải đoán ý nhau."
+    },
+    {
+      "position": 5,
+      "title": "Chọn lúc cả hai nghe được điều khó nói",
+      "interpretation": "Giữa lúc giận nhau, một lời băn khoăn về tương lai dễ nghe như lời đe dọa chia tay. Điều bạn phân vân vẫn cần được nói rõ khi cả hai đủ bình tĩnh để nghe hết, bằng lời diễn tả đúng điều bạn còn chưa chắc."
+    },
+    {
+      "position": 6,
+      "title": "Cảm xúc mãnh liệt vẫn có chỗ cho sự khác biệt",
+      "interpretation": "Bạn có thể rất muốn tiến xa hơn mà vẫn lắng nghe khi người kia muốn chậm lại. Khi đủ vững lòng, bạn đón nhận niềm vui được yêu mà không cần một lời hứa ngay để giữ cho cảm giác ấy còn mãi."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "1.1"
+  }
+}
