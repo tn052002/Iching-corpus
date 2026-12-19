@@ -1,0 +1,61 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi niềm vui trở thành sức mạnh",
+    "artwork": "16.webp",
+    "naturalImage": "Sấm vang trên đất, đánh thức sự sống đang lắng yên.",
+    "symbolicInterpretation": "Tiếng sấm đánh thức sự sống đang lắng yên trong đất. Một sức động mới có thể khơi dậy niềm vui và động lực hành động.",
+    "coreMeaning": "Cảm hứng giúp con người bắt đầu, kết nối với nhau và cùng hướng đến mục tiêu. Nó có giá trị khi được chuyển thành những hành động có phương hướng.",
+    "shadow": "Nhưng cảm xúc mạnh có thể làm lu mờ sự sáng suốt. Niềm hứng khởi không có nền tảng dễ trở thành sự phấn khích nhất thời hoặc mất kiểm soát.",
+    "distilledWisdom": "Niềm vui trở thành sức mạnh khi được nuôi dưỡng bằng mục tiêu có ý nghĩa và những hành động có trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng phô trương niềm vui",
+      "interpretation": "Một cơ hội mới có thể khiến ta tưởng rằng kết quả tốt đẹp đã được bảo đảm. Cảm xúc tích cực cần được giữ trong giới hạn để không biến thành tự mãn. Niềm vui đáng quý hơn khi trở thành động lực hành động, thay vì chỉ là điều để khoe khoang."
+    },
+    {
+      "position": 2,
+      "title": "Giữ sự vững vàng giữa hứng khởi",
+      "interpretation": "Khi nhiều người đang phấn khởi, không dễ để nhận ra một quyết định thiếu cơ sở. Nhưng người có nền tảng vững vàng biết phân biệt cảm hứng nhất thời với điều thực sự đáng theo đuổi. Họ có thể đưa ra quyết định kịp thời mà không bị đám đông cuốn theo."
+    },
+    {
+      "position": 3,
+      "title": "Đừng sống bằng sự tán thưởng của người khác",
+      "interpretation": "Ta có thể quá chú ý đến người có quyền lực, mong được tán thưởng hoặc sợ đánh mất vị trí trong tập thể. Khi ấy, sự hứng khởi không còn xuất phát từ mục tiêu chính đáng mà từ nhu cầu được người khác chấp nhận. Niềm vui dựa hoàn toàn vào sự tán thưởng của người khác khó đem lại sự tự do và bình an lâu dài."
+    },
+    {
+      "position": 4,
+      "title": "Khơi dậy sức mạnh tập thể",
+      "interpretation": "Nếu sự hứng khởi chỉ xoay quanh một cá nhân, nó có thể biến thành sự sùng bái. Nếu được đặt vào mục tiêu và nguyên tắc chung, nó có thể tạo nên thành quả bền vững. Người dẫn dắt giỏi không chỉ khiến người khác hào hứng đi theo mình, mà còn giúp họ tìm thấy lý do để cùng nhau hành động."
+    },
+    {
+      "position": 5,
+      "title": "Khi địa vị cao vẫn không đem lại tự do",
+      "interpretation": "Một tổ chức có thể duy trì hoạt động nhưng bên trong còn những bất ổn chưa được giải quyết. Khi những vấn đề kéo dài, điều cần thiết là nhận ra nguyên nhân thay vì chỉ cố duy trì vẻ ngoài ổn định. Giữ được vị trí chưa có nghĩa là giữ được sức sống."
+    },
+    {
+      "position": 6,
+      "title": "Tỉnh ra khỏi sự say mê",
+      "interpretation": "Ngay cả khi đã đi quá xa, con người vẫn có thể nhìn lại và thay đổi cách sống. Điều nguy hiểm không chỉ là say mê một niềm vui, mà là không còn khả năng tỉnh ra khi niềm vui ấy bắt đầu gây tổn hại."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.md",
+    "sha256": "a606dd5138b0445aee3048f43130db1f32df90777baaae8ddca145df40dd9676"
+  }
+}

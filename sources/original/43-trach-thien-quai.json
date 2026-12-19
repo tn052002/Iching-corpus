@@ -1,0 +1,61 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi đã đến lúc phải quyết đoán",
+    "artwork": "43.webp",
+    "naturalImage": "Nước đầm dâng lên trên trời, đến giới hạn phải tràn xuống.",
+    "symbolicInterpretation": "Nước đầm dâng đến giới hạn phải tràn xuống. Khi sức ép tích tụ đủ lâu, việc tiếp tục trì hoãn không còn giúp giữ được cân bằng.",
+    "coreMeaning": "Có những vấn đề đã trở thành trở ngại lớn, cần được nhìn nhận rõ ràng và xử lý dứt khoát. Quyết định có giá trị khi nhằm giải quyết đúng vấn đề.",
+    "shadow": "Nhưng quyết đoán không phải hành động bằng giận dữ. Loại bỏ điều sai cần đi cùng sự ngay thẳng để không tạo thêm tổn thất.",
+    "distilledWisdom": "Quyết đoán đúng đắn không chỉ là dám loại bỏ điều sai, mà là biết hành động minh bạch và có trách nhiệm để điều tốt có thể tiếp tục phát triển."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng tiến khi chưa đủ sức",
+      "interpretation": "Khi mới có ý chí nhưng chưa đủ điều kiện, sự nóng vội có thể dẫn đến thất bại. Can đảm không thay thế được sự chuẩn bị; một quyết định lớn cần nền tảng tương xứng."
+    },
+    {
+      "position": 2,
+      "title": "Cảnh giác nhưng không hoảng sợ",
+      "interpretation": "Khi đã chuẩn bị đầy đủ, con người có thể đối diện nguy hiểm mà không để nỗi sợ chi phối. Hoảng sợ khiến ta đánh mất khả năng sử dụng sự chuẩn bị ấy."
+    },
+    {
+      "position": 3,
+      "title": "Quyết đoán mà không phô trương",
+      "interpretation": "Quyết đoán không cần được thể hiện bằng sự hung hăng. Có những lựa chọn đúng đắn khiến người khác chưa hiểu ngay. Giữ vững quyết định chính đáng không đòi hỏi phải liên tục chứng minh sức mạnh trước mọi người."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để cố chấp cản trở bước đi",
+      "interpretation": "Một lời khuyên đúng có thể giúp tránh tổn thất nếu ta đủ khiêm nhường để tiếp nhận. Cố chấp không làm quyết định mạnh mẽ hơn; nó chỉ khiến con người khó sửa sai khi hoàn cảnh thay đổi."
+    },
+    {
+      "position": 5,
+      "title": "Loại bỏ điều sai mà giữ trung đạo",
+      "interpretation": "Khi có quyền quyết định, con người càng cần giữ sự công bằng. Không nên vì muốn xử lý điều sai mà sử dụng phương pháp cực đoan. Sự quyết đoán có giá trị khi được dẫn dắt bởi nguyên tắc, không phải sự giận dữ."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để nguy cơ không được nhận ra",
+      "interpretation": "Khi một vấn đề bị xem nhẹ quá lâu, hậu quả có thể xuất hiện trước khi con người kịp phản ứng. Điều sai không được xử lý đúng lúc có thể trở thành tổn thất mà về sau khó cứu vãn."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.md",
+    "sha256": "10b347a7b806b3997a6b03fe503e3cd44abbddebadd7622bc09066b0e8ede353"
+  }
+}

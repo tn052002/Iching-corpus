@@ -1,0 +1,61 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi hiểm trở trở thành con đường của trí tuệ",
+    "artwork": "29.webp",
+    "naturalImage": "Nước nối tiếp nước, vực sâu chồng lên vực sâu.",
+    "symbolicInterpretation": "Nước đi qua vực sâu này đến vực sâu khác. Nó không ngừng chảy vì gặp chỗ trũng, mà tìm đường theo điều kiện thực tế.",
+    "coreMeaning": "Có những khó khăn lặp lại, không thể vượt qua chỉ bằng một lần cố gắng. Điều quan trọng là giữ được sự vững vàng và tiếp tục thích nghi với hoàn cảnh.",
+    "shadow": "Nhưng phản ứng theo nỗi sợ có thể làm tình thế xấu hơn. Đối diện hiểm trở cần thận trọng và bền bỉ, không phải tiến lên bất chấp hay để nỗi sợ chi phối mọi lựa chọn.",
+    "distilledWisdom": "Trí tuệ trước hiểm nguy không phải là không biết sợ, mà là không để nỗi sợ khiến mình mất sự sáng suốt và phương hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lún sâu vào nguy hiểm",
+      "interpretation": "Một sai lầm có thể kéo theo sai lầm khác khi ta chỉ cố thoát khỏi khó khăn trước mắt. Khi đã ở trong hiểm nguy, điều cần thiết trước tiên là ngừng những hành động khiến mình lún sâu hơn."
+    },
+    {
+      "position": 2,
+      "title": "Giữ mục tiêu vừa sức",
+      "interpretation": "Một bước tiến nhỏ có thể giúp bảo vệ nguồn lực và tạo cơ sở cho sự phục hồi. Trong hoàn cảnh khó khăn, làm được điều nhỏ nhưng thiết thực đôi khi quan trọng hơn theo đuổi một thành tựu lớn thiếu cơ sở."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiến lui mù quáng",
+      "interpretation": "Nếu chỉ hành động vì muốn thoát khỏi cảm giác bế tắc, ta có thể tự đẩy mình vào nguy hiểm hơn. Khi chưa có con đường an toàn, biết tạm dừng để xem xét là một lựa chọn có trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Chân thành và giản dị giúp vượt khó",
+      "interpretation": "Khi điều kiện thiếu thốn, không cần cố giữ mọi hình thức cầu kỳ. Một hành động nhỏ đúng lúc có thể tạo nên lòng tin và mở đường cho hợp tác. Trong thời hiểm trở, lòng thành và cách ứng xử phù hợp thường đáng quý hơn hình thức lớn lao."
+    },
+    {
+      "position": 5,
+      "title": "Giải quyết hiểm nguy từng phần",
+      "interpretation": "Không phải vấn đề nào cũng cần giải quyết bằng một bước đột phá. Có những khó khăn được tháo gỡ bằng sự tích lũy, kiên nhẫn và điều chỉnh từng phần. Giải quyết ổn thỏa một vấn đề không nhất thiết phải nhanh chóng; quan trọng là làm cho tình thế từng bước trở nên vững chắc."
+    },
+    {
+      "position": 6,
+      "title": "Hậu quả của việc mất tự do vì sai lầm",
+      "interpretation": "Có những sai lầm khiến ta đánh mất tự do lựa chọn. Một hành vi thiếu trách nhiệm có thể tạo ra những giới hạn lâu dài cho cuộc sống. Không phải mọi hiểm nguy đều có thể vượt qua chỉ bằng ý chí; nhiều nguy cơ cần được ngăn chặn từ trước."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.md",
+    "sha256": "04e3cc299936d21c44cc551c456060fac7d0b664a7d18d04f57f0bdafc8b0ca4"
+  }
+}

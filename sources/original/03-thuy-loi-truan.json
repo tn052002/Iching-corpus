@@ -1,0 +1,61 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Gian nan của sự khởi đầu",
+    "artwork": "03.webp",
+    "naturalImage": "Sấm động dưới những tầng mây nước.",
+    "symbolicInterpretation": "Sấm đã vang lên, nhưng mưa chưa thuận hòa. Một hạt giống muốn nảy mầm cũng phải phá vỡ lớp vỏ bao bọc trước khi có thể vươn lên.",
+    "coreMeaning": "Những khởi đầu thường đi cùng sự thiếu hụt: nguồn lực chưa đủ, kinh nghiệm còn ít, cách làm chưa rõ. Khó khăn có thể cho thấy nền tảng nào còn cần được xây dựng.",
+    "shadow": "Nhưng thận trọng không đồng nghĩa với chờ đợi vô hạn. Kiên nhẫn có giá trị khi ta vẫn đang chuẩn bị và từng bước tạo điều kiện để công việc tiến triển.",
+    "distilledWisdom": "Khởi đầu sáng suốt không phải là tránh mọi khó khăn, mà là biết xây dựng nền tảng cần thiết để vượt qua chúng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chậm lại để gây dựng nền tảng",
+      "interpretation": "Một kế hoạch cần mục tiêu rõ ràng. Một công việc mới cần những nguyên tắc vận hành cơ bản. Đó có thể là thời gian cần thiết để quy tụ người đồng hành, xác định phương hướng và chuẩn bị cho bước đi lâu dài. Không phải mọi sự chậm trễ đều làm mất cơ hội."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vội cam kết khi chưa đúng thời",
+      "interpretation": "Một lựa chọn trước mắt có thể đem lại lợi ích nhưng khiến ta phải từ bỏ điều quan trọng hơn. “Mười năm” gợi một quãng thời gian dài trước khi điều mong muốn có thể thành tựu, không phải thời hạn cố định cho mọi sự việc. Không phải cơ hội nào đến trước cũng là cơ hội nên nắm lấy."
+    },
+    {
+      "position": 3,
+      "title": "Đừng theo đuổi khi thiếu người dẫn đường",
+      "interpretation": "Kiên trì chỉ có giá trị khi con đường còn hợp lý. Biết dừng trước một lựa chọn thiếu cơ sở không phải hèn nhát, mà là tránh để tổn thất ngày càng lớn. Kiên trì là tiếp tục theo đuổi điều có giá trị."
+    },
+    {
+      "position": 4,
+      "title": "Biết tìm người đồng hành",
+      "interpretation": "Một người đồng hành có kinh nghiệm, một đối tác đáng tin hoặc một tập thể cùng chung mục tiêu có thể bổ sung những điều ta còn thiếu. Tuy nhiên, hợp tác cần dựa trên sự phù hợp và lòng tin, không chỉ vì mong muốn thoát khỏi khó khăn trước mắt. Biết tự mình cố gắng là năng lực."
+    },
+    {
+      "position": 5,
+      "title": "Bắt đầu từ những việc vừa sức",
+      "interpretation": "Quy mô hành động cần phù hợp với điều kiện thực tế. Có lúc thành công của những việc nhỏ chính là nền tảng cho những thành tựu lớn sau này. Khi nguồn lực còn hạn chế, sự sáng suốt nằm ở việc chọn đúng điều quan trọng và làm tốt trong khả năng của mình."
+    },
+    {
+      "position": 6,
+      "title": "Biết khi nào cần thay đổi cách đi",
+      "interpretation": "Điều cần xem xét là mục tiêu còn chính đáng không, phương pháp còn phù hợp không và có con đường nào tốt hơn để tiếp tục. Đừng để những gì đã bỏ ra trong quá khứ trở thành lý do khiến ta tiếp tục một hành trình không còn đúng đắn."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.md",
+    "sha256": "f0b8953e00f717c91a58dcbe323526ffac892df5eb862e70144a4fe1a4359602"
+  }
+}

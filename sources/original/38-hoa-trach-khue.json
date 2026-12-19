@@ -1,0 +1,61 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi khác biệt không nhất thiết là chia cách",
+    "artwork": "38.webp",
+    "naturalImage": "Lửa hướng lên, nước đầm hướng xuống.",
+    "symbolicInterpretation": "Lửa hướng lên, nước trong đầm hướng xuống. Hai yếu tố gần nhau nhưng vẫn có cách vận động khác biệt.",
+    "coreMeaning": "Những người gắn bó với nhau không nhất thiết có cùng cách nhìn. Sự khác biệt có thể giúp ta thấy những điều mình đã bỏ qua.",
+    "shadow": "Nhưng khác biệt dễ trở thành chia cách nếu mỗi người chỉ nhìn từ phía mình. Không cần biến mọi bất đồng thành đối lập mới có thể giữ được lập trường.",
+    "distilledWisdom": "Trí tuệ trước khác biệt không nằm ở việc buộc mọi người giống mình, mà ở khả năng tìm sự hòa hợp mà không phủ nhận những điều riêng có."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng cưỡng ép điều đã rời xa",
+      "interpretation": "Một mối quan hệ đôi khi cần khoảng cách để các bên bình tĩnh. Không phải điều gì rời xa cũng cần lập tức kéo trở lại; có những việc được giải quyết tốt hơn khi con người bớt cưỡng cầu."
+    },
+    {
+      "position": 2,
+      "title": "Tiếng nói chung có thể xuất hiện ở nơi không ngờ",
+      "interpretation": "Không phải mọi cơ hội hòa giải đều xuất hiện trong hoàn cảnh trang trọng. Một cuộc trò chuyện chân thành có thể giúp tháo gỡ điều những cuộc tranh luận lớn không làm được. Muốn tìm tiếng nói chung, đôi khi cần bớt chú trọng hình thức và mở lòng trước những cơ hội giản dị."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đánh giá cả hành trình qua khởi đầu khó khăn",
+      "interpretation": "Nếu các bên còn thiện chí và sẵn sàng nhìn lại, kết quả có thể khác với ấn tượng ban đầu. Đừng vội xem một mối quan hệ không thể cứu vãn chỉ vì những bước đầu chưa thuận lợi."
+    },
+    {
+      "position": 4,
+      "title": "Tìm người đáng tin giữa sự cô lập",
+      "interpretation": "Giữa sự chia cách, một mối quan hệ đáng tin có thể trở thành điểm tựa. Nhưng lòng tin cần được xây dựng từ sự chân thành và phẩm chất, không chỉ vì nhu cầu thoát khỏi cô độc."
+    },
+    {
+      "position": 5,
+      "title": "Vượt qua rào cản để đến gần",
+      "interpretation": "Điều quan trọng là nhận ra thiện chí thay vì chỉ chú ý đến khác biệt bên ngoài. Khi con người thực sự muốn hiểu nhau, nhiều rào cản có thể được tháo gỡ bằng những hành động giản dị và chân thành."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để nghi kỵ biến người khác thành kẻ thù",
+      "interpretation": "Khi đã có định kiến, ta có thể xem thiện chí là nguy hiểm và hiểu lầm người muốn đến gần. Nhưng khi nghi ngờ được hóa giải, sự hòa hợp có thể trở lại. Điều ngăn cách con người đôi khi không phải khác biệt thật sự, mà là cách họ nhìn nhau qua nỗi sợ và định kiến."
+    }
+  ],
+  "source": {
+    "file": "38-hoa-trach-khue.md",
+    "sha256": "6c60b5ad8b4be8382860b45ff13797b01506186190482c2d2a8512144397dc1f"
+  }
+}

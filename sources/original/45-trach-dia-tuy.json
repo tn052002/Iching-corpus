@@ -1,0 +1,61 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi con người tìm về một nơi để thuộc về",
+    "artwork": "45.webp",
+    "naturalImage": "Nước đầm tụ trên mặt đất.",
+    "symbolicInterpretation": "Nhiều dòng nước tìm về cùng một chỗ, tạo thành một vùng chứa rộng lớn. Sự hội tụ đem lại sức mạnh mà từng dòng riêng lẻ khó có được.",
+    "coreMeaning": "Con người có thể tìm đến nhau để xây dựng cộng đồng, chia sẻ nguồn lực và hướng về một mục đích chung. Sự gắn kết cần được nuôi dưỡng bằng lòng tin.",
+    "shadow": "Nhưng một đám đông chưa chắc là một cộng đồng. Ở gần nhau hoặc cùng đi theo một người không bảo đảm rằng các bên thực sự chia sẻ mục tiêu và trách nhiệm.",
+    "distilledWisdom": "Sự phòng bị ấy không nhằm tạo ra nỗi sợ trong cộng đồng. Nó giúp lòng tin không dễ sụp đổ khi hoàn cảnh thay đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi lòng tin chưa đủ bền",
+      "interpretation": "Con người có thể vừa mong được thuộc về một tập thể, vừa lo lắng trước những điều mình chưa hiểu. Có thể tin tưởng nhưng dễ dao động khi nghe lời bàn tán. Điều cần tìm là sự chân thành đủ rõ để vượt qua những hiểu lầm nhỏ."
+    },
+    {
+      "position": 2,
+      "title": "Sức mạnh của sự dẫn dắt chân thành",
+      "interpretation": "Không phải sự tụ hội nào cũng cần nghi thức lớn lao. Nếu lòng thành đã có, một lễ vật đơn sơ vẫn mang ý nghĩa. Trong quan hệ giữa người với người, sự tin cậy thường được xây dựng từ những hành động nhỏ: giữ lời hứa, nhận trách nhiệm, có mặt khi cần thiết."
+    },
+    {
+      "position": 3,
+      "title": "Nỗi cô đơn giữa đám đông",
+      "interpretation": "Có những người đã tìm đến một tập thể nhưng vẫn không tìm được chỗ đứng. Họ có mặt trong những cuộc gặp, nghe cùng những câu chuyện, tham gia cùng hoạt động nhưng chưa thực sự được nhìn nhận. Nỗi cô đơn giữa đám đông đôi khi còn rõ hơn nỗi cô đơn khi ở một mình."
+    },
+    {
+      "position": 4,
+      "title": "Quyền lực quy tụ phải đi cùng điều tốt lành",
+      "interpretation": "Một người có thể khiến mọi người đi theo mình vì họ nói hay, có quyền lực hoặc hứa hẹn nhiều lợi ích. Nhưng điều đáng xem xét là sau khi quy tụ được người khác, họ đã đưa tập thể tới đâu."
+    },
+    {
+      "position": 5,
+      "title": "Có địa vị chưa đủ để được tin",
+      "interpretation": "Người có địa vị có thể được nghe nhiều lời tán thành nhưng chưa chắc đã hiểu điều đang diễn ra phía dưới. Lòng tin cần thời gian và sự nhất quán. Người lãnh đạo đáng tin giữ nguyên tắc ngay cả khi điều ấy khiến mình phải chịu thiệt."
+    },
+    {
+      "position": 6,
+      "title": "Khi sự gắn bó trở thành nỗi buồn",
+      "interpretation": "Có khi ta khóc vì bị tách khỏi một cộng đồng. Có khi vì một mối liên hệ quan trọng không còn như trước. Cũng có khi nước mắt là cách chân thành nhất để bày tỏ điều không thể nói thành lời. Trưởng thành trong quan hệ không có nghĩa là không còn đau lòng khi phải chia xa."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.md",
+    "sha256": "674f7488a98b0bd28a808ec17d9324177bda699443a31cb7e5e536750471a149"
+  }
+}

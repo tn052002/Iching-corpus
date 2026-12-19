@@ -1,0 +1,61 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi mọi con đường đều bế tắc",
+    "artwork": "12.webp",
+    "naturalImage": "Trời ở trên, đất ở dưới.",
+    "symbolicInterpretation": "Trời và đất ngày càng xa nhau. Khi những yếu tố cần phối hợp không còn gặp gỡ, sự lưu thông cũng dần bị ngăn lại.",
+    "coreMeaning": "Có những lúc tài năng và ý chí không đủ để xoay chuyển tình thế, bởi điều kiện bên ngoài chưa thích hợp. Nhận ra sự bế tắc giúp ta hiểu giới hạn của nỗ lực cá nhân.",
+    "shadow": "Bế tắc không nhất thiết là dấu hiệu thiếu năng lực. Cố cưỡng ép sự thay đổi khi các điều kiện chưa phù hợp có thể làm tiêu hao những gì còn đáng giữ.",
+    "distilledWisdom": "Bế tắc không phải lúc nào cũng cần được phá vỡ bằng sức mạnh. Có khi trí tuệ nằm ở việc giữ được điều đáng quý trong thời gian chưa thể tiến lên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ người đồng chí hướng",
+      "interpretation": "Khi hoàn cảnh không thuận lợi, con người dễ cảm thấy cô lập hoặc muốn thay đổi nguyên tắc để được chấp nhận. Nhưng sự đồng lòng phải hướng đến điều chính đáng, không phải cùng nhau chống lại mọi người bên ngoài. Giữa thời khó khăn, người đồng hành đáng quý là người giúp ta giữ vững điều đúng, không phải người khiến ta cùng đánh mất phương hướng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng nhầm sự thích nghi với đánh mất mình",
+      "interpretation": "Trong hoàn cảnh bất lợi, con người có thể dễ dàng nhận được lợi ích bằng cách chiều theo những điều không chính đáng. Nhưng lợi ích trước mắt chưa chắc đáng để đánh đổi nguyên tắc. Có những lợi ích chỉ đạt được khi con người từ bỏ điều mình tin là đúng."
+    },
+    {
+      "position": 3,
+      "title": "Nhận ra điều đáng hổ thẹn",
+      "interpretation": "Một người có thể liên tục biện hộ cho hành động của mình thay vì sửa chữa. Nhưng che đậy không làm sai lầm biến mất. Điều đáng lo không chỉ là việc con người mắc lỗi, mà là khi họ đánh mất khả năng nhận ra lỗi ấy. Biết hổ thẹn trước điều sai không làm con người yếu đi."
+    },
+    {
+      "position": 4,
+      "title": "Hành động khi đã có cơ sở chính đáng",
+      "interpretation": "Một người có thể bắt đầu thay đổi tổ chức khi đã có điều kiện cần thiết. Một tập thể có thể vượt qua chia rẽ khi biết quy tụ quanh mục tiêu chung. Khi thời cơ mở ra, hành động cần có nền tảng chính đáng để sự thay đổi đem lại lợi ích bền vững."
+    },
+    {
+      "position": 5,
+      "title": "Đang thuận lợi vẫn phải nghĩ đến nguy cơ",
+      "interpretation": "Một tổ chức vừa ổn định trở lại phải sửa những sai sót cũ. Một mối quan hệ vừa hòa giải cần thay đổi cách giao tiếp từng gây tổn thương. Vượt qua khủng hoảng chưa đủ. Điều quan trọng là xây dựng lại nền tảng để khủng hoảng không dễ tái diễn."
+    },
+    {
+      "position": 6,
+      "title": "Bế tắc không phải trạng thái vĩnh viễn",
+      "interpretation": "Điều từng ngăn trở nay có thể thay đổi, mở đường cho một trạng thái mới. Nhưng sự chuyển biến không nhất thiết đến chỉ vì con người đã chịu đựng đủ lâu. Nó đòi hỏi điều kiện thực tế, sự chuẩn bị và khả năng nhận ra thời cơ. Bế tắc có thể kéo dài, nhưng không vì thế mà mọi con đường đều đã khép lại."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.md",
+    "sha256": "30531665eed6c2c9c10a397bc053cb470a573a5be38dffec4b2cad16117926e6"
+  }
+}

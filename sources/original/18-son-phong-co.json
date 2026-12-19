@@ -1,0 +1,61 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi những điều cũ cần được chữa lành",
+    "artwork": "18.webp",
+    "naturalImage": "Gió chuyển động dưới chân núi nhưng bị ngăn lại.",
+    "symbolicInterpretation": "Gió bị ngăn dưới chân núi, sự lưu thông trở nên trì trệ. Những điều lâu ngày không được chăm sóc có thể bắt đầu hư hỏng từ bên trong.",
+    "coreMeaning": "Sai sót không được sửa chữa có thể tích tụ thành vấn đề lớn. Muốn khôi phục điều đã xuống cấp, cần nhìn lại nguyên nhân và sửa những gì lâu nay bị bỏ qua.",
+    "shadow": "Nhưng sửa chữa điều cũ không có nghĩa là phủ nhận toàn bộ quá khứ. Cần phân biệt những giá trị đáng gìn giữ với những sai lầm không nên tiếp tục.",
+    "distilledWisdom": "Sửa chữa đúng đắn không chỉ giải quyết hậu quả của quá khứ, mà còn thay đổi những điều kiện khiến sai lầm có thể tiếp tục xảy ra."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa điều sai được kế thừa",
+      "interpretation": "Một người có thể tiếp nhận truyền thống, tài sản hoặc trách nhiệm cùng với những thiếu sót của quá khứ. Tôn trọng người đi trước không có nghĩa là phải giữ nguyên mọi việc họ từng làm. Điều đáng quý là biết tiếp nối giá trị tốt đẹp và sửa những sai lầm còn tồn tại."
+    },
+    {
+      "position": 2,
+      "title": "Sửa chữa cần sự mềm mại",
+      "interpretation": "Nếu chỉ muốn sửa sai thật nhanh mà không quan tâm đến người liên quan, ta có thể tạo thêm tổn thương. Sự mềm mại ở đây không phải bỏ qua điều sai, mà là lựa chọn phương cách phù hợp. Sửa chữa có hiệu quả cần sự rõ ràng về nguyên tắc và sự tinh tế trong cách thực hiện."
+    },
+    {
+      "position": 3,
+      "title": "Quyết đoán nhưng đừng quá tay",
+      "interpretation": "Có thể cần thay đổi một phương pháp lỗi thời mà không phải xem mọi nỗ lực trước đó đều vô nghĩa. Can đảm sửa sai là điều cần thiết. Biết tránh gây tổn thương không đáng có khiến sự sửa chữa trở nên trọn vẹn hơn."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiếp tục dung túng",
+      "interpretation": "Một tổ chức có thể tiếp tục chấp nhận quy trình thiếu hiệu quả. Một gia đình có thể tránh nói về những tổn thương cũ. Nhưng sự trì hoãn có thể khiến hậu quả nặng nề hơn. Bao dung với con người không đồng nghĩa với tiếp tục dung túng những điều đang gây hại."
+    },
+    {
+      "position": 5,
+      "title": "Sửa chữa để khôi phục giá trị",
+      "interpretation": "Một người dám đối diện sai lầm của gia đình có thể giúp thế hệ sau sống lành mạnh hơn. Sự sửa chữa tốt đẹp không làm quá khứ biến mất, mà giúp quá khứ không còn trở thành gánh nặng cho tương lai."
+    },
+    {
+      "position": 6,
+      "title": "Không bị ràng buộc bởi danh vị",
+      "interpretation": "Một người có thể chọn rời khỏi môi trường không còn phù hợp mà vẫn giữ sự tôn trọng với những gì đã qua. Nhưng rút lui không nên là cách né tránh trách nhiệm còn thuộc về mình. Biết sửa chữa là trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.md",
+    "sha256": "8fd347bbae8326449006c01952b90a09f6a744cf90fe60b76be6f99d8d0c482a"
+  }
+}

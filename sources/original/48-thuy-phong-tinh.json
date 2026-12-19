@@ -1,0 +1,61 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Giữ cho nguồn nước luôn có thể nuôi dưỡng con người",
+    "artwork": "48.webp",
+    "naturalImage": "Giếng nước đứng yên giữa làng.",
+    "symbolicInterpretation": "Giếng nước vẫn ở đó qua nhiều thế hệ. Giá trị của nó không nằm ở việc được chú ý, mà ở khả năng đưa nước đến cho người cần.",
+    "coreMeaning": "Tri thức, phẩm chất, sự chăm sóc và những cơ sở chung là nguồn nuôi dưỡng lâu dài của đời sống. Chúng cần được gìn giữ để tiếp tục phục vụ con người.",
+    "shadow": "Một nguồn nước sâu vẫn vô ích nếu không có cách đưa nước lên. Nguồn lực có giá trị cũng cần được chăm sóc và làm cho người cần có thể tiếp cận.",
+    "distilledWisdom": "Giếng nhắc rằng những điều nuôi dưỡng nhiều người thường cần được chăm sóc bởi nhiều bàn tay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nguồn nước bị bỏ quên",
+      "interpretation": "Con người cũng có những giá trị bị bỏ quên như vậy. Một năng lực không được sử dụng có thể mai một. Một mối quan hệ không được quan tâm sẽ mất dần sự gần gũi. Một cộng đồng không chăm sóc những điều chung có thể để chúng hư hỏng."
+    },
+    {
+      "position": 2,
+      "title": "Có nước nhưng dụng cụ không thích hợp",
+      "interpretation": "Có những người đầy năng lực nhưng không tìm được cách làm việc phù hợp. Có những tổ chức đầu tư nhiều nguồn lực nhưng thất thoát vì quy trình thiếu hiệu quả. Khi kết quả không đến, ta thường nghĩ mình cần thêm nguồn lực."
+    },
+    {
+      "position": 3,
+      "title": "Giá trị đã có nhưng chưa được nhìn nhận",
+      "interpretation": "Một người có tài năng mà không có cơ hội phục vụ cũng có thể trải qua nỗi buồn tương tự. Nó nói về sự lãng phí khi một giá trị thực sự không đến được với người cần. Người có năng lực cần tìm cách đưa điều mình biết vào đời sống."
+    },
+    {
+      "position": 4,
+      "title": "Sửa lại thành giếng",
+      "interpretation": "Một người có thể cần thiết lập lại nếp sinh hoạt. Một tổ chức có thể cần làm rõ trách nhiệm. Một cộng đồng có thể cần củng cố những quy tắc giúp mọi người cùng sử dụng nguồn lực chung. Sửa thành giếng là bảo vệ khả năng nuôi dưỡng về lâu dài."
+    },
+    {
+      "position": 5,
+      "title": "Nước trong, nguồn mát",
+      "interpretation": "Một người có tri thức nhưng biết chia sẻ đúng lúc. Một người lãnh đạo khiến người khác có thể dựa vào sự công bằng và sáng suốt của mình. Đó là loại giá trị không cần tự quảng bá quá nhiều. Nước mát tự có ý nghĩa đối với người đang khát."
+    },
+    {
+      "position": 6,
+      "title": "Nguồn nước mở ra cho mọi người",
+      "interpretation": "Tri thức, kinh nghiệm và những điều hữu ích cũng vậy. Khi đã đủ trưởng thành, chúng có thể được trao truyền để giúp người khác phát triển. Tất nhiên, việc chia sẻ cần đi cùng trách nhiệm bảo vệ nguồn lực và sử dụng đúng cách."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.md",
+    "sha256": "e800e5a1542f2f90a14df2d63167515a97822ab18b3aab23483bee99b475eecd"
+  }
+}

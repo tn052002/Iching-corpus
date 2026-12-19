@@ -1,0 +1,61 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Ánh sáng cần một nơi để nương tựa",
+    "artwork": "30.webp",
+    "naturalImage": "Lửa nối tiếp lửa, ánh sáng lan tỏa và tiếp tục soi chiếu.",
+    "symbolicInterpretation": "Ánh lửa tiếp nối ánh lửa, soi rõ những gì chìm trong bóng tối. Nhưng ngọn lửa luôn cần thứ để nương vào mới có thể tiếp tục cháy.",
+    "coreMeaning": "Hiểu biết giúp con người nhận ra bản chất sự việc và hành động sáng suốt hơn. Tri thức cần điều kiện thích hợp và phẩm chất bên trong để phát huy giá trị lâu dài.",
+    "shadow": "Sự sáng suốt không thể tự duy trì nếu thiếu những gì nuôi dưỡng nó. Hiểu biết cũng không có nhiều giá trị nếu không được sử dụng đúng cách.",
+    "distilledWisdom": "Sáng suốt không chỉ là nhìn thấy rõ, mà còn là biết mình cần nương tựa vào những giá trị nào để không bị chính sự tự tin làm lạc hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thận trọng khi mới bắt đầu",
+      "interpretation": "Khi mới bước vào hoàn cảnh phức tạp, nhận thức và hành động có thể còn chưa ổn định. Sự hiểu biết ban đầu chỉ trở thành nền tảng tốt khi đi cùng sự cẩn trọng, thái độ khiêm nhường và sẵn lòng học hỏi."
+    },
+    {
+      "position": 2,
+      "title": "Ánh sáng trung chính",
+      "interpretation": "Một người có hiểu biết vững vàng không cần liên tục chứng tỏ mình đúng. Họ biết sử dụng tri thức để làm rõ sự việc và giúp người khác cùng hiểu. Ánh sáng có giá trị nhất khi soi rõ sự thật mà không khiến người cầm ánh sáng trở nên kiêu ngạo."
+    },
+    {
+      "position": 3,
+      "title": "Đón nhận giới hạn của một giai đoạn",
+      "interpretation": "Con người cũng trải qua những giai đoạn khác nhau của sức khỏe, năng lực và thành tựu. Nếu chỉ tiếc nuối điều đã qua, ta dễ bỏ lỡ giá trị còn hiện hữu. Biết đón nhận giới hạn của một giai đoạn giúp con người tiếp tục sống có ý nghĩa thay vì mắc kẹt trong tiếc nuối."
+    },
+    {
+      "position": 4,
+      "title": "Ngọn lửa bùng lên quá mạnh",
+      "interpretation": "Một ý tưởng lớn có thể thất bại nếu được thực hiện nóng vội. Một người có tài có thể tự làm tổn hại mình vì muốn đạt thành tựu ngay lập tức. Ánh sáng cần được nuôi dưỡng bền bỉ; bùng cháy quá mạnh chưa chắc giúp nó tồn tại lâu hơn."
+    },
+    {
+      "position": 5,
+      "title": "Biết lo nghĩ trước trách nhiệm",
+      "interpretation": "Một người lãnh đạo chỉ tự tin mà không biết tự xét dễ mắc sai lầm. Biết lo trước điều đáng lo có thể là dấu hiệu của trách nhiệm, miễn là nỗi lo dẫn đến hành động sáng suốt."
+    },
+    {
+      "position": 6,
+      "title": "Dùng ánh sáng để loại bỏ điều gây hại",
+      "interpretation": "Khi xử lý sai phạm, con người cần nhận ra nguồn gốc của vấn đề, tránh quy trách nhiệm cho những người không liên quan. Sự sáng suốt trong hành động không chỉ là biết điều gì cần ngăn chặn, mà còn là biết ai và điều gì cần được bảo vệ."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.md",
+    "sha256": "2c5c1a309fbf60b55215651e4d2132cdf8d000c6cb3b5d224c6e6c52dcf9801e"
+  }
+}

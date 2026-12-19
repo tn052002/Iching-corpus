@@ -1,0 +1,61 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi cho đi trở thành một cách lớn mạnh",
+    "artwork": "42.webp",
+    "naturalImage": "Gió và sấm cùng vận động, bổ sung sức mạnh cho nhau.",
+    "symbolicInterpretation": "Gió và sấm cùng vận động, bổ sung sức mạnh cho nhau. Sự gia tăng có giá trị khi tạo thêm điều kiện cho những thứ khác phát triển.",
+    "coreMeaning": "Nguồn lực, hiểu biết và cơ hội có thể giúp đời sống tốt hơn. Lợi ích lâu dài không chỉ nằm ở điều một người nhận được, mà còn ở khả năng tạo ra sự phát triển chung.",
+    "shadow": "Có nhiều hơn chưa chắc sống tốt hơn. Một người có thể kiếm thêm tiền nhưng mất đi sự cân bằng; lợi ích cần được nhìn cả qua những gì nó đem lại và lấy đi.",
+    "distilledWisdom": "Lợi ích chân chính không chỉ khiến những gì ta sở hữu tăng lên, mà còn giúp năng lực, phẩm chất và những giá trị chung được phát triển."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng cơ hội để làm việc có giá trị",
+      "interpretation": "Thay vì chỉ giữ lợi ích cho riêng mình, con người có thể sử dụng cơ hội để tạo nên thành quả có ý nghĩa. Cơ hội lớn đáng quý khi được chuyển thành hành động đem lại giá trị thực sự."
+    },
+    {
+      "position": 2,
+      "title": "Tiếp nhận lợi ích mà giữ lòng chính trực",
+      "interpretation": "Được giúp đỡ là điều đáng quý, nhưng không nên vì thế mà đánh mất nguyên tắc. Biết tiếp nhận điều tốt đẹp cũng cần sự ngay thẳng và trách nhiệm trong cách sử dụng."
+    },
+    {
+      "position": 3,
+      "title": "Biến nghịch cảnh thành cơ hội trưởng thành",
+      "interpretation": "Một tập thể sau khủng hoảng có thể xây dựng được nền tảng vững vàng hơn nếu biết học từ sai lầm. Khó khăn không tự tạo ra trưởng thành; cách con người đối diện và xử lý nó mới quyết định giá trị của trải nghiệm."
+    },
+    {
+      "position": 4,
+      "title": "Dùng ảnh hưởng để tạo lợi ích chung",
+      "interpretation": "Những thay đổi lớn cần sự tin tưởng và phối hợp giữa nhiều người. Một ý tưởng tốt có thể tạo giá trị rộng hơn khi được trình bày chính đáng và có sự hợp tác phù hợp."
+    },
+    {
+      "position": 5,
+      "title": "Lòng tốt không cần phô trương",
+      "interpretation": "Sự rộng lượng có giá trị khi xuất phát từ lòng chân thành. Người có khả năng giúp đỡ không nhất thiết phải yêu cầu được công nhận hoặc đền đáp. Sự chia sẻ đáng quý nhất khi điều tốt đẹp được thực hiện vì chính giá trị của nó."
+    },
+    {
+      "position": 6,
+      "title": "Chỉ muốn nhận thêm sẽ gặp nguy",
+      "interpretation": "Khi con người chỉ tìm lợi ích cho mình mà không quan tâm người khác, sự gắn kết dần suy yếu. Lợi ích không được chia sẻ và điều hòa có thể trở thành nguyên nhân khiến chính nguồn lợi ấy không còn bền vững."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.md",
+    "sha256": "1c1dd51d79fc261ab72352fddd4c2033b25e6422f8953ff3f8074dfe00121eb4"
+  }
+}

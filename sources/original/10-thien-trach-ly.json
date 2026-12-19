@@ -1,0 +1,61 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết bước đi",
+    "artwork": "10.webp",
+    "naturalImage": "Trời ở trên, đầm ở dưới.",
+    "symbolicInterpretation": "Trời ở trên, đầm ở dưới, mỗi bên có vị trí riêng. Một bước đi phù hợp cần tính đến trật tự và những giới hạn xung quanh.",
+    "coreMeaning": "Cuộc sống có lúc đòi hỏi ta đối diện rủi ro, quyền lực hoặc trách nhiệm vượt khỏi kinh nghiệm quen thuộc. Can đảm cần đi cùng sự hiểu biết về hoàn cảnh và cách ứng xử đúng mực.",
+    "shadow": "Nhưng đúng mực không chỉ là làm theo hình thức. Ta có thể lễ phép mà thiếu chân thành, hoặc làm đúng thủ tục mà quên mất mục đích của chúng.",
+    "distilledWisdom": "Đạo Lý không dạy phục tùng mù quáng, mà nhắc con người hành động có nguyên tắc, hiểu hoàn cảnh và chịu trách nhiệm về từng bước đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bước đi giản dị, không cầu danh",
+      "interpretation": "Khi mới bắt đầu, con người dễ muốn chứng tỏ mình bằng danh tiếng, địa vị hoặc những kết quả nổi bật. Nhưng nếu quá chú trọng hình thức, ta có thể đánh mất sự chân thực vốn là nền tảng của hành động. Một hành trình tốt không cần bắt đầu bằng điều lớn lao."
+    },
+    {
+      "position": 2,
+      "title": "Giữ lòng bình thản trên con đường rộng",
+      "interpretation": "Sự bình thản không phải thiếu chí tiến thủ. Nó xuất phát từ việc biết điều gì thực sự quan trọng và không cần liên tục chứng minh giá trị bản thân. Khi lòng đã có phương hướng, con người không cần biến mỗi bước đi thành một cuộc tranh giành."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để sự tự tin vượt quá năng lực",
+      "interpretation": "Ai cũng có giới hạn. Vấn đề xuất hiện khi con người không thừa nhận giới hạn ấy, lại muốn hành động như thể mình không có điểm yếu. Sự tự tin trở thành nguy hiểm khi nó khiến con người không còn nhìn thấy điều mình chưa đủ khả năng thực hiện."
+    },
+    {
+      "position": 4,
+      "title": "Thận trọng mà vẫn dám tiến",
+      "interpretation": "Sự khác biệt nằm ở thái độ. Người quá tự tin dễ xem nhẹ rủi ro. Người quá sợ hãi có thể không dám hành động. Can đảm không phải là không biết sợ, mà là biết tôn trọng hiểm nguy mà không để nỗi sợ làm mất khả năng hành động."
+    },
+    {
+      "position": 5,
+      "title": "Quyết đoán nhưng không độc đoán",
+      "interpretation": "Có quyền lực không có nghĩa là hiểu hết mọi việc. Có lý lẽ chính đáng cũng không bảo đảm cách thực hiện luôn phù hợp. Vì vậy, người quyết đoán vẫn cần lắng nghe, kiểm tra nhận định và nhận ra giới hạn hiểu biết của mình. Quyết đoán giúp công việc tiến lên."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại con đường đã đi",
+      "interpretation": "Điều quan trọng là nhận ra nguyên nhân, học từ trải nghiệm và điều chỉnh những gì chưa phù hợp. Trưởng thành không chỉ là đi được bao xa, mà còn là hiểu mình đã đi như thế nào và học được gì trên đường."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.md",
+    "sha256": "392872356b1b165868ac09533c105ae46fe6763721cc767849392089051039f0"
+  }
+}

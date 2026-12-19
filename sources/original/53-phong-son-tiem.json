@@ -1,0 +1,61 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Trưởng thành là một hành trình không thể đốt cháy giai đoạn",
+    "artwork": "53.webp",
+    "naturalImage": "Cây mọc trên núi, rễ bám sâu vào đất đá, từng ngày vươn lên.",
+    "symbolicInterpretation": "Cây trên núi từng ngày bám rễ sâu vào đất đá rồi vươn lên. Sự phát triển có nền tảng thường cần thời gian.",
+    "coreMeaning": "Lòng tin, kinh nghiệm và năng lực không thể có ngay trong một sớm một chiều. Sự trưởng thành được tạo nên từ những bước đi liên tục, dù không nổi bật.",
+    "shadow": "Nhưng chậm rãi không tự bảo đảm tiến bộ. Mỗi bước cần giúp ta có thêm hiểu biết, năng lực và sự vững vàng để tiếp tục phát triển.",
+    "distilledWisdom": "Phát triển từng bước không phải là sợ tiến nhanh, mà là không bỏ qua những nền tảng cần thiết để mỗi bước tiến có thể bền vững."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận sự non nớt của khởi đầu",
+      "interpretation": "Một người mới đảm nhận trách nhiệm có thể bị nghi ngờ. Nhưng những khó khăn ấy chưa đủ chứng minh rằng con đường đang đi là sai. Điều cần thiết là học hỏi, quan sát và không để lời bàn tán làm mất phương hướng. Sự non nớt không đáng xấu hổ."
+    },
+    {
+      "position": 2,
+      "title": "Biết tận hưởng thành quả vừa đạt được",
+      "interpretation": "Sau khi hoàn thành một bước tiến, con người có thể nghỉ ngơi và tận hưởng thành quả. Nhưng nghỉ ngơi không có nghĩa là quên mục tiêu lâu dài. Biết tận hưởng giúp ta có thêm sức lực và lòng tin cho chặng đường tiếp theo."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiến xa khi nền tảng chưa vững",
+      "interpretation": "Một người chạy theo cơ hội mới có thể bỏ quên trách nhiệm quan trọng. Nó nhắc rằng cần bảo vệ nền tảng trước khi tiến xa. Bước tiến lớn không đáng giá nếu nó phá hủy những điều thiết yếu giúp hành trình có thể tiếp tục."
+    },
+    {
+      "position": 4,
+      "title": "Biết tìm chỗ đứng trong hoàn cảnh mới",
+      "interpretation": "Một người chuyển nghề cần học cách sử dụng kinh nghiệm cũ trong công việc mới. Một tập thể bước sang giai đoạn khác cần điều chỉnh phương pháp vận hành. Thích nghi không phải là đánh mất mình, mà là tìm cách đứng vững trong những điều kiện đã thay đổi."
+    },
+    {
+      "position": 5,
+      "title": "Kiên nhẫn khi thành quả chưa đến",
+      "interpretation": "Có những năng lực chỉ phát huy sau nhiều năm rèn luyện. “Ba năm” gợi một thời kỳ chờ đợi đáng kể, không phải lời hẹn chắc chắn cho mọi trường hợp. Kiên nhẫn có ý nghĩa khi ta tiếp tục vun đắp những điều cần thiết, không chỉ chờ đợi kết quả tự xuất hiện."
+    },
+    {
+      "position": 6,
+      "title": "Khi hành trình trở thành giá trị cho người khác",
+      "interpretation": "Một người trưởng thành không chỉ biết tự mình đi xa. Họ còn có thể giúp những người đến sau hiểu rõ con đường hơn. Thành quả sâu sắc của sự trưởng thành không chỉ nằm ở điều mình đạt được, mà còn ở giá trị có thể để lại cho người khác."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.md",
+    "sha256": "315169f7e4472a3d0e33a07aeacd2e6836b6e6a6f6dfba64c9777422ac7f7500"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết rút lui",
+    "artwork": "33.webp",
+    "naturalImage": "Trời ở trên cao, núi đứng lặng phía dưới.",
+    "symbolicInterpretation": "Trời ở cao, núi đứng lặng phía dưới. Hai yếu tố giữ khoảng cách thay vì tìm cách cưỡng ép nhau.",
+    "coreMeaning": "Có những hoàn cảnh mà việc tiếp tục tiến lên không còn phù hợp. Rút lui đúng lúc có thể bảo vệ phẩm giá và nguồn lực cho những cơ hội khác.",
+    "shadow": "Rút lui không nhất thiết là thất bại, cũng không có nghĩa là từ bỏ mọi nguyên tắc. Điều quan trọng là hiểu vì sao mình cần rời khỏi cuộc tranh đấu.",
+    "distilledWisdom": "Rút lui có trí tuệ không phải tránh mọi thử thách, mà là nhận ra điều gì không còn đáng để tiếp tục đánh đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội tiến khi đã ở thế bất lợi",
+      "interpretation": "Lúc ấy, cố hành động thêm để sửa chữa mọi thứ có thể khiến nguy cơ lớn hơn. Khi chưa đủ điều kiện để thoát khỏi bất lợi, giữ mình và tránh hành động nóng vội là lựa chọn sáng suốt."
+    },
+    {
+      "position": 2,
+      "title": "Giữ vững điều đáng gắn bó",
+      "interpretation": "Không phải cứ thời thế khó khăn là phải từ bỏ mọi cam kết. Có những giá trị, trách nhiệm và mối quan hệ vẫn đáng được gìn giữ. Rút lui đúng thời không có nghĩa là từ bỏ nguyên tắc hoặc những điều thực sự xứng đáng với lòng trung thành."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để ràng buộc làm mất tự do",
+      "interpretation": "Một người có thể tiếp tục công việc không còn phù hợp chỉ vì sợ mất vị thế. Có thể giữ một mối quan hệ vì quen thuộc hơn là vì lòng tin. Muốn rút lui sáng suốt, cần nhận ra điều gì thực sự là trách nhiệm và điều gì chỉ là sự quyến luyến."
+    },
+    {
+      "position": 4,
+      "title": "Rời đi trong sự tôn trọng",
+      "interpretation": "Có thể rời khỏi điều mình từng gắn bó mà không gây tổn hại không cần thiết. Một người trưởng thành có thể kết thúc hợp tác với sự minh bạch và tôn trọng. Cách con người rời đi đôi khi cho thấy phẩm chất rõ hơn cách họ bắt đầu."
+    },
+    {
+      "position": 5,
+      "title": "Rút lui đúng thời",
+      "interpretation": "Nhận ra thời điểm cần rút lui là một lựa chọn chín chắn. Không phải chờ đến lúc kiệt sức hoặc tổn thất nặng nề mới có thể thay đổi. Biết rời đi khi còn đủ khả năng lựa chọn là cách giữ lại sự chủ động trước biến đổi."
+    },
+    {
+      "position": 6,
+      "title": "Tự do khi không còn vướng bận",
+      "interpretation": "Con người không còn bị nhu cầu chứng minh bản thân hoặc những tranh chấp cũ chi phối. Sự rút lui trọn vẹn không phải là đi thật xa, mà là đến lúc điều từng ràng buộc không còn quyết định lòng mình."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.md",
+    "sha256": "651d3423db42d4726c7ef56905d862b1606c05f0069d03e0e1e52b5f219470eb"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Sức mạnh của sự gắn kết",
+    "artwork": "08.webp",
+    "naturalImage": "Nước ở trên đất, thấm vào đất và tụ lại thành dòng chảy.",
+    "symbolicInterpretation": "Nước thấm vào đất và tụ lại thành dòng chảy. Những gì riêng lẻ tìm được nơi nương tựa và kết nối với nhau.",
+    "coreMeaning": "Không ai có thể tự mình đáp ứng mọi nhu cầu của cuộc sống. Ta cần gia đình, bạn bè, cộng sự và cộng đồng để chia sẻ, học hỏi và phát triển.",
+    "shadow": "Nhưng gắn bó không đồng nghĩa với lệ thuộc. Có người ở lại vì lòng tin, cũng có người ở lại vì sợ cô độc; có tập thể đoàn kết chỉ để bảo vệ lợi ích riêng.",
+    "distilledWisdom": "Sự gắn kết bền vững không làm con người đánh mất chính mình, mà giúp mỗi người có thêm sức mạnh để sống đúng với những giá trị tốt đẹp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lòng thành là nền tảng của quan hệ",
+      "interpretation": "Tuy nhiên, chân thành không có nghĩa là tin tưởng vô điều kiện. Lòng tin cần được xây dựng qua hành động và được kiểm chứng bằng thời gian. Những mối quan hệ đáng quý thường bắt đầu từ sự chân thành giản dị và được nuôi dưỡng bằng những hành động nhất quán."
+    },
+    {
+      "position": 2,
+      "title": "Gắn bó từ sự tự nguyện bên trong",
+      "interpretation": "Khi cùng chia sẻ những giá trị tốt đẹp, con người không cần liên tục bị thúc ép để hợp tác. Một gia đình có sự quan tâm chân thành sẽ khác với gia đình chỉ duy trì hình thức. Một tập thể có lòng tin sẽ khác với nơi mọi người chỉ làm việc vì sợ bị phê phán."
+    },
+    {
+      "position": 3,
+      "title": "Thận trọng khi chọn người đồng hành",
+      "interpretation": "Một người có thể bị cuốn theo nhóm bạn chỉ quan tâm đến lợi ích trước mắt. Một tổ chức có thể liên kết với đối tác thiếu trung thực và phải chịu hậu quả về sau. Trước khi gắn bó, cần xem xét giá trị, cách ứng xử và trách nhiệm của các bên."
+    },
+    {
+      "position": 4,
+      "title": "Mở rộng sự gắn kết đúng đắn",
+      "interpretation": "Tuy vậy, mở rộng quan hệ không có nghĩa là đánh đổi nguyên tắc để được chấp nhận. Sự gắn kết lành mạnh không chỉ củng cố những quan hệ đã có, mà còn mở đường cho sự hợp tác với những người khác biệt nhưng cùng hướng đến điều tốt đẹp."
+    },
+    {
+      "position": 5,
+      "title": "Quy tụ mà không cưỡng ép",
+      "interpretation": "Khi con người được đối xử đúng mực, sự gắn bó tự nguyện có thể mạnh hơn những ràng buộc cưỡng ép. Người có khả năng quy tụ không phải người giữ được tất cả bên mình, mà là người khiến những người phù hợp tự nguyện ở lại."
+    },
+    {
+      "position": 6,
+      "title": "Gắn kết mà thiếu nền tảng",
+      "interpretation": "Cần có những giá trị chung, trách nhiệm rõ ràng và khả năng giải quyết bất đồng. Nếu không, con người có thể ở bên nhau mà vẫn thiếu sự tin tưởng và phương hướng. Sự gắn kết không thể bền vững chỉ bằng mong muốn ở cùng nhau."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.md",
+    "sha256": "687969b78e8c39ef0d34ce7994172689fbdc8df2e676a26a0e3dbb981154ea2c"
+  }
+}

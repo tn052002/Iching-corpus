@@ -1,0 +1,61 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Giữ ánh sáng khi thế giới chìm trong bóng tối",
+    "artwork": "36.webp",
+    "naturalImage": "Ánh sáng nằm dưới đất, không còn có thể tỏa ra như trước.",
+    "symbolicInterpretation": "Ánh sáng bị che dưới mặt đất, không còn tỏa ra như trước. Bị che khuất không có nghĩa là ánh sáng đã biến mất.",
+    "coreMeaning": "Có những hoàn cảnh mà hiểu biết hoặc điều đúng đắn không được nhìn nhận. Khi ấy, sự kín đáo và khả năng giữ phẩm chất bên trong có thể giúp bảo vệ điều đáng quý.",
+    "shadow": "Không phải lúc nào cũng thích hợp để bộc lộ hết suy nghĩ hay đối đầu trực diện. Tuy vậy, giữ mình không có nghĩa là đánh mất sự sáng suốt và điều mình tin là đúng.",
+    "distilledWisdom": "Trong hoàn cảnh bất lợi, trí tuệ nằm ở việc giữ được sự sáng suốt và nguyên tắc mà không hành động nóng vội khiến điều đáng quý bị tổn hại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận khó khăn để giữ mình",
+      "interpretation": "Rời đi có thể đồng nghĩa với mất mát và bị hiểu lầm. Nhưng giữ phẩm chất đôi khi quan trọng hơn việc cố duy trì sự công nhận. Không phải mọi quyết định đúng đắn đều đem lại sự dễ chịu hoặc được người khác thấu hiểu ngay lập tức."
+    },
+    {
+      "position": 2,
+      "title": "Giữ khả năng tiến lên khi bị tổn thương",
+      "interpretation": "Ngay cả khi bị tổn thương, con người vẫn có thể tìm sự hỗ trợ. Khi gặp khó khăn, không nhất thiết phải tự mình gánh vác mọi điều. Biết tìm sự giúp đỡ phù hợp là một phần của sức mạnh, không phải sự yếu đuối."
+    },
+    {
+      "position": 3,
+      "title": "Xử lý nguồn gốc của bất ổn",
+      "interpretation": "Nhận ra nguồn gốc của vấn đề là bước quan trọng, nhưng sau khi xử lý nguyên nhân chính, sự thay đổi vẫn cần thời gian. Loại bỏ một trở ngại chưa đủ; muốn khôi phục điều tốt đẹp còn cần xây dựng lại nền tảng đã suy yếu."
+    },
+    {
+      "position": 4,
+      "title": "Nhận ra sự thật rồi biết rời đi",
+      "interpretation": "Muốn xử lý vấn đề, trước hết cần hiểu điều đang diễn ra. Khi đã nhận ra môi trường không còn phù hợp, tiếp tục ở lại chưa chắc đem lại giá trị. Nhìn rõ sự thật giúp con người biết điều gì cần sửa chữa và khi nào nên tìm một con đường khác."
+    },
+    {
+      "position": 5,
+      "title": "Giữ ánh sáng trong lòng",
+      "interpretation": "Không phải mọi điều mình hiểu đều có thể thực hiện ngay. Có khi con người cần bảo vệ năng lực và đức hạnh để chờ một hoàn cảnh tốt hơn. Giữ sự chính trực khi không được công nhận là thử thách sâu sắc của phẩm chất."
+    },
+    {
+      "position": 6,
+      "title": "Khi quyền lực đánh mất ánh sáng",
+      "interpretation": "Người có địa vị cao nhưng không biết tự xét có thể bị chính quyền lực làm mờ nhận thức. Vị thế không bảo đảm cho trí tuệ. Khi không còn khả năng nhìn nhận sự thật, thành công có thể trở thành nguồn gốc của suy tàn."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.md",
+    "sha256": "524ec0269a527996514be0b6c94e18b6da85193b3eae9360bb3e129313f277a1"
+  }
+}

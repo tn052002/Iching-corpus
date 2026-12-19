@@ -1,4 +1,3 @@
-# P00 · Chờ nguồn
+# Nhập nguồn
 
-0/64. Chưa nhập nguồn, chưa có mẫu được duyệt. Hàng đợi tắt. Bước tiếp theo là kiểm tra quyền công khai, nhập 64 JSON và bảng 64 câu hỏi rồi đối chiếu Càn, Khôn, Truân.
-Nhánh điều phối editorial/run. Chỉ bắt đầu sau khi nhập nguồn và bật enabled qua lệnh start.
+Đã kiểm tra 64 bản tiếng Việt và 64 câu hỏi. Xem sources/README.md cho quẻ 20. Hàng đợi tắt trong lúc chuẩn hóa 01–03.

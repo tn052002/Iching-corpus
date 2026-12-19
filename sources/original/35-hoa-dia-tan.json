@@ -1,0 +1,61 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi ánh sáng đến lúc được nhìn thấy",
+    "artwork": "35.webp",
+    "naturalImage": "Mặt trời mọc lên khỏi mặt đất, ánh sáng dần tỏa rộng.",
+    "symbolicInterpretation": "Mặt trời mọc lên khỏi mặt đất, ánh sáng dần lan rộng. Những gì từng nằm khuất bắt đầu được nhìn thấy.",
+    "coreMeaning": "Có những giai đoạn công sức âm thầm bắt đầu được ghi nhận và năng lực có cơ hội phát huy. Sự tiến bộ mở ra những trách nhiệm và khả năng mới.",
+    "shadow": "Nhưng được công nhận không có nghĩa là đã trưởng thành trọn vẹn. Vị thế cao hơn cũng đem theo nguy cơ lớn hơn và đòi hỏi trách nhiệm tương xứng.",
+    "distilledWisdom": "Sự tiến bộ đáng quý không chỉ là được nhìn thấy nhiều hơn, mà là có thêm khả năng đem những điều tốt đẹp của mình ra phục vụ cuộc sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ bình tĩnh khi chưa được công nhận",
+      "interpretation": "Không phải nỗ lực nào cũng lập tức được ghi nhận. Khi gặp nghi ngờ, điều quan trọng là tiếp tục phát triển năng lực và giữ thái độ đúng mực. Sự công nhận có thể đến chậm, nhưng không nên vì thế mà đánh mất phẩm chất và phương hướng."
+    },
+    {
+      "position": 2,
+      "title": "Kiên định giữa nỗi lo",
+      "interpretation": "Con đường tiến bộ có thể đi cùng sự bất an. Khi giữ được phẩm chất và những mối liên hệ tốt đẹp, con người có thể nhận sự nâng đỡ đúng lúc. Không cần loại bỏ mọi nỗi lo mới có thể tiến lên; điều quan trọng là không để nỗi lo chi phối hành động."
+    },
+    {
+      "position": 3,
+      "title": "Tiến bộ nhờ lòng tin chung",
+      "interpretation": "Một người lãnh đạo được tín nhiệm vì khả năng và phẩm chất sẽ có nền tảng vững vàng hơn người chỉ dựa vào chức danh. Sự tiến bộ bền vững được nâng đỡ bởi lòng tin, không chỉ bởi quyền lực hoặc danh tiếng."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiến lên bằng lòng tham",
+      "interpretation": "Khi quyền lực được sử dụng để tích lũy cho bản thân, sự thăng tiến có thể trở thành nguồn bất an. Nếu thành công khiến con người ngày càng sợ mất mát và chỉ muốn giữ phần mình, thành công ấy chưa đem lại sự tự do thực sự."
+    },
+    {
+      "position": 5,
+      "title": "Đừng quá bận tâm được mất",
+      "interpretation": "Người có trách nhiệm lớn không nên để từng lời khen chê hoặc phần thưởng quyết định phương hướng. Khi mục tiêu đã đúng, bớt bận tâm được mất giúp con người hành động rộng lượng và sáng suốt hơn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để sự tiến bộ biến thành hiếu thắng",
+      "interpretation": "Sức mạnh lúc này cần được sử dụng để giải quyết những vấn đề thuộc trách nhiệm, không phải để tiếp tục mở rộng bằng tham vọng. Khi đã có vị thế, điều quan trọng không phải là tiến cao hơn nữa, mà là biết dùng vị thế ấy đúng cách."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.md",
+    "sha256": "a7e7d1a35b63ec5a4f0b91bede18c0f9053ee4c379ae7a1e4bec35d3bce7f36e"
+  }
+}

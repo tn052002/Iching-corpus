@@ -1,0 +1,61 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi Trời Đất giao hòa",
+    "artwork": "11.webp",
+    "naturalImage": "Đất ở trên, trời ở dưới.",
+    "symbolicInterpretation": "Trời và đất giao hòa, những sức mạnh khác nhau gặp gỡ và nâng đỡ lẫn nhau. Sự thuận lợi hình thành từ khả năng phối hợp.",
+    "coreMeaning": "Một tập thể, gia đình hay công việc trở nên thông suốt khi các bên hiểu nhau và những nguồn lực được sử dụng hài hòa. Thành quả không chỉ nằm ở việc có nhiều hơn.",
+    "shadow": "Nhưng thuận lợi không phải trạng thái bất biến. Một tổ chức phát triển nhanh vẫn có thể chứa mâu thuẫn; một gia đình yên ổn bên ngoài vẫn có thể thiếu sự thấu hiểu.",
+    "distilledWisdom": "Hanh thông bền vững không phải là khi mọi thứ đều giống nhau, mà là khi những điều khác biệt có thể cùng vận động theo một trật tự tốt đẹp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng nhau tiến lên",
+      "interpretation": "Khi cơ hội xuất hiện, sự phối hợp giúp những nỗ lực riêng lẻ trở thành sức mạnh chung. Nhưng sự liên kết cần dựa trên mục tiêu chính đáng, không chỉ vì cùng phe nhóm hay lợi ích. Một bước tiến tốt đẹp có thể mở đường cho nhiều người cùng trưởng thành."
+    },
+    {
+      "position": 2,
+      "title": "Rộng lượng mà giữ được trung đạo",
+      "interpretation": "Bao dung giúp tiếp nhận điều chưa hoàn thiện. Can đảm giúp vượt qua trở ngại. Không thiên vị giúp việc chung không bị chi phối bởi lợi ích riêng. Nhưng rộng lượng không có nghĩa là bỏ qua mọi sai trái. Sự hòa hợp bền vững cần lòng bao dung đủ rộng và những nguyên tắc đủ vững."
+    },
+    {
+      "position": 3,
+      "title": "Thịnh vượng luôn có giới hạn",
+      "interpretation": "Một người có cuộc sống ổn định vẫn phải chăm sóc những nền tảng tạo nên sự ổn định ấy. Biết rằng thuận lợi có thể thay đổi không làm niềm vui giảm đi, mà giúp con người gìn giữ thành quả sáng suốt hơn."
+    },
+    {
+      "position": 4,
+      "title": "Gần gũi mà không cần phô trương",
+      "interpretation": "Khi lòng tin đã hình thành, quan hệ không nhất thiết phải được duy trì bằng quyền lực hoặc lợi ích vật chất. Một tập thể gắn bó vì tôn trọng nhau có thể hợp tác tự nhiên hơn nơi mọi hành động đều phải dựa vào kiểm soát. Nhưng lòng tin không có nghĩa là thiếu nguyên tắc."
+    },
+    {
+      "position": 5,
+      "title": "Khiêm nhường để tạo nên hòa hợp",
+      "interpretation": "Một người có quyền lực biết khiêm nhường sẽ dễ quy tụ lòng tin hơn người luôn đòi hỏi sự phục tùng. Địa vị cao quý nhất khi trở thành phương tiện kết nối và nâng đỡ, thay vì tạo thêm khoảng cách giữa con người."
+    },
+    {
+      "position": 6,
+      "title": "Khi thời hanh thông đi đến giới hạn",
+      "interpretation": "Khi một hệ thống suy yếu, dùng sức mạnh để cưỡng giữ chưa chắc đem lại kết quả. Điều cần thiết có thể là thu hẹp phạm vi hành động, nhìn nhận nguyên nhân và chuẩn bị một trật tự phù hợp hơn. Khi thời thế đã đổi, cố giữ nguyên trạng đôi khi khiến thành quả sụp đổ nhanh hơn."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.md",
+    "sha256": "e9f00b645ed89ddc94a61e838eb0164786ec53e41f3fd6de13b72034a9f690c8"
+  }
+}

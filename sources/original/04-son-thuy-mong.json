@@ -1,0 +1,61 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi chưa biết là khởi đầu của trí tuệ",
+    "artwork": "04.webp",
+    "naturalImage": "Núi đứng yên phía trên.",
+    "symbolicInterpretation": "Dòng nước dưới chân núi chưa tìm được lối chảy rộng mở. Cũng như khi mới học một điều, con đường phía trước chưa hiện ra rõ ràng.",
+    "coreMeaning": "Thiếu kinh nghiệm không phải là sai lầm. Điều quan trọng là nhận ra giới hạn hiểu biết của mình và thực sự muốn học hỏi những điều chưa biết.",
+    "shadow": "Điều đáng lo là khi ta không còn nhận ra mình chưa biết, hoặc chỉ tìm kiếm những câu trả lời củng cố niềm tin đã có.",
+    "distilledWisdom": "Trí tuệ bắt đầu khi con người đủ khiêm nhường để thừa nhận điều mình chưa biết và đủ chủ động để tìm cách hiểu rõ hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Học cần có kỷ luật",
+      "interpretation": "Một người muốn thay đổi thói quen phải nhận ra điều gì đang cản trở mình. Nhưng kỷ luật chỉ có giá trị khi giúp con người trưởng thành. Nếu chỉ dùng sự trừng phạt để buộc người khác phục tùng, giáo dục có thể tạo ra sợ hãi thay vì hiểu biết."
+    },
+    {
+      "position": 2,
+      "title": "Bao dung để giúp người trưởng thành",
+      "interpretation": "Một người lãnh đạo có trách nhiệm không đòi hỏi người mới phải thành thạo ngay, mà tạo điều kiện để họ học hỏi và dần đảm nhận công việc. Nhưng bao dung không có nghĩa là bỏ qua mọi sai lầm. Sự nâng đỡ đúng đắn cần đi cùng kỳ vọng rõ ràng và trách nhiệm phù hợp với khả năng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để ham muốn làm lệch sự học",
+      "interpretation": "Trong các mối quan hệ, địa vị hoặc lợi ích có thể khiến ta đánh mất sự tự chủ. Khi chưa đủ hiểu biết để tự định hướng, con người càng cần thận trọng trước những điều hấp dẫn nhưng thiếu nền tảng."
+    },
+    {
+      "position": 4,
+      "title": "Sự khép kín khiến con người mắc kẹt",
+      "interpretation": "Một người có nhiều kinh nghiệm nhưng không chịu học điều mới có thể bị chính kinh nghiệm cũ giới hạn. Không ai có thể học thay người khác nếu họ không muốn mở lòng. Điều ngăn cản sự trưởng thành đôi khi không phải thiếu tri thức, mà là không còn sẵn lòng tiếp nhận tri thức mới."
+    },
+    {
+      "position": 5,
+      "title": "Khiêm nhường là nền tảng của học hỏi",
+      "interpretation": "Một người trưởng thành vẫn có thể nhận ra những thiếu sót trong cách suy nghĩ và ứng xử. Sự khiêm nhường giúp con người tiếp nhận tri thức mà không bị nhu cầu bảo vệ hình ảnh bản thân cản trở. Người thực sự trưởng thành không phải người không còn điều gì để học, mà là người không ngừng giữ được khả năng học hỏi."
+    },
+    {
+      "position": 6,
+      "title": "Ngăn điều sai mà không trở thành kẻ gây hại",
+      "interpretation": "Một người có trách nhiệm cần ngăn chặn hành vi gây hại, nhưng không vì thế mà xem mọi bất đồng là điều phải trừng phạt. Giáo dục cần đủ nghiêm để ngăn điều sai, nhưng cũng phải đủ sáng suốt để không biến sự nghiêm khắc thành tổn thương."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.md",
+    "sha256": "fe061f4e64bdea0269b026b94ca6959a192758bd10634d3c7419269868984718"
+  }
+}

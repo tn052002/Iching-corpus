@@ -1,0 +1,61 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi mong muốn đi trước sự chín muồi",
+    "artwork": "54.webp",
+    "naturalImage": "Sấm vang trên đầm.",
+    "symbolicInterpretation": "Sấm vang trên đầm, sức động mạnh xuất hiện phía trên một mặt nước gợi niềm vui và sự hấp dẫn. Cảm xúc có thể thúc đẩy hành động rất nhanh.",
+    "coreMeaning": "Một cơ hội, mối quan hệ hay vị trí mới có thể khiến ta muốn nắm lấy ngay. Lựa chọn lâu dài cần xét cả hoàn cảnh, vị trí và trách nhiệm thực tế.",
+    "shadow": "Mong muốn không phải sai lầm, nhưng hấp dẫn không bảo đảm phù hợp. Điều đem lại niềm vui trước mắt có thể chưa có nền tảng để gắn bó lâu dài.",
+    "distilledWisdom": "Mong muốn có thể giúp con người bắt đầu, nhưng chỉ sự phù hợp và trách nhiệm mới giúp điều đã bắt đầu có khả năng bền vững."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm tốt trong vị trí còn hạn chế",
+      "interpretation": "Một người mới vào nghề chưa cần được giao mọi trách nhiệm để chứng minh năng lực. Làm tốt những việc vừa sức cũng là cách chuẩn bị cho sự phát triển. Không phải vị trí hạn chế khiến con người không thể trưởng thành; điều quan trọng là biết hành động phù hợp với khả năng và trách nhiệm."
+    },
+    {
+      "position": 2,
+      "title": "Giữ sự sáng suốt khi không nhìn thấy toàn bộ",
+      "interpretation": "Một quan hệ có thể chưa bộc lộ đầy đủ bản chất. Một cơ hội mới có thể chứa những điều ta chưa biết. Khi chưa nhìn rõ toàn bộ con đường, giữ nguyên tắc và bước đi thận trọng là cách bảo vệ khả năng lựa chọn của mình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng cưỡng cầu một vị trí không phù hợp",
+      "interpretation": "Con người có thể nóng lòng được công nhận, muốn đảm nhận trách nhiệm lớn hoặc bước vào một mối quan hệ chưa đủ nền tảng. Nếu cưỡng cầu, họ có thể phải chấp nhận điều kiện bất lợi hơn. Muốn được trao một vị trí không quan trọng bằng việc có đủ năng lực và điều kiện để sống đúng với vị trí ấy."
+    },
+    {
+      "position": 4,
+      "title": "Chờ đợi khi thời điểm chưa thích hợp",
+      "interpretation": "Chờ đợi có thể giúp con người nhận ra mình thực sự mong muốn điều gì, thay vì chỉ hành động vì áp lực thời gian hoặc kỳ vọng của người khác. Chậm một bước để lựa chọn đúng có thể tốt hơn vội vàng bước vào điều chưa thực sự phù hợp."
+    },
+    {
+      "position": 5,
+      "title": "Giá trị bên trong quý hơn hình thức",
+      "interpretation": "Người có phẩm chất không cần luôn thể hiện sự vượt trội. Trong một mối quan hệ, lòng chân thành và sự đúng mực đáng quý hơn vẻ ngoài hoặc địa vị xã hội. Sự phù hợp và phẩm chất có thể đem lại giá trị lớn hơn những điều hào nhoáng bên ngoài."
+    },
+    {
+      "position": 6,
+      "title": "Hình thức không thể thay thế thực chất",
+      "interpretation": "Khi những điều cốt lõi đã không còn, cố giữ hình thức khó đem lại ý nghĩa. Một sự gắn bó chỉ bền vững khi bên trong có giá trị thực chất, không phải chỉ nhờ tên gọi hoặc những nghi thức bên ngoài."
+    }
+  ],
+  "source": {
+    "file": "54-loi-trach-quy-muoi.md",
+    "sha256": "6fd6a4ef45b8aae9b2a7b2297797a7c1d8d869f612808b9f938cff4a323674ab"
+  }
+}

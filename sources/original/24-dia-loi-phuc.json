@@ -1,0 +1,61 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi sự sống tìm đường trở lại",
+    "artwork": "24.webp",
+    "naturalImage": "Sấm nằm sâu trong lòng đất.",
+    "symbolicInterpretation": "Sau một thời kỳ tĩnh lặng, sức sống bắt đầu chuyển động sâu trong lòng đất. Một thay đổi nhỏ có thể mở đầu cho quá trình hồi phục.",
+    "coreMeaning": "Con người có thể tìm lại phương hướng sau khi đi chệch đường hoặc trải qua một giai đoạn suy giảm. Sự trở lại thường bắt đầu từ những bước nhỏ.",
+    "shadow": "Nhưng trở về không nhất thiết là quay lại trạng thái cũ. Có những điều cần được nhận ra và thay đổi để lần bắt đầu mới không lặp lại sai lầm trước đây.",
+    "distilledWisdom": "Trở về đúng nghĩa không phải là tìm cách sống lại quá khứ, mà là nhận ra điều gì còn đáng quý để bắt đầu một tương lai mới."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra sai lệch và sớm quay lại",
+      "interpretation": "Khi nhận ra mình đang đi sai hướng, quay lại sớm giúp tránh những tổn thất không cần thiết. Một lời nói thiếu cân nhắc có thể được sửa ngay. Một thói quen chưa tốt có thể được điều chỉnh trước khi trở nên khó bỏ. Biết quay lại khi sai lầm còn nhỏ là một trong những biểu hiện rõ nhất của sự sáng suốt."
+    },
+    {
+      "position": 2,
+      "title": "Trở về nhờ những điều tốt đẹp",
+      "interpretation": "Một tập thể có thể thay đổi nhờ những giá trị chung được khôi phục. Sự trở về tốt đẹp không xuất phát từ xấu hổ hay tự trừng phạt, mà từ mong muốn sống đúng hơn. Trở về lành mạnh không chỉ là rời bỏ điều sai, mà còn là tìm lại điều tốt đáng để theo đuổi."
+    },
+    {
+      "position": 3,
+      "title": "Vấp ngã nhiều lần vẫn có thể sửa mình",
+      "interpretation": "Có những bài học phải trải qua nhiều lần vấp ngã mới thực sự thấm sâu. Nhưng nếu cứ lặp lại sai lầm mà không tìm hiểu nguyên nhân, sự trở về sẽ không tạo nên tiến bộ. Sửa sai nhiều lần vẫn có giá trị, miễn là mỗi lần trở lại giúp ta hiểu rõ hơn điều cần thay đổi."
+    },
+    {
+      "position": 4,
+      "title": "Giữ phương hướng giữa đám đông",
+      "interpretation": "Quay lại khi ấy có thể khiến con người cảm thấy đơn độc. Nhưng sự đúng đắn không luôn phụ thuộc vào số đông. Có lúc trưởng thành đòi hỏi đủ can đảm để đi ngược thói quen chung và trở về với điều mình biết là đúng."
+    },
+    {
+      "position": 5,
+      "title": "Trở về bằng sự chân thành",
+      "interpretation": "Một lời xin lỗi có ý nghĩa khi đi cùng trách nhiệm. Một quyết tâm mới chỉ bền vững khi được thực hiện trong đời sống hằng ngày. Sự thay đổi chân thành không nằm ở lời hứa sẽ khác đi, mà ở cách con người sống sau khi đã nhận ra điều cần sửa."
+    },
+    {
+      "position": 6,
+      "title": "Khi không còn nhận ra con đường trở về",
+      "interpretation": "Khi con người không chịu nhận ra sai lầm, họ có thể tiếp tục hành động dựa trên những nhận định đã không còn đúng. Một người cố bảo vệ quyết định sai vì sợ mất thể diện. Một tổ chức tiếp tục chiến lược thất bại chỉ vì đã đầu tư quá nhiều nguồn lực. Sai lầm chưa phải điều nguy hiểm nhất."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.md",
+    "sha256": "418ab8c21d8f551e5e8aafaf0294cf532954429cba93f469afa1eb182628871d"
+  }
+}

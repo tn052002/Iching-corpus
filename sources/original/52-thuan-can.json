@@ -1,0 +1,61 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết dừng lại",
+    "artwork": "52.webp",
+    "naturalImage": "Núi nối tiếp núi, vững vàng và tĩnh lặng.",
+    "symbolicInterpretation": "Những ngọn núi đứng vững và tĩnh lặng giữa các chuyển động xung quanh. Không phải mọi tác động bên ngoài đều cần được đáp lại ngay.",
+    "coreMeaning": "Biết dừng giúp con người giữ sự tự chủ, ổn định tâm trí và không bị hoàn cảnh cuốn đi. Nghỉ ngơi cũng có thể tạo điều kiện cho hành động sáng suốt.",
+    "shadow": "Nhưng đứng yên không phải lúc nào cũng đúng. Điều quan trọng là phân biệt lúc cần dừng với lúc đã có đủ điều kiện để bước tiếp.",
+    "distilledWisdom": "Biết dừng là không để mọi tác động bên ngoài lập tức trở thành một mệnh lệnh buộc ta phải hành động."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng từ bước chân đầu tiên",
+      "interpretation": "Khi nhận ra dấu hiệu bất lợi, dừng sớm thường dễ hơn sửa chữa sau khi hậu quả đã xuất hiện. Nhưng biết dừng không đồng nghĩa với sợ mọi bước tiến. Sự tự chủ bắt đầu từ khả năng lựa chọn hành động, thay vì chỉ phản ứng theo thói quen."
+    },
+    {
+      "position": 2,
+      "title": "Biết giới hạn của việc ngăn người khác",
+      "interpretation": "Trong đời sống, ta có thể khuyên một người thân, góp ý cho cộng sự hoặc cảnh báo về một lựa chọn thiếu phù hợp. Nhưng không phải mọi lời khuyên đều được tiếp nhận. Sự quan tâm dễ trở thành đau khổ khi con người tin rằng mình có trách nhiệm quyết định thay người khác."
+    },
+    {
+      "position": 3,
+      "title": "Đừng biến sự kiềm chế thành dồn nén",
+      "interpretation": "Một người có thể kìm nén cảm xúc đến mức trở nên căng thẳng. Có thể từ chối mọi thay đổi vì sợ mất sự ổn định. Nhưng sự tự chủ không phải là triệt tiêu cảm xúc hoặc phủ nhận nhu cầu chính đáng. Điều cần thiết là hiểu và điều hòa chúng."
+    },
+    {
+      "position": 4,
+      "title": "Giữ mình trước khi muốn thay đổi bên ngoài",
+      "interpretation": "Một cuộc tranh luận có thể lắng xuống khi một bên không còn muốn hơn thua. Một tình thế căng thẳng có thể bớt nguy hiểm khi ta giữ được sự bình tĩnh. Không phải lúc nào ta cũng thay đổi được hoàn cảnh, nhưng ta có thể học cách không để hoàn cảnh điều khiển mình."
+    },
+    {
+      "position": 5,
+      "title": "Thận trọng trong lời nói",
+      "interpretation": "Một lời thiếu cân nhắc có thể tạo nên hiểu lầm kéo dài. Một lời đúng nhưng nói sai lúc cũng có thể gây tổn thương. Giữ lời không có nghĩa là luôn im lặng. Đó là khả năng suy xét điều cần nói, cách nói và thời điểm thích hợp."
+    },
+    {
+      "position": 6,
+      "title": "Sự tĩnh tại của người trưởng thành",
+      "interpretation": "Một người trưởng thành có thể nghe ý kiến trái chiều mà không lập tức phản bác. Có thể đứng trước cơ hội hấp dẫn mà vẫn bình tĩnh xem xét. Họ không thiếu cảm xúc hay ý chí. Họ chỉ không để mỗi cảm xúc và ham muốn lập tức chi phối hành động."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.md",
+    "sha256": "d39c1e9b2aaa50f71cc3effdba2b4bef4a92b2832769191eed51a3f3e3ce789d"
+  }
+}

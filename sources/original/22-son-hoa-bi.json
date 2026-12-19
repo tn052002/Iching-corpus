@@ -1,0 +1,61 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi vẻ đẹp cần có chiều sâu",
+    "artwork": "22.webp",
+    "naturalImage": "Lửa sáng dưới chân núi, soi rõ những đường nét vốn chìm trong bóng tối.",
+    "symbolicInterpretation": "Ánh lửa dưới chân núi soi rõ những đường nét vốn chìm trong bóng tối. Vẻ đẹp giúp những giá trị đã có được biểu hiện rõ ràng hơn.",
+    "coreMeaning": "Cách trình bày, ứng xử và chăm chút hình thức có thể làm đời sống đẹp hơn. Chúng có giá trị khi giúp người khác nhận ra điều chân thực bên trong.",
+    "shadow": "Nhưng hình thức cũng có thể che giấu sự trống rỗng. Trau chuốt vẻ ngoài không thay thế được việc xây dựng giá trị thực chất.",
+    "distilledWisdom": "Cái đẹp có ý nghĩa sâu xa khi giúp phẩm chất và sự thật được biểu hiện rõ ràng hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chọn sự giản dị phù hợp",
+      "interpretation": "Một người có thể chọn làm tốt công việc thay vì tìm cách thể hiện địa vị. Một sản phẩm có thể hữu ích nhờ tính đơn giản hơn những chi tiết trang trí cầu kỳ. Giá trị không nhất thiết tăng lên khi hình thức trở nên lớn lao hơn."
+    },
+    {
+      "position": 2,
+      "title": "Hình thức cần phụ thuộc vào nội dung",
+      "interpretation": "Nếu chỉ chăm chút hình thức mà không có nội dung tương xứng, sự trang sức dễ trở thành vô nghĩa. Trong viết lách, câu chữ đẹp phải phục vụ ý tưởng. Trong giao tiếp, cách nói khéo phải đi cùng lòng thành. Hình thức tốt không cạnh tranh với nội dung, mà giúp nội dung được thể hiện trọn vẹn hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để vẻ đẹp làm mờ nguyên tắc",
+      "interpretation": "Khi được yêu mến hoặc ngưỡng mộ, con người dễ muốn tiếp tục làm những điều đem lại sự tán thưởng. Nhưng sự công nhận bên ngoài không nên trở thành tiêu chuẩn quyết định mọi hành động. Cái đẹp chỉ bền vững khi không làm con người rời xa điều chính đáng."
+    },
+    {
+      "position": 4,
+      "title": "Sự chân thành quý hơn trang sức",
+      "interpretation": "Có những điều tốt đẹp xuất hiện dưới hình thức không quen thuộc, khiến con người dễ hiểu sai. Một lời đề nghị chân thành có thể thiếu vẻ ngoài hấp dẫn. Một người đáng tin chưa chắc giỏi thể hiện bản thân. Đừng để vẻ ngoài quyết định toàn bộ cách ta đánh giá con người và sự việc."
+    },
+    {
+      "position": 5,
+      "title": "Lễ vật giản dị, lòng thành sâu sắc",
+      "interpretation": "Một hành động thiết thực có thể quý hơn nghi lễ lớn nhưng thiếu lòng thành. Điều quan trọng không phải là giá trị vật chất của hình thức, mà là phẩm chất được thể hiện qua đó. Sự giản dị không làm điều tốt đẹp kém giá trị khi bên trong có lòng thành thực sự."
+    },
+    {
+      "position": 6,
+      "title": "Vẻ đẹp cao nhất là sự chân thực",
+      "interpretation": "Khi hiểu rõ giá trị của một điều, con người không còn cần thêm quá nhiều hình thức để chứng minh. Một lời nói chân thành có thể sâu sắc hơn những câu văn hoa mỹ. Một cách sống nhất quán có thể đáng quý hơn hình ảnh được xây dựng công phu."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.md",
+    "sha256": "a7fd0b4b7a81e7ac3c464b94d7efd33fb2f9b17394f5ca5ce4339eabb73e3506"
+  }
+}

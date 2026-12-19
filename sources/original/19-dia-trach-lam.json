@@ -1,0 +1,61 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết đến gần",
+    "artwork": "19.webp",
+    "naturalImage": "Đất bao bọc đầm, hướng xuống mặt nước.",
+    "symbolicInterpretation": "Đất ôm lấy mặt đầm, tạo điều kiện cho sức sống phát triển. Sự tiếp cận và nâng đỡ có thể giúp những khả năng mới dần thành hình.",
+    "coreMeaning": "Đến gần người khác là cơ hội để hiểu, chăm sóc và dẫn dắt họ. Người có trách nhiệm tạo điều kiện cho người khác phát triển thay vì chỉ sử dụng vị thế của mình.",
+    "shadow": "Nhưng đến gần không đồng nghĩa với thấu hiểu. Nếu thiếu lắng nghe và tôn trọng, sự dẫn dắt có thể cản trở quá trình trưởng thành riêng của người khác.",
+    "distilledWisdom": "Người dẫn dắt sáng suốt biết tận dụng thời kỳ thuận lợi để giúp người khác trưởng thành và chuẩn bị cho những thay đổi về sau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đến gần bằng lòng chân thành",
+      "interpretation": "Muốn giúp người khác, trước tiên cần hiểu hoàn cảnh và nhu cầu của họ. Nếu chỉ đưa ra điều mình cho là tốt mà không lắng nghe, sự quan tâm có thể trở thành áp đặt. Đến gần có ý nghĩa khi con người thực sự muốn hiểu và nâng đỡ, không chỉ muốn người khác làm theo mình."
+    },
+    {
+      "position": 2,
+      "title": "Cùng nhau phát triển",
+      "interpretation": "Khi có lòng tin, người dẫn dắt và người được nâng đỡ có thể cùng phát triển. Một người thầy giỏi không chỉ truyền đạt kiến thức. Họ còn học từ những câu hỏi và trải nghiệm của học trò. Sự dẫn dắt tốt đẹp không chỉ giúp một bên tiến bộ, mà còn khiến cả hai cùng trưởng thành."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng lời ngọt ngào để thu phục",
+      "interpretation": "Một người có thể dùng lời khen, sự chiều chuộng hoặc những hứa hẹn hấp dẫn để được yêu mến. Nhưng nếu thiếu sự chân thành và trách nhiệm, lòng tin khó bền vững. Được người khác yêu mến không quan trọng bằng việc trở thành người thực sự đáng tin."
+    },
+    {
+      "position": 4,
+      "title": "Đến gần đúng mức",
+      "interpretation": "Có những người chỉ cần một lời khích lệ hoặc không gian để tự giải quyết vấn đề. Sự gần gũi thiếu giới hạn có thể khiến người khác cảm thấy bị kiểm soát. Quan tâm đúng mực không phải là luôn ở bên cạnh, mà là hiện diện theo cách người khác thực sự cần."
+    },
+    {
+      "position": 5,
+      "title": "Dẫn dắt bằng trí tuệ",
+      "interpretation": "Nếu cố kiểm soát từng chi tiết, họ có thể khiến cả tập thể phụ thuộc vào mình. Dẫn dắt bằng trí tuệ không phải là quyết định thay tất cả, mà là giúp người khác có đủ năng lực để đưa ra những quyết định tốt."
+    },
+    {
+      "position": 6,
+      "title": "Nâng đỡ bằng lòng rộng lượng",
+      "interpretation": "Người biết nâng đỡ có thể giúp đỡ, chia sẻ và trao lại trách nhiệm để người khác tự trưởng thành. Lòng rộng lượng không tạo ra lệ thuộc, mà làm cho sự phát triển có thể tiếp tục. Đỉnh cao của sự nâng đỡ là giúp người khác đủ vững vàng để không còn luôn cần đến mình."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.md",
+    "sha256": "5f098fee0a2c0c06c4f72fce0af6f1e554992851e3e05abf36c1aa2e607b98e5"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi sự chân thành tạo nên giao cảm",
+    "artwork": "31.webp",
+    "naturalImage": "Đầm ở trên núi.",
+    "symbolicInterpretation": "Đầm trên núi, hơi nước và khí núi giao hòa. Những yếu tố khác nhau có thể đáp lại và làm thay đổi nhau.",
+    "coreMeaning": "Con người có khả năng cảm nhận và ảnh hưởng lẫn nhau. Sự rung động chân thành có thể mở ra kết nối khi đi cùng lòng tôn trọng và khả năng lắng nghe.",
+    "shadow": "Nhưng cảm xúc mạnh không tự bảo đảm một mối quan hệ bền vững. Sự hấp dẫn nhất thời cần được phân biệt với lòng chân thành và trách nhiệm lâu dài.",
+    "distilledWisdom": "Giao cảm chân thực không chỉ là cảm thấy gần gũi, mà là đủ cởi mở để hiểu và tôn trọng con người thật của nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Rung động vừa khởi",
+      "interpretation": "Một rung động vừa xuất hiện chưa đủ để quyết định hành động. Không phải mọi cảm xúc đều cần được lập tức làm theo. Biết nhận ra cảm xúc mà chưa vội hành động là bước đầu của sự tự chủ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để cảm xúc lôi kéo",
+      "interpretation": "Bắp chân dễ chuyển động theo bước chân, gợi trạng thái phản ứng trước tác động bên ngoài. Khi bị cảm xúc thôi thúc, con người có thể quyết định quá sớm. Có những rung động cần thời gian để hiểu rõ trước khi trở thành hành động."
+    },
+    {
+      "position": 3,
+      "title": "Đừng mù quáng chạy theo",
+      "interpretation": "Một mối quan hệ có thể hấp dẫn nhưng không phù hợp. Một xu hướng được nhiều người theo đuổi chưa chắc đáng để ta đánh đổi nguyên tắc. Cảm xúc giúp ta nhận ra điều mình quan tâm, nhưng không nên thay thế toàn bộ sự suy xét."
+    },
+    {
+      "position": 4,
+      "title": "Giữ lòng chân thành giữa những dao động",
+      "interpretation": "Người có lòng chân thành và nguyên tắc rõ ràng dễ tạo lòng tin hơn người liên tục thay đổi vì cảm xúc. Muốn tạo nên sự gắn bó sâu sắc, trước hết cần giữ được sự nhất quán và chân thực trong lòng mình."
+    },
+    {
+      "position": 5,
+      "title": "Cảm ứng mà không bị chi phối",
+      "interpretation": "Một người có thể quan tâm sâu sắc mà vẫn tôn trọng tự do của người khác. Sự gắn bó trưởng thành không cần liên tục thể hiện bằng cảm xúc mạnh, mà được nhận ra qua lòng tin và sự ổn định."
+    },
+    {
+      "position": 6,
+      "title": "Đừng chỉ cảm ứng bằng lời nói",
+      "interpretation": "Lời nói có thể tạo ảnh hưởng và lay động người khác, nhưng khả năng nói khéo chưa chắc đi cùng lòng thành. Sức ảnh hưởng của lời nói cần được nhìn nhận cùng sự chân thực của người nói."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.md",
+    "sha256": "5305725fa10390f4e5c4c73f60be4a9ea71596cd649007d8e4e972571dce9482"
+  }
+}

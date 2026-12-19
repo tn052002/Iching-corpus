@@ -1,0 +1,61 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi điều bất ngờ bước vào cuộc đời",
+    "artwork": "44.webp",
+    "naturalImage": "Gió chuyển động dưới bầu trời.",
+    "symbolicInterpretation": "Gió lặng lẽ đi vào những khoảng không dưới bầu trời. Một sức ảnh hưởng mới có thể xuất hiện ngay giữa những điều tưởng như đã ổn định.",
+    "coreMeaning": "Một người, cơ hội hoặc sự gặp gỡ bất ngờ có thể làm đời sống phong phú hơn và mở ra hướng đi chưa từng nghĩ tới.",
+    "shadow": "Nhưng hấp dẫn ban đầu không bảo đảm phù hợp lâu dài. Cần phân biệt điều đáng đón nhận với điều không nên để bước quá sâu vào cuộc sống.",
+    "distilledWisdom": "Cấu nhắc đến hai chiều trách nhiệm: biết điều gì đang đến với mình và biết mình đang đưa điều gì vào cuộc sống của người khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ từ lúc ảnh hưởng còn nhỏ",
+      "interpretation": "Có những thói quen lúc đầu chỉ là một lần ngoại lệ. Một sự nhượng bộ nhỏ có thể dần trở thành điều không thể rút lại. Một mối quan hệ thiếu rõ ràng có thể phát triển thành sự ràng buộc phức tạp. Nó nhắc rằng việc đặt giới hạn thường dễ dàng nhất ở lúc bắt đầu."
+    },
+    {
+      "position": 2,
+      "title": "Biết giữ điều thuộc phạm vi của mình",
+      "interpretation": "Không phải mối liên hệ nào cũng nên mở rộng. Có những điều cần được chăm sóc, thử thách và hiểu rõ trước khi chia sẻ với nhiều người. Một ý tưởng mới cần thời gian để thành hình. Một kế hoạch chưa vững có thể bị làm hỏng bởi sự chú ý quá sớm."
+    },
+    {
+      "position": 3,
+      "title": "Khi tiến không được, lui cũng khó",
+      "interpretation": "Một người không thể ngồi yên vì đau đớn, nhưng cũng không thể bước đi dễ dàng. Đây là hình tượng của sự lúng túng khi đã chịu tác động của một hoàn cảnh mà chưa tìm được cách ứng xử thích hợp. Có lúc ta biết mình không nên tiến thêm, nhưng lòng vẫn bị lôi kéo."
+    },
+    {
+      "position": 4,
+      "title": "Cơ hội không chờ mãi một người",
+      "interpretation": "Có những cơ hội bị bỏ lỡ vì thiếu sự quan tâm cần thiết. Một mối liên hệ có thể mất đi khi người ta chỉ nghĩ đến quyền sở hữu mà không biết nuôi dưỡng. Khi điều mong muốn không còn, hành động nóng nảy để giành lại thường khiến tình thế tệ hơn."
+    },
+    {
+      "position": 5,
+      "title": "Giữ phẩm chất và đón nhận điều đúng thời",
+      "interpretation": "Khi phẩm chất đã được nuôi dưỡng và hoàn cảnh gặp đúng thời, những khả năng ngoài dự tính có thể xuất hiện. Nó diễn tả phần bất ngờ của thời vận — điều con người không thể hoàn toàn điều khiển. Ta có thể chuẩn bị bản thân, nhưng không thể ra lệnh cho cơ hội xuất hiện."
+    },
+    {
+      "position": 6,
+      "title": "Khi cuộc gặp chỉ còn là sự va chạm",
+      "interpretation": "Có những mối quan hệ đi đến giai đoạn cả hai đều không còn khả năng lắng nghe. Dù không ai cố ý gây hại, cách tiếp xúc ấy cũng khó đem lại sự hòa hợp. Một cuộc gặp không dẫn tới gắn bó vẫn có thể khép lại mà không gây thêm lỗi lầm."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.md",
+    "sha256": "4821bda669a2f329d4c118a509fce17d9138f63168d02422c56136a877f4da1a"
+  }
+}

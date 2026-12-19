@@ -1,0 +1,61 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi biến cố đánh thức con người",
+    "artwork": "51.webp",
+    "naturalImage": "Sấm nối tiếp sấm.",
+    "symbolicInterpretation": "Tiếng sấm bất ngờ làm mọi vật rung chuyển, phá vỡ sự yên tĩnh quen thuộc. Một biến cố có thể khiến những điều từng bị bỏ qua hiện ra.",
+    "coreMeaning": "Những cú sốc buộc con người đối diện điều chưa chuẩn bị. Chúng cũng có thể mở ra cơ hội tự nhìn lại, nhận ra điều quan trọng và thay đổi cách sống.",
+    "shadow": "Nhưng sợ hãi có thể làm ta mất phương hướng. Giá trị của sự thức tỉnh không nằm ở bản thân biến cố, mà ở cách ta hiểu và ứng xử sau đó.",
+    "distilledWisdom": "Bản lĩnh trước biến cố không phải là không sợ hãi, mà là biết chuyển sự sợ hãi thành tỉnh táo và hành động có trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Từ sợ hãi đến bình tĩnh",
+      "interpretation": "Một người đứng trước công việc mới có thể lo mình chưa đủ năng lực. Nhưng chính sự lo lắng ấy khiến họ chuẩn bị cẩn thận và học hỏi nghiêm túc hơn. Điều quan trọng là con người có thể vượt qua phản ứng ban đầu để hành động sáng suốt. Nỗi sợ có thể đánh thức sự thận trọng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đuổi theo những gì tạm thời mất đi",
+      "interpretation": "Khi đánh mất tiền bạc, địa vị hoặc một điều từng đem lại cảm giác an toàn, con người thường muốn nhanh chóng lấy lại. Nhưng hành động trong hoảng loạn có thể khiến tổn thất lớn hơn. “Bảy ngày” gợi sự trở lại theo chu kỳ, không phải một thời hạn bảo đảm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để sợ hãi làm mình tê liệt",
+      "interpretation": "Có người lại đứng yên vì sợ mắc sai lầm. Nhưng sự bất động kéo dài cũng có thể gây tổn thất khi hoàn cảnh đòi hỏi quyết định. Bình tĩnh không phải là không hành động, mà là hành động sau khi đã nhìn rõ điều thực sự cần thiết."
+    },
+    {
+      "position": 4,
+      "title": "Khi sức mạnh bị sa lầy",
+      "interpretation": "Một người có thể đầy nhiệt huyết nhưng thiếu phương hướng. Một tập thể có thể liên tục hành động trong khủng hoảng mà không giải quyết được nguyên nhân. Càng nóng lòng, họ càng dễ mắc kẹt. Khi hành động không còn giúp tình thế tiến triển, điều cần thay đổi có thể không phải mức độ nỗ lực, mà là phương pháp."
+    },
+    {
+      "position": 5,
+      "title": "Giữ trung đạo giữa những biến động liên tiếp",
+      "interpretation": "Một người lãnh đạo trong khủng hoảng không nhất thiết phải có ngay mọi câu trả lời. Nhưng họ cần tránh để sự hoảng loạn lan rộng và khiến tập thể đánh mất phương hướng. Giữa biến động, giữ được điều cốt lõi và tiếp tục làm tốt trách nhiệm là một dạng sức mạnh."
+    },
+    {
+      "position": 6,
+      "title": "Học từ biến cố của người khác",
+      "interpretation": "Một người có thể thay đổi thói quen sau khi nhìn thấy hậu quả của sự chủ quan. Điều cần thiết không phải là sống trong lo sợ, mà là biết nhận ra dấu hiệu và chuẩn bị trước. Người sáng suốt không cần chờ biến cố trực tiếp xảy đến mới học được bài học từ nó."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.md",
+    "sha256": "a71d0286bc5171f4bb95e426f3bc288d95da1f2a504b75fee0a5de25edcb5cce"
+  }
+}

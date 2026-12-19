@@ -1,0 +1,61 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi sự trưởng thành bắt đầu từ những bước nhỏ",
+    "artwork": "46.webp",
+    "naturalImage": "Một mầm cây nằm trong lòng đất.",
+    "symbolicInterpretation": "Mầm cây trong đất âm thầm mọc rễ, tích lũy sức sống rồi mới nhô lên. Sự đi lên bắt đầu từ những gì chưa ai nhìn thấy.",
+    "coreMeaning": "Trưởng thành cần nền tảng, thời gian và sự nuôi dưỡng. Năng lực, phẩm chất và khả năng chịu trách nhiệm có thể tiến bộ ngay cả khi vị thế bên ngoài chưa thay đổi.",
+    "shadow": "Đi lên không chỉ là đạt vị trí cao hơn. Một người có thể được thăng chức mà chưa đủ năng lực tương xứng với trách nhiệm mới.",
+    "distilledWisdom": "Điều nhỏ không nhất thiết phải mãi mãi nhỏ bé. Khi được thực hiện đúng cách và đủ lâu, nó trở thành nền móng cho điều lớn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi bước tiến được đón nhận",
+      "interpretation": "Không phải ai cũng bắt đầu hành trình trong sự tự tin tuyệt đối. Đôi khi ta chỉ dám bước tới vì có người tin rằng mình có thể làm được. Lòng tin của người khác có thể mở cánh cửa đầu tiên. Nhưng bước qua cánh cửa ấy, ta vẫn cần tự mình học hỏi và chứng minh."
+    },
+    {
+      "position": 2,
+      "title": "Lòng thành quan trọng hơn hình thức",
+      "interpretation": "Khi phát triển sự nghiệp, con người thường muốn thể hiện thật nhiều thành tựu để được công nhận. Nhưng trong những mối quan hệ lâu dài, sự chân thành và đáng tin thường quan trọng hơn những biểu hiện hào nhoáng. Một lời hứa được giữ đúng lúc có thể có giá trị hơn một bài phát biểu lớn."
+    },
+    {
+      "position": 3,
+      "title": "Khi con đường mở ra trước mắt",
+      "interpretation": "Một vị trí mới mở ra cũng đồng thời đặt ra những trách nhiệm mới. Một người vừa vượt qua kỳ thi vẫn cần học cách sử dụng tri thức. Một tập thể có cơ hội mở rộng vẫn phải chứng minh mình đủ khả năng vận hành."
+    },
+    {
+      "position": 4,
+      "title": "Sự tiến lên được đặt trong trật tự lớn hơn",
+      "interpretation": "Khi đạt vị trí cao hơn, ta cũng phải nhìn rõ những điều đã nâng đỡ mình. Một người trưởng thành không thể chỉ kể về công sức của bản thân mà bỏ quên gia đình, người thầy, cộng sự và những cơ hội được trao."
+    },
+    {
+      "position": 5,
+      "title": "Từng bậc mà lên",
+      "interpretation": "Trong đời sống, có những bước không thể bỏ qua: muốn được tín nhiệm phải biết chịu trách nhiệm; muốn lãnh đạo cần biết cộng tác; muốn dạy người khác phải có khả năng học hỏi. Vị trí càng lớn, phẩm chất giữ cho vị trí ấy bền vững càng cần được nuôi dưỡng."
+    },
+    {
+      "position": 6,
+      "title": "Khi khát vọng vươn lên trở nên mù quáng",
+      "interpretation": "Ta tiếp tục làm việc mà không biết mình đang phục vụ điều gì. Tiếp tục tìm kiếm địa vị dù điều đó khiến đời sống ngày càng nghèo nàn. Sự bền bỉ chỉ có giá trị khi gắn với điều chính đáng. Nếu phương hướng đã sai, việc cố gắng nhiều hơn có thể đưa ta xa hơn khỏi điều đáng sống."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.md",
+    "sha256": "e4f6eb910ff05a222956b4da65f6236e12a1d3f6c4653138466d3f7148e474ad"
+  }
+}

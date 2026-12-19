@@ -1,0 +1,61 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi sức mạnh vượt quá sức chịu đựng",
+    "artwork": "28.webp",
+    "naturalImage": "Đầm nằm trên cây.",
+    "symbolicInterpretation": "Sức nặng của đầm nước dồn lên cây, khiến thân cây phải chịu áp lực lớn. Khi tải trọng vượt quá sức chịu đựng, nền tảng có thể bị tổn hại.",
+    "coreMeaning": "Trách nhiệm và sức ép có thể vượt khỏi mức mà con người hoặc một tổ chức có thể gánh vác. Tình thế đặc biệt cần cách xử lý tương xứng.",
+    "shadow": "Nhưng sức ép lớn không nhất thiết dẫn đến thất bại. Điều nguy hiểm là không nhận ra giới hạn cho đến khi sức nặng làm gãy chính điều đang nâng đỡ nó.",
+    "distilledWisdom": "Đối diện trách nhiệm lớn cần cả lòng can đảm lẫn khả năng nhận ra sức chịu đựng thực tế của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thận trọng trước việc lớn",
+      "interpretation": "Khi đứng trước trách nhiệm lớn, những biện pháp bảo vệ nhỏ có thể ngăn tổn thất đáng kể. Trước việc quan trọng, sự thận trọng trong những chi tiết tưởng như không đáng kể thường là nền tảng của an toàn."
+    },
+    {
+      "position": 2,
+      "title": "Sức sống có thể trở lại từ điều cũ",
+      "interpretation": "Một người có thể tìm được động lực mới sau giai đoạn khó khăn. Một tổ chức lâu đời có thể phát triển khi tiếp nhận ý tưởng mới. Nhưng sức sống mới cần nền tảng phù hợp để tồn tại. Ngay khi điều cũ đã suy yếu, sự kết hợp đúng đắn vẫn có thể mở ra khả năng phát triển."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để trách nhiệm làm gãy nền tảng",
+      "interpretation": "Con người có thể quá tin vào sức mình, tiếp tục nhận thêm trách nhiệm dù nền tảng đã suy yếu. Khi ấy, kiên trì có thể trở thành nguyên nhân của sụp đổ. Biết gánh vác là năng lực."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố để gánh vác đúng mức",
+      "interpretation": "Một người có thể cần thêm hỗ trợ. Một tổ chức phải cải thiện cách vận hành trước khi tiếp tục mở rộng. Nhưng nếu vẫn theo đuổi quá nhiều mục tiêu cùng lúc, sự ổn định mới có thể lại bị đe dọa. Muốn gánh vác lâu dài, cần củng cố năng lực thực tế thay vì chỉ dựa vào ý chí."
+    },
+    {
+      "position": 5,
+      "title": "Đừng nhầm vẻ ngoài hồi sinh với sức sống thực sự",
+      "interpretation": "Một tổ chức có thể tạo hình ảnh phát triển mà chưa sửa nền tảng. Một người có thể tạm thời lấy lại sự hứng khởi nhưng chưa giải quyết nguồn gốc kiệt sức. Sự thay đổi bề ngoài chưa đủ chứng minh sức sống đã thực sự được khôi phục."
+    },
+    {
+      "position": 6,
+      "title": "Đừng xem nhẹ cái giá của sự hy sinh",
+      "interpretation": "Có những sự hy sinh xuất phát từ trách nhiệm chính đáng nhưng vẫn dẫn đến tổn thất. Lòng can đảm đáng quý, nhưng không nên biến việc chịu đựng đến kiệt sức thành tiêu chuẩn duy nhất của trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.md",
+    "sha256": "86520fcd644ececf61d93a35d149f47fb5b327a10253f2bfe20d9446987a3fc0"
+  }
+}

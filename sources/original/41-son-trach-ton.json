@@ -1,0 +1,61 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi bớt đi là một cách trưởng thành",
+    "artwork": "41.webp",
+    "naturalImage": "Núi ở trên đầm.",
+    "symbolicInterpretation": "Núi ở trên đầm, gợi hình ảnh bớt nơi này để bồi đắp nơi khác. Một phần giảm đi có thể giúp điều khác được nuôi dưỡng.",
+    "coreMeaning": "Giá trị không nhất thiết tăng lên khi ta sở hữu nhiều hơn. Giảm bớt những thứ không cần thiết có thể bảo vệ thời gian, nguồn lực và những điều quan trọng.",
+    "shadow": "Nhưng giảm bớt không có nghĩa là càng ít càng tốt. Cần hiểu mình đang bớt điều gì, vì mục đích nào và sự cắt giảm ấy ảnh hưởng đến ai.",
+    "distilledWisdom": "Trí tuệ của Tổn nằm ở khả năng phân biệt điều nên giảm bớt với điều cần được gìn giữ để cuộc sống tiếp tục phát triển lành mạnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp người khác mà biết lượng sức",
+      "interpretation": "Sự giúp đỡ có giá trị khi không làm mất nền tảng trách nhiệm của bản thân. Cho đi đúng đắn cần cả lòng tốt lẫn khả năng nhận ra giới hạn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng tự làm suy yếu mình",
+      "interpretation": "Có những lúc sự giúp đỡ không đòi hỏi ta phải hy sinh thêm. Một người có thể hỗ trợ bằng tri thức, kinh nghiệm hoặc lời khuyên thay vì gánh thay trách nhiệm. Nâng đỡ người khác không nhất thiết phải khiến bản thân trở nên thiếu thốn."
+    },
+    {
+      "position": 3,
+      "title": "Bớt đi để tạo nên sự gắn kết",
+      "interpretation": "Không phải càng nhiều mối gắn bó thì càng tốt. Đôi khi, những quan hệ thực sự phù hợp cần không gian để phát triển. Biết chọn điều quan trọng có thể giúp sự gắn bó sâu sắc hơn thay vì chỉ rộng hơn."
+    },
+    {
+      "position": 4,
+      "title": "Giảm bớt điều gây hại",
+      "interpretation": "Điều cần bỏ đi đôi khi chính là thói quen hoặc cách hành xử đang khiến ta suy yếu. Từ bỏ điều gây hại không phải là mất mát, mà là tạo điều kiện để sức sống được phục hồi."
+    },
+    {
+      "position": 5,
+      "title": "Biết tiếp nhận điều tốt đẹp",
+      "interpretation": "Khi không còn bị những điều dư thừa chi phối, con người dễ nhận ra và tiếp nhận sự hỗ trợ cần thiết. Biết bớt đi đôi khi là điều kiện để nhận được nhiều giá trị thực sự hơn."
+    },
+    {
+      "position": 6,
+      "title": "Từ sự tiết giảm đến khả năng nâng đỡ",
+      "interpretation": "Có lúc con người không còn cần tiếp tục giảm bớt, mà đã có thể tạo ra giá trị cho người khác. Mục đích cuối cùng của sự tiết giảm không phải sống thiếu thốn, mà là sử dụng nguồn lực sáng suốt hơn."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.md",
+    "sha256": "211d77bf4926663dd174ca568367e07340a9b5be3b1dbd4a6619833d800fd7fb"
+  }
+}

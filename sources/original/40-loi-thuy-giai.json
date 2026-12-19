@@ -1,0 +1,61 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi đã qua hiểm trở, hãy học cách buông xuống",
+    "artwork": "40.webp",
+    "naturalImage": "Sấm vang, mưa xuống.",
+    "symbolicInterpretation": "Sấm vang, mưa xuống, những sức mạnh dồn nén được giải phóng. Sau một thời kỳ căng thẳng, sự lưu thông có thể trở lại.",
+    "coreMeaning": "Khi khó khăn dần qua đi, con người có cơ hội tháo gỡ ràng buộc, xử lý những vấn đề còn lại và khôi phục nhịp sống bình thường.",
+    "shadow": "Nhưng thoát khỏi khó khăn chưa phải kết thúc mọi trách nhiệm. Nếu không sửa nguyên nhân hoặc buông những căng thẳng cũ, sự giải thoát khó đem lại ổn định lâu dài.",
+    "distilledWisdom": "Giải quyết khó khăn đúng đắn không chỉ là chấm dứt nguy hiểm, mà còn là giúp đời sống có thể trở lại trạng thái lành mạnh hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng tạo thêm vấn đề khi khó khăn vừa qua",
+      "interpretation": "Điều cần thiết là giữ sự ổn định, tránh những hành động không cần thiết. Khi tình thế vừa tốt lên, không nhất thiết phải lập tức làm điều lớn; đôi khi giữ bình yên đã là một kết quả đáng quý."
+    },
+    {
+      "position": 2,
+      "title": "Giải quyết nguồn gốc gây rối",
+      "interpretation": "Khi đã phát hiện những yếu tố gây bất ổn, việc giải quyết cần dựa trên sự ngay thẳng, không dùng thủ đoạn để đạt kết quả. Tháo gỡ vấn đề cần nhìn đúng nguyên nhân và giữ sự công bằng trong cách xử lý."
+    },
+    {
+      "position": 3,
+      "title": "Địa vị phải tương xứng với phẩm chất",
+      "interpretation": "Khi địa vị và phẩm chất không tương xứng, đặc quyền thiếu trách nhiệm dễ tạo ra mâu thuẫn. Vị trí cao không tự động khiến người ta xứng đáng; năng lực và cách hành xử phải theo kịp quyền hạn được trao."
+    },
+    {
+      "position": 4,
+      "title": "Buông ràng buộc nhỏ để đón lòng tin lớn",
+      "interpretation": "Khi biết buông những quan hệ hoặc thói quen đang cản trở, ta có thể mở đường cho sự hợp tác đáng tin. Buông một ràng buộc không còn phù hợp có thể là điều kiện để lòng tin mới được hình thành."
+    },
+    {
+      "position": 5,
+      "title": "Giải phóng mình khỏi điều thiếu chính đáng",
+      "interpretation": "Người có trách nhiệm không chỉ yêu cầu người khác thay đổi, mà phải tự thay đổi những điều sai trong cách hành xử của mình. Sự sửa đổi chân thành được chứng minh bằng hành động, không chỉ bằng lời tuyên bố đã thay đổi."
+    },
+    {
+      "position": 6,
+      "title": "Loại bỏ trở ngại cuối cùng",
+      "interpretation": "Có những vấn đề tưởng đã kết thúc nhưng vẫn còn nguyên nhân tiềm ẩn. Buông bỏ điều cũ không có nghĩa là bỏ qua những nguyên nhân vẫn còn khả năng gây hại. Việc tháo gỡ cần được hoàn tất đúng mức để bất ổn không tái diễn."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.md",
+    "sha256": "f784ea4e6c1ab7f31286d7babc5eb6699fe94429ab0b998a01b0be842e20b42b"
+  }
+}
