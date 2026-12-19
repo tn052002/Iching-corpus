@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết lùi khỏi những việc người thân đã tự lo được",
+    "coreMeaning": "Khi người thân đã đủ sức tự thu xếp mà bạn vẫn đứng ra quyết định, một chuyện nhỏ trong nhà cũng dễ thành cuộc giằng co xem ai có quyền làm theo ý mình. Lùi khỏi phần việc họ đã tự lo được giúp bạn giữ tình thân và dành sức cho những lúc gia đình thực sự cần đến bạn.",
+    "shadow": "Bạn sợ bớt lo cho người nhà sẽ bị coi là vô tâm. Đến khi thấy công sức của mình không được trân trọng, bạn lại muốn mặc kệ mọi việc, kể cả phần chăm nom mà người thân vẫn đang trông cậy ở bạn.",
+    "distilledWisdom": "Bạn vẫn có thể chăm lo cho người thân dù không còn quyết định thay họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Càng bị nghi thiên vị, càng nên tránh đứng ra phân xử",
+      "interpretation": "Khi người trong nhà đã nghĩ bạn nghiêng về một phía, lời phân xử vội vàng dễ khiến họ thêm bất bình. Nếu chưa ai sẵn lòng nghe nhau, bạn càng cố dàn xếp, chuyện cũ càng dễ kéo thêm người vào cuộc."
+    },
+    {
+      "position": 2,
+      "title": "Bất đồng trong nhà không xóa đi lời hứa chăm nom",
+      "interpretation": "Bạn có thể rút khỏi cuộc tranh cãi về cách lo việc nhà mà vẫn giữ phần chăm sóc mình đã nhận. Người đang cần đến sự giúp đỡ ấy không đáng phải chịu thiệt vì những bất đồng trong gia đình."
+    },
+    {
+      "position": 3,
+      "title": "Đôi khi bạn lưu luyến cảm giác được cả nhà cần đến",
+      "interpretation": "Nếu người thân đã tự thu xếp ổn thỏa mà bạn vẫn khó chịu vì họ không hỏi ý mình, điều khiến bạn bận lòng có thể là vai trò quen thuộc trong nhà. Nhận ra nỗi hụt hẫng ấy giúp bạn thôi nhận việc thay họ."
+    },
+    {
+      "position": 4,
+      "title": "Trả quyền quyết định mà vẫn giữ sự gần gũi",
+      "interpretation": "Khi người thân muốn tự quyết một việc trong nhà, sự lạnh nhạt của bạn dễ khiến họ cảm thấy có lỗi vì đã lên tiếng. Sự tôn trọng thể hiện ở cách bạn giữ tình thân ngay cả khi họ làm khác ý mình."
+    },
+    {
+      "position": 5,
+      "title": "Bớt gánh vác khi bạn còn chọn được cách đỡ đần",
+      "interpretation": "Nếu việc lo cho cả nhà thường xuyên buộc bạn gác lại cả những nhu cầu thiết yếu của mình, đã đến lúc thu hẹp phần bạn đảm nhận. Khi còn sức, bạn dễ bàn với người thân về phần chăm lo mình có thể giữ lâu dài."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để chuyện hơn thua cũ định đoạt tình thân",
+      "interpretation": "Nếu mỗi lần hỏi han người nhà bạn đều đợi họ thừa nhận ai đã đúng, cuộc bất hòa vẫn còn chen vào giữa hai bên. Bạn được tự do chọn mức gần gũi mình muốn khi thôi lấy việc phân định đúng sai làm điều kiện."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "1.1"
+  }
+}

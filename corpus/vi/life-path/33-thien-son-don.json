@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Rời một con đường khi cái giá đã quá lớn",
+    "coreMeaning": "Muốn đi đến cùng một con đường, bạn phải dành cho nó một phần đời mình. Khi cái giá để đi tiếp là từ bỏ chính điều từng khiến bạn chọn con đường ấy, đổi hướng là lựa chọn đáng cân nhắc. Rời đi khi còn thời gian và sức lực giúp bạn giữ cơ hội sống theo điều mình coi trọng.",
+    "shadow": "Bạn dễ lấy số năm đã đi làm lý do để đi thêm nhiều năm nữa. Ở chiều ngược lại, một chặng đường khó nhọc dễ khiến bạn lầm tưởng điều mình hằng theo đuổi đã hết ý nghĩa chỉ vì hôm nay bạn quá mệt.",
+    "distilledWisdom": "Một con đường còn đáng đi khi điều bạn hướng tới vẫn xứng với phần đời phải dành cho nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng chọn vội hướng sống chỉ để thoát cảnh hiện tại",
+      "interpretation": "Khi đường lui còn hẹp, bất cứ lối nào đưa bạn ra khỏi cảnh bế tắc cũng dễ trở nên hấp dẫn. Một cam kết dài hạn chỉ để thoát nỗi ngột ngạt trước mắt có thể lấy mất những lựa chọn còn lại."
+    },
+    {
+      "position": 2,
+      "title": "Giữ điều từng khiến bạn chọn con đường ấy",
+      "interpretation": "Có những lúc chính cách sống bạn đã chọn lại khiến bạn ngày càng xa điều mình theo đuổi. Nếu từng chọn một con đường vì quý sự tự do, bạn vẫn có thể trung thành với ước nguyện ấy bằng cách rời con đường đó."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để một hình dung cũ về tương lai giữ chân bạn",
+      "interpretation": "Đôi khi điều bạn tiếc nhất khi đổi hướng là hình ảnh con người mình từng tin sẽ trở thành. Hình ảnh ấy càng đẹp, bạn càng dễ quên cân nhắc xem mình còn muốn sống những ngày bình thường của cuộc đời ấy hay không."
+    },
+    {
+      "position": 4,
+      "title": "Tôn trọng người từng cùng bạn chọn một hướng đi",
+      "interpretation": "Khi bạn đổi hướng, người từng tính chuyện tương lai cùng bạn cần biết những dự định chung nào còn giữ được. Nói rõ điều đã thay đổi là cách bạn tôn trọng quyền lựa chọn của họ và quãng đời đã đi cùng nhau."
+    },
+    {
+      "position": 5,
+      "title": "Đổi hướng khi bạn còn thời gian gây dựng lại",
+      "interpretation": "Bạn vẫn có thể đi tiếp nhiều năm trên một con đường đã thôi phù hợp. Điều đáng cân nhắc là sau những năm ấy, bạn còn đủ thời gian và sức lực để bắt đầu cuộc sống mình thực sự muốn hay không."
+    },
+    {
+      "position": 6,
+      "title": "Sống cuộc đời mới mà không cần chứng minh mình đã đúng",
+      "interpretation": "Nếu mọi cột mốc trên đường mới đều phải chứng tỏ việc rời đường cũ là sáng suốt, bạn vẫn bị lựa chọn năm xưa chi phối. Bạn tự do hơn khi được chọn cả những điều bình dị chẳng đủ gây ấn tượng với ai."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "1.1"
+  }
+}

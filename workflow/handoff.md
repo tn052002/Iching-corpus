@@ -1,7 +1,7 @@
-# 32 · Lôi Phong Hằng · v1.1
+# 33 · Thiên Sơn Độn · v1.1
 
-Lượt 0 · PASS G1–G8 · 32/64 hoàn thành. Claim c75358aefb20f5760d0e645d84c1a18bf5af77f6.
+Lượt 0 · PASS G1–G8 · 33/64 hoàn thành. Claim 9a2c00b104cba397c02f39b9123a46c961643d5c.
 
-Sáu bản corpus/vi/{career,love,family,finance,self,life-path}/32-loi-phong-hang.json đạt schema và finish 32. Không còn mục phải sửa ở quẻ 32. Hàng đợi vẫn bật, 33 chờ Actions.
+Sáu bản corpus/vi/{career,love,family,finance,self,life-path}/33-thien-son-don.json đạt schema và finish 33. Không còn mục cần sửa. Hàng đợi vẫn bật, 34 chờ Actions.
 
-[Nhật ký và rà chéo nhóm 25–32](review-log/32.md) ghi các ý gần nhau để xem lại khi rà toàn tập, nhất là finance 29.4/31.4, family 26.5/27.3, love 30/31 và life-path 29/31.4. Giữ lưu ý về mở câu đúc kết family 18, 22, 23. Không sửa các quẻ trước.
+[Nhật ký 33](review-log/33.md) phân biệt cam kết đáng giữ với quyến luyến, thời điểm rút với sự tự do sau khi rút. Khi rà nhóm 33–40, lưu ý Độn 33 và Kiển 39. Bảo lưu các lưu ý rà toàn tập ở [nhật ký 32](review-log/32.md).

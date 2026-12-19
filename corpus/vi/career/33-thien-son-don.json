@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết lúc nào nên rút khỏi một công việc",
+    "coreMeaning": "Càng dồn sức cứu một việc đã vượt khỏi khả năng xoay xở, bạn càng ít thời gian cho những việc thực sự cần đến mình. Khi điều kiện để đạt kết quả đã mất mà bạn vẫn cố theo đuổi chỉ để giữ uy tín, chính chất lượng công việc của bạn sẽ chịu thiệt. Rút khỏi phần việc ấy đúng lúc giúp bạn giữ sức cho những trách nhiệm còn đáng nhận.",
+    "shadow": "Sợ mang tiếng bỏ cuộc, bạn dễ nhận cả những việc mình không còn đủ quyền quyết định để làm đến nơi đến chốn. Nhưng nếu bỏ ngang mà để người khác tự xoay xở với lời hứa của mình, bạn cũng đánh mất chữ tín.",
+    "distilledWisdom": "Uy tín nằm ở kết quả bạn dám chịu trách nhiệm, kể cả khi phải xin rút."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa thêm khi việc cũ còn ngoài tầm giải quyết",
+      "interpretation": "Khi chưa thể tháo gỡ điều đang cản trở công việc, một lời hứa chắc chắn dễ khiến người khác dựa vào kết quả bạn chưa bảo đảm được. Nỗi nóng lòng lấy lại uy tín có thể làm lỡ cả phần việc của họ."
+    },
+    {
+      "position": 2,
+      "title": "Có những trách nhiệm vẫn còn khi bạn đổi vai trò",
+      "interpretation": "Bạn có lý do chính đáng để thôi đảm nhận một công việc. Nếu người khác vẫn dựa vào kết quả bạn đã giao, trách nhiệm nói rõ những sai sót bạn biết vẫn thuộc về bạn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhầm vị thế của mình với nhu cầu của công việc",
+      "interpretation": "Khi đã có người đủ sức làm thay, điều khiến bạn ngại rút lui đôi khi là cảm giác hụt hẫng vì ý kiến của mình sẽ bớt quan trọng. Giữ quyền quyết định vì lẽ ấy chỉ khiến người nhận việc khó làm tròn vai."
+    },
+    {
+      "position": 4,
+      "title": "Rời việc sao cho người tiếp nối biết họ nhận gì",
+      "interpretation": "Dù không còn muốn hợp tác, bạn vẫn có thể nói rõ phần việc đã xong và những khó khăn còn bỏ ngỏ. Người tiếp nối cần biết tình trạng thực của công việc để khỏi phải chịu trách nhiệm cho điều họ chưa từng được biết."
+    },
+    {
+      "position": 5,
+      "title": "Rút bớt việc khi bạn còn làm chủ được chất lượng",
+      "interpretation": "Nếu giữ thêm một việc đồng nghĩa với việc liên tục bớt xén thời gian của những việc khác, bạn đã có lý do để rút. Chờ đến khi bạn lỡ hẹn với nhiều người sẽ khiến bạn khó chọn phần việc đáng giữ nhất."
+    },
+    {
+      "position": 6,
+      "title": "Chọn việc mới vì điều bạn muốn làm tốt",
+      "interpretation": "Nếu tiêu chuẩn chọn việc tiếp theo là khiến những người từng đánh giá thấp bạn phải đổi ý, họ vẫn đang chi phối sự nghiệp của bạn. Khi thôi cần chứng minh, bạn mới dễ nhận ra công việc nào thực sự đáng để mình dốc sức."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "1.1"
+  }
+}
