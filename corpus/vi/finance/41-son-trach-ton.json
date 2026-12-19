@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt khoản chi ít giá trị để giữ điều cần thiết",
+    "coreMeaning": "Có những khoản bạn vẫn chi đều chỉ vì đã quen, trong khi một nhu cầu quan trọng cứ phải chờ đến lần có tiền sau. Điều đáng cân nhắc là khoản nào có thể bớt mà đời sống ít bị ảnh hưởng nhất. Phần tiền dành lại có ý nghĩa khi nó giúp bạn lo được việc lâu nay vẫn phải trì hoãn.",
+    "shadow": "Số tiền còn lại cuối tháng dễ khiến bạn hài lòng dù một khoản cần thanh toán đã bị đẩy sang tháng sau. Bạn cũng dễ quên tính phần người khác phải chi bù khi mình rút bớt tiền góp chung.",
+    "distilledWisdom": "Một khoản tiết kiệm chỉ thực sự có ích khi bạn vẫn lo đủ những nghĩa vụ mình đã nhận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp trong phần tiền mình thực sự có thể dành ra",
+      "interpretation": "Tiền đang có trong tay bao gồm cả phần bạn đã hẹn trả và phần cần cho sinh hoạt đến lần có thu nhập tiếp theo. Nếu cho đi cả phần ấy, bạn dễ phải nhờ người khác lo cả những khoản lẽ ra mình đủ sức trả."
+    },
+    {
+      "position": 2,
+      "title": "Kinh nghiệm xoay xở cũng là một cách giúp",
+      "interpretation": "Khi người khác gặp khó vì các khoản phải trả dồn vào cùng lúc, bạn dễ nghĩ chỉ đưa thêm tiền mới giúp được họ. Kinh nghiệm thu xếp những khoản đến hạn của bạn đôi khi đủ giúp họ tự cân đối mà bạn vẫn giữ được khoản dự phòng."
+    },
+    {
+      "position": 3,
+      "title": "Bớt góp tiền vì nể để giữ cam kết chung đáng tin",
+      "interpretation": "Mỗi lời hứa góp một ít đều lấy đi một phần khả năng theo đuổi việc chung đến cùng. Khi bớt những khoản góp chỉ vì quen biết, bạn có điều kiện giữ lời lâu dài với người cùng mục đích và sòng phẳng với mình."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để sĩ diện tiêu hết phần tiền dự phòng",
+      "interpretation": "Nếu bạn thường chi quá sức để khỏi mang tiếng thua kém, một khoản phát sinh nhỏ cũng dễ khiến bạn thiếu tiền. Bỏ thói quen lấy mức chi của người khác làm chuẩn giúp bạn dần có lại khoản dư để xoay xở."
+    },
+    {
+      "position": 5,
+      "title": "Bớt phần cầu kỳ để nhận ra giá trị của khoản hỗ trợ",
+      "interpretation": "Khi gộp cả phần muốn có thêm vào chi phí thiết yếu, bạn dễ chê một khoản hỗ trợ là quá nhỏ. Nếu bớt phần tốn kém ấy, số tiền người khác sẵn lòng góp có khi vừa đủ bù chỗ bạn còn thiếu."
+    },
+    {
+      "position": 6,
+      "title": "Dùng phần tiền còn dư để đỡ đần người khác",
+      "interpretation": "Nếu bạn đã lo đủ các khoản cần trả và có tiền dự phòng, ép mình chi ít hơn nữa chưa chắc làm đời sống tốt hơn. Dành một phần tiền dư giúp người khác qua lúc thiếu hụt cũng là cách dùng có ích số tiền bạn đã chắt chiu."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "1.1"
+  }
+}

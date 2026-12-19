@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt việc giữ nếp để còn sức chăm nhau",
+    "coreMeaning": "Trong nhà có những việc ai cũng quen làm cho đủ lệ, dù chẳng còn mấy người thấy cần. Nếu người lo những việc ấy thường mệt đến mức không còn sức hỏi han người thân, đã đến lúc bớt đi. Một nếp nhà đáng giữ khi nó giúp mọi người chăm lo cho nhau tốt hơn.",
+    "shadow": "Đôi khi cả nhà tưởng đã bớt được một việc chỉ vì không còn ai nhắc đến nó. Nếu vẫn có một người lặng lẽ lo cho đủ phần của mọi người, cái nhẹ của cả nhà lại dồn lên vai người ấy.",
+    "distilledWisdom": "Một nếp nhà giản dị hơn phải giúp cả người thường đứng ra lo liệu được nhẹ gánh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng nhận thêm đến mức bỏ dở việc nhà đã hứa",
+      "interpretation": "Khi một người thân cần bạn giúp gấp, trong nhà vẫn có người đang chờ bạn lo việc đã nhận. Nói rõ mình giúp được đến đâu cũng là cách để người nhà biết việc nào có thể trông cậy ở bạn."
+    },
+    {
+      "position": 2,
+      "title": "Chia sẻ kinh nghiệm để người thân tự lo được",
+      "interpretation": "Biết cách thu xếp việc nhà dễ khiến bạn thành người phải đứng ra lo mỗi lần có việc. Đôi khi điều người thân cần chỉ là kinh nghiệm của bạn về chỗ hay vướng nhất. Họ vẫn đủ sức đảm đương phần còn lại."
+    },
+    {
+      "position": 3,
+      "title": "Dành cho người thân cả những lúc chuyện trò riêng",
+      "interpretation": "Giữa những cuộc chuyện trò đông người, người thân của bạn có khi đành giữ kín một nỗi lo khó nói trước cả nhà. Bớt thời gian cho những dịp gặp chỉ để đủ mặt giúp bạn có lúc hỏi han riêng và hiểu họ hơn."
+    },
+    {
+      "position": 4,
+      "title": "Bớt lời chì chiết để người nhà còn muốn góp sức",
+      "interpretation": "Khi một sơ suất trong việc nhà cứ bị nhắc lại mỗi lần phân công, người từng làm sai dễ ngại nhận việc. Để chuyện đã sửa xong được khép lại giúp họ lấy lại sự tự tin khi cùng mọi người chăm lo cho gia đình."
+    },
+    {
+      "position": 5,
+      "title": "Bớt khắt khe về nếp cũ để đón bàn tay giúp đỡ",
+      "interpretation": "Nếu người thân đã lo chu đáo mà bạn vẫn làm lại chỉ vì khác nếp quen, lời đề nghị giúp đỡ của họ khó làm bạn nhẹ đi. Khi điều cả nhà cần đã được đáp ứng, cách làm riêng của họ cũng đáng được đón nhận."
+    },
+    {
+      "position": 6,
+      "title": "Dành phần sức còn dư cho người ít khi được nghỉ",
+      "interpretation": "Khi việc nhà đã gọn và bạn còn sức, bớt thêm một việc cần thiết dễ làm mọi người thiếu đi sự chăm sóc. Nhận một phần việc đều đặn của người lâu nay lo nhiều nhất sẽ cho họ một khoảng nghỉ thực sự."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "1.1"
+  }
+}

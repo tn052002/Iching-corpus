@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt những hướng đi chỉ muốn giữ cho khỏi tiếc",
+    "coreMeaning": "Mỗi hướng đi bạn giữ lại vì tiếc công đã bỏ ra vẫn đòi một phần thời gian của những năm sắp tới. Nếu điều bạn thực lòng muốn theo đuổi cứ phải đợi, cái giá của việc giữ mọi lựa chọn đã quá cao. Buông một hướng không còn ý nghĩa giúp bạn dành những năm ấy cho cuộc sống mình muốn gây dựng.",
+    "shadow": "Cảm giác nhẹ nhõm khi rũ bỏ một ràng buộc dễ khiến bạn muốn bỏ thêm cả những cam kết vẫn còn ý nghĩa. Nếu người từng cùng bạn gây dựng một cuộc sống chung phải một mình lo hết phần còn lại, sự tự do của bạn đã thu hẹp lựa chọn của họ.",
+    "distilledWisdom": "Điều đáng buông là điều đang lấy mất những năm tháng bạn muốn dành cho một hướng sống khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp người khác đi tiếp mà vẫn giữ hướng đi của mình",
+      "interpretation": "Có lúc bạn sẵn lòng hoãn dự định riêng để cùng một người qua bước ngoặt lớn. Nếu mỗi lần họ cần, bạn lại lùi ngày bắt đầu, một sự giúp đỡ nhất thời dễ quyết định thay bạn cách sống của nhiều năm sau."
+    },
+    {
+      "position": 2,
+      "title": "Chia sẻ trải nghiệm cũng đủ giúp người khác chọn đường",
+      "interpretation": "Khi một người đứng trước ngã rẽ bạn từng qua, bạn dễ muốn gác lại hành trình riêng để đưa họ đi cho trọn. Kể rõ điều mình từng phải đánh đổi cũng giúp họ cân nhắc con đường ấy theo những gì họ coi trọng."
+    },
+    {
+      "position": 3,
+      "title": "Chọn người cùng đi bằng điều cả hai muốn gìn giữ",
+      "interpretation": "Cố theo kịp mọi người bạn từng chung đường dễ kéo bạn về nhiều hướng. Khi chấp nhận có những người chỉ đồng hành một đoạn, bạn có thời gian xây dựng sự gắn bó lâu dài với người vẫn cùng mình coi trọng một cách sống."
+    },
+    {
+      "position": 4,
+      "title": "Đừng chạy đua với những cột mốc của đời người khác",
+      "interpretation": "Mỗi lần thấy ai đó đi trước, bạn lại dễ vội đổi hướng để đạt cùng một cột mốc. Bỏ thói quen chạy đua ấy giúp bạn lấy lại lòng kiên nhẫn với những lựa chọn cần nhiều năm mới thấy được ý nghĩa."
+    },
+    {
+      "position": 5,
+      "title": "Bớt đích đến để nhận ra ai có thể dẫn đường",
+      "interpretation": "Khi còn muốn đi theo nhiều hướng cùng lúc, bạn dễ gạt đi lời chỉ dẫn hữu ích vì nó chỉ giúp bạn tiến xa trên một con đường. Bớt những đích đến phụ giúp bạn nhận ra ai từng sống theo cách mình mong muốn và sẵn lòng dìu dắt mình."
+    },
+    {
+      "position": 6,
+      "title": "Khi đã vững bước, dành sức mở lối cho người đi sau",
+      "interpretation": "Khi đã dành đủ thời gian cho điều muốn theo đuổi lâu dài, bạn không cần tiếp tục thu hẹp cuộc sống. Phần tự do bạn gây dựng được có thể cho một người đi sau cơ hội cùng trải nghiệm con đường họ vẫn chỉ biết từ xa."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "1.1"
+  }
+}
