@@ -1,0 +1,51 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để ý lúc thói quen cũ còn quay lại",
+    "coreMeaning": "Có những ngày bạn đã làm được điều trước đây rất khó, vậy mà chỉ cần mệt một chút, bạn lại phản ứng như cũ. Chính những lần hiếm hoi ấy cho bạn biết mình còn dễ mất tự chủ trong hoàn cảnh nào. Nhận ra điều đó, bạn còn cơ hội tìm cách ứng xử phù hợp ngay cả trong những ngày mình ít sức.",
+    "shadow": "Vì muốn tin mình đã thay đổi hẳn, bạn dễ coi lần mất bình tĩnh gần đây là ngoại lệ do quá mệt. Nếu cứ hễ mệt là bạn lại gắt gỏng, chính điều bạn bỏ qua mới là điều cần hiểu rõ hơn.",
+    "distilledWisdom": "Một lần trở lại nếp cũ có thể cho bạn biết phần nào của mình còn cần được hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu bằng việc nhận ra mình đang phản ứng",
+      "interpretation": "Nếu thường chỉ biết mình nóng nảy sau khi đã lỡ lời, nhận ra cơn nóng ngay giữa câu nói là một bước đáng kể. Chính khoảnh khắc nhận biết ấy cho bạn cơ hội chọn cách nói tiếp."
+    },
+    {
+      "position": 2,
+      "title": "Khoan ép mình tiến nhanh khi lòng còn bất an",
+      "interpretation": "Có lúc bạn muốn rèn mình nghiêm hơn chỉ vì khó chịu với cảm giác thua kém. Chậm lại để phân biệt mong muốn tiến bộ với nỗi sợ bị chê giúp bạn chọn điều thực sự cần sửa ở mình."
+    },
+    {
+      "position": 3,
+      "title": "Nén chặt cảm xúc chưa giúp bạn làm chủ nó",
+      "interpretation": "Nếu lần nào cố nuốt giận bạn cũng trở nên gay gắt hơn về sau, ép mình im lâu hơn dễ làm cơn giận tích lại. Điều bạn cần học trước một cuộc đối thoại khó là cách nói ra sự khó chịu mà vẫn làm chủ lời mình."
+    },
+    {
+      "position": 4,
+      "title": "Kiên trì sửa mình mà vẫn biết quý mình",
+      "interpretation": "Sửa một nếp phản ứng lâu năm đòi hỏi bạn quay lại với nó cả sau những lần vụng về. Biết nhận lỗi mà bớt dằn vặt mình là một dấu hiệu đáng tin hơn việc giữ được vẻ bình thản trong khi lòng ngày càng căng thẳng."
+    },
+    {
+      "position": 5,
+      "title": "Dám nhận lúc mình yếu lòng để còn tin vào bản thân",
+      "interpretation": "Khi lỡ làm điều đã tự nhủ sẽ thôi, bạn dễ kiếm một lý do để coi như lần này không tính. Dám nhìn nhận chỗ mình yếu lòng và quay lại với điều đã chọn giúp bạn dần tin vào lời mình tự hứa."
+    },
+    {
+      "position": 6,
+      "title": "Vui với tiến bộ mà vẫn nhận ra dấu hiệu cũ",
+      "interpretation": "Những lần bạn giữ được bình tĩnh là thành quả đáng mừng. Khi cảm thấy mình sắp mất kiên nhẫn, bạn vẫn cần khoảng lặng từng giúp mình chọn lời, dù đã lâu bạn chưa một lần nổi nóng."
+    }
+  ],
+  "source": {
+    "file": "64-hoa-thuy-vi-te.json",
+    "reflectionQuestionId": 64,
+    "editorialVersion": "1.1"
+  }
+}

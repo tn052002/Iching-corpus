@@ -1,0 +1,51 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Việc nhà gần xong vẫn còn người phải lo",
+    "coreMeaning": "Cả nhà tưởng việc chung đã đâu vào đấy, nhưng vẫn còn một người phải nhớ, nhắc và lo nốt. Nhìn ra phần việc ít ai để ý ấy, bạn còn kịp bàn lại cách chia trách nhiệm. Có khi điều giúp người thân nhẹ gánh nhất là được thôi trông chừng xem người khác đã làm xong chưa.",
+    "shadow": "Khi đã góp công vào phần vất vả nhất, bạn dễ coi những việc còn lại là chuyện tiện tay ai làm cũng được. Việc không ai nhận ấy thường lại rơi vào tay người khó yên lòng nhất trong nhà.",
+    "distilledWisdom": "Khi việc nhà gần xong, người cần được đỡ đần nhất thường là người vẫn phải nhớ thay cho tất cả."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu từ phần chăm lo bạn làm được đều đặn",
+      "interpretation": "Khi gia đình vừa thay đổi nếp sinh hoạt, nhận lo hết trong vài ngày đầu dễ khiến người thân thu xếp cuộc sống dựa vào một sự giúp đỡ ngắn ngủi. Một phần nhỏ bạn đảm đương đều đặn cho cả nhà chỗ dựa chắc hơn."
+    },
+    {
+      "position": 2,
+      "title": "Chậm lại để biết người thân cần được giúp đến đâu",
+      "interpretation": "Thấy người nhà chật vật, bạn dễ sốt ruột muốn làm thay cho nhanh. Khi cách thu xếp còn chưa ổn, biết việc nào họ muốn tự lo giúp bạn dành công sức cho đúng chỗ họ đang cần người đỡ đần."
+    },
+    {
+      "position": 3,
+      "title": "Khi việc nhà đã vượt sức một người",
+      "interpretation": "Nếu người đang gánh việc chung phải bỏ cả những nhu cầu thiết yếu của mình, nhờ họ cố thêm dễ khiến cả nhà mất chỗ dựa. Muốn nhận thêm trách nhiệm chăm sóc, gia đình cần có người đủ sức san sẻ vào những lúc bận nhất."
+    },
+    {
+      "position": 4,
+      "title": "Lo cho người thân cả những khi việc kéo dài",
+      "interpretation": "Có những việc trong nhà cần người bền lòng chăm chút rất lâu mới thấy chuyển biến. Điều đáng giữ là sự chăm sóc người thân thực sự cần, kể cả khi bạn phải đổi cách phân công để người lo việc còn đủ sức tiếp tục."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lời với cả người ít lên tiếng trong nhà",
+      "interpretation": "Khi nhiều người cùng cần bạn, lời hẹn với người hay nhường nhịn dễ bị gác lại trước tiên. Người thân biết họ có thể tin vào bạn khi phần bạn đã nhận vẫn được chu toàn dù chẳng ai lên tiếng đòi hỏi."
+    },
+    {
+      "position": 6,
+      "title": "Khi cả nhà mừng vì đã qua phần khó nhất",
+      "interpretation": "Khi chuyện khó trong nhà sắp ổn, bạn có quyền thở phào. Niềm vui ấy dễ khiến mọi người vội quay về với việc riêng, trong khi người thân vẫn đang trông vào phần giúp sức bạn đã hẹn."
+    }
+  ],
+  "source": {
+    "file": "64-hoa-thuy-vi-te.json",
+    "reflectionQuestionId": 64,
+    "editorialVersion": "1.1"
+  }
+}

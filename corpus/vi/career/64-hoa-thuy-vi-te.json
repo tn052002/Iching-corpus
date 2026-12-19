@@ -1,0 +1,51 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Phần việc cuối có thể thay đổi cả kết quả",
+    "coreMeaning": "Càng gần lúc bàn giao, bạn càng hiểu rõ điều gì còn thiếu để người khác dùng được kết quả mình làm ra. Có khi phần khó nhất đã xong mà một yêu cầu quan trọng giờ mới lộ rõ. Khi còn kịp sửa, điều đáng dành công sức là chỗ khiến người nhận vẫn phải tự xoay xở dù bạn đã làm gần hết phần mình.",
+    "shadow": "Bạn dễ tính mức độ hoàn thành theo số giờ đã bỏ ra. Vì tiếc công làm lại, bạn gạt đi một góp ý đến muộn và để người nhận phải giải quyết đúng việc họ đã trông cậy ở bạn.",
+    "distilledWisdom": "Giá trị của phần việc còn lại tùy vào điều người nhận vẫn chưa làm được."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khởi đầu bằng một kết quả mà đôi bên cùng hiểu",
+      "interpretation": "Khi mới nhận việc, bạn dễ muốn làm thật nhiều để chứng tỏ năng lực. Một phần việc nhỏ đủ cho người giao và người làm cùng thấy thế nào là đạt sẽ giúp bạn tránh đi xa theo hai cách hiểu khác nhau."
+    },
+    {
+      "position": 2,
+      "title": "Biết chậm lại khi công việc đang tiến nhanh",
+      "interpretation": "Làm nhanh một việc quen tay dễ khiến bạn bỏ qua dấu hiệu cho thấy yêu cầu đã khác. Khi chưa rõ cách làm còn phù hợp đến đâu, dành thời gian đối chiếu với nhu cầu thực tế giúp bạn biết nên dồn sức vào đâu."
+    },
+    {
+      "position": 3,
+      "title": "Thêm giờ làm khó bù được tay nghề còn thiếu",
+      "interpretation": "Nếu một phần việc đòi hỏi kỹ năng bạn chưa nắm, lặp lại cách làm cũ dưới sức ép thời hạn dễ sinh thêm lỗi. Biết mình cần học gì hoặc cần ai cùng làm là một phần của năng lực nhận việc khó."
+    },
+    {
+      "position": 4,
+      "title": "Theo đến cùng phần việc giúp người khác tránh sai sót",
+      "interpretation": "Có phần việc mất nhiều công mà người nhận ít khi nhìn thấy, cho đến ngày nó bị bỏ qua. Nếu bỏ dở khiến người khác phải sửa sai nhiều lần, bạn có lý do để dành sức làm đến nơi và thương lượng lại những yêu cầu ít cần thiết hơn."
+    },
+    {
+      "position": 5,
+      "title": "Nói thật về phần việc chưa đạt",
+      "interpretation": "Báo rõ một thiếu sót khi vẫn còn thời gian khắc phục có thể khiến bạn mất điểm nhất thời. Người cùng làm có cơ sở để tin bạn khi ngay cả lúc bất lợi, bạn vẫn cho họ biết chính xác phần nào đã dùng được."
+    },
+    {
+      "position": 6,
+      "title": "Xong phần khó, đừng vội báo đã hoàn tất",
+      "interpretation": "Bạn có quyền vui khi giải quyết được khâu vất vả nhất. Trước khi báo đã xong, điều đáng lưu tâm là liệu kết quả cuối cùng có đáp ứng cả những yêu cầu ít gây chú ý mà bạn đã nhận hay chưa."
+    }
+  ],
+  "source": {
+    "file": "64-hoa-thuy-vi-te.json",
+    "reflectionQuestionId": 64,
+    "editorialVersion": "1.1"
+  }
+}
