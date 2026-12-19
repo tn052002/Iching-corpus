@@ -1,262 +1,326 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "enabled": false,
   "hexagrams": [
     {
       "number": 1,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 2,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 3,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 4,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 5,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 6,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 7,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 8,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 9,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 10,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 11,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 12,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 13,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 14,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 15,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 16,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 17,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 18,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 19,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 20,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 21,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 22,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 23,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 24,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 25,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 26,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 27,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 28,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 29,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 30,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 31,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 32,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 33,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 34,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 35,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 36,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 37,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 38,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 39,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 40,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 41,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 42,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 43,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 44,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 45,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 46,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 47,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 48,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 49,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 50,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 51,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 52,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 53,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 54,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 55,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 56,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 57,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 58,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 59,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 60,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 61,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 62,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 63,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     },
     {
       "number": 64,
-      "status": "pending"
+      "status": "pending",
+      "reworks": 0
     }
   ]
 }

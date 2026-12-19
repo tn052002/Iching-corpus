@@ -65,14 +65,44 @@ class RoundTest(unittest.TestCase):
         file.write_text(json.dumps(doc))
         self.assertRaises(ValueError,queue.run,"finish",1)
 
-    def test_block(self):
+    def fail_round(self, retry):
+        Path("workflow/review-log/01.md").write_text(f"Review failed: missing domain\nFAIL attempt={retry}")
+        return queue.run("fail",1)
+
+    def test_budget(self):
+        queue.run("start")
+        for retry in range(4):
+            queue.run("claim",1)
+            self.assertRaises(ValueError,queue.run,"block",1)
+            expected = (f"TOKA_EDITORIAL_REWORK hex=01 retry={retry+1}" if retry < 3
+                        else "TOKA_EDITORIAL_BLOCKED hex=01")
+            self.assertEqual(self.fail_round(retry),expected)
+            self.assertEqual(queue.run("signal"),expected)
+            self.assertRaises(ValueError,queue.run,"fail",1)
+            self.assertRaises(ValueError,queue.run,"claim",2)
+        self.assertRaises(ValueError,queue.run,"claim",1)
+        self.assertEqual(queue.run("reset",1),"TOKA_EDITORIAL_NEXT hex=01")
+
+    def test_success_on_last_retry(self):
+        queue.run("start")
+        for retry in range(3):
+            queue.run("claim",1)
+            self.fail_round(retry)
+        queue.run("claim",1)
+        self.output(1)
+        queue.run("finish",1)
+        self.assertEqual(queue.run("signal"),"TOKA_EDITORIAL_NEXT hex=02")
+        self.assertEqual(json.loads(queue.STATE.read_text())["hexagrams"][1].get("reworks",0),0)
+
+    def test_recovery(self):
         queue.run("start")
         queue.run("claim",1)
-        Path("workflow/review-log/01.md").write_text("BLOCKED")
-        queue.run("block",1)
-        self.assertEqual(queue.run("signal"),"TOKA_EDITORIAL_BLOCKED hex=01")
-        queue.run("reset",1)
+        expected=self.fail_round(0)
         self.assertEqual(queue.run("pause"),"TOKA_WAIT paused")
+        self.assertEqual(queue.run("start"),expected)
+        queue.run("claim",1)
+        self.assertRaises(ValueError,queue.run,"fail",1)
+        self.assertEqual(queue.run("reset",1),expected)
 
     def test_end(self):
         data=json.loads(queue.STATE.read_text())
