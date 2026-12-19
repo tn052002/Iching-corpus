@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để cả nhà có người đỡ đần khi cần",
+    "coreMeaning": "Bạn càng tháo vát, người nhà càng dễ tìm đến bạn mỗi khi có việc. Nếu việc gì bạn cũng nhận, đến lúc gia đình thực sự cần người đứng ra lo liệu, bạn khó còn đủ sức. Biết để người thân gánh phần họ làm được vừa giúp họ thêm vững vàng, vừa giữ cho bạn khả năng đỡ đần những lúc họ không thể tự xoay xở.",
+    "shadow": "Bạn cũng dễ lấy lý do để người thân tự lo mà đứng ngoài cả những việc đã quá sức họ. Khi một người phải bỏ bê những nhu cầu thiết yếu của mình để lo việc chung, sự san sẻ của bạn đã trở nên cần thiết.",
+    "distilledWisdom": "Sức của cả nhà nằm ở chỗ khi một người đuối sức, có người khác gánh thay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng nhận hết việc chăm nom khi chưa liệu được sức mình",
+      "interpretation": "Thấy người thân gặp khó, bạn dễ nhận lo trọn một việc chưa biết sẽ kéo dài bao lâu. Nếu phải bỏ dở giữa chừng mà không có ai thay, chính người đang cần bạn lại gặp thêm một lần khó khăn."
+    },
+    {
+      "position": 2,
+      "title": "Khi chưa đỡ đần được nhiều, hãy giữ chắc phần mình",
+      "interpretation": "Có lúc hoàn cảnh chỉ cho phép bạn giúp gia đình một phần rất nhỏ. Làm đều phần ấy giúp bạn hiểu người thân thực sự cần gì và tích lũy kinh nghiệm để sau này đảm đương được nhiều hơn."
+    },
+    {
+      "position": 3,
+      "title": "Tập thay nhau lo việc nhà khi còn thong thả",
+      "interpretation": "Có những việc cả nhà vẫn tưởng là đơn giản vì lâu nay chỉ một người lo. Khi cùng chia nhau làm, bạn mới biết việc ấy cần nhớ những gì và có thể thay người thân lúc họ bất ngờ vắng mặt."
+    },
+    {
+      "position": 4,
+      "title": "Ngay từ đầu, phân biệt giúp một tay với nhận làm thay",
+      "interpretation": "Một việc bạn làm giúp người thân đôi lần rất dễ thành phần việc mặc nhiên của bạn. Nói rõ phần nào họ vẫn tự lo được giúp sự chăm sóc của bạn không làm mất dần khả năng tự xoay xở của họ."
+    },
+    {
+      "position": 5,
+      "title": "Khi việc nhà cứ dồn vào một người",
+      "interpretation": "Khi cả nhà mặc nhiên để người làm nhanh nhất lo mọi việc phát sinh, sự bực bội dễ tích lại sau mỗi lần họ phải gác việc riêng. Chỉ trách cách họ nói năng thì lần sau, mọi việc vẫn dồn về đúng người ấy."
+    },
+    {
+      "position": 6,
+      "title": "Đến lúc dùng kinh nghiệm để lo việc chung",
+      "interpretation": "Khi gia đình gặp việc vượt quá sức từng người, kinh nghiệm lo việc nhà giúp bạn biết ai có thể đỡ đần phần nào. Nếu mọi người tin cậy và đồng lòng nhờ bạn đứng ra thu xếp, đừng ngại nhận phần trách nhiệm ấy."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "1.1"
+  }
+}

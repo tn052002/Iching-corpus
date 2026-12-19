@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ được bình tĩnh để nói điều cần nói",
+    "coreMeaning": "Khi bị chạm tự ái, bạn thường biết ngay mình muốn đáp lại thế nào. Phải qua nhiều lần kìm được lời đáp trả trong lúc nóng, bạn mới đủ bình tĩnh để nhận ra điều gì thực sự làm mình tổn thương. Sức tự chủ ấy giúp bạn nói rõ điều mình không chấp nhận mà không cố làm người khác đau cho hả giận.",
+    "shadow": "Bạn dễ tự hào vì chưa từng nổi nóng với ai mà quên mất bao nhiêu chuyện mình vẫn còn ấm ức. Nếu lần nào bình tĩnh lại bạn cũng bỏ qua điều cần nói, sự im lặng chỉ giúp bạn giấu cơn giận giỏi hơn.",
+    "distilledWisdom": "Bạn làm chủ cơn giận khi vẫn nói được điều cần nói và biết giữ lại lời gây tổn thương."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết dừng khi lòng quyết tâm bắt đầu làm bạn kiệt sức",
+      "interpretation": "Lúc đang hăng, bạn dễ coi việc cố thêm là bằng chứng mình có ý chí. Nếu mỗi lần cố như vậy bạn phải mất nhiều ngày mới trở lại nếp sinh hoạt bình thường, dừng sớm là cách giữ sức cho điều mình muốn theo đuổi."
+    },
+    {
+      "position": 2,
+      "title": "Rèn tính đều đặn bằng việc vừa sức",
+      "interpretation": "Khi chưa duy trì nổi một nếp mới, bớt khắt khe với mình giúp bạn có cơ hội rèn tính đều đặn. Khác biệt nằm ở chỗ bạn vẫn làm phần vừa sức ngay cả vào những ngày không còn hào hứng."
+    },
+    {
+      "position": 3,
+      "title": "Tập làm chủ phản ứng từ những lần trái ý nhỏ",
+      "interpretation": "Ngay trong một lần bị ngắt lời, bạn đã có dịp nhận ra mình muốn nói to hơn để giành lại phần nói. Càng quen nhận biết thôi thúc ấy từ sớm, bạn càng có cơ hội chọn cách đáp lại khi bị xúc phạm."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn cho cả sự nghiêm khắc với mình",
+      "interpretation": "Khi mới rèn một thói quen, bạn dễ tăng yêu cầu sau mỗi lần làm tốt. Nếu hôm nay làm thêm bao nhiêu thì ngày mai buộc phải làm được bấy nhiêu, một ngày nhiều sức sẽ thành cái cớ để bạn tự trách mình suốt những ngày sau."
+    },
+    {
+      "position": 5,
+      "title": "Cơn giận hôm nay đã âm ỉ từ bao giờ?",
+      "interpretation": "Khi bạn thường xuyên nhận lời dù trong lòng muốn từ chối, một lời nhờ vả nhỏ cũng dễ khiến bạn nổi nóng. Muốn bớt những lần phản ứng quá mức, bạn cần nhận ra cả những lúc mình miễn cưỡng đồng ý vì ngại làm người khác thất vọng."
+    },
+    {
+      "position": 6,
+      "title": "Khi đã bình tâm, hãy nói rõ điều làm bạn tổn thương",
+      "interpretation": "Nếu bạn đã đủ bình tĩnh để phân biệt điều khiến mình tổn thương với mong muốn trả đũa, và người kia sẵn lòng nghe, đây là lúc nói thẳng. Khả năng tự kiềm chế giúp bạn bảo vệ điều mình coi trọng."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "1.1"
+  }
+}

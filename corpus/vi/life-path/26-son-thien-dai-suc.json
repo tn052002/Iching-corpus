@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chuẩn bị đến bao giờ thì nên chọn một con đường?",
+    "coreMeaning": "Có những hướng đi bạn đủ sức bắt đầu từ lâu nhưng cần thêm thời gian để biết mình có sẵn lòng sống với những đánh đổi về sau hay không. Kinh nghiệm giúp bạn hiểu cái giá ấy. Biết kiềm lòng trước một cơ hội hấp dẫn cho bạn thời gian rèn những năng lực còn thiếu để theo đuổi điều mình coi trọng.",
+    "shadow": "Giữ nhiều đường lui dễ cho bạn cảm giác mình còn tự do. Nhưng có những điều đáng theo đuổi đòi hỏi nhiều năm tận tâm. Nếu cứ giữ mọi khả năng để khỏi phải từ bỏ điều gì, bạn đang tiêu dần chính quỹ thời gian ấy.",
+    "distilledWisdom": "Bạn đã sẵn sàng chọn hướng khi hiểu mình sẽ từ bỏ điều gì và đủ sức sống với lựa chọn ấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng khép đường lui khi chưa rõ cái giá phải trả",
+      "interpretation": "Một viễn cảnh hấp dẫn dễ khiến bạn xem nhẹ những gì mình sẽ phải từ bỏ vĩnh viễn. Nếu còn chưa biết hướng đi mới có cho phép mình giữ trọn những trách nhiệm lâu dài hay không, đừng vội quyết chuyện khó đảo ngược."
+    },
+    {
+      "position": 2,
+      "title": "Chuẩn bị cho ngày bạn được tự chọn hướng đi",
+      "interpretation": "Khi những ràng buộc hiện tại chưa cho phép bạn rẽ sang hướng khác, khoảng chờ đáng giá ở chỗ bạn dần có thêm khả năng tự lập. Nếu sau một thời gian bạn bớt lệ thuộc vào điều đang giữ chân mình, bạn đã tiến gần hơn đến quyền lựa chọn."
+    },
+    {
+      "position": 3,
+      "title": "Tập sống với những đánh đổi của con đường mình muốn đi",
+      "interpretation": "Bạn dễ yêu thích một hướng đi qua hình ảnh đẹp nhất của nó. Sức bền đến từ những ngày bạn chịu dành thời gian cho cả phần việc buồn tẻ mà sau này mình sẽ phải làm thường xuyên."
+    },
+    {
+      "position": 4,
+      "title": "Sớm xác định điều bạn không muốn hy sinh",
+      "interpretation": "Khi một mục tiêu mới bắt đầu cuốn hút bạn, mỗi lần nhường cho nó thêm chút thời gian dường như chẳng đáng kể. Giới hạn đặt ra từ đầu giúp bạn giữ chỗ cho những điều khác cũng làm nên ý nghĩa đời mình."
+    },
+    {
+      "position": 5,
+      "title": "Điều gì khiến bạn cứ chọn lại con đường từng muốn rời?",
+      "interpretation": "Nếu mỗi lần đứng trước bước ngoặt bạn đều lấy sự nể phục của người khác làm thước đo, đổi hướng bao lần vẫn dễ gặp lại cảm giác sống trái ý mình. Điều cần xét lại là bạn đang trao cho ai quyền định nghĩa một cuộc đời đáng sống."
+    },
+    {
+      "position": 6,
+      "title": "Khi đã đủ sức theo đuổi, hãy chọn hẳn một hướng",
+      "interpretation": "Nếu bạn đã trải qua cả phần khó của con đường mình muốn đi, vẫn thấy nó xứng đáng và nay có điều kiện chu toàn những trách nhiệm đi kèm, đã đến lúc dành cho hướng đi ấy thời gian và tâm sức lâu nay bạn giữ lại."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "1.1"
+  }
+}
