@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hỏi rõ phần việc bạn còn lúng túng",
+    "coreMeaning": "Khi nhận một việc chưa từng làm, bạn có thể hiểu yêu cầu mà vẫn chưa biết thế nào là làm đạt. Thử mang một bản làm dở đến gặp người sẽ dùng kết quả ấy. Chỉ ra chỗ bạn còn phân vân và nhờ họ giải thích vì sao họ chọn cách này. Bạn sẽ biết mình cần học thêm điều gì để tự quyết ở lần sau.",
+    "shadow": "Ngại để đồng nghiệp thấy mình thiếu kinh nghiệm, bạn có thể chỉ đưa ra phần mình đã làm tốt và xin họ xác nhận. Chỗ khiến bạn mất nhiều thời gian nhất lại nằm ngoài cuộc trao đổi ấy.",
+    "distilledWisdom": "Khi tự giải thích được vì sao chọn cách làm ấy, bạn đã hiểu thêm một phần công việc."
+  },
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tìm chỗ dễ sai khi lập báo giá",
+      "interpretation": "Nếu báo giá thường thiếu phí giao hàng, hãy cùng người lập xem lại lúc nào cần hỏi địa chỉ nhận hàng. Thêm bước kiểm tra ngay ở đó. Việc trách phạt mỗi lần sai có thể khiến họ ngại báo cả những lỗi vừa phát hiện."
+    },
+    {
+      "position": 2,
+      "title": "Giao cho người mới một phần việc có thể tự quyết",
+      "interpretation": "Khi hướng dẫn đồng nghiệp trả lời khách, bạn có thể cùng họ soạn thư đầu tiên rồi để họ tự xử lý các yêu cầu quen thuộc. Nói rõ trường hợp nào cần hỏi lại và hẹn cùng xem những câu trả lời còn thiếu sót."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để chức danh quyết định thay bạn",
+      "interpretation": "Một chức danh hấp dẫn có thể khiến bạn vội nhận trách nhiệm về kết quả của cả nhóm. Trước khi gật đầu, tìm hiểu bạn được quyết những việc gì và phần nào còn phụ thuộc vào người khác."
+    },
+    {
+      "position": 4,
+      "title": "Cách bán hàng quen thuộc có thể che khuất nhu cầu mới",
+      "interpretation": "Nếu khách liên tục hỏi về việc dùng thử mà bạn vẫn dành cả buổi giới thiệu tính năng, kinh nghiệm từ những lần bán hàng trước có thể đang giới hạn bạn. Thử nghe khách kể họ muốn kiểm chứng điều gì."
+    },
+    {
+      "position": 5,
+      "title": "Người mới vào nhóm cũng có thể chỉ bạn một cách hay",
+      "interpretation": "Khi một đồng nghiệp ít thâm niên xử lý nhanh việc bạn vẫn mất cả buổi để làm, cứ nói rõ bước nào đang làm bạn mất thời gian. Nhờ họ làm mẫu rồi tự thử trên công việc của mình."
+    },
+    {
+      "position": 6,
+      "title": "Chặn việc lộ thông tin, giữ chỗ cho phản biện",
+      "interpretation": "Nếu phát hiện danh sách khách hàng sắp được gửi nhầm ra ngoài, bạn cần ngăn việc gửi và chỉ rõ dữ liệu nào phải bảo vệ. Người đề xuất cách chia sẻ khác vẫn có quyền giải thích phương án của họ."
+    }
+  ]
+}

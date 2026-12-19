@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "enabled": true,
+  "enabled": false,
   "hexagrams": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     },
     {
       "number": 4,
-      "status": "in_progress",
+      "status": "completed",
       "reworks": 0
     },
     {
@@ -322,6 +322,5 @@
       "status": "pending",
       "reworks": 0
     }
-  ],
-  "pauseAfter": 4
+  ]
 }

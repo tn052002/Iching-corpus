@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hỏi lại trước khi cho rằng mình hiểu người nhà",
+    "coreMeaning": "Khi cha mẹ từ chối một việc bạn đã thu xếp giúp, có thể bạn chưa hiểu phần nào họ vẫn muốn tự lo. Thử hỏi việc gì trong ngày đang khiến họ vất vả và việc gì họ còn thích tự làm. Từ câu trả lời ấy, cả nhà có thể chia lại việc chăm sóc cho sát với nhu cầu của từng người.",
+    "shadow": "Sống cùng nhau lâu, bạn dễ nghĩ mình đã thuộc tính từng người. Nếu chỉ hỏi ý những người thân vốn đồng tình với mình, cả nhà có thể chốt cách chăm sóc mà chính người được chăm sóc lại chưa có dịp lên tiếng.",
+    "distilledWisdom": "Muốn biết mình đã hiểu người thân đến đâu, hãy xem lời họ nói có làm thay đổi cách bạn giúp họ không."
+  },
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dạy trẻ cất đồ từ chỗ trẻ hay vướng",
+      "interpretation": "Nếu trẻ thường bỏ đồ chơi dưới sàn, thử cùng trẻ dọn một lần để xem chiếc hộp có quá khó mở hay chiếc kệ có quá cao. Chọn chỗ cất vừa tầm và giữ nếp dọn sau khi chơi. Quát mắng dễ khiến trẻ chỉ dọn khi có người đứng cạnh."
+    },
+    {
+      "position": 2,
+      "title": "Để trẻ dần tự lo chiếc cặp của mình",
+      "interpretation": "Ban đầu bạn có thể cùng con xem thời khóa biểu và soạn sách cho ngày mai. Khi con đã quen, để con tự soạn rồi cùng kiểm tra. Nếu còn thiếu sách, cho con tìm và bổ sung trước khi bạn làm thay."
+    },
+    {
+      "position": 3,
+      "title": "Quà tặng dễ khiến người nhận ngại nói ý mình",
+      "interpretation": "Khi người thân ngỏ ý tặng đồ đạc cho nhà mới, bạn có thể ngại từ chối cả những sắp đặt bất tiện cho sinh hoạt chung. Nên nói rõ cả nhà cần gì và ai sẽ quyết định cách bố trí trước khi nhận."
+    },
+    {
+      "position": 4,
+      "title": "Nếp nhà ngày trước có thể khiến bạn bỏ sót điều con kể",
+      "interpretation": "Nếu từng tự đi học từ nhỏ, bạn có thể cho rằng con cũng nên làm được như vậy. Trước khi gạt đi lời con nói về đoạn đường khó đi, thử đi cùng con để hiểu điều gì đã khác."
+    },
+    {
+      "position": 5,
+      "title": "Người lớn cũng có lúc cần nghe con sửa lời",
+      "interpretation": "Nếu con nói bạn đã kể sai chuyện xảy ra giữa hai anh em, cho con kể hết phần bạn chưa chứng kiến. Khi nhận ra mình trách nhầm, bạn có thể xin lỗi ngay trước những người đã nghe lời trách ấy."
+    },
+    {
+      "position": 6,
+      "title": "Ngăn trẻ đánh nhau và lắng nghe cả hai",
+      "interpretation": "Khi trẻ giành đồ chơi rồi đánh nhau, việc đầu tiên là tách các em ra để tránh bị thương. Sau khi các em bình tĩnh, nghe từng em kể về lượt chơi của mình. Trẻ có thể phản đối cách chia lượt mà vẫn phải giữ an toàn cho nhau."
+    }
+  ]
+}

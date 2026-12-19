@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tìm hiểu cuộc sống đằng sau hướng đi bạn muốn chọn",
+    "coreMeaning": "Nếu bạn muốn rời thành phố để sống gần thiên nhiên, có lẽ bạn đã biết mình muốn rời xa điều gì. Phần còn khó hình dung là một ngày bình thường ở nơi mới. Thử sống ở đó khi vẫn phải làm việc, lo bữa ăn và giữ liên lạc với người thân. Những việc lặp lại ấy sẽ cho bạn biết thêm về cái giá của lựa chọn này.",
+    "shadow": "Khi đã hình dung một cuộc đời dễ chịu hơn, bạn dễ chỉ tìm gặp những người hài lòng với quyết định giống mình. Bạn có thể bỏ qua kinh nghiệm của người từng quay về, nhất là những đánh đổi mà bạn cũng sẽ phải đối diện.",
+    "distilledWisdom": "Bạn hiểu một hướng đi hơn khi nói được cả điều mình muốn có lẫn điều mình sẵn lòng từ bỏ."
+  },
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dành chỗ trong lịch cho lối sống bạn muốn thử",
+      "interpretation": "Nếu muốn dành phần lớn cuộc đời cho sáng tác, thử giữ một khoảng thời gian đều đặn để viết. Khi bỏ dở, xem nghĩa vụ nào thường chen vào. Ép mình viết bù đến kiệt sức dễ làm bạn hiểu sai về khả năng theo đuổi con đường ấy."
+    },
+    {
+      "position": 2,
+      "title": "Giúp người trẻ tự tìm hiểu con đường họ chọn",
+      "interpretation": "Khi được một người trẻ hỏi có nên theo nghề của bạn, cứ kể cả những ngày khó khăn và tạo dịp để họ quan sát công việc. Để họ tự tìm hiểu thêm một hướng khác rồi nói rõ điều họ sẵn lòng đánh đổi."
+    },
+    {
+      "position": 3,
+      "title": "Danh tiếng của người dẫn đường dễ lấn át lựa chọn riêng",
+      "interpretation": "Bạn có thể muốn sống giống người mình ngưỡng mộ trước khi biết họ đã hy sinh những gì. Thử tìm hiểu phần đời ít được nhắc đến của họ và cân nhắc liệu bạn có tự nguyện chấp nhận những đánh đổi ấy."
+    },
+    {
+      "position": 4,
+      "title": "Thước đo thành đạt cũ có thể thu hẹp lựa chọn hôm nay",
+      "interpretation": "Nếu từng coi việc đi thật xa là dấu hiệu của trưởng thành, bạn có thể gạt ngay ý định trở về quê. Thử nhìn lại việc được ở gần gia đình giờ đây có ý nghĩa thế nào với bạn."
+    },
+    {
+      "position": 5,
+      "title": "Bạn có thể thừa nhận mình đã chọn khi chưa hiểu đủ",
+      "interpretation": "Khi đã công khai dự định gắn bó lâu dài với một nghề, bạn dễ ngại nói rằng trải nghiệm thực tế đã làm mình đổi ý. Gọi tên điều bạn từng hiểu sai và tìm hiểu xem nó ảnh hưởng thế nào đến cuộc sống bạn muốn xây dựng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ quyền chọn đường đời khi người khác gây sức ép",
+      "interpretation": "Người thân có thể lo lắng khi bạn chọn một lối sống khác với mong đợi của họ. Nếu có người tự ý nộp hồ sơ thay bạn, bạn có quyền yêu cầu họ rút lại. Bạn vẫn có thể lắng nghe những băn khoăn được bày tỏ một cách tôn trọng."
+    }
+  ]
+}
