@@ -1,7 +1,7 @@
-# 20 · Phong Địa Quán · v1.1
+# 21 · Hỏa Lôi Phệ Hạp · v1.1
 
-Lượt 0 · PASS G1–G8 · 20/64 quẻ hoàn thành. Claim 9703b8a6709f8bb29ab7a057f7709ea27e26e9d8.
+Lượt 0 · PASS G1–G8 · 21/64 quẻ hoàn thành. Claim d7b1da51f2232b84b56a5e1697712480fe4dd615.
 
-Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/20-phong-dia-quan.json. Đã ghép câu hỏi 20 theo số và dùng tên Quán từ JSON. [Nhật ký](review-log/20.md) có bảng ánh xạ và bằng chứng rà soát. Schema và finish 20 đạt. Không còn lỗi cần sửa.
+Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/21-hoa-loi-phe-hap.json. [Nhật ký](review-log/21.md) có bảng ánh xạ, các điểm đã sửa và bằng chứng. Schema và finish 21 đạt. Không còn lỗi cần sửa.
 
-Hàng đợi vẫn bật. Quẻ 21 chờ tín hiệu từ Actions. Rà chéo nhóm 17–24 ở quẻ 24.
+Hàng đợi vẫn bật. Quẻ 22 chờ tín hiệu từ Actions. Rà chéo nhóm 17–24 ở quẻ 24.
