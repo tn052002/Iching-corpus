@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều gì còn nuôi dưỡng bạn qua những lần đổi hướng?",
+    "coreMeaning": "Có những điều theo bạn qua nhiều ngã rẽ, như niềm vui được học hay mong muốn giúp người khác tự đứng vững. Mỗi khi chọn một cách sống cho những năm tới, bạn cần nhìn xem điều ấy còn chỗ nào trong những ngày bình thường. Một hướng đi đáng theo đuổi cho bạn cơ hội tiếp tục vun đắp điều đã đem lại ý nghĩa cho đời mình.",
+    "shadow": "Bạn dễ nhận lời đi theo một hướng vì nó gắn với điều mình tin tưởng. Nhưng nếu cái giá của việc theo đuổi ấy là năm này qua năm khác phải gác lại chính điều mình quý, tên gọi của con đường dễ đánh lừa bạn.",
+    "distilledWisdom": "Điều bạn muốn gìn giữ suốt đời cần có phần trong cách bạn sống những năm này."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Có điều từng làm đời bạn đáng sống nay chỉ còn trong ký ức",
+      "interpretation": "Khi nhớ lại một quãng đời nhiều ý nghĩa, bạn dễ nghĩ chỉ thời ấy mình mới sống được như vậy. Có khi điều đã mất dần là sự gắn bó với một việc bạn từng thiết tha nhưng đã bỏ quên qua nhiều lần đổi hướng."
+    },
+    {
+      "position": 2,
+      "title": "Cách theo đuổi một lý tưởng có thể làm bạn xa nó",
+      "interpretation": "Bạn muốn sống có ích cho người khác nhưng lại chọn một con đường khiến mình ngày càng xa những người mình muốn giúp. Lòng thiết tha vẫn còn nguyên. Điều cần xét lại là cách bạn đã chọn để biến nó thành một phần đời mình."
+    },
+    {
+      "position": 3,
+      "title": "Một quãng đường cũ vẫn còn ích cho người đang chọn lối",
+      "interpretation": "Có những năm tháng bạn tưởng đã uổng phí vì không đi đến đích. Điều bạn hiểu rõ về cái giá của hướng đi ấy lại rất cần cho người đang đứng trước ngã rẽ tương tự. Chia sẻ điều đó cũng là một cách tiếp nối phần đời đã qua."
+    },
+    {
+      "position": 4,
+      "title": "Giữ chỗ cho điều bạn muốn theo đuổi lâu dài",
+      "interpretation": "Khi mọi cam kết dài hạn đều dựa trên giả định rằng điều bạn thiết tha nhất còn chờ được, nó dễ bị gác lại hết năm này sang năm khác. Có lúc bạn cần bàn lại những ràng buộc ấy với người cùng đi để giữ được hướng sống mình đã chọn."
+    },
+    {
+      "position": 5,
+      "title": "Biết mình sống vì điều gì giúp bạn chọn giữa hai lối đều tốt",
+      "interpretation": "Khi hai hướng đi đều đáng quý, điều từng cho bạn lý do để bền lòng qua nhiều năm là một căn cứ đáng tin. Bạn biết rõ hơn mình muốn dành quãng đời tới cho điều gì, ngay cả khi ít ai hiểu lựa chọn ấy."
+    },
+    {
+      "position": 6,
+      "title": "Trao lại kinh nghiệm mà vẫn để người sau tự chọn đường",
+      "interpretation": "Khi kể về con đường đã đi, bạn cần nói cả những thuận lợi riêng từng giúp mình đi xa. Người đi sau nhờ đó biết phần kinh nghiệm nào họ có thể vận dụng và phần nào họ cần tìm lối riêng."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "1.1"
+  }
+}

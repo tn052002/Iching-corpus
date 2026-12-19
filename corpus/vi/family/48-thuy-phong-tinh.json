@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp chăm nhau để việc nhà không phụ thuộc một người",
+    "coreMeaning": "Trong nhà thường có người nhớ rõ ai đang cần gì, việc nào sắp đến hạn và điều gì khiến một người thân khó mở lời nhờ giúp. Phần hiểu biết ấy cần được những người cùng chăm lo vun đắp. Khi bạn biết vì sao người nhà vẫn làm một việc theo cách riêng, bạn mới đỡ đần được cả lúc họ vắng mặt.",
+    "shadow": "Bạn dễ nghĩ việc nhà vẫn ổn vì chẳng ai phải lên tiếng nhắc. Có khi mọi việc suôn sẻ chỉ vì một người nhớ thay cả nhà. Đến lúc chính họ cần được chăm sóc, những người còn lại mới thấy mình biết quá ít về nếp sống của nhau.",
+    "distilledWisdom": "Nếp chăm nhau bền khi người nhận việc thay cũng hiểu những điều người thân cần và muốn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lâu không hỏi han, bạn dễ quên nếp sống của người thân",
+      "interpretation": "Nếu chỉ liên lạc khi có việc cần lo, bạn dễ hình dung người nhà vẫn sinh hoạt như trước. Đến khi muốn đỡ đần, có khi bạn mới hay điều từng làm họ dễ chịu giờ đã thành bất tiện."
+    },
+    {
+      "position": 2,
+      "title": "Nhiều người cùng lo mà việc cần vẫn thiếu",
+      "interpretation": "Khi mỗi người tự đoán xem trong nhà cần gì, việc dễ thấy thường có vài người cùng làm, còn việc phải để ý thường xuyên lại bị bỏ sót. Cả nhà đã bỏ nhiều công mà người cần giúp vẫn phải tự xoay xở."
+    },
+    {
+      "position": 3,
+      "title": "Người nhà chưa chắc đã biết bạn đỡ được việc gì",
+      "interpretation": "Có việc bạn lo được rất chu đáo nhưng người thân vẫn tìm đến người quen đứng ra thu xếp. Khi bạn nói rõ phần mình sẵn lòng đảm đương, cả nhà mới biết còn có thể trông cậy vào bạn ở việc ấy."
+    },
+    {
+      "position": 4,
+      "title": "Đổi người chăm nom vẫn cần giữ nếp sinh hoạt của người thân",
+      "interpretation": "Mỗi người trong nhà có một cách lo liệu riêng. Nếu cứ mỗi lần đổi người chăm là người thân lại phải thay đổi giờ giấc theo, cả nhà cần thống nhất phần nào trong nếp sinh hoạt của họ nên được giữ ổn định."
+    },
+    {
+      "position": 5,
+      "title": "Biết việc nào người thân muốn tự tay làm",
+      "interpretation": "Có lúc người nhà chỉ cần bạn đỡ một phần để họ tiếp tục tự lo những việc họ quý. Hiểu đúng chỗ họ đang vất vả giúp bạn chăm sóc vừa đủ mà vẫn giữ được niềm vui tự làm lấy của người thân."
+    },
+    {
+      "position": 6,
+      "title": "Chia sẻ cách chăm nom, giữ kín chuyện riêng của người thân",
+      "interpretation": "Khi nhiều người trong nhà cùng biết cách chăm nom, người cần giúp có thêm chỗ để nhờ cậy. Bạn nên truyền lại những kinh nghiệm hữu ích trong sinh hoạt và tôn trọng ý muốn của người thân về những chuyện riêng được phép kể lại."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "1.1"
+  }
+}

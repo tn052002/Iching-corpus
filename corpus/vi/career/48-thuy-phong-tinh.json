@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để kinh nghiệm của bạn còn giúp ích cho người cùng làm",
+    "coreMeaning": "Một việc khó hôm nay có khi bạn đã từng giải quyết từ lâu. Điều đáng giữ trong kinh nghiệm ấy là cách nhận ra chỗ dễ sai và lý do bạn chọn cách làm đó. Khi người cùng làm hiểu được những điều này, họ còn biết lúc nào cần thay đổi cách làm cũ. Chính những lần áp dụng của họ cũng giúp bạn nhìn ra điều mình cần học thêm.",
+    "shadow": "Bạn dễ cho rằng ai làm lâu rồi cũng biết điều mình biết. Nếu mỗi lần vướng mắc, bạn chỉ đứng ra làm thay, người khác vẫn phải chờ bạn có mặt mới giải quyết được một việc đã gặp nhiều lần.",
+    "distilledWisdom": "Kinh nghiệm được giữ gìn tốt khi người dùng nó cũng góp phần sửa những chỗ đã lỗi thời."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tay nghề cũng mai một khi ít dùng",
+      "interpretation": "Có những việc trước kia bạn làm rất thạo nhưng đã lâu không còn trực tiếp đảm nhận. Nếu vẫn nhận lời dựa trên sự thành thạo ngày trước, bạn dễ đánh giá thấp những đòi hỏi của công việc hôm nay."
+    },
+    {
+      "position": 2,
+      "title": "Lời góp ý đúng vẫn có thể đến quá muộn",
+      "interpretation": "Khi công việc đã xong bạn mới được xem phần mình hiểu rõ nhất, một nhận xét xác đáng cũng có thể khiến mọi người phải làm lại từ đầu. Chỗ cần sửa nằm ở thời điểm phối hợp, dù người làm đã đủ năng lực."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để sở trường của bạn chỉ mình bạn biết",
+      "interpretation": "Thật đáng tiếc khi bạn từng xử lý tốt một việc mà người khác đang loay hoay, nhưng chẳng ai nghĩ đến việc tìm bạn. Nói rõ phần khó nào bạn từng giải quyết giúp người đang cần biết vì sao nên nhờ bạn góp sức."
+    },
+    {
+      "position": 4,
+      "title": "Ai chịu trách nhiệm khi cách làm cũ không còn đúng?",
+      "interpretation": "Một cách làm chung dễ mất giá trị khi ai cũng biết có chỗ bất cập nhưng mỗi người chỉ sửa riêng phần mình. Cần có người chịu trách nhiệm xem xét những thay đổi để người làm sau khỏi lặp lại lỗi đã biết."
+    },
+    {
+      "position": 5,
+      "title": "Một lời chỉ đúng chỗ giúp người khác tự quyết",
+      "interpretation": "Khi người cùng làm đang phân vân, kinh nghiệm quý nhất của bạn đôi khi nằm ở việc phân biệt phần nào cần quyết định ngay và phần nào còn chờ được. Nhờ đó, họ biết nên dành thời gian cho việc gì để giữ đúng lời hẹn."
+    },
+    {
+      "position": 6,
+      "title": "Truyền nghề cần nói cả giới hạn của cách làm",
+      "interpretation": "Người học được cách bạn giải quyết một việc còn cần hiểu vì sao bạn từng từ bỏ chính cách ấy trong hoàn cảnh khác. Chia sẻ cả những lần xét đoán sai giúp họ biết tự kiểm tra trước khi đem kinh nghiệm đó áp dụng cho người khác."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ cho mình những lúc đủ yên để hiểu lòng mình",
+    "coreMeaning": "Bạn thường nhận ra mình đang buồn hay giận rõ nhất vào những lúc không cần tỏ ra ổn trước ai. Nếu chỉ dành cho mình những lúc như thế khi mọi chuyện đã quá sức, bạn dễ bỏ qua nhiều dấu hiệu sớm hơn. Giữ một khoảng lặng trong nếp sống hằng ngày giúp bạn nghe ra điều mình đang cần trước khi trút nỗi bực bội lên người khác.",
+    "shadow": "Bạn đọc được vẻ khó chịu của người bên cạnh rất nhanh nên dễ tưởng mình cũng nhạy với cảm xúc của chính mình. Nhưng cứ mải dò xem người khác có hài lòng không, bạn khó nhận ra mình đã miễn cưỡng từ lúc nào.",
+    "distilledWisdom": "Sự chú tâm bạn vẫn dành cho cảm xúc của người khác cũng cần có chỗ trong cách bạn đối xử với mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Quen gạt cảm xúc sang bên, bạn dần khó gọi tên chúng",
+      "interpretation": "Mỗi lần có gì khó chịu, bạn lại tìm việc khác cho bận. Lâu dần, đến khi thật sự muốn hiểu lòng mình, bạn chỉ còn thấy bứt rứt mà khó phân biệt mình đang tủi thân, thất vọng hay tức giận."
+    },
+    {
+      "position": 2,
+      "title": "Tự trách quá nhanh khiến bạn khó hiểu mình",
+      "interpretation": "Bạn dành nhiều thời gian nghĩ lại cách mình đã cư xử, nhưng lần nào cũng kết thúc bằng lời chê mình yếu đuối. Càng bận kết tội bản thân, bạn càng ít chú ý đến điều đã khiến mình phản ứng mạnh đến vậy."
+    },
+    {
+      "position": 3,
+      "title": "Đừng xem nhẹ những lần bạn đã tự lấy lại bình tĩnh",
+      "interpretation": "Có lần bạn đã nhận ra mình đang sợ và nhờ vậy thôi vội chống chế. Nếu chỉ coi đó là một lần may mắn, bạn dễ bỏ qua khả năng hiểu mình đã có và ít nghĩ đến việc dùng nó khi lại thấy bất an."
+    },
+    {
+      "position": 4,
+      "title": "Khoảng lặng của bạn cũng cần được giữ gìn",
+      "interpretation": "Nếu cứ có ai muốn được lắng nghe là bạn gác lại lúc dành riêng cho mình, bạn khó còn đủ tĩnh tâm để hiểu những chuyện mình vừa trải qua. Biết lúc nào cần hẹn người khác dịp sau giúp bạn giữ được nếp tự nhìn lại."
+    },
+    {
+      "position": 5,
+      "title": "Đủ bình tâm để nhận ra mình đang bị tổn thương",
+      "interpretation": "Khi nghe một lời trái ý, bạn nhận ra điều làm mình đau là cảm giác bị coi nhẹ. Nhìn rõ nỗi đau ngay lúc ấy giúp bạn nói được điều khiến mình buồn mà không cần tìm một lời nặng hơn để đáp trả."
+    },
+    {
+      "position": 6,
+      "title": "Kể cách bạn hiểu mình để người khác tự nhận ra cảm xúc",
+      "interpretation": "Khi đã quen nhìn lại những lúc rối lòng, bạn có kinh nghiệm đáng chia sẻ với người đang bối rối. Kể điều từng giúp bạn nhận ra cảm xúc của mình có ích hơn việc quả quyết rằng người kia cũng đang trải qua điều giống hệt bạn."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "1.1"
+  }
+}

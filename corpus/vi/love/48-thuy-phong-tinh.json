@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ cho cả hai còn muốn tìm đến nhau để tâm sự",
+    "coreMeaning": "Mỗi lần bạn kể một điều khó nói, cách người ấy đón nhận có phần quyết định lần sau bạn còn muốn kể hay thôi. Người ấy cũng cần ở bạn sự ân cần như thế. Hai người nuôi dưỡng lòng tin qua cả những lúc câu chuyện của người này khiến người kia khó nghe.",
+    "shadow": "Bạn biết mình vẫn thương người ấy nên dễ nghĩ họ cũng biết mình luôn sẵn lòng nghe. Nhưng nếu lần nào nói đến chuyện buồn họ cũng phải lo bạn phật ý, nhiều điều quan trọng sẽ dần vắng bóng trong những cuộc trò chuyện.",
+    "distilledWisdom": "Cả hai cùng giữ được sự gần gũi khi mỗi người đều biết trân trọng điều người kia đã tin mình mà kể."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để cảm giác đã hiểu nhau làm bạn thôi hỏi han",
+      "interpretation": "Khi tin rằng mình đoán được người ấy sẽ nghĩ gì, bạn dễ bỏ qua những thay đổi trong lòng họ. Hai người vẫn chuyện trò thường xuyên mà điều bạn biết về người ấy có khi đã cũ từ lâu."
+    },
+    {
+      "position": 2,
+      "title": "Muốn an ủi lại khiến người ấy phải thanh minh",
+      "interpretation": "Nếu người ấy vừa kể chuyện buồn mà bạn đã vội chỉ ra họ sai ở đâu, họ dễ phải giải thích vì sao mình có lý do để buồn. Bạn càng sốt sắng tìm cách giải quyết, họ càng khó cảm nhận sự quan tâm của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Sự sẵn lòng của bạn cũng cần được bày tỏ",
+      "interpretation": "Bạn im lặng vì muốn người ấy được tự nhiên, còn họ lại ngại kể vì sợ làm phiền. Nói cho người ấy biết bạn sẵn lòng nghe giúp họ có thêm một lựa chọn vào lúc vẫn tưởng phải giữ mọi nỗi niềm cho riêng mình."
+    },
+    {
+      "position": 4,
+      "title": "Giữ cho lời tâm sự được an toàn cả lúc bất hòa",
+      "interpretation": "Khi chuyện riêng từng kể trong lúc gần gũi bị đem ra làm bằng chứng để hơn thua, hai người dần dè chừng nhau. Muốn gây lại lòng tin, cả hai cần giữ một giới hạn ngay cả khi đang giận nhau nhất."
+    },
+    {
+      "position": 5,
+      "title": "Khi người ấy nghe được điều bạn thực sự lo",
+      "interpretation": "Đôi khi bạn kể mãi về một chuyện nhỏ vì chưa nói được mình sợ mất điều gì trong mối quan hệ. Sự tinh tế của người yêu nằm ở chỗ nhận ra nỗi lo ấy và dành cho bạn một lời đáp thành thật, vừa lúc bạn cần nghe."
+    },
+    {
+      "position": 6,
+      "title": "Người vẫn lắng nghe cũng cần được mở lòng",
+      "interpretation": "Nếu một người luôn kể còn một người luôn an ủi, cả hai dễ quên người biết lắng nghe cũng có tâm sự. Sự thân mật sâu hơn khi cả bạn lẫn người ấy đều được tìm đến nhau và được tự chọn phần riêng tư mình muốn giữ."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "1.1"
+  }
+}
