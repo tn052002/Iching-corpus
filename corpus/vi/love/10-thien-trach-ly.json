@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói thật lòng mà vẫn để người kia được chọn",
+    "coreMeaning": "Khi muốn hai người gần nhau hơn, bạn phải chấp nhận rằng người kia có thể chưa sẵn lòng. Điều khó là nói rõ mong muốn của mình mà vẫn đón nhận được một câu trả lời khác với điều bạn mong đợi. Cách bạn cư xử sau lời từ chối cho người ấy biết họ có thể thành thật với bạn đến đâu.",
+    "shadow": "Bạn nói rằng mình tôn trọng lựa chọn của người ấy, rồi lại tỏ ra lạnh nhạt mỗi lần họ không chiều ý bạn. Lâu dần, một lời đồng ý có khi chỉ cho thấy họ sợ bạn giận đến mức nào.",
+    "distilledWisdom": "Người ấy có quyền nói khác điều bạn muốn nghe mà vẫn được bạn trân trọng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bày tỏ tình cảm theo cách chân thật nhất",
+      "interpretation": "Khi muốn gây ấn tượng, bạn dễ tỏ ra ân cần hơn mức mình thực sự muốn dành cho người ấy. Một cử chỉ giản dị xuất phát từ lòng yêu mến giúp họ hiểu đúng hơn cách bạn yêu."
+    },
+    {
+      "position": 2,
+      "title": "Hai người không cần yêu theo nhịp của ai khác",
+      "interpretation": "Nhìn người khác sớm có được điều mình mong mỏi, bạn dễ sốt ruột với chuyện tình cảm của mình. Khi cả hai hiểu điều mình muốn vun đắp, sự gần gũi không cần đến một cuộc đua xem ai tiến xa hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng hứa thay đổi chỉ vì tin mình yêu đủ nhiều",
+      "interpretation": "Khi muốn được người ấy tin tưởng, bạn dễ hứa sẽ bỏ ngay một thói quen khiến họ ngần ngại. Nếu mỗi lần bất đồng bạn lại cư xử như cũ, lời hứa ấy càng khiến họ khó tin vào những điều bạn nói sau này."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để nỗi sợ mất nhau khiến bạn giấu lòng",
+      "interpretation": "Nói ra điều bạn mong muốn ở mối quan hệ có thể làm lộ một khác biệt mà cả hai ngại đối diện. Bạn vẫn có thể nói thật về nhu cầu của mình mà không đòi người kia phải có câu trả lời ngay."
+    },
+    {
+      "position": 5,
+      "title": "Để người ấy tự nói điều họ mong muốn khi yêu",
+      "interpretation": "Bạn có quyền xác định điều mình cần để tiếp tục gắn bó. Nhưng khi tin chắc mình biết cả điều tốt cho người kia, bạn dễ gạt đi chính lời họ nói về điều khiến họ thấy hạnh phúc hay ngột ngạt."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại cách bạn đón nhận lời thật lòng",
+      "interpretation": "Có những lần bất đồng khiến hai người hiểu nhau hơn, cũng có lần từ đó một người thôi chia sẻ. Điều đáng nhớ là khi nghe một điều trái ý, bạn đã làm gì khiến người ấy muốn nói tiếp hoặc chọn im lặng."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "1.1"
+  }
+}

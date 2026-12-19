@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lễ với người thân khi cần nói điều trái ý",
+    "coreMeaning": "Có những việc trong nhà đã thành nếp từ lâu, đến mức người phải lo nhiều nhất cũng ngại nói rằng mình không còn kham nổi. Dù bạn ít có tiếng nói trong gia đình, bạn vẫn có quyền nêu điều bất hợp lý. Tôn trọng người đã gây dựng nếp nhà cũng là hiểu vì sao nếp ấy từng có ích và khi nào nó cần thay đổi.",
+    "shadow": "Một lời vâng dạ cho yên chuyện có thể khiến cả nhà tưởng bạn vẫn thu xếp được mọi việc. Đến khi bạn không làm xuể, người thân vừa phải lo thay vừa khó hiểu vì sao bạn đã nhận lời.",
+    "distilledWisdom": "Giữ hòa khí trong nhà cần cả sự thành thật về phần việc mỗi người còn gánh được."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu từ việc nhỏ bạn làm đều đặn cho gia đình",
+      "interpretation": "Khi bắt đầu gánh vác việc gia đình, bạn không cần nhận phần nặng nhất để tỏ lòng. Một việc nhỏ bạn lo được đều đặn cũng giúp người thân yên tâm thu xếp những phần còn lại."
+    },
+    {
+      "position": 2,
+      "title": "Chăm lo cho gia đình đâu cần phân hơn thua",
+      "interpretation": "Khi hiểu người thân đang cần gì, bạn dễ thấy giá trị của cả những đóng góp ít ai nhắc đến. Bạn cũng nhẹ lòng hơn khi thôi phải chứng minh mình là người hy sinh nhiều nhất trong nhà."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận lo hết chỉ vì đã từng xoay xở được",
+      "interpretation": "Có lúc bạn thu xếp được việc nhà bằng cách tạm gác mọi việc riêng. Lấy những lần gắng sức ấy làm chuẩn cho trách nhiệm lâu dài dễ khiến bạn hụt hơi đúng lúc cả nhà đang trông cậy vào mình."
+    },
+    {
+      "position": 4,
+      "title": "Chuyện chia việc khó nói vẫn đáng bàn",
+      "interpretation": "Nêu ra chuyện một người đang phải gánh quá nhiều dễ khiến người khác chạnh lòng. Bạn có thể nói thẳng phần việc nào đang quá sức mà vẫn ghi nhận những gì từng người đã làm cho gia đình."
+    },
+    {
+      "position": 5,
+      "title": "Người đứng ra thu xếp cần nghe người trực tiếp chăm lo",
+      "interpretation": "Khi cả nhà tin bạn phân công, chia đều việc cho từng người nghe rất công bằng. Chỉ người trực tiếp lo mới biết việc nào đòi hỏi họ luôn có mặt. Lời họ nói có thể làm thay đổi cách bạn chia phần trách nhiệm."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại vì sao việc nhà cứ dồn về một người",
+      "interpretation": "Một lần người thân đứng ra lo giúp khi cả nhà bận rộn dễ trở thành lý do để mọi người mặc nhiên giao hẳn việc ấy cho họ. Nhận ra từ khi nào sự giúp đỡ thành bổn phận giúp bạn thấy chỗ cần chia lại cho công bằng."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "1.1"
+  }
+}

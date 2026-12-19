@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra cơn giận ngay cả khi bạn vẫn nhỏ nhẹ",
+    "coreMeaning": "Có lúc bạn rất giận mà vẫn đủ sức lựa lời. Điều khó hơn là nhận ra cơn giận đang chi phối cách bạn hiểu lời người khác đến mức nào. Khi dám thừa nhận mình đang bị chạm tự ái, bạn có thêm cơ hội cân nhắc điều vừa nghe trước khi phản ứng theo thói quen.",
+    "shadow": "Bạn giữ giọng ôn hòa nhưng lại chọn đúng câu khiến người khác đau nhất. Nếu chỉ căn cứ vào việc mình chưa từng lớn tiếng, bạn dễ bỏ qua ý muốn trả đũa ẩn trong những lời rất lịch sự của mình.",
+    "distilledWisdom": "Bạn làm chủ cơn giận khi còn chọn được cách đáp lại dù lòng tự ái đã bị tổn thương."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu bằng một thay đổi chẳng ai nhìn thấy",
+      "interpretation": "Khi muốn sửa một thói quen, bạn dễ chọn mục tiêu khiến người khác nể phục. Điều cho thấy bạn thực lòng muốn đổi thay là việc bạn vẫn tự nguyện làm trong những ngày chẳng có ai chứng kiến."
+    },
+    {
+      "position": 2,
+      "title": "Bạn không cần hơn ai để biết mình đang tiến bộ",
+      "interpretation": "Khi đã hiểu mình muốn rèn điều gì, bạn có thước đo gần gũi hơn lời khen chê. Một chuyện từng khiến bạn mất bình tĩnh suốt ngày mà nay bạn đã sớm nguôi cũng là một bước tiến đáng ghi nhận."
+    },
+    {
+      "position": 3,
+      "title": "Lúc bình tâm, bạn dễ đánh giá quá cao khả năng tự chủ",
+      "interpretation": "Quyết tâm giữ bình tĩnh khi mọi chuyện còn êm khác xa khả năng kiềm lời lúc bị chạm tự ái. Nếu cứ tin mình đủ sức dừng bất cứ lúc nào, bạn dễ bỏ qua dấu hiệu mình sắp buông lời quá đáng."
+    },
+    {
+      "position": 4,
+      "title": "Dám nhìn vào cảm xúc khiến bạn e ngại",
+      "interpretation": "Có những nỗi ấm ức bạn ngại thừa nhận vì sợ một khi chạm đến sẽ khó lòng bình tĩnh. Chỉ riêng việc gọi đúng tên điều khiến bạn đau đã đòi hỏi can đảm. Bạn không cần ép mình nhớ lại mọi chuyện cùng một lúc."
+    },
+    {
+      "position": 5,
+      "title": "Lời góp ý giúp bạn nhận ra thói quen trong cách nói",
+      "interpretation": "Bạn hiểu rõ mình muốn nói gì, còn người nghe lại nhận ra giọng điệu mà chính bạn ít để ý. Dù tin rằng mình có ý tốt, bạn vẫn cần để tâm khi nhiều người cùng nhận thấy bạn hay gắt gỏng mỗi lúc sốt ruột."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại điều xảy ra trước khi bạn nổi nóng",
+      "interpretation": "Câu nói khiến bạn nổi nóng đôi khi chỉ là chuyện cuối cùng trong một ngày bạn đã nhiều lần cố nén bực dọc. Nhìn lại cả quãng ấy giúp bạn nhận ra lúc mình cần lên tiếng sớm hơn."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "1.1"
+  }
+}
