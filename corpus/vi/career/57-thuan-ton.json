@@ -1,0 +1,51 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một góp ý dễ được nghe khi bạn hiểu cái khó của người làm",
+    "coreMeaning": "Có những cách làm bất hợp lý vẫn tồn tại vì chúng giải quyết được một cái khó mà người ngoài ít thấy. Khi bạn chịu nghe người trực tiếp làm việc, lời góp ý của bạn chạm đúng chỗ họ đang vướng. Một điều chỉnh nhỏ giúp họ làm tốt hơn công việc hằng ngày thường có sức thuyết phục hơn nhiều lần nhắc nhở.",
+    "shadow": "Nếu ngại làm mất lòng người cùng làm, bạn dễ bỏ qua cả những sai sót ảnh hưởng đến kết quả chung. Mỗi lần bạn nhận phần sửa sai cho êm chuyện, người gây ra sai sót lại có thêm lý do để tin rằng cách làm cũ vẫn ổn.",
+    "distilledWisdom": "Lời góp ý có sức nặng khi người nghe thấy cách làm tốt hơn nằm trong khả năng của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nghe đủ ý kiến rồi, bạn cần quyết định cách làm",
+      "interpretation": "Nếu mỗi lời phản đối đều khiến bạn đổi cách làm, người phối hợp khó biết phải dựa vào quyết định nào. Khi chịu trách nhiệm về kết quả, bạn cần dựa vào mục tiêu công việc để chọn giữa những ý kiến trái chiều."
+    },
+    {
+      "position": 2,
+      "title": "Lỗi lặp lại có khi bắt nguồn từ chỗ giao việc",
+      "interpretation": "Một người thường xuyên làm lại phần việc của mình chưa chắc đã thiếu cẩn thận. Đối chiếu những gì họ được giao với yêu cầu khi nhận kết quả giúp bạn thấy chỗ nào thiếu thông tin trước khi quy lỗi cho năng lực của họ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận trách nhiệm thay người có quyền quyết định",
+      "interpretation": "Khi bạn liên tục đứng ra nhận lỗi cho những quyết định mình không được phép thay đổi, người có quyền quyết vẫn không phải sửa cách làm. Bạn có quyền từ chối gánh phần trách nhiệm bất hợp lý ấy dù vẫn sẵn lòng góp sức khắc phục."
+    },
+    {
+      "position": 4,
+      "title": "Phối hợp tốt giúp từng người làm được phần mình giỏi",
+      "interpretation": "Có người nhìn ra chỗ dễ sai, có người biết cách làm cho công việc bớt rườm rà. Nếu chịu nghe cả hai, bạn sẽ thấy khâu nào cần kiểm tra kỹ và khâu nào có thể giản lược mà vẫn giữ chất lượng."
+    },
+    {
+      "position": 5,
+      "title": "Cách làm mới cần được kiểm chứng trong công việc hằng ngày",
+      "interpretation": "Người thực hiện cần hiểu vì sao phải đổi và có đủ thời gian để làm theo cách mới. Nếu công việc nhanh hơn ở một khâu nhưng người làm sau phải sửa nhiều hơn, đó là chỗ bạn cần điều chỉnh."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để việc chiều lòng người khác làm mai một tay nghề",
+      "interpretation": "Khi mọi yêu cầu trước mắt đều được ưu tiên hơn việc rèn nghề, bạn dần mất khả năng tự đánh giá chất lượng công việc. Đến lúc nhận ra một yêu cầu bất hợp lý, bạn cũng khó đưa ra cách làm khác đủ sức thuyết phục."
+    }
+  ],
+  "source": {
+    "file": "57-thuan-ton.json",
+    "reflectionQuestionId": 57,
+    "editorialVersion": "1.1"
+  }
+}

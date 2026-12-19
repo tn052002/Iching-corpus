@@ -1,0 +1,51 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Muốn bớt chi, cần hiểu khoản tiền ấy đang giúp bạn việc gì",
+    "coreMeaning": "Cách chi tiêu của bạn thường gắn với một nhu cầu có thật. Hiểu khoản tiền ấy giúp bạn giải quyết việc gì, bạn dễ tìm được cách ít tốn kém hơn mà vẫn lo được điều cần lo. Khi nhu cầu ấy vẫn được đáp ứng, bạn dễ duy trì cách chi tiêu mới và dần có tiền để dành.",
+    "shadow": "Có những khoản bạn vẫn chi chỉ vì ngại làm người khác thất vọng. Mỗi lần nhìn riêng, số tiền ấy dường như không đáng để đôi co. Cộng lại, chúng có thể lấy mất phần tiền bạn định giữ cho những việc thiết yếu.",
+    "distilledWisdom": "Cách tiết kiệm vừa sức giúp bạn giữ được tiền mà vẫn đáp ứng nhu cầu khiến bạn phải chi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đổi thứ tự ưu tiên theo người vừa lên tiếng",
+      "interpretation": "Khi nhiều việc cùng cần tiền, lời thúc giục dễ khiến bạn đổi ý liên tục về khoản phải lo trước. Điều đáng cân nhắc là nghĩa vụ nào đến hạn và bạn phải chịu hậu quả gì nếu để khoản ấy chậm trễ."
+    },
+    {
+      "position": 2,
+      "title": "Thiếu tiền đúng lúc chưa chắc vì bạn tiêu quá tay",
+      "interpretation": "Nếu thường xuyên hụt tiền vào cùng một thời điểm, điều đáng xem là khoảng cách giữa ngày có tiền và ngày phải trả. Đối chiếu các kỳ thu chi thực tế giúp bạn phân biệt chỗ lệch thời gian với khoản thiếu kéo dài vì chi vượt thu."
+    },
+    {
+      "position": 3,
+      "title": "Đừng vì cả nể mà nhận phần tiền người khác phải trả",
+      "interpretation": "Mỗi lần bạn bù vào một khoản thiếu mà người khác có trách nhiệm tự lo, họ càng dễ tính cả tiền của bạn vào lần chi sau. Bạn có quyền từ chối khi sự giúp đỡ tự nguyện đã bị coi là nghĩa vụ."
+    },
+    {
+      "position": 4,
+      "title": "Khoản góp vừa sức giúp việc chung có đủ tiền đúng lúc",
+      "interpretation": "Khi cùng lo một khoản chi, chia đều dễ khiến người đang kẹt tiền phải vay để góp cho kịp. Biết mỗi người thu xếp được bao nhiêu và vào lúc nào giúp bạn cùng họ tìm cách trang trải ít tốn kém hơn."
+    },
+    {
+      "position": 5,
+      "title": "Tính cả những khoản không đến hằng tháng khi dành dụm",
+      "interpretation": "Một dự định để dành tiền cần chừa đủ cho những khoản bắt buộc dù chúng không đến hằng tháng. Nếu bạn thường xuyên phải rút lại tiền vừa cất để thanh toán, mức để dành cần được điều chỉnh theo số dư thực tế."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đánh mất khoản dự phòng giúp bạn tự xoay xở",
+      "interpretation": "Khi bạn liên tục dùng tiền dự phòng để đáp ứng mong đợi của người khác, một khoản chi bất ngờ cũng dễ đẩy bạn vào thế phải đi vay. Điều mất đi cùng khoản dự phòng là quyền từ chối những điều kiện vay bất lợi."
+    }
+  ],
+  "source": {
+    "file": "57-thuan-ton.json",
+    "reflectionQuestionId": 57,
+    "editorialVersion": "1.1"
+  }
+}

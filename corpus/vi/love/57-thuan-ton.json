@@ -1,0 +1,51 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cách bạn nghe hôm nay có thể giúp người ấy mở lòng lần sau",
+    "coreMeaning": "Một người dám nói điều khó nói khi biết mình vẫn được tôn trọng dù câu trả lời làm bạn thất vọng. Mỗi lần bạn nghe hết một điều trái ý mà vẫn nói rõ lòng mình, cả hai có thêm cơ hội hiểu nhau. Sự gần gũi lớn dần từ những lần hai người thấy an toàn khi nói thật.",
+    "shadow": "Bạn dễ coi việc hai người chưa từng bất đồng là dấu hiệu hợp nhau. Nếu lần nào bạn cũng đoán ý người ấy để trả lời cho vừa lòng, điều họ yêu mến ở bạn có khi chỉ là sự đồng tình mà bạn đã cố giữ.",
+    "distilledWisdom": "Sự dịu dàng đáng quý khi cả hai nhờ đó mà dám nói thật hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bạn muốn đi xa đến đâu trong tình cảm này?",
+      "interpretation": "Nếu cứ thấy người ấy hào hứng thì tiến tới, thấy họ dè dặt lại rút lời, bạn khiến họ khó hiểu ý mình. Bạn cần nói rõ mức gắn bó mình thực lòng mong muốn và để người ấy tự chọn cách đáp lại."
+    },
+    {
+      "position": 2,
+      "title": "Đừng tự lấp khoảng im lặng bằng điều bạn sợ",
+      "interpretation": "Khi người ấy ít chia sẻ hơn, nỗi sợ bị bỏ rơi dễ khiến bạn tin rằng tình cảm đã phai. Điều họ thực sự trải qua và cách họ đáp lại khi bạn nói về khoảng cách ấy đáng tin hơn suy đoán của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Bạn có quyền từ chối một đòi hỏi nhân danh tình yêu",
+      "interpretation": "Nếu mỗi lần người ấy bất an, bạn lại phải từ bỏ thêm một phần riêng tư để chứng minh tình cảm, sự nhượng bộ dễ thành lệ. Bạn vẫn có thể quan tâm đến nỗi lo của họ và giữ điều mình không muốn chia sẻ."
+    },
+    {
+      "position": 4,
+      "title": "Quan tâm theo cách người kia thực sự đón nhận",
+      "interpretation": "Khi một người muốn được lắng nghe còn người kia vội tìm cách giải quyết, cả hai đều dễ thấy mình bị gạt ra ngoài. Hiểu người ấy đang cần gì giúp bạn đặt sự nhiệt tình của mình vào đúng chỗ."
+    },
+    {
+      "position": 5,
+      "title": "Lời hứa dành thời gian cho nhau cần có chỗ trong đời sống",
+      "interpretation": "Một lời hứa gặp gỡ hay trò chuyện thường xuyên chỉ vừa sức khi cả hai hiểu những ràng buộc của nhau. Nếu một người vẫn luôn phải chờ hoặc hủy việc riêng, hai bạn cần xem lại cách giữ lời hứa ấy."
+    },
+    {
+      "position": 6,
+      "title": "Khi bạn cần người ấy cho phép mới dám sống theo ý mình",
+      "interpretation": "Nếu đã bỏ dần những mối thân tình và sở thích riêng để người ấy yên lòng, bạn dễ rơi vào cảnh chỉ còn biết tìm đến họ mỗi khi có chuyện cần bàn. Cái giá của sự chiều chuộng ấy là bạn ngày càng khó tự quyết mình muốn ở lại hay rời đi."
+    }
+  ],
+  "source": {
+    "file": "57-thuan-ton.json",
+    "reflectionQuestionId": 57,
+    "editorialVersion": "1.1"
+  }
+}

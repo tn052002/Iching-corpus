@@ -1,0 +1,51 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hướng sống bạn chọn cần có chỗ trong cách bạn sống hôm nay",
+    "coreMeaning": "Bạn không cần đợi mọi người đồng tình mới dành thời gian cho điều mình muốn theo đuổi lâu dài. Khi bạn đều đặn làm điều ấy mà vẫn giữ được lời hứa với những người cùng chịu ảnh hưởng, họ có dịp thấy tận mắt lựa chọn của bạn sẽ thay đổi cuộc sống chung ra sao. Những lo ngại ban đầu nhờ thế cũng dễ được tháo gỡ hơn.",
+    "shadow": "Bạn dễ tự nhủ mình chỉ tạm gác một ước muốn để người khác yên lòng. Nếu lần nào có người phản đối bạn cũng lùi lại, những việc bạn nhận làm trong lúc chờ đợi có thể chiếm hết những năm tháng bạn định dành cho ước muốn ấy.",
+    "distilledWisdom": "Một hướng đi dần thành hình qua phần đời bạn thực sự dành cho nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bạn phải chọn điều xứng đáng với những năm tháng của mình",
+      "interpretation": "Mỗi người khuyên bạn một hướng vì họ coi trọng những điều khác nhau. Nếu cứ đổi ý theo người vừa thuyết phục mình, bạn cũng đang để thời gian trôi qua. Bạn cần tự chọn điều đáng theo đuổi và nhận lấy phần đánh đổi đi cùng."
+    },
+    {
+      "position": 2,
+      "title": "Điều gì khiến bạn nhiều lần muốn rẽ sang hướng khác?",
+      "interpretation": "Một quãng đời mệt mỏi dễ làm bạn nghi ngờ cả con đường đã chọn. Nhìn lại những lúc áp lực đã qua mà ý muốn rẽ hướng vẫn còn giúp bạn phân biệt nhu cầu nghỉ ngơi với sự thay đổi trong điều mình coi trọng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng từ bỏ điều cốt yếu chỉ để được tán thành",
+      "interpretation": "Có những lời khuyên nghe rất hợp lý nếu bạn chấp nhận sống theo quan niệm thành công của người khuyên. Bạn có quyền từ chối một hướng đi đòi mình từ bỏ chính điều khiến cuộc sống có ý nghĩa với bạn."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu điều mỗi người muốn giữ để tìm đường cùng đi",
+      "interpretation": "Khi lựa chọn lâu dài của bạn ảnh hưởng đến người khác, điều họ lo mất đáng được nghe kỹ. Biết họ cần giữ điều gì giúp bạn nhận ra phần nào trong dự định có thể thay đổi để cả hai còn theo đuổi được nguyện vọng riêng."
+    },
+    {
+      "position": 5,
+      "title": "Cái giá của một bước ngoặt lộ rõ trong những ngày bình thường",
+      "interpretation": "Trước một bước ngoặt, bạn cần biết điều gì sẽ giúp mình sống được với lựa chọn mới. Khi đã đi một đoạn, nếu bạn chẳng còn thời gian dành cho điều đã thôi thúc mình đổi hướng, đã đến lúc điều chỉnh dự định ban đầu."
+    },
+    {
+      "position": 6,
+      "title": "Giữ cho mình khả năng chọn lại đường đi",
+      "interpretation": "Mỗi lần chiều theo mong muốn của người khác, bạn có thể bỏ dần những mối liên hệ và năng lực cần cho con đường riêng. Khi những chỗ dựa ấy mất đi, ngay cả lúc biết rõ mình muốn gì, bạn cũng khó tự đổi hướng."
+    }
+  ],
+  "source": {
+    "file": "57-thuan-ton.json",
+    "reflectionQuestionId": 57,
+    "editorialVersion": "1.1"
+  }
+}
