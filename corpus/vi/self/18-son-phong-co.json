@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn lại điều khiến bạn cứ phản ứng như cũ",
+    "coreMeaning": "Có những phản ứng bạn đã nhiều lần hối tiếc mà vẫn lặp lại. Nếu bạn chỉ trách mình mất bình tĩnh, rất dễ bỏ qua quãng thời gian trước đó, khi bạn đã thấy khó chịu nhưng cứ tự nhủ mình chịu được. Muốn thay đổi cách phản ứng, bạn cần nhận ra cả những lúc mình quen gạt cảm xúc sang một bên.",
+    "shadow": "Nhận ra một thói quen đang gây hại, bạn dễ ghét cả phần tính cách từng giúp mình vượt khó. Khả năng chịu đựng vẫn có ích. Rắc rối nảy sinh khi bạn dùng nó để phủ nhận mọi dấu hiệu cho thấy mình đã quá sức.",
+    "distilledWisdom": "Bạn dễ thay đổi một phản ứng quen thuộc hơn khi nhận ra điều mình thường bỏ qua trước lúc mất bình tĩnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhìn lại cách bạn đã học để tự bảo vệ mình",
+      "interpretation": "Nếu từng học ở người khác cách giấu nỗi sợ để giữ bình tĩnh, bạn có thể quen đến mức không dám nhận mình đang sợ. Điều đáng giữ là khả năng đứng vững khi bất an, còn nỗi sợ vẫn cần được bạn lắng nghe."
+    },
+    {
+      "position": 2,
+      "title": "Thành thật với mình mà không tự sỉ nhục",
+      "interpretation": "Khi muốn sửa một thói quen, bạn cần gọi đúng việc mình đã làm và tác hại của nó. Mỗi lần biến một lỗi cụ thể thành lời kết tội cả con người mình, bạn lại có thêm lý do để lảng tránh nhìn vào lỗi ấy."
+    },
+    {
+      "position": 3,
+      "title": "Dừng lời nóng giận, đừng dập tắt cảm xúc",
+      "interpretation": "Nếu bạn thường nói lời làm người khác đau khi nổi giận, cách trút giận ấy cần chấm dứt. Ép mình không được giận lại khiến bạn khó nhận ra điều gì đang xúc phạm mình hoặc vượt quá sức chịu đựng của mình."
+    },
+    {
+      "position": 4,
+      "title": "Đừng lấy tính mình làm cớ để né tránh",
+      "interpretation": "Hiểu vì sao mình thường né tránh một việc khó chịu giúp bạn bớt tự trách. Nhưng nếu lần nào bạn cũng dừng ở kết luận rằng tính mình vốn thế, mỗi lần né được lại khiến thói quen ấy bền hơn."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lại lòng tin vào lời mình tự hứa",
+      "interpretation": "Sau nhiều lần thất hứa với chính mình, bạn dễ ngờ vực cả những quyết tâm mới. Khi dám thừa nhận mình thường hứa quá sức và biết giữ một lời hứa vừa sức, bạn có cơ sở để tin mình thêm lần nữa."
+    },
+    {
+      "position": 6,
+      "title": "Buông hình ảnh người lúc nào cũng đúng",
+      "interpretation": "Nếu việc cố tỏ ra mình luôn đúng khiến bạn quen bào chữa mỗi khi mắc lỗi, đã đến lúc buông hình ảnh ấy. Bạn vẫn có thể tin vào khả năng suy xét của mình và chịu trách nhiệm về lần mình đã phản ứng sai."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "1.1"
+  }
+}

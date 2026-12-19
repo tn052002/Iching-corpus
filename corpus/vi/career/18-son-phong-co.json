@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi công việc cứ phải làm lại",
+    "coreMeaning": "Một việc vẫn xong đúng hẹn đôi khi chỉ vì lần nào cũng có người âm thầm làm lại phần sai. Nếu bạn chỉ nhìn vào kết quả cuối cùng, công sức ấy dễ bị coi là một phần bình thường của công việc. Muốn chấm dứt cảnh làm đi làm lại, bạn cần nhìn thẳng vào chỗ trách nhiệm còn bỏ ngỏ khiến lỗi cũ cứ lọt qua.",
+    "shadow": "Khi phát hiện một sai sót kéo dài, bạn dễ mất lòng tin vào cả cách làm của những người đi trước. Nếu bỏ luôn những khâu vẫn giúp phát hiện và ngăn lỗi, bạn còn làm cho chất lượng công việc khó kiểm soát hơn.",
+    "distilledWisdom": "Công việc thực sự được cải thiện khi kết quả tốt không còn phụ thuộc vào người thường xuyên chữa lỗi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tiếp nhận công việc, sửa cả thiếu sót còn lại",
+      "interpretation": "Người giao lại công việc cho bạn có thể đã tìm ra cách làm rất nhanh nhưng để sót một phần trách nhiệm. Bạn vẫn trân trọng kinh nghiệm ấy khi giữ cách tiết kiệm công sức và làm rõ ai chịu trách nhiệm về phần còn thiếu."
+    },
+    {
+      "position": 2,
+      "title": "Góp ý thẳng mà vẫn giữ thể diện cho nhau",
+      "interpretation": "Khi cần người khác sửa một lỗi trong công việc, điều phải nói rõ là kết quả nào chưa đạt và vì sao. Đem sự thiếu sót ấy ra làm bằng chứng về năng lực của họ dễ khiến họ bận tự vệ hơn là cùng bạn sửa sai."
+    },
+    {
+      "position": 3,
+      "title": "Bỏ cách làm lỗi thời, giữ thành quả còn dùng được",
+      "interpretation": "Một cách làm đã nhiều lần cho kết quả sai cần được thay đổi dứt khoát. Trước khi yêu cầu làm lại từ đầu, bạn cần phân biệt phần chịu ảnh hưởng của sai sót với phần đã đáp ứng yêu cầu."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để việc làm hộ che khuất trách nhiệm",
+      "interpretation": "Giúp người khác kịp hoàn thành công việc lúc khó khăn là điều đáng quý. Nếu lần nào bạn cũng lặng lẽ gánh phần họ bỏ dở, người có trách nhiệm ít thấy hậu quả còn phần việc của chính bạn ngày càng bị lấn vào."
+    },
+    {
+      "position": 5,
+      "title": "Để người sau kế thừa thành quả thay vì lỗi cũ",
+      "interpretation": "Kinh nghiệm quý nhất đôi khi là biết vì sao một việc thường hỏng ở cùng một chỗ. Khi bạn dùng hiểu biết ấy để sửa tận gốc cách phối hợp, người tiếp nhận có thể phát triển kết quả đã có thay vì mất công dò lại lỗi cũ."
+    },
+    {
+      "position": 6,
+      "title": "Rời vị trí vẫn cần trọn trách nhiệm",
+      "interpretation": "Bạn không cần giữ một vị trí chỉ vì uy tín đã gây dựng ở đó. Nếu công việc không còn phù hợp, cách bạn giải quyết phần đã nhận và bàn giao những gì người khác cần cũng thể hiện sự trân trọng với nơi mình từng góp sức."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "1.1"
+  }
+}

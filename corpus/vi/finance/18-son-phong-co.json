@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi tiền cứ thiếu vào lúc cần chi",
+    "coreMeaning": "Có những khoản chi bạn đã biết từ lâu nhưng lần nào cũng phải xoay xở như thể chúng đến bất ngờ. Nếu bạn coi toàn bộ số tiền đang có là tiền được phép tiêu, phần dành cho nghĩa vụ chưa đến hạn rất dễ bị dùng mất. Bù đủ lần này chỉ giúp bạn qua một kỳ. Điều cần sửa là cách bạn tính phần tiền thực sự còn dư.",
+    "shadow": "Sau nhiều lần hụt tiền, bạn dễ xem mọi khoản chi trước đây là lãng phí. Cắt cả phần giúp bạn duy trì sức làm việc hoặc nguồn thu có thể khiến việc trang trải những nghĩa vụ cũ càng khó hơn.",
+    "distilledWisdom": "Tiền còn trong tay chỉ thực sự là tiền dư khi những khoản phải trả đã có phần."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Xem lại quan niệm về tiền bạn được truyền lại",
+      "interpretation": "Nếu bạn lớn lên với quan niệm có tiền thì nên đỡ đần người khác, từ chối một lời nhờ cậy dễ khiến bạn áy náy. Lòng rộng rãi vẫn đáng giữ, còn việc giúp đến mức thiếu tiền trả những khoản đã đến hạn lại cần sửa."
+    },
+    {
+      "position": 2,
+      "title": "Đổi mức đóng góp cần tính đến người đang trông cậy",
+      "interpretation": "Khi phần đóng góp đã vượt khả năng, bạn cần nói rõ giới hạn của mình. Nếu người khác đang dựa vào khoản ấy để trang trải chi phí chung, việc cắt đột ngột mà không báo trước dễ đẩy phần thiếu sang họ."
+    },
+    {
+      "position": 3,
+      "title": "Cắt đúng chỗ tiền bị hao hụt",
+      "interpretation": "Một khoản chi liên tục vượt quá giá trị nó mang lại cần được điều chỉnh dứt khoát. Nếu một phần chi phí ấy vẫn giúp bạn kiếm sống, cắt sạch cho nhanh có thể làm mất nguồn thu nhiều hơn số tiền tiết kiệm được."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để việc xoay đủ tiền che đi khoản thiếu",
+      "interpretation": "Nếu bạn thường xuyên phải lấy tiền dành cho việc khác để bù vào cùng một khoản chi, việc trả đủ hôm nay dễ khiến bạn yên tâm quá sớm. Càng để lâu, bạn càng có ít tiền để xoay xở khi thu nhập bị gián đoạn."
+    },
+    {
+      "position": 5,
+      "title": "Để thu nhập mới bớt gánh những khoản cũ",
+      "interpretation": "Khi tiền vừa về đã phải bù cho những khoản còn thiếu từ trước, bạn rất khó dành tiền cho nhu cầu sắp tới. Giới hạn số tiền bạn cam kết chi từ trước giúp bạn có phần để trả dần khoản cũ mà không tạo thêm khoản thiếu mới."
+    },
+    {
+      "position": 6,
+      "title": "Buông tiếng hào phóng, giữ lời đã hẹn",
+      "interpretation": "Bạn không cần tiếp tục đứng ra chi trả chỉ để giữ hình ảnh người lúc nào cũng dư dả. Từ chối gánh thêm một khoản vượt sức vẫn đi đôi với trách nhiệm thu xếp những khoản bạn đã nhận trả."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "1.1"
+  }
+}

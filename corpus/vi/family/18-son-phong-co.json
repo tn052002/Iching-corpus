@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Việc nhà đã thành lệ vẫn cần được nhìn lại",
+    "coreMeaning": "Có khi một người đứng ra lo việc chung vài lần chỉ vì lúc ấy họ có điều kiện hơn cả. Lâu dần, cả nhà quen coi đó là phần của họ, ngay cả khi hoàn cảnh đã đổi. Nếu bạn chỉ đỡ đần khi người ấy kiệt sức, gánh nặng vẫn quay về chỗ cũ. Điều cần sửa là thói quen mặc nhiên quyết định thay người thân xem họ phải gánh việc gì.",
+    "shadow": "Thấy một nếp nhà gây thiệt thòi, bạn dễ cho rằng ai từng duy trì nếp ấy cũng vô tâm. Có khi chính cách thu xếp đó đã giúp cả nhà qua lúc khó khăn. Điều đáng tiếc là chẳng ai hỏi lại xem nó còn phù hợp đến bao giờ.",
+    "distilledWisdom": "Nếp nhà đáng giữ khi mọi người còn biết san sẻ, kể cả với người lâu nay vẫn lo cho cả nhà."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ tình nghĩa, sửa điều bất công trong nếp nhà",
+      "interpretation": "Có những việc trong nhà được truyền từ đời này sang đời khác chỉ vì trước đây một người từng tự nguyện gánh vác. Bạn có thể kính trọng sự hy sinh của người đi trước mà vẫn để người đến sau được chọn phần mình đảm đương."
+    },
+    {
+      "position": 2,
+      "title": "Đổi cách chăm sóc cần nghe người trong cuộc",
+      "interpretation": "Khi thấy cách chăm nom lâu nay có điều bất ổn, bạn dễ sốt ruột quyết thay cho người thân. Điều gây hại vẫn cần sửa, nhưng người nhận sự chăm sóc cũng cần được nói điều gì khiến họ thấy bất tiện hoặc mất tự chủ."
+    },
+    {
+      "position": 3,
+      "title": "Chia lại việc nhà mà đừng gạt ai ra ngoài",
+      "interpretation": "Nếu một người đã gánh quá sức, gia đình cần chia lại trách nhiệm. Bạn muốn họ bớt vất vả, nhưng tước luôn quyền góp ý và cả những việc họ vẫn quý, vẫn muốn làm lại dễ khiến họ thấy mình thành người thừa."
+    },
+    {
+      "position": 4,
+      "title": "Cả nhà yên tiếng chưa chắc đã yên lòng",
+      "interpretation": "Khi một người thường phải nhịn cho chuyện nhà êm xuôi, mỗi lần bạn khuyên họ bỏ qua là thêm một lần cách cư xử gây tổn thương được chấp nhận. Nỗi ấm ức tích lại có thể khiến người thân dần xa nhau."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để bất hòa cũ chia cách thế hệ sau",
+      "interpretation": "Khi bạn dám nhìn nhận phần sai của mình trong một chuyện bất hòa, người thân có thêm cơ hội gần gũi trở lại. Điều ấy còn giúp thế hệ sau được tự xây dựng tình thân mà không phải chọn phe vì chuyện của người đi trước."
+    },
+    {
+      "position": 6,
+      "title": "Bạn không cần mãi làm người đứng mũi chịu sào",
+      "interpretation": "Có lúc vai trò quán xuyến việc nhà không còn phù hợp với sức bạn. Bạn vẫn có thể quý trọng lòng tin người thân dành cho mình, nhường quyền thu xếp cho người khác và lo trọn phần chăm sóc mình đã nhận."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "1.1"
+  }
+}
