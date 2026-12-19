@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lo nhiều việc nhà vẫn cần nghe người thân",
+    "coreMeaning": "Khi thường xuyên đứng ra lo việc gia đình, bạn biết rõ nhiều nỗi vất vả mà người khác ít thấy. Bạn cũng dễ bỏ sót những việc người thân vẫn âm thầm lo từ trước khi bạn kịp nghĩ tới. Biết rõ công sức của mỗi người giúp bạn bàn chuyện phân chia việc nhà mà không phải phân định ai thương gia đình hơn.",
+    "shadow": "Câu nói “có gì đâu” dễ khiến cả nhà quen coi thời gian bạn dành cho việc chăm nom là thời gian rảnh. Khi bạn cần người san sẻ, người thân có khi còn chưa biết bạn đã phải gác lại những gì.",
+    "distilledWisdom": "Công sức chăm lo cho gia đình đáng được nhìn nhận cả khi bạn làm việc ấy rất thành thạo."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa quen việc chăm nom, đừng ngại nhờ người chỉ dẫn",
+      "interpretation": "Khi nhận lo một việc bạn ít làm cho người thân, tình thương dễ khiến bạn tin mình đã biết họ cần gì. Người vẫn thường chăm nom họ có thể giúp bạn nhận ra những thói quen nhỏ mà bỏ qua sẽ khiến cả hai vất vả."
+    },
+    {
+      "position": 2,
+      "title": "Được cả nhà tin cậy vẫn có lúc cần chia việc",
+      "interpretation": "Nghe người thân bảo có bạn lo thì ai cũng yên tâm là một niềm vui. Nếu vì muốn luôn được tin cậy mà nhận thêm cả lúc đã quá sức, bạn dễ lỡ chính những việc cả nhà đang trông vào mình."
+    },
+    {
+      "position": 3,
+      "title": "Cách thu xếp từng ổn có thể đã quá sức người nhà",
+      "interpretation": "Một lần bạn chia việc khéo, ai cũng chu toàn phần mình. Khi sức khỏe hoặc quỹ thời gian của người thân thay đổi, cứ dựa vào lần ấy để chia như cũ dễ khiến một người phải gắng gượng mới theo kịp."
+    },
+    {
+      "position": 4,
+      "title": "Nếp nhà cần thay đổi khi người ít lên tiếng chịu thiệt",
+      "interpretation": "Trong nhà, người ít lên tiếng đôi khi lại là người phải đổi lịch nhiều nhất để theo nếp chung. Khi họ nói ra điều bất tiện, việc bạn chịu đổi phần giờ giấc của mình cho thấy bạn thực sự coi trọng lời họ."
+    },
+    {
+      "position": 5,
+      "title": "Đừng giữ hòa khí bằng sức của một người",
+      "interpretation": "Khi cả nhà mặc nhiên dồn việc chăm nom cho một người đã kiệt sức, im lặng cho êm chuyện chỉ kéo dài gánh nặng của họ. Bạn cần lên tiếng đòi chia lại trách nhiệm dù có người phật ý."
+    },
+    {
+      "position": 6,
+      "title": "Muốn cả nhà giữ lời, làm tròn phần đã nhận",
+      "interpretation": "Khi bạn nhận lo một việc gia đình rồi để người khác thường xuyên làm thay vào phút chót, họ phải dành sẵn thời gian cho cả phần của bạn. Sự công bằng bắt đầu từ việc người thân thật sự được nghỉ khi đến lượt bạn lo."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "1.1"
+  }
+}

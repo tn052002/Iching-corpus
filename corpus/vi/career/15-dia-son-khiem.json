@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận đúng phần công của mình trong kết quả chung",
+    "coreMeaning": "Khi nhiều người cùng làm nên một kết quả, bạn có quyền nói rõ phần khó nào mình đã giải quyết. Bạn cũng cần biết chỗ nào mình đã phải nhờ đến kinh nghiệm của người khác. Nói đúng cả hai điều ấy giúp người cùng làm biết việc gì có thể trông cậy ở bạn và khi nào cần thêm người góp sức.",
+    "shadow": "Vì ngại mang tiếng kể công, bạn dễ nói rằng ai làm cũng được. Câu ấy xóa đi cả công sức lẫn tay nghề mà công việc đòi hỏi. Người nhận việc lần sau dễ đánh giá thấp phần khó và dành quá ít thời gian cho nó.",
+    "distilledWisdom": "Nói đúng phần việc bạn làm được giúp cả nhóm biết đặt sức người vào đâu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết mình thiếu kinh nghiệm ở đâu để nhờ đúng người",
+      "interpretation": "Khi công việc có một phần nằm ngoài kinh nghiệm của bạn, sự thành thạo ở những phần còn lại dễ khiến bạn chủ quan. Người từng làm qua phần khó ấy có thể chỉ ra điều bạn chưa tính đến trước khi bạn hẹn ngày hoàn thành."
+    },
+    {
+      "position": 2,
+      "title": "Lời khen không buộc bạn phải nhận mọi việc khó",
+      "interpretation": "Bạn xứng đáng được ghi nhận khi làm tốt một việc khó. Nếu vì muốn giữ tiếng giỏi mà giấu chuyện mình đã kín việc, người khác sẽ dựa vào một lời hẹn mà chính bạn cũng biết là khó giữ."
+    },
+    {
+      "position": 3,
+      "title": "Việc từng làm tốt vẫn có chỗ cần xét lại",
+      "interpretation": "Một cách làm từng đem lại kết quả tốt đáng để bạn tin dùng. Nhưng khi người nhận kết quả cần một điều khác, kinh nghiệm cũ dễ khiến bạn làm rất thạo cả phần việc họ không còn cần nữa."
+    },
+    {
+      "position": 4,
+      "title": "Người góp công sửa sai cũng đáng được nhắc tên",
+      "interpretation": "Khi một người ít kinh nghiệm hơn chỉ ra chỗ sai giúp bạn cứu được cả phần việc, lời cảm ơn riêng mới ghi nhận một phần đóng góp ấy. Lúc nói về kết quả chung, đừng để người khác tưởng bạn đã tự tìm ra cách sửa."
+    },
+    {
+      "position": 5,
+      "title": "Đừng vì ngại mất lòng mà bỏ qua sai sót",
+      "interpretation": "Khi một sai sót đe dọa quyền lợi của người nhận kết quả, bạn cần kiên quyết yêu cầu sửa trong phạm vi mình phụ trách. Giới hạn của sự nghiêm khắc nằm ở đó. Buộc người mắc lỗi bẽ mặt chẳng giúp công việc tốt hơn."
+    },
+    {
+      "position": 6,
+      "title": "Muốn phối hợp tốt hơn, nhìn lại phần mình bàn giao",
+      "interpretation": "Nếu người tiếp nhận thường phải hỏi lại mới làm tiếp được, hãy nhìn vào những gì bạn giao cho họ. Một yêu cầu quá quen với bạn vẫn có thể là chỗ trống khiến người khác phải đoán và làm lại."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "1.1"
+  }
+}

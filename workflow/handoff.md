@@ -1,7 +1,7 @@
-# 14 · Hỏa Thiên Đại Hữu · v1.1
+# 15 · Địa Sơn Khiêm · v1.1
 
-Lượt 0 · PASS G1–G8 · Hoàn thành 14/64. Claim 4276cef1d1005e9a052e10b5a6980856fc5489b2.
+Lượt 0 · PASS G1–G8 · Hoàn thành 15/64. Claim 59d39e7d05de4f7a080fa2fe23d2cebb86a1b261.
 
-Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/14-hoa-thien-dai-huu.json. [Nhật ký](review-log/14.md) ghi bảng 36 ô, các sửa đổi và bằng chứng kiểm định. Đã tách lời hứa vội khỏi sức gánh dài hạn ở finance/1–2 và làm rõ ba yếu tố tạo thành quả ở career/6. Không còn lỗi cần sửa.
+Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/15-dia-son-khiem.json. [Nhật ký](review-log/15.md) có bảng 36 ô và bằng chứng kiểm định. Đã làm rõ ranh giới ngăn hại ở self/5 và tác động của việc lắng nghe lên lựa chọn ở life-path/4. Không còn lỗi cần sửa.
 
-Hàng đợi vẫn bật. Quẻ 15 chờ tín hiệu từ Actions. Rà chéo 09–16 tại quẻ 16. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md.
+Hàng đợi vẫn bật. Quẻ 16 chờ tín hiệu từ Actions. Rà chéo nhóm 09–16 tại quẻ 16. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md.
