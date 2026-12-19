@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều hai người cùng gìn giữ khi ở bên nhau",
+    "coreMeaning": "Sức hút của một người khiến bạn muốn đến gần. Sự gắn bó lớn dần khi cả hai cùng coi trọng một điều trong cách yêu, chẳng hạn ai cũng được nói thật lòng mà vẫn được lắng nghe. Khi một người cần nhiều khoảng riêng hơn trước, chính cách cả hai dành chỗ cho nhu cầu ấy giúp giữ lòng tin.",
+    "shadow": "Nếu một người luôn chọn cách gặp gỡ và người kia luôn chiều theo, hai người dễ tưởng mình rất hợp nhau. Đến khi có một mong muốn khác đi, người quen được chiều dễ xem lời từ chối là dấu hiệu tình cảm đã nhạt.",
+    "distilledWisdom": "Lòng tin có chỗ dựa khi cả hai vẫn được nói thật điều mình muốn dù mong muốn ấy đổi thay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi lời người ngoài khiến bạn nghi ngờ tình cảm",
+      "interpretation": "Càng mong được người ấy đón nhận, bạn càng dễ bất an trước một lời bóng gió về tình ý của họ. Sự chân thành thể hiện qua cách họ sẵn lòng nói rõ điều khiến bạn băn khoăn và cư xử đúng với điều đã nói."
+    },
+    {
+      "position": 2,
+      "title": "Tình cảm bộc lộ qua cách giữ một lời hẹn nhỏ",
+      "interpretation": "Có khi điều khiến bạn cảm thấy được yêu là người ấy vẫn dành thời gian cho bạn như đã hẹn giữa lúc bận rộn. Một lời hứa nhỏ được giữ cho thấy họ coi trọng điều có ý nghĩa với bạn."
+    },
+    {
+      "position": 3,
+      "title": "Ở bên nhau vẫn có lúc thấy cô đơn",
+      "interpretation": "Bạn biết người ấy đã trải qua một ngày ra sao, còn chuyện khiến bạn vui buồn lại hiếm khi có dịp nói hết. Gặp nhau thường xuyên đôi khi càng làm rõ cảm giác thiếu một người thực sự muốn hiểu mình."
+    },
+    {
+      "position": 4,
+      "title": "Sức hút của người bạn yêu đưa cả hai đến đâu?",
+      "interpretation": "Khi say mê một người, bạn dễ thấy mọi điều họ muốn đều đáng để mình chiều theo. Giá trị của sự gần gũi bộc lộ ở chỗ cả hai có được tự do bày tỏ tình cảm và lựa chọn mức độ thân mật mình mong muốn hay không."
+    },
+    {
+      "position": 5,
+      "title": "Được yêu không cho bạn quyền quyết định thay",
+      "interpretation": "Người ấy có thể đồng ý vì sợ làm bạn thất vọng. Qua nhiều lần bạn vẫn tôn trọng giới hạn họ đặt ra, kể cả khi phải từ bỏ điều mình rất mong, họ mới có cơ sở để tin rằng mình được quyền từ chối."
+    },
+    {
+      "position": 6,
+      "title": "Bạn có thể nhớ cách hai người từng gần gũi",
+      "interpretation": "Có khi người ấy vẫn ở bên mà bạn đã thấy nhớ những lần cả hai kể cho nhau nghe mọi chuyện. Nước mắt trước một sự thân mật dần mất đi cũng chân thành như nỗi buồn khi phải chia xa."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "1.1"
+  }
+}
