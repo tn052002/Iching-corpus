@@ -26,10 +26,10 @@ class RoundTest(unittest.TestCase):
         return dict(number=n,name="Test",shortName="T",chineseName="T",domain=d,locale="vi",
                     editorial=dict(title="T",coreMeaning=d,shadow="S",distilledWisdom="W"),
                     lineReadings=[dict(position=i,title="L",interpretation=d+str(i)) for i in range(1,7)],
-                    source=dict(file=f"{n:02}-test.json",reflectionQuestionId=n,editorialVersion="1.0"))
+                    source=dict(file=f"{n:02}-test.json",reflectionQuestionId=n,editorialVersion="1.1" if n>=4 else "1.0"))
 
     def output(self,n):
-        Path(f"workflow/review-log/{n:02}.md").write_text("PASS")
+        Path(f"workflow/review-log/{n:02}.md").write_text("".join(f"G{i} PASS\n" for i in range(1,9))+"PASS")
         for d in queue.DOMAINS:
             path=Path(f"corpus/vi/{d}/{n:02}-test.json")
             path.parent.mkdir(parents=True,exist_ok=True)
@@ -115,6 +115,20 @@ class RoundTest(unittest.TestCase):
         self.assertEqual(queue.run("signal"),"TOKA_WAIT paused")
         self.assertRaises(ValueError,queue.run,"claim",2)
         self.assertEqual(queue.run("start"),"TOKA_EDITORIAL_NEXT hex=02")
+
+    def test_v11(self):
+        self.output(4)
+        files=queue.sources()
+        queue.verify(4,files)
+        path=Path("corpus/vi/self/04-test.json")
+        doc=json.loads(path.read_text())
+        doc["source"]["editorialVersion"]="1.0"
+        path.write_text(json.dumps(doc))
+        self.assertRaises(ValueError,queue.verify,4,files)
+        self.output(4)
+        log=Path("workflow/review-log/04.md")
+        log.write_text(log.read_text()+"\nFAIL attempt=0\nPASS")
+        self.assertRaises(ValueError,queue.verify,4,files)
 
     def test_end(self):
         data=json.loads(queue.STATE.read_text())

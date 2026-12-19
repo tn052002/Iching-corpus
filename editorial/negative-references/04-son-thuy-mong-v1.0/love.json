@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để người mình yêu nói điều họ thực sự cần",
+    "coreMeaning": "Khi người bạn yêu kể chuyện buồn, bạn có thể sốt sắng tìm cách giải quyết mà vẫn khiến họ thấy cô đơn. Có lúc chính bạn cũng chưa biết họ mong gì ở mình. Thử hỏi xem lúc này họ muốn được lắng nghe hay muốn cùng bàn cách tháo gỡ. Dành chỗ cho một câu trả lời khác với điều bạn đã đoán.",
+    "shadow": "Nếu đã tin rằng người kia hết quan tâm, bạn dễ nhớ rất rõ lần họ trả lời muộn và bỏ qua những lần họ chủ động tìm bạn. Cuộc trò chuyện khi ấy dễ thành dịp để bạn tìm thêm bằng chứng cho nỗi nghi ngờ của mình.",
+    "distilledWisdom": "Bạn hiểu người mình yêu hơn khi lời họ nói có thể làm bạn thay đổi cách quan tâm."
+  },
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thống nhất cách tạm dừng khi cả hai nóng giận",
+      "interpretation": "Nếu cả hai khó lắng nghe nhau khi nóng giận, bạn có thể đề nghị tạm nghỉ và hẹn lúc nói tiếp. Giữ đúng hẹn để người kia có thể nói điều còn dang dở mà không phải sợ bạn sẽ im lặng để phạt họ."
+    },
+    {
+      "position": 2,
+      "title": "Cho nhau thời gian tập nói điều khó nói",
+      "interpretation": "Nếu người kia còn lúng túng khi nói về cảm xúc, hai bạn có thể bắt đầu bằng một điều cụ thể mỗi người muốn thay đổi. Khi một người xin thêm thời gian, cả hai cùng hẹn lúc quay lại và giữ lời."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để sự ngưỡng mộ lấn át quyền lựa chọn",
+      "interpretation": "Được một người có địa vị để ý có thể khiến bạn dễ đồng ý cả những điều mình chưa sẵn lòng. Trước khi tiến xa hơn, để ý cách họ đối xử với bạn khi bạn từ chối một lời mời."
+    },
+    {
+      "position": 4,
+      "title": "Chuyện cũ có thể khiến bạn nghe sai lời người mới",
+      "interpretation": "Nếu một người từng lấy cớ bận để xa dần bạn, lời xin dời hẹn hôm nay dễ gợi lại cảm giác ấy. Khi đã chắc mình biết lý do, bạn có thể bỏ lỡ lời giải thích và cả cách người trước mặt thu xếp để gặp bạn."
+    },
+    {
+      "position": 5,
+      "title": "Dám nhận mình đã hiểu sai một lời tâm sự",
+      "interpretation": "Khi người kia nói bạn hiểu nhầm, thử kể lại điều bạn vừa nghe và để họ sửa chỗ còn lệch. Bạn có thể nhận mình đã vội kết luận, kể cả khi hai người đã bên nhau rất lâu."
+    },
+    {
+      "position": 6,
+      "title": "Bảo vệ sự riêng tư khi hai người bất đồng",
+      "interpretation": "Hai người có thể mong muốn mức độ chia sẻ khác nhau. Nếu ai đó tự ý đọc tin nhắn riêng của bạn, bạn có quyền yêu cầu họ dừng lại và bảo vệ tài khoản của mình. Tránh đáp trả bằng cách kiểm tra điện thoại của họ."
+    }
+  ]
+}

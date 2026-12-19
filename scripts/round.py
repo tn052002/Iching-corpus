@@ -43,11 +43,16 @@ def verify(n, files):
     filename, original = files[n]
     log = Path(f"workflow/review-log/{n:02}.md")
     check(log.read_text().strip().endswith("PASS"), log)
+    if n >= 4:
+        latest = re.split(r"(?m)^FAIL attempt=\d+\s*$", log.read_text())[-1]
+        for gate in range(1, 9):
+            check(f"G{gate} PASS" in latest.splitlines(), f"Missing G{gate} review")
     seen = set()
     for domain in DOMAINS:
         path = Path("corpus/vi") / domain / filename
         doc = json.loads(path.read_text())
         VALIDATOR.validate(doc)
+        check(doc["source"]["editorialVersion"] == ("1.1" if n >= 4 else "1.0"), path)
         for key in ("number", "name", "shortName", "chineseName"):
             check(doc[key] == original[key], path)
         check(doc["domain"] == domain and doc["source"]["file"] == filename, path)

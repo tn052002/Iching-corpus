@@ -1,18 +1,46 @@
-# Giọng TOKA · Quick Sign
+# TOKA Quick Sign · Editorial Standard v1.1
 
-Viết trực diện, điềm tĩnh, chắc ý. Gọi người đọc là “bạn”. Dùng động từ cụ thể. Đặt sự việc người đọc nhận ra được ngay trong câu đầu. Chỉ khẳng định điều nguồn cho phép. Đặt điều kiện khi chưa biết hoàn cảnh của người đọc.
+**TOKA diễn giải những quy luật của đời sống theo cách khiến mỗi người có thể nhận ra câu chuyện của chính mình trong đó.**
 
-Quẻ chính cho thông điệp. Mỗi hào biến cung cấp một tín hiệu có thể hiển thị riêng. Giao diện chọn hào, corpus lưu đủ sáu. Câu hỏi suy ngẫm là công cụ biên tập nội bộ. Không đưa vào nội dung hiển thị. Không tự dựng tín hiệu cho quẻ tĩnh. Phần trình bày quẻ biến do lớp sản phẩm quyết định.
+Một thông điệp cho quẻ chính. Một tín hiệu độc lập cho mỗi hào được chọn. Viết đủ sáu hào theo thứ tự nguồn. Người đọc chỉ chọn lĩnh vực. Phần tổng hợp hoàn cảnh cá nhân thuộc trải nghiệm khác.
 
-| Trường | Vai trò | Số từ gợi ý |
+## 1. Phạm vi đủ rộng
+
+Chọn tình thế chung của lĩnh vực. Đọc thử từ hai hoàn cảnh khác nhau. Người làm công và người tự kinh doanh đều có thể ngại hỏi vì sợ mất uy tín. Một lỗi lập báo giá chỉ liên quan tới vài nghề. Không mặc định tuổi, hôn nhân, con cái, sản phẩm tài chính, chức danh hoặc một biến cố. Cả tiêu đề lẫn phần giải thích phải vượt qua phép thử này.
+
+## 2. Giọng trực diện, có thẩm quyền
+
+Gọi người đọc là “bạn”. Nêu thẳng điều đáng chú ý, giải thích vì sao và chỉ ra điều cần phân định. Dùng câu chủ động. Tiết chế “thử”, “có lẽ”, “bạn có thể”, tránh mở liên tiếp bằng “hãy”. Dùng “khi”, “nếu” để giới hạn đúng điều kiện. Không tự nhận biết hoàn cảnh người đọc, không tiên đoán hay hứa kết quả.
+
+## 3. Nguyên tắc có biểu hiện cụ thể
+
+| Quá chung | Mức độ phù hợp | Quá hẹp |
 |---|---|---|
-| title | Nêu trọng tâm có ý nghĩa trong lĩnh vực | 6–15 |
-| coreMeaning | Hoàn cảnh, điều cần nhìn ra, hướng xử lý | 55–90 |
-| shadow | Khi phẩm chất đi quá xa hoặc bị hiểu sai, hệ quả cụ thể | 40–70 |
-| distilledWisdom | Một câu để nhớ, có tiêu chí phân định | 12–30 |
-| lineReadings.title | Tự đứng được như một tín hiệu | 6–16 |
-| interpretation | Một biểu hiện, hệ quả hoặc việc có thể làm | 35–65 |
+| Học hỏi | Đừng để nỗi sợ mất uy tín ngăn bạn hỏi rõ phần việc mình chưa hiểu. | Hỏi cách lập báo giá. |
+| Bao dung | Giao cho người thân phần trách nhiệm họ đủ sức tự đảm đương. | Để con tự soạn cặp. |
+| Thận trọng | Hiểu rõ nghĩa vụ mình sẽ gánh trước khi nhận một khoản tiền. | Hỏi phí trả nợ trước hạn. |
 
-Độ dài mềm. Bỏ câu thừa trước khi thêm ví dụ. Tránh lời tiên tri, đoán hoàn cảnh, hứa hẹn kết quả, thuật ngữ huyền học, khẩu hiệu, công thức đối lập và chuỗi câu mở đầu bằng “Hãy”. Không biến mọi hào thành lời khuyên giống nhau. Đọc thử từng tín hiệu khi không có tiêu đề quẻ và không có năm hào còn lại.
+Nếu bỏ ví dụ mà lời giải mất hết ý nghĩa, hãy viết lại từ nguyên tắc. Nếu thay lĩnh vực mà đoạn văn vẫn đúng nguyên xi, bổ sung một lựa chọn hoặc một hệ quả riêng của lĩnh vực ấy.
 
-Ví dụ biên tập cho ý “nguồn lực còn ít, chọn việc vừa sức” trong công việc. Câu “Cứ kiên trì rồi bạn sẽ thành công” đánh mất điều kiện chính. Viết “Thu hẹp phạm vi trước khi nhận thêm việc. Chọn một phần việc mà đội hiện tại có thể hoàn thành và kiểm chứng kết quả trước khi mở rộng.”
+## 4. Câu hỏi nền
+
+Đọc câu hỏi cùng số quẻ. Xác định điều người đọc dễ ngộ nhận trong mỗi lĩnh vực. Giữ câu hỏi trong khâu biên tập. Không chép vào nội dung hiển thị. Tôn trọng nghĩa riêng của từng hào, không ép cả sáu hào lặp lại một lời khuyên.
+
+## 5. Giúp người đọc hiểu trước khi hành động
+
+Nêu nguyên nhân và cái giá của một ngộ nhận. Đúc kết bằng tiêu chí để tự nhận ra vấn đề. Tránh giao bài tập, liệt kê thao tác, viết kịch bản, tư vấn chuyên môn hay dùng khẩu hiệu. Ưu tiên điều đáng nhớ hơn số chữ.
+
+## 6. Tín hiệu đứng độc lập
+
+Đọc từng tiêu đề và diễn giải như một thẻ riêng. Bỏ số hào, tên quẻ và các đoạn trước, người đọc vẫn phải nhận ra điều cốt lõi. Không dẫn chiếu “điều trên”, “lúc này ở hào trước”, không tự suy ra quẻ biến hay bịa tín hiệu cho quẻ tĩnh.
+
+| Trường | Mục đích | Số từ gợi ý |
+|---|---|---|
+| title | Trọng tâm lĩnh vực | 6–15 |
+| coreMeaning | Tình thế, nguyên tắc và hướng xử lý | 55–90 |
+| shadow | Điểm mù và hệ quả | 40–70 |
+| distilledWisdom | Một câu phân định | 12–30 |
+| lineReadings.title | Thông điệp tự đứng được | 6–16 |
+| interpretation | Biểu hiện, nguyên nhân hoặc hệ quả | 35–65 |
+
+Mốc từ là gợi ý. Mẫu dương là Càn, Khôn, Truân. Mẫu âm Mông v1.0 chỉ để nhận ra lỗi về độ hẹp và giọng. Khi có khác biệt, ý nghĩa trong nguồn đứng đầu, tiếp đến là chuẩn này.

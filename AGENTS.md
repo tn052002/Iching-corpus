@@ -26,3 +26,7 @@ NEXT chỉ nhận pending với reworks=0. REWORK chỉ nhận rework đúng s�
 ## Bàn giao
 
 Chạy `python scripts/round.py signal` để xác nhận trạng thái. Cập nhật workflow/handoff.md với số quẻ, lượt, kết quả và việc cần sửa. Commit nguyên tử gồm progress, handoff, log và sáu JSON khi đạt hoặc các bản nháp khi lỗi. Dùng thông điệp mà finish hoặc fail trả về. Xác minh HEAD sau push. Báo số quẻ, lượt, trạng thái, SHA, đường dẫn và tiến độ. Dừng. Actions gửi tín hiệu tiếp theo. Nếu không thể lưu, báo rõ claim đang treo.
+
+## Áp dụng v1.1 từ quẻ 04
+
+Đọc cả editorial/negative-references/04-son-thuy-mong-v1.0/README.md. Đặt source.editorialVersion bằng "1.1" cho cả sáu JSON mới. Không sửa golden 01–03, mẫu âm hay mã nguồn. Rà đủ G1–G8 theo editorial/quality-checklist.md. Chỉ gọi finish khi log có bằng chứng và tám dòng G1 PASS đến G8 PASS rồi dòng PASS. Nếu còn tiêu chí không đạt, dùng fail theo quy trình làm lại. Tôn trọng pauseAfter, không tự bật lại hàng đợi.
