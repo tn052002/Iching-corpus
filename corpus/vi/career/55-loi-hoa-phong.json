@@ -1,0 +1,51 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Kết quả vẫn tốt dù công việc bắt đầu quá sức",
+    "coreMeaning": "Lúc có đủ người giỏi, thời gian và cơ hội, bạn có thể giải quyết cả những việc khó từng phải gác lại. Đây cũng là lúc đáng để ý xem cùng một kết quả có đang đòi hỏi nhiều công sức hơn trước. Dành một phần sức đang có để tháo gỡ chỗ thường gây chậm trễ sẽ giúp công việc bớt lệ thuộc vào những ngày ai cũng phải gắng hết mình.",
+    "shadow": "Công việc vẫn xong đúng hẹn dễ khiến bạn yên tâm nhận thêm. Nếu ngày càng nhiều người phải bỏ dở phần việc của họ để cứu một lời hứa chung, cái giá của việc đúng hẹn đã tăng lên.",
+    "distilledWisdom": "Sức làm việc lâu dài của bạn nằm ở những gì bạn vẫn làm tốt khi không còn được tiếp sức như hôm nay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Gặp người cùng coi trọng chất lượng công việc",
+      "interpretation": "Khi có cơ hội làm việc lớn, bạn cần người đủ sức đảm đương phần việc bổ sung cho mình. Sự ăn ý đáng tin nhất bộc lộ khi cả hai cùng giữ đúng chất lượng đã hứa, dù làm qua loa sẽ có lợi hơn."
+    },
+    {
+      "position": 2,
+      "title": "Cho người khác thấy cái giá của việc đúng hẹn",
+      "interpretation": "Khi mọi người chỉ nghe tin công việc đã xong, lời cảnh báo của bạn dễ bị xem là quá lo xa. Nói rõ phần việc nào đã phải gác lại để kịp hẹn giúp họ hiểu khó khăn mà bạn đang cố báo trước."
+    },
+    {
+      "position": 3,
+      "title": "Có việc bạn đủ sức làm nhưng chưa đủ điều kiện hoàn tất",
+      "interpretation": "Nếu kết quả còn tùy vào một quyết định ngoài quyền hạn của bạn, làm thêm giờ cũng khó đưa công việc đi xa hơn. Giữ sức cho phần bạn còn làm chủ được và làm rõ điều kiện để phần việc đang vướng có thể tiếp tục."
+    },
+    {
+      "position": 4,
+      "title": "Người phải sửa lại công việc thấy điều bạn dễ bỏ qua",
+      "interpretation": "Một kết quả được khen vẫn có thể gây khó cho người tiếp nhận. Lời góp ý thẳng về những chỗ họ thường phải làm lại giúp bạn nhận ra phần thiếu sót mà lời khen dành cho thành quả cuối cùng đã che đi."
+    },
+    {
+      "position": 5,
+      "title": "Cho người hiểu việc quyền cải tiến cách làm",
+      "interpretation": "Khi cách làm của bạn từng đem lại kết quả tốt, người khác dễ ngại đề xuất thay đổi. Nếu người nắm rõ công việc được quyết cách thực hiện và chịu trách nhiệm về kết quả, kinh nghiệm của họ mới có dịp phát huy."
+    },
+    {
+      "position": 6,
+      "title": "Giữ nghề cho riêng mình dễ khiến bạn phải làm một mình",
+      "interpretation": "Nếu bạn giữ kín cách giải quyết những việc khó để bảo vệ vị trí của mình, người khác khó lòng chia sẻ trách nhiệm. Càng nhiều việc phải qua tay bạn, bạn càng thiếu những cộng sự đủ sức bàn bạc ngang hàng."
+    }
+  ],
+  "source": {
+    "file": "55-loi-hoa-phong.json",
+    "reflectionQuestionId": 55,
+    "editorialVersion": "1.1"
+  }
+}

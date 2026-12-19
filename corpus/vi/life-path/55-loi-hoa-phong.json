@@ -1,0 +1,51 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi có nhiều lựa chọn nhất, điều gì còn đáng theo đuổi?",
+    "coreMeaning": "Có những lúc kinh nghiệm, sự ủng hộ và cơ hội cùng đến, đủ để bạn theo đuổi một nguyện vọng từng nằm ngoài tầm với. Đây cũng là lúc cần phân biệt điều bạn còn muốn dành nhiều năm để làm với điều chỉ hấp dẫn vì đang được nhiều người tán thưởng. Dùng lợi thế hôm nay để mở đường cho điều vẫn có ý nghĩa khi sự chú ý qua đi.",
+    "shadow": "Khi con đường cũ liên tiếp đem lại thành công, bạn dễ nhận thêm những cam kết kéo dài nhiều năm dù điều mình coi trọng đã đổi. Đến lúc muốn rẽ hướng, bạn mới thấy mình còn rất ít tự do để chọn.",
+    "distilledWisdom": "Một hướng đi đáng để bạn dành nhiều năm theo đuổi vẫn có ý nghĩa khi tiếng tán thưởng đã lắng xuống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Gặp người cùng coi trọng điều bạn muốn dành đời mình để làm",
+      "interpretation": "Khi nhiều cánh cửa cùng mở, bạn dễ chọn bạn đường vì những cơ hội họ đem đến. Điều đáng quý hơn là gặp người có sở trường bổ sung cho bạn và cùng muốn góp sức cho một mục đích cả hai tin là tốt đẹp."
+    },
+    {
+      "position": 2,
+      "title": "Nói thật khi đích đến cũ đã mất sức hút",
+      "interpretation": "Người từng ủng hộ bạn có thể khó hiểu vì sao bạn muốn rẽ hướng giữa lúc thành công. Nói rõ điều bạn muốn dành những năm tới để gìn giữ giúp họ hiểu sự thay đổi ấy mà không phủ nhận giá trị của những năm đã qua."
+    },
+    {
+      "position": 3,
+      "title": "Chưa thể đổi hướng ngay vẫn nên giữ quyền lựa chọn",
+      "interpretation": "Khi trách nhiệm hiện tại chưa cho phép bạn rẽ sang hướng khác, vội từ bỏ chỗ dựa đang có dễ khiến bạn càng ít tự do. Dành một phần thời gian cho hướng đi mới giúp bạn còn cơ hội theo đuổi nó khi đã thu xếp được việc đang gánh vác."
+    },
+    {
+      "position": 4,
+      "title": "Người hiểu bạn dám nhắc đến điều bạn đang đánh đổi",
+      "interpretation": "Khi ai cũng nhìn vào quãng đường bạn đã đi được, một người bạn tin cậy lại nhận ra bạn ngày càng ít thời gian cho điều từng quý nhất. Lời nhắc ấy giúp bạn cân nhắc cái giá của việc đi xa hơn theo hướng cũ."
+    },
+    {
+      "position": 5,
+      "title": "Dùng vị thế đã có để mở đường cho người khác",
+      "interpretation": "Khi đã có tiếng nói trong lĩnh vực mình theo đuổi, bạn có dịp nâng đỡ những người đủ sức đi tiếp theo cách riêng. Lắng nghe sáng kiến của họ giúp điều bạn dành nhiều năm xây dựng có cơ hội phát triển vượt khỏi kinh nghiệm của bạn."
+    },
+    {
+      "position": 6,
+      "title": "Mải giữ vị thế, bạn dễ xa những người từng chung chí hướng",
+      "interpretation": "Khi chỉ muốn giữ chỗ đứng đã giành được, bạn dễ tránh những người từng cùng mình bàn chuyện ước mơ vì sợ họ hỏi điều mình còn mong muốn. Cái giá của việc giữ nguyên vị thế đôi khi là mất những người bạn đường thân thiết nhất."
+    }
+  ],
+  "source": {
+    "file": "55-loi-hoa-phong.json",
+    "reflectionQuestionId": 55,
+    "editorialVersion": "1.1"
+  }
+}

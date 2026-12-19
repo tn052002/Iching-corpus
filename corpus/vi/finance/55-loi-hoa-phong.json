@@ -1,0 +1,51 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng lấy lúc thu nhiều nhất làm chuẩn cho những khoản chi lâu dài",
+    "coreMeaning": "Khi tiền về dồi dào, bạn có điều kiện lo cho những nhu cầu lớn từng phải trì hoãn. Điều đáng cân nhắc là khoản nào còn đòi tiền đều đặn sau khi nguồn thu thuận lợi đã qua. Dùng một phần tiền dư để giảm bớt gánh nặng về sau giúp bạn giữ được quyền lựa chọn nếu tiền về chậm hơn.",
+    "shadow": "Tổng thu vẫn cao dễ che khuất việc một nguồn tiền quen thuộc đang vơi dần. Nếu bạn dựa vào khoản tăng thêm chỉ có một lần để nhận nghĩa vụ kéo dài, những kỳ sau sẽ phải gánh cả phần thiếu hụt ấy.",
+    "distilledWisdom": "Một khoản chi dài hạn vừa sức khi bạn vẫn lo được nó cả lúc thu nhập bớt thuận lợi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Góp tiền với người cùng mục đích và biết giữ cam kết",
+      "interpretation": "Khi có cơ hội chung sức cho một khoản lớn, bạn cần người cùng coi trọng mục đích sử dụng tiền và đủ sức lo phần đã nhận. Cách hai bên sẵn lòng chia sẻ thiệt hại cho thấy mức độ đáng tin của lời hứa cùng hưởng lợi."
+    },
+    {
+      "position": 2,
+      "title": "Nói rõ bao nhiêu tiền đã dành cho nghĩa vụ sắp tới",
+      "interpretation": "Khi người cùng bạn quyết chuyện chi tiêu chỉ thấy số tiền vừa về, lời từ chối chi thêm dễ gây hiểu lầm. Nói rõ phần đã dành cho các nghĩa vụ sắp đến hạn giúp cả hai thấy số tiền thực sự còn tùy ý sử dụng."
+    },
+    {
+      "position": 3,
+      "title": "Có của chưa chắc đã có tiền đúng lúc",
+      "interpretation": "Nếu phần lớn tiền của bạn tạm thời chưa thể dùng đến, nhận thêm nghĩa vụ dễ làm hụt cả tiền trang trải trước mắt. Giữ phần tiền sẵn có cho các khoản thiết yếu giúp bạn xoay xở đến khi nguồn tiền kia lại dùng được."
+    },
+    {
+      "position": 4,
+      "title": "Lắng nghe người chỉ ra chi phí đang tăng nhanh hơn thu nhập",
+      "interpretation": "Khi bạn mừng vì thu được nhiều hơn, người hiểu rõ các khoản chi có thể nhận ra chi phí để có nguồn thu ấy tăng nhanh hơn nữa. Ý kiến trái chiều này giúp bạn thấy mình thực sự còn giữ lại được bao nhiêu."
+    },
+    {
+      "position": 5,
+      "title": "Cho người hiểu khoản chi cùng quyết cách dùng tiền chung",
+      "interpretation": "Nếu bạn góp nhiều tiền hơn, bạn dễ cho rằng mình biết rõ nhất nên chi vào đâu. Người trực tiếp lo liệu thường hiểu khoản nào đang tốn kém vô ích. Để họ cùng quyết giúp tiền chung đáp ứng đúng nhu cầu hơn."
+    },
+    {
+      "position": 6,
+      "title": "Khi nỗi lo mất của lấn át tình thân",
+      "interpretation": "Nếu bạn nhìn mọi lời hỏi han như dấu hiệu ai đó muốn nhờ tiền, bạn dễ xa lánh cả người thật lòng quan tâm. Giữ giới hạn rõ về khoản mình sẵn lòng chia sẻ giúp bạn gần gũi với người khác mà vẫn tự chủ về tiền bạc."
+    }
+  ],
+  "source": {
+    "file": "55-loi-hoa-phong.json",
+    "reflectionQuestionId": 55,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,7 +1,7 @@
-# 54 · Lôi Trạch Quy Muội 歸妹 · v1.1
+# 55 · Lôi Hỏa Phong 豐 · v1.1
 
-Lượt 0 · PASS G1–G8 · Hoàn thành 54/64. Claim 3d040c8c63002b30ac5c0b3ee78051ec3989484c.
+Lượt 0 · PASS G1–G8 · Hoàn thành 55/64. Claim d0cc0c799ea948b648f35073063d28fae4dad0cf.
 
-Sáu bản và 36 hào đã kiểm tra tại corpus/vi/{career,love,family,finance,self,life-path}/54-loi-trach-quy-muoi.json. [Bảng ánh xạ và bằng chứng](review-log/54.md). Không còn mục cần sửa cho quẻ 54.
+Đã kiểm tra 6 bản và 36 hào tại corpus/vi/{career,love,family,finance,self,life-path}/55-loi-hoa-phong.json. [Bảng ánh xạ và bằng chứng](review-log/55.md). Không còn mục cần sửa cho quẻ 55.
 
-enabled=true. Quẻ 55 pending lượt 0, chờ GitHub Actions.
+enabled=true. Quẻ 56 pending lượt 0, chờ GitHub Actions. Khi biên tập quẻ 56, rà chéo nhóm 49–56 theo AGENTS.md.
