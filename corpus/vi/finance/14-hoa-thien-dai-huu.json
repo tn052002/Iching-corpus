@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khoản tiền dư cho bạn thêm khả năng gánh vác",
+    "coreMeaning": "Khi đã trang trải được những khoản cần thiết mà vẫn còn dư, bạn có thêm quyền lựa chọn. Khoản dư ấy có thể giúp bạn đứng vững lúc nguồn thu thay đổi, cũng có thể giúp nhiều người cùng giải quyết một khó khăn. Điều quan trọng là phân biệt phần bạn đủ sức chia sẻ với phần người khác đang trông cậy bạn giữ gìn.",
+    "shadow": "Cảm giác dư dả dễ khiến bạn coi nhẹ những khoản phải trả về sau. Khi muốn tỏ ra rộng rãi, bạn dễ đem cả số tiền đã dành cho nghĩa vụ chung ra chi, để rồi người khác phải bù vào phần thiếu.",
+    "distilledWisdom": "Bạn thực sự dư dả khi có thể giúp thêm mà vẫn giữ trọn những cam kết tài chính đã có."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội hứa chi chỉ vì vừa có tiền",
+      "interpretation": "Vừa có tiền trong tay, bạn dễ hào hứng nhận trả cả phần của người khác. Khi nhận ra số tiền ấy còn phải dùng cho việc đã định, bạn đứng trước một lựa chọn khó xử giữa thất hứa và để việc của mình thiếu tiền."
+    },
+    {
+      "position": 2,
+      "title": "Khoản chi kéo dài cần nguồn thu đủ bền",
+      "interpretation": "Số tiền đang có cho biết bạn trả được bao nhiêu hôm nay. Với một nghĩa vụ kéo dài, điều đáng xét là phần tiền còn lại sau chi phí thiết yếu có đủ trang trải cả những kỳ thu nhập thấp hay không."
+    },
+    {
+      "position": 3,
+      "title": "Góp nhiều tiền hơn không mua được quyền quyết định thay người khác",
+      "interpretation": "Khi bạn góp phần lớn chi phí cho một việc chung, tiếng nói của bạn thường có thêm trọng lượng. Nếu dùng lợi thế ấy để dành phần lợi về mình, bạn làm mất đi ý nghĩa của khoản đóng góp."
+    },
+    {
+      "position": 4,
+      "title": "Có tiền không buộc bạn phải chi cho xứng tầm",
+      "interpretation": "Khi đủ sức trả cho một lựa chọn đắt hơn, bạn dễ thấy ngại nếu chọn thứ ít tốn kém. Phần tiền chi thêm đáng giá ở lợi ích bạn thực sự nhận được, kể cả khi chẳng ai biết bạn đã chi bao nhiêu."
+    },
+    {
+      "position": 5,
+      "title": "Chuyện tiền bạc cần cả sự cởi mở và nguyên tắc",
+      "interpretation": "Khi cùng chịu chi phí, bạn cần đủ cởi mở để người gặp khó dám nói thật. Nhưng nếu bạn tự ý miễn phần đóng góp của một người cho dễ xử, những người còn lại có thể phải trả thêm ngoài thỏa thuận."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại những điều đã giúp bạn tích lũy được tiền",
+      "interpretation": "Khoản tích lũy phản ánh công sức kiếm tiền và kỷ luật chi tiêu của bạn. Nó còn có thể mang dấu ấn của một thời kỳ thuận lợi hay một người từng đỡ bạn khoản chi lớn. Quên điều ấy dễ khiến bạn đánh giá thấp nỗ lực của người đang chật vật."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "1.1"
+  }
+}

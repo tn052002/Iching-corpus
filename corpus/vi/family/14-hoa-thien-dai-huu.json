@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn có điều kiện lo cho người thân",
+    "coreMeaning": "Có thêm thời gian, tiền bạc hay tiếng nói trong nhà, bạn có thể san sẻ những việc lâu nay một người vẫn âm thầm gánh vác. Điều đáng để ý là sau khi bạn góp sức, người đang vất vả có thực sự được nghỉ ngơi và còn được quyết định những chuyện liên quan đến mình hay không.",
+    "shadow": "Khi thường xuyên đứng ra lo liệu, bạn dễ cho rằng mình hiểu rõ nhất cả nhà cần gì. Nếu mỗi lần nhận giúp đỡ đều phải làm theo ý bạn, người thân có thể chọn tự xoay xở ngay cả khi đã quá sức.",
+    "distilledWisdom": "Sự chăm lo quý nhất khi người thân nhẹ gánh mà vẫn giữ được tiếng nói trong nhà."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Được cả nhà tin cậy dễ khiến bạn quyết thay người thân",
+      "interpretation": "Khi biết lời mình nói có người nghe, bạn dễ vội thu xếp chuyện nhà theo ý mình. Một sự sắp đặt tưởng đã ổn thỏa lại có thể buộc người thân nhận phần việc họ chưa từng đồng ý."
+    },
+    {
+      "position": 2,
+      "title": "Việc chăm lo lâu dài cần tính cả sức của bạn",
+      "interpretation": "Có những lúc bạn đủ sức cáng đáng hầu hết việc nhà. Nếu người thân sẽ phải dựa vào bạn trong thời gian dài, phần bạn nhận cần vừa với sức mình cả khi công việc riêng trở nên bận rộn."
+    },
+    {
+      "position": 3,
+      "title": "Góp sức vào việc ít ai để ý trong nhà",
+      "interpretation": "Khi có thêm thời gian, bạn dễ chọn lo việc lớn để cả nhà thấy mình có ích. Đôi khi điều gia đình cần hơn là có người chia bớt những việc nhỏ lặp đi lặp lại mà một người vẫn phải âm thầm cáng đáng."
+    },
+    {
+      "position": 4,
+      "title": "Giúp người thân mà vẫn giữ thể diện cho họ",
+      "interpretation": "Bạn có quyền tự hào vì đủ sức đỡ đần gia đình. Nhưng mỗi lần bạn kể công trước mặt mọi người, người được giúp lại phải nghe nhắc đến lúc khó khăn của mình. Lòng biết ơn dễ nhường chỗ cho sự ngượng ngùng."
+    },
+    {
+      "position": 5,
+      "title": "Thương người trong nhà cũng cần công bằng với nhau",
+      "interpretation": "Người thân dễ nói thật về khó khăn khi biết bạn chịu lắng nghe. Nếu vì thương mà bạn bỏ qua chuyện một người thường xuyên đẩy trách nhiệm cho người khác, người phải gánh thay sẽ khó còn tin vào sự công bằng của bạn."
+    },
+    {
+      "position": 6,
+      "title": "Nhớ cả những người đã giúp bạn lo được việc nhà",
+      "interpretation": "Khi bạn đứng ra quán xuyến, phần đóng góp của bạn thường dễ thấy nhất. Nhưng sức bạn bỏ ra còn được nâng đỡ bởi những người lặng lẽ làm thay việc khác và những lúc hoàn cảnh cho phép bạn dành thời gian cho gia đình."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "1.1"
+  }
+}

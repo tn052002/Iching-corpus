@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi tiếng nói của bạn có trọng lượng",
+    "coreMeaning": "Khi người khác tin vào tay nghề và phán đoán của bạn, một lời đề nghị của bạn cũng đủ làm thay đổi cách nhiều người làm việc. Uy tín ấy đáng quý ở chỗ bạn có thể dùng nó để tháo gỡ những trở ngại mà người ít tiếng nói hơn đã nhiều lần nêu ra nhưng chưa được giải quyết.",
+    "shadow": "Bạn càng được tín nhiệm, người khác càng dễ nhường lời. Nếu xem sự im lặng ấy là bằng chứng mình luôn đúng, bạn dễ bỏ qua điều mà người trực tiếp làm việc đã thấy từ lâu. Đến khi phát hiện sai sót, cả nhóm phải làm lại.",
+    "distilledWisdom": "Uy tín của bạn có ích đến đâu còn tùy vào những việc người khác làm tốt hơn nhờ bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội dùng uy tín để hứa thay người khác",
+      "interpretation": "Khi được tin tưởng, bạn dễ nhận lời ngay vì tin rằng mình thu xếp được. Một thời hạn bạn tự tin hứa hôm nay lại có thể buộc người cùng làm phải bỏ dở việc họ đã nhận trước đó."
+    },
+    {
+      "position": 2,
+      "title": "Việc lớn cần người đủ sức theo đến cùng",
+      "interpretation": "Giỏi giải quyết phần khó nhất của công việc là một lợi thế. Để đứng ra chịu trách nhiệm về kết quả chung, bạn còn cần đủ thời gian và khả năng phối hợp khi nhiều việc cùng đòi hỏi sự có mặt của mình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giữ riêng cách làm giúp mọi người bớt vất vả",
+      "interpretation": "Khi chỉ mình bạn biết cách xử lý một vướng mắc thường gặp, ai cũng phải tìm đến bạn. Chia sẻ kinh nghiệm ấy giúp người cùng làm tự giải quyết được việc và dành công sức cho những vấn đề khó hơn."
+    },
+    {
+      "position": 4,
+      "title": "Có việc bạn làm giỏi mà không cần giành làm",
+      "interpretation": "Nếu cứ nhận lại phần việc người khác đang làm tốt để chứng tỏ mình làm nhanh hơn, bạn khiến họ khó chủ động. Bản lĩnh nghề nghiệp còn thể hiện ở khả năng nhận ra lúc nào sự can thiệp của mình thực sự cần thiết."
+    },
+    {
+      "position": 5,
+      "title": "Người dám báo lỗi cần biết bạn sẽ xử lý công bằng",
+      "interpretation": "Nếu sợ bị quở trách, người cùng làm dễ giấu sai sót. Nếu bạn vì nể mà bỏ qua, người khác lại phải gánh hậu quả. Lắng nghe người báo lỗi và yêu cầu người chịu trách nhiệm sửa sai đều cần để giữ lòng tin."
+    },
+    {
+      "position": 6,
+      "title": "Ghi nhận cả những người đã tạo điều kiện cho bạn",
+      "interpretation": "Khi công việc thành công, người ta thường nhớ tên người đứng ra nhận việc. Nỗ lực của bạn xứng đáng được ghi nhận, cũng như phần chuẩn bị âm thầm của người cùng làm. Có khi chính thời điểm thuận lợi đã giúp công sức ấy đem lại kết quả vượt mong đợi."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "1.1"
+  }
+}
