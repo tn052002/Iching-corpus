@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra điều giúp bạn giữ được bình tĩnh",
+    "coreMeaning": "Có những ngày bạn vẫn thấy giận mà đủ bình tĩnh để nói điều mình không bằng lòng. Cơn giận giúp bạn nhận ra giới hạn của mình, còn khoảng lặng trước khi đáp lời giúp bạn chọn cách bảo vệ giới hạn ấy. Điều đáng giữ trong những ngày lòng mình yên ổn là khả năng nghe được cả những cảm xúc khó chịu.",
+    "shadow": "Khi được khen là người điềm đạm, bạn dễ lấy số lần mình nhịn được làm thước đo sự bình tĩnh. Nếu một chuyện đã qua từ lâu mà trong đầu bạn vẫn còn đôi co, có điều khiến bạn ấm ức chưa được thừa nhận.",
+    "distilledWisdom": "Bạn thật sự bình tĩnh khi vẫn nghe rõ cơn giận mà còn chọn được lời mình muốn nói."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp nhau nhận ra phản ứng mỗi người muốn sửa",
+      "interpretation": "Khi muốn thay đổi một phản ứng quen thuộc, bạn dễ nhận ra nó ở người khác hơn ở mình. Hai người cùng tiến bộ khi dám nhắc nhau đúng lúc, kể cả lúc cả hai đều muốn tìm lý do để bênh nhau."
+    },
+    {
+      "position": 2,
+      "title": "Hiểu lý do của mình mà vẫn nhận phần sai",
+      "interpretation": "Bạn biết rõ mình đã mệt đến đâu khi lỡ lời nên dễ thông cảm cho bản thân. Nếu cũng một lời ấy từ người khác khiến bạn tổn thương, việc dám nhận lỗi giúp bạn đối xử công bằng với cả hai."
+    },
+    {
+      "position": 3,
+      "title": "Giữ khoảng nghỉ ngay cả những ngày đầy hứng khởi",
+      "interpretation": "Có những hôm bạn thấy mình dư sức làm thêm nhiều việc. Nếu những khoảng nghỉ đều đặn đã giúp bạn bớt cáu gắt và dễ tập trung hơn, chúng vẫn đáng được giữ trong những ngày bạn thấy khỏe khoắn nhất."
+    },
+    {
+      "position": 4,
+      "title": "Tin mình giữ được nếp mà không cần ai khen",
+      "interpretation": "Khi đã cảm nhận được một thói quen giúp mình dễ chịu hơn thế nào, bạn ít cần người khác chứng kiến từng lần mình cố gắng. Điều nuôi lòng tin vào bản thân là bạn vẫn giữ lời hứa vừa sức với mình cả khi chẳng ai để ý."
+    },
+    {
+      "position": 5,
+      "title": "Được nể trọng càng dễ quên mình đang lấn lời",
+      "interpretation": "Lúc mọi người thường nhường lời cho bạn, cảm giác được nể dễ làm bạn quên mất thói quen ngắt lời của mình. Khi nhận ra mình đang sốt ruột muốn nói thay, bạn vẫn còn kịp nhường lời để nghe điều họ thực sự nghĩ."
+    },
+    {
+      "position": 6,
+      "title": "Ép mình thêm khi đã kiệt sức dễ làm bạn bỏ cuộc",
+      "interpretation": "Khi một nếp rèn luyện từng khiến bạn vui nay chỉ còn gợi cảm giác ngán ngẩm, tự trách mình thiếu ý chí dễ làm bạn càng muốn né tránh. Giảm bớt yêu cầu giúp bạn nhận ra điều gì đã thay đổi và tìm lại nhịp vừa sức."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "1.1"
+  }
+}

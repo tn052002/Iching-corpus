@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Công việc trôi chảy khi mỗi người hiểu người kia cần gì",
+    "coreMeaning": "Có những việc bạn làm rất nhanh vì người đi trước đã để lại đúng thứ bạn cần. Đến lượt mình, bạn cũng biết phần nào phải làm kỹ để người nhận khỏi mất công làm lại. Khi công việc đang thuận, điều đáng giữ là sự am hiểu ấy giữa những người đảm nhận các phần việc khác nhau.",
+    "shadow": "Bạn dễ thấy mọi việc vẫn xong đúng hẹn mà bỏ qua những lần ai đó phải âm thầm sửa phần việc của người khác. Càng nhận thêm việc dựa vào kết quả ấy, bạn càng khiến người đang gánh phần phát sinh khó theo kịp.",
+    "distilledWisdom": "Phần việc của bạn thực sự trôi chảy khi người nhận có thể tiếp tục từ chỗ bạn dừng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một cơ hội tốt giúp nhiều người cùng tiến bộ",
+      "interpretation": "Khi có cơ hội đảm nhận việc khó hơn, bạn cần đến những người có sở trường bổ sung cho mình. Nếu chỉ dành phần cho người quen, bạn dễ bỏ qua người đủ sức nâng chất lượng công việc và cũng đáng có dịp tiến xa hơn."
+    },
+    {
+      "position": 2,
+      "title": "Giúp nhau sửa sai mà vẫn giữ chuẩn chung",
+      "interpretation": "Một người chưa thành thạo cần được chỉ dẫn và có dịp làm lại. Khi thiếu sót ảnh hưởng đến kết quả chung, bạn cần nói rõ phần chưa đạt, kể cả khi người làm sai từng giúp bạn rất nhiều."
+    },
+    {
+      "position": 3,
+      "title": "Việc càng quen càng cần giữ thời gian soát lại",
+      "interpretation": "Nhiều lần hoàn thành đúng hẹn và ít sai sót cho bạn lý do để tự hào. Nếu chính khoảng thời gian dành cho việc soát lại đã giúp bạn giữ chất lượng, lấy hết khoảng ấy để nhận thêm việc sẽ khiến bạn khó xoay xở khi yêu cầu thay đổi."
+    },
+    {
+      "position": 4,
+      "title": "Tin nhau trong cách làm, rõ ràng về kết quả",
+      "interpretation": "Khi đã hiểu sức làm của nhau, bạn có thể để người cùng làm tự chọn cách hoàn thành phần họ nhận. Cả hai vẫn cần biết kết quả phải đạt đến đâu và thay đổi nào cần báo để khỏi làm lỡ việc của nhau."
+    },
+    {
+      "position": 5,
+      "title": "Dùng quyền quyết định để người làm được lên tiếng",
+      "interpretation": "Khi bạn có tiếng nói quyết định, một ý kiến bạn đưa ra quá sớm dễ khiến người trực tiếp làm việc ngại nói chỗ bất hợp lý. Việc bạn chịu sửa phương án theo góp ý xác đáng cho họ lý do để tiếp tục góp sức."
+    },
+    {
+      "position": 6,
+      "title": "Bớt nhận việc khi hai bên liên tục làm lại",
+      "interpretation": "Nếu người này liên tục phải làm lại phần của người kia, thúc tất cả làm nhanh hơn chỉ khiến sai sót lan xa. Nhận ít việc hơn cho bạn thời gian tìm hiểu vì sao mỗi bên hiểu yêu cầu một cách và cùng phân lại trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "1.1"
+  }
+}

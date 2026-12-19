@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhà yên khi mọi người biết đỡ việc cho nhau",
+    "coreMeaning": "Có người trong nhà nhận ra rất sớm khi người thân cần giúp. Có người lại giỏi thu xếp để việc cần làm có người lo đến nơi đến chốn. Khi bạn hiểu mỗi người góp được gì và biết lúc nào cần đỡ phần của nhau, việc chăm sóc người thân mới vừa sức cả người cho lẫn người nhận.",
+    "shadow": "Việc nhà cứ đến lúc là xong dễ khiến bạn tưởng ai cũng hài lòng với phần mình nhận. Có khi một người đã phải nhớ thay cả nhà, nhắc từng việc và lo luôn phần còn sót mà chẳng còn lúc nào được nghỉ hẳn.",
+    "distilledWisdom": "Gánh nặng trong nhà thực sự được san sẻ khi người thường lo toan cũng có ngày được thảnh thơi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng lo điều người thân thật sự cần",
+      "interpretation": "Khi nhiều người trong nhà sẵn lòng góp sức, điều đáng quý là mỗi người làm được một phần để người thân bớt vất vả. Nếu chỉ những người vốn hợp ý nhau được bàn, cả nhà dễ chọn cách tiện cho mình mà người được giúp lại thấy phiền."
+    },
+    {
+      "position": 2,
+      "title": "Thương người đang khó mà vẫn công bằng với cả nhà",
+      "interpretation": "Khi một người thân gặp khó, việc bạn đỡ phần họ là điều tự nhiên. Điều khó là dám lên tiếng khi cả nhà cứ miễn phần cho người mình thương nhất và dồn việc cho người ít than phiền nhất."
+    },
+    {
+      "position": 3,
+      "title": "Giữ sức cho người vẫn chăm lo việc nhà",
+      "interpretation": "Khi việc nhà đang đâu vào đấy, cả nhà có dịp tận hưởng thời gian bên nhau. Người vẫn đứng ra lo liệu cũng cần được nghỉ đều đặn để còn đủ sức xoay xở những lúc nhu cầu chăm sóc tăng lên."
+    },
+    {
+      "position": 4,
+      "title": "Tin người nhà lo trọn phần đã nhận",
+      "interpretation": "Khi người thân vẫn giữ lời, bạn không cần nhắc từng việc hay buộc họ chăm lo theo đúng cách của mình. Điều cả nhà cần ở nhau là biết trước khi ai đó không thể thu xếp như đã hẹn để việc chăm sóc khỏi bị bỏ dở."
+    },
+    {
+      "position": 5,
+      "title": "Dùng tiếng nói trong nhà để người ít nói được lắng nghe",
+      "interpretation": "Khi cả nhà thường nghe theo bạn, người đang trực tiếp chăm sóc người thân dễ nhận thêm việc dù đã quá sức. Khi bạn chịu nghe những khó khăn họ ngại kể và đổi ý về cách chia việc, họ mới thấy lời mình có trọng lượng."
+    },
+    {
+      "position": 6,
+      "title": "Bớt việc khi nếp nhà đã quá sức",
+      "interpretation": "Nếu cả nhà liên tục lỡ hẹn với nhau vì ai cũng có việc phải lo, trách người thân thiếu tận tâm khó giúp ích gì. Bớt những việc chỉ còn làm vì lệ cũ giúp bạn thấy rõ phần chăm sóc nào đang thiếu người và cần chia lại."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "1.1"
+  }
+}

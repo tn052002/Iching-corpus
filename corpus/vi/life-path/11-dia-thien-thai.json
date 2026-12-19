@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một hướng đi tốt còn chỗ cho những điều bạn quý",
+    "coreMeaning": "Có những lúc con đường bạn chọn vừa cho bạn cơ hội theo đuổi điều mình yêu thích, vừa giúp bạn chu toàn những trách nhiệm mình tự nguyện nhận. Sự thuận lợi ấy đáng quý vì các phần trong đời bạn đang nâng đỡ nhau. Khi có thêm cơ hội, điều đáng cân nhắc là bạn còn dành được bao nhiêu thời gian cho những gì khiến con đường này có ý nghĩa.",
+    "shadow": "Khi liên tiếp đạt những cột mốc từng mong đợi, bạn dễ mặc nhiên coi việc đi xa hơn là điều mình muốn. Những điều bạn từng chọn con đường này để gìn giữ lại cứ phải chờ đến khi bạn đạt thêm một cột mốc nữa.",
+    "distilledWisdom": "Một hướng đi còn hợp với bạn khi điều bạn quý vẫn có chỗ trong những ngày bình thường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một ngã rẽ có thể mở đường cho nhiều người",
+      "interpretation": "Khi một cơ hội mới cho phép bạn đi cùng những người chung chí hướng, điều đáng cân nhắc là mỗi người sẽ trưởng thành ra sao trên con đường ấy. Chọn theo nhau chỉ vì sợ mất chỗ trong nhóm dễ khiến bạn từ bỏ hướng mình thực sự muốn đi."
+    },
+    {
+      "position": 2,
+      "title": "Chấp nhận đường vòng mà vẫn giữ điều mình tin",
+      "interpretation": "Bạn có thể đi chậm hơn dự tính vì còn nhiều điều phải học. Điều khó hơn là dám từ chối một lối đi thuận tiện đòi bạn làm điều mình vẫn cho là sai, dù người mở lối là người bạn mang ơn."
+    },
+    {
+      "position": 3,
+      "title": "Giữ quyền đổi hướng trong những năm thuận lợi",
+      "interpretation": "Khi đang hài lòng với con đường mình đi, bạn vẫn cần thời gian để nuôi những mối quan tâm khác. Chính những gì bạn học được ngoài lối đi quen thuộc có thể cho bạn thêm lựa chọn khi hoàn cảnh đổi thay."
+    },
+    {
+      "position": 4,
+      "title": "Cho nhau tự do trên con đường đã chọn chung",
+      "interpretation": "Khi cùng theo đuổi một hướng sống, bạn và người đồng hành có thể tin nhau mà không cần buộc nhau đi cùng tốc độ. Nếu lựa chọn riêng làm thay đổi một lời hứa chung, người kia vẫn cần được biết để tự định liệu tương lai của họ."
+    },
+    {
+      "position": 5,
+      "title": "Dùng vị thế của bạn để người khác có thêm lựa chọn",
+      "interpretation": "Khi con đường bạn đi đã khiến người khác ngưỡng mộ, lời khuyên của bạn rất dễ thành khuôn mẫu. Chia sẻ cả những điều bạn đã đánh đổi và tôn trọng một lựa chọn khác là cách bạn giúp họ tự định hướng đời mình."
+    },
+    {
+      "position": 6,
+      "title": "Bớt những cam kết khiến bạn xa dần mục đích ban đầu",
+      "interpretation": "Nếu năm này qua năm khác bạn phải gác lại chính lý do khiến mình chọn con đường đang đi, cố tiến xa hơn dễ làm bạn thêm xa điều ấy. Khi thôi ôm những việc chỉ để giữ hình ảnh cũ, bạn dễ nhận ra phần đời nào đang chiếm hết thời gian và cần sắp xếp lại."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "1.1"
+  }
+}

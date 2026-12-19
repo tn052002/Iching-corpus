@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gần nhau mà vẫn nói được những điều khác ý",
+    "coreMeaning": "Có lúc bạn muốn ở bên người mình yêu nhiều hơn, còn người ấy lại cần một khoảng riêng. Hai người vẫn có thể thấy gần gũi khi mỗi bên hiểu điều gì khiến bên kia thấy được yêu và biết điều chỉnh cách mình quan tâm. Ngay cả khi đang rất hợp nhau, cả hai vẫn cần sự tự do để nói ra điều mình muốn.",
+    "shadow": "Bạn dễ nghĩ hai người thật hợp vì những điều bạn đề nghị đều được hưởng ứng. Nếu người kia đã quen giấu sự miễn cưỡng để giữ một buổi gặp vui vẻ, bạn sẽ ngày càng ít biết điều gì thực sự làm họ vui.",
+    "distilledWisdom": "Hai người hiểu nhau đến đâu còn thể hiện ở những điều cả hai dám nói dù biết người kia muốn điều khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Để cả hai cùng chọn bước tiến trong tình yêu",
+      "interpretation": "Một dịp để gần nhau hơn có ý nghĩa khi cả hai cùng muốn dành cho nhau một chỗ lớn hơn trong đời mình. Nếu bạn nhận lời chỉ để chiều lòng những người đang mong hai bạn tiến xa hơn, lời hứa ấy dễ vượt quá điều bạn sẵn sàng trao."
+    },
+    {
+      "position": 2,
+      "title": "Tôn trọng lời từ chối của nhau ngay cả khi khó nghe",
+      "interpretation": "Một lời bày tỏ vụng về đáng được nghe cho hết. Nhưng nếu bạn muốn người ấy tôn trọng lời từ chối của mình, bạn cũng cần nhận ra và sửa những lần chính mình đã cố nài ép khi họ chưa sẵn lòng."
+    },
+    {
+      "position": 3,
+      "title": "Vẫn tìm hiểu nhau khi đang rất hợp nhau",
+      "interpretation": "Cảm giác người ấy hiểu bạn chỉ qua một ánh mắt thật đáng quý. Mong muốn của mỗi người rồi cũng có lúc thay đổi. Những lần bạn chăm chú nghe họ kể về niềm vui mới giúp sự thân thuộc theo kịp con người họ hôm nay."
+    },
+    {
+      "position": 4,
+      "title": "Sự gần gũi không cần những lần chứng minh tình cảm",
+      "interpretation": "Khi hai người đã tin nhau, bạn không cần người kia kể hết mọi lúc vắng mặt để biết mình được yêu. Điều giữ cho cả hai yên tâm là lời hẹn được coi trọng và khoảng riêng của mỗi người được tôn trọng."
+    },
+    {
+      "position": 5,
+      "title": "Khi thường được nhường, hãy để người ấy chọn",
+      "interpretation": "Nếu người ấy thường chiều theo ý bạn, ngay cả một lời gợi ý nhẹ nhàng của bạn cũng dễ thành quyết định chung. Có những lúc sự quan tâm nằm ở việc vui vẻ đón nhận lựa chọn khác hẳn của họ."
+    },
+    {
+      "position": 6,
+      "title": "Thêm ràng buộc khó cứu được sự gần gũi đã mất",
+      "interpretation": "Khi một người đã thôi chia sẻ vì nói ra lần nào cũng bị trách, đòi thêm lời hứa chỉ khiến họ khó nói thật hơn. Điều đáng bàn trước một cam kết mới là vì sao hai bạn đã ngại mở lòng và cả hai muốn lắng nghe nhau khác đi thế nào."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "1.1"
+  }
+}
