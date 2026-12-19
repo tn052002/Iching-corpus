@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi cách tự bảo vệ cũ khiến bạn không còn được nói thật",
+    "coreMeaning": "Im lặng từng giúp bạn tránh nói những lời làm mình ân hận trong cơn giận. Nhưng nếu đã bình tâm mà bạn vẫn không nói được điều khiến mình tổn thương, càng im lặng bạn càng ấm ức. Đã đến lúc đổi cách ứng xử khi bạn nhận ra cái giá ấy và đủ tin mình có thể bày tỏ bất bình mà vẫn làm chủ lời nói.",
+    "shadow": "Sau một lần hối tiếc vì đã im lặng, bạn dễ buộc mình phải nói ngay mọi điều khó chịu. Đôi khi thứ cần thay đổi chỉ là thói quen bỏ qua chuyện cũ sau khi nguôi giận. Khoảng lặng để bình tâm vẫn có ích.",
+    "distilledWisdom": "Biết dừng lời giúp bạn tự chủ, còn không dám cất lời ngay cả khi bình tĩnh lại khiến bạn mất tự do."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội ép mình tranh luận khi vừa nghe lời chê",
+      "interpretation": "Bạn bực mình vì cứ muốn rút lui mỗi khi thấy bị chê. Trước khi ép mình ở lại tranh luận, cần hiểu việc rút lui từng giúp bạn tránh điều gì. Nếu chưa biết cách giữ bình tĩnh, bạn dễ làm đau cả mình lẫn người đang góp ý."
+    },
+    {
+      "position": 2,
+      "title": "Khi đã bình tâm, đừng mượn thêm thời gian để né tránh",
+      "interpretation": "Nếu bạn đã hiểu mình giận vì đâu, đủ sức nói rõ mà không công kích và tin mình chịu được lời đáp, chờ đến khi hết hẳn khó chịu dễ trở thành cái cớ để bạn tiếp tục giấu cảm xúc."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn vào phản ứng lặp lại sau nhiều lời góp ý",
+      "interpretation": "Một lời chê thiếu công bằng có thể khiến bạn nổi nóng. Nhưng khi nhiều người từng góp ý với thiện chí đều nhận thấy bạn lập tức thanh minh trước khi nghe hết, điều đáng xem lại là thói quen tự vệ của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Ép mình phải bình thản dễ thành giấu giận",
+      "interpretation": "Bạn có thể buộc mình giữ vẻ điềm tĩnh trong khi bên trong vẫn sôi lên. Khi hiểu vì sao mình muốn bớt nóng và tin mình có thể nói rõ điều bất bình mà không cần lớn tiếng, bạn mới có thể tự nguyện buông ý muốn đáp trả ngay."
+    },
+    {
+      "position": 5,
+      "title": "Bạn nhận ra mình đã khác khi nghe điều trái ý",
+      "interpretation": "Lời tự hứa sẽ bớt chống chế trở nên đáng tin qua những lần bạn nghe trọn một nhận xét khó chịu, nhận phần sai của mình và vẫn nói rõ chỗ mình không đồng tình. Bạn không còn phải thắng cuộc tranh luận để thấy mình có giá trị."
+    },
+    {
+      "position": 6,
+      "title": "Một phản ứng mới cần thời gian để thành thói quen",
+      "interpretation": "Có lúc bạn bình tĩnh lắng nghe rất tự nhiên, có lúc vẫn phải tự nhắc mình đừng ngắt lời. Đòi bản thân hết cả cảm giác khó chịu ngay dễ khiến bạn nản. Khi đã quen kiềm lời trong lúc nóng, bạn còn có thể học cách nói rõ nỗi bực của mình."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi cách chia tiền cũ không còn đủ cho những khoản phải trả",
+    "coreMeaning": "Cách bạn phân chia thu nhập từng giúp bạn trang trải đủ và còn tiền để dành. Khi những khoản bắt buộc đã tăng lâu dài, bạn vẫn giữ đúng tỷ lệ cũ mà cứ phải rút tiền dành dụm để bù. Đó là lúc cần chia lại thu nhập theo nghĩa vụ hiện tại, với mức chi bạn đủ sức duy trì. Nếu có người cùng gánh chi phí, cách chia mới cần được cả hai tin là hợp lý.",
+    "shadow": "Một khoản phát sinh lớn dễ khiến bạn nghĩ mình phải thay đổi toàn bộ cách dùng tiền. Nếu khoản ấy chỉ đến một lần, việc cắt lâu dài cả những chi phí thiết yếu có thể khiến bạn phải chi nhiều hơn để bù đắp về sau.",
+    "distilledWisdom": "Nếu tiền dự phòng cứ phải bù cho khoản chi thường ngày, đã đến lúc xem lại cách phân bổ thu nhập."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoản chi tưởng dễ bỏ có thể đang đỡ một khoản lớn hơn",
+      "interpretation": "Bạn muốn bỏ một khoản chi đều đặn vì ít thấy lợi ích trước mắt. Khi chưa rõ ai đang cần đến khoản ấy và sẽ tốn bao nhiêu để đáp ứng nhu cầu đó bằng cách khác, số tiền tiết kiệm được vẫn chỉ là dự tính."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chờ đến hạn mới lo tiền khi đã đủ sức dành trước",
+      "interpretation": "Bạn đã biết rõ số tiền phải trả và tin chắc mình vẫn đủ trang trải nếu để riêng khoản ấy ngay khi có thu nhập. Giữ thói quen tiêu đến đâu tính đến đó chỉ khiến bạn dễ phải xoay tiền vào phút chót."
+    },
+    {
+      "position": 3,
+      "title": "Một kỳ thiếu tiền chưa nói hết chuyện thu chi",
+      "interpretation": "Một lần phải bù tiền vì khoản chi bất thường khác với cảnh nhiều kỳ liền ai cùng góp cũng thấy thiếu dù đã chi đúng mức. Nếu tiền góp thường xuyên không đủ cho những khoản thiết yếu, mức dự trù chung cần thay đổi."
+    },
+    {
+      "position": 4,
+      "title": "Giữ tiền chung không có nghĩa là được quyết thay mọi người",
+      "interpretation": "Bạn có thể giới hạn khoản chi của người khác khi nắm tiền chung. Nhưng muốn họ tự nguyện bớt chi, họ cần hiểu khoản nào phải được ưu tiên và tin rằng phần lợi ích của mình cũng được cân nhắc công bằng."
+    },
+    {
+      "position": 5,
+      "title": "Chính bạn cũng cần giữ mức chi đã thỏa thuận",
+      "interpretation": "Khi bạn đề nghị mọi người bớt dùng tiền chung cho sở thích riêng, việc bạn tự bỏ qua một món mình rất muốn mua có sức thuyết phục hơn lời cam kết. Sự công bằng hiện rõ qua những lần bạn tự chịu cùng một giới hạn chi tiêu."
+    },
+    {
+      "position": 6,
+      "title": "Để mức chi mới thành nếp trước khi thắt chặt thêm",
+      "interpretation": "Bạn đã quen cân đối tiền trong mức mới, người cùng chi có khi vẫn cần được nhắc mới giữ đúng mức đã thỏa thuận. Siết thêm quá sớm dễ khiến họ bỏ cuộc. Khi các khoản cần thiết đã được bảo đảm đều đặn, mới nên cân nhắc dành thêm tiền cho mục tiêu khác."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "1.1"
+  }
+}
