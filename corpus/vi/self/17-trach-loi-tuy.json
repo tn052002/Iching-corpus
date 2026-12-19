@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết lúc nào cần cố thêm, lúc nào cần nghỉ",
+    "coreMeaning": "Có hôm bạn chỉ ngại bắt đầu, làm một lúc lại thấy hứng thú. Có hôm càng ép mình tiếp tục, bạn càng mất tập trung và dễ nổi cáu. Nhận ra hai trạng thái ấy giúp bạn biết khi nào cần vượt qua sự chần chừ, khi nào cần nghỉ để hồi sức. Cùng một thói quen tốt cũng cần một nhịp độ vừa sức.",
+    "shadow": "Khi lấy sức bền của người khác làm chuẩn, bạn dễ coi nhu cầu nghỉ ngơi của mình là dấu hiệu yếu đuối. Nỗi ngại thua kém khiến bạn lờ đi cả những lúc mình đã quá mệt để làm điều đang làm cho tử tế.",
+    "distilledWisdom": "Biết điều chỉnh nhịp độ cũng là một phần của khả năng tự rèn mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi cách rèn luyện khi thói quen cũ phản tác dụng",
+      "interpretation": "Một nếp sinh hoạt từng giúp bạn đều đặn nay lại khiến bạn thường xuyên phải bớt ngủ để theo kịp. Nếu điều bạn muốn rèn là tính bền bỉ, một nhịp sống bạn duy trì được đáng quý hơn việc giữ đúng giờ bằng mọi giá."
+    },
+    {
+      "position": 2,
+      "title": "Lời bênh vực dễ che khuất cách bạn phản ứng",
+      "interpretation": "Khi đang giận, bạn thường muốn nghe người khác nói mình có lý. Nếu chỉ tìm người bênh mình, bạn dễ bỏ qua lời nhắc chân thành rằng dù có lý do để giận, bạn vẫn đã nói những lời làm người khác đau."
+    },
+    {
+      "position": 3,
+      "title": "Người hiểu bạn giúp bạn hiểu thêm về chính mình",
+      "interpretation": "Có người giúp bạn nhận ra đằng sau cơn bực bội là cảm giác bị bỏ quên. Điều quý là dần dần bạn tự nhận ra cảm xúc của mình, kể cả khi điều bạn cảm thấy khác với cách họ lý giải."
+    },
+    {
+      "position": 4,
+      "title": "Đừng vì được khen điềm tĩnh mà chối bỏ cơn giận",
+      "interpretation": "Khi ai cũng khen bạn hiếm khi nổi nóng, bạn dễ muốn giữ hình ảnh ấy đến mức tự nhủ mình chẳng hề tức giận. Càng vội phủ nhận cơn giận, bạn càng khó hiểu điều gì vừa khiến mình bị tổn thương."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lòng thành thật với mình khi cần đổi cách",
+      "interpretation": "Thừa nhận mình chưa làm tốt thường khó hơn tìm một lý do để thấy nhẹ lòng. Khi đủ thành thật để nhận ra mình còn yếu ở đâu, bạn có thể đổi cách rèn luyện mà vẫn giữ được quyết tâm sửa điều ấy."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để nỗi ngại mất lòng giữ bạn trong một thói quen",
+      "interpretation": "Có người cùng làm khiến bạn thấy vui và dễ duy trì một thói quen tốt. Nhưng nếu bạn chỉ còn làm cho đều vì sợ người kia thất vọng, bạn dễ giữ được nếp cũ mà quên mất điều mình từng muốn thay đổi ở bản thân."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "1.1"
+  }
+}

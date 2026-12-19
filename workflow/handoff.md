@@ -1,7 +1,7 @@
-# 16 · Lôi Địa Dự · v1.1
+# 17 · Trạch Lôi Tùy · v1.1
 
-Lượt 0 · PASS G1–G8 · Hoàn thành 16/64. Claim 58dd5fcba3ab3ad6c770deb649f2c21ed2a073d7.
+Lượt 0 · PASS G1–G8 · 17/64 quẻ hoàn thành. Claim 196fdecf0277aaba20bb95a6fc66537beb51a3fa.
 
-Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/16-loi-dia-du.json. Không còn lỗi cần sửa ở quẻ 16. [Nhật ký và rà nhóm 09–16](review-log/16.md) ghi hai cặp cũ cần lưu ý khi rà riêng (11/5 và 15/4 Tài chính, 10/6 và 15/6 Tình yêu). Giữ nguyên các bản trước.
+Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/17-trach-loi-tuy.json. [Nhật ký biên tập](review-log/17.md) ghi bảng đối chiếu và các sửa đổi. Không còn lỗi cần làm lại ở quẻ 17.
 
-Hàng đợi vẫn bật. Quẻ 17 chờ tín hiệu từ Actions. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md. Rà nhóm 17–24 tại quẻ 24.
+Hàng đợi vẫn bật. Quẻ 18 chờ tín hiệu từ Actions. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md. Rà chéo nhóm 17–24 tại quẻ 24.

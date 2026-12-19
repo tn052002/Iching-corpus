@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để sự gần gũi thay đổi cùng hai người",
+    "coreMeaning": "Có những lúc hai người muốn chia sẻ với nhau mọi chuyện. Cũng có lúc một trong hai cần yên tĩnh rồi mới muốn mở lòng. Bạn hiểu người mình yêu hơn khi nhận ra sự khác biệt ấy và biết lúc nào nên đến gần, lúc nào nên để họ có khoảng riêng. Nhu cầu được gần gũi của bạn cũng đáng được nói ra.",
+    "shadow": "Bạn dễ nhận lời chỉ vì sợ một ý muốn khác đi sẽ khiến người kia xa mình. Càng quen chiều theo như vậy, bạn càng khiến họ tin rằng cả hai cùng muốn một điều, trong khi chính bạn lại thấy cô đơn.",
+    "distilledWisdom": "Sự gần gũi cho phép hai người nói thật cả khi mong muốn của họ khác nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cách bạn bày tỏ tình cảm cũng cần thay đổi",
+      "interpretation": "Một sự quan tâm từng khiến người kia cảm thấy được yêu đôi khi lại khiến họ thấy ngột ngạt khi nhu cầu đã khác. Lời họ nói hôm nay về điều họ cần đáng tin hơn ký ức của bạn về điều từng làm họ vui."
+    },
+    {
+      "position": 2,
+      "title": "Lời thật về mong muốn đáng quý hơn lời chiều lòng",
+      "interpretation": "Bạn dễ xiêu lòng trước người luôn nói đúng điều bạn muốn nghe. Người dám nói rõ họ sẵn lòng gắn bó đến đâu, dù câu trả lời khiến bạn hụt hẫng, lại cho bạn cơ sở để tự quyết định mình có muốn tiến xa hơn hay không."
+    },
+    {
+      "position": 3,
+      "title": "Người yêu bạn vẫn để bạn tự chọn",
+      "interpretation": "Được người kia quyết định thay đôi khi khiến bạn thấy yên tâm. Nếu dần dần bạn phải nhìn thái độ của họ mới dám nói mình muốn gì, sự tin cậy đã khiến bạn quên mất quyền tự quyết của mình."
+    },
+    {
+      "position": 4,
+      "title": "Được nhường nhiều dễ khiến bạn tưởng mình luôn đúng",
+      "interpretation": "Khi người kia thường nhường sau mỗi lần bất đồng, bạn dễ quen với việc mình có tiếng nói cuối cùng. Nếu bạn chỉ lo giành phần đúng khi họ nói mình bị tổn thương, cả hai dễ bỏ qua chính cách cư xử đã làm họ đau."
+    },
+    {
+      "position": 5,
+      "title": "Đừng hứa nhiều hơn điều bạn thật lòng muốn",
+      "interpretation": "Mong được gần nhau hơn dễ khiến bạn hứa một điều mình chưa sẵn sàng thực hiện. Dự định của hai người có thể thay đổi. Lòng tin được giữ bằng sự thành thật về mức độ gắn bó mà mỗi người thực sự muốn."
+    },
+    {
+      "position": 6,
+      "title": "Gần nhau vì còn muốn ở bên nhau",
+      "interpretation": "Một thói quen của hai người quý ở niềm vui được gặp nhau. Khi bạn hoặc người kia phải có mặt chỉ để tránh bị trách là hết yêu, việc từng đem lại cảm giác thân mật đã trở thành một nghĩa vụ."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có nhiều cách để sống điều bạn coi trọng",
+    "coreMeaning": "Điều bạn muốn dành đời mình để làm có thể vẫn còn nguyên ý nghĩa dù hoàn cảnh không còn cho phép bạn theo đuổi như trước. Có lúc tiến xa hơn là lựa chọn phù hợp. Có lúc bạn cần tạm dừng để dành sức cho một trách nhiệm cũng quan trọng với mình. Thời gian chậm lại ấy vẫn có chỗ trong cuộc đời bạn muốn sống.",
+    "shadow": "Thấy những người cùng xuất phát đã đi xa, bạn dễ sốt ruột chọn theo những cột mốc của họ. Đến khi đạt được điều ai cũng mong, bạn mới nhận ra mình đã dành quá ít năm tháng cho điều mình thực sự muốn.",
+    "distilledWisdom": "Bạn có thể đổi lộ trình mà vẫn dành những năm tháng của mình cho điều đáng sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kế hoạch cũ cần đổi khi cuộc sống đã khác",
+      "interpretation": "Một kế hoạch từng hứa hẹn cho bạn nhiều tự do có thể đòi hỏi những ràng buộc mới mà trước kia bạn chưa tính đến. Khi ấy, đổi kế hoạch có khi lại giúp bạn sống gần hơn với lý do mình đã chọn nó."
+    },
+    {
+      "position": 2,
+      "title": "Nghe cả người nói rõ cái giá của con đường bạn thích",
+      "interpretation": "Khi đã say mê một viễn cảnh, bạn dễ xa lánh người nhắc đến những gì mình sẽ phải từ bỏ. Một người dám nói thật về những năm tháng bạn phải đánh đổi đáng để bạn lắng nghe trước một bước ngoặt."
+    },
+    {
+      "position": 3,
+      "title": "Người dẫn đường tốt để bạn chọn lối đi riêng",
+      "interpretation": "Bạn có thể học nhiều từ cuộc đời của người mình kính trọng. Dấu hiệu bạn đã trưởng thành là biết phần nào trong cách sống ấy hợp với mình và đủ sức chọn khác đi dù vẫn rất kính trọng họ."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dành những năm sắp tới để giữ tiếng thành đạt",
+      "interpretation": "Một con đường được nhiều người ngưỡng mộ dễ khiến bạn ngại rẽ sang hướng khác. Nếu lý do lớn nhất để đi tiếp là sợ mất vị thế, bạn đang để lời khen về quá khứ quyết định phần đời còn lại."
+    },
+    {
+      "position": 5,
+      "title": "Đừng đánh đổi điều bạn coi trọng để đến đích sớm hơn",
+      "interpretation": "Một lối đi ngắn hơn rất hấp dẫn khi bạn còn cách xa cuộc sống mình mong muốn. Điều đáng cân nhắc là những ràng buộc đi kèm sẽ còn chi phối bạn bao lâu và có cho phép bạn sống theo những giá trị mình theo đuổi hay không."
+    },
+    {
+      "position": 6,
+      "title": "Chung một lý tưởng vẫn có thể đi những con đường khác nhau",
+      "interpretation": "Có những người từng cùng bạn theo đuổi một điều đáng sống. Khi mỗi người đã tìm thấy cách riêng để thực hiện lý tưởng ấy, ép nhau đi tiếp cùng đường vì nghĩa cũ dễ làm phai nhạt chính điều từng gắn kết mọi người."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "1.1"
+  }
+}

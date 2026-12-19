@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi nếp nhà khi sức mỗi người đã khác",
+    "coreMeaning": "Việc một người từng lo chu toàn có thể trở nên quá sức khi hoàn cảnh của họ thay đổi. Có lúc bạn cần đỡ đần nhiều hơn, cũng có lúc nên lùi lại để người thân tự làm điều họ đã đủ sức đảm đương. Nếp nhà đáng giữ là nếp giúp mọi người còn có thể chăm lo cho nhau.",
+    "shadow": "Vì ngại làm trái ý cả nhà, bạn dễ nhận thêm việc rồi giấu cả sự mệt mỏi của mình. Khi ai cũng tưởng bạn vẫn xoay xở được, cách chia việc cũ cứ thế kéo dài dù đã có người quá sức.",
+    "distilledWisdom": "Cách chia việc trong nhà cần theo sức mỗi người hôm nay, kể cả sức của bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Việc quen tay chưa chắc còn vừa sức",
+      "interpretation": "Một người làm việc nhà thành thạo đến mức ai cũng mặc nhiên để họ lo. Khi thời gian và sức lực của họ đã khác, bạn giữ được sự chăm sóc trong nhà bằng cách chia lại phần việc từng thuộc về một người."
+    },
+    {
+      "position": 2,
+      "title": "Đừng gạt lời người nhà chỉ ra chỗ bất công",
+      "interpretation": "Bạn dễ gần người thân luôn khen mình chu đáo và tránh người hay nhắc đến phần việc còn bỏ sót. Có khi lời khó nghe ấy cho bạn thấy một người trong nhà đang âm thầm làm thay cho nhiều người khác."
+    },
+    {
+      "position": 3,
+      "title": "Học cách lo việc nhà để tự mình gánh vác",
+      "interpretation": "Người thân có kinh nghiệm giúp bạn nhiều nhất khi họ để bạn hiểu vì sao một việc cần làm và tự quyết cách lo liệu. Nếu việc lớn nhỏ đều phải chờ họ đồng ý, cả nhà vẫn phải trông vào một người."
+    },
+    {
+      "position": 4,
+      "title": "Được cả nhà tin cậy dễ thành quen quyết thay",
+      "interpretation": "Khi người nhà thường hỏi ý bạn, bạn dễ thấy mình bị coi nhẹ nếu có người chọn khác đi. Trong chuyện chăm sóc, mong muốn của chính người được chăm lo đáng được nghe kể cả khi cả nhà đều đồng ý với bạn."
+    },
+    {
+      "position": 5,
+      "title": "Công bằng trong nhà có lúc cần đến sự linh hoạt",
+      "interpretation": "Chia đều thời gian cho mọi người dễ được lòng cả nhà. Khi một người cần được đỡ đần nhiều hơn, sự công bằng nằm ở chỗ bạn đáp ứng việc cấp thiết của họ mà vẫn để tâm đến những người ít lên tiếng hơn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng lấy việc giữ lệ nhà làm thước đo tình thân",
+      "interpretation": "Một dịp sum họp có ý nghĩa vì mọi người mong được gặp nhau. Khi người vắng mặt phải chứng minh mình vẫn thương gia đình, nỗi sợ bị trách dễ lấn át cả niềm vui trở về."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "1.1"
+  }
+}

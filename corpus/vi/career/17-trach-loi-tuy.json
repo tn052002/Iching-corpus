@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi cách làm để giữ điều đã nhận lời",
+    "coreMeaning": "Khi yêu cầu công việc thay đổi, có lúc bạn cần làm nhanh hơn, có lúc cần dừng lại để thống nhất với người cùng làm. Điều đáng giữ là kết quả mà người khác đang trông đợi ở phần việc của bạn. Nếu cứ theo cách cũ mà người nhận phải làm lại từ đầu, chính trách nhiệm với công việc đòi hỏi bạn thay đổi.",
+    "shadow": "Muốn tỏ ra dễ hợp tác, bạn dễ gật đầu với cả những yêu cầu mâu thuẫn nhau. Đến khi phải bỏ dở một việc để kịp việc khác, người trông cậy vào lời hứa ban đầu lại là người chịu thiệt.",
+    "distilledWisdom": "Bạn có thể linh hoạt về cách làm khi biết rõ mình chịu trách nhiệm về kết quả nào."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cách phối hợp phải đổi khi công việc đã khác",
+      "interpretation": "Khi người khác cần dựa vào phần việc của bạn để làm tiếp, thói quen đợi làm xong mới trao đổi dễ khiến cả hai mất công làm lại. Cho họ biết sớm phần nào đã chắc chắn cũng là cách giữ tiến độ chung."
+    },
+    {
+      "position": 2,
+      "title": "Người chỉ ra chỗ chưa đạt đáng được lắng nghe",
+      "interpretation": "Nếu chỉ thích làm việc với người luôn khen bạn làm tốt, bạn dễ gạt ra ngoài người dám nói rõ phần nào còn thiếu. Có khi chính họ hiểu nhất những khó khăn mà người dùng kết quả của bạn sẽ gặp."
+    },
+    {
+      "position": 3,
+      "title": "Học ở người giúp bạn tự đánh giá công việc",
+      "interpretation": "Người có kinh nghiệm đáng để bạn học hỏi thường giải thích vì sao họ chọn cách làm ấy và khi nào nó không còn phù hợp. Càng học, bạn càng đủ sức tự xét chất lượng công việc và chịu trách nhiệm về nhận định của mình."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để uy tín cản bạn sửa một quyết định",
+      "interpretation": "Khi mọi người thường nghe theo ý bạn, thừa nhận một cách làm có vấn đề dễ khiến bạn ngại mất uy tín. Nếu người trực tiếp làm đã chỉ ra chỗ bất hợp lý, sự tán thành ban đầu không giải quyết được khó khăn ấy."
+    },
+    {
+      "position": 5,
+      "title": "Giữ chữ tín ngay cả khi có cơ hội tốt hơn",
+      "interpretation": "Một cơ hội hấp dẫn dễ khiến bạn xem nhẹ phần việc đã nhận. Bạn vẫn có thể nhận việc mới nếu thu xếp được để những người đang dựa vào cam kết của bạn không phải bất ngờ gánh phần việc còn dang dở."
+    },
+    {
+      "position": 6,
+      "title": "Cùng làm lâu năm vẫn có quyền đổi vai",
+      "interpretation": "Một mục tiêu chung từng khiến mọi người tự nguyện góp sức. Nếu giờ đây bạn ngại nhận phần việc khác chỉ vì sợ mang tiếng bỏ bạn cùng làm, tình nghĩa đang khiến bạn mắc kẹt trong một vai trò không còn phù hợp."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "1.1"
+  }
+}
