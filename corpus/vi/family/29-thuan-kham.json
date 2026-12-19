@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi chuyện nhà cứ hết việc này đến việc khác",
+    "coreMeaning": "Mỗi lần nhà có việc, người từng đứng ra chăm lo chưa chắc còn đủ sức làm như trước. Bạn vẫn có thể giữ trọn sự quan tâm với người thân dù phần việc mình đảm đương phải thay đổi. Điều cần giữ qua những lần xoay xở là người cần chăm sóc vẫn có chỗ dựa và người chăm lo cũng được nói thật khi đã mệt.",
+    "shadow": "Vì sợ người nhà nghĩ mình không còn thương họ, bạn dễ giấu cả những lúc đã đuối sức. Mọi người vẫn trông vào phần bạn nhận, đến khi bạn đành bỏ dở thì cả nhà lại cuống lên tìm người thay.",
+    "distilledWisdom": "Cách chia việc nhà cần thay đổi kịp với sức của những người đang gánh vác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa thay người thân để cả nhà tạm yên",
+      "interpretation": "Khi chưa ai nhận lo một việc chung, bạn dễ vội bảo rằng một người thân sẽ lo được. Nếu người ấy chưa hề nhận lời, cả nhà vừa có nguy cơ lỡ việc vừa có thêm lý do trách nhầm nhau."
+    },
+    {
+      "position": 2,
+      "title": "Một phần chăm nom đều đặn cũng giúp cả nhà bớt lo",
+      "interpretation": "Khi thời gian có hạn, bạn khó có mặt mỗi lần người thân cần. Một phần việc nhỏ mà bạn đảm đương đều đặn giúp người được chăm sóc biết lúc nào có bạn và những người khác biết phần nào còn cần họ."
+    },
+    {
+      "position": 3,
+      "title": "Khi nhận hết hay rút hẳn đều khiến việc nhà chông chênh",
+      "interpretation": "Nếu bạn tiếp tục gánh hết thì quá sức, nếu bạn buông ngay thì người thân có thể thiếu sự chăm nom cần thiết. Trước khi đổi hẳn cách phân công, cả nhà cần biết phần chăm sóc nào không thể gián đoạn."
+    },
+    {
+      "position": 4,
+      "title": "Đỡ người thân đúng lúc họ cần nghỉ",
+      "interpretation": "Khi người thân đã thấm mệt vì lo việc nhà, bạn không cần chờ đến lúc giúp được thật nhiều mới ngỏ lời. Nhận bớt một việc vừa đủ cho họ được nghỉ cũng cho họ thấy có người hiểu nỗi vất vả của mình."
+    },
+    {
+      "position": 5,
+      "title": "Để mỗi lần nhà có việc bớt một lần lúng túng",
+      "interpretation": "Có những việc chăm sóc cứ đến lúc cần cả nhà mới hỏi nhau ai sẽ lo. Mỗi việc tìm được người đảm đương ổn định là một việc người thân bớt phải chờ đợi khi trong nhà lại có chuyện phát sinh."
+    },
+    {
+      "position": 6,
+      "title": "Đừng định đoạt thời gian của người thân bằng một lời hứa",
+      "interpretation": "Khi bạn tự ý nhận một việc lâu dài thay cho người thân, những người khác dễ sắp xếp cuộc sống dựa trên sự có mặt của họ. Đến khi họ muốn chọn cách sống khác, cả nhà có thiện chí cũng khó tìm ngay người thay."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "1.1"
+  }
+}

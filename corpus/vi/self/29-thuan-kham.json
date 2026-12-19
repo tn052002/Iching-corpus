@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nỗi sợ trở lại, bạn vẫn chọn được cách phản ứng",
+    "coreMeaning": "Có những chuyện bạn đã vượt qua một lần mà lần sau gặp lại vẫn thấy sợ. Bạn hiểu rõ mình hơn khi nhận ra nỗi sợ đang thôi thúc mình làm gì. Có lúc nó nhắc bạn cẩn trọng, có lúc nó chỉ khiến bạn muốn thoát ngay cảm giác khó chịu dù phải làm điều mình sẽ hối tiếc.",
+    "shadow": "Vì muốn chứng tỏ mình đã mạnh mẽ hơn, bạn dễ ép mình lao vào đúng việc khiến mình sợ, bất kể sức mình đến đâu. Cả khi cố chứng minh mình không sợ, bạn vẫn đang để nỗi sợ quyết định cách mình hành động.",
+    "distilledWisdom": "Bạn làm chủ phản ứng của mình khi còn phân biệt được mối nguy trước mắt với cảm giác bất an."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để mỗi lần trì hoãn làm bạn thêm sợ",
+      "interpretation": "Nếu cứ nghĩ đến một việc là bạn tìm cách gác lại cho nhẹ lòng, cảm giác dễ chịu sau mỗi lần trì hoãn dễ khiến bạn lặp lại cách ấy. Điều đáng ngại là việc càng dồn lại, bạn càng sợ phải đối diện với nó."
+    },
+    {
+      "position": 2,
+      "title": "Giữ một nếp nhỏ trong những ngày xáo trộn",
+      "interpretation": "Khi tâm trí còn ngổn ngang, đòi mình trở lại ngay với mọi thói quen cũ dễ khiến bạn kiệt sức. Duy trì được một nếp sinh hoạt giúp mình nghỉ ngơi cũng đủ cho bạn có thêm sức để dần lấy lại nhịp sống."
+    },
+    {
+      "position": 3,
+      "title": "Đừng vội ép mình hơn hay buông xuôi",
+      "interpretation": "Nếu càng ép mình vào kỷ luật bạn càng mệt, còn bỏ hết nề nếp lại khiến bạn thêm bất an, đừng vội thay đổi mọi thói quen cùng lúc. Khoảng dừng giúp bạn nhận ra yêu cầu nào đang vượt quá sức mình."
+    },
+    {
+      "position": 4,
+      "title": "Nói thật rằng bạn đang sợ cũng là cách đón nhận giúp đỡ",
+      "interpretation": "Khi cố tỏ ra bình thản, bạn dễ khiến người muốn giúp nghĩ rằng bạn cần được để yên. Một lời thừa nhận đơn giản về điều mình đang sợ giúp họ hiểu vì sao lúc ấy bạn cần có người ở bên."
+    },
+    {
+      "position": 5,
+      "title": "Nhận ra cảm xúc sớm hơn để kịp chọn cách phản ứng",
+      "interpretation": "Có lúc bạn chỉ nhận ra mình sợ hay giận sau khi đã nói quá lời. Mỗi lần nhận ra cảm xúc ấy sớm hơn một chút, bạn lại có thêm thời gian cân nhắc lời mình thực sự muốn nói."
+    },
+    {
+      "position": 6,
+      "title": "Càng quen né tránh, bạn càng ít được lựa chọn",
+      "interpretation": "Nếu lần nào lo mình làm chưa tốt bạn cũng từ chối tham gia, lâu dần ngay cả việc mình rất muốn làm cũng trở nên đáng sợ. Đừng đợi đến khi né tránh thành phản xạ mới trông vào một lần quyết tâm để thay đổi."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ được sự chân thành khi tình yêu liên tiếp gặp chuyện khó",
+    "coreMeaning": "Sau nhiều lần bất an, bạn dễ cân nhắc từng lời theo phản ứng của người mình yêu. Có chuyện cần chọn lúc khác để nói, có mong muốn cần thêm thời gian để hiểu nhau. Điều quan trọng là cả hai vẫn được nói thật về tình cảm và giới hạn của mình, kể cả khi câu trả lời khiến người kia buồn.",
+    "shadow": "Sợ mất nhau, bạn dễ nói mình bằng lòng cho qua một lần bất đồng. Càng lặp lại lời đồng ý ấy, bạn càng khiến người kia tin rằng cách hai người đang yêu nhau cũng là điều bạn muốn.",
+    "distilledWisdom": "Bạn vẫn có thể lựa lời với người mình yêu mà không phải nói trái lòng mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để một lần nghi ngờ kéo theo nhiều lần dò xét",
+      "interpretation": "Khi bạn lén dò xét để tìm cảm giác yên tâm, chính việc phải giấu người kia điều mình làm lại khiến hai người khó tin nhau hơn. Càng thấy mình cần dò xét thêm, bạn càng cần dừng cách tìm sự an tâm ấy."
+    },
+    {
+      "position": 2,
+      "title": "Lòng tin có chỗ bắt đầu từ một lời hẹn nhỏ",
+      "interpretation": "Khi tình cảm còn nhiều bất trắc, bạn khó bảo đảm rằng từ nay hai người sẽ luôn có mặt mỗi khi cần nhau. Một lời hẹn vừa sức mà bạn giữ được cho người kia lý do cụ thể để tin vào lời bạn nói."
+    },
+    {
+      "position": 3,
+      "title": "Đừng vội quyết định chuyện gần nhau hay rời xa",
+      "interpretation": "Khi tiến thêm đòi hỏi bạn bỏ qua một giới hạn quan trọng, còn chia tay chỉ để khỏi phải chờ câu trả lời, cả hai lựa chọn đều đáng cân nhắc lại. Bạn có quyền dành thời gian hiểu rõ điều mình chấp nhận được."
+    },
+    {
+      "position": 4,
+      "title": "Một lời thật lòng khi bạn không thể ở bên",
+      "interpretation": "Khi không thể ở bên người mình yêu như đã hẹn, bạn dễ ngại liên lạc vì chưa biết lấy gì bù đắp. Một lời báo tin kịp lúc, thừa nhận mình đã làm họ hụt hẫng, cho người kia biết bạn vẫn nghĩ đến cảm nhận của họ."
+    },
+    {
+      "position": 5,
+      "title": "Lòng tin trở lại qua cách hai người xử sự lần sau",
+      "interpretation": "Một cuộc trò chuyện có thể giúp hai người hiểu vì sao đã làm nhau tổn thương. Khi chuyện tương tự xảy ra, mỗi lần bạn tôn trọng giới hạn người kia đã nói rõ, họ lại có thêm lý do để tin rằng bạn đã lắng nghe."
+    },
+    {
+      "position": 6,
+      "title": "Đừng lấy quyền kiểm soát nhau làm bằng chứng tình yêu",
+      "interpretation": "Nếu bạn đòi người kia phải xin phép mình trong những lựa chọn riêng để chứng tỏ họ yêu bạn, sự kiểm soát dễ thành lệ. Một khi quyền tự quyết của họ đã bị thu hẹp, lời cam đoan rằng bạn tin họ khó trả lại sự tự do ấy."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "1.1"
+  }
+}

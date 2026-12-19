@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ điều bạn quý qua những lần phải đổi hướng",
+    "coreMeaning": "Khi hết trở ngại này đến trở ngại khác buộc bạn sửa lại dự định, một con đường từng rất phù hợp cũng có thể dẫn bạn xa dần cuộc sống mình mong muốn. Điều đáng cân nhắc sau mỗi lần xoay xở là bạn còn giữ được bao nhiêu phần của cuộc sống ấy. Nếu bạn từng chọn con đường này vì muốn tự chủ mà ngày càng lệ thuộc, đổi hướng cũng là cách giữ ý nguyện ban đầu.",
+    "shadow": "Sau nhiều lần hụt bước, bạn dễ lấy việc tránh được một lần thất bại nữa làm tiêu chuẩn cho mọi lựa chọn. Một hướng đi ít bất trắc vẫn có thể khiến bạn phải từ bỏ chính điều từng làm cuộc sống của mình có ý nghĩa.",
+    "distilledWisdom": "Khi phải đổi hướng nhiều lần, điều bạn còn muốn gìn giữ cho biết mình nên đi về đâu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hy sinh thêm chỉ để bênh vực một lựa chọn cũ",
+      "interpretation": "Khi một hướng đi đã lấy mất của bạn điều mình quý, bạn dễ chấp nhận mất thêm với hy vọng thành công sau này sẽ bù lại tất cả. Bạn vẫn có quyền từ chối cái giá hôm nay, dù ngày trước chính bạn đã chọn con đường này."
+    },
+    {
+      "position": 2,
+      "title": "Giữ một phần cuộc sống bạn muốn sống ngay hôm nay",
+      "interpretation": "Khi chưa đủ điều kiện đổi hẳn hướng đi, bạn vẫn có thể dành một phần thời gian cho điều mình muốn gắn bó lâu dài. Phần nhỏ ấy giữ cho dự định của bạn có chỗ trong đời sống thực, dù ngày thay đổi còn xa."
+    },
+    {
+      "position": 3,
+      "title": "Khi ở lại hay ra đi đều phải bỏ điều mình quý",
+      "interpretation": "Nếu ở lại khiến bạn mất dần sự tự chủ còn ra đi buộc bạn rời những gắn bó sâu sắc, quyết định thật nhanh chỉ giúp bạn bớt giằng co trước mắt. Bạn cần thời gian hiểu mất mát nào mình có thể sống cùng."
+    },
+    {
+      "position": 4,
+      "title": "Nói thật với người cùng bạn tính chuyện đường dài",
+      "interpretation": "Khi chưa biết bao giờ mình thực hiện được dự định chung, bạn không cần vẽ ra một tương lai đẹp để người khác yên lòng. Nói thật điều mình còn muốn theo đuổi và điều chưa dám hứa giúp hai bên tìm được cách tiếp tục đồng hành."
+    },
+    {
+      "position": 5,
+      "title": "Xây dần những điều kiện để bạn có thể đổi hướng",
+      "interpretation": "Một hướng sống mới thường đòi hỏi nhiều điều kiện khó có cùng lúc. Có những trách nhiệm bạn cần làm tròn trước khi rẽ sang hướng khác. Mỗi việc thu xếp được đến nơi đến chốn giúp bạn tiến gần hơn đến ngày tự chọn lại cách sống của mình."
+    },
+    {
+      "position": 6,
+      "title": "Cái giá lâu dài của một chỗ dựa trước mắt",
+      "interpretation": "Khi đang mất phương hướng, bạn dễ đổi quyền quyết định tương lai lấy sự nâng đỡ của người khác. Nếu những lựa chọn lớn về sau đều cần họ đồng ý, bạn khó lấy lại quyền tự quyết chỉ bằng việc biết rõ mình muốn gì."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "1.1"
+  }
+}

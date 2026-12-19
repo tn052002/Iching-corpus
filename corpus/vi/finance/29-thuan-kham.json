@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Qua nhiều lần thiếu hụt, đừng quên những khoản sắp đến hạn",
+    "coreMeaning": "Khi chi phí phát sinh liên tiếp, số tiền còn trong tay hiếm khi cho bạn biết mình thực sự có thể chi bao nhiêu. Một phần đã dành cho những nghĩa vụ chưa đến hạn. Bạn cần linh hoạt với những khoản có thể thay đổi để sau mỗi lần xoay xở, mình vẫn còn khả năng trang trải những khoản buộc phải trả.",
+    "shadow": "Sợ thiếu tiền ngay trước mắt, bạn dễ bằng lòng với bất cứ cách nào giúp mình có đủ hôm nay. Nếu lần nào cũng phải trông vào khoản thu chưa chắc có để bù lại, mỗi lần xoay xở lại khiến bạn thêm lệ thuộc vào việc tiền về đúng hẹn.",
+    "distilledWisdom": "Một khoản thiếu chỉ thực sự được bù khi bạn không tạo thêm khoản thiếu ở kỳ sau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lấp chỗ thiếu bằng tiền đã dành cho việc khác",
+      "interpretation": "Nếu bạn lấy tiền dành cho một khoản bắt buộc để bù khoản đang thiếu mà chưa có nguồn bù lại, đến hạn bạn sẽ gặp đúng khó khăn ấy. Điều cần dừng là chuyển cùng một khoản thiếu từ hạn trả này sang hạn trả khác."
+    },
+    {
+      "position": 2,
+      "title": "Giữ đủ tiền cho một nhu cầu thiết yếu",
+      "interpretation": "Khi số tiền hiện có chưa đủ để trang trải mọi khoản, chia mỗi nơi một ít dễ khiến cả nhu cầu cấp thiết nhất cũng thiếu. Bảo đảm được một khoản sinh hoạt cần thiết giúp bạn duy trì cuộc sống trong lúc nguồn thu còn hạn hẹp."
+    },
+    {
+      "position": 3,
+      "title": "Khi trả ngay hay để chậm đều có giá",
+      "interpretation": "Thanh toán ngay có thể khiến bạn thiếu tiền sinh hoạt, còn để chậm có thể phát sinh thêm chi phí. Nếu chưa rõ mỗi cách sẽ khiến mình thiếu bao nhiêu, đừng quyết định chỉ để thoát cảm giác sốt ruột khi còn khoản phải trả."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ phần bạn góp được trước khi người khác chi tiền",
+      "interpretation": "Khi không còn đủ sức góp như đã định, bạn dễ ngại lên tiếng vì sợ mất mặt. Nói rõ khoản mình còn lo được trước khi người khác chi tiền giúp họ cùng bạn điều chỉnh dự tính mà vẫn giữ được lòng tin."
+    },
+    {
+      "position": 5,
+      "title": "Khoảng thiếu thu hẹp dần cũng là tiến bộ",
+      "interpretation": "Một khoản thu bất ngờ có thể giúp bạn cân đối được một kỳ. Điều đáng mừng hơn là sau mỗi lần điều chỉnh chi tiêu, số tiền bạn còn thiếu để trang trải những khoản thường xuyên lại ít đi và không tăng trở lại vào kỳ sau."
+    },
+    {
+      "position": 6,
+      "title": "Đừng ràng buộc nguồn thu lâu dài để giải quyết một lần thiếu",
+      "interpretation": "Khi nhận một nghĩa vụ kéo dài chỉ vì cần tiền gấp, bạn đã định trước cách dùng một phần thu nhập tương lai. Nếu phần còn lại quá ít, ngay cả khi nhu cầu thay đổi, bạn vẫn khó dành tiền cho việc cấp thiết hơn."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "1.1"
+  }
+}
