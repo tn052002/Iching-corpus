@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ sự công bằng trong nhà khi lời góp ý khó lọt tai",
+    "coreMeaning": "Có những gia đình mà cứ nhắc đến chuyện chia việc là có người bị cho là so đo. Khi chưa thể bàn cho thấu, bạn vẫn nhìn ra ai đang gánh quá sức và ai thường phải nhường phần nghỉ ngơi của mình. Sự công bằng bắt đầu ngay ở những việc thuộc phần bạn mà bạn không để mặc người thân làm thay.",
+    "shadow": "Kể hết công của từng người giữa lúc cả nhà đang bực dễ làm ai cũng thấy mình chịu thiệt. Nhưng nếu bạn coi sự im lặng của người hay nhận việc là bằng chứng họ còn dư sức, cái yên trong nhà lại dựa vào sự mệt mỏi của họ.",
+    "distilledWisdom": "Dù chưa thể chia lại việc nhà, bạn vẫn biết phần nào mình đang để người khác gánh thay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thôi gánh thay có thể khiến bạn mang tiếng vô tâm",
+      "interpretation": "Khi người thân đã đủ sức lo phần của họ, việc bạn thôi lo liệu mọi chuyện dễ khiến cả nhà phật ý. Mất đi tiếng thơm tận tụy đôi khi là cái giá để bạn còn sức chăm nom người thực sự cần mình."
+    },
+    {
+      "position": 2,
+      "title": "Bạn cũng cần được đỡ đần khi đang tủi thân",
+      "interpretation": "Bị người nhà trách oan trong lúc vẫn phải lo việc chung dễ khiến bạn vừa làm vừa ấm ức. Nhờ một người thân san sẻ phần vất vả giúp bạn có lúc nghỉ ngơi mà việc chăm sóc trong nhà vẫn được chu toàn."
+    },
+    {
+      "position": 3,
+      "title": "Để người nhà dám nói thật cần nhiều lần lắng nghe",
+      "interpretation": "Nếu cả nhà từng gạt ý kiến của một người vì họ ít tuổi hơn, chỉ thôi lấy tuổi tác ra phân xử vẫn chưa đủ. Họ cần thấy ý kiến của mình thực sự có phần trong những quyết định chung mới dám nói hết điều mình nghĩ."
+    },
+    {
+      "position": 4,
+      "title": "Biết lúc nào nên thôi đứng giữa người thân",
+      "interpretation": "Khi hai bên còn muốn hiểu nhau, bạn có thể giúp họ nghe được nỗi khó của nhau. Nếu mỗi bên chỉ nhờ bạn chuyển lời trách móc để khỏi phải trực tiếp đối diện với bên kia, rút khỏi vai trò ấy sẽ tránh tiếp tay cho bất hòa."
+    },
+    {
+      "position": 5,
+      "title": "Giữ phần quyết định cho người ít tiếng nói trong nhà",
+      "interpretation": "Khi cả nhà quen quyết thay một người, lời bênh vực công khai đôi khi chỉ khiến họ bị trách thêm. Trong những việc bạn có quyền thu xếp, vẫn có chỗ cho mong muốn của họ, dù chưa ai khác chịu hỏi đến."
+    },
+    {
+      "position": 6,
+      "title": "Cả nhà nghe lời chưa chắc đã yên lòng",
+      "interpretation": "Khi bạn có tiếng nói lớn nhất nhà, một lời gạt đi của bạn đủ khiến người thân ngại kể chuyện khó. Càng tự hào rằng cả nhà chưa từng cãi mình, bạn càng dễ bỏ qua những nỗi bất bình đang làm mọi người xa nhau."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "1.1"
+  }
+}

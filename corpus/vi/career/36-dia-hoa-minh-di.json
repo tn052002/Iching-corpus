@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ sự ngay thẳng khi lời nói thật khó được nghe",
+    "coreMeaning": "Khi người nêu thiếu sót phải chịu thiệt, bạn cần cân nhắc nói với ai và vào lúc nào. Nhưng chất lượng phần việc bạn chịu trách nhiệm vẫn cần được đánh giá theo những gì thực sự đã làm được. Dù ý kiến của bạn chưa được coi trọng, đừng xác nhận một kết quả mà chính bạn biết là chưa đạt.",
+    "shadow": "Quyết chứng minh mình đúng trước mọi người dễ đẩy chuyện sửa sai thành cuộc giữ thể diện. Ngược lại, nếu lần nào bạn cũng nhận là việc đã ổn để tránh va chạm, người khác sẽ dựa vào lời ấy mà tính phần việc của họ.",
+    "distilledWisdom": "Bạn có thể chọn lúc lên tiếng, nhưng lời xác nhận của bạn phải đáng tin."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đôi khi bạn phải bỏ cơ hội và chịu tiếng ngại khó",
+      "interpretation": "Nếu muốn tiếp tục một công việc bạn phải làm qua loa rồi đứng tên chịu trách nhiệm, rút lui có thể khiến bạn mất cả thu nhập lẫn sự tín nhiệm nhất thời. Cái giá ấy đáng cân nhắc bên cạnh uy tín lâu dài của bạn với nghề."
+    },
+    {
+      "position": 2,
+      "title": "Một lần bị chê bai dễ làm bạn nghi ngờ tay nghề",
+      "interpretation": "Sau khi bị chê bai nặng lời, bạn dễ chùn tay cả với việc từng làm tốt. Một người hiểu nghề cùng xem lại kết quả sẽ giúp bạn nhận ra chỗ cần sửa và phần việc bạn vẫn đủ sức đảm đương."
+    },
+    {
+      "position": 3,
+      "title": "Sự công bằng giúp người cùng làm dám báo tin xấu",
+      "interpretation": "Khi người nêu vấn đề từng bị quy hết trách nhiệm, chấm dứt cách quy lỗi ấy chưa đủ để mọi người yên tâm. Người cùng làm cần nhiều lần thấy sai sót được xem xét công bằng mới dám báo sớm những việc có nguy cơ hỏng."
+    },
+    {
+      "position": 4,
+      "title": "Phân biệt nơi làm sai với nơi buộc bạn che sai",
+      "interpretation": "Một thiếu sót còn sửa được khi người liên quan muốn biết chuyện gì đã xảy ra. Nếu điều kiện để tiếp tục cộng tác là bạn phải giấu sai sót với người chịu hậu quả, đã đến lúc cân nhắc rời công việc ấy."
+    },
+    {
+      "position": 5,
+      "title": "Giữ tay nghề ngay cả khi chẳng ai đòi hỏi",
+      "interpretation": "Có nơi làm kỹ cũng chỉ được đánh giá ngang với làm cho xong. Trong lúc chưa có dịp phát huy hết khả năng, cách bạn chăm chút những chi tiết người khác khó nhận ra giúp bạn giữ cả tay nghề lẫn lòng tự trọng."
+    },
+    {
+      "position": 6,
+      "title": "Càng có quyền quyết định, bạn càng dễ nhận toàn tin tốt",
+      "interpretation": "Khi bạn dùng thành tích cũ để bác mọi ý kiến trái chiều, người cùng làm dần chỉ báo những gì bạn muốn nghe. Chính quyền quyết định từng giúp bạn làm nên việc lớn lại khiến bạn khó nhận ra lúc công việc bắt đầu đi chệch hướng."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "1.1"
+  }
+}
