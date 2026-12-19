@@ -1,0 +1,51 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Người khác dựa vào lời bạn để sắp xếp công việc",
+    "coreMeaning": "Khi bạn nhận một việc, người khác có thể gác phần việc ấy sang một bên để lo chuyện khác. Họ cần biết bạn thực sự định làm đến đâu và phần nào còn phải có người đảm nhận. Nếu thấy mình khó làm tròn lời hứa, báo sớm để người cùng làm còn kịp xoay xở cũng là một phần trách nhiệm của bạn.",
+    "shadow": "Muốn được coi là người tháo vát, bạn dễ nhận cả việc mình định nhờ người khác làm thay. Bạn được tiếng nhiệt tình ngay lúc nhận lời, còn người phải cáng đáng phần việc phát sinh lại không có cơ hội cân nhắc từ đầu.",
+    "distilledWisdom": "Lời nhận việc đáng tin khi người khác có thể dựa vào đó để tính phần việc của họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ bạn định giúp một tay hay nhận làm đến cùng.",
+      "interpretation": "Nếu bạn chỉ định góp sức một phần, lời hứa lo trọn việc dễ khiến người cùng làm bỏ ngỏ phần còn lại. Nói đúng ý định ngay từ đầu giúp cả hai biết ai chịu trách nhiệm về kết quả."
+    },
+    {
+      "position": 2,
+      "title": "Thẳng thắn nhận thiếu sót giúp người cùng làm dễ nói thật.",
+      "interpretation": "Khi bạn tự nhận phần sai của mình dù chưa ai phát hiện, người cùng làm có thêm lý do để nói ra điều họ còn vướng. Nhờ vậy, cả hai có cơ hội sửa việc trước khi sai sót lan rộng."
+    },
+    {
+      "position": 3,
+      "title": "Bất đồng vẫn cần báo cho nhau những thay đổi ảnh hưởng đến việc chung.",
+      "interpretation": "Bạn có quyền không đồng tình với cách làm của một người. Nếu vì bực mà giữ lại thông tin họ cần để hoàn tất phần việc, bạn đã để mối bất hòa quyết định chất lượng công việc của cả hai."
+    },
+    {
+      "position": 4,
+      "title": "Có lúc bạn cần thôi cộng tác để làm tròn trách nhiệm mới.",
+      "interpretation": "Khi trách nhiệm mới không cho phép bạn tiếp tục làm chung như trước, nói rõ lúc nào bạn sẽ dừng giúp người cộng tác lâu nay chủ động tìm người thay. Bỏ ngang việc đã nhận vì một mối lợi trước mắt lại làm mất chữ tín."
+    },
+    {
+      "position": 5,
+      "title": "Ghi nhận công sức công bằng để người khác muốn cùng làm.",
+      "interpretation": "Cách bạn chia công khi việc thành cần công bằng như cách bạn nhận trách nhiệm khi việc hỏng. Người cùng làm dễ tự nguyện góp sức lần sau nếu họ biết công sức của họ được nhìn nhận và sai sót của bạn không đổ lên đầu họ."
+    },
+    {
+      "position": 6,
+      "title": "Để kết quả công việc chứng thực điều bạn đã hứa.",
+      "interpretation": "Lời khẳng định đã làm xong dễ mất giá trị nếu người nhận còn phải sửa nhiều mới dùng được. Thước đo đáng tin là phần việc bạn giao có đáp ứng những yêu cầu hai bên đã thống nhất hay không."
+    }
+  ],
+  "source": {
+    "file": "61-phong-trach-trung-phu.json",
+    "reflectionQuestionId": 61,
+    "editorialVersion": "1.1"
+  }
+}

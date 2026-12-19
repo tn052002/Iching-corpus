@@ -1,0 +1,51 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói thật về mức độ gắn bó bạn mong muốn",
+    "coreMeaning": "Bạn muốn một người ở gần mình đến đâu và sẵn lòng gắn bó với họ đến đâu là hai điều có thể khác nhau. Người ấy cần biết cả hai để tự quyết định có muốn tiếp tục hay không. Lòng tin lớn lên khi sự gần gũi bạn tạo ra mỗi ngày phù hợp với điều bạn thật sự mong muốn và đã nói rõ với họ.",
+    "shadow": "Vì sợ mất đi sự quan tâm đang có, bạn dễ nói về một tương lai mà lòng mình chưa muốn. Lời hứa giúp bạn giữ người ấy ở lại, nhưng cũng khiến họ dành thời gian chờ đợi một điều chỉ mình họ nghiêm túc theo đuổi.",
+    "distilledWisdom": "Tôn trọng người mình yêu là để họ lựa chọn dựa trên điều bạn thật lòng muốn trao."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa gắn bó chỉ để giữ một người ở gần.",
+      "interpretation": "Có lúc bạn rất muốn được gặp một người mà vẫn chưa muốn đi xa hơn với họ. Nếu bạn dùng lời hẹn lâu dài để níu sự gần gũi ấy, người kia dễ hiểu lầm rằng cả hai đã cùng chung mong muốn."
+    },
+    {
+      "position": 2,
+      "title": "Một lời thật lòng có thể giúp hai người gần nhau hơn.",
+      "interpretation": "Khi bạn nói ra điều mình còn ngại trong chuyện tình cảm, người kia cũng dễ mở lòng về nỗi e dè của họ. Sự gần gũi ấy cần cả quyền được giữ riêng điều mỗi người chưa sẵn sàng kể."
+    },
+    {
+      "position": 3,
+      "title": "Giận nhau vẫn cần tôn trọng chuyện riêng của nhau.",
+      "interpretation": "Khi giận, bạn dễ muốn kể cả những điều riêng tư người ấy từng tâm sự để người nghe đứng về phía mình. Bạn vẫn có thể giãi bày nỗi ấm ức mà giữ đúng lời hứa về những chuyện chỉ hai người biết."
+    },
+    {
+      "position": 4,
+      "title": "Thành thật khi hai người không còn muốn cùng một tương lai.",
+      "interpretation": "Nếu điều mỗi người muốn vun đắp lâu dài đã khác nhau, nói rõ lý do muốn dừng lại là cách tôn trọng tình cảm từng có. Cần phân biệt sự khác biệt ấy với sức cuốn hút nhất thời của một người mới."
+    },
+    {
+      "position": 5,
+      "title": "Tôn trọng khoảng riêng của người ấy như của chính mình.",
+      "interpretation": "Khi bạn muốn người ấy tôn trọng khoảng riêng của mình, họ cũng cần được quyền từ chối những điều khiến họ không thoải mái. Hai người dễ tin nhau hơn khi cùng giữ ranh giới đã tự nguyện chấp nhận."
+    },
+    {
+      "position": 6,
+      "title": "Lời yêu cần có chỗ trong thời gian bạn dành cho nhau.",
+      "interpretation": "Nếu bạn luôn nói người ấy rất quan trọng nhưng thường xuyên bỏ hẹn vì những việc có thể để sau, họ khó biết mình được coi trọng đến đâu. Cách bạn thu xếp để có mặt đúng hẹn cho họ câu trả lời rõ hơn."
+    }
+  ],
+  "source": {
+    "file": "61-phong-trach-trung-phu.json",
+    "reflectionQuestionId": 61,
+    "editorialVersion": "1.1"
+  }
+}

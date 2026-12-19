@@ -1,0 +1,51 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều bạn coi trọng hiện ra trong lựa chọn phải đánh đổi",
+    "coreMeaning": "Bạn có thể chân thành coi trọng nhiều điều cùng lúc. Khi hai hướng đi đòi hỏi những cách sống khác nhau, phần bạn sẵn lòng từ bỏ cho thấy điều gì thực sự có sức nặng với bạn. Người định đi cùng bạn cũng cần biết cái giá ấy để quyết định xem đó có phải cuộc sống họ muốn chọn hay không.",
+    "shadow": "Một lý tưởng đẹp dễ đem lại sự kính trọng ngay cả khi bạn chưa sống theo nó. Nếu bạn giữ phần thuận lợi cho mình và để người đi cùng chịu hết những mất mát do lựa chọn ấy, họ khó còn tin vào mục đích bạn thường nói đến.",
+    "distilledWisdom": "Hướng sống bạn thật lòng chọn hiện rõ ở cái giá bạn sẵn sàng tự mình gánh lấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng nhận một hướng đi chỉ để giữ người đồng hành.",
+      "interpretation": "Bạn có thể rất muốn một người tiếp tục đi cùng mình mà vẫn không muốn sống cuộc đời họ đang chọn. Hứa theo đuổi cùng một mục đích để khỏi mất nhau dễ khiến cả hai đặt tương lai vào một sự đồng thuận chưa từng có."
+    },
+    {
+      "position": 2,
+      "title": "Cách bạn sống giúp người cùng chí hướng nhận ra bạn.",
+      "interpretation": "Khi bạn dành những năm tháng của mình cho điều bạn tin là đáng làm, người có cùng mối quan tâm có thể nhận ra một hướng đi họ cũng muốn theo. Bạn không cần thuyết phục họ từ bỏ con đường riêng để chứng tỏ sự đồng lòng."
+    },
+    {
+      "position": 3,
+      "title": "Qua lúc say mê, bạn vẫn có trách nhiệm với lựa chọn chung.",
+      "interpretation": "Khi cảm giác mới mẻ qua đi, những đánh đổi trên đường dài thường hiện rõ hơn. Dù lòng nhiệt thành đã vơi, người từng đổi hướng sống để đi cùng bạn vẫn có quyền trông đợi bạn gánh phần khó mà cả hai đã thỏa thuận."
+    },
+    {
+      "position": 4,
+      "title": "Có lúc bạn cần rẽ lối dù từng muốn đi cùng nhau.",
+      "interpretation": "Khi trách nhiệm mới khiến bạn phải chọn một cách sống khác, nói thật về hướng mình muốn đi giúp cả hai có quyền định đoạt tương lai. Một cơ hội có lợi trước mắt chưa đủ lý do để bỏ mặc người đã cùng bạn tính chuyện lâu dài."
+    },
+    {
+      "position": 5,
+      "title": "Cùng theo đuổi một lý tưởng vẫn cần quyền tự chọn.",
+      "interpretation": "Người đồng hành có lý do để tin bạn khi những hy sinh bạn mong ở họ cũng là điều bạn sẵn lòng gánh lấy. Sự công bằng ấy giúp mỗi người tự nguyện đi tiếp mà không phải lấy cả tương lai để trả ơn nhau."
+    },
+    {
+      "position": 6,
+      "title": "Thời gian bạn dành cho một điều nói lên mức độ ưu tiên.",
+      "interpretation": "Nếu năm này qua năm khác bạn đều gác điều mình gọi là quan trọng nhất để nhường chỗ cho những ưu tiên khác, lời tuyên bố ấy cần được xem lại. Cách bạn dùng quãng thời gian mình có quyền quyết định cho thấy bạn đang thực sự đi về đâu."
+    }
+  ],
+  "source": {
+    "file": "61-phong-trach-trung-phu.json",
+    "reflectionQuestionId": 61,
+    "editorialVersion": "1.1"
+  }
+}

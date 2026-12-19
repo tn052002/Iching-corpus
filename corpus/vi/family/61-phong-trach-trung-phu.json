@@ -1,0 +1,51 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để người nhà yên tâm dựa vào phần bạn đã nhận",
+    "coreMeaning": "Một lời hứa lo việc nhà có sức nặng vì người thân sẽ dựa vào đó mà thu xếp cuộc sống của họ. Khi bạn thật lòng muốn đỡ đần, điều đáng quan tâm là người nhà đã bớt phải lo việc gì kể từ khi bạn nhận lời. Nếu họ vẫn phải nhớ thay, nhắc bạn và sẵn sàng làm thay, gánh lo ấy vẫn còn nguyên.",
+    "shadow": "Bạn dễ nhận phần đứng ra lo liệu để có tiếng là người chu đáo, rồi để người thân âm thầm theo sát từng việc. Lâu ngày, cả nhà quen khen người lên tiếng trước mà quên mất người vẫn phải lo cho việc đến nơi đến chốn.",
+    "distilledWisdom": "Người nhà yên tâm khi họ có thể thôi lo phần việc bạn đã nhận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng mượn lời giúp đỡ để giành quyền quyết thay người thân.",
+      "interpretation": "Khi bạn nhận chăm lo cho người nhà nhưng chỉ chịu giúp nếu họ làm theo ý mình, lời hứa ấy có một điều kiện ngầm. Người thân cần biết điều kiện đó trước khi quyết định có muốn nhờ bạn hay không."
+    },
+    {
+      "position": 2,
+      "title": "Sự đỡ đần lặng lẽ dễ khơi dậy lòng muốn san sẻ.",
+      "interpretation": "Khi bạn chủ động gánh bớt một việc người nhà vẫn âm thầm lo liệu, họ cảm nhận được công sức của mình có người nhìn thấy. Sự quan tâm ấy dễ khiến họ cũng muốn đỡ đần bạn khi bạn bận lòng chuyện khác."
+    },
+    {
+      "position": 3,
+      "title": "Dù đang giận nhau, việc chăm lo vẫn cần người đảm đương.",
+      "interpretation": "Nếu mỗi lần bất hòa bạn lại bỏ phần việc đã nhận, người nhà vừa phải lo chuyện chưa hòa giải vừa phải tìm cách xoay xở thay bạn. Giữ lời trong lúc còn giận giúp họ biết mình vẫn có thể trông cậy vào đâu."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ khi bạn cần thôi gánh một việc quen thuộc trong nhà.",
+      "interpretation": "Khi trách nhiệm mới khiến bạn không còn chăm lo cho người nhà theo cách cũ, cả nhà cần biết điều gì sẽ thay đổi để cùng thu xếp. Nói rõ phần mình vẫn gánh được giúp người thân hiểu vì sao bạn đổi vai và tránh phải gánh thay trong thế bị động."
+    },
+    {
+      "position": 5,
+      "title": "Chia việc nhà công bằng để ai cũng có tiếng nói.",
+      "interpretation": "Sức mỗi người khác nhau nên chia đều số việc chưa chắc đã công bằng. Khi cả nhà tính đến thời gian và công sức của từng người, ai cũng dễ tự nguyện nhận việc và yên tâm rằng người khác sẽ làm tròn phần họ đã nhận."
+    },
+    {
+      "position": 6,
+      "title": "Lời hứa lo việc nhà có thể kiểm chứng ngay khi bạn vắng mặt.",
+      "interpretation": "Nếu đã nhận lo một việc mà mỗi lần bạn đi vắng cả nhà lại phải đoán xem việc ấy đã xong chưa, lời trấn an khó giúp ai yên lòng. Người thân cần thấy phần bạn nhận được thu xếp chu đáo cả những hôm bạn không có mặt."
+    }
+  ],
+  "source": {
+    "file": "61-phong-trach-trung-phu.json",
+    "reflectionQuestionId": 61,
+    "editorialVersion": "1.1"
+  }
+}
