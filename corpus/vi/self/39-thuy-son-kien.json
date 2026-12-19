@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi cố chịu thêm chỉ khiến bạn khó tự chủ",
+    "coreMeaning": "Nếu đã nhiều lần tự nhủ phải bình tĩnh mà vẫn phản ứng theo cách mình thường ân hận, bạn cần nhận ra lúc mình bắt đầu căng thẳng. Đợi đến khi đã quá sức chịu đựng, bạn rất khó chọn cách đáp lại. Một khoảng nghỉ đúng lúc hoặc lời nhắc của người hiểu bạn có thể giúp bạn nhận ra giới hạn ấy sớm hơn.",
+    "shadow": "Bạn dễ lấy số lần mình im lặng làm bằng chứng rằng mình đã biết làm chủ cảm xúc. Nếu sau mỗi lần im lặng, bạn phải mất lâu hơn mới nguôi, sức chịu đựng đang cạn dần dù bên ngoài bạn vẫn giữ được vẻ điềm tĩnh.",
+    "distilledWisdom": "Càng sớm nhận ra mình đang căng thẳng, bạn càng có thời gian chọn cách phản ứng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ngừng tranh luận khi bạn chỉ còn muốn làm đau người khác",
+      "interpretation": "Lúc bạn bắt đầu lựa lời cho thật cay, bạn đã thấy trước điều mình dễ ân hận. Dừng cuộc tranh luận ngay khi ấy đòi hỏi bạn chịu được cảm giác bị người khác cho là đuối lý."
+    },
+    {
+      "position": 2,
+      "title": "Chịu được nỗi ngượng khi nhận lỗi",
+      "interpretation": "Nhìn nhận một lời mình nói lúc nóng giận đã làm người khác tổn thương là việc khó nhưng đáng làm. Bạn chịu trách nhiệm về cách mình đã cư xử, còn tự dằn vặt mãi dễ khiến bạn chỉ bận tâm đến nỗi xấu hổ của mình."
+    },
+    {
+      "position": 3,
+      "title": "Tìm lại nếp nghỉ ngơi từng giúp bạn giữ bình tĩnh",
+      "interpretation": "Nếu bạn dễ cáu hơn từ khi bỏ những khoảng nghỉ quen thuộc, điều cần lấy lại trước tiên là thời gian để hồi sức. Khi bớt mệt, bạn dễ phân biệt chuyện thực sự khiến mình bực với cảm giác đã quá tải."
+    },
+    {
+      "position": 4,
+      "title": "Nhờ người hiểu bạn nhắc khi bạn bắt đầu căng thẳng",
+      "interpretation": "Có khi bạn còn nghĩ mình đang giải thích rất bình thường thì người nghe đã thấy bạn nói nhanh hơn và liên tục ngắt lời. Nếu khó tự nhận ra sự thay đổi ấy, bạn có thể nhờ người mình tin nhắc ngay khi họ nhận thấy."
+    },
+    {
+      "position": 5,
+      "title": "Cách bạn nghe góp ý tạo lòng tin cho người nói thật",
+      "interpretation": "Khi bạn chủ động sửa một phản ứng đã nhiều lần làm người khác tổn thương, người hiểu bạn nhất cũng cần thấy việc nói thật là an toàn. Nếu bạn từng lắng nghe và sửa điều mình nhận ra, họ sẽ có thêm lý do để tự nguyện giúp bạn ngay cả khi rất khó mở lời."
+    },
+    {
+      "position": 6,
+      "title": "Học cách bày tỏ khi cố nén mãi vẫn bất an",
+      "interpretation": "Khi bạn cố giấu mọi cảm xúc mà vẫn thường nói những lời mình ân hận, điều đáng giữ là mong muốn làm chủ cách cư xử. Người từng vượt qua thói quen dồn nén có thể giúp bạn hiểu cách nói thật lòng mà vẫn giữ chừng mực."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "1.1"
+  }
+}

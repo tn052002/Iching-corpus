@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Càng cố đến gần, hai người càng khó nói thật",
+    "coreMeaning": "Nếu người kia ngại nói thật mỗi khi bạn nhắc đến tương lai của hai người, một lời cam kết khó làm bạn yên lòng lâu. Điều cần gây dựng lại là sự tin cậy để cả hai nói được cả những điều có thể khiến nhau thất vọng. Khi ấy bạn mới biết hai người có cùng muốn tiến xa hơn hay không.",
+    "shadow": "Bạn dễ coi việc người kia chịu nói lời mình muốn nghe là dấu hiệu hai người đã gần nhau hơn. Nếu họ đồng ý chỉ để bạn thôi buồn, điều khiến họ ngần ngại vẫn còn nguyên mà lần sau lại càng khó nói.",
+    "distilledWisdom": "Một lời đồng ý chỉ đáng tin khi người kia cũng được tự do từ chối."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng lại khi người kia đã nói chưa sẵn lòng",
+      "interpretation": "Khi người kia đã nói rõ giới hạn của họ, cố tiến thêm để chứng tỏ tình cảm dễ làm họ mất lòng tin. Bạn không cần vượt qua một lời từ chối chỉ vì sợ bị coi là thiếu chân thành."
+    },
+    {
+      "position": 2,
+      "title": "Giữ lời với nhau cả khi phải chịu thiệt",
+      "interpretation": "Đôi khi giữ lời với người bạn thương buộc bạn phải từ bỏ một điều thuận tiện cho mình. Phần khó ấy đáng nhận vì người kia đã tin vào lời bạn. Tình yêu cũng cần chỗ để bạn nói rõ điều mình không thể tiếp tục gánh."
+    },
+    {
+      "position": 3,
+      "title": "Quay về với lời hứa nhỏ còn bỏ ngỏ",
+      "interpretation": "Khi người kia còn phải nhắc bạn về một điều đã hứa nhiều lần, lời hẹn xa hơn khó có sức nặng. Làm trọn điều còn dang dở cho cả hai một căn cứ để tin nhau trở lại."
+    },
+    {
+      "position": 4,
+      "title": "Sự gần gũi cần sáng kiến của cả hai",
+      "interpretation": "Khi mọi cách bạn nghĩ ra để gần nhau hơn đều khiến người kia thấy gượng gạo, có điều bạn khó biết thay họ. Để họ cùng chọn cách bày tỏ tình cảm giúp hai người tìm được sự thân mật mà cả hai đều thấy tự nhiên."
+    },
+    {
+      "position": 5,
+      "title": "Lòng tin để cùng nhau hàn gắn",
+      "interpretation": "Khi bạn mở lời hàn gắn, người kia còn nhớ những lần họ nói điều khó nghe và bạn đã đối xử với họ ra sao. Nếu bạn biết nhận lỗi và giữ kín chuyện riêng, họ có thêm lý do để tự nguyện cùng bạn tháo gỡ chuyện khó."
+    },
+    {
+      "position": 6,
+      "title": "Tìm lời khuyên giúp cả hai giữ quyền lựa chọn",
+      "interpretation": "Khi bạn muốn gây dựng lại lòng tin mà mỗi cuộc trò chuyện lại thành một lần phân xử đúng sai, cách nói chuyện ấy đã đi vào ngõ cụt. Một người đủ sáng suốt để lắng nghe cả hai phía có thể giúp bạn thấy cách nối lại đối thoại mà vẫn tôn trọng quyết định của nhau."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "1.1"
+  }
+}

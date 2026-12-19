@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn cứ phải lấy khoản này bù khoản khác",
+    "coreMeaning": "Nếu bạn liên tục phải dùng tiền dành cho việc thiết yếu để giữ một dự định, chỗ vướng nằm ở khoảng cách giữa điều bạn muốn và số tiền thực sự còn lại sau các nghĩa vụ. Quay về bảo đảm những khoản đến hạn giúp bạn thấy rõ dự định ấy cần thêm thời gian, thêm nguồn thu hay người cùng chia chi phí.",
+    "shadow": "Bạn dễ tiếc số tiền đã bỏ ra đến mức chấp nhận bù thêm cho một dự định chưa biết còn tốn bao nhiêu. Mỗi lần bù tưởng như chỉ mất một khoản nhỏ, nhưng cộng lại có thể lấy hết phần tiền bạn cần khi thu nhập giảm.",
+    "distilledWisdom": "Một dự định liên tục ăn vào tiền sinh hoạt đã vượt quá khả năng hiện tại của bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng trước lời hứa trả tiền vượt sức mình",
+      "interpretation": "Nếu ngay cả khi nhận đủ tiền như dự tính bạn vẫn thiếu tiền vào ngày phải trả, rủi ro đã rõ. Vì ngại bị coi là túng thiếu mà nhận lời, bạn dễ đặt cả những khoản đã cam kết trước đó vào thế khó."
+    },
+    {
+      "position": 2,
+      "title": "Gánh phần chi phí chung mà người khác đã trông vào",
+      "interpretation": "Có lúc bạn phải hoãn một khoản chi riêng để giữ phần đóng góp đã nhận, vì người khác dựa vào đó mà thu xếp tiền của họ. Bạn vẫn có quyền từ chối bù cả phần thiếu hụt của những người khác."
+    },
+    {
+      "position": 3,
+      "title": "Khôi phục khoản tiền dành cho nhu cầu thiết yếu",
+      "interpretation": "Khi tiền để dành cho sinh hoạt đã vơi vì những khoản chi dở dang, mỗi lần thu nhập về chậm đều dễ khiến bạn bị động. Bù lại phần tiền ấy giúp bạn có thời gian cân nhắc trước khi nhận thêm nghĩa vụ."
+    },
+    {
+      "position": 4,
+      "title": "Bàn lại cách chia một khoản chi chung",
+      "interpretation": "Một khoản chi vượt sức bạn đôi khi vẫn nằm trong khả năng của những người cùng hưởng lợi. Nếu mỗi người có tiền vào một thời điểm khác nhau, cùng thỏa thuận phần góp và lúc góp có thể giúp bạn tránh phải ứng trước cả khoản."
+    },
+    {
+      "position": 5,
+      "title": "Sự minh bạch khiến người khác yên tâm góp tiền",
+      "interpretation": "Khi bạn đứng ra lo một khoản lớn cho nhiều người, chữ tín của bạn đến từ những lần bạn nói rõ từng khoản đã chi và hoàn lại tiền thừa. Người có điều kiện góp thêm dễ tự nguyện chung tay khi họ tin bạn giữ tiền chung cẩn thận."
+    },
+    {
+      "position": 6,
+      "title": "Đổi cách dành tiền khi mục tiêu ngày càng xa",
+      "interpretation": "Khi bạn phải vay để trang trải sinh hoạt chỉ vì muốn dành dụm thật nhanh, điều cần xem lại là tốc độ tích lũy. Bạn vẫn có thể giữ mục tiêu ban đầu. Người am hiểu và không hưởng lợi từ quyết định của bạn có thể giúp bạn nhìn rõ cái giá của một cách khác."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "1.1"
+  }
+}
