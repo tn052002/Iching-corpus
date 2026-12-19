@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một cuộc gặp có thể mở thêm một hướng sống",
+    "coreMeaning": "Đôi khi gặp một người sống khác hẳn mình, bạn mới nhận ra cuộc đời còn có một lối đi như thế. Sự say mê ban đầu giúp bạn nhìn xa hơn những lựa chọn quen thuộc. Điều quyết định lối đi ấy có hợp với bạn lâu dài là liệu bạn có muốn sống cả những ngày bình thường của họ, với những đánh đổi ít ai nhìn thấy.",
+    "shadow": "Bạn dễ yêu thích phần tự do nhìn thấy ở cuộc đời người khác mà bỏ qua những điều họ đã tự nguyện từ bỏ. Nếu vội rủ ai đó đổi hướng cùng mình, bạn còn khiến họ đặt cả dự định riêng vào một viễn cảnh bạn chưa hiểu hết.",
+    "distilledWisdom": "Bạn được quyền chọn một hướng đi mới, còn người cùng đi cần được tự chọn cái giá họ chấp nhận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Điều bạn cứ gác lại dễ mất chỗ trong đời",
+      "interpretation": "Nhường chỗ cho một cơ hội bất ngờ đôi khi chỉ đòi bạn tạm gác một dự định quan trọng. Nếu lần nào điều mới cũng được ưu tiên, bạn có thể dần rời xa điều mình muốn dành nhiều năm theo đuổi mà chưa từng quyết định từ bỏ."
+    },
+    {
+      "position": 2,
+      "title": "Cho dự định đổi hướng thời gian để thành hình",
+      "interpretation": "Khi vừa nhận ra mình muốn sống khác đi, bạn cần thời gian để hiểu phần nào của cuộc sống ấy thật sự có ý nghĩa với mình. Công bố quá sớm dễ khiến bạn bận giữ lời với mọi người hơn là tự do cân nhắc lại hướng đi."
+    },
+    {
+      "position": 3,
+      "title": "Vẫn bị thu hút bởi cuộc đời mình chưa muốn chọn",
+      "interpretation": "Bạn thấy rõ lối đi mới đòi mình từ bỏ một điều còn rất quý, nhưng quay về với hướng cũ lại thấy tiếc. Chính phần đáng khao khát của viễn cảnh ấy khiến bạn khó lùi, dù cái giá phải trả vẫn còn quá lớn."
+    },
+    {
+      "position": 4,
+      "title": "Người từng muốn đi cùng bạn cũng có con đường riêng",
+      "interpretation": "Nếu bạn cứ để ngỏ dự định chung mà chẳng dành chỗ cho nó trong những lựa chọn của mình, người kia có thể đã đi một hướng khác. Thúc họ bỏ dở con đường hiện tại để trở lại với lời hẹn cũ chỉ khiến hai người thêm xa cách."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều mình coi trọng để nhận ra lối đi bất ngờ",
+      "interpretation": "Khi bạn bền bỉ dành thời gian cho điều mình thấy có ý nghĩa dù chưa biết nó sẽ dẫn tới đâu, một cuộc gặp tình cờ có thể mở ra cách sống trọn vẹn hơn với điều ấy. Bạn chọn được điều mình theo đuổi, còn cơ duyên thì không thể hẹn trước."
+    },
+    {
+      "position": 6,
+      "title": "Khác hướng vẫn có thể chia tay trong sự tôn trọng",
+      "interpretation": "Khi mỗi người chỉ còn muốn thuyết phục người kia sống theo điều mình coi trọng, bàn tiếp chuyện chung đường dễ thành cuộc phân định đúng sai. Hai người có thể khép lại một dự định chung mà vẫn trân trọng điều cuộc gặp đã đem đến."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "1.1"
+  }
+}
