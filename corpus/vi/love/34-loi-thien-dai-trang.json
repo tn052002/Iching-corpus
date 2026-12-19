@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Yêu hết lòng vẫn cần chừa chỗ cho lời từ chối",
+    "coreMeaning": "Bạn đủ can đảm nói rõ tình cảm, kiên trì vun đắp và sẵn lòng thay đổi nhiều điều vì một người. Sức ấy giúp hai người đến gần nhau khi cả hai đều muốn. Giới hạn nằm ở quyền lựa chọn của người kia. Dù đã dành cho họ bao nhiêu, bạn vẫn cần tôn trọng câu trả lời khác với điều mình mong đợi.",
+    "shadow": "Khi tin rằng mình có thể làm người kia xiêu lòng, bạn dễ coi sự từ chối là một trở ngại cần vượt qua. Nếu họ nhận lời chỉ để bạn thôi nài nỉ, chính bạn cũng khó biết họ thật sự muốn gần mình đến đâu.",
+    "distilledWisdom": "Điều bạn dành cho người mình yêu không cho bạn quyền quyết định thay họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa xa theo một cảm xúc vừa dâng lên",
+      "interpretation": "Một khoảnh khắc gần gũi có thể khiến bạn tin mình sẵn sàng làm mọi điều vì người ấy. Khi chưa biết mình giữ được lời ra sao vào những ngày bất đồng, lời hứa lớn dễ khiến người kia đặt lòng tin quá sớm."
+    },
+    {
+      "position": 2,
+      "title": "Nói rõ lòng mình và biết chờ câu trả lời",
+      "interpretation": "Bạn có quyền nói điều mình mong muốn ở mối quan hệ này. Khi người kia cần thời gian để hiểu cảm xúc của họ, biết dừng lời dù còn nhiều lý lẽ để thuyết phục là cách bạn tôn trọng sự chân thành của cả hai."
+    },
+    {
+      "position": 3,
+      "title": "Càng truy hỏi, bạn càng khó nghe lời thật lòng",
+      "interpretation": "Khi bất an, bạn dễ hỏi đi hỏi lại cho đến khi người kia nói điều khiến mình yên tâm. Nếu mỗi lời giải thích đều bị đem ra bắt bẻ, họ dần phải lựa lời để tránh cãi vã. Chính bạn lại càng khó tin câu trả lời ấy."
+    },
+    {
+      "position": 4,
+      "title": "Khi cả hai cùng muốn, đừng ngại cam kết",
+      "interpretation": "Nếu hai người đã giữ lời với nhau qua những lúc khó khăn và điều từng khiến cả hai ngần ngại đã được tháo gỡ, bạn có cơ sở để ngỏ lời gắn bó sâu hơn. Một mong muốn chung cho phép bạn tiến xa mà cả hai vẫn thấy mình được tự do lựa chọn."
+    },
+    {
+      "position": 5,
+      "title": "Để hai người gần lại mà không ai phải nhận thua",
+      "interpretation": "Khi cả hai đã hiểu điều làm nhau tổn thương và sẵn lòng sửa, việc buộc người kia công nhận bạn đúng đến cùng chỉ kéo dài khoảng cách. Bạn vẫn giữ được điều mình coi trọng dù cuộc trò chuyện khép lại mà chẳng ai thắng."
+    },
+    {
+      "position": 6,
+      "title": "Lời tối hậu thư cũng trói buộc chính bạn",
+      "interpretation": "Khi đã tuyên bố chỉ tiếp tục nếu người kia làm theo ý mình, bạn dễ mắc kẹt giữa bỏ đi và nuốt lời. Điều bạn cần xét lại là đâu mới thực sự là giới hạn của mình. Bạn có thể nói rõ giới hạn ấy mà không ép người kia trả lời ngay."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "1.1"
+  }
+}

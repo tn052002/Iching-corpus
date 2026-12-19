@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đủ tiền trả hôm nay, liệu còn dư sức ngày mai?",
+    "coreMeaning": "Khi nguồn tiền dồi dào, bạn có sức theo đuổi những dự định lớn và gánh những khoản chi trước kia nằm ngoài tầm tay. Điều đáng cân nhắc là phần tiền còn lại cho những trách nhiệm đã có. Một cam kết mới chỉ vừa sức khi bạn vẫn lo được những khoản thiết yếu ngay cả lúc nguồn thu kém thuận lợi.",
+    "shadow": "Thấy mình xoay được tiền mỗi khi cần, bạn dễ nhận thêm nghĩa vụ vì tin lần sau cũng vậy. Đến khi nhiều khoản cùng đến hạn, số tiền từng giúp bạn ứng phó với bất trắc lại phải dùng để giữ những lời hứa trước đó.",
+    "distilledWisdom": "Khả năng thanh toán hôm nay chưa nói hết sức nặng của khoản bạn sẽ phải trả lâu dài."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần dư dả chưa đủ để nâng mức chi thường xuyên",
+      "interpretation": "Khi vừa có một khoản thu khá, bạn dễ nghĩ mình đã đủ sức duy trì mức sống cao hơn. Nếu khoản thu ấy chưa chắc lặp lại, phần chi tăng thêm sẽ ăn vào số tiền dành cho những tháng ít thuận lợi."
+    },
+    {
+      "position": 2,
+      "title": "Có dư vẫn nên chi theo nhu cầu",
+      "interpretation": "Khi đủ sức trả cho lựa chọn đắt hơn, bạn càng có điều kiện cân nhắc phần chênh lệch ấy đem lại gì. Nếu nhu cầu đã được đáp ứng, bạn chẳng cần chi đến mức tối đa chỉ để người khác thấy mình có khả năng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tốn thêm tiền chỉ để giành phần hơn",
+      "interpretation": "Khi bất đồng về tiền bạc, bạn dễ chấp nhận tốn thêm chỉ để bên kia phải nhượng bộ. Nếu chi phí theo đuổi cuộc tranh chấp cứ tăng còn số tiền có thể lấy lại vẫn vậy, thắng đến cùng cũng có thể khiến bạn thiệt hơn."
+    },
+    {
+      "position": 4,
+      "title": "Khi tiền dành dụm đã đủ cho việc lớn",
+      "interpretation": "Nếu khoản tích lũy đã đủ, các nghĩa vụ thường kỳ vẫn được bảo đảm và điều từng khiến dự định phải hoãn đã được giải quyết, bạn có cơ sở để chi cho việc lớn. Đó là lúc đồng tiền dành dụm phát huy đúng giá trị của nó."
+    },
+    {
+      "position": 5,
+      "title": "Thôi chạy đua xem ai sống dư dả hơn",
+      "interpretation": "Khi bạn đã lo được những điều quan trọng, việc cố giữ mức chi ngang người khác dễ lấy mất khoản dành cho dự định riêng. Rời cuộc đua ấy cho bạn quyền dùng tiền theo thứ tự ưu tiên của mình."
+    },
+    {
+      "position": 6,
+      "title": "Khi một cam kết khiến bạn liên tục thiếu hụt",
+      "interpretation": "Khi đã cam kết trả quá nhiều mỗi kỳ, bạn cứ phải lấy tiền sinh hoạt bù vào cho đủ. Càng cố giữ nguyên mức trả ấy, bạn càng thiếu tiền cho những nhu cầu thiết yếu. Điều đáng xem lại là khả năng điều chỉnh cam kết cho vừa với nguồn thu thực tế."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "1.1"
+  }
+}

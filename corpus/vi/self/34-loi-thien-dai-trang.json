@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Còn sức cố thêm, bạn có biết lúc nào nên dừng?",
+    "coreMeaning": "Ý chí mạnh giúp bạn làm được những việc đòi hỏi bền bỉ, kể cả vào những ngày chẳng mấy hứng thú. Cũng nhờ ý chí ấy, bạn có thể phớt lờ sự mệt mỏi rất lâu. Kỷ luật có ích khi giúp bạn duy trì điều mình coi trọng mà vẫn nhận ra lúc nào cố thêm sẽ làm hao mòn chính khả năng ấy.",
+    "shadow": "Mỗi lần vượt qua mệt mỏi, bạn lại có thêm bằng chứng rằng mình còn chịu được. Nếu coi việc dừng lại là yếu đuối, bạn dễ biến một thói quen từng đem lại niềm vui thành cuộc sát hạch ý chí mỗi ngày.",
+    "distilledWisdom": "Biết mình còn đủ sức cố thêm mà vẫn dừng đúng lúc cũng là tự chủ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lấy ngày hăng hái nhất làm chuẩn mỗi ngày",
+      "interpretation": "Một ngày đầy năng lượng dễ khiến bạn tin mình đã đủ sức đổi hẳn nếp sinh hoạt. Khi chưa biết nhịp ấy có hợp với những ngày bình thường, đặt ra yêu cầu quá cao dễ khiến bạn sớm nản lòng."
+    },
+    {
+      "position": 2,
+      "title": "Bạn có quyền chọn mức phản ứng của mình",
+      "interpretation": "Khi nghe một lời khó chịu, bạn dễ nghĩ ngay ra một câu đáp khiến người kia đau hơn. Giữ cho lời đáp vừa đủ để người kia hiểu điều gì đã quá giới hạn đòi hỏi nhiều tự chủ hơn việc nói cho hả giận."
+    },
+    {
+      "position": 3,
+      "title": "Càng ép mình hết giận, bạn càng nghĩ đến chuyện cũ",
+      "interpretation": "Khi nhất quyết phải hết giận ngay, bạn dễ nhắc đi nhắc lại điều làm mình bực để xem đã nguôi chưa. Chính việc dò xét ấy lại khơi cơn giận lên. Bạn vẫn làm chủ được lời nói của mình trong lúc cảm xúc chưa lắng xuống."
+    },
+    {
+      "position": 4,
+      "title": "Nếp đã vững, bạn có sức tiến xa hơn",
+      "interpretation": "Khi một thói quen đã thành nếp ngay cả vào ngày bận và trở ngại từng làm bạn bỏ dở đã qua, bạn có cơ sở để tăng mức thử thách. Giờ bạn có thể dành sức cho phần khó hơn vì đã quen bắt tay vào việc mà chẳng cần ép mình."
+    },
+    {
+      "position": 5,
+      "title": "Đừng biến việc rèn mình thành cuộc hơn thua",
+      "interpretation": "Nếu điều bạn muốn rèn đã trở thành một phần tự nhiên trong ngày, bạn còn cần vượt thành tích hôm qua để chứng minh điều gì? Buông ý muốn thắng chính mình mỗi ngày giúp bạn giữ được niềm vui và sự bền bỉ."
+    },
+    {
+      "position": 6,
+      "title": "Khi quy tắc quá chặt khiến bạn bỏ cả thói quen",
+      "interpretation": "Nếu bạn đã đặt lệ phải làm đủ mới tính, một ngày thiếu thời gian cũng dễ thành ngày bỏ hẳn. Càng tự trách, bạn càng ngại bắt đầu lại. Xem lại điều thói quen ấy đem đến cho mình sẽ giúp bạn chọn một mức vẫn đáng làm trong ngày bận."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "1.1"
+  }
+}

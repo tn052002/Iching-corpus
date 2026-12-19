@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đủ sức đi xa, bạn muốn đi về đâu?",
+    "coreMeaning": "Khi có năng lực và điều kiện theo đuổi nhiều con đường, bạn được tự do chọn cả những hướng đi đầy thử thách. Chính lúc ấy, điều cần giữ rõ là phần đời bạn không muốn đánh đổi. Một đích đến xứng với tài sức của bạn vẫn có thể đòi bạn từ bỏ cách sống mình trân trọng nhất.",
+    "shadow": "Bạn dễ bị cuốn vào con đường ít người đi nổi vì đó là nơi bạn thấy rõ bản lĩnh của mình. Nếu chỉ nhìn vào độ khó của đích đến, bạn sẽ ít để ý mình đang sống thế nào suốt những năm theo đuổi nó.",
+    "distilledWisdom": "Có những con đường bạn đủ sức đi đến cùng nhưng cái giá là cuộc đời bạn muốn sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một thành công sớm chưa đủ để đổi hướng đời",
+      "interpretation": "Khi vừa phát hiện mình làm tốt một điều mới, bạn dễ muốn dành hẳn những năm tới cho nó. Thành công ban đầu chưa cho bạn biết mình có đủ sức và lòng gắn bó với con đường ấy khi niềm hào hứng qua đi."
+    },
+    {
+      "position": 2,
+      "title": "Con đường vừa với mình không nhất thiết phải khó nhất",
+      "interpretation": "Khi đứng trước nhiều ngả rẽ, bạn dễ thấy chọn đường ít thử thách là phí tài. Nếu hướng ấy cho bạn thời gian sống với những điều mình trân trọng, chọn nó cũng đòi hỏi bản lĩnh, nhất là khi người khác kỳ vọng bạn đi xa hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để lời can ngăn chọn đường thay bạn",
+      "interpretation": "Khi quyết đi đến cùng chỉ để chứng minh người khác đã sai, bạn vẫn để ý kiến của họ chi phối đời mình. Càng tốn nhiều năm cho cuộc đối đầu ấy, bạn càng khó thừa nhận mình đã muốn một hướng khác."
+    },
+    {
+      "position": 4,
+      "title": "Có lúc bạn đã đủ điều kiện cho một bước ngoặt",
+      "interpretation": "Nếu bạn đã bền bỉ chuẩn bị cho cách sống mình muốn, có chỗ dựa đủ vững và điều từng giữ chân bạn nay đã được giải quyết, một thay đổi lớn là điều đáng cân nhắc. Đó là lúc bạn có thể dốc sức cho hướng đi ấy mà vẫn làm tròn những trách nhiệm mình đã chọn."
+    },
+    {
+      "position": 5,
+      "title": "Rời cuộc đua để giữ phần đời mình quý",
+      "interpretation": "Khi bạn chỉ còn muốn vượt người khác, điều dễ bị quên nhất là bạn phải dành bao nhiêu năm nữa cho cuộc đua ấy. Thôi tranh thứ hạng giúp bạn dành quãng đời ấy cho điều vẫn có ý nghĩa dù chẳng ai biết đến."
+    },
+    {
+      "position": 6,
+      "title": "Khi lời thề không đổi hướng khiến bạn mắc kẹt",
+      "interpretation": "Bạn từng quả quyết sẽ theo một con đường đến cùng. Nay đi tiếp thì phải bỏ điều mình quý, còn quay lại thì thấy mình thất hứa. Nhìn lại lý do đã chọn con đường ấy giúp bạn nhận ra còn cách nào khác để sống đúng với điều mình tin."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "1.1"
+  }
+}
