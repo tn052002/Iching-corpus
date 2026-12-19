@@ -1,7 +1,7 @@
-# 50 · Hỏa Phong Đỉnh 鼎 · v1.1
+# 51 · Thuần Chấn 震 · v1.1
 
-Lượt 0 · PASS G1–G8 · Hoàn thành 50/64. Claim be68baa4e31eefd0addc85b1e2e65d5c9a74f727.
+Lượt 0 · PASS G1–G8 · Hoàn thành 51/64. Claim 63db4a0e9acb929571405bf15122903188fb6128.
 
-Đã kiểm schema, đối chiếu nguồn và rà 36 hào trong sáu bản corpus/vi/{career,love,family,finance,self,life-path}/50-hoa-phong-dinh.json. [Bảng ánh xạ và kết quả rà soát](review-log/50.md). Không còn mục cần sửa cho quẻ 50.
+Đã kiểm schema và đối chiếu 36 hào trong corpus/vi/{career,love,family,finance,self,life-path}/51-thuan-chan.json với nguồn. [Bảng ánh xạ và bằng chứng rà soát](review-log/51.md). Không còn mục cần sửa cho quẻ 51.
 
-enabled=true. Quẻ 51 pending lượt 0, chờ GitHub Actions.
+enabled=true. Quẻ 52 pending lượt 0, chờ GitHub Actions.

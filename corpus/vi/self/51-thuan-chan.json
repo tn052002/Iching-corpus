@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn lại cách bạn phản ứng khi bị bất ngờ",
+    "coreMeaning": "Một chuyện bất ngờ dễ làm lộ thói quen mà lúc bình thường bạn ít nhận ra. Có khi vừa gặp chuyện khó xử, bạn đã gật đầu cho qua dù trong lòng không muốn. Khi bình tĩnh lại, hãy nhìn xem điều gì khiến bạn sợ đến mức sẵn sàng nhận lời làm một việc mình sẽ hối tiếc.",
+    "shadow": "Bạn dễ tự trách mình yếu đuối vì đã hoảng sợ, rồi cố tỏ ra thản nhiên vào lần sau. Khi mải giấu cảm xúc, bạn khó nhận ra chính lúc nào nỗi sợ bắt đầu chi phối lời nói và hành động của mình.",
+    "distilledWisdom": "Ngay cả khi còn sợ, bạn vẫn có quyền chọn cách đáp lại sau phút giật mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra mình đang sợ giúp bạn bớt phản ứng vội",
+      "interpretation": "Khi bất ngờ bị chất vấn, bạn dễ nghe một câu hỏi thành một lời trách móc. Nhận ra mình đang lo bị hiểu sai giúp bạn bình tâm nghe lại điều người kia hỏi trước khi lên tiếng tự vệ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng ép mình lấy lại tự tin ngay lập tức",
+      "interpretation": "Sau một lần chao đảo, bạn dễ chọn việc quá sức để chứng minh mình vẫn vững vàng như trước. Khi lòng tự tin còn mong manh, một lần không làm được lại dễ bị bạn xem là bằng chứng rằng mình kém cỏi."
+    },
+    {
+      "position": 3,
+      "title": "Chờ hết xấu hổ dễ khiến bạn né tránh sửa sai",
+      "interpretation": "Khi biết mình đã lỡ lời, bạn có thể ngại đến mức cứ tránh mặt người đã nghe câu nói ấy. Càng chờ cho hết ngượng mới nhận lỗi, bạn càng để nỗi sợ quyết định cách mình đối diện với sai sót."
+    },
+    {
+      "position": 4,
+      "title": "Tự trách nhiều hơn chưa chắc giúp bạn bớt nóng giận",
+      "interpretation": "Nếu sau mỗi lần nổi nóng bạn đều tự trách rồi vẫn phản ứng như cũ, trách mình thêm chỉ kéo dài cảm giác có lỗi. Điều đáng tìm hiểu là ngay trước lúc nổi nóng, bạn đã thấy mình bị đe dọa ở điểm nào."
+    },
+    {
+      "position": 5,
+      "title": "Giữ một nếp quen giúp bạn bình tâm giữa nhiều xáo trộn",
+      "interpretation": "Khi nhiều chuyện dồn đến, bạn dễ bỏ cả khoảng thời gian thường dành để lắng lại. Nếu thiếu khoảng riêng ấy khiến bạn mang bực dọc từ việc này sang việc khác, giữ nếp quen ấy giúp bạn tránh trút bực lên người khác."
+    },
+    {
+      "position": 6,
+      "title": "Thói quen của người khác đôi khi cũng có ở bạn",
+      "interpretation": "Khi thấy ai đó kiệt sức vì ngại từ chối, bạn dễ nhận ra cái giá của việc luôn muốn làm vừa lòng người khác. Nếu bạn cũng thường nhận lời rồi âm thầm bực bội, đó là dấu hiệu đáng để ý ngay từ bây giờ."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "1.1"
+  }
+}
