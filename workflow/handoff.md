@@ -1,9 +1,9 @@
-# 57 · Thuần Tốn 巽 · v1.1
+# 58 · Thuần Đoài 兌 · v1.1
 
-Lượt 0 · PASS G1–G8 · Hoàn thành 57/64. Claim 406344a31638222c48c367b8824a900f66ced582.
+Lượt 0 · PASS G1–G8 · 58/64. Claim d4d3489f14456f03542e507305bdfaeeecd2ebd8.
 
-Đã kiểm tra schema, nguồn và 36 hào trong corpus/vi/{career,love,family,finance,self,life-path}/57-thuan-ton.json. [Ánh xạ và bằng chứng](review-log/57.md). Không còn mục phải sửa cho 57.
+Đã kiểm tra nguồn, schema và 36 hào trong corpus/vi/{career,love,family,finance,self,life-path}/58-thuan-doai.json. [Ánh xạ và kết quả rà](review-log/58.md). Không còn mục cần sửa cho 58.
 
-Khi rà toàn bộ, lưu ý từ nhóm 49–56 về câu mở career 52 H6 và 54 core. Không sửa quẻ trước.
+Giữ lưu ý nhóm 49–56 khi rà toàn bộ về câu mở career 52 H6 và 54 core. Không sửa quẻ trước.
 
-enabled=true. Quẻ 58 pending lượt 0, chờ GitHub Actions.
+enabled=true. Quẻ 59 pending lượt 0, chờ GitHub Actions.

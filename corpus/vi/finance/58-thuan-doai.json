@@ -1,0 +1,51 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng vui trong mức mỗi người đủ sức chi",
+    "coreMeaning": "Tiền dành cho một cuộc vui chung có cái đáng của nó. Bạn được ở bên những người mình quý và cùng họ có thêm chuyện để nhớ. Khi mọi người thoải mái nói ra mức mình đủ sức chi, cả người có dư lẫn người đang phải dành dụm đều được góp mặt mà lòng vẫn thảnh thơi.",
+    "shadow": "Vì muốn được tiếng rộng rãi, bạn dễ nhận trả cả phần tiền đã dành cho một nghĩa vụ khác. Lúc mọi người cảm ơn, bạn thấy khoản chi ấy thật đáng. Đến hạn phải trả tiền, bạn lại ngại nói mình đang thiếu.",
+    "distilledWisdom": "Cuộc vui vừa sức vẫn để bạn đủ tiền thực hiện những gì đã hứa."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chẳng cần chi ngang nhau mới vui cùng nhau",
+      "interpretation": "Mỗi người còn những khoản riêng phải lo. Khi bạn thôi coi mức chi của người khác là mức mình phải theo cho khỏi kém, bạn dễ tận hưởng điều cả hai cùng thích, dù phần tiền mỗi người bỏ ra khác nhau."
+    },
+    {
+      "position": 2,
+      "title": "Tin nhau thì nói được giới hạn góp tiền",
+      "interpretation": "Bàn chuyện góp tiền rất dễ vui khi ai cũng nhận lời rộng rãi. Bạn biết mình trông cậy được vào bao nhiêu tiền khi từng người dám nói rõ phần nào mình chưa chắc lo được, dù cả nhóm đang rất hào hứng."
+    },
+    {
+      "position": 3,
+      "title": "Mua sự chú ý là khoản chi khó có điểm dừng",
+      "interpretation": "Khi chỉ thấy vui lúc người khác trầm trồ về món bạn vừa mua, niềm vui ấy chóng hết cùng câu chuyện của họ. Bạn dễ muốn chi tiếp dù món đồ cũ vẫn còn nguyên giá trị sử dụng."
+    },
+    {
+      "position": 4,
+      "title": "Bớt chi vì sĩ diện, bạn nhẹ lòng khi đến hạn",
+      "interpretation": "Có khi bạn biết rõ mình đang chi quá sức mà vẫn tiếc cái thú được người khác nể vì. Nhưng khi tiền dành cho những khoản đến hạn còn nguyên, bạn được hưởng cái nhẹ lòng kéo dài hơn lời trầm trồ."
+    },
+    {
+      "position": 5,
+      "title": "Lời trấn an dễ khiến bạn coi nhẹ khoản mất",
+      "interpretation": "Nghe người khác quả quyết rằng khoản thiệt hại chẳng đáng bao nhiêu, bạn dễ an tâm vì họ nói đúng điều mình mong. Nếu mất chừng ấy tiền khiến bạn lỡ một kỳ thanh toán, lời trấn an ấy đã làm bạn đánh giá thấp rủi ro."
+    },
+    {
+      "position": 6,
+      "title": "Đừng dùng sự hào phóng để buộc người khác góp tiền",
+      "interpretation": "Khi bạn nhắc lại những lần mình đã chiêu đãi đúng lúc muốn ai đó góp tiền, họ dễ thấy từ chối là bạc nghĩa. Sự hào phóng chỉ đáng quý khi người nhận vẫn được tự quyết cách dùng tiền của họ."
+    }
+  ],
+  "source": {
+    "file": "58-thuan-doai.json",
+    "reflectionQuestionId": 58,
+    "editorialVersion": "1.1"
+  }
+}

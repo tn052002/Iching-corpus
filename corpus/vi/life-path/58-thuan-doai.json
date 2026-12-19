@@ -1,0 +1,51 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Niềm vui gặp người hiểu vì sao bạn chọn lối đi này",
+    "coreMeaning": "Có những cuộc trò chuyện giúp bạn hình dung rõ hơn một đời sống mình muốn theo đuổi. Nghe người khác kể cả niềm say mê lẫn những điều họ đã phải từ bỏ, bạn hiểu thêm điều gì đáng để mình dành năm tháng. Niềm vui gặp người đồng điệu tiếp sức cho bạn sống theo điều ấy.",
+    "shadow": "Một dự định được nhiều người tán thưởng dễ trở thành lời hứa bạn ngại rút lại. Vì muốn giữ hình ảnh đẹp trong mắt họ, bạn dễ tiếp tục dành nhiều năm cho một đích đến mình đã thôi mong mỏi.",
+    "distilledWisdom": "Người đồng điệu giúp bạn hiểu rõ đời mình hơn, kể cả khi bạn chọn đi khác họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khác đường vẫn vui được với thành tựu của nhau",
+      "interpretation": "Nếu coi mỗi cột mốc của người khác là bằng chứng mình đi chậm, bạn khó vui trọn vẹn khi nghe họ báo tin mừng. Mỗi người quý một điều khác nhau nên cũng có lý do riêng để dành nhiều năm cho điều ấy."
+    },
+    {
+      "position": 2,
+      "title": "Người bạn tin dám nói về cái giá của ước mơ",
+      "interpretation": "Lời cổ vũ khiến bạn phấn chấn khi nói về tương lai. Đáng quý hơn là người hiểu vì sao bạn muốn đi xa đến thế và vẫn dám nói rõ những gì bạn sẽ phải gác lại để theo đuổi ước mơ ấy."
+    },
+    {
+      "position": 3,
+      "title": "Khi hết người ngưỡng mộ, đích đến cũng mất sức hút",
+      "interpretation": "Nếu điều khiến bạn háo hức nhất là hình dung vẻ thán phục của mọi người, những năm tháng âm thầm theo đuổi mục tiêu dễ trở nên trống rỗng. Bạn cần một lý do khiến chính mình muốn sống cả những ngày bình thường trên con đường ấy."
+    },
+    {
+      "position": 4,
+      "title": "Rời một vị thế đáng ao ước cũng có cái vui",
+      "interpretation": "Từ bỏ một vị thế khiến bạn được trọng vọng thật khó dù nó đang lấy hết thời gian cho điều bạn quý nhất. Khi thôi sống để giữ sự nể trọng ấy, bạn có thời gian vun đắp điều từng phải gác sang bên."
+    },
+    {
+      "position": 5,
+      "title": "Coi chừng người chỉ kể phần đẹp của một lối sống",
+      "interpretation": "Bạn dễ tin người vẽ ra đúng tương lai mình ao ước. Nếu càng nghe họ, bạn càng xem nhẹ những giá trị mình sẽ phải từ bỏ, viễn cảnh đẹp ấy đang làm bạn mất khả năng cân nhắc một lựa chọn lớn."
+    },
+    {
+      "position": 6,
+      "title": "Để người đồng hành tự chọn tương lai của họ",
+      "interpretation": "Khi kể về tương lai chung, bạn dễ làm người kia say mê cả những điều vốn chỉ mình bạn muốn. Nếu họ phải đi cùng đường mới được bạn quý trọng, sức hấp dẫn của giấc mơ ấy đã thành sức ép lên đời họ."
+    }
+  ],
+  "source": {
+    "file": "58-thuan-doai.json",
+    "reflectionQuestionId": 58,
+    "editorialVersion": "1.1"
+  }
+}

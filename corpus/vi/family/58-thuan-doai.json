@@ -1,0 +1,51 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Người nhà gần nhau hơn khi thôi phải giả vui",
+    "coreMeaning": "Có khi điều khiến bạn muốn trò chuyện với người nhà là biết mình được kể cả chuyện vui lẫn nỗi vất vả mà chẳng phải lựa lời cho ai yên bụng. Qua những lần nghe nhau như thế, mọi người hiểu thêm mỗi người đang xoay xở ra sao và biết đỡ đần nhau đúng chỗ.",
+    "shadow": "Vì sợ mang tiếng làm cả nhà mất vui, bạn dễ nói mọi việc vẫn ổn dù đã quá sức. Người thân cứ theo nếp cũ mà trông cậy vào bạn. Lâu ngày bạn thấy tủi vì chẳng ai để ý mình cần giúp.",
+    "distilledWisdom": "Trong một gia đình gần gũi, lời báo mệt cũng dễ nói như lời báo tin vui."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chăm lo cho nhau mà không tranh phần công",
+      "interpretation": "Khi chuyện hỏi han biến thành dịp kể xem ai lo cho nhà nhiều hơn, một việc tử tế cũng dễ khiến người nghe chạnh lòng. Bạn dễ vui với phần người thân góp khi thôi lấy công mình làm thước đo."
+    },
+    {
+      "position": 2,
+      "title": "Dám nói mình mệt vì tin người nhà",
+      "interpretation": "Một lời hỏi thăm có ý nghĩa khi bạn được nói thật rằng mình đã thấm mệt vì phải lo nhiều chuyện trong nhà. Nếu người thân nghe được nỗi vất vả ấy mà không quy thành lời trách móc, lần sau bạn cũng muốn tâm sự với họ hơn."
+    },
+    {
+      "position": 3,
+      "title": "Khi bạn chỉ vui lúc cả nhà cần đến mình",
+      "interpretation": "Nếu chỉ thấy mình có chỗ trong nhà khi được nhờ vả, bạn dễ thấy hụt hẫng lúc người thân tự lo được. Bạn vẫn có thể vui khi nghe họ kể chuyện đời mình, kể cả khi chẳng có việc gì cần bạn giải quyết."
+    },
+    {
+      "position": 4,
+      "title": "Khi chuyện vui cả nhà khiến một người ngại sum họp",
+      "interpretation": "Chuyện riêng của một người dễ thành câu đùa cả nhà đều thích kể lại. Dù tiếc một chuyện vui quen thuộc, bạn giữ được niềm vui sum họp sâu hơn khi người từng bị trêu vẫn muốn ngồi lại kể chuyện mình."
+    },
+    {
+      "position": 5,
+      "title": "Lời khen đảm đang dễ che phần việc quá sức",
+      "interpretation": "Nếu người nhà cứ khen bạn khéo thu xếp rồi để mặc bạn lo hết, đừng vội tin rằng mọi việc đang được chia hợp lý. Phần nghỉ ngơi bạn phải bỏ đi mỗi ngày cho biết rõ hơn cái giá của tiếng khen ấy."
+    },
+    {
+      "position": 6,
+      "title": "Đừng buộc người thân phải thuận ý nhà mới được chào đón",
+      "interpretation": "Khi bạn chỉ niềm nở đón người thân nếu họ chịu theo ý nhà, họ dễ nhượng bộ để còn được quây quần với mọi người. Sự gắn bó đáng quý ở chỗ người bất đồng với bạn vẫn thấy mình có chỗ trong nhà."
+    }
+  ],
+  "source": {
+    "file": "58-thuan-doai.json",
+    "reflectionQuestionId": 58,
+    "editorialVersion": "1.1"
+  }
+}
