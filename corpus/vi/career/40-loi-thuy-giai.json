@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi công việc đã qua lúc phải chạy đua",
+    "coreMeaning": "Có lúc mọi người phải bỏ dở phần việc riêng để cùng lo cho kịp một việc gấp. Khi chỗ khó đã thông, bạn cần trả lại cho mỗi người thời gian và quyền chủ động với phần việc họ chịu trách nhiệm. Những việc phải gác lại trong lúc cấp bách cũng cần được tính vào công sức còn phải bỏ ra.",
+    "shadow": "Bạn dễ quen với việc ai cũng đáp lời ngay và coi đó là dấu hiệu tận tâm. Nếu mọi yêu cầu đều gấp như trước, người cùng làm phải liên tục ngắt quãng công việc mà vẫn chịu trách nhiệm về chất lượng.",
+    "distilledWisdom": "Công việc thật sự trở lại bình thường khi mỗi người có đủ thời gian làm tốt phần mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ cách phối hợp vừa giúp công việc ổn định",
+      "interpretation": "Khi mọi người vừa biết rõ cần giao gì cho nhau và vào lúc nào, một thay đổi chỉ để làm nhanh hơn đôi chút dễ khiến việc lại chậm. Bạn nên để cách phối hợp đang có hiệu quả được duy trì."
+    },
+    {
+      "position": 2,
+      "title": "Xét cả cách giao việc khi tìm nguyên nhân sai sót",
+      "interpretation": "Nếu yêu cầu bạn đưa ra có hai cách hiểu, quy lỗi cho người làm khác ý mình sẽ che mất nguyên nhân khiến việc phải làm lại. Công bằng với họ là thừa nhận phần chưa rõ ngay từ lúc giao việc."
+    },
+    {
+      "position": 3,
+      "title": "Quyền quyết định phải đi cùng sự am hiểu công việc",
+      "interpretation": "Khi bạn có quyền chốt cách làm, người khác phải bỏ công thực hiện điều bạn chọn. Nếu chưa đủ hiểu biết để xét tính khả thi mà vẫn quyết cho bằng được, bạn đang đẩy cái giá của sự thiếu kinh nghiệm sang người làm."
+    },
+    {
+      "position": 4,
+      "title": "Thôi hứa riêng những việc cần cả nhóm cùng làm",
+      "interpretation": "Vì nể người quen, bạn dễ nhận lời trước rồi mới bàn với người sẽ cùng mình thực hiện. Khi bạn bỏ thói quen ấy, người cùng làm mới có lý do để tin rằng ý kiến của họ thực sự có trọng lượng."
+    },
+    {
+      "position": 5,
+      "title": "Đổi yêu cầu thì bạn cũng phải tính lại lời hẹn",
+      "interpretation": "Bạn khó đòi người khác giữ đúng hẹn nếu chính mình thường thêm việc vào phút cuối. Lời nhận lỗi có sức nặng khi bạn chịu đứng ra thỏa thuận lại thời hạn hoặc bớt phần việc tương ứng với yêu cầu mới."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để chất lượng công việc tùy vào người tình cờ nhận ra lỗi",
+      "interpretation": "Một sai sót vừa được sửa kịp nhờ có người tình cờ nhận ra. Nếu ai cũng tưởng đã có người khác kiểm tra phần ấy, bạn cần làm rõ trách nhiệm kiểm tra để lần sau chất lượng công việc khỏi phải trông vào may mắn."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "1.1"
+  }
+}

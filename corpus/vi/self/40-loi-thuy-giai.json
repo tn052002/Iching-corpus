@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi chuyện đã qua mà bạn vẫn luôn đề phòng",
+    "coreMeaning": "Có những lúc bạn phải để ý từng thay đổi nhỏ mới kịp ứng phó. Khi chuyện khó đã qua, thói quen ấy dễ theo bạn cả vào lúc nghỉ ngơi. Bạn cần nhận ra lúc nào có điều thực sự đáng lo và lúc nào mình chỉ đang lặp lại cách từng giúp mình vượt qua một quãng căng thẳng.",
+    "shadow": "Bạn tưởng chỉ cần nghĩ trước mọi điều có thể xảy ra là sẽ yên lòng. Nhưng mỗi lần tìm thêm một lý do để đề phòng, bạn lại tự nhắc mình rằng lúc này vẫn chưa đủ an toàn để nghỉ.",
+    "distilledWisdom": "Bạn được nghỉ thật sự khi thôi coi cảm giác chưa yên là bằng chứng có chuyện chẳng lành."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng biến lúc vừa thư thái thành dịp để ép mình",
+      "interpretation": "Khi vừa lấy lại được giấc ngủ hay sự tập trung, bạn dễ sốt ruột muốn bù ngay những ngày mình làm được ít. Giữ cho nếp sinh hoạt vừa ổn định có thời gian thành quen cũng đáng để bạn dành công sức."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn thẳng vào điều khiến bạn nổi giận",
+      "interpretation": "Nếu điều làm bạn giận là cảm giác bị xem nhẹ, đổ hết cho một ngày mệt mỏi sẽ khiến bạn bỏ qua chỗ mình dễ tự ái. Nhìn nhận công bằng cũng có nghĩa là không gán cho người khác ý coi thường khi chưa hiểu rõ lời họ."
+    },
+    {
+      "position": 3,
+      "title": "Được coi là điềm tĩnh vẫn cần biết mình đang giận",
+      "interpretation": "Khi quen được xem là người bình tĩnh, bạn dễ tin nhận xét của mình lúc bực bội vẫn công bằng hơn người khác. Sự chín chắn thể hiện ở khả năng nhận ra cơn giận đang chi phối mình trước khi phán xét ai."
+    },
+    {
+      "position": 4,
+      "title": "Thôi giả vờ đã hiểu khi bạn còn lúng túng",
+      "interpretation": "Sợ lộ vẻ lúng túng, bạn dễ gật đầu rồi âm thầm đoán xem người khác muốn nói gì. Khi dám nhận mình chưa hiểu, bạn cho họ dịp giải thích và tập tin rằng mình vẫn được tôn trọng ngay cả lúc bối rối."
+    },
+    {
+      "position": 5,
+      "title": "Thay đổi thói quen cắt lời khi nghe điều trái ý",
+      "interpretation": "Bạn biết mình hay ngắt lời và đã nhiều lần tự nhủ phải kiên nhẫn hơn. Sự thay đổi thể hiện rõ nhất khi bạn vừa nghe điều khiến mình tự ái mà vẫn để người nói hết ý trước khi lên tiếng."
+    },
+    {
+      "position": 6,
+      "title": "Dò lại chuyện đã qua có thể nuôi mãi nỗi lo",
+      "interpretation": "Dù chuyện đã yên, mỗi lần thấy bồn chồn bạn vẫn lục lại ký ức để tìm xem mình bỏ sót điều gì. Nếu lần nào nghĩ lại bạn cũng chỉ thêm nghi ngờ, điều cần dừng là thói quen dò tìm ấy."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "1.1"
+  }
+}

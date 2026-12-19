@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi đã đủ tiền chi mà vẫn phải sống dè sẻn",
+    "coreMeaning": "Sau một thời gian thiếu hụt, có khoản bạn đã hoãn để dành tiền cho việc cấp thiết hơn. Khi thu nhập đã đủ trang trải trở lại, bạn cần tính cả những nhu cầu đã phải gác lại và nghĩa vụ còn dang dở. Một mức chi vừa sức cho phép bạn lo những việc ấy mà vẫn đủ tiền cho sinh hoạt thường ngày.",
+    "shadow": "Nhìn số tiền còn dư, bạn dễ quên rằng vài khoản đáng lẽ phải trả vẫn đang chờ. Ngược lại, cứ cắt cả những chi phí cần thiết vì sợ thiếu như trước cũng khiến cái khó kéo dài dù bạn đã có tiền.",
+    "distilledWisdom": "Bạn thực sự qua cơn thiếu hụt khi lo được khoản cũ mà vẫn đủ cho nhu cầu hiện tại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ mức chi vừa ổn khi tiền mới đủ dùng",
+      "interpretation": "Khi bạn vừa thôi phải xoay tiền cho các khoản thường ngày, chưa cần vội cam kết thêm một khoản chi đều đặn. Giữ được nhịp chi trả hiện tại qua cả những lúc tiền về chậm đã là một kết quả đáng quý."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn đúng khoản chi khiến tiền chung bị hụt",
+      "interpretation": "Nếu chính phần bạn chi vượt mức đã thỏa thuận khiến tiền chung thiếu, chia đều số thiếu cho mọi người sẽ che đi nguyên nhân. Công bằng là tính phần vượt ấy vào trách nhiệm của người đã quyết định chi."
+    },
+    {
+      "position": 3,
+      "title": "Ai chịu tổn thất khi bạn được quyền dùng tiền chung?",
+      "interpretation": "Khi người khác giao bạn quyền dùng tiền, cái giá của một quyết định sai có thể rơi vào phần sinh hoạt của họ. Quyền ấy đòi hỏi bạn hiểu rõ mức thiệt hại có thể xảy ra và dám chịu trách nhiệm về phần mình quyết định."
+    },
+    {
+      "position": 4,
+      "title": "Thôi cả nể khi thỏa thuận chuyện tiền bạc",
+      "interpretation": "Ngại mất lòng, bạn dễ nhận góp tiền mà để ngỏ cả số tiền lẫn thời hạn. Người cùng góp khó biết có thể trông vào bạn đến đâu. Một giới hạn nói rõ từ đầu đáng tin hơn lời hứa rộng rãi vì nể nhau."
+    },
+    {
+      "position": 5,
+      "title": "Trả lại khoản tiền bạn đã tự ý dùng",
+      "interpretation": "Nếu bạn đã lấy tiền dành cho việc chung để lo việc riêng, lời hứa sẽ hỏi ý mọi người lần sau vẫn để họ chịu thiếu hụt hôm nay. Bạn cần tự bù lại phần đã dùng để khoản tiền ấy phục vụ đúng mục đích ban đầu."
+    },
+    {
+      "position": 6,
+      "title": "Trả xong một khoản vẫn có thể còn nghĩa vụ",
+      "interpretation": "Số tiền còn thiếu đã được thanh toán, nhưng thỏa thuận khiến bạn phải trả thêm mỗi kỳ có thể vẫn còn hiệu lực. Nếu việc ấy đã kết thúc, bạn cần giải quyết dứt điểm cả điều khoản làm phát sinh chi phí về sau."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,7 +1,5 @@
-# 39 · Thủy Sơn Kiển · v1.1
+# 40 · Lôi Thủy Giải · v1.1
 
-Lượt 0 · PASS G1–G8 · 39/64 hoàn thành. Đủ sáu bản corpus/vi/{career,love,family,finance,self,life-path}/39-thuy-son-kien.json. Đạt schema và finish 39. Không còn mục cần sửa. enabled=true, 40 chờ Actions.
+Lượt 0 · PASS G1–G8 · 40/64 hoàn thành. Claim dc3f4fefa166675579f130ed10881d2a88a570c0. Đủ sáu bản corpus/vi/{career,love,family,finance,self,life-path}/40-loi-thuy-giai.json, 36 hào. Đạt schema và finish 40. Không còn mục cần sửa cho quẻ 40.
 
-Claim cb6a58ef78ab6d911dc771c2afa8ee5353add4ff đúng trạng thái, tiêu đề dùng nhầm TOKA_WAIT. Xem [nhật ký 39](review-log/39.md).
-
-Khi rà nhóm 33–40, đối chiếu 39/self/1 với 33/self/1, phân biệt 39/4 tìm người bổ sức và 39/5 quy tụ nhờ uy tín. Giữ lưu ý về 38/1 với 33, family/5 của 38 với 37, self/4 và self/5 của 37, career/6 của 35 và 36. Xem [38](review-log/38.md), [37](review-log/37.md), [36](review-log/36.md), [35](review-log/35.md), [34](review-log/34.md), [33](review-log/33.md) và [32](review-log/32.md).
+Đã rà nhóm 33–40 trong [nhật ký 40](review-log/40.md). Lưu ý finance 33.2 và 39.2 gần lời nhau khi đọc liền. Giữ nguyên các quẻ trước. enabled=true, quẻ 41 pending lượt 0, chờ tín hiệu từ Actions.
