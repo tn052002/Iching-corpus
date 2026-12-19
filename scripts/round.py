@@ -6,6 +6,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
+MAX_REWORKS = 3
 STATE = Path("workflow/progress.json")
 SCHEMA = json.loads(Path("editorial/output-schema.json").read_text())
 DOMAINS = SCHEMA["properties"]["domain"]["enum"]
@@ -81,25 +82,44 @@ def run(action, number=None):
             return "TOKA_DOMAIN_CORPUS_DONE total=64"
         check(all(r["status"] == "pending" for r in rows[n:]), "Out of order")
         status = row["status"]
-        transitions = {
-            "claim": ("pending", "in_progress"),
-            "finish": ("in_progress", "completed"),
-            "block": ("in_progress", "blocked"),
-            "reset": (("blocked", "in_progress"), "pending"),
-        }
-        if action in transitions:
-            before, after = transitions[action]
-            check(number == n and status in (before if isinstance(before, tuple) else (before,)), "Stale transition")
-            if action == "finish":
-                verify(n, files)
-            if action == "block":
-                check(Path(f"workflow/review-log/{n:02}.md").read_text().strip().endswith("BLOCKED"), "Missing block report")
-            row["status"] = status = after
-        else:
-            check(action in ("signal", "start"), "Unknown action")
+        retry = row.get("reworks", 0)
+        check(type(retry) is int and 0 <= retry <= MAX_REWORKS, "Invalid retry number")
+        check(status != "rework" or retry > 0, "Missing retry number")
+        check(status != "pending" or retry == 0, "Unexpected retry number")
+        check(status != "blocked" or retry == MAX_REWORKS, "Premature block")
+        if action not in ("signal", "start"):
+            check(number == n, "Stale hexagram")
+            if action == "claim":
+                check(status in ("pending", "rework"), "Already claimed or blocked")
+                status = "in_progress"
+            elif action in ("finish", "fail"):
+                check(status == "in_progress", "Missing claim")
+                if action == "finish":
+                    verify(n, files)
+                    status = "completed"
+                else:
+                    log = Path(f"workflow/review-log/{n:02}.md").read_text().strip()
+                    check(log.endswith(f"FAIL attempt={retry}") and len(log.splitlines()) > 1,
+                          "Record findings and current failed attempt")
+                    if retry < MAX_REWORKS:
+                        retry += 1
+                        status = "rework"
+                    else:
+                        status = "blocked"
+            elif action == "reset":
+                check(status in ("blocked", "in_progress"), "No claim to recover")
+                if status == "blocked":
+                    retry = 0
+                status = "rework" if retry else "pending"
+            else:
+                raise ValueError("Unknown action")
+            row.update(status=status, reworks=retry)
         code = dict(pending="TOKA_EDITORIAL_NEXT", in_progress="TOKA_WAIT",
-                    blocked="TOKA_EDITORIAL_BLOCKED", completed="TOKA_EDITORIAL_ROUND_DONE")[status]
+                    rework="TOKA_EDITORIAL_REWORK", blocked="TOKA_EDITORIAL_BLOCKED",
+                    completed="TOKA_EDITORIAL_ROUND_DONE")[status]
         result = f"{code} hex={n:02}"
+        if status == "rework":
+            result += f" retry={retry}"
     if action != "signal":
         STATE.write_text(json.dumps(data, indent=2) + "\n")
     return result

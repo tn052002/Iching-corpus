@@ -1,6 +1,6 @@
 # TOKA · Iching corpus
 
-Một quẻ mỗi phiên, sáu bản tiếng Việt, 64 vòng. Nguồn nằm riêng với nội dung xuất bản. Xem [AGENTS.md](AGENTS.md) để biết cách viết và bàn giao.
+Một quẻ mỗi phiên, sáu bản tiếng Việt, 64 quẻ, mỗi quẻ tối đa một lượt đầu và ba lần làm lại. Nguồn nằm riêng với nội dung xuất bản. Xem [AGENTS.md](AGENTS.md) để biết cách viết và bàn giao.
 
 ## Khởi động
 
@@ -19,8 +19,13 @@ Worker ghi trạng thái qua Git push bằng tài khoản GitHub được cấp 
 | Tắt hoặc đang biên tập | TOKA_WAIT chỉ trong job summary |
 | Có việc | TOKA_EDITORIAL_NEXT hex=NN sha=HEAD |
 | Worker hoàn tất | Commit TOKA_EDITORIAL_ROUND_DONE hex=NN. Relay tự tìm quẻ kế tiếp |
-| Bị chặn | TOKA_EDITORIAL_BLOCKED hex=NN sha=HEAD. Dừng chuỗi |
+| Cần làm lại | TOKA_EDITORIAL_REWORK hex=NN retry=1..3 sha=HEAD. Phiên mới làm lại cùng quẻ |
+| Vẫn lỗi sau lần làm lại thứ 3 | TOKA_EDITORIAL_BLOCKED hex=NN sha=HEAD. Dừng chuỗi |
 | Đủ 64 và kiểm tra lại đạt | TOKA_DOMAIN_CORPUS_DONE total=64 sha=HEAD |
+
+## Làm lại
+
+Worker ghi nhận kết quả bằng `finish NN` hoặc `fail NN` sau mỗi claim. Một lần fail hợp lệ chuyển sang rework với số lượt tăng thêm một. Lỗi ở lượt 3 chuyển sang blocked. Mỗi lần fail phải có log kết thúc bằng FAIL attempt=K theo số lượt hiện tại. Chỉ bản đạt mới ghi vào corpus. Chi tiết trong AGENTS.md. Tín hiệu lặp, pause, claim treo và chạy lại Actions không tăng bộ đếm. Reset phiên đang chạy giữ nguyên lượt. Chỉ reset một quẻ blocked sau khi người điều phối xử lý nguyên nhân, thao tác này mở lại ngân sách từ đầu.
 
 ## Khôi phục
 
