@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi người lo nhiều nhất cũng quyết nhiều nhất",
+    "coreMeaning": "Trong nhà, người thường xuyên đứng ra lo liệu dễ có tiếng nói quyết định. Nếu đó là bạn, sự gần gũi giúp bạn nhận ra cả lúc người thân cần đỡ đần lẫn lúc họ đã đủ sức gánh vác. Khi việc nhà còn yên, để mỗi người có dịp tự lo một phần cũng là cách chuẩn bị cho ngày gia đình phải đổi vai.",
+    "shadow": "Vì nhớ rõ trước đây người thân cần mình giúp việc gì, bạn dễ giữ mãi cách chăm nom đã quen. Có khi người thân thôi nhận việc vì lần nào họ làm, bạn cũng sốt ruột giành lấy rồi lại than trong nhà chẳng ai biết đỡ đần.",
+    "distilledWisdom": "Gia đình vững hơn khi người vẫn được chăm lo cũng có dịp trở thành chỗ dựa."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đỡ cho người thân phần họ thấy nặng",
+      "interpretation": "Việc bạn muốn làm hộ chưa chắc là việc khiến người thân mệt nhất. Có người vẫn thích tự tay lo việc trong nhà, chỉ thấy nhọc vì phải nhớ thay mọi người. Nghe họ kể mới rõ san sẻ thế nào cho đúng."
+    },
+    {
+      "position": 2,
+      "title": "Mỗi người trong nhà biết một cách chăm nhau",
+      "interpretation": "Người ít lo việc nhà hơn bạn đôi khi lại để ý thấy ai trong nhà đang ngại vì được chăm chút quá kỹ. Khi đủ tin nhau để nói thật, họ học ở bạn cách lo xa, còn bạn hiểu khi nào nên để người thân tự lo."
+    },
+    {
+      "position": 3,
+      "title": "Lời hứa đỡ đần làm người nhà đổi kế hoạch",
+      "interpretation": "Chỉ vì muốn người thân vui lòng, bạn dễ nhận lo một việc dù biết mình khó thu xếp. Họ tin lời nên thôi nhờ người khác. Khi bạn lỡ hẹn, phần việc ấy lại về tay họ đúng lúc khó xoay xở nhất."
+    },
+    {
+      "position": 4,
+      "title": "Thương nhau vẫn cần giữ chuyện riêng cho nhau",
+      "interpretation": "Người thân nhờ bạn chăm nom một việc có thể chỉ muốn bạn biết chừng ấy. Khi bạn vin vào trách nhiệm của mình để hỏi đến mọi chuyện riêng, họ dễ ngại nhờ vả ngay cả lúc rất cần người nhà ở bên."
+    },
+    {
+      "position": 5,
+      "title": "Để người gánh việc nhà được tự thu xếp",
+      "interpretation": "Nếu mọi thay đổi trong việc chăm lo cho gia đình đều phải chờ bạn gật đầu, người nhận việc khó học được cách ứng biến. Biết ai trong nhà cần được ưu tiên và vì sao, họ mới tự thu xếp được khi có việc bất ngờ."
+    },
+    {
+      "position": 6,
+      "title": "Đến lúc để người thân lo cho cả nhà",
+      "interpretation": "Khi một người đã đủ sức đứng ra cáng đáng, sự rộng lòng của bạn còn nằm ở việc chịu để họ lo cho mình. Nếu bạn vẫn nắm hết việc chung, họ ít có cơ hội trở thành người mà cả nhà có thể trông cậy."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "1.1"
+  }
+}

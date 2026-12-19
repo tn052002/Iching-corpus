@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giúp tiền mà vẫn giữ quyền tự chủ cho người nhận",
+    "coreMeaning": "Khi bạn có điều kiện đỡ đần về tiền bạc, lời góp ý của bạn dễ trở thành điều người nhận thấy mình buộc phải nghe theo. Hiểu những khoản họ phải lo giúp bạn nhận ra cách hỗ trợ nào cho họ thêm khả năng tự cân đối thu chi. Điều ấy càng đáng quý nếu sau này bạn không còn dư dả như trước.",
+    "shadow": "Bạn dễ coi việc người nhận hỏi ý mình trước mỗi khoản chi là dấu hiệu họ đã biết giữ tiền. Nếu họ chỉ sợ mất sự hỗ trợ của bạn, họ đang học cách làm bạn hài lòng và vẫn lúng túng khi phải tự tính toán.",
+    "distilledWisdom": "Khoản tiền giúp được lâu dài khi người nhận dần tự lo nổi những khoản đến hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu chỗ thiếu trước khi quyết định giúp bao nhiêu",
+      "interpretation": "Cùng thiếu một khoản tiền, có người chỉ đang chờ thu nhập về, có người phải bù thiếu mỗi tháng. Nếu chưa nghe họ nói rõ những khoản phải trang trải, bạn dễ tưởng chỉ cần bù khoản thiếu trước mắt là họ hết khó khăn."
+    },
+    {
+      "position": 2,
+      "title": "Cùng học từ cách mỗi người xoay xở",
+      "interpretation": "Khi người nhận tin rằng bạn sẽ không chê trách, họ dễ nói thật về những lúc hụt tiền. Kinh nghiệm của bạn giúp họ nhìn ra khoản cần để dành, còn cách họ xoay xở lúc eo hẹp lại giúp bạn nhận ra mình đang lãng phí tiền vào đâu."
+    },
+    {
+      "position": 3,
+      "title": "Đừng hứa cho tiền chỉ để được quý mến",
+      "interpretation": "Một lời hứa hỗ trợ nghe rất hào phóng khi bạn chưa tính đến những khoản mình phải trả. Nếu người kia dựa vào lời hứa ấy để nhận thêm nghĩa vụ, họ sẽ phải tự bù phần thiếu khi bạn thất hứa."
+    },
+    {
+      "position": 4,
+      "title": "Đừng vì góp tiền mà xét nét từng khoản chi riêng",
+      "interpretation": "Bạn có lý do để biết số tiền hỗ trợ có được dùng đúng thỏa thuận hay không. Đòi người nhận giải trình cả phần tiền riêng của họ lại khiến họ phải xin phép bạn cho những khoản chi họ tự lo được."
+    },
+    {
+      "position": 5,
+      "title": "Chia sẻ cách cân nhắc một khoản phải trả",
+      "interpretation": "Nếu bạn luôn quyết hộ một khoản có vừa sức hay không, người được giúp vẫn phải hỏi lại mỗi khi thu nhập thay đổi. Biết mình sẽ phải bớt chi vào việc gì để lo nổi khoản mới, họ mới có căn cứ để tự đánh giá sức mình."
+    },
+    {
+      "position": 6,
+      "title": "Trả lại quyền giữ tiền khi người nhận đã vững",
+      "interpretation": "Dù từng phải đứng ra quản lý tiền hộ, bạn vẫn cần biết lúc nào nên trao lại việc ấy. Khi người kia đã tự cân đối được thu chi, giữ quyền duyệt chi chỉ kéo dài sự phụ thuộc vào bạn."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "1.1"
+  }
+}

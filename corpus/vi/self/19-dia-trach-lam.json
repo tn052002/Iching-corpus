@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn quen với cảm giác được cần đến",
+    "coreMeaning": "Được ai đó tìm đến nhờ cậy khiến bạn thấy mình có ích. Chính lúc được tin tưởng, bạn có dịp nhận ra điều gì thôi thúc mình giúp họ. Nếu vẫn thấy vui khi họ tự làm được việc từng phải nhờ mình, bạn sẽ dễ dành cho họ sự nâng đỡ phù hợp ngay cả khi vai trò của bạn thay đổi.",
+    "shadow": "Có khi điều khiến bạn bực nhất là người kia đã hỏi ý bạn mà lại làm khác đi. Nếu coi đó là sự vô ơn, bạn dễ bỏ qua một đòi hỏi kín đáo của chính mình. Bạn muốn được nghe theo để thấy mình quan trọng.",
+    "distilledWisdom": "Bạn nhận ra mình đã giúp vì ai qua cảm giác khi người kia không còn cần bạn như trước."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra lúc bạn đã thôi lắng nghe",
+      "interpretation": "Nếu vừa nghe người khác kể chuyện bạn đã mải nghĩ cách sửa sai cho họ, bạn dễ bỏ sót điều họ muốn giãi bày. Đôi khi chính lòng mong mỏi được thấy mình có ích khiến bạn mất kiên nhẫn lắng nghe."
+    },
+    {
+      "position": 2,
+      "title": "Lời góp ý từ người vẫn nhờ bạn giúp",
+      "interpretation": "Khi một người đủ tin bạn để nói lúc nào bạn khiến họ thấy nhỏ bé, họ đang tập lên tiếng cho mình. Nếu chịu nghe cả phần khiến mình chạnh lòng, bạn cũng nhận ra những thói quen khó thấy trong cách mình cư xử."
+    },
+    {
+      "position": 3,
+      "title": "Đừng lấy lòng người khác để thấy mình tốt bụng",
+      "interpretation": "Vì thích cảm giác được quý mến, bạn dễ hứa ngay điều người kia mong đợi. Nếu mỗi lần sợ họ phật lòng bạn lại hứa thêm, chính thói quen lấy lòng ấy sẽ làm lời bạn nói mất dần sức nặng."
+    },
+    {
+      "position": 4,
+      "title": "Chịu được cảm giác sốt ruột khi lùi lại",
+      "interpretation": "Khi một người muốn tự giải quyết khó khăn, bạn vẫn có thể thấy bồn chồn thay họ. Nhận ra nỗi bất an ấy là của mình giúp bạn ở bên khi họ cần mà không xen vào chỉ để bản thân nhẹ lòng."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để lòng tự ái quyết định ai đúng",
+      "interpretation": "Mỗi lần bạn nổi tự ái vì người hỏi ý mình có cách nghĩ khác, họ lại ngại tự suy xét và chỉ muốn biết bạn chọn gì. Khi bạn bình tĩnh nghe họ lý giải, họ có dịp tự nhận ra chỗ vững và chỗ yếu trong suy nghĩ của mình."
+    },
+    {
+      "position": 6,
+      "title": "Khi bạn thấy hụt hẫng vì ít được nhờ cậy",
+      "interpretation": "Bạn có thể vừa mừng khi một người tự đứng vững, vừa hụt hẫng vì họ ít tìm đến mình. Thừa nhận phần hụt hẫng ấy giúp bạn trao lại trách nhiệm cho họ mà không đòi họ tiếp tục nhờ cậy để mình thấy có giá trị."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "1.1"
+  }
+}
