@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Con đường bạn tin tưởng đang nuôi dưỡng điều gì?",
+    "coreMeaning": "Một lựa chọn từng rất đúng với điều bạn coi trọng vẫn cần được soi lại qua cách bạn sống mỗi ngày. Nếu bạn chọn một hướng đi vì muốn được tự chủ, phần đời bạn thực sự được tự quyết cho biết hướng ấy còn đưa bạn đến gần điều mình quý hay không. Giữ được sự thành thật ấy, bạn mới nhận ra khi nào cần đổi cách đi.",
+    "shadow": "Càng kể nhiều về lý do cao đẹp khiến mình chọn một con đường, bạn càng khó thừa nhận những gì phải hy sinh để đi tiếp. Đến lúc chính điều bạn muốn gìn giữ cũng phải nhường chỗ, câu chuyện ban đầu vẫn có thể nghe rất thuyết phục.",
+    "distilledWisdom": "Giá trị dẫn đường cho bạn cần có chỗ trong đời sống bạn đang tạo ra."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tìm hiểu cả những ngày bình thường của một hướng đi mới",
+      "interpretation": "Khi đứng trước một ngã rẽ nhiều hứa hẹn, bạn dễ hình dung khoảnh khắc đạt được điều mình muốn. Điều đáng tìm hiểu ở những người đã chọn hướng ấy là họ dành phần lớn ngày tháng cho việc gì và phải từ bỏ những gì để đi đến đó."
+    },
+    {
+      "position": 2,
+      "title": "Nói rõ điều mình chọn mà vẫn tôn trọng lối đi khác",
+      "interpretation": "Khi hiểu vì sao mình chấp nhận một sự đánh đổi lâu dài, bạn có thể giúp người thân hiểu điều bạn muốn gìn giữ. Bạn chẳng cần hạ thấp con đường họ coi trọng để lựa chọn của mình trở nên có lý."
+    },
+    {
+      "position": 3,
+      "title": "Một thời rực rỡ đã qua vẫn để lại điều đáng sống",
+      "interpretation": "Khi khó còn đạt được thành tựu như trước, bạn dễ nghĩ chặng đời có ý nghĩa nhất đã hết. Nhìn lại điều từng khiến bạn tận tụy suốt bao năm, bạn sẽ dễ nhận ra phần nào vẫn đáng theo đuổi dù chẳng còn cơ hội đứng ở đỉnh cao."
+    },
+    {
+      "position": 4,
+      "title": "Muốn đổi đời ngay dễ làm mất chỗ dựa cho đường dài",
+      "interpretation": "Khi vừa nhận ra một hướng sống mình khao khát, bạn dễ muốn rời bỏ ngay mọi ràng buộc cũ. Có những nếp sống và mối quan hệ đang cho bạn thời gian, sức lực để đi đường mới. Cắt đứt quá vội cũng làm mất nguồn nâng đỡ ấy."
+    },
+    {
+      "position": 5,
+      "title": "Nỗi lo cho người cùng chịu hệ quả của một ngã rẽ",
+      "interpretation": "Khi bạn đổi hướng sống, người từng dựa vào một cam kết lâu dài của bạn cũng phải tính lại tương lai. Nếu điều ấy khiến bạn băn khoăn, trách nhiệm nằm ở việc xét lại cách chuyển hướng để giữ được phần nghĩa vụ vẫn thuộc về mình."
+    },
+    {
+      "position": 6,
+      "title": "Rời điều gây hại mà không quay lưng với tất cả",
+      "interpretation": "Khi nhận ra mình đã sống quá lâu theo đòi hỏi của một người, bạn dễ muốn cắt đứt mọi gắn bó thuộc về quãng đời ấy. Điều cần ngăn là việc người đó tiếp tục quyết định thay bạn. Những người vẫn tôn trọng lựa chọn của bạn không đáng bị đẩy ra xa."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "1.1"
+  }
+}

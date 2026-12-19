@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để người mình yêu được nói khác điều bạn nghĩ",
+    "coreMeaning": "Có lúc bạn đoán đúng tâm trạng của người kia chỉ qua một câu nói. Sự tinh ý ấy giúp hai người gần nhau hơn khi bạn vẫn sẵn lòng nghe họ đính chính. Điều giữ cho bạn hiểu người mình yêu là khả năng đón nhận cả những mong muốn hôm nay khác với điều họ từng nói trước đây.",
+    "shadow": "Khi đã tin rằng người kia chỉ ngại thừa nhận tình cảm, bạn dễ xem cả lời từ chối là dấu hiệu họ còn e dè. Càng tìm được nhiều lý do giải thích thay họ, bạn càng khó tôn trọng lựa chọn họ đã nói rõ.",
+    "distilledWisdom": "Bạn hiểu người kia đến đâu còn tùy vào việc họ có được nói rằng bạn đã hiểu sai hay không."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một cử chỉ ân cần chưa nói hết ý người kia",
+      "interpretation": "Khi hai người vừa có một bước gần gũi mới, bạn dễ đọc vào đó điều mình hằng mong. Còn nhiều điều để hiểu về ý nghĩa của sự gần gũi ấy với mỗi người trước khi coi đó là một lời hẹn."
+    },
+    {
+      "position": 2,
+      "title": "Nói rõ điều mình muốn để cả hai cùng hiểu",
+      "interpretation": "Khi bạn biết mình mong đợi điều gì ở tình yêu, nói thẳng mong đợi ấy giúp người kia nhận ra hai người hợp nhau đến đâu. Bạn chẳng cần chứng minh cách yêu của mình hợp lý hơn để được lắng nghe."
+    },
+    {
+      "position": 3,
+      "title": "Đừng lấy một thời say đắm làm thước đo mãi mãi",
+      "interpretation": "Có những lúc hai người không còn dành được cho nhau nhiều thời gian như trước. Nếu chỉ đếm những lần hẹn đã thưa đi, bạn dễ bỏ qua sự gần gũi vẫn còn trong cách cả hai tìm đến nhau lúc có chuyện khó nói."
+    },
+    {
+      "position": 4,
+      "title": "Lời hứa đi quá nhanh dễ thành sức ép",
+      "interpretation": "Cảm xúc mãnh liệt dễ khiến bạn muốn có ngay một lời cam kết tương xứng. Khi người kia phải hứa để bạn yên lòng, cả hai mất dần cơ hội biết nhau qua những điều mỗi người tự nguyện làm và giữ được lâu dài."
+    },
+    {
+      "position": 5,
+      "title": "Nói rõ giới hạn khi sự thân mật dễ gây hiểu lầm",
+      "interpretation": "Nếu sự thân mật của bạn khiến người kia chờ đợi một cam kết bạn chưa sẵn lòng trao, nỗi băn khoăn ấy đáng nghe. Nói rõ giới hạn của mình cho họ cơ hội tự quyết định có muốn tiếp tục gần gũi như thế hay không."
+    },
+    {
+      "position": 6,
+      "title": "Giữ chuyện riêng của hai người mà không trách lây",
+      "interpretation": "Khi chuyện riêng của hai người bị đem kể ra ngoài, bạn cần biết ai đã tự ý tiết lộ để đặt lại giới hạn với đúng người. Trách cả người vô tình nghe được dễ làm bạn mất thêm một mối thân tình mà chuyện riêng vẫn có thể tiếp tục lan ra."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "1.1"
+  }
+}

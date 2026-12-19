@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bao nhiêu trong số tiền đang có còn dùng được?",
+    "coreMeaning": "Nhìn số tiền đang có, bạn dễ thấy một khoản chi nằm trong khả năng của mình. Muốn biết mình tính có đúng hay không, bạn cần tính cả những khoản đã hẹn trả dù chưa đến hạn. Sự rành rẽ về tiền bạc chỉ giúp bạn giữ lời khi bạn vẫn tính đủ phần ấy vào lúc rất muốn chi cho việc khác.",
+    "shadow": "Khi đã thích một khoản chi, bạn dễ tính rất kỹ số tiền mình sẽ tiết kiệm được nhờ nó. Chỉ cần coi khoản thu còn chưa chắc chắn là tiền đã có, bạn đã tìm ra lý do để tiêu cả phần tiền sắp phải trả.",
+    "distilledWisdom": "Tiền đã hẹn trả vẫn nằm trong tay bạn, nhưng phần bạn còn tự do sử dụng đã ít đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tiền dư một kỳ chưa chắc sẽ còn ở những kỳ sau",
+      "interpretation": "Khi nhịp thu chi mới chưa ổn định, có kỳ bạn còn nhiều tiền chỉ vì vài khoản phải trả chưa đến cùng lúc. Cần hiểu những khoản nào sẽ lặp lại trước khi dựa vào số dư ban đầu để nhận thêm nghĩa vụ lâu dài."
+    },
+    {
+      "position": 2,
+      "title": "Giúp nhau hiểu rõ khoản tiền chung còn dùng được",
+      "interpretation": "Khi cùng lo một khoản chi, mỗi người có thể hiểu khác nhau về số tiền còn dư. Nếu bạn nắm rõ các khoản đã cam kết, việc giúp mọi người cùng thấy phần còn lại đáng giá hơn việc giành quyền quyết định vì mình giữ tiền."
+    },
+    {
+      "position": 3,
+      "title": "Mức sống cũ không quyết định giá trị của đồng tiền hôm nay",
+      "interpretation": "Khi khả năng kiếm tiền giảm đi, bạn dễ thấy khoản thu hiện tại chẳng đáng là bao so với trước. Giá trị của khoản ấy còn nằm ở những nhu cầu thiết yếu bạn vẫn tự lo được và quyền tự chủ mà nó mang lại."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dốc cạn tiền nuôi một dự định chỉ để sớm thấy kết quả",
+      "interpretation": "Một dự định có triển vọng vẫn cần tiền để theo đuổi trong thời gian chưa đem lại thu nhập. Nếu dồn hết tiền vào lúc mở đầu cho thật nhanh, bạn dễ phải bỏ dở ngay khi bắt đầu hiểu nên dùng tiền vào đâu."
+    },
+    {
+      "position": 5,
+      "title": "Biết lo khi người khác đang trông vào khoản bạn hứa",
+      "interpretation": "Nếu người khác đã dự tính chi tiêu dựa vào khoản bạn hẹn góp, một nguồn thu kém chắc chắn đáng để bạn bận tâm. Điều có trách nhiệm là nói lại số tiền bạn thực sự lo được khi họ vẫn còn lựa chọn."
+    },
+    {
+      "position": 6,
+      "title": "Giữ lại phần tiền của người không gây ra thiếu hụt",
+      "interpretation": "Khi tiền chung bị hụt, chia đều khoản bù cho mọi người có vẻ công bằng. Nếu thiếu hụt bắt nguồn từ việc một người tự ý chi quá phần đã định, cách chia ấy khiến người giữ đúng thỏa thuận phải trả thay và để việc chi quá tay tiếp diễn."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "1.1"
+  }
+}

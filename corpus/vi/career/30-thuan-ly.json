@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để kết quả công việc kiểm chứng kinh nghiệm của bạn",
+    "coreMeaning": "Càng thạo việc, bạn càng nhanh nhận ra cách giải quyết quen thuộc. Điều giữ cho kinh nghiệm ấy còn hữu ích là bạn chịu nghe cả những người gặp khó khi làm theo cách của mình. Nếu họ vẫn phải sửa đi sửa lại mới dùng được kết quả bạn giao, chính phần việc phải làm lại ấy cho bạn biết cách làm cũ còn thiếu gì.",
+    "shadow": "Khi đã bỏ nhiều công sức vào một cách làm, bạn dễ kể vanh vách những lần nó thành công. Nếu lần nào kết quả kém bạn cũng quy cho người thực hiện, chẳng mấy ai còn muốn báo cho bạn biết chỗ vướng.",
+    "distilledWisdom": "Kinh nghiệm còn giúp bạn tiến bộ khi bạn chịu nhìn vào cả những kết quả trái với dự tính của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thạo việc chưa đủ để hẹn ngày hoàn thành",
+      "interpretation": "Khi mới nhận một việc có nhiều người cùng góp sức, bạn thường biết rõ nhất phần mình làm. Điều đáng học từ người đã làm qua là những chỗ công việc phải chờ nhau. Bỏ qua chúng, bạn dễ hứa sớm hơn khả năng của cả nhóm."
+    },
+    {
+      "position": 2,
+      "title": "Giúp người cùng làm tự nhận ra thế nào là đạt",
+      "interpretation": "Khi bạn nhìn ra một chỗ chưa đạt, điều người cùng làm cần hiểu là nó ảnh hưởng thế nào đến người dùng kết quả. Chỉ ra được mối liên hệ ấy, bạn giúp họ tự đánh giá phần việc của mình kể cả khi bạn vắng mặt."
+    },
+    {
+      "position": 3,
+      "title": "Khi sức làm việc giảm, kinh nghiệm vẫn đáng giá",
+      "interpretation": "Khi không còn kham nổi khối lượng việc như trước, bạn dễ thấy mình kém hữu ích. Kinh nghiệm giúp bạn nhận ra một sai sót từ lúc còn dễ sửa vẫn đáng giá, dù phần đóng góp ấy khó đếm bằng số việc làm xong."
+    },
+    {
+      "position": 4,
+      "title": "Làm quá nhanh dễ mất nhiều công sửa lại",
+      "interpretation": "Muốn sớm chứng tỏ một ý tưởng có ích, bạn dễ thúc mọi người làm thật nhiều ngay khi mới có kết quả đầu tiên. Nếu chẳng ai còn thời gian xem chỗ nào đang làm sai, càng tăng tốc bạn càng nhân lên phần việc phải sửa."
+    },
+    {
+      "position": 5,
+      "title": "Biết lo cho người đang chờ phần việc của bạn",
+      "interpretation": "Một lời hẹn của bạn có thể là căn cứ để người khác nhận việc tiếp theo. Khi thấy mình khó giữ hẹn, nỗi lo ấy có ích nếu bạn chịu xét lại tiến độ và báo đúng khả năng khi họ còn kịp điều chỉnh."
+    },
+    {
+      "position": 6,
+      "title": "Người phát hiện sai sót chưa chắc là người gây ra nó",
+      "interpretation": "Lỗi thường lộ ra ở khâu cuối, nơi có người phải đứng ra giải thích. Nếu bạn chỉ trách người vừa phát hiện lỗi, chỗ gây lỗi vẫn còn nguyên. Tìm ra quyết định dẫn đến sai sót giúp bạn sửa đúng cách làm và tránh trách oan người báo tin."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "1.1"
+  }
+}
