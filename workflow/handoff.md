@@ -1,7 +1,7 @@
-# 15 · Địa Sơn Khiêm · v1.1
+# 16 · Lôi Địa Dự · v1.1
 
-Lượt 0 · PASS G1–G8 · Hoàn thành 15/64. Claim 59d39e7d05de4f7a080fa2fe23d2cebb86a1b261.
+Lượt 0 · PASS G1–G8 · Hoàn thành 16/64. Claim 58dd5fcba3ab3ad6c770deb649f2c21ed2a073d7.
 
-Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/15-dia-son-khiem.json. [Nhật ký](review-log/15.md) có bảng 36 ô và bằng chứng kiểm định. Đã làm rõ ranh giới ngăn hại ở self/5 và tác động của việc lắng nghe lên lựa chọn ở life-path/4. Không còn lỗi cần sửa.
+Sáu bản tại corpus/vi/{career,love,family,finance,self,life-path}/16-loi-dia-du.json. Không còn lỗi cần sửa ở quẻ 16. [Nhật ký và rà nhóm 09–16](review-log/16.md) ghi hai cặp cũ cần lưu ý khi rà riêng (11/5 và 15/4 Tài chính, 10/6 và 15/6 Tình yêu). Giữ nguyên các bản trước.
 
-Hàng đợi vẫn bật. Quẻ 16 chờ tín hiệu từ Actions. Rà chéo nhóm 09–16 tại quẻ 16. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md.
+Hàng đợi vẫn bật. Quẻ 17 chờ tín hiệu từ Actions. Quẻ 20 ghép theo số và dùng tên JSON theo sources/README.md. Rà nhóm 17–24 tại quẻ 24.

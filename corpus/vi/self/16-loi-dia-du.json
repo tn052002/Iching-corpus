@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra điều khiến bạn muốn làm lại vào ngày mai",
+    "coreMeaning": "Có những việc bạn từng phải ép mình làm, đến khi thấy vui lại muốn tự mình tiếp tục. Niềm vui ấy đáng để bạn chú ý. Khi nhận ra điều mình thích ngay trong lúc làm, bạn có lý do để trở lại với thói quen ấy cả vào những ngày không còn cảm giác mới mẻ.",
+    "shadow": "Một ngày đầy hứng khởi dễ khiến bạn tin rằng từ nay mình sẽ luôn siêng năng như thế. Nếu lấy sức của ngày ấy làm chuẩn, bạn dễ tự trách mình lười mỗi khi chỉ làm được một phần rồi nản lòng bỏ hẳn.",
+    "distilledWisdom": "Điều bạn thích trong lúc làm giúp bạn giữ một thói quen lâu hơn niềm vui lúc mới bắt đầu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội kể rằng bạn đã bỏ được một thói quen",
+      "interpretation": "Một lần cưỡng lại được sức cám dỗ dễ khiến bạn muốn kể ngay cho mọi người biết mình đã thay đổi. Niềm tự hào đến quá sớm dễ làm bạn mất cảnh giác trước hoàn cảnh vẫn khiến mình lặp lại thói quen cũ."
+    },
+    {
+      "position": 2,
+      "title": "Biết lúc mình đã đủ giữa cuộc vui",
+      "interpretation": "Khi mọi người vẫn đang say sưa, bạn dễ mượn sự hào hứng của họ để gạt đi cảm giác mệt của mình. Nhận ra mình đã bắt đầu cáu vì quá sức giúp bạn dừng đúng lúc dù cuộc vui chưa tàn."
+    },
+    {
+      "position": 3,
+      "title": "Khi bạn phải nhìn phản ứng của người khác mới thấy vui",
+      "interpretation": "Lời khen của người bạn kính trọng dễ làm một việc bình thường trở nên thú vị. Nếu họ vừa thôi chú ý thì bạn cũng hết muốn làm, điều khiến bạn thích thú có khi là cảm giác được họ nhìn nhận."
+    },
+    {
+      "position": 4,
+      "title": "Cùng rèn một thói quen mà không lệ thuộc người khởi xướng",
+      "interpretation": "Sự hào hứng của bạn có thể khiến người khác muốn cùng rèn một thói quen. Khi đôi bên đều coi trọng việc hiểu mình, việc bạn kể thật cả những lần bỏ dở giúp người kia nhìn lại chỗ mình hay nản thay vì chỉ cố theo kịp bạn."
+    },
+    {
+      "position": 5,
+      "title": "Khi ai cũng trông chờ bạn làm họ vui",
+      "interpretation": "Bạn vẫn khiến mọi người bật cười nhưng đã lâu không thấy mình vui. Nếu cứ hễ buồn là bạn lại pha trò, điều đáng hiểu là vì sao bạn thấy khó để người khác nhận ra nỗi buồn của mình."
+    },
+    {
+      "position": 6,
+      "title": "Khi bạn muốn dừng mà vẫn cố vui thêm",
+      "interpretation": "Nếu lần nào tự nhủ chỉ thêm một chút bạn cũng đi quá giới hạn rồi hối tiếc, thú vui ấy đang chi phối cách bạn dùng thời gian. Dù đã nhiều lần chiều theo thôi thúc ấy, bạn vẫn có quyền dừng ngay khi còn thích."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "1.1"
+  }
+}

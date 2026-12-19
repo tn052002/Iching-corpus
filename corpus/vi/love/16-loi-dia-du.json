@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều khiến cả hai muốn dành thời gian cho nhau",
+    "coreMeaning": "Niềm vui khi ở bên một người khiến bạn muốn hiểu họ hơn và chủ động tìm dịp gần nhau. Tình cảm có cơ sở để lớn lên khi cả hai cùng dành chỗ cho nhau trong cuộc sống. Điều đáng quý ở một lời hẹn là sau phút háo hức, mỗi người vẫn nhớ điều người kia mong đợi và thu xếp để có mặt như đã hứa.",
+    "shadow": "Một lần rất hợp ý dễ khiến bạn tin rằng người ấy cũng muốn gắn bó như mình. Khi đã mải hình dung tương lai chung, bạn dễ nghe một lời bày tỏ niềm vui như lời đồng ý đi xa hơn.",
+    "distilledWisdom": "Niềm vui đưa hai người đến gần nhau, còn sự gắn bó cần cả hai tự nguyện vun đắp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội khoe điều hai người chưa cùng quyết định",
+      "interpretation": "Một cử chỉ âu yếm có thể làm bạn vui đến mức muốn kể với mọi người rằng chuyện hai người đã chắc chắn. Khi bạn nói thay lòng người ấy, họ dễ thấy mình phải giữ một lời hứa chưa từng nói ra."
+    },
+    {
+      "position": 2,
+      "title": "Lời vun vào không thay được ý muốn của hai người",
+      "interpretation": "Khi ai cũng mừng vì thấy hai người đẹp đôi, bạn dễ ngại làm mọi người hụt hẫng. Nếu một trong hai còn chưa muốn tiến xa hơn, nói rõ ngay sẽ tránh để sự háo hức của người ngoài thành sức ép lên cả hai."
+    },
+    {
+      "position": 3,
+      "title": "Khi bạn chỉ vui nếu người ấy hài lòng",
+      "interpretation": "Được người ấy tán thưởng khiến bạn thấy mình đáng yêu. Nhưng nếu mỗi lần bày tỏ sở thích bạn đều nhìn sắc mặt họ để đổi ý, dần dần chính bạn cũng khó biết mình thích gì khi ở bên nhau."
+    },
+    {
+      "position": 4,
+      "title": "Niềm vui khi gần nhau cần chỗ cho cả hai góp phần",
+      "interpretation": "Sức cuốn hút của một người dễ khiến người kia vui vẻ chiều theo mọi ý muốn. Khi cả hai cùng muốn có thời gian thật sự dành cho nhau, mỗi người đều được đề nghị điều mình thích và được từ chối điều mình thấy gượng ép."
+    },
+    {
+      "position": 5,
+      "title": "Vẫn ở bên nhau mà ngại kể nhau nghe chuyện vui",
+      "interpretation": "Nếu bạn thường tìm người khác để kể tin vui vì sợ người mình yêu lại dửng dưng, điều đáng nhìn lại là sự xa cách ấy bắt đầu từ đâu. Hai người vẫn có thể gặp nhau đều đặn dù đã từ lâu chẳng còn háo hức mong đến lúc gặp nhau."
+    },
+    {
+      "position": 6,
+      "title": "Khi niềm vui được theo đuổi làm người kia nuôi hy vọng",
+      "interpretation": "Cảm giác được mong nhớ dễ khiến bạn tiếp tục đáp lại bằng những lời thân mật dù biết mình không muốn gắn bó thêm. Ngay cả khi đã để người ấy hy vọng quá lâu, bạn vẫn có thể nói thật và thôi hứa hẹn điều mình không muốn."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "1.1"
+  }
+}

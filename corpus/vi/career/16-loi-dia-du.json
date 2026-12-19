@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi ý tưởng hay khiến mọi người muốn bắt tay vào việc",
+    "coreMeaning": "Có những ý tưởng vừa nói ra đã khiến người nghe muốn góp sức. Đó là lúc bạn dễ tìm được người cùng làm, kể cả với những việc khó mà trước đây ai cũng ngại. Sự hào hứng ấy có chỗ dựa khi mỗi người hiểu công việc của mình sẽ giúp ích cho ai và tự nguyện nhận phần trách nhiệm để làm ra kết quả ấy.",
+    "shadow": "Ai cũng thích bàn về thành quả, nhưng đến phần việc khó lại chẳng ai nhận. Nếu chỉ nghe những lời hưởng ứng, bạn dễ hứa một kết quả mà người cùng làm chưa hề đồng ý chịu trách nhiệm.",
+    "distilledWisdom": "Lòng nhiệt tình với một ý tưởng thể hiện rõ nhất ở phần việc khó bạn sẵn lòng đảm đương."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng kể về cơ hội mới như một thành tích",
+      "interpretation": "Được mời làm một việc đáng tự hào dễ khiến bạn thấy mình đã chứng tỏ được năng lực. Mải kể về sự tín nhiệm vừa nhận, bạn dễ xem nhẹ phần chuẩn bị để làm tròn việc người ta tin cậy giao cho mình."
+    },
+    {
+      "position": 2,
+      "title": "Biết lúc nên từ chối một lời mời cùng làm",
+      "interpretation": "Khi ai cũng tin một việc sẽ thành, bạn dễ nhận lời theo số đông. Nếu đã biết mình không đủ thời gian để làm kỹ phần quyết định chất lượng, nói rõ ngay giúp người cùng làm còn kịp tìm cách khác."
+    },
+    {
+      "position": 3,
+      "title": "Khi lời khen quyết định việc nào đáng làm",
+      "interpretation": "Nếu bạn chỉ hào hứng với phần việc được người giao việc chú ý, những sai sót họ khó nhìn thấy dễ bị bỏ qua. Có những lỗi dù sửa xong chẳng được ai khen, bạn vẫn giúp người dùng đỡ mất hàng giờ xoay xở."
+    },
+    {
+      "position": 4,
+      "title": "Để người cùng làm thấy công sức của mình có ích",
+      "interpretation": "Uy tín của bạn có thể khiến nhiều người muốn tham gia. Khi hiểu người nhận kết quả cần gì và vì sao phải giữ một chuẩn chất lượng chung, họ có lý do để tự mình làm cho tốt cả khi bạn vắng mặt."
+    },
+    {
+      "position": 5,
+      "title": "Vẫn được trọng dụng mà dần mất hứng làm việc",
+      "interpretation": "Nếu ai cũng tìm đến bạn để giải quyết cùng một vướng mắc, cảm giác được cần đến dễ che khuất sự mệt mỏi kéo dài. Điều đáng xem lại là vì sao bạn luôn phải chữa lỗi mà chẳng còn dịp cải thiện cách làm."
+    },
+    {
+      "position": 6,
+      "title": "Khi việc mới cuốn bạn khỏi những việc đã nhận",
+      "interpretation": "Cái thú bắt đầu việc mới dễ khiến bạn liên tục nhận thêm trong lúc người khác chờ bạn làm xong phần đã hứa. Dù đã để nhiều việc dở dang, bạn vẫn có thể ngừng nhận thêm để dành sức cho những cam kết ấy."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "1.1"
+  }
+}
