@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn phải dốc hết sức để giữ bình tĩnh",
+    "coreMeaning": "Có lúc bạn phải dồn hết sức để giữ bình tĩnh trước một chuyện khó chịu. Nếu sau đó chỉ một va chạm nhỏ cũng khiến bạn nổi nóng, khả năng tự chủ của bạn đang chịu sức ép lớn. Điều đáng quan tâm khi ấy là bạn có đủ thời gian nguôi đi và hồi sức giữa những lần phải kiềm chế hay không.",
+    "shadow": "Vì vẫn giữ được vẻ điềm tĩnh trước mặt mọi người, bạn dễ bỏ qua cảm giác căng thẳng kéo dài khi ở một mình. Càng quen ép mình chịu thêm, bạn càng khó nhận ra lúc mình sắp mất bình tĩnh.",
+    "distilledWisdom": "Biết tự chủ bao gồm cả nhận ra khi nào bạn cần được nghỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra cơn nóng từ lúc giọng mình đổi khác",
+      "interpretation": "Trước một chuyện dễ khiến bạn mất bình tĩnh, giọng nói gấp hơn thường ngày có thể báo hiệu bạn đang căng lên. Một khoảng ngừng ngắn khi ấy giúp bạn tránh buột miệng nói điều mình sẽ ân hận."
+    },
+    {
+      "position": 2,
+      "title": "Niềm vui cũ có thể trở lại ở nhịp độ khác",
+      "interpretation": "Sau một thời gian mệt mỏi, điều từng khiến bạn say mê đôi khi lại thành gánh nặng vì bạn đòi mình làm tốt như xưa. Khi được làm theo sức hiện tại, bạn có cơ hội tìm lại niềm vui từng khiến mình bắt đầu."
+    },
+    {
+      "position": 3,
+      "title": "Kỷ luật mất tác dụng khi bạn phải bớt ngủ",
+      "interpretation": "Nếu đã khó tập trung vì thiếu ngủ mà vẫn thức khuya để ép mình hoàn thành thêm một việc, bạn đang làm yếu chính khả năng giữ kỷ luật. Càng mệt, bạn càng khó làm theo điều mình đã định."
+    },
+    {
+      "position": 4,
+      "title": "Giữ khoảng nghỉ vừa giúp bạn lấy lại sức",
+      "interpretation": "Khi có thời gian nghỉ đều đặn, bạn dễ nhận ra cảm xúc của mình trước khi phản ứng. Lấp kín khoảng nghỉ ấy bằng nhiều mục tiêu rèn luyện cùng lúc dễ khiến bạn lại cáu gắt vì lúc nào cũng phải cố."
+    },
+    {
+      "position": 5,
+      "title": "Hứng khởi trong chốc lát dễ che đi sự mệt mỏi",
+      "interpretation": "Có ngày bạn hào hứng đến mức làm liền một mạch những việc đã bỏ dở. Nếu sau đó bạn lại mệt rã rời và khó tập trung vào việc thường ngày, cảm giác phấn chấn đã che đi phần sức còn thiếu."
+    },
+    {
+      "position": 6,
+      "title": "Bạn không cần nén hết nỗi buồn để tỏ ra vững vàng",
+      "interpretation": "Có lúc bạn gác nỗi buồn riêng sang một bên để đủ bình tĩnh lo việc cần làm. Sự cố gắng ấy đáng quý, nhưng nếu cứ buộc mình phải ổn, bạn dễ mất cả khả năng nhận ra mình đang cần được an ủi."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi trả đủ hôm nay làm hụt tiền ngày mai",
+    "coreMeaning": "Bạn vẫn có thể trả đủ mọi khoản đến hạn trong khi khả năng chi trả đang yếu đi. Dấu hiệu đáng lưu ý là mỗi lần trả xong, bạn lại phải lấy tiền dành cho sinh hoạt thiết yếu để bù vào khoản kế tiếp. Một nghĩa vụ lớn cần được cân nhắc theo nguồn tiền thực sự còn lại sau những chi phí bạn không thể bỏ.",
+    "shadow": "Một khoản chi lớn chưa chắc làm bạn khốn đốn nếu đã có tiền dành riêng cho nó. Rủi ro khó thấy hơn nằm ở những khoản thiếu nhỏ lặp đi lặp lại, âm thầm rút cạn số tiền bảo vệ bạn khi nguồn thu gián đoạn.",
+    "distilledWisdom": "Sức gánh tài chính còn thể hiện ở phần tiền bạn giữ được cho những nhu cầu thiết yếu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Vài ngày lệch giữa thu và chi cũng đáng tính",
+      "interpretation": "Trước một khoản phải trả lớn, tiền bạn chắc chắn sẽ nhận vẫn có thể về sau ngày đến hạn. Một khoản nhỏ dành cho quãng chờ ấy giúp bạn tránh phải vay gấp dù tổng thu vẫn đủ bù chi."
+    },
+    {
+      "position": 2,
+      "title": "Một kỹ năng cũ có thể đem lại thu nhập mới",
+      "interpretation": "Một kỹ năng từng giúp bạn kiếm sống có thể đáp ứng một nhu cầu mà trước đây bạn chưa nghĩ đến. Nguồn thu ấy chỉ có cơ hội bền nếu số tiền thu về đủ trang trải công sức và chi phí bỏ ra."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để khoản phải trả ăn vào vốn kiếm sống",
+      "interpretation": "Nếu bạn đã phải dùng cả tiền cần để duy trì công việc mới trả đủ các khoản đến hạn, nhận thêm nghĩa vụ có thể làm hụt nguồn thu sau này. Khi ấy, càng cố xoay tiền trả, bạn càng mất khả năng kiếm lại số tiền ấy."
+    },
+    {
+      "position": 4,
+      "title": "Giữ lại phần dư khi chi phí thường xuyên giảm",
+      "interpretation": "Khi một khoản chi thường xuyên giảm xuống, phần tiền dôi ra giúp bạn ứng phó tốt hơn với những tháng thu ít. Nếu đem cả phần dư ấy cam kết cho nhiều khoản mới, bạn lại khó xoay xở ngay khi thu nhập thay đổi."
+    },
+    {
+      "position": 5,
+      "title": "Một khoản tiền về chưa làm nguồn thu ổn định",
+      "interpretation": "Số dư tăng sau một lần nhận tiền dễ khiến bạn thấy mình đã qua lúc túng thiếu. Nếu thu nhập thông thường vẫn không đủ cho những khoản chi lặp lại, số tiền ấy chỉ giúp bạn bù thiếu được một thời gian."
+    },
+    {
+      "position": 6,
+      "title": "Giúp người khác bằng tiền cũng có giới hạn",
+      "interpretation": "Có lúc bạn chấp nhận dùng đến tiền dự phòng để giúp một người qua cơn khó. Dù việc ấy chính đáng, bạn vẫn còn ít tiền hơn để xoay xở khi gặp bất trắc. Lòng tốt không đòi bạn phải cho đến đồng cuối cùng."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi cả nhà chỉ còn trông vào một người",
+    "coreMeaning": "Có lúc việc nhà dồn dập và bạn là người thuận tiện nhất để đứng ra lo liệu. Nếu mọi việc từ lớn đến nhỏ đều phải chờ bạn, chỉ cần bạn vắng mặt là việc chăm sóc người thân đã bị gián đoạn. Lúc ấy, cả nhà cần thay đổi cách chia trách nhiệm để những việc thiết yếu vẫn có người lo khi bạn cần nghỉ.",
+    "shadow": "Biết rõ từng người cần gì khiến bạn dễ nghĩ tự tay làm sẽ nhanh hơn. Càng ít có dịp đảm đương việc chung, những người khác càng khó thay bạn vào chính lúc gia đình cần họ nhất.",
+    "distilledWisdom": "Cách chăm lo bền vững cho gia đình cũng dành chỗ cho người chăm được nghỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lời báo sớm giúp người thân khỏi lỡ việc",
+      "interpretation": "Khi nhận lo một việc quan trọng trong nhà, bạn cần tính cả khả năng mình đến muộn hoặc không làm kịp. Biết sớm một thay đổi nhỏ, người thân còn đủ thời gian thu xếp người thay."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nếp hỏi han bằng cách hợp với nhau hơn",
+      "interpretation": "Một nếp hỏi han từng gắn kết cả nhà đôi khi thưa dần vì nhịp sống của mỗi người đã khác. Nếu ai cũng còn muốn biết tin nhau, đổi thời điểm hoặc cách liên lạc cho vừa sức có thể làm sống lại sự thân tình ấy."
+    },
+    {
+      "position": 3,
+      "title": "Ôm thêm việc nhà dễ khiến bạn bỏ sót việc thiết yếu",
+      "interpretation": "Khi đã mệt đến mức hay quên những việc người thân trông cậy, bạn càng khó chăm lo chu đáo nếu cứ nhận thêm. Cố làm thay cả phần người khác đủ sức đảm đương dễ khiến chính việc thiết yếu trong nhà bị bỏ quên."
+    },
+    {
+      "position": 4,
+      "title": "Chia việc nhà để người chăm lo có lúc nghỉ",
+      "interpretation": "Khi người thân đã tự lo được một phần việc chung, bạn mới có dịp nghỉ và chăm sóc những người cần mình nhất. Nếu cả nhà lập tức giao thêm nhiều việc khác cho bạn, cách chia mới chỉ đổi tên phần việc bạn gánh."
+    },
+    {
+      "position": 5,
+      "title": "Trong nhà hết tranh cãi chưa hẳn việc chung đã ổn",
+      "interpretation": "Cả nhà có thể thôi tranh cãi về việc ai sẽ chăm lo cho người thân vì một người đã lặng lẽ nhận hết. Nếu người ấy vẫn không dám nghỉ một ngày, sự yên ổn trong nhà còn rất mong manh."
+    },
+    {
+      "position": 6,
+      "title": "Người hết lòng vì gia đình cũng có đời riêng",
+      "interpretation": "Có lúc người thân thật sự cần bạn và bạn chọn gác lại dự định của mình để chăm lo cho họ. Điều bạn bỏ lỡ vẫn đáng được cả nhà nhìn nhận. Tình nghĩa gia đình không đòi ai phải hy sinh đến kiệt sức."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "1.1"
+  }
+}

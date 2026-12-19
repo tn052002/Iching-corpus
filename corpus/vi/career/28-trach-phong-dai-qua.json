@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi giữ đúng hẹn bắt đầu làm giảm chất lượng công việc",
+    "coreMeaning": "Có những việc quan trọng đòi hỏi bạn dồn sức trong một thời gian ngắn. Nhưng nếu lần nào muốn giao đúng hẹn bạn cũng phải bỏ qua phần kiểm tra cần thiết, khối lượng công việc đã vượt quá khả năng bảo đảm chất lượng. Khi ấy, điều cần thay đổi là phạm vi bạn nhận làm hoặc cách phân chia công việc.",
+    "shadow": "Người khác thấy bạn vẫn hoàn thành công việc nên có lý do để tiếp tục trông cậy vào bạn. Chính bạn cũng dễ quên những lần phải vội vàng sửa lỗi sau khi giao. Đến khi uy tín bị ảnh hưởng, cái giá của việc nhận quá sức mới hiện rõ.",
+    "distilledWisdom": "Chữ tín nằm cả ở chất lượng bạn giữ được sau khi nhận lời."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chừa thời gian sửa sai khi hẹn ngày giao việc",
+      "interpretation": "Một sai sót nhỏ dễ làm lỡ cả việc lớn nếu bạn chỉ kịp phát hiện vào phút cuối. Khoảng thời gian dành cho việc kiểm tra và sửa lại cũng thuộc về thời gian cần để hoàn thành công việc."
+    },
+    {
+      "position": 2,
+      "title": "Cách làm mới có thể mở đường cho tay nghề cũ",
+      "interpretation": "Khi cách làm quen thuộc không còn cho kết quả như trước, kinh nghiệm của bạn vẫn còn giá trị. Một cách làm mới đáng theo đuổi nếu nó giúp bạn dùng được sở trường vào phần việc đang gặp khó."
+    },
+    {
+      "position": 3,
+      "title": "Càng giỏi xoay xở càng dễ nhận việc quá sức",
+      "interpretation": "Nếu những việc bạn đã nhận bắt đầu phải làm đi làm lại vì thiếu tập trung, nhận thêm việc chỉ khiến thời gian sửa lỗi tăng lên. Đến một lúc, chính những việc bạn vốn làm giỏi cũng khó đạt yêu cầu."
+    },
+    {
+      "position": 4,
+      "title": "Có người chia việc, đừng vội nhận thêm đầu việc",
+      "interpretation": "Khi có người đảm đương được một phần trách nhiệm, bạn mới có thời gian làm kỹ những khâu từng bị bỏ sót. Nếu dùng ngay khoảng thời gian ấy để theo đuổi thêm nhiều mục tiêu, chất lượng công việc vẫn bấp bênh."
+    },
+    {
+      "position": 5,
+      "title": "Kết quả khá lên nhờ làm bù chưa chắc đã bền",
+      "interpretation": "Một đợt làm thêm có thể giúp bạn giải quyết hết việc tồn đọng. Muốn biết cách làm đã hiệu quả hơn chưa, hãy nhìn khối lượng công việc bạn hoàn thành trong giờ làm bình thường mà vẫn giữ đúng chất lượng."
+    },
+    {
+      "position": 6,
+      "title": "Tinh thần trách nhiệm không đo bằng số đêm thức trắng",
+      "interpretation": "Có lúc bạn chấp nhận mất một đêm nghỉ để giữ lời với người đang trông cậy vào mình. Việc ấy đáng quý. Sự mệt mỏi làm giảm khả năng phán đoán hôm sau cũng là một phần cái giá của quyết định ấy."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "1.1"
+  }
+}
