@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi sức làm việc không còn đủ cho mọi lời hứa",
+    "coreMeaning": "Khi thời gian và sức người đều giảm, cố giữ nguyên khối lượng công việc dễ khiến bạn làm dở cả việc người khác đang trông cậy nhất. Điều đáng giữ là khả năng làm đến nơi đến chốn phần mình đã nhận. Nếu muốn kịp hạn mà phải bỏ qua cả những khâu quyết định chất lượng, đã đến lúc bạn bàn lại điều mình có thể đảm đương.",
+    "shadow": "Vì sợ bị đánh giá thấp khi phải bớt việc, bạn dễ nhận lời dù biết mình khó làm tròn. Người khác vẫn dựa vào lời hẹn ấy để sắp xếp công việc của họ, nên cái giá của việc giữ thể diện cho bạn lại do nhiều người cùng chịu.",
+    "distilledWisdom": "Lời hẹn của bạn chỉ có giá trị khi người nhận còn dùng được kết quả bạn giao."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Công việc vẫn xong nhưng thời gian soát lại cứ ngắn dần",
+      "interpretation": "Có những sai sót bạn vẫn kịp nhận ra nhờ được nhìn lại việc mình làm. Khi lần nào bạn cũng phải giao ngay cho kịp, một phần quan trọng giúp bạn làm việc đáng tin cậy đã mất đi, dù chưa ai phàn nàn."
+    },
+    {
+      "position": 2,
+      "title": "Một lỗi được bỏ qua dễ thành cách làm chung",
+      "interpretation": "Khi bạn biết một phần việc chưa đạt mà vẫn coi là xong, người làm tiếp phải bù vào chỗ thiếu. Nếu lần nào họ cũng tự sửa cho kịp, cách làm thiếu sót ấy dần được mọi người mặc nhiên chấp nhận."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận công người khác dù xung quanh ai cũng làm vậy",
+      "interpretation": "Ở nơi người ta quen nhận hết công lao về mình, nói rõ phần mình làm có vẻ thiệt thòi. Nhưng người từng góp sức với bạn khó lòng tiếp tục tin bạn nếu chính bạn cũng xóa đi phần đóng góp của họ."
+    },
+    {
+      "position": 4,
+      "title": "Giao đúng hạn vẫn có thể làm lỡ việc",
+      "interpretation": "Khi người nhận phải làm lại mới dùng được kết quả bạn giao, công việc của họ đã bị ảnh hưởng. Viện vào ngày hoàn tất để coi như mình đã làm tròn trách nhiệm chỉ khiến phần thiệt hại ấy tiếp tục rơi vào người khác."
+    },
+    {
+      "position": 5,
+      "title": "Dành sức cho phần việc nhiều người đang chờ",
+      "interpretation": "Khi không còn đủ người làm hết mọi việc, ai cũng muốn giữ phần mình được đánh giá cao. Việc cần ưu tiên đôi khi ít được ghi nhận nhưng nếu bỏ dở, những người khác cũng không thể hoàn thành trách nhiệm của họ."
+    },
+    {
+      "position": 6,
+      "title": "Một việc có thể kết thúc, tay nghề vẫn theo bạn",
+      "interpretation": "Có những công việc chỉ còn duy trì được nếu bạn bỏ hết thời gian trau dồi nghề. Khi cách làm cũ đã hết đất dụng võ, điều đáng giữ là khả năng giải quyết những vấn đề mà người khác vẫn cần đến bạn."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "1.1"
+  }
+}

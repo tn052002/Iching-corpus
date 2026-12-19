@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi mức sống cũ ăn dần vào tiền dự phòng",
+    "coreMeaning": "Nếu tiền thu về không còn đủ cho những khoản vẫn chi, bạn vẫn có thể sống như cũ một thời gian nhờ tiền để dành. Cái mất đi trước tiên là khả năng xoay xở khi có việc bất ngờ. Một khoản chi từng vừa sức cần được cân nhắc lại khi nó bắt đầu lấn vào phần tiền bảo đảm những nhu cầu thiết yếu.",
+    "shadow": "Vì tiếc công sức đã bỏ ra để có được mức sống hôm nay, bạn dễ coi việc bớt đi một tiện nghi là bước lùi. Nhưng giữ tiện nghi ấy bằng tiền dự phòng lại khiến bạn dễ lâm vào thế phải vay khi có việc gấp.",
+    "distilledWisdom": "Mức chi còn vừa sức khi bạn vẫn lo được việc thiết yếu nếu nguồn thu bị gián đoạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoản dư teo lại trước khi bạn thấy thiếu tiền",
+      "interpretation": "Bạn vẫn trả đủ các khoản đến hạn, nhưng số tiền còn lại sau mỗi lần thu xếp chi tiêu ngày càng ít. Khả năng chịu một khoản phát sinh đã giảm ngay cả khi bạn chưa phải đụng đến tiền để dành."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để tiền dự phòng thành nguồn chi thường xuyên",
+      "interpretation": "Một lần dùng tiền để dành bù vào tháng thiếu hụt dễ khiến bạn thấy mức chi cũ vẫn ổn. Khi tháng nào cũng phải bù thêm, khoản dành cho lúc bất trắc dần trở thành một phần mặc định trong chi tiêu hằng ngày."
+    },
+    {
+      "position": 3,
+      "title": "Đừng mặc nhiên để người khác gánh phần thua thiệt",
+      "interpretation": "Dù những người quanh bạn quen hứa trả tiền trước khi biết mình có đủ khả năng hay chưa, bạn vẫn có lý do để giữ nguyên tắc riêng. Khi bạn hẹn trả bằng một khoản thu chưa chắc có, người chờ tiền cũng phải chịu rủi ro ấy."
+    },
+    {
+      "position": 4,
+      "title": "Khi tiền chi cho nhu cầu thiết yếu đã thiếu",
+      "interpretation": "Nếu bạn phải khất một khoản đến hạn mới đủ tiền sinh hoạt, khó khăn đã ảnh hưởng trực tiếp đến khả năng thanh toán. Số tiền còn trong tay dễ khiến bạn yên tâm nhầm nếu quên rằng một phần đã phải dành để trả khoản vừa khất."
+    },
+    {
+      "position": 5,
+      "title": "Khi tiền eo hẹp, đừng dồn phần thiếu cho một người",
+      "interpretation": "Khi số tiền dành cho các khoản chi chung giảm đi, ai cũng có lý do để giữ phần chi riêng của mình. Việc chia lại mức đóng góp cần tính đến khả năng trang trải nhu cầu thiết yếu của từng người, kể cả người vẫn thường đứng ra bù phần thiếu."
+    },
+    {
+      "position": 6,
+      "title": "Giữ khả năng kiếm sống khi một nguồn thu mất dần",
+      "interpretation": "Khi bạn phải bỏ ra gần hết số tiền kiếm được chỉ để duy trì một nguồn thu, phần còn lại khó đủ nuôi sống bạn. Điều đáng giữ là phương tiện và tay nghề còn giúp bạn tạo thu nhập ngay cả khi nguồn thu cũ không còn."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "1.1"
+  }
+}

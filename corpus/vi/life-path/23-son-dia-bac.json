@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi con đường cũ không còn chỗ dựa",
+    "coreMeaning": "Có những con đường bạn chọn vì từng có đủ thời gian, sức lực và người đồng hành để đi đến cùng. Khi những điều kiện ấy mất dần, cố đạt cho bằng được từng mốc đã định dễ khiến bạn phải hy sinh chính điều mình theo đuổi. Một hướng đi còn đáng giữ khi nó vẫn cho bạn sống theo những giá trị đã khiến bạn chọn nó.",
+    "shadow": "Càng tiếc những năm đã bỏ ra, bạn càng dễ tin rằng đổi hướng sẽ khiến quãng đời ấy mất hết ý nghĩa. Để chứng minh lựa chọn ngày trước là đúng, bạn có nguy cơ đánh đổi cả tự do lựa chọn trong những năm tới.",
+    "distilledWisdom": "Một con đường có thể khép lại mà lý do khiến bạn lên đường vẫn còn đáng theo đuổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Điều bạn coi trọng nhất còn bao nhiêu chỗ trong đời?",
+      "interpretation": "Một hướng sống có thể vẫn nguyên vẹn trong dự định dù bạn ngày càng ít có thời gian dành cho nó. Khi điều bạn coi trọng nhất chỉ còn được làm vào những lúc rảnh hiếm hoi, nền tảng của lựa chọn ấy đã yếu đi."
+    },
+    {
+      "position": 2,
+      "title": "Một lần hoãn dễ thành cả một lối sống",
+      "interpretation": "Có lúc bạn buộc phải gác lại một nguyện vọng lâu dài vì việc trước mắt. Nếu bất cứ việc gì mới đến cũng đủ để bạn hoãn thêm, dần dần những chuyện cấp bách sẽ định đoạt cách bạn sống cả những năm sau này."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi điều mình tin lấy một chỗ đứng",
+      "interpretation": "Dù nhiều người xem việc từ bỏ nguyên tắc là cái giá đương nhiên để tiến xa, bạn vẫn có quyền từ chối sự đánh đổi ấy. Một chỗ đứng khó còn ý nghĩa khi để giữ nó, bạn phải sống trái với lý do ban đầu mình chọn con đường này."
+    },
+    {
+      "position": 4,
+      "title": "Khi những ràng buộc đã lấy đi quyền lựa chọn",
+      "interpretation": "Nếu chỉ để đi tiếp con đường đã chọn mà bạn không còn được quyết định mình sẽ dành những năm tới cho ai, cho việc gì, cái giá đã hiện rõ. Gọi đó là chút bất tiện nhất thời dễ khiến bạn tiếp tục nhận thêm những ràng buộc tương tự."
+    },
+    {
+      "position": 5,
+      "title": "Khi đổi hướng, tính cả những người cùng đi",
+      "interpretation": "Khi sức bạn không còn đủ cho mọi dự định dài lâu, giữ riêng ước muốn của mình rồi để người khác gánh hết cam kết chung dễ làm cả hai lỡ dở. Một hướng đi bền hơn dành cho mỗi người phần trách nhiệm vừa sức và quyền định đoạt tương lai mình."
+    },
+    {
+      "position": 6,
+      "title": "Giữ điều bạn muốn đóng góp sau một chặng đường",
+      "interpretation": "Có những vai trò đã hết ý nghĩa dù điều khiến bạn nhận lấy chúng vẫn còn đáng làm. Khi thôi đồng nhất mình với một vị trí, bạn dễ nhận ra kinh nghiệm đã tích lũy còn giúp ích cho ai và mở ra hướng sống nào khác."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "1.1"
+  }
+}

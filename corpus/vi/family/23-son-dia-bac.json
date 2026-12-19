@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ sự chăm nom khi nếp nhà phải đổi",
+    "coreMeaning": "Có những nếp nhà duy trì được suốt nhiều năm nhờ một người luôn sẵn lòng thu xếp. Khi người ấy không còn đủ sức, đòi mọi việc vẫn chu tất như xưa dễ lấy mất cả thời gian dành cho người đang cần chăm nom. Điều đáng giữ là lúc một người trong nhà cần giúp, vẫn có người biết và đủ sức đỡ đần.",
+    "shadow": "Bạn quen nhìn vào những dịp cả nhà tề tựu để biết người thân còn gắn bó đến đâu. Vì muốn giữ đủ lệ cũ, bạn dễ bỏ qua chuyện người đứng ra lo cho mọi người cũng đang cần được hỏi han.",
+    "distilledWisdom": "Một nếp nhà đáng giữ khi nó còn giúp người thân chăm lo cho nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ai đang bớt giờ nghỉ để lo việc nhà?",
+      "interpretation": "Nếu người vẫn lo liệu việc chung ngày càng ít được nghỉ ngơi, sự chu tất của gia đình đã phải đánh đổi bằng sức của họ. Đừng chờ đến khi việc nhà dang dở mới để ý người ấy còn gánh được bao nhiêu."
+    },
+    {
+      "position": 2,
+      "title": "Một lần lo thay dễ thành bổn phận lâu dài",
+      "interpretation": "Có lúc bạn không thu xếp được việc nhà và người thân vui lòng làm giúp. Nếu lần sau bạn cứ để họ tự lo, cả nhà dễ quen với ý nghĩ rằng ai đã từng đỡ đần thì phải gánh luôn phần ấy."
+    },
+    {
+      "position": 3,
+      "title": "Chuyện riêng của người thân vẫn cần được giữ kín",
+      "interpretation": "Dù trong nhà ai cũng quen kể cho nhau nghe chuyện riêng của một người, bạn vẫn có thể giữ kín điều họ gửi gắm. Khi biết lời tâm sự của mình sẽ thành chuyện chung, người thân dễ ngại tìm đến bạn cả lúc cần giúp."
+    },
+    {
+      "position": 4,
+      "title": "Khi người cần chăm nom đã phải tự xoay xở",
+      "interpretation": "Nếu một người trong nhà phải tự lo cả những việc đã quá sức vì ai cũng nghĩ có người khác lo rồi, sự chăm sóc đã bị gián đoạn. Người ấy không lên tiếng trách móc chưa hẳn vì họ vẫn xoay xở được."
+    },
+    {
+      "position": 5,
+      "title": "Chia việc nhà theo sức từng người và nhu cầu chung",
+      "interpretation": "Khi cả nhà đều bận, chia đều số việc chưa chắc đã công bằng. Có việc đòi hỏi người lo phải thường xuyên có mặt. Cách phân chia hợp lý vừa bảo đảm người cần giúp được chăm nom, vừa để người gánh việc nặng có lúc nghỉ."
+    },
+    {
+      "position": 6,
+      "title": "Một nếp sum họp có thể qua đi, tình thân vẫn còn",
+      "interpretation": "Khi gia đình khó thu xếp những dịp đông đủ như xưa, điều quý nhất của những lần sum họp vẫn có thể được gìn giữ. Đó là sự thân tình để sau bao ngày xa cách, người thân vẫn thấy tự nhiên khi tìm đến bạn để sẻ chia."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "1.1"
+  }
+}
