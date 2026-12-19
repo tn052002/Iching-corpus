@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tìm lại điều làm cho công việc của bạn có ích",
+    "coreMeaning": "Có lúc bạn làm được nhiều việc hơn trước mà người trông cậy vào bạn vẫn phải tự lo phần họ cần nhất. Muốn đưa công việc trở lại đúng hướng, hãy nhìn xem người nhận làm được gì với kết quả bạn giao. Có khi chỉ cần sửa một chỗ thường khiến họ phải làm lại, công sức của bạn đã bắt đầu có ích như xưa.",
+    "shadow": "Khi kết quả sa sút, bạn dễ muốn làm lại y như thời mình được tín nhiệm nhất. Nếu người nhận đã cần một kết quả khác, càng thành thạo cách làm cũ, bạn càng tốn công làm ra thứ họ chẳng còn dùng được.",
+    "distilledWisdom": "Điều đáng tìm lại trong công việc là giá trị bạn đem đến cho người dùng kết quả của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa sớm chỗ bạn hiểu nhầm về việc đã nhận",
+      "interpretation": "Khi nhận ra mình hiểu khác người giao việc về kết quả cần có, bạn vẫn còn cơ hội sửa ngay phần vừa làm. Càng ngại thừa nhận mình hiểu nhầm, bạn càng khiến những người làm tiếp mất công sửa theo."
+    },
+    {
+      "position": 2,
+      "title": "Niềm vui làm nghề giúp bạn lấy lại phong độ",
+      "interpretation": "Sau một lần làm chưa đạt, bạn dễ nhận thêm việc để chuộc lỗi. Được cùng những người quý tay nghề làm cho thật tốt một việc vừa sức giúp bạn tìm lại niềm vui và sự cẩn thận từng có trong công việc."
+    },
+    {
+      "position": 3,
+      "title": "Vì sao bạn cứ hẹn sớm hơn khả năng hoàn thành?",
+      "interpretation": "Nếu lần nào chậm hẹn bạn cũng làm bù, công việc vẫn xong mà lần sau bạn vẫn dễ trễ. Nhận ra mình thường hứa quá sức vì ngại làm người khác thất vọng giúp bạn biết lúc nào cần nói thật về thời gian cần có."
+    },
+    {
+      "position": 4,
+      "title": "Báo đúng phần việc còn dở dù ai cũng bảo đã xong",
+      "interpretation": "Khi mọi người quen tính việc gần xong là đã xong, bạn dễ báo theo cho thuận. Dù chỉ mình bạn đính chính, người đang chờ kết quả vẫn cần biết phần nào họ có thể bắt tay vào làm tiếp."
+    },
+    {
+      "position": 5,
+      "title": "Sau lời xin lỗi, ai còn phải soát lại công việc của bạn?",
+      "interpretation": "Một lời xin lỗi vì đã để người khác làm lại phần của bạn có sức nặng khi chính bạn sửa chỗ thiếu sót. Về lâu dài, người cùng làm còn nhìn vào việc họ có phải tiếp tục soát hộ bạn mỗi lần nhận kết quả hay không."
+    },
+    {
+      "position": 6,
+      "title": "Làm nhiều hơn khó cứu được một công việc đã lệch hướng",
+      "interpretation": "Khi người nhận liên tục phải làm lại phần bạn giao, tin rằng chỉ cần làm nhanh hơn dễ khiến bạn bỏ qua chỗ mình đã hiểu sai yêu cầu. Càng cố chứng minh năng lực bằng số việc hoàn thành, bạn càng để lại nhiều việc phải sửa."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "1.1"
+  }
+}

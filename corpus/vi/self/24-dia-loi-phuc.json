@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một lần bỏ dở chưa lấy mất thói quen của bạn",
+    "coreMeaning": "Khi bỏ một thói quen tốt đã lâu, bạn dễ thấy phần mình làm được hôm nay quá ít so với trước. Nhưng ngay lần đầu bạn lại dành thời gian cho việc ấy, bạn đã thay đổi cách mình đáp lại cảm giác nản lòng. Khả năng bắt đầu lại ngay cả khi chưa đủ hào hứng cũng đáng quý như những ngày bạn giữ được nếp đều đặn.",
+    "shadow": "Bạn nhớ mình từng làm được nhiều đến đâu rồi lấy mức ấy làm điều kiện để bắt đầu lại. Nếu chính việc ép mình theo một nhịp quá sức từng khiến bạn bỏ dở, quyết tâm bù cho đủ những ngày đã mất dễ làm bạn nản thêm.",
+    "distilledWisdom": "Bạn giữ được một thói quen lâu dài còn nhờ biết quay lại sau những ngày bỏ dở."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để một lần lỡ nhịp thành lý do bỏ luôn",
+      "interpretation": "Chỉ vì vừa bỏ mất một buổi, bạn dễ nghĩ mình đã phá hỏng cả đợt rèn luyện. Trở lại vào dịp gần nhất giúp bạn sửa ngay thói quen đợi đến khi có thể làm thật hoàn hảo mới bắt đầu."
+    },
+    {
+      "position": 2,
+      "title": "Nhớ điều khiến bạn từng thích thú khi tự rèn mình",
+      "interpretation": "Cảm giác có lỗi vì thiếu kỷ luật dễ khiến bạn ép mình làm bù cho thật mệt. Nhớ lại sự thư thái sau những lần tập trung trọn vẹn vào một việc giúp bạn muốn dành thời gian cho việc ấy lần nữa."
+    },
+    {
+      "position": 3,
+      "title": "Mỗi lần bỏ dở hé lộ một chỗ bạn dễ nản",
+      "interpretation": "Nếu cứ đến lúc không còn thấy mình tiến bộ là bạn bỏ cuộc, thêm một lần quyết tâm vẫn khó giúp bạn đi xa hơn. Nhận ra mình lệ thuộc vào cảm giác tiến bộ từng ngày giúp bạn kiên nhẫn hơn trong những quãng chững lại."
+    },
+    {
+      "position": 4,
+      "title": "Giữ giờ nghỉ dù xung quanh ai cũng cố thêm",
+      "interpretation": "Khi ai cũng tự hào vì chịu được mệt, bạn dễ coi việc nghỉ ngơi là dấu hiệu mình thiếu ý chí. Biết mình bắt đầu cáu kỉnh vì thiếu nghỉ ngơi, bạn có lý do để trở về nhịp sinh hoạt riêng dù phải dừng trước mọi người."
+    },
+    {
+      "position": 5,
+      "title": "Bạn còn giữ nếp mới khi đã hết hứng?",
+      "interpretation": "Trong lúc hào hứng, bạn dễ tin lần này mình sẽ khác. Niềm tin vào bản thân trở lại từng chút một qua những ngày bình thường, khi chẳng còn ai khích lệ mà bạn vẫn dành cho thói quen ấy khoảng thời gian đã định."
+    },
+    {
+      "position": 6,
+      "title": "Khi bạn nhất quyết tin mình chỉ thiếu kỷ luật",
+      "interpretation": "Nếu càng ép mình bạn càng hay bỏ dở, niềm tin rằng chỉ cần nghiêm khắc hơn đã đáng để xem lại. Cố chứng tỏ mình có ý chí bằng cách tăng sức ép khiến bạn khó nhận ra lúc chính sự khắt khe làm mình kiệt sức."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "1.1"
+  }
+}

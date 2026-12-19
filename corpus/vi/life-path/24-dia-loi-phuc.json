@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tìm lại ước nguyện từng dẫn bạn lên đường",
+    "coreMeaning": "Có khi bạn đã đi rất xa trên con đường mình chọn mà điều khiến bạn lên đường lại vắng bóng trong cuộc sống. Một lựa chọn nhỏ dành lại chỗ cho ước nguyện ấy cũng là lúc bạn bắt đầu đổi hướng. Dù không còn theo được dự định năm xưa, bạn vẫn có thể chọn cách khác để sống vì điều đến nay mình còn thấy đáng.",
+    "shadow": "Bạn dễ thương tiếc một ngã rẽ đã qua đến mức tin rằng chỉ có quay về đúng nơi ấy mới sống được như mình muốn. Khi hoàn cảnh đã đổi, cố dựng lại cuộc đời từng hình dung dễ làm bạn bỏ qua một lối đi đang mở ra.",
+    "distilledWisdom": "Một ước nguyện cũ vẫn có thể dẫn đường cho bạn trong những hoàn cảnh rất khác xưa."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi hướng khi những ràng buộc còn ít",
+      "interpretation": "Khi mới bước vào một lối sống đã thấy mình phải từ bỏ điều từng muốn dành cả đời theo đuổi, bạn cần coi trọng sự đánh đổi ấy. Sớm chọn lại giúp bạn tránh nhận thêm những cam kết sẽ khiến việc quay về khó hơn."
+    },
+    {
+      "position": 2,
+      "title": "Điều gì còn khiến bạn muốn trở lại con đường đã bỏ?",
+      "interpretation": "Tiếc những năm tháng đi lạc dễ khiến bạn chọn một đích thật lớn để bù lại. Một ước nguyện bạn vẫn muốn theo đuổi ngay cả khi chẳng cần chứng minh gì với ai mới đáng để bạn dành những năm sắp tới."
+    },
+    {
+      "position": 3,
+      "title": "Đã đổi đường nhiều lần mà vẫn đi về cùng một hướng",
+      "interpretation": "Mỗi lần chọn lại, bạn có thể đổi cả nơi sống lẫn việc làm mà vẫn lấy sự hài lòng của người khác làm đích. Những lần đi vòng có ích khi bạn nhận ra mình thường gác mong ước riêng vào đúng lúc phải chọn."
+    },
+    {
+      "position": 4,
+      "title": "Bạn được chọn lại dù bạn bè vẫn cùng một đích",
+      "interpretation": "Khi những người cùng xuất phát đều hướng đến một kiểu thành đạt, rẽ sang lối khác dễ khiến bạn thấy mình tụt lại. Nếu đích đến ấy đã xa cuộc đời bạn mong muốn, quay về với lựa chọn riêng có lúc đồng nghĩa với đi một mình."
+    },
+    {
+      "position": 5,
+      "title": "Để giữ lấy ước nguyện, bạn sẵn lòng từ chối điều gì?",
+      "interpretation": "Bạn muốn trở về với ước nguyện từng bỏ dở. Lời tự hứa ấy có sức nặng khi bạn sẵn lòng từ chối cả những cơ hội hấp dẫn nếu nhận lời đồng nghĩa với việc phải gác ước nguyện của mình thêm nhiều năm."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để những năm đã qua quyết định phần đời còn lại",
+      "interpretation": "Càng đi lâu, bạn càng khó thừa nhận rằng đích đến từng đáng giá nay đã mất ý nghĩa. Nếu lý do duy nhất để đi tiếp là tiếc những năm đã bỏ ra, bạn đang dành thêm chính thứ mình tiếc nhất cho con đường ấy."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn bắt đầu có tiền để dành trở lại",
+    "coreMeaning": "Sau một quãng phải dùng đến tiền dành dụm để trang trải, dấu hiệu hồi phục đầu tiên có khi chỉ là một khoản nhỏ bạn giữ lại được sau khi lo đủ những việc đến hạn. Dù thu nhập chưa bằng trước, phần tiền ấy đã cho bạn thêm chút tự do khi có việc bất ngờ, thay vì phải lấy từ khoản dành cho việc khác.",
+    "shadow": "Khi tiền bắt đầu về nhiều hơn, bạn dễ coi đó là dịp trở lại mức sống trước đây. Nếu chính những khoản chi đều đặn ngày ấy từng khiến bạn phải rút dần tiền để dành, khôi phục chúng quá sớm sẽ lấy mất phần vừa dư ra.",
+    "distilledWisdom": "Bạn bắt đầu lấy lại thế chủ động khi tiền để dành tăng lên mà các khoản phải trả vẫn đúng hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng sớm khi bạn vừa tiêu lấn sang tiền việc khác",
+      "interpretation": "Khi mới tiêu lấn một phần nhỏ vào khoản đã dành cho việc cần, bạn còn dễ bù lại từ phần chi tùy ý. Đợi đến sát ngày phải trả mới tính, bạn dễ phải xoay cả những khoản vốn đã thu xếp ổn thỏa."
+    },
+    {
+      "position": 2,
+      "title": "Để dành vì quý cảm giác tự lo được cho mình",
+      "interpretation": "Sau một lần tiêu quá tay, bạn dễ cắt cả những khoản cần thiết để tự phạt. Nhớ lại lần có tiền sẵn để lo một việc bất ngờ cho bạn một lý do bền hơn để dành dụm trở lại."
+    },
+    {
+      "position": 3,
+      "title": "Vì sao sau mỗi đợt thắt chặt bạn lại tiêu bù?",
+      "interpretation": "Nếu cứ hết một đợt tiết kiệm là bạn tiêu gần hết phần vừa dành được, điều cần xem lại là những nhu cầu bạn thường gạt đi. Mỗi lần làm lại có ích khi bạn hiểu rõ hơn mức chi mình duy trì được lâu dài."
+    },
+    {
+      "position": 4,
+      "title": "Trở lại mức chi vừa sức dù mọi người chi nhiều hơn",
+      "interpretation": "Khi đã quen góp ngang phần với người dư dả hơn, bạn dễ thấy ngượng nếu chỉ mình bạn xin góp ít đi. Chấp nhận sự khác biệt ấy giúp bạn thôi lấy tiền sinh hoạt bù cho những cuộc vui chung."
+    },
+    {
+      "position": 5,
+      "title": "Lời hẹn trả tiền cần có chỗ trong cách bạn chi tiêu",
+      "interpretation": "Khi đã lỡ hẹn trả tiền, lời xin lỗi mới chỉ cho người kia biết bạn hiểu nỗi khó của họ. Điều giúp họ tin bạn trở lại là mỗi lần có tiền, bạn thực sự dành đủ phần đã hẹn trước khi chi cho việc tùy ý."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục tiêu theo nguồn thu đã mất",
+      "interpretation": "Khi một nguồn thu đã mất, bạn dễ vin vào những lần tiền từng về muộn rồi cũng về đủ để giữ nguyên mức chi. Nếu cứ tính cả khoản không còn căn cứ để trông đợi, bạn sẽ khó nhận ra mình đang sống dần vào tiền để dành."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "1.1"
+  }
+}
