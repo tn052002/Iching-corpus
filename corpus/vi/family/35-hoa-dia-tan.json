@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi người nhà bắt đầu trông cậy vào bạn",
+    "coreMeaning": "Những việc bạn âm thầm lo cho gia đình dần được nhìn nhận khi người nhà tìm đến bạn mỗi lần có việc cần bàn. Bạn có dịp lên tiếng cho cả những phần việc ít ai nhớ đến vì lâu nay vẫn có người làm. Tiếng nói của bạn có ích nhất khi nhờ đó, người vẫn lặng lẽ gánh việc nhà cũng được san sẻ.",
+    "shadow": "Được hỏi ý nhiều dễ khiến bạn tưởng mình hiểu hết hoàn cảnh của từng người. Khi cả nhà quen nghe theo bạn, chỉ một lời nhận định rằng ai đó đang rảnh cũng có thể khiến bao nhiêu việc dồn thêm lên vai họ.",
+    "distilledWisdom": "Điều đáng quý khi cả nhà nghe bạn là bạn giúp được cả những người ít lên tiếng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi việc bạn lo cho nhà chưa được ghi nhận",
+      "interpretation": "Người thân đôi khi vẫn nghi ngại dù bạn đã cố gắng gánh vác. Đừng vì chạnh lòng mà bỏ dở việc đã nhận. Hiểu rõ hơn nhu cầu của người được chăm sóc giúp công sức của bạn đến đúng chỗ."
+    },
+    {
+      "position": 2,
+      "title": "Nhận thêm việc nhà cũng có lúc khiến bạn lo",
+      "interpretation": "Sợ phụ lòng người thân dễ khiến bạn giấu nỗi lo không kham nổi phần chăm nom đã nhận. Khi bạn nói thật sức mình và vẫn giữ lời với những việc trong tầm tay, người nhà biết chỗ nào cần đỡ đần."
+    },
+    {
+      "position": 3,
+      "title": "Vì sao cả nhà tin bạn đứng ra thu xếp",
+      "interpretation": "Khi bàn việc chung, người thân thường tìm đến người biết thu xếp ổn thỏa mà vẫn xét đến sức của từng người. Dù vai vế trong nhà ra sao, bạn gây dựng được sự tín nhiệm qua những lần phân chia công bằng như thế."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dùng tiếng nói trong nhà để giữ phần nhẹ",
+      "interpretation": "Nếu lần nào bàn việc bạn cũng tìm lý do để phần vất vả thuộc về người khác, bạn sẽ phải lo giữ mãi sự ưu tiên ấy. Mỗi đề nghị chia lại việc nhà đều dễ khiến bạn thấy quyền lợi của mình bị đụng đến."
+    },
+    {
+      "position": 5,
+      "title": "Người cần bạn nhất đôi khi ít nói lời cảm ơn",
+      "interpretation": "Khi đã rõ ai trong nhà đang cần được chăm nom hơn, đừng để sự niềm nở quyết định bạn dành thời gian cho ai. Mải tìm sự ghi nhận dễ khiến bạn bỏ sót người đang cần giúp mà khó bày tỏ lòng mình."
+    },
+    {
+      "position": 6,
+      "title": "Có tiếng nói trong nhà cũng cần biết dừng",
+      "interpretation": "Khi người thân tin bạn lo liệu việc chung, ranh giới giữa gánh vác và quyết thay rất dễ mờ đi. Khi việc bạn nhận vẫn có người phải làm thay, lo tròn phần ấy giúp gia đình nhiều hơn là can thiệp vào chuyện riêng của họ."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "1.1"
+  }
+}

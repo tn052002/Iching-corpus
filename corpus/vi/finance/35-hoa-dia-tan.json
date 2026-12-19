@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi chữ tín mở ra thêm cơ hội tài chính",
+    "coreMeaning": "Khi người khác tin vào khả năng làm ra tiền và giữ cam kết của bạn, bạn có thêm cơ hội tăng thu nhập hoặc huy động tiền cho việc lớn. Điều đáng quý là nhờ đó bạn lo được những nhu cầu thiết thực từng nằm ngoài tầm tay. Mỗi khoản tiền đi kèm điều kiện cũng đòi hỏi bạn có đủ sức thực hiện điều đã hứa.",
+    "shadow": "Số tiền bạn được quyền sử dụng dễ tạo cảm giác mình đã khá giả hơn. Nếu quên rằng một phần trong đó phải hoàn trả hoặc dành cho việc chung, bạn dễ nhận thêm những nghĩa vụ vượt quá sức mình.",
+    "distilledWisdom": "Dùng tiền đúng cam kết giúp bạn giữ được chữ tín từng mở ra cơ hội kiếm tiền."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ chữ tín khi khả năng tài chính còn bị nghi ngờ",
+      "interpretation": "Khi người khác chưa tin vào khả năng xoay xở của bạn, đừng vì muốn chứng tỏ mà hứa trả nhiều hơn mức mình kham nổi. Quản lý tốt khoản tiền đang có và giữ đúng hẹn vẫn đáng tin hơn một lời hứa lớn."
+    },
+    {
+      "position": 2,
+      "title": "Nói rõ nỗi lo về khả năng chi trả",
+      "interpretation": "Nhận một cam kết tài chính lớn hơn trước, bạn khó tránh khỏi lo lắng. Giữ đúng những gì đã hứa và nói sớm với người liên quan về khoản đang khó thu xếp giúp họ có cơ sở để cùng bạn tìm cách xoay xở."
+    },
+    {
+      "position": 3,
+      "title": "Điều khiến người khác yên tâm giao tiền cho bạn",
+      "interpretation": "Danh tiếng có thể khiến người khác chú ý đến bạn. Để họ yên tâm giao tiền, điều có sức thuyết phục hơn là cách bạn cân đối thu chi và giải thích rõ cả những khoản hao hụt thuộc trách nhiệm của mình."
+    },
+    {
+      "position": 4,
+      "title": "Khi bạn giành phần lợi và đẩy rủi ro cho người khác",
+      "interpretation": "Khi có tiếng nói trong việc chia tiền, bạn dễ dành phần thu chắc chắn cho mình và để người khác chịu phần bấp bênh. Càng hưởng lợi từ cách chia ấy, bạn càng bất an mỗi khi có người đề nghị tính lại."
+    },
+    {
+      "position": 5,
+      "title": "Giữ mục đích dùng tiền trước những được mất nhỏ",
+      "interpretation": "Khi khoản tiền dành cho một nhu cầu thiết yếu vẫn đủ dùng, bạn dễ vì tiếc chút lợi có thể kiếm thêm mà đem tiền ấy dùng vào việc khác. Chút lợi ấy khó bù được cái giá của việc thiếu tiền đúng lúc cần chi."
+    },
+    {
+      "position": 6,
+      "title": "Lo tròn nghĩa vụ trước khi nhận thêm cam kết",
+      "interpretation": "Uy tín giúp bạn dễ huy động thêm tiền, kể cả khi những khoản cũ còn chưa thu xếp xong. Nếu đã có thêm khả năng xoay xở, ưu tiên của bạn là lo cho những khoản đến hạn trước khi theo đuổi một mục tiêu tốn kém hơn."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "1.1"
+  }
+}

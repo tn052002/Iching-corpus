@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi con đường bạn chọn được coi trọng",
+    "coreMeaning": "Có những lựa chọn bạn theo đuổi âm thầm nhiều năm mới được người khác coi trọng. Khi người ta bắt đầu tìm đến bạn, kinh nghiệm từng chỉ giúp bạn tự tìm đường giờ có thể giúp họ hiểu rõ hơn cái giá của một lựa chọn lớn. Đó là một cách để điều bạn tin và sống theo có ích cho nhiều người hơn.",
+    "shadow": "Khi được xem là người đã chọn đúng đường, bạn dễ tưởng những gì hợp với đời mình cũng hợp với người khác. Lời quả quyết của bạn càng có trọng lượng, người đang phân vân càng dễ bỏ qua điều chính họ muốn gìn giữ.",
+    "distilledWisdom": "Kinh nghiệm trên đường đời của bạn càng quý khi nó giúp người khác tự quyết định hướng đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi hướng đi của bạn chưa được coi trọng",
+      "interpretation": "Người khác còn nghi ngờ giá trị của con đường bạn chọn. Nếu lý do bạn theo đuổi nó vẫn đứng vững, việc bồi đắp những khả năng cần cho cuộc sống ấy đáng công hơn việc đổi hướng chỉ để được tán thành."
+    },
+    {
+      "position": 2,
+      "title": "Bước ngoặt đáng mong đợi vẫn có thể khiến bạn lo",
+      "interpretation": "Có cơ hội sống gần hơn với điều mình coi trọng, bạn vẫn có thể lo về những gì phải bỏ lại. Giữ liên hệ với những người hiểu vì sao bạn chọn lối sống ấy giúp bạn có chỗ dựa khi cân nhắc sự đánh đổi."
+    },
+    {
+      "position": 3,
+      "title": "Điều khiến người khác muốn đồng hành với bạn",
+      "interpretation": "Một hướng đi được nhiều người ca ngợi chưa chắc đã khiến ai muốn cùng bạn đi xa. Họ cần thấy bạn biết cách sống với lựa chọn ấy và vẫn giữ điều mình từng cam kết khi phải chịu thiệt."
+    },
+    {
+      "position": 4,
+      "title": "Cái giá của việc chỉ chọn nơi mình được nể trọng",
+      "interpretation": "Dùng uy tín để giành thêm chỗ đứng cho mình dễ khiến bạn ngày càng sợ mất vị thế. Khi ấy, chỉ riêng việc phải trở lại làm người vô danh cũng đủ khiến bạn gạt bỏ một lối sống mà bạn hằng mong ước."
+    },
+    {
+      "position": 5,
+      "title": "Giữ hướng đi qua những đổi thay về danh lợi",
+      "interpretation": "Khi đã biết mình muốn dành những năm tháng tới cho điều gì, bạn không cần đổi hướng theo từng lời mời hấp dẫn. Bớt tính xem mình được thêm gì giúp bạn nhận ra nơi kinh nghiệm của mình thực sự có ích."
+    },
+    {
+      "position": 6,
+      "title": "Đi xa hơn đôi khi là làm trọn điều đã nhận",
+      "interpretation": "Khi đã có chỗ đứng, bạn dễ nhận thêm vai trò mới để thấy mình vẫn đang tiến lên. Nếu những người đã cùng bạn đi một quãng dài vẫn chờ bạn thực hiện lời hứa, điều đáng làm là dùng ảnh hưởng hiện có để hoàn thành cam kết ấy."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "1.1"
+  }
+}

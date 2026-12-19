@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi năng lực của bạn được tin dùng",
+    "coreMeaning": "Khi công sức bấy lâu được ghi nhận, bạn có thêm tiếng nói trong những quyết định liên quan đến công việc của mình. Có những vướng mắc bạn từng thấy rất rõ mà chưa đủ thẩm quyền giải quyết. Điều đáng quý ở sự tín nhiệm bây giờ là bạn có cơ hội tháo gỡ chúng cho cả những người cùng làm.",
+    "shadow": "Làm tốt phần việc của mình dễ khiến bạn tin rằng mình cũng biết rõ người khác cần gì để làm tốt. Khi lời bạn có trọng lượng hơn, một quyết định vội vàng của bạn có thể khiến nhiều người phải làm lại từ đầu.",
+    "distilledWisdom": "Sự tín nhiệm có giá trị khi bạn dùng nó để giúp công việc chung tiến triển."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ chất lượng công việc khi còn bị nghi ngờ",
+      "interpretation": "Khi người khác còn dè dặt với năng lực của bạn, lời chất vấn dễ nghe như lời phủ nhận công sức. Cách bạn tiếp thu điều xác đáng và làm tốt hơn phần việc được giao cũng là một phần của năng lực ấy."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vì lo mất uy tín mà giấu điều chưa rõ",
+      "interpretation": "Một trách nhiệm lớn hơn thường kéo theo những việc bạn chưa từng giải quyết. Nói rõ chỗ mình còn lúng túng với người cùng làm giúp họ biết khi nào cần góp sức và giữ được lòng tin vào lời bạn nhận việc."
+    },
+    {
+      "position": 3,
+      "title": "Điều khiến người khác tin bạn khi cùng làm",
+      "interpretation": "Người cùng làm sẵn lòng nghe theo đề xuất của bạn khi họ đã thấy bạn giải quyết việc khó và nhận phần trách nhiệm của mình nếu kết quả không như ý. Quyền quyết định tự nó khó tạo được sự đồng lòng ấy."
+    },
+    {
+      "position": 4,
+      "title": "Càng giành công, bạn càng sợ người khác nổi bật",
+      "interpretation": "Khi được quyền trình bày kết quả chung, bạn dễ kể nhiều về phần mình và lướt qua đóng góp của người khác. Uy tín gây dựng theo cách ấy khiến mỗi thành tích của người cùng làm trở thành mối đe dọa đối với bạn."
+    },
+    {
+      "position": 5,
+      "title": "Trao cơ hội cho người phù hợp dù bạn ít được ghi công",
+      "interpretation": "Khi đã rõ công việc đòi hỏi điều gì, bạn dễ nhận ra ai phù hợp nhất để đảm đương. Điều khó hơn là vẫn ủng hộ người ấy khi biết phần lớn lời khen sẽ dành cho họ."
+    },
+    {
+      "position": 6,
+      "title": "Dùng quyền quyết định để giải quyết việc còn vướng",
+      "interpretation": "Có những bất cập bạn từng phải chấp nhận vì chưa có quyền thay đổi. Khi đã có tiếng nói, mải tranh thêm quyền hạn dễ khiến bạn bỏ mặc chính những khó khăn mà người khác đang trông vào bạn giải quyết."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "1.1"
+  }
+}
