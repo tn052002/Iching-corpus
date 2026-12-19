@@ -1,0 +1,51 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ đủ tiền cho những khoản nhỏ đến hạn đều đặn",
+    "coreMeaning": "Một khoản chi trông rất nhỏ khi bạn nhìn riêng từng lần. Khi nhiều khoản cùng đến hạn trước lúc có tiền về, chúng quyết định bạn còn bao nhiêu để xoay xở. Nếu chưa đủ sức gánh thêm một nghĩa vụ lớn, điều đáng làm là giữ cho những khoản thiết yếu ấy luôn có tiền chi trả.",
+    "shadow": "Thấy trong tay còn nhiều tiền, bạn dễ nhận thêm một khoản phải trả mà quên mất những khoản cũ sắp đến hạn. Nhưng quá lo từng khoản lặt vặt cũng dễ khiến bạn trì hoãn cả việc cần thiết đã nằm trong khả năng chi trả.",
+    "distilledWisdom": "Tiền còn trong tay chỉ thật sự là tiền dư sau khi bạn đã tính đủ các nghĩa vụ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng dựa vào một lần thu khá để tăng chi lâu dài",
+      "interpretation": "Khoản tiền về nhiều hơn thường lệ dễ khiến bạn thấy một mức chi mới rất nhẹ. Nếu khoản thu ấy không lặp lại, bạn vẫn phải lấy tiền của những tháng bình thường để trả phần đã cam kết."
+    },
+    {
+      "position": 2,
+      "title": "Chọn mức đóng góp vừa với phần tiền còn dư",
+      "interpretation": "Khi cùng người khác lo một khoản chung, bạn dễ lấy mức người khác góp làm chuẩn cho mình. Phần phù hợp với bạn còn tùy vào số tiền bạn thực sự còn lại sau những chi phí không thể hoãn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng bỏ qua những lần phải bù một khoản nhỏ",
+      "interpretation": "Nếu cứ gần đến kỳ có tiền về bạn lại phải lấy tiền dự phòng để chi cho nhu cầu thường ngày, khoản thiếu dù nhỏ cũng đáng lưu tâm. Cứ bù như vậy, đến lúc cần gấp bạn dễ thiếu tiền xoay xở."
+    },
+    {
+      "position": 4,
+      "title": "Đổi mức dành dụm khi chi phí thiết yếu đã tăng",
+      "interpretation": "Mức tiền từng để dành được đều đặn có thể trở nên quá sức khi các khoản thiết yếu tăng lên. Nếu bạn phải vay để chi cho sinh hoạt chỉ vì muốn giữ nguyên mức tích lũy, cách dành dụm ấy đã mất tác dụng."
+    },
+    {
+      "position": 5,
+      "title": "Biết rõ khoản chi thường kỳ trước khi tính chuyện lớn",
+      "interpretation": "Khi tiền chưa đủ cho một dự định lớn, bạn vẫn có thể làm rõ mỗi tháng mình vẫn trả tiền cho những gì. Biết khoản nào còn cần thiết giúp bạn tính sát hơn số tiền thực sự dành được cho dự định ấy."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cam kết đến đồng cuối cùng bạn có",
+      "interpretation": "Nếu một nghĩa vụ mới chỉ vừa sức khi mọi khoản thu đều về đúng hẹn và không có việc bất ngờ, bạn đã để lại quá ít đường xoay xở. Chỉ cần tiền về chậm một lần, bạn có thể phải vay để trang trải những khoản thiết yếu."
+    }
+  ],
+  "source": {
+    "file": "62-loi-son-tieu-qua.json",
+    "reflectionQuestionId": 62,
+    "editorialVersion": "1.1"
+  }
+}

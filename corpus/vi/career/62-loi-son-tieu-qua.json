@@ -1,0 +1,51 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm trọn phần việc người khác đang trông vào bạn",
+    "coreMeaning": "Một việc nhỏ bạn làm dở có thể khiến nhiều người phải chờ. Khi chưa đủ sức nhận thêm trách nhiệm, hãy dành sự chú ý cho những chỗ người khác thường phải hỏi lại, làm lại hoặc đợi bạn quyết định. Một dấu hiệu bạn đã làm trọn phần mình là người nhận kết quả có thể dùng ngay mà không phải sửa giúp bạn.",
+    "shadow": "Vì muốn được giao việc quan trọng hơn, bạn dễ coi nhẹ những thiếu sót người khác vẫn âm thầm sửa giúp. Ngược lại, nếu việc đã đạt yêu cầu, cứ trau chuốt thêm từng chi tiết cũng là một cách né trách nhiệm mới.",
+    "distilledWisdom": "Trước khi nhận thêm việc, hãy xem ai còn phải làm thay phần bạn đã nhận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần làm tốt chưa đủ để nhận thêm việc",
+      "interpretation": "Có lần bạn đạt kết quả nhờ dồn hết thời gian hoặc được người khác hỗ trợ đặc biệt. Nếu nhận thêm việc dựa trên thành tích ấy, bạn dễ hứa một mức mà trong điều kiện thường ngày bạn chưa giữ được."
+    },
+    {
+      "position": 2,
+      "title": "Đưa việc đến đúng người có quyền quyết định",
+      "interpretation": "Khi công việc vướng ở một quyết định ngoài quyền hạn của bạn, tìm đến người có chức vụ cao nhất đôi khi chỉ kéo dài thời gian chờ. Người cần góp mặt là người có quyền giải quyết đúng chỗ đang vướng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng xem nhẹ lỗi nhỏ chỉ vì bạn sửa được ngay",
+      "interpretation": "Bạn sửa một sai sót rất nhanh nên dễ bỏ qua lời nhắc về nguyên nhân của nó. Nhưng khi người khác đã dùng kết quả ấy để làm tiếp, một lỗi quen thuộc có thể khiến nhiều người phải làm lại."
+    },
+    {
+      "position": 4,
+      "title": "Đổi cách phối hợp khi công việc đã khác",
+      "interpretation": "Cách trao đổi từng rất gọn khi ít người tham gia có thể khiến người cần biết lại nhận tin quá muộn. Nếu muốn giữ đúng hẹn, bạn cần để người chịu ảnh hưởng biết sớm mỗi khi kế hoạch thay đổi."
+    },
+    {
+      "position": 5,
+      "title": "Làm cho kết quả hiện tại dễ dùng hơn",
+      "interpretation": "Khi chưa có thêm thời gian hay người hỗ trợ để nhận việc lớn, bạn vẫn có thể làm rõ phần người nhận thường hiểu sai. Bớt được những lần giải thích lại cũng giúp bạn có thêm sức cho việc khó hơn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để việc mới làm mất uy tín đã gây dựng",
+      "interpretation": "Nếu muốn nhận một trọng trách mà bạn phải liên tục thất hẹn với những người đang trông cậy vào mình, cái giá đã quá cao. Khi mất lòng tin của họ, bạn cũng mất đi những người sẵn sàng cùng mình gánh việc lớn."
+    }
+  ],
+  "source": {
+    "file": "62-loi-son-tieu-qua.json",
+    "reflectionQuestionId": 62,
+    "editorialVersion": "1.1"
+  }
+}

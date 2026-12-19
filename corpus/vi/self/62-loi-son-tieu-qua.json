@@ -1,0 +1,51 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chọn một phản ứng nhỏ mà bạn làm chủ được",
+    "coreMeaning": "Muốn bình tĩnh hơn, bạn dễ đặt cho mình mục tiêu từ nay sẽ không nổi nóng nữa. Nhưng lúc cơn giận đã dâng lên, điều vừa sức hơn là giữ lại một lời khiến mình thường hối tiếc. Nhận ra mình còn quyền chọn lời nói ngay cả khi chưa hết giận đã là một thay đổi đáng kể.",
+    "shadow": "Bạn dễ xem một lần nóng giận là bằng chứng mình chẳng thay đổi được gì, dù lần này bạn đã biết dừng sớm hơn. Nhưng nếu đã nhận ra lúc mình sắp quá lời, đừng lấy tính nóng làm cớ để mặc mình nói tiếp.",
+    "distilledWisdom": "Bạn tiến bộ khi chọn được cách đáp lại ngay cả lúc cảm xúc vẫn còn nguyên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lấy lúc đầy hứng khởi làm chuẩn rèn mình",
+      "interpretation": "Khi đang rất muốn thay đổi, bạn dễ đặt ra một nếp sinh hoạt đòi hỏi ngày nào mình cũng hào hứng như hôm nay. Chỉ cần một ngày xuống tinh thần, yêu cầu quá cao ấy dễ khiến bạn nản lòng."
+    },
+    {
+      "position": 2,
+      "title": "Chọn điều bạn làm chủ được trong lúc bối rối",
+      "interpretation": "Càng ép mình phải tự tin ngay, bạn càng để ý xem mình còn lúng túng đến đâu. Ngay cả khi chưa hết bối rối, bạn vẫn có quyền nói mình cần thêm thời gian để nghĩ trước khi trả lời."
+    },
+    {
+      "position": 3,
+      "title": "Nhận ra lúc mình bắt đầu dễ nổi cáu",
+      "interpretation": "Khi chỉ một lời hỏi bình thường cũng làm bạn khó chịu, đó là dấu hiệu sức chịu đựng của bạn đang giảm. Đợi đến khi đã buông lời nặng nề mới cho mình nghỉ khiến bạn phải giải quyết thêm cả nỗi ân hận."
+    },
+    {
+      "position": 4,
+      "title": "Đổi cách tự nhắc khi lời nghiêm khắc làm bạn chùn bước",
+      "interpretation": "Có lúc tự nhắc mình thật nghiêm giúp bạn bắt tay vào việc. Nếu giờ đây cứ nghĩ đến một lần làm chưa tốt là bạn muốn tránh luôn việc ấy, hãy nhìn thẳng vào lỗi cụ thể và thôi kết tội bản thân."
+    },
+    {
+      "position": 5,
+      "title": "Tập nhận ra cảm xúc khi nó còn nhẹ",
+      "interpretation": "Nếu giữa cơn giận bạn chưa kịp nhận ra mình đang nghĩ gì, những lúc hơi phật ý là dịp vừa sức hơn để tập. Biết mình đang thấy bị xem nhẹ hay chỉ đang mệt giúp bạn hiểu vì sao mình muốn phản ứng ngay."
+    },
+    {
+      "position": 6,
+      "title": "Đừng rèn mình đến mức sợ cả việc bắt đầu lại",
+      "interpretation": "Nếu cứ lỡ một ngày là bạn ép mình làm bù đến kiệt sức, việc rèn luyện dễ trở thành điều bạn ngại nhất. Giữ sức để ngày mai còn muốn tiếp tục quan trọng hơn bù đủ phần đã bỏ lỡ."
+    }
+  ],
+  "source": {
+    "file": "62-loi-son-tieu-qua.json",
+    "reflectionQuestionId": 62,
+    "editorialVersion": "1.1"
+  }
+}
