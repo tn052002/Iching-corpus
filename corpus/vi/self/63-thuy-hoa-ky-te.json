@@ -1,0 +1,51 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ một thói quen tốt khi nhịp sống đổi khác",
+    "coreMeaning": "Khi một thói quen tốt đã thành tự nhiên, bạn dễ quên những điều từng giúp mình duy trì nó. Một khoảng yên tĩnh, một giờ nghỉ đều đặn cũng góp phần vào sự kiên trì của bạn. Khi nhịp sống thay đổi, biết dành cho thói quen ấy một chỗ khác trong ngày giúp bạn giữ được điều nó mang lại.",
+    "shadow": "Bạn tin mình đã đủ kỷ luật nên xem nhẹ những lần phải gắng sức hơn trước mới làm được cùng một việc. Cứ coi mọi khó khăn là do thiếu ý chí, bạn dễ trách mình mà bỏ qua điều kiện đã thay đổi.",
+    "distilledWisdom": "Giữ được điều tốt một thói quen mang lại đôi khi đòi hỏi bạn đổi hẳn nếp sinh hoạt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Để nếp mới đứng vững trước khi đòi hỏi thêm",
+      "interpretation": "Sau vài ngày làm được điều mình muốn, bạn dễ đặt ngay một mức khó hơn. Một thói quen còn cần đến sự hào hứng ban đầu chưa chắc đã đứng vững vào ngày bạn bận rộn hay không còn hứng thú."
+    },
+    {
+      "position": 2,
+      "title": "Đừng phạt mình để lấy lại nhịp cũ",
+      "interpretation": "Một lần lỡ nhịp dễ làm bạn mất niềm tin vào khả năng tự chủ. Ép mình làm bù gấp đôi cho yên lòng có thể khiến bạn ngại cả lần bắt đầu kế tiếp. Một quãng chững lại chưa xóa đi công sức bạn đã bỏ ra."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn cả sự mệt mỏi sau những ngày tự ép mình",
+      "interpretation": "Bạn đã làm được điều khó nhờ giữ kỷ luật suốt một thời gian dài. Nếu vừa xong việc bạn đã thấy sợ phải lặp lại những ngày như thế, cảm giác ấy cho biết bạn đã tốn sức đến đâu để đạt điều mình muốn."
+    },
+    {
+      "position": 4,
+      "title": "Khi câu “chỉ lần này thôi” lặp lại",
+      "interpretation": "Bạn dễ bỏ qua một lần phá lệ vì tin mình đã có nếp. Nếu cứ đến hôm mệt là bạn bỏ hẳn việc định làm, nếp sinh hoạt ấy thiếu chỗ cho những ngày bạn ít sức. Bạn còn kịp giảm bớt mức đòi hỏi trước khi bỏ cuộc."
+    },
+    {
+      "position": 5,
+      "title": "Một khoảng nghỉ đúng lúc quý hơn lời hứa thay đổi",
+      "interpretation": "Khi nhận ra mình bắt đầu cáu gắt vì mệt, một quãng nghỉ ngắn có thể giúp bạn lấy lại bình tĩnh trước khi buông lời làm mình ân hận. Lời hứa từ nay sẽ luôn điềm đạm khó thay thế được sự chú ý ngay lúc ấy."
+    },
+    {
+      "position": 6,
+      "title": "Khi giữ kỷ luật trở thành nỗi sợ phá lệ",
+      "interpretation": "Một khuôn giờ cố định từng giúp bạn làm chủ ngày của mình. Nếu chỉ một thay đổi nhỏ cũng khiến bạn bứt rứt cả ngày dù việc cần làm đã xong, chính khuôn giờ ấy đang chi phối bạn. Tự chủ còn là biết lúc nào nên linh hoạt."
+    }
+  ],
+  "source": {
+    "file": "63-thuy-hoa-ky-te.json",
+    "reflectionQuestionId": 63,
+    "editorialVersion": "1.1"
+  }
+}

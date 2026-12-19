@@ -1,0 +1,51 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ cho hai người còn muốn nói thật với nhau",
+    "coreMeaning": "Sau khi hai người đã tin nhau, bạn dễ dựa vào những gì mình biết về người kia để đoán điều họ muốn. Sự gần gũi cần cả chỗ cho một câu trả lời khác trước. Khi một trong hai thay đổi ý muốn mà vẫn được lắng nghe, cả hai mới có thể điều chỉnh cách yêu mà không phải giấu nhau điều gì.",
+    "shadow": "Bạn nhớ rõ người ấy từng thích được quan tâm ra sao nên dễ xem một lời từ chối là phút trái tính. Nếu lần nào nói khác đi họ cũng phải giải thích cho đến khi bạn hài lòng, im lặng dần trở thành cách dễ nhất để giữ hòa khí.",
+    "distilledWisdom": "Lòng tin được gìn giữ khi cả hai còn được nói ra điều đã đổi thay trong mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự gần gũi hôm nay chưa phải lời hẹn cho ngày mai",
+      "interpretation": "Sau một khoảnh khắc đặc biệt thân thiết, bạn dễ muốn tiến xa hơn ngay. Niềm vui hai người vừa chia sẻ chỉ nói lên điều cả hai đã muốn khi ấy. Bước gần thêm đến đâu còn tùy vào sự sẵn lòng của từng người."
+    },
+    {
+      "position": 2,
+      "title": "Đừng ép người kia chứng minh tình cảm để bạn yên lòng",
+      "interpretation": "Khi sự ân cần quen thuộc bỗng thưa đi, bạn dễ muốn nghe ngay một lời bảo đảm. Nói rõ điều mình nhớ khác với buộc người kia phải đáp lại như trước. Sức ép ấy khiến bạn khó biết họ thực lòng muốn gì."
+    },
+    {
+      "position": 3,
+      "title": "Làm lành rồi, ai đã phải giấu điều mình muốn?",
+      "interpretation": "Có khi cuộc tranh cãi kết thúc vì một người chịu từ bỏ điều rất quan trọng với mình. Nếu bạn chỉ mừng vì đã làm lành, phần ấm ức người ấy mang theo dễ bị bỏ quên trong những ngày yên ả."
+    },
+    {
+      "position": 4,
+      "title": "Khi chuyện nhỏ cũng trở nên khó nói",
+      "interpretation": "Nếu bạn bắt đầu cân nhắc rất lâu trước khi nói mình không thích một điều nhỏ, hãy để ý đến phản ứng mà bạn đang e ngại. Khoảng cách có thể hình thành từ những lần bạn chọn nói cho vừa lòng nhau."
+    },
+    {
+      "position": 5,
+      "title": "Giữ một lời hẹn nhỏ khi người ấy cần bạn",
+      "interpretation": "Một lần bạn có mặt như đã hứa, đúng lúc người kia muốn được lắng nghe, có sức nặng hơn nhiều lời nói về tương lai. Người ấy biết mình có thể tin cậy vào bạn qua cách bạn đáp lại điều họ đã gửi gắm."
+    },
+    {
+      "position": 6,
+      "title": "Khi cách bày tỏ yêu thương trở thành sức ép",
+      "interpretation": "Việc chia sẻ mọi chuyện từng khiến hai người thấy gần nhau. Nếu giờ đây một người phải kể cả những điều mình chưa muốn nói để chứng tỏ tình yêu, sự thân mật đã thành nghĩa vụ. Tôn trọng khoảng riêng cũng là một cách giữ gìn tình yêu."
+    }
+  ],
+  "source": {
+    "file": "63-thuy-hoa-ky-te.json",
+    "reflectionQuestionId": 63,
+    "editorialVersion": "1.1"
+  }
+}

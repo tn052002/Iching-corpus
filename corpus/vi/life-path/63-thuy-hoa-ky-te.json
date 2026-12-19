@@ -1,0 +1,51 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sống với điều bạn đã giành được",
+    "coreMeaning": "Có những đích đến bạn theo đuổi nhiều năm vì mong được tự do hơn trong cách sống. Khi đã tới nơi, bạn lại đứng trước một lựa chọn mới về cách dùng sự tự do ấy. Nếu điều từng đáng để bạn đánh đổi bây giờ vẫn có chỗ trong những ngày bình thường, thành quả của chặng đường vừa qua mới thật sự thuộc về bạn.",
+    "shadow": "Bạn đã quen đo bước tiến bằng những cột mốc nên vừa đạt một đích đã vội tìm đích cao hơn. Lịch trình lại kín dần, còn cuộc sống bạn từng mong có sau bao năm cố gắng vẫn bị hẹn sang một ngày khác.",
+    "distilledWisdom": "Giá trị của một đích đến hiện ra trong cách bạn sống những ngày sau đó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội dành những năm tới cho một đích đến lớn hơn",
+      "interpretation": "Vừa hoàn thành một chặng đường dài, bạn dễ muốn đi tiếp theo đà đang thuận. Trước khi dành thêm nhiều năm cho cùng một hướng, điều đáng biết là cuộc sống vừa gây dựng có cho bạn điều mình từng tìm kiếm hay chưa."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chọn đường dài chỉ để lấy lại một vị thế",
+      "interpretation": "Khi chỗ đứng quen thuộc mất đi, bạn dễ xem bất cứ con đường nào giúp mình lấy lại nó là đáng theo. Cảm giác hụt hẫng có thể qua nhanh hơn nhiều so với những năm bạn phải sống cùng lựa chọn ấy."
+    },
+    {
+      "position": 3,
+      "title": "Những gì bạn đã để lại trên đường tới đích",
+      "interpretation": "Đi được đến nơi chứng tỏ bạn đã đủ bền lòng với lựa chọn của mình. Trong những năm ấy, bạn đã ít gặp ai, bỏ dở niềm say mê nào? Điều bạn vẫn thấy tiếc dù đã toại nguyện cũng là một phần cái giá của lựa chọn ấy."
+    },
+    {
+      "position": 4,
+      "title": "Khi điều quan trọng cứ phải đợi thêm một năm",
+      "interpretation": "Bạn vẫn tin mình đang sống đúng hướng vì những mục tiêu đã đặt ra lần lượt thành hiện thực. Nhưng nếu điều từng khiến bạn chọn hướng ấy năm nào cũng phải lùi lại, những lựa chọn hằng ngày đã bắt đầu đưa bạn đi lệch."
+    },
+    {
+      "position": 5,
+      "title": "Dành thời gian cho điều có ý nghĩa khi còn dịp",
+      "interpretation": "Nếu bạn coi việc sống gần những người mình quý là một phần đời đáng theo đuổi, thời gian dành cho nhau khi còn dịp có giá trị riêng. Một dự định sum vầy lớn lao về sau khó bù được những năm tháng đã qua."
+    },
+    {
+      "position": 6,
+      "title": "Một chặng đường trọn vẹn cũng có lúc nên khép lại",
+      "interpretation": "Con đường từng giúp bạn sống đúng với điều mình tin có thể đã làm tròn vai trò của nó. Khi đi tiếp chỉ để khỏi mang tiếng bỏ cuộc, bạn đang để quá khứ chọn thay mình. Đổi hướng đôi khi là cách trung thành với lý do đã khiến bạn lên đường."
+    }
+  ],
+  "source": {
+    "file": "63-thuy-hoa-ky-te.json",
+    "reflectionQuestionId": 63,
+    "editorialVersion": "1.1"
+  }
+}
