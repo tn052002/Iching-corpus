@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Từ những gì đã trải qua, bạn muốn gây dựng điều gì?",
+    "coreMeaning": "Một hướng đi mới đáng để theo đuổi khi những gì bạn đã học, những người bạn muốn gắn bó và điều bạn coi trọng có thể nâng đỡ nhau trong đời sống hằng ngày. Có khi bạn chẳng cần bắt đầu lại từ đầu. Cái cần đổi là cách bạn dùng những năm tháng sắp tới để kinh nghiệm đã có trở nên hữu ích.",
+    "shadow": "Mỗi lần đổi hướng, bạn lại có thêm trải nghiệm và thêm điều để kể. Nhưng nếu điều bạn nói là quan trọng vẫn luôn phải đợi đến một ngày khác, những thay đổi bên ngoài chưa đưa bạn đến gần cuộc sống mình mong muốn.",
+    "distilledWisdom": "Một hướng đi có ý nghĩa khi điều bạn từng trải giúp bạn sống được với điều mình coi trọng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi thước đo thành công cũ không còn phù hợp",
+      "interpretation": "Một đích đến từng giúp bạn biết mình cần cố gắng vì điều gì. Khi hoàn cảnh đã đổi, nếu tiếp tục đuổi theo đích ấy buộc bạn từ bỏ điều mình quý hơn, chính thước đo cũ đang dẫn bạn đi lạc."
+    },
+    {
+      "position": 2,
+      "title": "Giữ chỗ cho điều đã làm đời bạn có ý nghĩa",
+      "interpretation": "Nếu bạn đã biết điều gì xứng đáng với nhiều năm đời mình, đừng dễ dàng nhường hết thời gian cho những cơ hội khiến bạn trông thành đạt hơn. Điều quý giá vẫn có thể mất dần dù bạn chưa từng định từ bỏ nó."
+    },
+    {
+      "position": 3,
+      "title": "Kinh nghiệm tích lũy chưa tìm được chỗ dùng",
+      "interpretation": "Bạn có thể thấy những năm đã qua thật uổng phí khi hướng đi trước mắt chẳng cần đến điều mình từng dày công học hỏi. Có khi thứ còn thiếu là một cách sống cho phép bạn đem hiểu biết ấy đến với người cần."
+    },
+    {
+      "position": 4,
+      "title": "Điều bạn chọn hôm nay có thể đòi hỏi nhiều năm gánh vác",
+      "interpretation": "Một lựa chọn đáng theo đuổi vẫn có thể kéo theo những bổn phận vượt sức bạn trong nhiều năm. Khi người khác cũng đặt tương lai của họ vào quyết định ấy, bạn cần thành thật về phần mình có thể gánh lâu dài."
+    },
+    {
+      "position": 5,
+      "title": "Nghe nhiều lời khuyên mà vẫn tự định hướng",
+      "interpretation": "Người từng đi con đường bạn đang cân nhắc hiểu những cái giá khó thấy từ bên ngoài. Người hiểu bạn lại biết điều gì bạn khó lòng từ bỏ. Cả hai góc nhìn đều hữu ích khi chính bạn quyết định điều gì đáng để đánh đổi."
+    },
+    {
+      "position": 6,
+      "title": "Con đường bạn đã đi có thể mở lối cho người khác",
+      "interpretation": "Khi đã đi qua một bước ngoặt lớn, bạn biết lúc ấy mình từng thiếu điều gì. Kinh nghiệm đó có ích nhất khi giúp người đứng trước lựa chọn tương tự nhìn ra những khả năng của riêng họ, kể cả con đường bạn đã không chọn."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "1.1"
+  }
+}

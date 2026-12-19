@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi sự chăm lo thực sự giúp nhau nhẹ gánh",
+    "coreMeaning": "Trong nhà, người biết rõ việc cần làm chưa chắc có thời gian làm, còn người sẵn lòng giúp lại chưa biết người thân cần gì. Khi hai bên chia sẻ được cả điều mình biết lẫn phần mình làm được, người vốn phải quán xuyến mọi chuyện mới có thể yên tâm nghỉ ngơi.",
+    "shadow": "Bạn dễ đếm số việc mình đã làm giúp mà quên mất ai vẫn phải nhớ từng việc, nhắc từng người và lo liệu khi có chuyện bất ngờ. Đổi người làm mà mọi nỗi lo vẫn dồn về một người thì gánh nặng trong nhà chưa được chia bao nhiêu.",
+    "distilledWisdom": "Việc nhà được san sẻ trọn vẹn khi người nhận làm cũng nhận lo cho việc ấy đến nơi đến chốn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp nhà từng có ích cũng cần được xem lại",
+      "interpretation": "Một việc cả nhà quen làm để chăm sóc nhau đôi khi vẫn tiếp diễn dù nhu cầu của người được chăm đã thay đổi. Nếu giữ lệ cũ khiến chính họ thêm vất vả, bạn có lý do để bỏ phần đã thành gánh nặng."
+    },
+    {
+      "position": 2,
+      "title": "Giữ phần chăm nom người thân vẫn trông cậy",
+      "interpretation": "Có những việc nhỏ bạn làm đều đặn đến mức chẳng mấy ai còn nhắc tới. Nếu nhờ đó người thân yên tâm lo được việc riêng, đừng vì muốn làm một việc lớn cho cả nhà mà bỏ trống phần đã có người trông cậy."
+    },
+    {
+      "position": 3,
+      "title": "Lời đề nghị giúp đỡ cũng có thể làm người thân ngại",
+      "interpretation": "Khi bạn vừa ngỏ ý giúp vừa trách người thân sao để mọi chuyện đến nông nỗi ấy, nhận lời cũng thành khó. Họ có thể rất cần bạn đỡ đần mà vẫn từ chối vì ngại phải nghe kể lại những thiếu sót của mình."
+    },
+    {
+      "position": 4,
+      "title": "Nhận lo hết dễ khiến việc chăm sóc bị gián đoạn",
+      "interpretation": "Khi bạn nhận hết việc chăm nom, những người khác có thể yên tâm thu xếp việc riêng. Nếu phần bạn nhận chỉ vừa sức vào những ngày rảnh rỗi, người cần được chăm lại dễ thiếu chỗ dựa đúng hôm bạn bận nhất."
+    },
+    {
+      "position": 5,
+      "title": "Người đứng ra lo việc nhà cần nghe đủ các bên",
+      "interpretation": "Bạn biết ai trong nhà làm việc gì khéo nhất. Nhưng người làm giỏi cũng có lúc không kham nổi. Một cách chia việc công bằng tính đến cả sức từng người lẫn những nhu cầu thiết yếu của người được chăm sóc."
+    },
+    {
+      "position": 6,
+      "title": "Giúp người thân giữ quyền tự lo cho mình",
+      "interpretation": "Khi bạn tháo vát hơn, làm thay người thân thường nhanh hơn để họ tự xoay xở. Điều quý ở sự giúp đỡ là sau khi bạn đỡ phần khó, họ vẫn được tự quyết và tự làm những việc mình còn đủ sức."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "1.1"
+  }
+}

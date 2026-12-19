@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi kinh nghiệm riêng giúp cả nhóm làm tốt hơn",
+    "coreMeaning": "Sau mỗi lần giải quyết một việc khó, bạn hiểu thêm vì sao nó hay gặp trục trặc. Nếu người cùng làm biết cách nhận ra trục trặc ấy ngay từ phần việc của họ, cả nhóm sẽ bớt mất công làm lại. Giá trị của kinh nghiệm nằm ở chỗ điều bạn biết giúp ích được gì cho công việc chung.",
+    "shadow": "Bạn dễ thấy mình tiến xa khi được giao thêm việc khó. Nhưng nếu sai sót cũ vẫn lặp lại và lần nào cũng phải đợi bạn đến sửa, trách nhiệm của bạn đã tăng mà năng lực chung vẫn giậm chân tại chỗ.",
+    "distilledWisdom": "Kinh nghiệm của bạn có ích lâu dài khi người cùng làm biết vận dụng nó vào phần việc của họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Việc làm theo lệ còn giúp ích cho ai?",
+      "interpretation": "Có những việc bạn vẫn làm rất kỹ vì trước đây một sơ suất từng gây thiệt hại. Khi cách làm đã đổi, điều đáng xét là công đoạn ấy còn ngăn được sai sót nào hay chỉ khiến người nhận việc phải chờ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để việc phô diễn năng lực làm giảm chất lượng",
+      "interpretation": "Khi người khác đã tin ở kết quả bạn làm ra, nhận thêm việc chỉ để chứng tỏ mình giỏi dễ lấy mất thời gian cần cho phần việc chính. Uy tín của bạn nằm ở chất lượng mà người khác vẫn có thể trông cậy."
+    },
+    {
+      "position": 3,
+      "title": "Lời giải đúng vẫn có thể khó dùng",
+      "interpretation": "Bạn nắm rõ nguyên nhân của một sai sót nên thấy cách khắc phục quá hiển nhiên. Người phải làm tiếp lại chưa biết dấu hiệu nào cho thấy mình cũng gặp lỗi ấy. Khoảng cách nằm ở phần kinh nghiệm bạn đã bỏ qua khi giải thích."
+    },
+    {
+      "position": 4,
+      "title": "Người khác đang dựa vào phần việc bạn nhận",
+      "interpretation": "Khi bạn nhận một việc vượt quá tay nghề hiện có, người cùng làm vẫn sắp xếp công việc dựa trên lời nhận ấy. Nếu đến hạn bạn mới nói rõ phần mình chưa làm được, họ cũng mất cơ hội xoay xở."
+    },
+    {
+      "position": 5,
+      "title": "Giao việc theo sở trường, giữ chuẩn chung",
+      "interpretation": "Khi bạn chịu trách nhiệm về kết quả chung, người trực tiếp làm thường biết rõ nhất chỗ nào khó thực hiện. Lắng nghe họ giúp bạn giao đúng việc cho từng người mà vẫn giữ được yêu cầu về chất lượng cho cả nhóm."
+    },
+    {
+      "position": 6,
+      "title": "Cách bạn chỉ việc giúp người khác vững tay nghề",
+      "interpretation": "Bạn làm thay thì việc trước mắt xong nhanh. Khi bạn giúp người ít kinh nghiệm hiểu vì sao một cách làm có hiệu quả, họ có thêm căn cứ để tự quyết cả những lần sau, kể cả khi gặp việc khác với điều đã học."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "1.1"
+  }
+}
