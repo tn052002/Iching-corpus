@@ -5,47 +5,47 @@
   "chineseName": "蒙",
   "domain": "self",
   "locale": "vi",
-  "editorial": {
-    "title": "Nhìn lại phản ứng mà bạn vẫn cho là tự nhiên",
-    "coreMeaning": "Nếu bạn thường cắt lời người khác mỗi khi nghe góp ý, có thể bạn vẫn chưa rõ điều gì khiến mình vội lên tiếng. Thử nhớ lại câu nói ngay trước lúc bạn chen vào và điều bạn sợ người kia hiểu lầm. Khi nhận ra mình đang muốn bảo vệ điều gì, bạn có thể tập nghe hết câu rồi mới đáp.",
-    "shadow": "Bạn có thể kể lại cuộc tranh luận cho những người vẫn hay bênh mình. Cảm giác được thông cảm rất dễ chịu, nhưng nếu chỉ nghe đến đó, bạn dễ bỏ qua phần mình đã góp vào sự căng thẳng.",
-    "distilledWisdom": "Một dấu hiệu bạn hiểu mình hơn là nhận ra lúc mình sắp lặp lại phản ứng quen thuộc."
-  },
   "source": {
     "file": "04-son-thuy-mong.json",
     "reflectionQuestionId": 4,
-    "editorialVersion": "1.0"
+    "editorialVersion": "1.1"
+  },
+  "editorial": {
+    "title": "Có những phản ứng của mình bạn vẫn chưa hiểu hết",
+    "coreMeaning": "Bạn biết mình vừa nổi giận hay im lặng, nhưng chưa chắc đã biết điều gì khiến mình phản ứng như vậy. Có khi bạn tưởng mình im lặng vì bình tĩnh, đến lúc muốn lên tiếng mới nhận ra mình sợ mất lòng. Hiểu mình đòi hỏi bạn sẵn lòng nhìn lại cả những phản ứng lâu nay vẫn được khen là tốt.",
+    "shadow": "Bạn dễ tin lời nhận xét hợp với hình ảnh mình muốn giữ. Khi chỉ nhận mình là người biết nhường nhịn, bạn khó thừa nhận nỗi ấm ức mỗi lần nói lời đồng ý trong khi lòng muốn từ chối.",
+    "distilledWisdom": "Bạn hiểu mình thêm một chút mỗi khi dám nhìn vào cảm xúc trái với điều mình vẫn tin về bản thân."
   },
   "lineReadings": [
     {
       "position": 1,
-      "title": "Tìm ra lúc bạn dễ mất tập trung nhất",
-      "interpretation": "Nếu cứ ngồi đọc một lát là bạn lại cầm điện thoại, thử để ý điều gì xảy ra ngay trước đó. Bạn có thể tắt thông báo trong lúc đọc rồi xem mình còn bị phân tâm ở đâu. Tự mắng mình lười dễ làm bạn ngại cả việc mở sách."
+      "title": "Kỷ luật giúp bạn nhận ra điều gì khiến thói quen cũ trở lại",
+      "interpretation": "Nếu cứ mệt là bạn quay về một thói quen muốn bỏ, sự mệt mỏi cũng cần được tính đến trong cách bạn rèn mình. Tự mắng sau mỗi lần tái diễn chỉ khiến bạn thêm ngại nhìn lại lúc mình bắt đầu mất tự chủ."
     },
     {
       "position": 2,
-      "title": "Cho mình thời gian học cách nhận lỗi",
-      "interpretation": "Nếu bạn quen lảng tránh mỗi khi làm ai đó buồn, việc xin lỗi ngay có thể còn khó. Bắt đầu bằng cách nói rõ một điều bạn đã làm khiến họ tổn thương. Chọn một việc vừa sức để bù đắp và làm đúng điều đã hứa."
+      "title": "Kiên nhẫn với mình mà vẫn nhận trách nhiệm khi lỡ lời",
+      "interpretation": "Bạn cần thời gian để học cách bày tỏ nỗi bực bội mà không làm đau người khác. Dù chưa giữ được bình tĩnh mỗi lần trái ý, bạn vẫn đủ sức thừa nhận mình đã nặng lời và chịu trách nhiệm về tổn thương mình gây ra."
     },
     {
       "position": 3,
-      "title": "Lời khen có thể làm bạn ngại đổi ý",
-      "interpretation": "Nếu thường được khen là người luôn có câu trả lời, bạn dễ lên tiếng cả khi chưa hiểu rõ câu chuyện. Thử để ý lúc bạn sắp nói theo điều người khác muốn nghe chỉ để giữ cảm giác được nể trọng."
+      "title": "Mong được tán thành dễ khiến bạn quên cảm nhận của mình",
+      "interpretation": "Khi quá cần một cái gật đầu, bạn dễ dò xem người khác muốn nghe gì trước cả khi biết mình nghĩ gì. Càng giỏi làm vừa lòng mọi người, bạn càng khó nhận ra lúc nào mình thật sự đồng ý."
     },
     {
       "position": 4,
-      "title": "Một nhận xét cũ có thể giới hạn cách bạn nhìn mình",
-      "interpretation": "Khi đã quen nói mình nóng tính, bạn dễ bỏ qua những lần vẫn giữ được bình tĩnh dù bị thúc ép. Nhớ lại một lần như thế và xem điều gì đã giúp bạn phản ứng khác đi."
+      "title": "Câu “tính tôi vốn thế” dễ khép lại cơ hội hiểu mình",
+      "interpretation": "Nếu đã tin mình vốn nóng tính, bạn dễ bỏ qua những lần cũng bị trái ý mà vẫn bình tĩnh. Chính sự khác biệt giữa hai lần ấy đáng để bạn tìm hiểu. Một cái tên quen thuộc cho tính cách chưa giải thích được phản ứng của bạn."
     },
     {
       "position": 5,
-      "title": "Nghe hết một lời góp ý về chính mình",
-      "interpretation": "Nếu bạn bè bảo bạn hay biến lời tâm sự của họ thành chuyện của mình, thử xin một ví dụ cụ thể. Nghe xem họ đã muốn nói tiếp điều gì trước khi bạn giải thích rằng mình chỉ muốn bày tỏ sự đồng cảm."
+      "title": "Người khác đôi khi nhận ra cảm xúc của bạn sớm hơn bạn",
+      "interpretation": "Đôi khi người khác nhận ra giọng bạn đổi đi trước khi chính bạn biết mình đang căng thẳng. Khi bớt bận tâm đến việc giữ hình ảnh điềm đạm, bạn dễ nhận ra điều hữu ích trong lời góp ý ấy để hiểu phản ứng của mình hơn."
     },
     {
       "position": 6,
-      "title": "Dừng lời xúc phạm ngay cả khi bạn còn giận",
-      "interpretation": "Khi nhận ra mình đang dùng điểm yếu của người khác để thắng một cuộc tranh luận, bạn cần dừng lại và xin lỗi về câu vừa nói. Bạn vẫn có thể giữ ý kiến riêng và nói rõ điều mình chưa đồng tình khi đã bình tĩnh."
+      "title": "Dừng lời gây tổn thương mà không tự kết tội vì cơn giận",
+      "interpretation": "Bạn cần ngăn mình dùng lời cay nghiệt để trút giận. Còn cảm giác tức giận vẫn đáng được lắng nghe, kể cả khi người khác cho rằng bạn quá nhạy cảm. Ép mình hết giận dễ khiến bạn giấu đi điều đã làm mình đau."
     }
   ]
 }

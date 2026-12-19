@@ -5,47 +5,47 @@
   "chineseName": "蒙",
   "domain": "finance",
   "locale": "vi",
-  "editorial": {
-    "title": "Hiểu từng khoản mình phải trả trước khi ký",
-    "coreMeaning": "Một khoản trả góp có vẻ vừa với thu nhập hằng tháng, nhưng bạn có thể chưa rõ tổng số tiền mình phải trả. Xin bảng kê đầy đủ các kỳ thanh toán và nhờ bên cho vay giải thích từng khoản phí bạn chưa hiểu. Thử tự cộng lại để biết mỗi tháng bạn còn lại bao nhiêu cho sinh hoạt.",
-    "shadow": "Khi đã muốn mua một món đồ, bạn dễ chỉ hỏi cách giảm số tiền trả mỗi tháng. Kỳ hạn dài hơn có thể khiến tổng chi phí tăng lên, trong khi con số bạn thích nghe vẫn nằm trong khả năng chi trả.",
-    "distilledWisdom": "Trước khi nhận một nghĩa vụ tài chính, bạn cần tự tính được mình phải trả bao nhiêu và vào lúc nào."
-  },
   "source": {
     "file": "04-son-thuy-mong.json",
     "reflectionQuestionId": 4,
-    "editorialVersion": "1.0"
+    "editorialVersion": "1.1"
+  },
+  "editorial": {
+    "title": "Biết mình được bao nhiêu chưa đủ để hiểu một cam kết",
+    "coreMeaning": "Phần tiền bạn nhận được thường dễ thấy hơn phần nghĩa vụ bạn phải gánh về sau. Khi chưa rõ mình vẫn phải trả bao nhiêu nếu nguồn thu giảm, bạn chưa có đủ căn cứ để nói rằng khoản ấy nằm trong khả năng của mình. Điều đáng hỏi nhất thường là điều bạn ngại hỏi vì sợ lộ ra mình không rành chuyện tiền bạc.",
+    "shadow": "Khi đã muốn tin một khoản tiền sẽ giúp mình dễ thở hơn, bạn dễ chỉ nghe những lời giải thích về lợi ích trước mắt. Những khoản phải chi về sau vẫn đến hạn, dù phần thu nhập bạn trông đợi có đến hay không.",
+    "distilledWisdom": "Bạn chỉ hiểu rõ một cam kết tiền bạc khi biết phần mình phải gánh cả trong trường hợp bất lợi."
   },
   "lineReadings": [
     {
       "position": 1,
-      "title": "Ghi khoản chi vượt dự tính để tìm nguyên nhân",
-      "interpretation": "Nếu tiền đi lại thường vượt mức dự trù, ghi lại những chuyến phát sinh và lý do bạn phải đi. Việc cắt thật mạnh khoản chi tháng sau có thể khiến bạn ngại ghi đủ mà vẫn chưa hiểu vì sao mình luôn tính thiếu."
+      "title": "Giới hạn chi tiêu giúp bạn hiểu tiền đi đâu",
+      "interpretation": "Khi chi quá mức đã định, điều đáng tìm hiểu là khoản nào bạn thường tính thiếu và vì sao. Nếu mỗi lần vượt mức bạn lại tự phạt bằng cách cắt cả những khoản cần thiết, nguyên nhân khiến tiền thiếu vẫn còn nguyên."
     },
     {
       "position": 2,
-      "title": "Cùng tập quản lý một khoản tiền chung",
-      "interpretation": "Khi một người trong nhà mới tập lo tiền chợ, hai bên có thể thống nhất số tiền và những bữa cần chuẩn bị. Để người ấy tự chọn cách mua sắm rồi cùng xem lại khoản nào vượt dự tính và cần điều chỉnh."
+      "title": "Cho người chưa quen quản lý tiền một phần trách nhiệm vừa sức",
+      "interpretation": "Khi cùng lo một khoản chi với người ít kinh nghiệm, bạn cần thống nhất phần tiền họ được tự quyết và khoản nào họ phải lo đủ. Nếu lần nào thiếu bạn cũng âm thầm bù vào, họ khó nhận ra mình đã tính sai ở đâu."
     },
     {
       "position": 3,
-      "title": "Món quà đi kèm có thể làm bạn quên nghĩa vụ",
-      "interpretation": "Một ưu đãi khi mở thẻ dễ khiến bạn chấp nhận mức chi tiêu cao hơn thường lệ. Trước khi đăng ký, thử tính phần phải chi thêm để nhận quà và các khoản phí bạn còn phải trả sau đó."
+      "title": "Khoản lợi càng hấp dẫn càng dễ làm bạn quên sức chịu lỗ",
+      "interpretation": "Khi mải tính mình sẽ có thêm bao nhiêu tiền, bạn dễ giao cả quyết định cho người hứa hẹn khoản lợi ấy. Họ có thể tin chắc vào phần được, nhưng chính bạn phải sống với khoản thiếu hụt nếu tiền không về như dự tính."
     },
     {
       "position": 4,
-      "title": "Lịch chi tiêu cũ có thể không còn hợp với nguồn thu mới",
-      "interpretation": "Khi chuyển từ nhận lương cố định sang nhận tiền công từng đợt, bạn dễ vẫn tính như thể tiền luôn về đúng ngày. Thử đối chiếu những lần khách trả chậm với hạn đóng tiền nhà để thấy chỗ cần sửa trong cách dự trù."
+      "title": "Đừng lấy lần xoay xở trước làm thước đo khả năng chi trả",
+      "interpretation": "Bạn từng bù được một khoản thiếu nhờ có tiền về đúng lúc. Nếu cứ lấy lần ấy làm căn cứ và bỏ qua những thay đổi trong nguồn thu, bạn sẽ khó nhận ra nghĩa vụ nào đang vượt quá khả năng chi trả."
     },
     {
       "position": 5,
-      "title": "Cứ hỏi lại cách tính khoản phí bạn chưa hiểu",
-      "interpretation": "Nếu đã nghe giải thích mà vẫn chưa tính ra phí trả nợ trước hạn, bạn có thể đề nghị bên cho vay tính thử trên chính số dư của mình. Tự làm lại phép tính và hỏi tiếp ở bước còn vướng."
+      "title": "Đừng ngại hỏi rõ khoản tiền mình vẫn phải trả",
+      "interpretation": "Ngại bị chê là kém tính toán, bạn dễ gật đầu ngay khi nghe người khác bảo khoản ấy chẳng đáng bao nhiêu. Nếu vẫn chưa rõ mình phải trả bao nhiêu và trong bao lâu, bạn có lý do chính đáng để hỏi lại."
     },
     {
       "position": 6,
-      "title": "Ngăn việc tự ý rút tiền khỏi quỹ chung",
-      "interpretation": "Nếu có người rút tiền ngoài thỏa thuận, bạn cần cùng những người góp quỹ kiểm tra giao dịch và ngăn việc rút tiếp trái phép. Một đề nghị thay đổi cách dùng quỹ vẫn đáng được bàn, dù bạn không đồng ý."
+      "title": "Bảo vệ tiền chung mà không kiểm soát mọi khoản chi riêng",
+      "interpretation": "Khi ai đó tự ý dùng phần tiền đã dành cho nghĩa vụ chung, bạn có lý do để ngăn việc ấy tiếp diễn. Bất đồng về cách mỗi người tiêu phần tiền riêng lại là chuyện khác. Sự lo xa không cho bạn quyền quyết định thay họ."
     }
   ]
 }

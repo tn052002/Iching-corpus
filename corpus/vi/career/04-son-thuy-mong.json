@@ -5,47 +5,47 @@
   "chineseName": "蒙",
   "domain": "career",
   "locale": "vi",
-  "editorial": {
-    "title": "Hỏi rõ phần việc bạn còn lúng túng",
-    "coreMeaning": "Khi nhận một việc chưa từng làm, bạn có thể hiểu yêu cầu mà vẫn chưa biết thế nào là làm đạt. Thử mang một bản làm dở đến gặp người sẽ dùng kết quả ấy. Chỉ ra chỗ bạn còn phân vân và nhờ họ giải thích vì sao họ chọn cách này. Bạn sẽ biết mình cần học thêm điều gì để tự quyết ở lần sau.",
-    "shadow": "Ngại để đồng nghiệp thấy mình thiếu kinh nghiệm, bạn có thể chỉ đưa ra phần mình đã làm tốt và xin họ xác nhận. Chỗ khiến bạn mất nhiều thời gian nhất lại nằm ngoài cuộc trao đổi ấy.",
-    "distilledWisdom": "Khi tự giải thích được vì sao chọn cách làm ấy, bạn đã hiểu thêm một phần công việc."
-  },
   "source": {
     "file": "04-son-thuy-mong.json",
     "reflectionQuestionId": 4,
-    "editorialVersion": "1.0"
+    "editorialVersion": "1.1"
+  },
+  "editorial": {
+    "title": "Dám hỏi rõ công việc dù sợ mất uy tín",
+    "coreMeaning": "Có những việc bạn đủ sức đảm nhận nhưng chưa hiểu hết yêu cầu. Nếu ngại hỏi vì sợ người khác nghi ngờ năng lực, bạn dễ dành nhiều công sức làm ra một kết quả chẳng ai dùng được. Người có trách nhiệm với công việc biết nói rõ phần mình còn vướng và tìm đến người hiểu việc đó hơn mình.",
+    "shadow": "Khi đã quen làm tốt một việc, bạn dễ nghe lời góp ý như một lời chê năng lực. Nếu chỉ hỏi những người vốn tán thành cách làm của mình, bạn sẽ khó nhận ra vì sao cùng một sai sót cứ lặp lại.",
+    "distilledWisdom": "Một câu hỏi để lộ điều bạn chưa biết thường ít tốn kém hơn một lời hứa dựa trên phỏng đoán."
   },
   "lineReadings": [
     {
       "position": 1,
-      "title": "Tìm chỗ dễ sai khi lập báo giá",
-      "interpretation": "Nếu báo giá thường thiếu phí giao hàng, hãy cùng người lập xem lại lúc nào cần hỏi địa chỉ nhận hàng. Thêm bước kiểm tra ngay ở đó. Việc trách phạt mỗi lần sai có thể khiến họ ngại báo cả những lỗi vừa phát hiện."
+      "title": "Kỷ luật tốt giúp người làm tự nhận ra sai sót",
+      "interpretation": "Khi hiểu vì sao công việc cần đạt một tiêu chuẩn nhất định, bạn biết tự sửa cả khi không ai kiểm tra. Nếu mỗi lần làm sai đều bị bêu tên, người làm dễ học cách giấu lỗi trước khi học được cách làm đúng."
     },
     {
       "position": 2,
-      "title": "Giao cho người mới một phần việc có thể tự quyết",
-      "interpretation": "Khi hướng dẫn đồng nghiệp trả lời khách, bạn có thể cùng họ soạn thư đầu tiên rồi để họ tự xử lý các yêu cầu quen thuộc. Nói rõ trường hợp nào cần hỏi lại và hẹn cùng xem những câu trả lời còn thiếu sót."
+      "title": "Giao phần việc vừa sức để người chưa thạo tự sửa sai",
+      "interpretation": "Khi cùng làm việc với người chưa thạo, bạn cần nói rõ kết quả nào họ phải tự đảm bảo. Làm thay mỗi lần họ lúng túng khiến việc trước mắt xong nhanh hơn nhưng tước đi cơ hội để họ tự phát hiện và sửa sai."
     },
     {
       "position": 3,
-      "title": "Đừng để chức danh quyết định thay bạn",
-      "interpretation": "Một chức danh hấp dẫn có thể khiến bạn vội nhận trách nhiệm về kết quả của cả nhóm. Trước khi gật đầu, tìm hiểu bạn được quyết những việc gì và phần nào còn phụ thuộc vào người khác."
+      "title": "Đừng nhận việc chỉ vì muốn được nể trọng",
+      "interpretation": "Cơ hội được người khác nể trọng dễ khiến bạn nhận cả những trách nhiệm mình chưa hiểu. Khi còn mải nghĩ đến vị thế mà công việc mang lại, bạn dễ bỏ qua khoảng cách giữa năng lực hiện có và kết quả phải giao."
     },
     {
       "position": 4,
-      "title": "Cách bán hàng quen thuộc có thể che khuất nhu cầu mới",
-      "interpretation": "Nếu khách liên tục hỏi về việc dùng thử mà bạn vẫn dành cả buổi giới thiệu tính năng, kinh nghiệm từ những lần bán hàng trước có thể đang giới hạn bạn. Thử nghe khách kể họ muốn kiểm chứng điều gì."
+      "title": "Kinh nghiệm cũ cũng có thể che khuất sai sót mới",
+      "interpretation": "Nếu kết quả liên tục không đạt yêu cầu mới, số năm bạn đã làm theo cách cũ khó giải thích được nguyên nhân. Gạt đi mọi góp ý chỉ vì người góp ý ít kinh nghiệm hơn sẽ khiến bạn bỏ lỡ điều họ thấy ngay trong công việc."
     },
     {
       "position": 5,
-      "title": "Người mới vào nhóm cũng có thể chỉ bạn một cách hay",
-      "interpretation": "Khi một đồng nghiệp ít thâm niên xử lý nhanh việc bạn vẫn mất cả buổi để làm, cứ nói rõ bước nào đang làm bạn mất thời gian. Nhờ họ làm mẫu rồi tự thử trên công việc của mình."
+      "title": "Đừng ngại hỏi điều căn bản khi cùng làm việc",
+      "interpretation": "Vì muốn được tin cậy, bạn dễ ngại nhờ người khác giải thích một điều căn bản. Thừa nhận mình chưa hiểu cho người cùng làm biết chính xác chỗ cần trao đổi, trước khi mỗi bên làm theo một cách hiểu riêng."
     },
     {
       "position": 6,
-      "title": "Chặn việc lộ thông tin, giữ chỗ cho phản biện",
-      "interpretation": "Nếu phát hiện danh sách khách hàng sắp được gửi nhầm ra ngoài, bạn cần ngăn việc gửi và chỉ rõ dữ liệu nào phải bảo vệ. Người đề xuất cách chia sẻ khác vẫn có quyền giải thích phương án của họ."
+      "title": "Ngăn việc gây thiệt hại, đừng dập tắt ý kiến khác",
+      "interpretation": "Khi một sai sót có thể làm hỏng kết quả chung, bạn cần lên tiếng kịp thời. Còn khi ai đó đề xuất một cách làm khác, điều cần xem xét là cách ấy ảnh hưởng ra sao đến công việc. Quy lỗi cho họ chỉ vì bất đồng khiến cả nhóm ngại báo những rủi ro thật sự."
     }
   ]
 }
