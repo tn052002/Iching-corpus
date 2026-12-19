@@ -1,0 +1,51 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cái giá của việc đòi cho bằng được phần mình",
+    "coreMeaning": "Khi hai bên hiểu khác nhau về một khoản tiền, bạn cần biết phần nào thực sự thuộc về mình và phần nào mình còn phải trả. Bạn có quyền đòi đủ phần mình. Nhưng việc theo đuổi tranh chấp cũng tốn thời gian và tiền bạc, nhất là khi mỗi bên đều muốn bên kia nhận sai rồi mới chịu giải quyết.",
+    "shadow": "Một đề nghị thanh toán có thể đáp ứng đủ quyền lợi của bạn mà vẫn khiến bạn ấm ức vì bên kia chưa chịu nhận lỗi. Nếu vì thế mà việc thanh toán cứ bị trì hoãn, cả hai càng khó tin vào thiện chí thực hiện cam kết của nhau.",
+    "distilledWisdom": "Khi bảo vệ phần tiền thuộc về mình, bạn cần tính cả cái giá phải trả để đòi lại nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoản chênh nhỏ cần được nói rõ từ đầu",
+      "interpretation": "Hai bên có thể cùng nhớ đúng số tiền đã góp mà lại hiểu khác nhau về những khoản chi được tính vào đó. Nói rõ ngay chỗ lệch ấy giúp bạn tránh để một nhầm lẫn nhỏ tích lại thành nghi ngờ về sự sòng phẳng."
+    },
+    {
+      "position": 2,
+      "title": "Khi chi phí theo đuổi vượt quá sức bạn",
+      "interpretation": "Nếu cơ hội đòi lại tiền đã rất ít mà mỗi lần theo đuổi lại phải lấy vào khoản dành cho người khác, bạn cần tính cả phần thiệt họ sẽ chịu. Bạn có lý do để dừng lại trước khi họ phải gánh thêm tổn thất."
+    },
+    {
+      "position": 3,
+      "title": "Góp công nhiều không cho ai quyền tự chia thêm tiền",
+      "interpretation": "Công sức của bạn xứng đáng được ghi nhận. Tự lấy thêm từ khoản tiền chung vì cho rằng mình làm nhiều hơn dễ phá vỡ lòng tin đã có. Nếu cách chia thiệt cho bạn, chính sự bất hợp lý ấy cần được đưa ra bàn lại."
+    },
+    {
+      "position": 4,
+      "title": "Sẵn lòng sửa cách tính từng có lợi cho mình",
+      "interpretation": "Bạn dễ tin một khoản đã được chia đúng khi phần mình nhận vừa như mong đợi. Nếu số liệu cho thấy bên kia đã phải gánh cả chi phí của bạn, thừa nhận và điều chỉnh phần mình chịu là cách giữ sự sòng phẳng."
+    },
+    {
+      "position": 5,
+      "title": "Tiền bạc cần một cách đối chiếu công bằng cho cả hai bên",
+      "interpretation": "Khi mỗi người nhớ một khác, những khoản thu chi đã ghi lại cùng thỏa thuận ban đầu là căn cứ để phân xử. Với khoản chưa rõ, mỗi bên đều có quyền trình bày cách tính của mình, dù đó là người giữ tiền hay người góp tiền."
+    },
+    {
+      "position": 6,
+      "title": "Lấy được phần hơn nhưng mất lòng tin về chuyện tiền bạc",
+      "interpretation": "Bạn có thể giành phần lợi cho mình bằng cách buộc bên kia chịu hết khoản chi mà cả hai cùng có trách nhiệm. Số tiền bạn giữ được rất dễ tính. Khó tính hơn là từ nay người ấy còn dám cùng bạn gánh vác khoản nào."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "1.1"
+  }
+}
