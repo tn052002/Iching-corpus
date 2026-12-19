@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng cách phản ứng khiến bạn liên tục phải ân hận",
+    "coreMeaning": "Nếu cứ sau mỗi lần bị chạm tự ái bạn lại phải xin lỗi về cách mình cư xử, đã đến lúc thôi biện hộ rằng tính mình vốn thế. Bạn cần nhận rõ mình thường làm gì để người khác cũng thấy đau như mình. Dù bạn trả đũa bằng lời cay nghiệt hay bằng sự lạnh nhạt, đó là phần bạn có thể và cần thay đổi.",
+    "shadow": "Sau một lần nóng nảy, bạn dễ quay sang mắng nhiếc chính mình. Cảm giác tội lỗi có thể rất nặng mà vẫn chẳng giúp bạn nhận ra khoảnh khắc mình bắt đầu muốn dùng lời nói để trả đũa.",
+    "distilledWisdom": "Bạn có quyền giận và có trách nhiệm với cách mình bày tỏ cơn giận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lời thề lúc ân hận chưa đủ để đổi thói quen",
+      "interpretation": "Khi vừa hối tiếc về cách mình cư xử, bạn dễ tin rằng chỉ cần quyết tâm là lần sau sẽ khác. Nếu chưa biết mình sẽ làm gì khi cảm xúc ấy trở lại, bạn vẫn chỉ có cách phản ứng cũ để dựa vào."
+    },
+    {
+      "position": 2,
+      "title": "Nhận ra cơn giận đang đến mà không sợ mất tự chủ",
+      "interpretation": "Nếu bạn đã biết dấu hiệu mình sắp nổi nóng và từng tìm được cách bình tâm, cảm giác bực bội vừa xuất hiện là lúc dùng đến cách ấy. Vội kết luận mình lại sắp mất kiểm soát dễ khiến bạn quên mất điều đã tập được."
+    },
+    {
+      "position": 3,
+      "title": "Bạn không cần nổi nóng để chứng tỏ mình mạnh mẽ",
+      "interpretation": "Khi bạn thôi đáp trả ngay một lời khích bác, có người sẽ tưởng bạn yếu đi. Nếu đã thấy rõ cái giá của những lần hơn thua, bạn có lý do để giữ cách ứng xử mình đã chọn dù người khác chưa hiểu."
+    },
+    {
+      "position": 4,
+      "title": "Đừng gạt lời góp ý chỉ vì bạn không cố ý",
+      "interpretation": "Bạn dễ nhớ ý mình muốn nói mà quên mất giọng điệu của mình lúc ấy. Khi có người chỉ ra rằng bạn hay lên giọng mỗi lần bị góp ý, việc khăng khăng giải thích ý tốt dễ khiến bạn bỏ qua một phản ứng mình chưa nhận ra."
+    },
+    {
+      "position": 5,
+      "title": "Kỷ luật với bản thân cũng cần có chừng mực",
+      "interpretation": "Khi tự đặt ra kỷ luật để sửa một thói quen, bạn dễ cho rằng càng phạt nặng mình càng chóng nhớ. Nếu hình phạt chỉ để trút nỗi bực với bản thân mà chẳng giúp bạn ứng xử khác đi lần tới, bạn đã quá tay."
+    },
+    {
+      "position": 6,
+      "title": "Đừng xem nhẹ những lần bạn phản ứng trước khi kịp nghĩ",
+      "interpretation": "Nếu cứ mỗi lần khó chịu bạn lại buông lời cay nghiệt rồi coi như xong vì đã xin lỗi, bạn dễ bỏ qua một thay đổi đáng ngại. Càng lặp lại, cách đáp trả ấy càng thành nếp và càng khó dừng ngay lúc bạn muốn."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "1.1"
+  }
+}

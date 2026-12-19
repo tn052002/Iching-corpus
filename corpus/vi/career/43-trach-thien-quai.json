@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói rõ cách làm nào đang cản trở công việc",
+    "coreMeaning": "Khi một sai sót cứ lặp lại, việc bạn bỏ thêm công sức để kịp giao kết quả dễ che lấp nguyên nhân khiến mọi người phải làm lại. Đã đến lúc nói rõ cách làm nào cần chấm dứt và phần nào bạn chịu trách nhiệm sửa. Người có khả năng ngăn sai sót ngay từ đầu cần đảm đương việc ấy, thay vì để người khác liên tục sửa thay.",
+    "shadow": "Sau nhiều lần phải sửa thay, bạn dễ muốn chỉ mặt người có lỗi cho hả giận. Khi ai cũng lo bảo vệ uy tín của mình, những sai sót đáng lẽ cần được báo sớm lại càng dễ bị giấu đi.",
+    "distilledWisdom": "Quyết định đúng giúp người làm việc ngăn được lỗi ngay tại nơi nó phát sinh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thay cách làm cần tính đến phần việc còn dang dở",
+      "interpretation": "Biết rõ một cách làm gây tốn công chưa có nghĩa là bạn đủ sức thay thế nó ngay. Nếu việc đang làm phải ngừng giữa chừng vì thiếu người hoặc thời gian, cái giá của sự vội vàng sẽ rơi vào những người đang chờ kết quả."
+    },
+    {
+      "position": 2,
+      "title": "Khi công việc gặp trục trặc, dựa vào phương án đã chuẩn bị",
+      "interpretation": "Khi đã có cách thay thế nếu công việc bị gián đoạn, bạn vẫn cần nhận ra lúc nào phải dùng đến nó. Cuống lên thay đổi cả những phần đang tiến triển tốt chỉ khiến bạn chậm xử lý phần việc đang gặp khó."
+    },
+    {
+      "position": 3,
+      "title": "Giữ chuẩn công việc dù bị cho là khó tính",
+      "interpretation": "Khi bạn từ chối xác nhận một kết quả còn sai, người đang cần xong việc có thể cho rằng bạn cố tình gây khó. Nêu rõ chỗ chưa đạt và giữ nguyên yêu cầu ấy đã đủ. Bạn không cần hạ thấp năng lực của người làm."
+    },
+    {
+      "position": 4,
+      "title": "Nghe người trực tiếp làm trước khi giữ nguyên quyết định",
+      "interpretation": "Một thay đổi tưởng sẽ tiết kiệm công sức đôi khi lại buộc người khác làm cùng một việc hai lần. Nếu người trực tiếp làm chỉ ra được chỗ trùng lặp, sửa lại quyết định của bạn sẽ đỡ tốn công hơn cố bảo vệ nó."
+    },
+    {
+      "position": 5,
+      "title": "Chỉ quy trách nhiệm về những gì mỗi người có thể quyết định",
+      "interpretation": "Khi có quyền xử lý sai sót, bạn dễ quy hết lỗi cho người giao kết quả cuối cùng. Muốn xử lý công bằng, bạn cần phân biệt điều họ có thể ngăn được với điều người khác đã quyết định thay họ."
+    },
+    {
+      "position": 6,
+      "title": "Đừng chờ đến khi người khác thôi tin lời hẹn",
+      "interpretation": "Nếu bạn thường xuyên trễ hẹn mà người chờ vẫn xoay xở được, bạn dễ nghĩ thiệt hại chẳng đáng bao nhiêu. Đến khi họ không còn dám dựa vào lời hẹn của bạn để sắp xếp công việc, hoàn thành nốt phần còn thiếu cũng khó lấy lại uy tín."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "1.1"
+  }
+}
