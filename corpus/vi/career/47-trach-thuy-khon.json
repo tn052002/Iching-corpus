@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi không còn đủ sức làm trọn mọi lời hứa",
+    "coreMeaning": "Có những lúc công việc dồn lại đến mức làm thêm bao nhiêu cũng không kịp. Nếu bạn vẫn nhận đủ mọi việc để giữ uy tín, người khác sẽ tiếp tục tính phần việc của họ dựa trên một lời hẹn khó thành. Giữ chữ tín lúc thiếu người, thiếu thời gian còn có nghĩa là nói rõ điều gì bạn không còn đảm đương nổi và dành sức làm trọn phần người khác đang trông cậy nhất.",
+    "shadow": "Khi lời giải thích của bạn liên tục bị gạt đi, bạn dễ dành hết thời gian để chứng minh mình đã cố gắng. Trong lúc ấy, người đang chờ kết quả vẫn chưa biết họ còn trông cậy được vào phần nào của công việc.",
+    "distilledWisdom": "Chủ động xin hẹn lại đáng tin hơn một lời đảm bảo mà bạn biết mình khó giữ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội kết luận mình đã hết khả năng",
+      "interpretation": "Khi nhiều lần dốc sức mà công việc vẫn đình trệ, bạn dễ nghi ngờ cả tay nghề của mình. Nếu bạn chỉ hình dung được một cách làm với những phương tiện đã thiếu từ lâu, bạn dễ bỏ qua những việc khác vẫn cần đến sở trường của mình."
+    },
+    {
+      "position": 2,
+      "title": "Có đủ phương tiện vẫn khó tự chọn việc cần làm",
+      "interpretation": "Càng được tạo điều kiện làm việc, bạn càng dễ thấy mình phải đáp ứng mọi đề nghị đi kèm. Nếu ai nhờ gì bạn cũng nhận vì nể, chính những cơ hội ấy lại lấy mất thời gian bạn cần để làm tốt phần việc quan trọng nhất."
+    },
+    {
+      "position": 3,
+      "title": "Việc càng gấp càng cần người đã giữ lời",
+      "interpretation": "Khi sắp lỡ hẹn, bạn dễ giao phần việc quyết định cho người từng nhiều lần bỏ dở chỉ vì họ sẵn lòng nhận ngay. Cảm giác nhẹ gánh đến sớm hơn kết quả. Trách nhiệm với người đang chờ vẫn thuộc về bạn."
+    },
+    {
+      "position": 4,
+      "title": "Giữ thể diện có thể làm chậm việc sửa sai",
+      "interpretation": "Nếu từng đứng ra bảo đảm cho một cách làm, bạn dễ ngại đổi ý ngay cả khi đã thấy nó gây trở ngại cho người cùng làm. Việc thu xếp lại những gì đã hứa cần thời gian. Mỗi cam kết được điều chỉnh cho sát thực tế đều giúp việc sửa sai tiến thêm."
+    },
+    {
+      "position": 5,
+      "title": "Có quyền quyết định vẫn cần gây dựng lại lòng tin",
+      "interpretation": "Bạn có thể quyết định ai làm gì mà vẫn không được nghe một lời báo thật khi công việc gặp khó. Nếu người nói thật từng phải chịu thiệt, điều giúp họ tin bạn trở lại là cách bạn nhận phần trách nhiệm của mình mỗi lần có sai sót."
+    },
+    {
+      "position": 6,
+      "title": "Cách làm quen thuộc vẫn có thể khiến bạn lỡ hẹn",
+      "interpretation": "Sau vài lần đổi cách làm không thành, bạn dễ quay về lối cũ cho chắc. Nếu cứ đến hạn bạn lại phải nhờ người khác cứu nguy, cái giá của việc giữ nguyên đã hiện rõ. Cách làm mới đáng được xét trên khả năng khắc phục chính chỗ ấy."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "1.1"
+  }
+}

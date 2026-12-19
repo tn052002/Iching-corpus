@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn đã mệt đến mức không muốn giải thích nữa",
+    "coreMeaning": "Có những lúc bạn vừa phải gắng sức cho qua một ngày, vừa phải thuyết phục người khác rằng mình thực sự đã mệt. Nếu chẳng còn ai chịu nghe, bạn vẫn còn quyền tin vào điều mình cảm nhận. Dành phần sức còn lại cho một khoảng nghỉ cần thiết cũng là cách giữ lời với chính mình, nhất là khi bạn đã nhiều lần tự nhủ sẽ dừng trước khi quá sức.",
+    "shadow": "Khi không ai công nhận nỗi mệt mỏi của bạn, bạn dễ ngờ cả cảm nhận của mình. Cứ gắng thêm cho đến khi kiệt sức mới cho phép mình nghỉ khiến bạn ngày càng khó nhận ra những dấu hiệu sớm hơn.",
+    "distilledWisdom": "Bạn không cần đợi đến khi kiệt sức mới tin rằng mình cần nghỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mệt mỏi kéo dài dễ khiến bạn nghĩ mình vốn như vậy",
+      "interpretation": "Khi nhiều ngày liền không còn hứng thú với điều từng yêu thích, bạn dễ nghĩ mình đã thành người thờ ơ. Khi coi sự dửng dưng lúc cạn sức là tính cách của mình, bạn dễ bỏ qua cả những lúc niềm thích thú vừa trở lại."
+    },
+    {
+      "position": 2,
+      "title": "Có đủ mọi thứ vẫn thấy mình phải gắng gượng",
+      "interpretation": "Nếu ai cũng cho rằng bạn có đủ điều kiện để vui, ngay cả lúc buồn bạn cũng dễ thấy áy náy. Bạn mất thêm sức để tỏ ra hài lòng rồi chẳng còn khoảng riêng nào để hiểu điều gì thực sự đang làm mình nặng lòng."
+    },
+    {
+      "position": 3,
+      "title": "Cách giải khuây có thể lấy mất cả lúc nghỉ",
+      "interpretation": "Khi không chịu nổi những ý nghĩ cứ trở đi trở lại, bạn dễ giữ mình bận rộn đến tận lúc ngủ. Nếu vừa ngơi tay nỗi lo đã trở lại mà người còn mệt hơn, thói quen giúp bạn quên đi một lúc đang lấy mất cơ hội hồi sức."
+    },
+    {
+      "position": 4,
+      "title": "Khó thôi gồng mình khi đã quen tỏ ra mạnh mẽ",
+      "interpretation": "Nếu đã quen tự hào rằng mình chịu được mọi chuyện, bạn khó thừa nhận ngay cả với bản thân rằng có việc đã quá sức. Mỗi lần bạn cho phép mình dừng đúng lúc mà không tự trách là một lần hình ảnh ấy bớt chi phối bạn."
+    },
+    {
+      "position": 5,
+      "title": "Kỷ luật nghiêm hơn chưa đủ để bạn tin mình trở lại",
+      "interpretation": "Khi đã nhiều lần thất hứa với chính mình, bạn dễ đặt ra những giới hạn khắt khe hơn để giành lại cảm giác làm chủ. Lòng tin vào bản thân được gây dựng dần qua những lời hứa bạn giữ được cả trong ngày ít sức."
+    },
+    {
+      "position": 6,
+      "title": "Cứ đề phòng thất bại cũng khiến bạn bất an",
+      "interpretation": "Sau nhiều lần hụt hẫng, bạn dễ dò tìm trước mọi điều có thể sai để khỏi bất ngờ. Nếu cả lúc yên ổn bạn vẫn thấp thỏm, chính thói quen đề phòng đang kéo dài nỗi sợ. Bạn được quyền đón nhận một niềm vui dù chưa biết nó kéo dài bao lâu."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi số tiền còn lại không đủ cho mọi khoản đã hẹn",
+    "coreMeaning": "Khi nguồn thu thu hẹp, bạn dễ xoay hết số tiền còn lại để giữ một lời hẹn trước mắt rồi lại thiếu tiền cho nhu cầu thiết yếu. Giữ chữ tín với người khác cũng đòi hỏi bạn nhìn thẳng vào phần mình còn đủ sức trả. Nếu một khoản đã hẹn vượt quá khả năng ấy, người đang trông vào số tiền đó cần biết sớm để còn liệu việc của họ.",
+    "shadow": "Khi giải thích mãi mà người khác vẫn thúc giục, bạn dễ ưu tiên khoản khiến mình khó xử nhất. Người đòi gấp nhất chưa chắc là người chịu thiệt nhiều nhất nếu bạn trả chậm. Có những nghĩa vụ ít ai nhắc mà bạn vẫn phải lo.",
+    "distilledWisdom": "Khi tiền thiếu, đừng để sức ép của người lên tiếng mạnh nhất quyết định ai phải chịu thiệt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thiếu hụt kéo dài khiến khoản nào cũng có vẻ bất di bất dịch",
+      "interpretation": "Nếu kỳ nào tiền về cũng vừa đủ bù chỗ thiếu, bạn dễ tin rằng mình chẳng còn quyền lựa chọn. Có khoản thực sự đã đến hạn, cũng có khoản bạn vẫn chi như trước vì đã quá lâu rồi bạn không xét lại mức cần thiết của nó."
+    },
+    {
+      "position": 2,
+      "title": "Thu nhập khá mà ít tiền được tự quyết",
+      "interpretation": "Khi thu nhập tăng, bạn có thêm điều kiện để san sẻ với người khác. Nhưng nếu mỗi lần giúp đỡ lại trở thành một khoản mọi người mặc nhiên trông đợi, phần tiền bạn có thể chủ động sử dụng vẫn eo hẹp dù kiếm được nhiều hơn."
+    },
+    {
+      "position": 3,
+      "title": "Tiền có ngay dễ che khuất cái giá phải trả",
+      "interpretation": "Lúc cần tiền gấp, bạn dễ nhận một khoản chỉ vì nó vừa đủ lấp chỗ thiếu. Nếu người đưa tiền còn để ngỏ chuyện bạn phải hoàn lại bao nhiêu, bạn đang dựa vào một lời hứa mà phần nghĩa vụ của mình lại do họ định đoạt."
+    },
+    {
+      "position": 4,
+      "title": "Có thứ đang sở hữu khiến bạn khó giảm chi",
+      "interpretation": "Khi một tài sản gắn với thể diện của bạn, thừa nhận mình không còn kham nổi chi phí duy trì nó đã khó. Một số khoản bạn còn phải trả theo cam kết. Mỗi nghĩa vụ cũ đến lúc được phép thay đổi là một dịp để giảm bớt gánh ấy."
+    },
+    {
+      "position": 5,
+      "title": "Nắm tiền chung chưa đủ để người góp tiền yên tâm",
+      "interpretation": "Dù có quyền quyết định chi tiêu, bạn khó lấy lại lòng tin bằng cách khẳng định mình đã tính kỹ. Nếu tiền chung từng được dùng khác với thỏa thuận, điều có sức nặng là bạn sẵn lòng giải trình cả những khoản có lợi cho riêng mình."
+    },
+    {
+      "position": 6,
+      "title": "Lấy trước tiền kỳ sau dễ kéo dài cảnh thiếu hụt",
+      "interpretation": "Sau vài lần thu xếp tiền bạc không thành, bạn dễ quay lại cách quen là dùng trước phần dành cho kỳ sau. Như thế, kỳ mới đã thiếu ngay từ đầu. Điều đáng xét ở một cách khác là nó có giúp bạn bớt phụ thuộc vào khoản thu chưa về hay không."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "1.1"
+  }
+}
