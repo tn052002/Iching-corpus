@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để cả nhà có thêm người biết chăm lo cho nhau",
+    "coreMeaning": "Trong nhà, người thạo việc thường được nhờ nhiều nhất. Khi biết thêm một cách chăm sóc người thân, bạn có thể giúp cả nhà bằng cách để người khác cùng làm cho quen. Điều quý nhất là rồi đây người vốn lo toan nhiều nhất cũng có lúc được yên tâm nghỉ ngơi, vì đã có người biết thay mình quán xuyến.",
+    "shadow": "Được người thân đỡ đần, bạn có thêm nhiều thời gian cho việc riêng. Nếu chỉ nhìn vào phần mình được thảnh thơi, bạn dễ bỏ qua những dự định họ phải gác lại mỗi khi cả nhà mặc nhiên trông vào họ.",
+    "distilledWisdom": "Nhà có thêm người biết lo việc chung thì mỗi người đều có thêm lúc được nghỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng thời gian có thêm cho điều người nhà vẫn mong",
+      "interpretation": "Khi có thêm thời gian dành cho gia đình, bạn dễ nghĩ ngay đến những việc cần làm hộ. Có khi điều người thân mong từ lâu lại là được cùng bạn làm một việc họ yêu thích. Đó cũng là cách vun đắp tình thân."
+    },
+    {
+      "position": 2,
+      "title": "Giữ đúng lời hẹn với người thân đã đỡ việc cho bạn",
+      "interpretation": "Nếu người nhà nhận lo thay một thời gian, họ cũng phải thu xếp việc riêng theo điều bạn đã hẹn. Khi cần nhờ thêm, nói rõ để họ lựa chọn là cách tôn trọng sự giúp đỡ bạn đã nhận."
+    },
+    {
+      "position": 3,
+      "title": "Lúc nhà có việc mới rõ chỗ cả nhà còn lệ thuộc",
+      "interpretation": "Khi một người bận mà việc chăm lo cho người thân bị ngắt quãng, cả nhà dễ trách nhau thiếu chu đáo. Điều đáng rút ra là những việc thiết yếu nào cần có thêm người biết làm để thay nhau khi cần."
+    },
+    {
+      "position": 4,
+      "title": "Để người trực tiếp chăm nom cùng quyết định việc nhà",
+      "interpretation": "Nếu người thân thường nghe theo bạn, cách chia việc bạn đề nghị dễ được cả nhà chấp thuận. Muốn việc chung được lo lâu dài, người trực tiếp chăm nom cần được nói rõ họ kham nổi đến đâu và cùng quyết định."
+    },
+    {
+      "position": 5,
+      "title": "Có những việc làm cho người thân chẳng cần ai biết",
+      "interpretation": "Đỡ một người trong nhà qua lúc khó đôi khi còn là giữ kín chuyện khiến họ ngại ngùng. Bạn giúp họ nhẹ lòng hơn khi họ được tự chọn kể chuyện của mình với ai, dù chẳng ai biết bạn đã giúp gì."
+    },
+    {
+      "position": 6,
+      "title": "Đừng xem sự đỡ đần của người nhà là đương nhiên",
+      "interpretation": "Nếu cứ có việc riêng là bạn trông người thân thu xếp thay nhưng hiếm khi chia việc lúc họ cần, sự nhờ cậy dần thành gánh nặng. Đến cả người thương bạn cũng có lúc cạn sức và ngại nhận lời."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dùng cơ hội của bạn để công việc chung tiến xa hơn",
+    "coreMeaning": "Khi được học thêm một cách làm hay, bạn có lợi thế ở phần việc mình đảm nhận. Nếu cách làm ấy còn giúp những người cùng làm tránh được một lỗi thường gặp, giá trị của điều bạn học lớn hơn nhiều. Một dấu hiệu rõ ràng của tiến bộ là khi bạn vắng mặt, người khác vẫn đủ sức làm tốt phần việc từng phải nhờ đến bạn.",
+    "shadow": "Bạn càng giỏi giải quyết việc khó, càng nhiều người tìm đến bạn. Cảm giác được trọng dụng dễ che khuất một cái giá khá đắt. Bạn ngày càng ít thời gian làm việc cần đến sở trường của mình, còn người khác vẫn phải chờ bạn quyết định thay.",
+    "distilledWisdom": "Năng lực của bạn càng có ích khi người cùng làm cũng nhờ đó mà vững tay hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng quyền lựa chọn để gỡ khó cho nhiều người",
+      "interpretation": "Khi được quyền chọn việc để làm, bạn dễ nghiêng về việc khiến nhiều người biết đến mình. Gỡ được một vướng mắc thường xuyên làm chậm công việc của nhiều người là một thành quả đáng để bạn nhận trách nhiệm."
+    },
+    {
+      "position": 2,
+      "title": "Được nâng đỡ càng cần ghi nhận đúng công sức",
+      "interpretation": "Một người có thể giúp bạn có dịp thể hiện năng lực. Khi trình bày thành quả, hãy nói rõ phần bạn tự đảm nhận và phần người khác đã góp sức. Người trao cơ hội cần biết họ có thể tin cậy bạn ở việc gì."
+    },
+    {
+      "position": 3,
+      "title": "Sau một lần lỡ việc, cần sửa cách phân công",
+      "interpretation": "Nếu công việc đổ vỡ vì ai cũng tưởng đã có người lo, trách một người thiếu tận tâm dễ bỏ sót nguyên nhân. Bài học có ích khi những người cùng làm hiểu rõ phần mình phải chịu trách nhiệm đến cùng."
+    },
+    {
+      "position": 4,
+      "title": "Muốn đổi cách làm, cần người thực hiện cùng góp ý",
+      "interpretation": "Khi tiếng nói của bạn có trọng lượng, một đề xuất dễ được tán thành ngay cả khi người thực hiện còn e ngại. Nói rõ ai được lợi và để người phải đổi cách làm góp ý giúp bạn giành được sự hợp tác thực lòng."
+    },
+    {
+      "position": 5,
+      "title": "Giúp người khác làm tốt mà không kể công",
+      "interpretation": "Góp một ý đúng lúc đôi khi đủ giúp người cùng làm tự giải quyết việc khó. Nếu cứ nhắc ai đã chỉ đường mỗi khi họ được khen, bạn vô tình biến sự giúp đỡ thành cách đòi một phần thành tích của họ."
+    },
+    {
+      "position": 6,
+      "title": "Chỉ nhận phần có lợi dễ mất người cùng làm",
+      "interpretation": "Nếu bạn luôn nhận về mình những việc dễ được ghi công còn phần sửa sai lại để người khác gánh, họ có lý do để ngần ngại hợp tác. Thành tích bạn đang có cũng dựa vào những công việc ít ai nhìn thấy ấy."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "1.1"
+  }
+}

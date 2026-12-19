@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu mình hơn để bớt làm đau người khác",
+    "coreMeaning": "Biết mình dễ nổi nóng khi cảm thấy bị xem nhẹ là một bước tiến. Hiểu biết ấy có ích hơn nữa khi bạn nhận ra cơn giận đủ sớm để nói điều mình bận lòng mà không làm đau người đang nghe. Bạn vừa giữ được tiếng nói của mình, vừa để người khác có cơ hội nói rõ điều họ thực sự muốn nói.",
+    "shadow": "Càng hiểu nguyên do khiến mình phản ứng mạnh, bạn càng dễ tìm được lời giải thích hợp lý cho mỗi lần lỡ lời. Nếu người khác vẫn phải dè chừng từng câu khi ở bên bạn, sự hiểu mình ấy còn thiếu một phần quan trọng.",
+    "distilledWisdom": "Bạn hiểu mình sâu đến đâu còn thể hiện ở cách bạn cư xử khi bị chạm tự ái."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng lúc bình tâm để tập một cách đáp lời khác",
+      "interpretation": "Khi đã đủ bình tĩnh để nghe một lời trái ý, bạn có dịp tập nói rõ mình không đồng tình ở đâu mà vẫn giữ giọng ôn hòa. Chính những lần thực hành ấy giúp bạn có thêm lựa chọn ngoài im lặng hoặc nổi nóng."
+    },
+    {
+      "position": 2,
+      "title": "Được cảm thông vẫn cần nhận phần mình đã sai",
+      "interpretation": "Có người hiểu vì sao bạn mất bình tĩnh khiến bạn bớt tự trách. Sự cảm thông ấy đáng quý nhất khi giúp bạn đủ can đảm nhìn thẳng vào lời mình đã nói và nhận trách nhiệm về tổn thương mình gây ra."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn ra phản ứng tự vệ sau một lần vấp",
+      "interpretation": "Một lần bị phê bình có thể khiến bạn day dứt rất lâu mà vẫn chẳng hiểu thêm về mình. Nếu nhận ra mình thường vội phản bác vì sợ bị coi thường, bạn đã biết điều gì ngăn mình nghe ra phần góp ý xác đáng."
+    },
+    {
+      "position": 4,
+      "title": "Cách bạn đón lời góp ý giúp người khác dám nói thật",
+      "interpretation": "Nếu mọi người thường nhìn vào phản ứng của bạn trước khi lên tiếng, cách bạn nghe một nhận xét khó chịu có ảnh hưởng lớn. Khi bạn sẵn lòng nhận thiếu sót và cũng góp ý với sự tôn trọng, đôi bên dễ giúp nhau nhận ra điểm mù."
+    },
+    {
+      "position": 5,
+      "title": "Lòng tốt vẫn có giá trị dù chẳng ai ghi nhận",
+      "interpretation": "Sau khi giúp ai đó, bạn dễ chạnh lòng nếu họ chẳng nhắc gì đến việc ấy. Nhận ra mình cũng mong được trân trọng giúp bạn phân biệt niềm vui vì người khác đã đỡ khó với nhu cầu được thấy mình quan trọng."
+    },
+    {
+      "position": 6,
+      "title": "Chỉ tìm người nghe mình dễ mất đi sự sẻ chia",
+      "interpretation": "Trút hết nỗi bực dọc giúp bạn nhẹ lòng. Nếu bạn thường mất kiên nhẫn ngay khi người nghe bắt đầu kể chuyện của họ, họ dễ thấy mình bị bỏ quên và dần ngại dành thời gian cho những tâm sự của bạn."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "1.1"
+  }
+}
