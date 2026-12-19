@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cách bạn làm việc mỗi ngày rèn nên tay nghề",
+    "coreMeaning": "Mỗi lần hoàn thành công việc, bạn lại quen thêm với một cách làm. Nếu thường xuyên được biết kết quả của mình giúp ích ở đâu và còn thiếu điều gì, bạn dần biết tự đánh giá chất lượng công việc. Lời góp ý đáng giữ là lời giúp bạn nhận ra chỗ cần sửa ngay cả khi lần sau không có ai nhắc.",
+    "shadow": "Khi chỉ coi trọng việc xong đúng hẹn, bạn dễ bỏ qua công sức người khác phải bỏ ra để sửa phần mình làm vội. Nếu bạn cũng chỉ khen người làm nhanh, những thiếu sót ấy càng khó lọt vào mắt bạn.",
+    "distilledWisdom": "Tay nghề của bạn lớn lên từ những điều bạn học được sau mỗi lần làm xong việc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ quên sở trường khi thấy người khác nổi bật",
+      "interpretation": "Mải nhìn vào việc người khác được chọn làm, bạn dễ xem nhẹ những việc khó mình đã làm thành thạo. Điều khiến người khác thường tìm đến bạn nhờ giải quyết cũng là một năng lực đáng tiếp tục trau dồi."
+    },
+    {
+      "position": 2,
+      "title": "Lời khen không chỉ ra chỗ bạn còn vướng",
+      "interpretation": "Khi chưa biết vì sao chất lượng công việc của mình lúc tốt lúc kém, bạn cần lời nhận xét từ người hiểu cách bạn làm. Sự hài lòng chung chung chỉ giúp bạn yên tâm đến lần gặp lại chỗ khó ấy."
+    },
+    {
+      "position": 3,
+      "title": "Làm tắt cho kịp dễ thành thói quen làm ẩu",
+      "interpretation": "Bỏ qua phần khó giúp bạn báo xong việc sớm hơn. Nếu lần nào bạn cũng phải quay lại xử lý cùng một sai sót, chút thời gian tiết kiệm được đang khiến người khác ngày càng khó tin vào kết quả bạn giao."
+    },
+    {
+      "position": 4,
+      "title": "Tìm đúng người để giúp người khác học việc",
+      "interpretation": "Khi người bạn hướng dẫn vướng ở phần bạn ít kinh nghiệm, một lời giải thích thiếu căn cứ dễ khiến họ tập sai ngay từ đầu. Biết nhờ người thạo việc chỉ dẫn cũng là cách bạn làm tròn trách nhiệm với người học."
+    },
+    {
+      "position": 5,
+      "title": "Giữ chất lượng phần việc bạn đã nhận",
+      "interpretation": "Khi công việc đã sát sức, nhận thêm để đỡ người khác có thể khiến cả những việc họ đang trông vào bạn bị chậm. Phần cần giữ là kết quả đã hẹn, phần vượt sức cần có người đủ khả năng cùng đảm đương."
+    },
+    {
+      "position": 6,
+      "title": "Người khác sắp xếp công việc theo lời bạn hẹn",
+      "interpretation": "Khi nhiều người phải chờ kết quả của bạn mới làm tiếp được, một lời hẹn quá lạc quan khiến họ mất cả cơ hội xoay xở. Bạn chịu trách nhiệm về độ tin cậy của mốc hẹn ngay từ khi đưa ra lời hứa."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "1.1"
+  }
+}

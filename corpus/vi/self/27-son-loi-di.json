@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều bạn thường để tâm dần thành cách bạn nhìn mình",
+    "coreMeaning": "Sau một việc không như ý, lời bạn tự nhắc mình nhiều lần dễ trở thành điều bạn tin về bản thân. Nếu bạn chỉ nhớ mình đã vụng về ra sao, lần sau gặp việc khó bạn lại nghĩ đến chuyện tránh đi. Cách nhìn có ích giúp bạn nhận rõ cả chỗ mình làm chưa tốt lẫn khả năng sửa được chỗ ấy.",
+    "shadow": "Tự trách nặng lời dễ đem lại cảm giác bạn đang nghiêm túc với khuyết điểm của mình. Nhưng khi đã quen gọi mình là người kém cỏi, bạn dễ coi cả những lần làm tốt là chuyện ăn may và ngày càng ngại thử sức.",
+    "distilledWisdom": "Lời tự nhắc đáng giữ giúp bạn thấy rõ lỗi của mình mà vẫn còn can đảm sửa sai."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ thói quen hợp với mình vì thấy người khác tiến nhanh",
+      "interpretation": "Khi thấy người khác tiến bộ nhanh hơn, bạn dễ chê nhịp rèn luyện của mình quá chậm. Một thói quen bạn vẫn giữ được cả trong những ngày mệt mỏi là vốn quý mà việc chạy theo nhịp của người khác dễ làm mất đi."
+    },
+    {
+      "position": 2,
+      "title": "Càng chờ người khác tán thành, bạn càng khó tự tin",
+      "interpretation": "Nếu mỗi lần phân vân bạn đều cần có người đồng ý mới yên tâm, lời tán thành chỉ giúp bạn qua lần ấy. Niềm tin vào bản thân cần cả kinh nghiệm tự cân nhắc và nhận ra khi nào mình đã xét đoán đúng."
+    },
+    {
+      "position": 3,
+      "title": "Tìm thêm tin cho yên lòng đôi khi lại nuôi nỗi lo",
+      "interpretation": "Khi bất an, bạn dễ thấy nhẹ lòng mỗi lần biết thêm một chút về điều mình lo sợ. Nếu vừa ngừng tìm hiểu bạn lại bồn chồn hơn trước, thói quen ấy đang khiến bạn ngày càng khó chịu đựng cảm giác chưa biết."
+    },
+    {
+      "position": 4,
+      "title": "Học cách lắng nghe khi bạn dễ cuống theo người khác",
+      "interpretation": "Nếu cứ thấy ai buồn là bạn sốt ruột tìm cách khuyên họ, đôi khi chính bạn mới là người cần được trấn an. Học từ một người biết lắng nghe giúp bạn giữ bình tĩnh để người đang buồn có thể nói hết lòng mình."
+    },
+    {
+      "position": 5,
+      "title": "Đừng đợi đến lúc cáu gắt mới cho mình nghỉ",
+      "interpretation": "Khi bạn mệt đến mức dễ nổi cáu trước lời tâm sự của người khác, ép mình nghe thêm dễ làm cả hai tổn thương. Giữ nếp nghỉ ngơi và tìm một người đủ bình tĩnh để bạn trút bầu tâm sự cũng là cách lấy lại sức mình."
+    },
+    {
+      "position": 6,
+      "title": "Cách bạn đón nhận sai sót ảnh hưởng đến người tin bạn",
+      "interpretation": "Khi nhiều người tìm đến bạn mỗi lúc mắc lỗi, một phản ứng nóng nảy của bạn dễ khiến họ thêm xấu hổ và giấu chuyện lần sau. Nhận ra cơn bực của mình trước khi lên tiếng giúp bạn góp ý mà vẫn giữ cho họ lòng tự trọng."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "1.1"
+  }
+}
