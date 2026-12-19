@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giúp người thân mà không buộc họ sống theo ý bạn",
+    "coreMeaning": "Có những việc bạn sẵn lòng gánh cho người nhà, nhưng trong lòng vẫn mong sau đó họ sẽ nghe theo mình. Người thân nhận sự giúp đỡ có khi chỉ vì họ đang cần một bàn tay. Nếu sự giúp đỡ đi kèm một điều kiện, bạn cần nói rõ để họ còn được cân nhắc trước khi nhận.",
+    "shadow": "Bạn bỏ nhiều công chăm lo mà người thân vẫn chọn cách sống khiến bạn lo lắng. Nỗi hụt hẫng dễ khiến bạn kể lại từng việc đã làm cho họ. Từ đó, mỗi lần cần nhờ đến bạn, họ lại ngại phải đánh đổi quyền tự quyết.",
+    "distilledWisdom": "Phần việc bạn gánh giúp người thân không cho bạn quyền quyết định thay họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Việc nhà đã rõ thì cứ nhận phần vừa sức.",
+      "interpretation": "Khi người thân đã nói rõ họ cần gì và bạn có đủ sức giúp, không cần chờ chắc mọi người sẽ tán thành mới nhận lời. Điều quan trọng là người đang cần được chăm lo biết họ có thể trông cậy vào bạn việc gì."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để việc tính công che khuất nhu cầu trong nhà.",
+      "interpretation": "Nếu mỗi lần chăm lo cho người thân bạn đều chờ được ghi công, những việc nhỏ ít ai để ý dễ bị bỏ quên. Chuyện chia sức cho công bằng vẫn cần bàn, kể cả khi người được chăm sóc chẳng có gì để đền đáp."
+    },
+    {
+      "position": 3,
+      "title": "Gánh thêm việc nhà không có nghĩa là bạn đã có lỗi.",
+      "interpretation": "Quyết định riêng của một người đôi khi làm xáo trộn việc chăm lo cho cả nhà. Bạn có thể đứng ra đỡ đần trong lúc khó khăn mà vẫn phân biệt rõ phần mình tự nguyện giúp với hậu quả thuộc trách nhiệm của người đã quyết định."
+    },
+    {
+      "position": 4,
+      "title": "Chia lại việc để giữ sự công bằng trong nhà.",
+      "interpretation": "Khi sức lực hoặc thời gian của một người thay đổi, giữ nguyên cách phân công cũ có thể dồn gánh nặng lên họ. Công bằng nằm ở chỗ mỗi người góp phần tương xứng với khả năng hiện tại và ai cũng có lúc được nghỉ."
+    },
+    {
+      "position": 5,
+      "title": "Nếp sinh hoạt khác đi chưa hẳn cần uốn lại.",
+      "interpretation": "Người thân có lúc thay đổi giờ giấc hoặc cách giữ liên lạc. Nếu họ vẫn thu xếp được việc riêng và chu toàn phần việc chung, cứ để nếp mới dần ổn định. Nếu việc chung thường xuyên bị bỏ quên, cả nhà cần bàn lại cách thu xếp."
+    },
+    {
+      "position": 6,
+      "title": "Biết lúc nào nên trả việc lại cho người thân.",
+      "interpretation": "Có việc bạn từng phải lo hộ vì người nhà chưa tự xoay xở được. Khi họ đã muốn và đủ sức tự làm, bạn càng sốt sắng thu xếp thay, họ càng ít cơ hội làm chủ những việc thuộc về mình."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "1.1"
+  }
+}

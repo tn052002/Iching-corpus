@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chọn cả cách sống mà con đường ấy đòi hỏi",
+    "coreMeaning": "Khi hình dung một tương lai đáng mơ ước, bạn dễ bỏ qua những điều mình sẽ phải làm năm này qua năm khác để đi đến đó. Nếu ngay trên đường đi bạn đã phải từ bỏ điều khiến cuộc sống có ý nghĩa với mình, lời hứa về một ngày được sống như ý rất dễ khiến bạn chấp nhận sự đánh đổi ấy quá lâu.",
+    "shadow": "Một lựa chọn hợp với giá trị của bạn vẫn có thể đưa bạn qua nhiều năm khó khăn. Nếu tin rằng chọn đúng thì đường đi phải thuận, bạn dễ bỏ điều mình còn quý chỉ vì thành quả đến muộn hơn dự tính.",
+    "distilledWisdom": "Một hướng đi đáng chọn cho bạn sống với điều mình coi trọng ngay trên đường đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đã hiểu điều mình chọn thì không cần đợi hết bất trắc.",
+      "interpretation": "Khi bạn biết vì sao mình muốn theo một hướng, chấp nhận được cái giá của nó và đã có điều kiện để bắt đầu, phần tương lai chưa thể biết không nhất thiết là lý do để tiếp tục trì hoãn lựa chọn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng dành hết ý nghĩa cuộc đời cho ngày đến đích.",
+      "interpretation": "Cách bạn dành thời gian mỗi ngày góp phần định hình cuộc đời bạn đang sống. Nếu cứ hẹn đến khi thành công mới dành chỗ cho điều mình thật sự quý, bạn dễ để những năm tháng có thể sống như mình muốn trôi qua trong chờ đợi."
+    },
+    {
+      "position": 3,
+      "title": "Một lối đi khép lại chưa đủ để kết luận bạn chọn sai.",
+      "interpretation": "Có những cơ hội mất đi vì quyết định của người khác dù bạn đã chuẩn bị chu đáo. Tiếc nuối dễ khiến bạn phán xét lựa chọn năm xưa bằng những điều chỉ hôm nay mới biết. Hoàn cảnh đổi khác có thể buộc bạn đổi hướng mà không phủ nhận lý do ban đầu."
+    },
+    {
+      "position": 4,
+      "title": "Giữ điều bạn coi trọng khi phải đổi đường.",
+      "interpretation": "Khi hoàn cảnh buộc bạn rời con đường đã chọn, điều khó buông đôi khi là hình ảnh mình từng mơ sẽ trở thành. Nếu một hướng khác vẫn cho bạn dành thời gian và sức lực cho điều mình quý, đổi đường vẫn là cách giữ trọn tâm nguyện."
+    },
+    {
+      "position": 5,
+      "title": "Một quãng thiếu hào hứng chưa hẳn là lúc đổi hướng.",
+      "interpretation": "Cảm giác mới mẻ thường vơi đi khi một lựa chọn trở thành nếp sống. Nếu bạn vẫn thấy những năm tháng dành cho nó là xứng đáng, chưa cần vội rẽ lối. Điều đáng xem lại là khi chính mục đích theo đuổi đã mất ý nghĩa với bạn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng ép mình sống tiếp một ước nguyện đã cũ.",
+      "interpretation": "Có đích đến từng rất đáng để bạn dốc lòng. Khi điều bạn muốn dành phần đời còn lại để làm đã thay đổi, cố đi đến cùng chỉ để chứng minh mình kiên định có thể lấy mất những năm tháng bạn muốn dành cho hướng khác."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "1.1"
+  }
+}

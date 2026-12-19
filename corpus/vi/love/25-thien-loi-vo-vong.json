@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói thật lòng dù chưa biết người kia sẽ đáp lại ra sao",
+    "coreMeaning": "Khi mong được yêu, bạn dễ lựa lời sao cho người kia nghe thấy đúng điều họ muốn. Một lời đồng ý trái lòng giữ được sự gần gũi trong chốc lát, nhưng cũng khiến họ tin rằng hai người cùng mong một điều. Sự thân mật cần chỗ cho cả những mong muốn mà bạn biết người kia có thể không đáp lại.",
+    "shadow": "Bạn đã thật lòng mà người kia vẫn có thể chọn rời xa. Nếu coi sự chân thành của mình là lý do họ phải ở lại, bạn dễ biến những điều từng tự nguyện làm vì yêu thành món nợ họ phải trả.",
+    "distilledWisdom": "Bạn có quyền nói hết lòng mình và người kia có quyền trả lời khác điều bạn mong."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bạn không cần biết trước câu trả lời mới ngỏ lòng.",
+      "interpretation": "Khi đã hiểu tình cảm của mình và cả hai đều sẵn lòng trò chuyện, bạn có thể nói rõ điều mình mong ở mối quan hệ này. Cố dò cho chắc người kia cũng muốn như vậy dễ khiến bạn hiểu mọi cử chỉ theo ý mình."
+    },
+    {
+      "position": 2,
+      "title": "Lắng nghe cả điều bạn không mong được nghe.",
+      "interpretation": "Nếu chỉ chờ một lời xác nhận rằng mình được yêu, bạn dễ lướt qua những ngập ngừng của người kia. Muốn hiểu người mình thương, đôi khi bạn cần nghe hết nỗi băn khoăn của họ dù cuộc trò chuyện chưa đem lại sự yên tâm."
+    },
+    {
+      "position": 3,
+      "title": "Lựa chọn của người kia không nói hết cách bạn yêu.",
+      "interpretation": "Một người có thể đổi ý về chuyện gắn bó vì những điều thuộc về cuộc sống riêng của họ. Bạn có phần trách nhiệm trong cách hai người đối xử với nhau. Riêng nỗi đau bị từ chối chưa đủ để kết luận bạn đã yêu sai cách."
+    },
+    {
+      "position": 4,
+      "title": "Giữ sự tự nguyện khi mong muốn của hai người khác nhau.",
+      "interpretation": "Hai người có thể thay đổi cách dành thời gian cho nhau để gần gũi hơn. Dù nhớ nhau đến đâu, một lời hẹn chỉ còn ý nghĩa khi mỗi người được tự do nhận lời hoặc từ chối mà không sợ bị trách là hết yêu."
+    },
+    {
+      "position": 5,
+      "title": "Có lúc người bạn thương chỉ cần một khoảng riêng.",
+      "interpretation": "Một quãng ít chuyện trò chưa đủ để kết luận tình cảm đã nhạt. Nếu hai người vẫn tìm đến nhau khi có chuyện cần chia sẻ, khoảng lặng ấy có thể qua tự nhiên. Điều đáng lưu tâm là khi mọi lời ngỏ ý đối thoại đều bị né tránh."
+    },
+    {
+      "position": 6,
+      "title": "Sự kiên trì có thể khiến người kia thấy bị ép.",
+      "interpretation": "Khi người kia đã nói rõ họ không muốn tiến xa hơn, việc bạn tiếp tục bày tỏ để họ đổi ý đặt họ vào thế phải từ chối nhiều lần. Tình cảm của bạn vẫn thật ngay cả khi bạn dừng theo đuổi."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "1.1"
+  }
+}
