@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Ưu tiên xây dựng nền tảng tài chính",
+    "coreMeaning": "Khi nguồn thu chưa ổn định, vốn còn hạn chế hoặc những khoản đầu tư ban đầu chưa đem lại kết quả, hãy tập trung bảo đảm các nhu cầu thiết yếu và kiểm soát dòng tiền. Xác định rõ số tiền mình đang có, những nghĩa vụ phải thực hiện và khả năng tạo thêm thu nhập. Một nền tảng vững vàng sẽ giúp bạn có nhiều lựa chọn hơn về sau.",
+    "shadow": "Mong muốn nhanh chóng thoát khỏi khó khăn có thể khiến bạn tin vào những lời hứa lợi nhuận hấp dẫn, vay mượn thiếu cân nhắc hoặc chấp nhận những ràng buộc bất lợi. Càng chịu áp lực tài chính, bạn càng cần tỉnh táo trước những cơ hội hứa hẹn giải quyết mọi vấn đề trong thời gian ngắn.",
+    "distilledWisdom": "Khi nguồn lực còn ít, hãy ưu tiên những quyết định giúp bạn đứng vững và có khả năng tiếp tục."
+  },
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hãy nắm rõ tình hình tài chính trước khi tính bước tiếp theo.",
+      "interpretation": "Liệt kê các khoản thu, chi phí thiết yếu, khoản nợ và số tiền dự phòng hiện có. Khi chưa biết chính xác mình có thể xoay xở trong bao lâu, bạn rất dễ đưa ra những cam kết vượt quá khả năng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chấp nhận một khoản tiền mà chưa hiểu cái giá phải trả.",
+      "interpretation": "Một khoản vay, một lời đề nghị góp vốn hoặc một nguồn thu trước mắt có thể đi kèm những điều kiện bất lợi lâu dài. Hãy đọc kỹ cam kết và tính đến cả những nghĩa vụ phát sinh về sau."
+    },
+    {
+      "position": 3,
+      "title": "Đừng bỏ tiền vào thứ mình chưa hiểu.",
+      "interpretation": "Nếu chưa biết lợi nhuận được tạo ra từ đâu, rủi ro nằm ở chỗ nào và điều gì có thể khiến mình mất tiền, hãy dừng lại để tìm hiểu. Thành công của người khác không bảo đảm bạn sẽ đạt được kết quả tương tự."
+    },
+    {
+      "position": 4,
+      "title": "Hãy tìm người có kinh nghiệm giúp bạn nhìn rõ vấn đề.",
+      "interpretation": "Khi gặp khó khăn trong quản lý tiền bạc, kinh doanh hoặc xử lý các nghĩa vụ tài chính, hãy tìm đến người có chuyên môn và lợi ích minh bạch. Một góc nhìn độc lập có thể giúp bạn nhận ra những lựa chọn mình đã bỏ sót."
+    },
+    {
+      "position": 5,
+      "title": "Vốn ít, hãy bắt đầu ở quy mô nhỏ.",
+      "interpretation": "Hãy kiểm chứng khả năng tạo ra thu nhập và kiểm soát chi phí trước khi bỏ thêm vốn. Một mô hình nhỏ có thể tự duy trì sẽ cho bạn cơ sở thực tế để quyết định có nên mở rộng hay không."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục bỏ tiền chỉ để cứu số tiền đã mất.",
+      "interpretation": "Khi một khoản đầu tư hoặc hoạt động kinh doanh liên tục thua lỗ, hãy đánh giá khả năng phục hồi dựa trên những điều kiện hiện tại. Mong muốn lấy lại những gì đã mất rất dễ khiến tổn thất ngày càng lớn."
+    }
+  ]
+}

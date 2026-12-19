@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chấp nhận sự vụng về của người mới bắt đầu",
+    "coreMeaning": "Khi học một kỹ năng, thay đổi thói quen hay xây dựng lại cuộc sống, bạn sẽ phải đối diện với những giới hạn mà trước đây mình chưa nhận ra. Hãy cho bản thân cơ hội học hỏi, mắc lỗi và điều chỉnh. Sự thành thạo được hình thành qua nhiều lần thực hành, bắt đầu từ những việc đơn giản nhất.",
+    "shadow": "Bạn có thể dành quá nhiều thời gian để chuẩn bị, tìm phương pháp hoàn hảo hoặc so sánh mình với những người đã đi trước nhiều năm. Càng sợ làm chưa tốt, bạn càng ít có cơ hội tích lũy những trải nghiệm cần thiết để tiến bộ.",
+    "distilledWisdom": "Hãy cho phép mình làm chưa tốt để có cơ hội trở nên thành thạo."
+  },
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hãy tạo điều kiện để bản thân có thể bắt đầu.",
+      "interpretation": "Nếu muốn hình thành một thói quen mới, hãy sắp xếp thời gian, chuẩn bị môi trường và đặt ra một mục tiêu rõ ràng. Đừng chỉ trông chờ vào cảm hứng hoặc ý chí mỗi ngày."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vội ép mình trở thành một con người khác.",
+      "interpretation": "Khi đang mất phương hướng, bạn dễ bị thu hút bởi lối sống hoặc hình mẫu thành công của người khác. Hãy dành thời gian tìm hiểu điều gì thực sự phù hợp với tính cách, hoàn cảnh và mong muốn của mình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tự mày mò quá lâu khi đã mất phương hướng.",
+      "interpretation": "Nếu đã cố gắng nhiều lần mà vẫn không hiểu mình sai ở đâu, hãy tìm người có kinh nghiệm để được hướng dẫn. Lặp lại một phương pháp sai chỉ khiến bạn củng cố những thói quen khó sửa hơn."
+    },
+    {
+      "position": 4,
+      "title": "Hãy tìm người cùng đi qua giai đoạn khó khăn.",
+      "interpretation": "Một người thầy, một người bạn hoặc một nhóm cùng mục tiêu có thể giúp bạn duy trì động lực và nhìn ra những điểm yếu của mình. Hãy chọn những người có thể góp ý chân thành và cùng bạn tiến bộ."
+    },
+    {
+      "position": 5,
+      "title": "Hãy đặt ra một mục tiêu đủ nhỏ để thực hiện mỗi ngày.",
+      "interpretation": "Nếu một kế hoạch liên tục khiến bạn bỏ cuộc, hãy giảm yêu cầu xuống mức có thể duy trì. Việc hoàn thành đều đặn những điều nhỏ sẽ giúp bạn xây dựng lại niềm tin vào khả năng của chính mình."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục ép mình theo một phương pháp đã nhiều lần thất bại.",
+      "interpretation": "Nếu càng cố gắng bạn càng kiệt sức, thất vọng và mất tự tin, hãy xem lại cách mình đang thay đổi. Mục tiêu có thể vẫn đúng, nhưng phương pháp, nhịp độ hoặc sự hỗ trợ hiện tại cần được điều chỉnh."
+    }
+  ]
+}

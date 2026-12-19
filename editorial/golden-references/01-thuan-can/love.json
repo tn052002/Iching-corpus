@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chủ động vun đắp tình yêu",
+    "coreMeaning": "Tình yêu cần sự chủ động và lòng can đảm. Hãy thành thật với tình cảm của mình, nói rõ điều bạn mong muốn và dành công sức cho mối quan hệ mà bạn trân trọng. Muốn một tình yêu trưởng thành, trước hết hãy có đủ bản lĩnh để chịu trách nhiệm cho cách mình yêu.",
+    "shadow": "Khi quá tin vào điều mình cho là tốt đẹp, bạn dễ quyết định thay người mình yêu. Càng cố đưa mối quan hệ đi theo ý mình, bạn càng có nguy cơ khiến đối phương cảm thấy ngột ngạt và mất đi quyền lựa chọn.",
+    "distilledWisdom": "Hãy mạnh dạn yêu và đủ vững vàng để tôn trọng tự do của người mình yêu."
+  },
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tình cảm cần thời gian để chín muồi.",
+      "interpretation": "Đừng vội đòi hỏi một lời cam kết khi hai người còn chưa thực sự hiểu nhau. Hãy để sự tin tưởng được hình thành qua những lần gặp gỡ và cách cả hai đối xử với nhau."
+    },
+    {
+      "position": 2,
+      "title": "Hãy để người kia biết tình cảm của bạn.",
+      "interpretation": "Nếu đã xác định được lòng mình, hãy chủ động bày tỏ. Một lời nói chân thành hoặc một hành động rõ ràng sẽ giúp cả hai hiểu mình đang đứng ở đâu trong mối quan hệ này."
+    },
+    {
+      "position": 3,
+      "title": "Hãy nhìn lại cách mình đang yêu.",
+      "interpretation": "Sự quan tâm có thể trở thành kiểm soát, kỳ vọng có thể trở thành áp lực. Hãy thường xuyên nhìn lại những lời nói và hành động của mình, nhất là khi bạn tin rằng mọi việc mình làm đều vì đối phương."
+    },
+    {
+      "position": 4,
+      "title": "Bước tiếp khi cả hai đã sẵn sàng.",
+      "interpretation": "Một lời tỏ tình, quyết định sống chung hay cam kết lâu dài đều có thể thay đổi mối quan hệ. Hãy nhìn vào sự trưởng thành, mức độ tin tưởng và mong muốn của cả hai trước khi tiến xa hơn."
+    },
+    {
+      "position": 5,
+      "title": "Tình yêu trưởng thành giúp cả hai cùng lớn lên.",
+      "interpretation": "Khi đã có được sự tin tưởng của người mình yêu, hãy dùng điều đó để nâng đỡ họ. Tôn trọng ước mơ, khuyến khích sự độc lập và cùng nhau xây dựng một tương lai mà cả hai đều mong muốn."
+    },
+    {
+      "position": 6,
+      "title": "Càng cố nắm giữ, bạn càng dễ đẩy người kia ra xa.",
+      "interpretation": "Nếu mọi cuộc trò chuyện đều phải kết thúc theo ý bạn, mối quan hệ sẽ dần mất đi sự bình đẳng. Hãy biết nhường bước trước khi lòng kiêu hãnh làm tổn thương tình cảm giữa hai người."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tự mở lấy con đường của mình",
+    "coreMeaning": "Hãy xác định điều mình muốn theo đuổi và chủ động tạo ra những điều kiện để thực hiện nó. Hoàn cảnh có thể giới hạn lựa chọn trước mắt, nhưng bạn vẫn có khả năng học hỏi, chuẩn bị và thay đổi hướng đi. Một cuộc đời do chính mình lựa chọn đòi hỏi cả lòng can đảm lẫn trách nhiệm với những hệ quả của lựa chọn ấy.",
+    "shadow": "Khi đã đặt quá nhiều kỳ vọng vào một con đường, bạn dễ xem mọi trở ngại là thứ cần phải vượt qua bằng mọi giá. Sự kiên định mất đi giá trị khi nó khiến bạn từ chối nhìn nhận rằng hoàn cảnh đã thay đổi hoặc mục tiêu ban đầu không còn phù hợp.",
+    "distilledWisdom": "Người làm chủ cuộc đời mình biết khi nào cần tiến lên, khi nào cần chờ đợi và khi nào cần đổi hướng."
+  },
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Có những giai đoạn cần chuẩn bị nhiều hơn hành động.",
+      "interpretation": "Khi hướng đi còn chưa rõ hoặc điều kiện chưa đầy đủ, hãy dành thời gian tích lũy kiến thức, kinh nghiệm và nguồn lực. Những gì bạn xây dựng trong giai đoạn này sẽ quyết định khả năng đi xa về sau."
+    },
+    {
+      "position": 2,
+      "title": "Hãy bước ra khỏi thế giới quen thuộc.",
+      "interpretation": "Những con người và trải nghiệm mới có thể mở ra một hướng đi mà trước đây bạn chưa từng nghĩ đến. Hãy tìm gặp những người có tầm nhìn và kinh nghiệm để mở rộng hiểu biết của mình."
+    },
+    {
+      "position": 3,
+      "title": "Hãy thường xuyên xem lại con đường mình đang đi.",
+      "interpretation": "Khi đã đi được một đoạn dài, con người dễ tiếp tục chỉ vì đã bỏ ra quá nhiều công sức. Hãy xem xét liệu những việc mình đang làm có còn đưa mình đến cuộc sống mà mình thực sự mong muốn."
+    },
+    {
+      "position": 4,
+      "title": "Trước một bước ngoặt, hãy có đủ can đảm để lựa chọn.",
+      "interpretation": "Có những quyết định sẽ thay đổi nhiều năm tiếp theo của cuộc đời bạn. Hãy cân nhắc điều kiện thực tế, những gì phải đánh đổi và trách nhiệm đi kèm. Khi đã nhìn rõ, đừng để sự do dự kéo dài vô hạn."
+    },
+    {
+      "position": 5,
+      "title": "Khi đã tìm được chỗ đứng, hãy nghĩ xa hơn thành công cá nhân.",
+      "interpretation": "Những gì bạn đã đạt được có thể mở ra cơ hội cho nhiều người khác. Hãy dùng vị trí, kinh nghiệm và nguồn lực của mình để theo đuổi một mục đích lớn hơn những lợi ích trước mắt."
+    },
+    {
+      "position": 6,
+      "title": "Đi xa hơn chưa chắc còn là lựa chọn đúng.",
+      "interpretation": "Có những đỉnh cao mà sau khi đạt tới, việc tiếp tục theo đuổi chúng chỉ khiến bạn đánh mất những phần khác của cuộc sống. Hãy nhận ra khi nào một hành trình đã hoàn thành và cho phép mình bước sang một giai đoạn mới."
+    }
+  ]
+}

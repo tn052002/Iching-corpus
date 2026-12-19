@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng nhau thích nghi với một giai đoạn mới",
+    "coreMeaning": "Kết hôn, sinh con, chuyển nơi ở, thay đổi công việc hay chăm sóc cha mẹ lớn tuổi đều có thể làm xáo trộn nếp sống gia đình. Hãy dành thời gian phân chia lại trách nhiệm, điều chỉnh kỳ vọng và xây dựng những thói quen phù hợp với hoàn cảnh mới. Mỗi thành viên đều cần thời gian để tìm được vai trò của mình.",
+    "shadow": "Khi mọi việc chưa ổn định, con người thường mất kiên nhẫn và tìm người chịu trách nhiệm cho những khó khăn chung. Nếu không kịp thời trao đổi và điều chỉnh, những bất tiện tạm thời có thể trở thành mâu thuẫn kéo dài.",
+    "distilledWisdom": "Khi gia đình bước vào một giai đoạn mới, hãy cùng nhau xây dựng lại nếp sống phù hợp với hoàn cảnh hiện tại."
+  },
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hãy sắp xếp lại những việc căn bản trong nhà.",
+      "interpretation": "Khi cuộc sống gia đình đang xáo trộn, hãy bắt đầu từ chuyện chi tiêu, sinh hoạt, chăm sóc và phân công công việc. Những thỏa thuận rõ ràng sẽ giúp mọi người bớt lúng túng và giảm áp lực cho nhau."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vội quyết định một việc ảnh hưởng lâu dài đến cả gia đình.",
+      "interpretation": "Một phương án thuận tiện trước mắt có thể khiến gia đình phải chịu những ràng buộc nhiều năm sau. Hãy cân nhắc kỹ khả năng tài chính, nhu cầu và mức độ sẵn sàng của những người liên quan."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giải quyết một vấn đề phức tạp chỉ bằng kinh nghiệm của mình.",
+      "interpretation": "Có những chuyện về nuôi dạy con cái, chăm sóc người thân hay mâu thuẫn gia đình vượt quá hiểu biết hiện tại của bạn. Hãy tìm đến người có chuyên môn hoặc kinh nghiệm phù hợp trước khi đưa ra những quyết định quan trọng."
+    },
+    {
+      "position": 4,
+      "title": "Đã đến lúc tìm kiếm sự trợ giúp.",
+      "interpretation": "Nếu một mình bạn đang phải xoay xở với quá nhiều trách nhiệm, hãy chủ động đề nghị người thân cùng chia sẻ hoặc tìm sự hỗ trợ từ bên ngoài. Việc thừa nhận mình cần giúp đỡ có thể mở ra cách giải quyết tốt hơn cho cả nhà."
+    },
+    {
+      "position": 5,
+      "title": "Hãy giải quyết từng việc một.",
+      "interpretation": "Khi nhiều vấn đề cùng xuất hiện, hãy ưu tiên những nhu cầu thiết yếu và những việc đang ảnh hưởng trực tiếp đến đời sống hằng ngày. Việc ổn định từng phần sẽ giúp gia đình dần lấy lại nhịp sống."
+    },
+    {
+      "position": 6,
+      "title": "Một cách sống khiến mọi người kiệt sức cần được thay đổi.",
+      "interpretation": "Nếu gia đình đã cố gắng thích nghi trong một thời gian dài mà áp lực vẫn ngày càng tăng, hãy xem lại cách phân chia trách nhiệm, những kỳ vọng và cả những quyết định ban đầu. Đừng buộc mọi người tiếp tục chịu đựng chỉ để duy trì nếp sống cũ."
+    }
+  ]
+}

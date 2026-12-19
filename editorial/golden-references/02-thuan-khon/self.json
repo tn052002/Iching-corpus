@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trưởng thành qua khả năng tiếp nhận",
+    "coreMeaning": "Hãy học cách lắng nghe, đón nhận những trải nghiệm mới và nhìn thẳng vào những điều cuộc sống đang dạy mình. Có những phẩm chất chỉ được hình thành qua sự kiên nhẫn, khiêm nhường và khả năng thích nghi. Hãy cho bản thân thời gian và điều kiện cần thiết để phát triển một cách vững vàng.",
+    "shadow": "Khi luôn điều chỉnh bản thân theo mong muốn của người khác, bạn sẽ dần khó phân biệt điều mình thực sự muốn với điều mình được kỳ vọng phải làm. Nhu cầu được chấp nhận có thể khiến bạn từ bỏ cả những giá trị quan trọng nhất.",
+    "distilledWisdom": "Hãy giữ một tâm thế rộng mở để tiếp nhận cuộc sống và một nền tảng đủ vững để không bị cuộc sống cuốn đi."
+  },
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng xem nhẹ những thay đổi nhỏ trong chính mình.",
+      "interpretation": "Một lần thất hứa với bản thân, một thói quen trì hoãn hay cảm giác bất mãn thường xuyên bị gạt sang một bên đều có thể trở thành điều khó sửa. Hãy nhận ra những thay đổi ấy khi bạn còn dễ dàng điều chỉnh."
+    },
+    {
+      "position": 2,
+      "title": "Sống đúng với những giá trị mình tin tưởng.",
+      "interpretation": "Khi đã hiểu điều gì là đúng đắn và quan trọng với mình, hãy để những giá trị ấy dẫn dắt cách bạn hành động. Đừng liên tục thay đổi lập trường chỉ vì sợ bị đánh giá hoặc từ chối."
+    },
+    {
+      "position": 3,
+      "title": "Bạn không cần chứng minh mọi phẩm chất tốt đẹp của mình.",
+      "interpretation": "Hãy làm tốt những điều mình coi trọng, kể cả khi không có ai chứng kiến. Giá trị của bạn vẫn còn nguyên ngay cả khi người khác chưa nhận ra hoặc chưa dành cho bạn sự công nhận xứng đáng."
+    },
+    {
+      "position": 4,
+      "title": "Biết giữ lại những điều chưa cần nói.",
+      "interpretation": "Bạn không có nghĩa vụ phải giải thích mọi suy nghĩ, dự định hay cảm xúc của mình với người khác. Hãy lựa chọn điều cần chia sẻ, người đáng tin cậy và thời điểm thích hợp."
+    },
+    {
+      "position": 5,
+      "title": "Sự trưởng thành cho phép bạn sống giản dị hơn.",
+      "interpretation": "Khi đã hiểu rõ giá trị của mình, bạn sẽ ít cần đến sự ngưỡng mộ và tán thành từ bên ngoài. Hãy giữ thái độ khiêm nhường ngay cả khi đã có những thành tựu đáng tự hào."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để sự nhẫn nhịn biến thành cơn giận.",
+      "interpretation": "Mỗi lần miễn cưỡng đồng ý với điều mình không muốn, bạn đang tích thêm một phần bất mãn. Hãy tập nói lời từ chối và bảo vệ nhu cầu chính đáng của mình trước khi cảm xúc vượt khỏi tầm kiểm soát."
+    }
+  ]
+}

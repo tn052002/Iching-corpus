@@ -97,6 +97,9 @@ def run(action, number=None):
                 if action == "finish":
                     verify(n, files)
                     status = "completed"
+                    if data.get("pauseAfter") == n:
+                        data["enabled"] = False
+                        del data["pauseAfter"]
                 else:
                     log = Path(f"workflow/review-log/{n:02}.md").read_text().strip()
                     check(log.endswith(f"FAIL attempt={retry}") and len(log.splitlines()) > 1,

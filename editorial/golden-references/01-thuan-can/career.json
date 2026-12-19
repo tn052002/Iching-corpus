@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chủ động mở đường cho sự nghiệp",
+    "coreMeaning": "Sự nghiệp của bạn tiến xa đến đâu phụ thuộc rất nhiều vào năng lực và tinh thần chủ động của chính bạn. Hãy tìm kiếm cơ hội, đảm nhận trách nhiệm và chứng minh khả năng bằng kết quả. Khi công việc hiện tại không còn đủ sức giúp bạn trưởng thành, hãy chuẩn bị cho một thử thách lớn hơn.",
+    "shadow": "Khao khát thành công dễ khiến bạn ôm đồm quá nhiều việc, xem nhẹ ý kiến của người khác và đánh đổi sức khỏe để theo đuổi thành tích. Càng muốn chứng minh năng lực, bạn càng dễ bỏ qua những giới hạn của mình.",
+    "distilledWisdom": "Năng lực giúp bạn tiến lên. Biết dùng năng lực đúng lúc, đúng chỗ giúp bạn tiến xa."
+  },
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đến lúc thể hiện hết khả năng.",
+      "interpretation": "Nếu nền tảng chưa vững, hãy dành thời gian học hỏi, tích lũy kinh nghiệm và hoàn thiện kế hoạch. Việc vội vàng nhận lấy một trọng trách vượt quá khả năng có thể làm tổn hại đến uy tín của bạn."
+    },
+    {
+      "position": 2,
+      "title": "Hãy đưa năng lực của mình ra ánh sáng.",
+      "interpretation": "Đã đến lúc để người khác nhìn thấy những gì bạn có thể làm. Hãy chủ động tham gia, đóng góp ý kiến và tìm đến những người có kinh nghiệm để học hỏi."
+    },
+    {
+      "position": 3,
+      "title": "Càng tiến nhanh, càng phải thường xuyên nhìn lại.",
+      "interpretation": "Áp lực công việc và tham vọng dễ khiến bạn bỏ qua những sai sót nhỏ. Hãy kiểm tra kết quả, rà soát quyết định và điều chỉnh cách làm trước khi sai sót trở thành hậu quả lớn."
+    },
+    {
+      "position": 4,
+      "title": "Một bước tiến lớn đòi hỏi sự cân nhắc kỹ lưỡng.",
+      "interpretation": "Trước cơ hội chuyển việc, thăng tiến hay khởi nghiệp, hãy đánh giá cả năng lực lẫn điều kiện thực tế. Khi đã chuẩn bị đầy đủ, hãy quyết đoán bước lên."
+    },
+    {
+      "position": 5,
+      "title": "Vị trí càng cao, trách nhiệm càng lớn.",
+      "interpretation": "Hãy dùng kinh nghiệm và quyền hạn của mình để phát triển đội ngũ, tạo cơ hội cho người có năng lực và xây dựng những giá trị vượt ra ngoài thành tích cá nhân."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để thành công khiến bạn đánh giá quá cao mình.",
+      "interpretation": "Những gì từng giúp bạn thành công có thể không còn phù hợp với hoàn cảnh hiện tại. Hãy lắng nghe những ý kiến trái chiều và biết lúc nào cần trao quyền hoặc thay đổi cách làm."
+    }
+  ]
+}

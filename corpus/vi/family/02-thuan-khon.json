@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tạo dựng một gia đình biết nâng đỡ lẫn nhau",
+    "coreMeaning": "Hãy xây dựng một môi trường mà mỗi thành viên đều được lắng nghe, được giúp đỡ khi gặp khó khăn và có cơ hội phát triển theo khả năng của mình. Sự ổn định của gia đình được tạo nên từ những việc chăm sóc, vun vén và gìn giữ mỗi ngày.",
+    "shadow": "Khi một người đứng ra lo liệu mọi việc, những người còn lại dễ xem sự hy sinh ấy là bổn phận đương nhiên. Bạn có thể dành cả đời chăm sóc gia đình rồi nhận ra mình đã bỏ quên sức khỏe, mong muốn và cuộc sống riêng.",
+    "distilledWisdom": "Hãy chăm lo cho gia đình theo cách giúp mỗi thành viên trưởng thành và biết gánh vác phần việc của mình."
+  },
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Những rạn nứt trong gia đình thường xuất hiện từ rất sớm.",
+      "interpretation": "Một đứa trẻ dần ít trò chuyện, cha mẹ thường xuyên cảm thấy bị bỏ quên hay những bữa cơm ngày càng nặng nề đều là những dấu hiệu cần quan tâm. Hãy tìm hiểu nguyên nhân khi mọi người vẫn còn sẵn lòng chia sẻ."
+    },
+    {
+      "position": 2,
+      "title": "Hãy giữ sự công bằng trong cách đối xử với người thân.",
+      "interpretation": "Đừng vì thương một người hơn mà bỏ qua lỗi lầm của họ hoặc khiến người khác phải chịu thiệt. Sự nhất quán trong cách ứng xử giúp các thành viên hiểu và tin tưởng nhau."
+    },
+    {
+      "position": 3,
+      "title": "Có những đóng góp thầm lặng giữ cho cả gia đình đứng vững.",
+      "interpretation": "Chăm sóc con cái, phụng dưỡng cha mẹ hay quán xuyến việc nhà đều có giá trị. Hãy trân trọng những công việc ít được nhìn thấy và bảo đảm trách nhiệm ấy được chia sẻ công bằng."
+    },
+    {
+      "position": 4,
+      "title": "Có những chuyện trong nhà cần được giữ kín.",
+      "interpretation": "Khi người thân đang gặp khó khăn hoặc gia đình có bất đồng, hãy thận trọng với những điều bạn chia sẻ ra ngoài. Tôn trọng sự riêng tư của mọi người và tìm kiếm sự hỗ trợ cần thiết khi vấn đề vượt quá khả năng giải quyết của gia đình."
+    },
+    {
+      "position": 5,
+      "title": "Người có tiếng nói nhất trong nhà càng cần biết lắng nghe.",
+      "interpretation": "Tuổi tác, kinh nghiệm hay khả năng tài chính mang lại cho bạn ảnh hưởng lớn trong gia đình. Hãy dùng ảnh hưởng ấy để bảo vệ sự công bằng và tạo điều kiện cho những người ít có tiếng nói được bày tỏ."
+    },
+    {
+      "position": 6,
+      "title": "Một gia đình khó yên ổn nếu chỉ có một người liên tục nhường nhịn.",
+      "interpretation": "Khi mọi bất đồng đều được giải quyết bằng sự hy sinh của cùng một người, oán giận sẽ dần tích tụ. Hãy phân định lại trách nhiệm và những giới hạn mà mỗi thành viên cần tôn trọng."
+    }
+  ]
+}

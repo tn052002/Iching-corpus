@@ -104,6 +104,18 @@ class RoundTest(unittest.TestCase):
         self.assertRaises(ValueError,queue.run,"fail",1)
         self.assertEqual(queue.run("reset",1),expected)
 
+    def test_pilot_pause(self):
+        data=json.loads(queue.STATE.read_text())
+        data["pauseAfter"]=1
+        queue.STATE.write_text(json.dumps(data))
+        queue.run("start")
+        queue.run("claim",1)
+        self.output(1)
+        queue.run("finish",1)
+        self.assertEqual(queue.run("signal"),"TOKA_WAIT paused")
+        self.assertRaises(ValueError,queue.run,"claim",2)
+        self.assertEqual(queue.run("start"),"TOKA_EDITORIAL_NEXT hex=02")
+
     def test_end(self):
         data=json.loads(queue.STATE.read_text())
         data["enabled"]=True

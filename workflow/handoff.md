@@ -1,3 +1,3 @@
-# Nhập nguồn
+# Pilot 04 · Sơn Thủy Mông
 
-Đã kiểm tra 64 bản tiếng Việt và 64 câu hỏi. Xem sources/README.md cho quẻ 20. Hàng đợi tắt trong lúc chuẩn hóa 01–03.
+01–03 hoàn tất, 18 mẫu chuẩn khớp 18 bản corpus. Chỉ chạy 04. Lệnh finish 04 sẽ tự tắt hàng đợi. Giữ nguyên trạng thái tắt khi commit kết quả. Chưa chạy 05. Xem sources/README.md về tên quẻ 20.

@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nuôi dưỡng tình yêu bằng sự thấu hiểu",
+    "coreMeaning": "Hãy dành thời gian lắng nghe, tìm hiểu nhu cầu và đón nhận những khác biệt của người mình yêu. Một mối quan hệ bền vững được nuôi dưỡng qua cách hai người quan tâm đến nhau trong những việc thường ngày. Hãy tạo cho đối phương cảm giác được là chính mình khi ở bên bạn.",
+    "shadow": "Khi luôn đặt cảm xúc và mong muốn của đối phương lên trước, bạn dễ quen với việc bỏ qua những nhu cầu của bản thân. Nỗi sợ mất đi một người có thể khiến bạn chấp nhận cả những cách đối xử làm mình tổn thương.",
+    "distilledWisdom": "Hãy dành cho người mình yêu đủ không gian để trưởng thành và dành cho chính mình sự tôn trọng tương tự."
+  },
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự xa cách thường bắt đầu từ những điều rất nhỏ.",
+      "interpretation": "Những lần không còn muốn chia sẻ, những lời hứa bị lãng quên hay sự thờ ơ trước cảm xúc của nhau đều đáng để lưu tâm. Hãy dành thời gian trò chuyện trước khi khoảng cách trở thành thói quen."
+    },
+    {
+      "position": 2,
+      "title": "Đừng thay đổi con người mình để được yêu.",
+      "interpretation": "Hãy thành thật về tính cách, nhu cầu và những giá trị bạn coi trọng. Một mối quan hệ khó có thể bền vững nếu bạn phải liên tục đóng vai một người khác để được chấp nhận."
+    },
+    {
+      "position": 3,
+      "title": "Đừng biến sự chăm sóc thành món nợ tình cảm.",
+      "interpretation": "Khi đã tự nguyện làm điều gì cho người mình yêu, đừng dùng những hy sinh ấy để đòi hỏi sự đáp trả. Nếu cảm thấy mình đang cho đi quá nhiều, hãy nói rõ điều bạn cần."
+    },
+    {
+      "position": 4,
+      "title": "Khi chưa hiểu rõ, đừng vội kết luận.",
+      "interpretation": "Một lời nói, một khoảng im lặng hay một thay đổi trong cách cư xử có thể xuất phát từ nhiều nguyên nhân. Hãy cho cả hai thời gian bình tĩnh và tìm hiểu sự việc trước khi đưa ra quyết định quan trọng."
+    },
+    {
+      "position": 5,
+      "title": "Đừng dùng ưu thế của mình để chi phối tình yêu.",
+      "interpretation": "Dù bạn có nhiều kinh nghiệm hơn, kiếm được nhiều tiền hơn hay được đối phương yêu chiều hơn, hãy giữ sự bình đẳng trong mối quan hệ. Người mình yêu vẫn có quyền lên tiếng và quyết định những điều thuộc về họ."
+    },
+    {
+      "position": 6,
+      "title": "Đừng chờ đến khi không thể chịu đựng thêm mới lên tiếng.",
+      "interpretation": "Những tổn thương bị dồn nén lâu ngày dễ khiến một bất đồng nhỏ trở thành cuộc đối đầu lớn. Hãy nói rõ giới hạn của mình và kiên quyết bảo vệ những điều bạn không thể tiếp tục chấp nhận."
+    }
+  ]
+}
