@@ -1,0 +1,51 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn muốn đích đến hay muốn cả cuộc sống đi cùng nó?",
+    "coreMeaning": "Một hướng đi hấp dẫn thường cho bạn thấy rất rõ ngày mình đạt điều mong ước. Khó hình dung hơn là những năm tháng bạn sẽ sống ra sao để đi đến đó và cả sau khi đã đến nơi. Một lựa chọn đáng theo đuổi lâu dài cần hợp với điều bạn quý và những trách nhiệm bạn sẵn lòng mang theo.",
+    "shadow": "Khi chỉ nghĩ đến niềm vui được sống một cuộc đời khác, bạn dễ xem những gì phải từ bỏ là cái giá nhất thời. Có những đánh đổi sẽ kéo dài suốt những năm bạn ở lại với lựa chọn ấy.",
+    "distilledWisdom": "Con đường hợp với bạn còn phải đáng sống trong những ngày bình thường nhất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sống một phần điều bạn coi trọng ngay trong hoàn cảnh hiện tại",
+      "interpretation": "Dù chưa thể đổi hẳn hướng đi, bạn vẫn có quyền dành một phần thời gian cho điều mình muốn theo đuổi lâu dài. Trải nghiệm có giới hạn ấy giúp bạn hiểu thêm về cuộc sống mình đang hướng tới."
+    },
+    {
+      "position": 2,
+      "title": "Giữ điều bạn không muốn đánh đổi khi đường xa chưa rõ",
+      "interpretation": "Khi chưa biết một ngã rẽ sẽ đưa mình đến đâu, bạn vẫn biết điều gì trong cuộc sống hiện tại mình muốn gìn giữ. Nếu lựa chọn trước mắt đòi bạn từ bỏ điều ấy, khoan nhận lời để còn đường chọn khác."
+    },
+    {
+      "position": 3,
+      "title": "Cái giá của một chỗ đứng đáng ngưỡng mộ",
+      "interpretation": "Vì muốn có được vị thế mà người khác nể trọng, bạn dễ chấp nhận một lối sống trái với điều mình tin. Càng phải từ bỏ nhiều giá trị riêng để giữ chỗ đứng ấy, bạn càng ít được sống theo ý mình."
+    },
+    {
+      "position": 4,
+      "title": "Chậm hơn người cùng tuổi chưa phải là lỡ đường",
+      "interpretation": "Nhìn những người cùng tuổi dường như đã tìm được hướng đi, bạn dễ muốn chọn vội một hướng để khỏi thấy mình tụt lại. Khoảng chờ có ích khi nó giúp bạn nhận ra điều mình vẫn muốn theo đuổi dù chẳng còn ai để so sánh."
+    },
+    {
+      "position": 5,
+      "title": "Một đời bình dị vẫn có thể trọn vẹn",
+      "interpretation": "Nếu cách sống ít được chú ý cho bạn thời gian ở bên những người mình thương và làm điều mình tin là đáng, lựa chọn ấy đã có giá trị riêng. Bạn không cần thành tựu nổi bật để chứng minh mình đã chọn đúng."
+    },
+    {
+      "position": 6,
+      "title": "Khi đích đến cũ chỉ còn là một cái tên",
+      "interpretation": "Có mục tiêu bạn vẫn theo đuổi vì đã dành cho nó nhiều năm, dù lý do từng khiến bạn chọn nó đã mất. Đạt được cột mốc ấy khó đem lại ý nghĩa nếu bạn chẳng còn muốn sống cuộc đời đi cùng nó."
+    }
+  ],
+  "source": {
+    "file": "54-loi-trach-quy-muoi.json",
+    "reflectionQuestionId": 54,
+    "editorialVersion": "1.1"
+  }
+}

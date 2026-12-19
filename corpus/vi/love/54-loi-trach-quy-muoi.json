@@ -1,0 +1,51 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sự gần gũi chưa nói hết điều hai người cam kết",
+    "coreMeaning": "Cảm giác gần gũi dễ khiến bạn tin rằng mình đã có một chỗ trong tương lai của người kia. Nhưng cùng tận hưởng những lúc bên nhau và cùng nhận trách nhiệm với một lời hứa là hai chuyện khác nhau. Mức độ gắn bó phù hợp phụ thuộc vào điều cả hai tự nguyện dành cho nhau và thực sự làm được.",
+    "shadow": "Vì mong gắn bó lâu dài, bạn dễ nghe trong một lời âu yếm cả những điều người kia chưa hứa. Bạn chờ họ dành cho mình một vị trí đặc biệt rồi thấy hụt hẫng khi biết họ vẫn chưa nghĩ xa đến thế.",
+    "distilledWisdom": "Một lời hứa chung chỉ có thể đi xa đến mức cả hai cùng sẵn lòng giữ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ trọn lời hẹn vừa sức với cả hai",
+      "interpretation": "Dù thời gian dành cho nhau còn ít, mỗi lần bạn giữ đúng lời hẹn, người kia lại có thêm lý do để tin bạn. Lòng tin lớn dần khi cả hai biết mình trông đợi được gì ở nhau."
+    },
+    {
+      "position": 2,
+      "title": "Giữ ranh giới khi lòng người kia còn chưa rõ",
+      "interpretation": "Sự ân cần cho bạn biết người kia quan tâm đến bạn, nhưng chưa nói hết họ muốn gắn bó đến đâu. Khi còn chưa rõ ý nhau, bạn vẫn có quyền giữ mức gần gũi khiến mình thấy thoải mái."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đánh đổi quyền nói không để được yêu",
+      "interpretation": "Khi quá mong người kia chọn mình, bạn dễ đồng ý với cả những điều khiến mình không thoải mái. Càng cố giữ tình yêu bằng cách chiều theo mọi mong muốn của họ, bạn càng khó nói thật về nhu cầu của mình."
+    },
+    {
+      "position": 4,
+      "title": "Đừng vội hứa chuyện lâu dài vì người ngoài giục giã",
+      "interpretation": "Lời giục giã dễ khiến bạn muốn có ngay một cam kết để thôi phải giải thích chuyện riêng. Nếu hai người chưa sẵn lòng, chờ thêm cho bạn thời gian nhận ra mình thật sự mong được gần nhau đến mức nào."
+    },
+    {
+      "position": 5,
+      "title": "Sự tế nhị cho thấy chiều sâu của tình cảm",
+      "interpretation": "Cách một người đón nhận lời từ chối của bạn nói nhiều về cách họ yêu. Biết dừng lại mà vẫn đối xử với bạn bằng sự ấm áp là một biểu hiện của tình yêu đáng quý hơn những lời tỏ tình đẹp."
+    },
+    {
+      "position": 6,
+      "title": "Khi hai người chỉ còn là một đôi trên danh nghĩa",
+      "interpretation": "Nếu cả hai vẫn gọi nhau là người yêu nhưng đã thôi quan tâm đến niềm vui, nỗi buồn của nhau, danh xưng ấy khó giữ được sự thân mật. Sự gắn bó cần có người muốn chia sẻ và người còn muốn lắng nghe."
+    }
+  ],
+  "source": {
+    "file": "54-loi-trach-quy-muoi.json",
+    "reflectionQuestionId": 54,
+    "editorialVersion": "1.1"
+  }
+}

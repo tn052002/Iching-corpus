@@ -1,0 +1,51 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trách nhiệm cần đi đôi với quyền quyết định",
+    "coreMeaning": "Được tin tưởng giao một công việc quan trọng dễ khiến bạn muốn nhận lời ngay. Nhưng để chịu trách nhiệm về kết quả, bạn cần biết mình được quyết những gì và phần nào còn phụ thuộc vào người khác. Một vai trò phù hợp cho phép bạn dùng năng lực của mình để làm tròn điều đã hứa.",
+    "shadow": "Vì vui khi được trọng dụng, bạn dễ hiểu lời khen là lời bảo đảm rằng mọi người sẽ phối hợp với mình. Đến khi công việc gặp trở ngại, có khi chỉ mình bạn phải trả lời về những quyết định của người khác.",
+    "distilledWisdom": "Chỉ nhận trách nhiệm về kết quả trong phạm vi bạn có đủ năng lực và quyền quyết định."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm trọn phần việc nhỏ để sẵn sàng nhận thêm",
+      "interpretation": "Dù chỉ đảm nhận một phần công việc, bạn vẫn có dịp rèn tay nghề và chứng tỏ độ tin cậy. Khi người làm tiếp dùng được ngay kết quả bạn bàn giao, đóng góp của bạn đã rõ."
+    },
+    {
+      "position": 2,
+      "title": "Giữ chuẩn nghề nghiệp khi chưa rõ toàn bộ công việc",
+      "interpretation": "Khi mới biết một phần yêu cầu, bạn khó lường hết những gì ảnh hưởng đến chất lượng cuối cùng. Giữ nguyên tiêu chuẩn nghề nghiệp và chỉ cam kết phần đã hiểu rõ giúp bạn còn quyền từ chối những đòi hỏi quá sức."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận mọi trách nhiệm để có tiếng nói",
+      "interpretation": "Vì muốn được góp mặt trong những quyết định quan trọng, bạn dễ nhận cả phần việc mình chưa đủ sức điều hành. Nếu quyền quyết định vẫn nằm trong tay người khác, bạn vừa gánh thêm việc vừa khó bảo vệ chất lượng công việc."
+    },
+    {
+      "position": 4,
+      "title": "Chưa cần nhận việc lớn chỉ vì người khác mong đợi",
+      "interpretation": "Khi mọi người cho rằng đã đến lúc bạn tiến xa hơn, lời mời đảm nhận việc lớn dễ trở thành sức ép. Khoảng chờ giúp bạn nhận ra mình thực sự muốn làm công việc ấy hay chỉ ngại phụ lòng người đã tin mình."
+    },
+    {
+      "position": 5,
+      "title": "Tay nghề thể hiện cả ở những việc ít ai thấy",
+      "interpretation": "Có những sai sót bạn nhận ra và sửa ngay trước khi chúng ảnh hưởng đến người khác. Công sức ấy ít được nhắc tới, nhưng chính sự kỹ lưỡng đó khiến người cùng làm yên tâm giao việc cho bạn."
+    },
+    {
+      "position": 6,
+      "title": "Khi vai trò của bạn chỉ còn trên danh nghĩa",
+      "interpretation": "Nếu bạn vẫn đứng tên phụ trách nhưng người khác đã quyết định và thực hiện mọi việc, chức danh ấy còn lại rất ít ý nghĩa. Giữ tên mình ở đó khó thay thế được cơ hội dùng năng lực để góp phần vào kết quả chung."
+    }
+  ],
+  "source": {
+    "file": "54-loi-trach-quy-muoi.json",
+    "reflectionQuestionId": 54,
+    "editorialVersion": "1.1"
+  }
+}
