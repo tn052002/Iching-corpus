@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lòng tin lớn dần qua những lời hứa nhỏ",
+    "coreMeaning": "Có những điều trước đây bạn ngại nói vì sợ người kia đổi cách nhìn về mình. Khi cả hai dần nói được những điều ấy và vẫn giữ sự tôn trọng dành cho nhau, tình cảm đã có thêm một chỗ dựa. Dù chưa biết hai người sẽ đi xa đến đâu, mỗi lần lời nói đi đôi với cách cư xử đều góp thêm một lý do để tin nhau.",
+    "shadow": "Vì muốn biết chắc mình được yêu, bạn dễ đòi một lời bảo đảm lớn hơn những gì hai người đã cùng trải qua. Còn nếu cứ để thời gian quyết định, những lời hứa nhỏ bị bỏ quên cũng đủ khiến người kia dần mất tin tưởng.",
+    "distilledWisdom": "Lòng tin có thời gian lớn lên khi cả hai đều giữ lời trong những chuyện thường ngày."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vì muốn được yêu mà miễn cưỡng nhận lời",
+      "interpretation": "Khi quá mong được chọn, bạn dễ đồng ý với một kiểu gắn bó khiến mình không thoải mái. Nói lại điều bạn thật sự muốn ngay khi nhận ra mình đã miễn cưỡng là cách trả lại sự chân thành cho tình cảm của hai người."
+    },
+    {
+      "position": 2,
+      "title": "Người hiểu bạn có thể nhắc bạn về giới hạn trong tình yêu",
+      "interpretation": "Một người hiểu bạn có thể nhận ra bạn đang chấp nhận cách đối xử mà chính bạn từng thấy tổn thương. Lời nhắc đáng nghe giúp bạn nhìn lại điều mình cần trong tình yêu. Lời thúc ép bạn yêu theo ý họ lại dễ khiến bạn lạc hướng."
+    },
+    {
+      "position": 3,
+      "title": "Một cam kết lớn hơn khó hàn gắn lòng tin đã rạn",
+      "interpretation": "Khi hai người còn nghi ngờ lời nhau, càng thúc người kia tiến xa hơn, bạn càng dễ khiến họ thấy mình bị ép chứng minh tình cảm. Điều còn thiếu là khả năng tin vào điều cả hai đã hứa."
+    },
+    {
+      "position": 4,
+      "title": "Thành thật về mức gắn bó bạn sẵn lòng đón nhận",
+      "interpretation": "Nếu biết người kia đang mong nhiều hơn điều mình sẵn lòng trao, bạn dễ vì sợ làm họ buồn mà nói nước đôi. Nói rõ tình cảm và giới hạn của mình một cách tử tế giúp họ tự quyết định có muốn tiếp tục hay không."
+    },
+    {
+      "position": 5,
+      "title": "Để cả hai cùng được nói thật trong tình yêu",
+      "interpretation": "Khi người kia đã tin bạn đủ để kể cả điều khiến họ xấu hổ, sự kín đáo của bạn giúp họ giữ được lòng tự trọng. Đừng vì muốn làm chỗ dựa hoàn hảo mà giấu cả những lúc chính bạn cũng cần được lắng nghe."
+    },
+    {
+      "position": 6,
+      "title": "Cho nhau thời gian để thực hiện điều vừa hứa",
+      "interpretation": "Khi đã cùng thống nhất một mức gắn bó, hai người cần thời gian để sống theo điều vừa hứa. Nếu bạn lập tức đòi thêm một bằng chứng tình yêu, người kia dễ thấy dù giữ lời đến đâu cũng chưa bao giờ là đủ."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "1.1"
+  }
+}

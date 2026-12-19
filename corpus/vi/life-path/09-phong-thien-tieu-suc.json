@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hướng sống dần hiện rõ qua những lựa chọn nhỏ",
+    "coreMeaning": "Bạn chưa cần đợi đến một bước ngoặt lớn mới biết mình đang đi về đâu. Khi điều bạn vẫn nói là quan trọng dần có chỗ trong cách bạn dành thời gian, kể cả lúc phải từ bỏ một cơ hội khác, bạn đã bắt đầu sống theo lựa chọn của mình. Những lần lựa chọn như thế cho bạn biết hướng nào đáng đi tiếp.",
+    "shadow": "Muốn sớm thấy đời mình khác đi, bạn dễ đánh đổi quá nhiều chỉ để có một thay đổi dễ thấy. Còn nếu cứ chờ một dịp thuận lợi, những điều bạn quý nhất lại tiếp tục đứng sau mọi ưu tiên khác.",
+    "distilledWisdom": "Hướng đời bạn hiện rõ trong những điều bạn vẫn dành thời gian gìn giữ dù phải bỏ qua cơ hội khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Quay lại khi đích đến chỉ còn làm người khác hài lòng",
+      "interpretation": "Một con đường được nhiều người ngưỡng mộ dễ cuốn bạn đi xa khỏi cuộc sống mình từng muốn. Khi cái giá để đi tiếp là từ bỏ điều bạn quý nhất, đổi hướng sớm giúp bạn giữ lại những năm tháng cho điều ấy."
+    },
+    {
+      "position": 2,
+      "title": "Người hiểu bạn giúp bạn nhớ vì sao mình chọn con đường này",
+      "interpretation": "Giữa những lời khuyên trái chiều, người từng nghe bạn nói về cuộc đời mình muốn sống có thể nhắc bạn điều đang bị lãng quên. Lời khuyên chỉ dựa vào điều họ từng tiếc nuối dễ khiến bạn sống thay phần đời họ từng bỏ lỡ."
+    },
+    {
+      "position": 3,
+      "title": "Khó đi chung khi mỗi người chấp nhận một cái giá khác nhau",
+      "interpretation": "Nếu một bước ngoặt đòi người cùng đi từ bỏ điều họ vẫn muốn giữ, bạn càng thúc họ quyết định, bất đồng càng sâu. Dù đích đến từng là của chung, phần đời mỗi người sẵn lòng dành cho nó vẫn cần được cả hai tôn trọng."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ cái giá bạn không sẵn lòng trả cho một hướng đi",
+      "interpretation": "Khi lựa chọn đường dài của bạn ảnh hưởng đến người khác, hứa dung hòa mọi mong muốn dễ khiến họ đặt tương lai vào điều bạn không làm được. Nói rõ giới hạn của mình từ sớm giúp mỗi người còn quyền chọn lối đi phù hợp."
+    },
+    {
+      "position": 5,
+      "title": "Dùng kinh nghiệm đường dài để mở thêm lối cho người khác",
+      "interpretation": "Những năm theo đuổi một hướng sống giúp bạn hiểu cả cơ hội lẫn cái giá ít ai thấy. Chia sẻ điều ấy giúp người khác tự chọn sáng suốt hơn. Bạn không cần gánh thay tương lai của họ để chứng tỏ con đường mình đi có ích."
+    },
+    {
+      "position": 6,
+      "title": "Dành thời gian sống cuộc đời bạn vừa gây dựng",
+      "interpretation": "Sau nhiều năm theo đuổi một đích đến, bạn dễ quen với việc luôn phải đi xa hơn. Khi đã có được điều mình từng mong, bạn cần thời gian hồi sức và cảm nhận cuộc sống ấy trước khi quyết định có đáng đánh đổi thêm hay không."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "1.1"
+  }
+}

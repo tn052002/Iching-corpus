@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà đổi dần từ những việc bớt phải nhắc",
+    "coreMeaning": "Một việc trong nhà trước đây cứ phải có người nhắc mới xong, nay đã có người tự nhớ và lo liệu. Dù gia đình vẫn còn nhiều điều phải thu xếp, người thường phải lo cho cả nhà đã bớt đi một mối bận tâm. Phần việc bạn tự giác đảm đương đều đặn cũng có giá trị như thế.",
+    "shadow": "Muốn mọi người thay đổi ngay, bạn dễ chê cả những cố gắng còn vụng về của người thân. Nhưng nếu cứ đợi ai nấy tự giác, những việc không ai nhớ đến vẫn dồn về người xưa nay ít khi than phiền.",
+    "distilledWisdom": "Việc nhà được san sẻ trọn vẹn khi người thường lo liệu cũng bớt phải nhớ thay mọi người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở lại với điều người nhà thực sự cần",
+      "interpretation": "Mải lo sao cho người ngoài thấy mình chu đáo, bạn dễ dành nhiều công cho những việc người thân chẳng mấy trông đợi. Bớt lo chuyện giữ tiếng để chăm vào điều họ đang thiếu cũng là cách làm tròn bổn phận."
+    },
+    {
+      "position": 2,
+      "title": "Có những gánh nặng trong nhà phải nhờ người khác nhắc mới thấy",
+      "interpretation": "Đôi khi phải có người thân nhắc, bạn mới thấy một việc cả nhà cho là đương nhiên đã lấy hết thời giờ của một người. Lời nhắc ấy đáng nghe hơn lời khuyên cứ để người quen việc tiếp tục gánh vì họ làm nhanh nhất."
+    },
+    {
+      "position": 3,
+      "title": "Càng thúc người đang chịu thiệt, việc nhà càng khó chia",
+      "interpretation": "Khi một người đã nhiều lần phải làm thay phần của người khác, lời giục vì việc chung dễ khiến họ thêm ấm ức. Trước khi trách người thân thiếu nhiệt tình, bạn cần nhìn lại cách cả nhà chia trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ phần bạn đảm đương được để cả nhà cùng lo liệu",
+      "interpretation": "Vì ngại người thân lo lắng, bạn dễ nhận lời chăm nom nhiều hơn khả năng của mình. Nói thật phần bạn lo được và phần cần người đỡ đần giúp gia đình tránh bỏ sót việc quan trọng khi bạn quá sức."
+    },
+    {
+      "position": 5,
+      "title": "Chia kinh nghiệm để trong nhà có thêm người biết lo",
+      "interpretation": "Khi đã quen chăm lo cho người thân, bạn biết những điều nhỏ giúp họ dễ chịu hơn. Chia sẻ kinh nghiệm ấy và chừa chỗ cho người khác tự đảm đương giúp cả nhà bớt phụ thuộc vào bạn, còn bạn có thời gian chăm sóc mình."
+    },
+    {
+      "position": 6,
+      "title": "Giữ nếp vừa ổn trước khi nhận thêm việc nhà",
+      "interpretation": "Nếu cả nhà vừa thu xếp được việc chăm nom sau một thời gian vất vả, khoảng thảnh thơi đầu tiên rất quý. Người đã gánh nhiều cần được nghỉ. Khoảng thời gian ấy đáng được giữ lại trước khi bạn tính đến chuyện nhờ họ lo thêm."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "1.1"
+  }
+}

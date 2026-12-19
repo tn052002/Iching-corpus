@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra tay nghề đang vững lên",
+    "coreMeaning": "Có những việc trước đây bạn phải làm đi làm lại, giờ bạn đã làm tốt ngay từ đầu. Thành quả bạn mong đợi có thể còn xa, nhưng mỗi lần bớt một sai sót là một lần bạn làm chủ công việc hơn. Đáng tiếp tục rèn nhất là phần việc mà khi bạn làm tốt hơn, người khác cũng yên tâm dựa vào kết quả của bạn.",
+    "shadow": "Nóng lòng chứng tỏ năng lực, bạn dễ nhận thêm việc khi chất lượng còn thất thường. Nhưng nếu cứ đợi một cơ hội lớn mới chịu trau dồi, bạn lại để những sai sót quen thuộc lặp đi lặp lại.",
+    "distilledWisdom": "Tay nghề vững dần khi bạn giữ được chất lượng trong cả những việc ít ai để ý."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở lại với phần việc quyết định chất lượng",
+      "interpretation": "Vì muốn được ghi nhận, bạn dễ dành phần lớn công sức cho việc nhiều người nhìn thấy. Nếu phần việc quyết định chất lượng đang bị bỏ bê, bớt đi một cơ hội thể hiện là cách để bạn làm tròn trách nhiệm."
+    },
+    {
+      "position": 2,
+      "title": "Lắng nghe người trực tiếp dùng thành quả lao động của bạn",
+      "interpretation": "Người trông vào công việc của bạn để làm tiếp phần mình thường nhận ra những bất tiện bạn đã quen mắt. Lời nhắc ấy giúp bạn sửa đúng chỗ. Còn lời giục làm theo số đông đôi khi chỉ khiến cả nhóm lặp lại một cách làm kém hiệu quả."
+    },
+    {
+      "position": 3,
+      "title": "Càng giục tiến độ, trách nhiệm càng dễ bị đùn đẩy",
+      "interpretation": "Khi những người cùng làm còn bất đồng về việc ai chịu trách nhiệm cho kết quả, mỗi lần bạn giục nhanh hơn đều dễ thành lời đổ lỗi. Dù ai cũng thạo việc, công việc vẫn vướng ở phần không ai chịu nhận."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ phần việc bạn chưa thể bảo đảm",
+      "interpretation": "Khi thấy mình khó hoàn thành đúng hẹn, người trông vào kết quả của bạn cần biết phần nào còn chắc chắn. Nói sớm và nhận đúng phần trách nhiệm của mình giúp họ tránh đặt cả công việc vào một lời hứa quá sức."
+    },
+    {
+      "position": 5,
+      "title": "Chia sẻ kinh nghiệm để người khác tự làm chủ công việc",
+      "interpretation": "Điều bạn mất nhiều công mới hiểu có thể giúp người cùng làm tự nhận ra sai sót. Sự chỉ dẫn có ích lâu dài khi họ bớt lệ thuộc vào bạn và bạn vẫn đủ thời gian làm tốt phần việc của mình."
+    },
+    {
+      "position": 6,
+      "title": "Làm kịp một lần chưa chắc đã giữ được nhịp ấy",
+      "interpretation": "Nếu vừa phải dốc sức mới hoàn thành công việc, bạn cần tính cả thời gian hồi sức trước khi nhận thêm. Lấy năng suất của một đợt gắng sức làm mức cam kết thường xuyên dễ làm mất chất lượng bạn vừa gây dựng."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "1.1"
+  }
+}

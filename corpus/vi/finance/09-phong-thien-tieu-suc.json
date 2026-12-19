@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khoản dư nhỏ cũng làm tăng sức xoay xở",
+    "coreMeaning": "Khi đã trang trải những khoản cần thiết mà vẫn giữ lại được một ít, bạn có thêm tiền để ứng phó với việc ngoài dự tính. Dù số tiền còn xa mức bạn mong muốn, việc ngày càng ít phải lấy khoản này bù khoản kia là một dấu hiệu đáng kể. Điều đáng giữ là khả năng dành dụm qua nhiều lần có thu nhập.",
+    "shadow": "Nôn nóng tích đủ một khoản lớn dễ khiến bạn để dành cả phần tiền sắp phải chi rồi lại rút ra bù thiếu. Ngược lại, coi khoản dư nhỏ là không đáng giữ khiến bạn mãi trông vào một lần thu nhập tăng mạnh.",
+    "distilledWisdom": "Tiền dự phòng tăng dần nhờ những khoản nhỏ bạn đều đặn giữ lại sau khi trang trải đủ các chi phí cần thiết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đưa tiền trở về đúng mục đích đã định",
+      "interpretation": "Một cơ hội hấp dẫn dễ khiến bạn dùng cả số tiền đã dành cho một nhu cầu thiết yếu. Khi nhận ra mình sắp phải xoay xở để bù vào chỗ thiếu, từ bỏ cơ hội ấy là cách giữ lại quyền chủ động chi trả."
+    },
+    {
+      "position": 2,
+      "title": "Lời nhắc đáng giá giúp bạn thấy khoản phải trả",
+      "interpretation": "Người hiểu rõ tình hình thu chi của bạn có thể nhắc đến một nghĩa vụ bạn bỏ quên khi tính số tiền còn dư. Lời rủ rê dựa trên mức chi của người khác lại dễ khiến bạn tiêu quá phần mình thực có."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giục góp thêm khi cách dùng tiền còn gây bất hòa",
+      "interpretation": "Nếu những người góp tiền chưa thống nhất ai có quyền quyết định khoản chi, việc bạn thúc mọi người bỏ thêm tiền dễ làm sâu thêm nghi ngại. Số tiền tăng lên cũng làm tăng phần mỗi người sợ mất."
+    },
+    {
+      "position": 4,
+      "title": "Nói đúng khả năng chi trả khi có nguy cơ trễ hẹn",
+      "interpretation": "Một lời hẹn trả tiền quá sức có thể khiến người đang trông vào khoản ấy cũng lỡ việc. Khi nguồn tiền chưa chắc chắn, nói thật phần bạn trả được và giữ đúng lời về phần ấy giúp hạn chế thiệt hại cho cả hai."
+    },
+    {
+      "position": 5,
+      "title": "Giúp người khác có thêm khả năng tự trang trải",
+      "interpretation": "Khoản bạn tích lũy được có thể giúp người khác vượt qua lúc thiếu hụt và dần tự lo cho mình. Nếu vì muốn được tiếng rộng rãi mà dùng cả tiền dành cho nghĩa vụ của mình, chính bạn lại phải trông vào sự giúp đỡ của người khác."
+    },
+    {
+      "position": 6,
+      "title": "Có đủ một khoản chưa hẳn đã gánh được chi phí lâu dài",
+      "interpretation": "Khi vừa dành đủ tiền cho một mục tiêu, bạn dễ thấy mình đã dư sức nhận thêm một khoản chi thường xuyên. Khả năng gánh khoản ấy phụ thuộc vào số tiền còn lại qua những kỳ thu nhập thấp, khi bạn vẫn cần dành thời gian nghỉ ngơi."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "1.1"
+  }
+}
