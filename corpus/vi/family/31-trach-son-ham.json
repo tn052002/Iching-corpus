@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu người thân cần gì để sự chăm sóc vừa lòng nhau",
+    "coreMeaning": "Thấy người thân vất vả, bạn thường muốn làm thay phần nặng nhất. Có khi họ lại muốn tự tay lo việc ấy và chỉ cần có người san sẻ những việc khác. Khi bạn chịu nghe điều họ muốn giữ lại cho mình và nói rõ phần bạn lo được, cả nhà dễ tìm ra cách đỡ đần mà mỗi người đều thấy thoải mái.",
+    "shadow": "Một phút thương người nhà khiến bạn muốn nhận hết về mình. Nếu niềm vui được làm chỗ dựa lấn át tiếng nói của người được chăm sóc, bạn dễ gánh thêm việc mà họ lại thấy mình chẳng còn được quyết chuyện riêng.",
+    "distilledWisdom": "Có việc bạn rất muốn làm hộ lại chính là việc người thân muốn tự lo nhất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thương người thân chưa hẳn đã cần làm thay",
+      "interpretation": "Khi nhận ra người thân đang gánh nhiều việc, bạn dễ muốn đứng ra lo thay ngay. Cảm giác ấy giúp bạn chú ý đến nỗi vất vả lâu nay mình chưa thấy, dù bạn chưa rõ họ cần san sẻ phần nào."
+    },
+    {
+      "position": 2,
+      "title": "Nỗi lo trong nhà dễ truyền từ người này sang người khác",
+      "interpretation": "Nghe người nhà giục nhau lo cho một người thân, bạn dễ cuống lên và quyết thay cả người trong cuộc. Với việc còn đủ thời gian cân nhắc, chờ cho bớt sốt ruột giúp bạn nghe rõ nguyện vọng của họ."
+    },
+    {
+      "position": 3,
+      "title": "Cả nhà cùng thuận chưa chắc đã chia việc công bằng",
+      "interpretation": "Khi nhiều người đều muốn giữ nếp cũ, bạn dễ thuận theo vì thấy cả nhà hòa thuận. Nếu lần nào phần vất vả nhất cũng về tay một người ít lên tiếng, sự đồng tình của những người còn lại khó thay cho ý muốn của họ."
+    },
+    {
+      "position": 4,
+      "title": "Giữ phần chăm lo đã nhận dù đang giận nhau",
+      "interpretation": "Bạn có quyền nói rõ điều khiến mình buồn lòng với người thân. Khi họ vẫn trông cậy được vào phần chăm lo bạn đã nhận, cả hai có thể bàn chuyện bất hòa mà không phải lo việc nhà bị bỏ dở."
+    },
+    {
+      "position": 5,
+      "title": "Để người thân được chọn cách nhận sự giúp đỡ",
+      "interpretation": "Người thân từ chối cách bạn thu xếp chưa hẳn đã muốn bạn thôi quan tâm. Họ dễ nói ra lúc thật sự cần bạn hơn khi biết rằng mình được quyền từ chối một lần mà vẫn có chỗ dựa về sau."
+    },
+    {
+      "position": 6,
+      "title": "Lời thương có đi cùng việc đỡ đần trong nhà?",
+      "interpretation": "Một lời cảm thông đúng lúc giúp người đang lo việc nhà thấy nhẹ lòng. Khi bạn hứa sẽ đỡ đần, người thân cảm nhận được lòng thành của bạn rõ nhất vào những lúc họ thực sự được nghỉ tay."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "1.1"
+  }
+}

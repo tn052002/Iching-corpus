@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi người bạn yêu nói điều bạn không mong đợi",
+    "coreMeaning": "Cảm giác được một người hiểu mình dễ khiến bạn muốn gần họ hơn. Nhưng người ấy cũng có những mong muốn khác bạn. Khi họ nói mình chưa sẵn lòng cho một điều bạn rất mong, cách bạn đón nhận lời ấy cho thấy bạn yêu quý con người thật của họ đến đâu. Hai người hiểu nhau hơn khi cả hai đều được nói thật lòng.",
+    "shadow": "Bạn dễ nhớ rất rõ những khoảnh khắc hai người cùng rung động mà quên những lần người ấy nói họ muốn một điều khác. Càng say mê cảm giác được đáp lại, bạn càng dễ xem một phút nồng nàn là lời hứa gắn bó dài lâu.",
+    "distilledWisdom": "Sự gần gũi đủ sâu cho phép cả hai nói thật, kể cả khi câu trả lời là từ chối."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Muốn gần nhau hơn chưa có nghĩa là đã sẵn sàng gắn bó",
+      "interpretation": "Có lúc chỉ một cử chỉ dịu dàng cũng đủ khiến bạn muốn tiến xa hơn trong tình yêu. Mong muốn ấy đáng được lắng nghe, dù bạn chưa biết mình có muốn gắn bó theo cách đó lâu dài hay không."
+    },
+    {
+      "position": 2,
+      "title": "Bạn không cần đáp lại ngay bằng cùng một mức nồng nhiệt",
+      "interpretation": "Khi người ấy bộc lộ tình cảm mãnh liệt, bạn dễ thấy mình cũng phải nói lời tương xứng để họ khỏi hụt hẫng. Dành thời gian hiểu lòng mình giúp bạn nhận ra đâu là tình yêu, đâu là sự xúc động vì được yêu."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đánh đổi giới hạn riêng để giữ sức hút giữa hai người",
+      "interpretation": "Bạn có thể rất muốn ở bên một người mà vẫn thấy khó chịu với cách họ đối xử với mình. Nếu cứ phải chấp nhận điều từng khiến bạn tổn thương để được gần họ, sức hút ấy đang lấn át sự suy xét của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Giữ lời cam kết đúng với lòng mình",
+      "interpretation": "Lúc nhớ nhau, bạn muốn hứa thật nhiều. Lúc giận nhau, bạn lại muốn rút hết lời. Người ấy dễ tin bạn hơn khi điều bạn nói về tương lai của hai người vẫn đúng với phần trách nhiệm bạn sẵn lòng nhận cả trong những ngày bình thường."
+    },
+    {
+      "position": 5,
+      "title": "Yêu nhau vẫn có chỗ cho những khoảng riêng",
+      "interpretation": "Khi tin vào tình cảm của nhau, bạn vẫn thấy gắn bó dù người ấy dành thời gian cho điều họ yêu thích mà không có bạn bên cạnh. Sự quan tâm bền bỉ cho cả hai tự do, kể cả khi chẳng ai cần lên tiếng trấn an."
+    },
+    {
+      "position": 6,
+      "title": "Lời yêu dịu dàng có đi cùng sự tôn trọng?",
+      "interpretation": "Một người biết nói đúng điều bạn khao khát được nghe dễ khiến bạn thấy mình được thấu hiểu. Lòng thành trong lời yêu ấy còn bộc lộ ở cách họ đối xử với bạn khi bạn không chiều theo ý họ."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "1.1"
+  }
+}

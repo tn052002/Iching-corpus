@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sự ăn ý trong công việc lộ rõ khi có bất đồng",
+    "coreMeaning": "Khi cùng hào hứng với một ý tưởng, bạn dễ thấy mình đã tìm được người làm việc ăn ý. Đến lúc một người nói rằng họ khó làm được phần việc như dự tính, hai bên mới có dịp hiểu rõ cách làm của nhau. Nếu bạn chịu nghe điều họ đang vướng, chính lời phản đối ấy có thể giúp cả hai tìm ra cách phối hợp tốt hơn.",
+    "shadow": "Cảm giác vừa nói đã có người hiểu ý dễ khiến bạn nhận lời thay cả hai. Đến khi phải giao kết quả, người kia mới biết bạn trông đợi ở họ nhiều hơn phần họ sẵn lòng đảm nhận.",
+    "distilledWisdom": "Người làm việc ăn ý với bạn còn dám nói rõ chỗ họ không thể làm theo ý bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thích một ý tưởng chưa có nghĩa là phải nhận việc",
+      "interpretation": "Có những việc vừa nghe bạn đã muốn góp sức. Sự hào hứng cho biết phần nào của công việc hấp dẫn bạn, còn việc bạn có đủ sức đảm đương đến cùng vẫn cần được cân nhắc riêng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng hẹn giao kết quả sớm chỉ vì người khác sốt ruột",
+      "interpretation": "Khi người đang chờ kết quả tỏ ra nóng ruột, bạn dễ hẹn sớm hơn chỉ để họ yên tâm. Nếu chưa rõ phần việc còn lại mất bao lâu, bạn cần thời gian cân nhắc trước khi nhận một thời hạn mới."
+    },
+    {
+      "position": 3,
+      "title": "Nể tài một người dễ khiến bạn bỏ qua sai sót",
+      "interpretation": "Một cách làm có sức thuyết phục hơn khi người bạn nể phục cũng chọn nó. Nếu bạn vẫn thấy kết quả chưa đạt yêu cầu, bạn vẫn chịu trách nhiệm về phần mình làm dù đã nghe theo lời người giỏi hơn."
+    },
+    {
+      "position": 4,
+      "title": "Giữ cùng một tiêu chuẩn khi góp ý về công việc",
+      "interpretation": "Nếu bạn khen một cách làm lúc đang vui rồi chê chính cách ấy khi có chuyện bất hòa, người cùng làm khó biết nên sửa gì. Lời góp ý có sức nặng khi bạn giữ cùng một tiêu chuẩn dù tình cảm thay đổi."
+    },
+    {
+      "position": 5,
+      "title": "Tin người cùng làm đủ để họ chọn cách làm riêng",
+      "interpretation": "Bạn hiểu rõ khó khăn của người cùng làm nên rất muốn can thiệp. Khi họ vẫn đảm bảo kết quả đã nhận, việc bạn sẵn lòng hỗ trợ mà để họ tự quyết cách làm cho thấy bạn thực sự tin vào năng lực của họ."
+    },
+    {
+      "position": 6,
+      "title": "Lời hứa cùng gánh việc đáng tin đến đâu?",
+      "interpretation": "Nghe một người nói rất trúng cái khó của công việc, bạn dễ tin rằng họ sẵn sàng chia sẻ trách nhiệm. Lòng thành của họ rõ hơn ở phần việc họ thực sự đứng ra gánh khi bạn cần đến sự hỗ trợ ấy."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "1.1"
+  }
+}

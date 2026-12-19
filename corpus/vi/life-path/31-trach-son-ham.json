@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra lối sống mình mong muốn qua cuộc đời người khác",
+    "coreMeaning": "Có người khiến bạn muốn sống khác đi chỉ vì cách họ dành thời gian cho điều họ quý. Khi nghe cả những gì họ từng phải từ bỏ, bạn hiểu thêm vì sao họ chọn như vậy. Có khi chính sự khác biệt giữa điều họ sẵn lòng đánh đổi và điều bạn muốn giữ lại giúp bạn nhìn rõ hướng đi của mình.",
+    "shadow": "Cảm giác gặp được người cùng chí hướng dễ khiến bạn xem tương lai họ hình dung như tương lai của mình. Khi niềm hào hứng được đồng hành lắng xuống, bạn vẫn là người phải sống với những lựa chọn ấy mỗi ngày.",
+    "distilledWisdom": "Điều bạn quý ở cách sống của một người vẫn có thể dẫn bạn đi một con đường khác họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một thoáng ao ước chưa đòi hỏi bạn phải đổi hướng",
+      "interpretation": "Khi chợt ao ước được sống như một người bạn gặp, bạn có dịp nhận ra điều lâu nay mình ít dành thời gian theo đuổi. Cảm giác ấy đáng lưu tâm dù bạn chưa cần rời bỏ hướng đi hiện tại."
+    },
+    {
+      "position": 2,
+      "title": "Bước ngoặt của người khác dễ làm bạn thấy mình chậm chân",
+      "interpretation": "Khi những người gần gũi lần lượt đổi hướng, bạn dễ sốt ruột muốn làm một điều lớn lao cho đời mình. Để cảm giác bị bỏ lại lắng xuống, bạn mới rõ mình thực sự muốn thay đổi điều gì."
+    },
+    {
+      "position": 3,
+      "title": "Đừng lấy thành đạt của người khác làm đích đến cho mình",
+      "interpretation": "Một con đường được nhiều người trọng vọng dễ khiến bạn muốn đi theo. Nếu để đạt đến đó bạn phải từ bỏ chính điều khiến cuộc sống của mình có ý nghĩa, sự ngưỡng mộ đã lấn át khả năng tự chọn hướng đi."
+    },
+    {
+      "position": 4,
+      "title": "Nói thật về điều bạn muốn giữ qua mỗi lần đổi hướng",
+      "interpretation": "Nếu cứ được ai tán thưởng là bạn muốn sống theo ý người ấy, người thân cận cũng khó biết bạn thực lòng muốn gì. Khi bạn nói rõ điều mình vẫn coi trọng dù được ủng hộ hay bị phản đối, người muốn đồng hành cũng hiểu họ đang cùng bạn đi đâu."
+    },
+    {
+      "position": 5,
+      "title": "Hai người có thể nâng đỡ nhau dù chọn hai lối sống",
+      "interpretation": "Một người từng cùng bạn nuôi chung ước vọng vẫn có quyền chọn tương lai khác. Khi tin vào tình nghĩa giữa hai người, bạn đủ vững để ủng hộ lựa chọn của họ mà vẫn dành đời mình cho điều bạn muốn theo đuổi."
+    },
+    {
+      "position": 6,
+      "title": "Người mời bạn đi cùng có tôn trọng hướng đi của bạn?",
+      "interpretation": "Lời mời cùng theo đuổi một lý tưởng dễ khiến bạn xúc động. Người thật lòng nghĩ cho tương lai của bạn cũng sẵn lòng nghe về những điều bạn không muốn hy sinh, kể cả khi bạn vì thế mà từ chối đi cùng họ."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "1.1"
+  }
+}

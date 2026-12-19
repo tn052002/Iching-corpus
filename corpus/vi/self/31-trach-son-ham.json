@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra cảm xúc của mình khi lắng nghe người khác",
+    "coreMeaning": "Khi một người kể chuyện khiến bạn xúc động, bạn dễ nhớ lại một trải nghiệm của chính mình. Ký ức ấy giúp bạn gần họ hơn, nhưng cũng dễ khiến bạn tưởng họ đang cảm thấy y như bạn từng cảm thấy. Khi nhận ra phần cảm xúc nào đến từ ký ức riêng, bạn dễ lắng nghe cả những điều khác với trải nghiệm của mình.",
+    "shadow": "Cảm giác tìm được người giống mình rất dễ chịu. Bạn dễ say sưa kể tiếp câu chuyện của mình đến mức bỏ lỡ lúc người kia muốn đính chính. Điều bạn tưởng là đồng cảm khi ấy có khi chỉ là niềm vui được nói về mình.",
+    "distilledWisdom": "Bạn hiểu mình hơn khi nhận ra phần nào trong câu chuyện của người khác đã chạm vào ký ức riêng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra cảm xúc ngay khi nó vừa chớm",
+      "interpretation": "Một thoáng tự ái khi nghe ai đó nhận xét cho bạn biết mình nhạy cảm với điều gì. Bạn vẫn có thể thừa nhận mình vừa bị chạm tự ái mà chưa cần lên tiếng bênh vực bản thân."
+    },
+    {
+      "position": 2,
+      "title": "Giọng điệu của người khác dễ cuốn bạn vào phản ứng vội",
+      "interpretation": "Khi ai đó cao giọng, bạn dễ thấy mình cũng phải đáp trả ngay. Khoảng lặng trước khi trả lời giúp bạn nhận ra mình thực sự bất bình với điều họ nói hay chỉ đang căng lên theo giọng của họ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng gạt đi nỗi áy náy chỉ vì bạn nể người nói",
+      "interpretation": "Bạn dễ tán thành cả những nhận xét khiến mình thấy áy náy khi chúng đến từ người bạn rất phục. Sự áy náy ấy đáng được lắng nghe, nhất là khi lời nhận xét đi ngược với điều bạn vẫn cho là công bằng."
+    },
+    {
+      "position": 4,
+      "title": "Thành thật cả khi trong lòng có hai cảm xúc trái ngược",
+      "interpretation": "Bạn vừa vui cho người khác vừa chạnh lòng về mình. Nếu chỉ chịu nhận cảm xúc nào khiến mình trông tốt đẹp, bạn khó hiểu vì sao thái độ của mình với họ cứ thay đổi. Thừa nhận cả hai giúp bạn cư xử đúng với điều mình trân trọng."
+    },
+    {
+      "position": 5,
+      "title": "Bạn vẫn có thể cảm thông khi lòng mình bình thản",
+      "interpretation": "Khi nghe một người kể chuyện buồn, bạn không cần buồn đến mức như họ mới là thật lòng. Sự bình thản giúp bạn ở bên họ đủ lâu và để họ tự tìm cách đi qua nỗi buồn theo nhịp riêng."
+    },
+    {
+      "position": 6,
+      "title": "Lời nói trúng tâm lý dễ khiến bạn tin ngay",
+      "interpretation": "Nghe ai đó gọi đúng một nỗi niềm kín đáo, bạn dễ tin họ hiểu hết con người mình. Một dấu hiệu của sự chân thành là họ vẫn chịu nghe khi bạn nói có phần họ đã hiểu sai."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "1.1"
+  }
+}
