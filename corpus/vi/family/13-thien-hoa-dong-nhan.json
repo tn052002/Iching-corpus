@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Mỗi người một cách lo cho gia đình",
+    "coreMeaning": "Có người trong nhà dành được nhiều thời gian, có người chỉ thu xếp được một việc nhưng làm đến nơi đến chốn. Khi cùng lo cho gia đình, điều đáng kể là những nhu cầu thật sự của người thân được đáp ứng và phần vất vả có người cùng gánh. Đòi ai cũng chăm lo theo cách của bạn dễ khiến bạn bỏ sót công sức của họ.",
+    "shadow": "Bạn dễ thấy cái khó của người hay tâm sự với mình hơn nỗi vất vả của người ít kể công. Khi cả nhà chỉ nghe những người gần gũi với mình nhất, có người phải âm thầm gánh việc cho cả nhà mà chẳng ai nhận ra.",
+    "distilledWisdom": "Người thân có thể góp sức khác nhau miễn là việc cần có người lo và gánh nặng được chia sẻ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cách chăm sóc khác nếp nhà vẫn đáng được lắng nghe",
+      "interpretation": "Khi người thân đề nghị một cách chăm lo khác với lệ thường, điều đáng xét là người được chăm sóc có thấy dễ chịu và được giúp đúng chỗ hay không. Một nếp quen lâu năm đôi khi không còn hợp với nhu cầu hôm nay."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để người dễ nhờ phải gánh thay người bạn thiên vị",
+      "interpretation": "Nếu bạn luôn thông cảm cho cái khó của người thân hợp ý mình, phần việc họ bỏ lại thường rơi vào người ít từ chối nhất. Sự công bằng trong nhà đòi hỏi bạn cũng nhìn thấy giới hạn của người vẫn thường nhận lời."
+    },
+    {
+      "position": 3,
+      "title": "Mải so đo hơn thiệt, việc nhà dễ bị bỏ quên",
+      "interpretation": "Khi ai cũng nghi người khác muốn đẩy việc về phía mình, mỗi người đều đợi xem người kia làm được bao nhiêu rồi mới góp sức. Có khi cả nhà đều đủ sức giúp mà người đang cần lại phải chờ."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dựa vào số đông để ép người thân nhận việc",
+      "interpretation": "Khi phần đông trong nhà đứng về phía bạn, ép một người nhận phần chăm lo quá sức họ là điều dễ làm. Biết dừng trước khi họ phải miễn cưỡng nhận lời giúp giữ tình thân sau khi việc nhà đã qua."
+    },
+    {
+      "position": 5,
+      "title": "Cùng lo cho người thân sau những ngày xa cách",
+      "interpretation": "Những bất hòa cũ có thể khiến người trong nhà ngại nhờ đến nhau ngay cả khi rất cần. Việc ngồi lại có ý nghĩa khi mỗi bên đều muốn người thân được chăm lo chu đáo và sẵn lòng gánh một phần trách nhiệm."
+    },
+    {
+      "position": 6,
+      "title": "Khác nếp sống vẫn giữ được tình thân",
+      "interpretation": "Bạn và người thân có thể không bao giờ nhất trí về cách thu xếp cuộc sống hằng ngày. Vẫn hỏi han và có mặt khi đã nhận lời giúp nhau là cách giữ tình thân mà không buộc ai phải sống theo nếp của người khác."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "1.1"
+  }
+}

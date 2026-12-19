@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng theo đuổi một giá trị qua những lối sống khác nhau",
+    "coreMeaning": "Người chọn một cuộc sống rất khác bạn vẫn có thể là người đồng hành lâu dài. Muốn biết hai người có cùng hướng đi hay không, hãy nhìn vào điều mỗi người sẵn lòng dành nhiều năm để gìn giữ, nhất là khi phải từ bỏ một lợi ích trước mắt. Chính những lựa chọn ấy cho thấy hai người có thể cùng làm nên điều gì có ý nghĩa.",
+    "shadow": "Khi mọi người quanh bạn đều xem một lối sống là thành công, đi theo họ cho bạn cảm giác mình đã chọn đúng. Cái giá của cảm giác thuộc về ấy đôi khi là nhiều năm theo đuổi điều chính bạn thấy không đáng.",
+    "distilledWisdom": "Người cùng chí hướng với bạn hiện rõ qua điều họ vẫn chọn khi phải chịu thiệt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lối sống xa lạ đáng để bạn tìm hiểu",
+      "interpretation": "Gặp người sống khác với những gì bạn từng hình dung là dịp để bạn thấy thêm một hướng đi. Trước khi chọn đồng hành, điều đáng hiểu là cái giá lâu dài của lối sống ấy và liệu bạn có sẵn lòng trả hay không."
+    },
+    {
+      "position": 2,
+      "title": "Người cùng chí hướng có thể ở ngoài vòng quen biết",
+      "interpretation": "Nếu chỉ những người có xuất phát điểm giống mình mới được bạn coi là cùng chí hướng, bạn dễ bỏ qua người đang bền bỉ sống vì điều bạn coi trọng. Quá khứ giống nhau chưa nói được mỗi người muốn dành đời mình cho điều gì."
+    },
+    {
+      "position": 3,
+      "title": "Coi người cùng chí hướng là đối thủ khiến bạn lạc hướng",
+      "interpretation": "Khi sợ người khác vượt mình, bạn dễ dành nhiều năm để giữ vị trí trước họ. Ngay cả khi cả hai cùng muốn góp sức cho một việc có ý nghĩa, nỗi lo thua kém vẫn khiến bạn ngần ngại chung tay."
+    },
+    {
+      "position": 4,
+      "title": "Biết dừng khi phần thắng đòi bạn đánh đổi điều mình quý",
+      "interpretation": "Một cuộc ganh đua dễ cuốn bạn đi xa đến mức phải hy sinh điều từng khiến bạn chọn con đường ấy. Dù phần thắng đã ở trong tầm tay, bạn vẫn có quyền dừng lại để giữ cách sống mình coi trọng."
+    },
+    {
+      "position": 5,
+      "title": "Cùng trở lại với điều cả hai vẫn thấy đáng theo đuổi",
+      "interpretation": "Có những người từng phải rẽ hướng vì hoàn cảnh dù cùng ấp ủ một nguyện vọng. Điều đáng để bạn dành những năm tới đi cùng họ là cả hai vẫn thấy nguyện vọng ấy xứng đáng với những gì mình phải từ bỏ hôm nay."
+    },
+    {
+      "position": 6,
+      "title": "Đến chỗ rẽ, bạn vẫn có thể quý người từng đi cùng",
+      "interpretation": "Một quãng đời có ý nghĩa bên nhau không buộc hai người phải chọn cùng một tương lai. Khi mỗi người đã muốn dành những năm tới cho một mục đích khác, bạn vẫn có thể quý trọng nhau và tôn trọng lựa chọn riêng của nhau."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "1.1"
+  }
+}

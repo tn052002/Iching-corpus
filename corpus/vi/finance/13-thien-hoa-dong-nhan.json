@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng lo một khoản tiền, mỗi người có một giới hạn",
+    "coreMeaning": "Một khoản chi chung có thể rất cần thiết với mọi người nhưng lại vượt sức của một người nếu chia đều. Khi cùng lo cho một nhu cầu chính đáng, bạn cần tính đến cả những nghĩa vụ riêng mà mỗi bên vẫn phải trang trải. Mức đóng góp hợp lý là mức mọi người hiểu rõ, tự nguyện nhận và có khả năng thực hiện.",
+    "shadow": "Bạn dễ cho rằng ai góp ít hơn cũng ít coi trọng việc chung hơn. Nếu mọi người phải góp bằng nhau để chứng tỏ thiện chí, người có ít tiền dư nhất dễ phải vay mượn chỉ để giữ tiếng với người quen.",
+    "distilledWisdom": "Sự công bằng của một khoản góp chung còn nằm ở phần mỗi người phải hy sinh để góp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đề nghị từ người chưa quen vẫn đáng được cân nhắc",
+      "interpretation": "Một người có cách dùng tiền khác bạn vẫn có thể cùng bạn trang trải một nhu cầu thiết thực. Trước khi nhận lời, điều bạn cần hiểu là phần mình phải trả và ai sẽ chịu khoản thiếu nếu chi phí tăng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng lấy tiền chung để ưu ái người quen",
+      "interpretation": "Khi bạn cho người thân quen hưởng phần lợi nhiều hơn mức đã thỏa thuận, người khác phải chịu phần hụt dù họ chưa từng đồng ý. Sự rộng rãi với người mình quý chỉ công bằng khi bạn tự chịu chi phí ấy."
+    },
+    {
+      "position": 3,
+      "title": "Sợ phải bù cho nhau, ai cũng ngại nói mức mình góp được",
+      "interpretation": "Vì sợ phải bù cho người khác, bạn có thể nói thấp đi số tiền mình sẵn lòng góp. Nếu ai cũng phòng nhau như vậy, một khoản chi vừa sức cả nhóm vẫn dễ bị gác lại vì tưởng rằng thiếu tiền."
+    },
+    {
+      "position": 4,
+      "title": "Đừng ép người khác gánh chi phí chỉ vì bạn có lợi thế",
+      "interpretation": "Khi người kia cần khoản tiền ấy hơn bạn, họ dễ chấp nhận chịu phần lớn chi phí để việc được thu xếp. Phần bạn tiết kiệm nhờ ép họ có thể khiến họ không còn đủ tiền thực hiện nghĩa vụ đã nhận."
+    },
+    {
+      "position": 5,
+      "title": "Một thỏa thuận đổ vỡ vẫn có thể nối lại",
+      "interpretation": "Bất đồng về cách chia chi phí có thể khiến hai bên bỏ dở việc mà cả hai đều thấy cần. Bạn có cơ sở để góp tiền trở lại khi mỗi bên đều tôn trọng quyền lợi của bên kia và tự nguyện nhận phần chi phí vừa sức mình."
+    },
+    {
+      "position": 6,
+      "title": "Chung một khoản chi vẫn có thể giữ riêng những khoản khác",
+      "interpretation": "Bạn và người khác có thể thống nhất về một khoản cần chi nhưng khác hẳn nhau về mức tổn thất chấp nhận được. Giữ riêng phần tiền dành cho mục đích khác giúp mỗi bên tự chịu rủi ro mình chọn mà vẫn lo được việc chung."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "1.1"
+  }
+}
