@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà bằng trách nhiệm biết chuyển giao",
+    "coreMeaning": "Sự ổn định trong nhà được tạo bởi những việc lặp lại: giữ lời, chia phần trách nhiệm và cho mỗi người tiếng nói trong việc chung. Khi khả năng, tuổi đời hoặc hoàn cảnh thay đổi, cách phân việc cũng phải đổi để nếp nhà còn nâng đỡ mọi người. Điều bền không phải ai mãi giữ một vai, mà là trách nhiệm không bị bỏ trống.",
+    "shadow": "Một nếp cũ có thể được giữ chỉ vì quen, dù gánh nặng đã dồn lên một người hoặc tiếng nói của người khác bị xem nhẹ. Ngược lại, thay quy ước theo mỗi xung đột làm mọi người không biết điều gì còn đáng tin. Cả hai đều làm hòa khí thiếu nền.",
+    "distilledWisdom": "Nếp nhà bền khi trách nhiệm được giữ, còn vai trò được điều chỉnh theo khả năng thực tế."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp chung cần được gây dựng từng việc nhỏ",
+      "interpretation": "Một quy ước mới trong nhà chưa thể lập tức có sức nặng của thói quen lâu năm. Đòi mọi người thay đổi hoàn toàn hoặc tin nhau ngay dễ tạo chống đối và thất vọng. Sự ổn định bắt đầu từ những phần việc rõ, lời hứa vừa sức và nhiều lần mỗi người thấy trách nhiệm được thực hiện công bằng."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nguyên tắc chung, đổi cách phân việc",
+      "interpretation": "Khi thời gian, khả năng hoặc nhu cầu của người trong nhà đổi, cách phân việc cũ có thể không còn công bằng. Giữ y nguyên vai trò làm một người quá tải; đổi tùy hứng khiến trách nhiệm rơi vào khoảng trống. Nguyên tắc cần bền là việc chung có người gánh và người chịu ảnh hưởng được góp tiếng."
+    },
+    {
+      "position": 3,
+      "title": "Quy ước thay đổi thất thường làm nhà mất yên",
+      "interpretation": "Nếu cùng một việc hôm nay được chấp nhận, ngày mai bị trách và mỗi người được áp một tiêu chuẩn khác, không ai biết phải dựa vào điều gì. Điều chỉnh quy ước là cần thiết khi hoàn cảnh đổi, nhưng phải được nói rõ và áp dụng nhất quán. Sự tùy tiện lâu ngày biến sinh hoạt chung thành nơi mọi người phải dè chừng."
+    },
+    {
+      "position": 4,
+      "title": "Chịu đựng lâu không làm cách phân vai trở nên đúng",
+      "interpretation": "Một người gánh mãi, một người bị gạt khỏi quyết định hoặc một mâu thuẫn cứ được im lặng cho qua sẽ không tự tốt lên theo thời gian. Tiếp tục nếp ấy chỉ làm bất mãn sâu thêm. Sự bền bỉ nên dành cho việc sửa cách phân trách nhiệm và đối thoại, không phải giữ vẻ yên ổn bên ngoài."
+    },
+    {
+      "position": 5,
+      "title": "Biết khi nào đứng ra, khi nào chuyển giao",
+      "interpretation": "Người có khả năng cần chủ động khi việc chung thiếu người chịu trách nhiệm, nhưng không nên giữ quyền quyết định mãi sau khi người khác đã đủ sức tham gia. Lùi lại đúng lúc không phải bỏ mặc. Gia đình trưởng thành khi trách nhiệm được chuyển giao theo năng lực mà sự quan tâm và nguyên tắc chung vẫn còn nguyên."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đổi mọi thứ chỉ để chấm dứt tranh cãi",
+      "interpretation": "Sau mỗi bất đồng, đặt thêm quy tắc, đổi cách sống hoặc xáo lại mọi vai trò có thể làm không khí dịu tạm thời nhưng khiến cả nhà kiệt sức vì phải thích nghi liên tục. Mâu thuẫn cần được gọi đúng tên. Chỉ thay điều tạo ra vấn đề và cho nếp mới đủ thời gian trở thành thói quen."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "2.0"
+  }
+}

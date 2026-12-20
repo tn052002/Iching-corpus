@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nền tiền bạc bằng những cam kết có thể duy trì",
+    "coreMeaning": "Sự ổn định tiền bạc không đến từ một khoản thuận lợi riêng lẻ mà từ khả năng tạo thu nhập, thực hiện nghĩa vụ và điều chỉnh cách chi dùng qua nhiều hoàn cảnh. Điều cần giữ là giới hạn và trách nhiệm với những khoản đã cam kết. Cách kiếm, chia hoặc sử dụng tiền có thể đổi khi điều kiện đổi, miễn không che giấu cái giá phải gánh về sau.",
+    "shadow": "Một thời kỳ thu nhập tốt dễ bị kéo thành nghĩa vụ dài hạn trước khi nền tài chính được kiểm chứng. Ngược lại, liên tục đổi cách kiếm tiền, kế hoạch chi dùng hoặc thỏa thuận vì lo lắng làm nguồn lực bị chia nhỏ. Cả cố giữ và đổi vội đều có thể thu hẹp quyền xoay xở.",
+    "distilledWisdom": "Nền tiền bạc bền khi nghĩa vụ còn vừa sức và cách xoay xở được điều chỉnh kịp thời."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lấy khoản thuận lợi ngắn để gánh nghĩa vụ dài",
+      "interpretation": "Một nguồn thu mới hoặc giai đoạn dư dả chưa cho biết mức ấy có lặp lại được hay không. Nhận khoản phải trả dài hạn quá sớm khiến tương lai phải phục vụ một giả định chưa được kiểm chứng. Nền ổn định cần lịch sử đủ dài về thu nhập, chi thiết yếu và phần còn lại trước khi nghĩa vụ được mở rộng."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nghĩa vụ chính, điều chỉnh cách sử dụng tiền",
+      "interpretation": "Khi thu nhập hoặc nhu cầu thay đổi, kế hoạch chi dùng cũng cần đổi để phần thiết yếu và khoản đã cam kết vẫn được thực hiện. Giữ mọi khoản như cũ có thể làm mất quyền xoay xở; cắt bỏ tùy tiện lại chuyển gánh nặng cho người khác. Trung đạo nằm ở việc bảo vệ trách nhiệm chính và sửa phần còn linh hoạt."
+    },
+    {
+      "position": 3,
+      "title": "Thất thường về tiền làm hao mòn lòng tin",
+      "interpretation": "Hứa một thời hạn rồi đổi, thống nhất một cách chia rồi làm khác hoặc che giấu nghĩa vụ phát sinh khiến người liên quan không thể dự liệu. Một lần điều chỉnh có lý do chưa phải thất tín, nhưng thay đổi mà không nói rõ làm mọi thỏa thuận mong manh. Tín nhiệm về tiền cần thông tin nhất quán và trách nhiệm được thực hiện qua thời gian."
+    },
+    {
+      "position": 4,
+      "title": "Bơm thêm tiền không sửa được cách dùng sai",
+      "interpretation": "Một khoản chi, nguồn thu hoặc cách phân bổ không còn tạo giá trị sẽ không tốt lên chỉ vì được cấp thêm tiền và thời gian. Tiếp tục vì đã bỏ nhiều nguồn lực dễ làm phần thiết yếu bị thiếu hụt. Kiên trì có ích khi cơ chế còn đúng; nếu nguyên nhân nằm ở cách dùng tiền, chính cách ấy phải được xét lại."
+    },
+    {
+      "position": 5,
+      "title": "Quyền quyết định phải đi cùng trách nhiệm tương ứng",
+      "interpretation": "Với phần tiền riêng, bạn cần tự chịu hệ quả trong giới hạn đã thống nhất. Với khoản chung, người giữ trách nhiệm phải chủ động làm rõ số liệu, thời hạn và lựa chọn ảnh hưởng đến người khác. Một nguyên tắc áp cho mọi hoàn cảnh dễ thành kiểm soát hoặc buông mặc. Sự bền vững đến từ quyền hạn khớp với nghĩa vụ."
+    },
+    {
+      "position": 6,
+      "title": "Đổi kế hoạch tiền bạc liên tục cũng tạo bất ổn",
+      "interpretation": "Lo lắng dễ khiến bạn thay mục tiêu, chuyển nguồn lực hoặc đặt quy tắc mới trước khi cách cũ có đủ thời gian bộc lộ hiệu quả. Mỗi lần đổi lại phát sinh thêm chi phí và phần việc chưa hoàn tất. Một nhịp xem xét rõ ràng giúp tách thay đổi cần thiết khỏi phản ứng muốn làm điều gì đó ngay để bớt bất an."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "2.0"
+  }
+}

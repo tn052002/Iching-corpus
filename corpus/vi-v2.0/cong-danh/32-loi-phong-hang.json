@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ uy tín bằng sự nhất quán biết thích nghi",
+    "coreMeaning": "Uy tín nghề nghiệp được tạo qua nhiều lần bạn giữ tiêu chuẩn, hoàn thành trách nhiệm và sửa cách làm khi điều kiện thay đổi. Điều cần bền là phẩm chất và giá trị bạn mang lại, không phải một chức vị hay phương pháp cố định. Người đáng tin vừa cho người khác biết mình sẽ giữ điều gì, vừa đủ linh hoạt để công việc tiếp tục có ích qua thời gian.",
+    "shadow": "Bền bỉ dễ bị nhầm với ở mãi một vai trò, lặp lại cách từng thành công hoặc chịu đựng một môi trường làm tổn hại mình. Ở chiều ngược lại, đổi hướng theo mỗi cơ hội mới khiến năng lực chưa kịp thành hình và đồng nghiệp khó biết bạn thực sự cam kết với điều gì.",
+    "distilledWisdom": "Sự nghiệp bền khi tiêu chuẩn được giữ vững còn cách thực hiện biết đổi theo thực tế."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Uy tín mới cần thời gian để được kiểm chứng",
+      "interpretation": "Một vai trò mới hoặc lần hợp tác đầu tiên chưa thể lập tức tạo lòng tin của nhiều năm. Đòi quyền quyết định, sự ghi nhận hay cam kết dài hạn quá sớm dễ đặt sức nặng lên nền còn mỏng. Uy tín hình thành khi những trách nhiệm vừa sức được hoàn thành đều đặn và người liên quan có đủ thời gian nhìn thấy cách bạn làm việc."
+    },
+    {
+      "position": 2,
+      "title": "Giữ tiêu chuẩn, nhưng đừng giữ cứng cách làm",
+      "interpretation": "Khi mục tiêu, nguồn lực hoặc vai trò thay đổi, cách làm cũ có thể không còn phù hợp dù tiêu chuẩn nghề nghiệp vẫn nguyên. Đổi phương pháp để bảo vệ chất lượng khác với đổi nguyên tắc để thuận lợi trước mắt. Sự đúng mực nằm ở khả năng phân biệt điều phải giữ với điều cần điều chỉnh."
+    },
+    {
+      "position": 3,
+      "title": "Thay đổi cam kết liên tục làm mất tín nhiệm",
+      "interpretation": "Nếu ưu tiên, lời hứa và tiêu chuẩn đổi theo người đang có ảnh hưởng hoặc cơ hội vừa xuất hiện, đồng nghiệp khó dựa vào bạn. Một quyết định riêng lẻ có thể hợp lý, nhưng sự thất thường kéo dài làm vai trò mất tính rõ ràng. Tín nhiệm cần một đường hướng đủ ổn định để người khác biết điều gì sẽ dẫn quyết định của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Làm lâu không cứu được một hướng nghề sai",
+      "interpretation": "Bạn có thể rất chăm chỉ mà vẫn không tạo thêm giá trị nếu công sức đặt vào nhiệm vụ, kỹ năng hoặc cách phối hợp không còn phục vụ mục tiêu thực. Tiếp tục chỉ vì đã bỏ nhiều thời gian làm nguồn lực hao thêm. Bền bỉ có ý nghĩa khi hướng đi còn đúng; sai hướng cần được nhận ra trước khi cố thêm."
+    },
+    {
+      "position": 5,
+      "title": "Trách nhiệm thay đổi theo vai trò đang đảm nhận",
+      "interpretation": "Người thực hiện cần giữ đúng phần việc và báo sớm điều vượt quyền; người chịu trách nhiệm chung phải chủ động quyết định khi không thể chờ đồng thuận mãi. Dùng một cách ứng xử cho mọi vị trí dễ thành thụ động hoặc lấn quyền. Điều không đổi là sự có trách nhiệm; cách thể hiện phải phù hợp vai trò thực tế."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đổi hướng nghề chỉ để dập nỗi sốt ruột",
+      "interpretation": "Liên tục đổi mục tiêu, vai trò hoặc phương pháp có thể tạo cảm giác đang tiến lên, nhưng không cho kỹ năng và quan hệ công việc đủ thời gian phát huy. Khi mỗi khó khăn đều dẫn tới một hướng mới, sự bất an đang quyết định thay cho hiểu biết. Một nhịp đủ ổn định giúp bạn phân biệt điều cần sửa với điều cần kiên nhẫn."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "2.0"
+  }
+}
