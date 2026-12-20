@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu biết sâu lên qua từng vòng học và kiểm chứng",
+    "coreMeaning": "Năng lực học tập lớn dần khi kiến thức mới được nối vào nền cũ, đem ra thực hành và sửa qua phản hồi. Một bước nhỏ vẫn đáng kể nếu nó giúp bạn giải thích rõ hơn, làm chính xác hơn hoặc nhận ra điều mình chưa hiểu. Tiến chậm không phải yếu kém khi mỗi vòng học đang mở rộng khả năng tự làm.",
+    "shadow": "Học lâu hoặc lặp lại nhiều không đồng nghĩa hiểu sâu. Nếu bạn chỉ ghi nhớ, né bài làm lộ thiếu sót hoặc luyện mãi một cách sai, sự chăm chỉ sẽ củng cố chính điểm mù của mình. Mỗi chặng cần để lại một năng lực có thể kiểm chứng, không chỉ thêm thời gian ngồi học.",
+    "distilledWisdom": "Đo tiến bộ bằng điều bạn đã tự làm được, không bằng thời gian đã bỏ ra."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mới học còn vụng, đừng để lời chê định hướng",
+      "interpretation": "Khi bắt đầu một môn hoặc kỹ năng, sai sót và tốc độ chậm dễ kéo theo nghi ngờ từ chính bạn lẫn người khác. Điều đó chưa nói con đường học là sai. Hãy nắm khái niệm nền, quan sát cách người có kinh nghiệm làm và sửa từng lỗi cụ thể. Sự non nớt chỉ nguy hiểm khi bạn ngại học."
+    },
+    {
+      "position": 2,
+      "title": "Hoàn thành một chặng rồi hãy để đầu óc nghỉ",
+      "interpretation": "Sau một bài khó, giai đoạn luyện tập hoặc lần tự làm được điều mới, nghỉ ngơi giúp hiểu biết có thời gian lắng lại. Đừng biến việc học thành cuộc chứng minh phải tiến liên tục. Ghi nhận điều đã nắm vững rồi trở lại với mục tiêu dài hạn sẽ bền hơn việc dồn sức đến mức mất khả năng tập trung."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chạy sang phần mới khi nền cũ còn hổng",
+      "interpretation": "Nội dung nâng cao dễ tạo cảm giác tiến bộ, nhưng nó không bù được những khái niệm căn bản còn lẫn lộn. Nếu bạn cứ đi xa, mỗi lỗi mới sẽ kéo theo nhiều cách chữa cháy. Quay lại củng cố nền và hoàn tất bài tập thiết yếu là bảo vệ khả năng học tiếp, không phải tụt hậu."
+    },
+    {
+      "position": 4,
+      "title": "Cách học phải đổi khi mức độ và hoàn cảnh đổi",
+      "interpretation": "Khi chuyển sang môn khó hơn, cách đánh giá khác hoặc môi trường học mới, phương pháp từng hiệu quả có thể không còn đủ. Hãy giữ khả năng tự học nhưng điều chỉnh nhịp luyện, nguồn phản hồi và cách kiểm chứng. Thích nghi không phủ nhận nền đã có; nó giúp nền ấy làm việc trong thử thách mới."
+    },
+    {
+      "position": 5,
+      "title": "Chưa thấy thành quả, hãy xem mỗi vòng luyện để lại gì",
+      "interpretation": "Một số kỹ năng cần nhiều lần thực hành mới trở nên vững, nhưng kiên nhẫn không phải lời bảo đảm về điểm số hay kết quả thi. Hãy nhìn vào lỗi đã giảm, phần có thể tự giải thích và phản hồi đã áp dụng. Nếu không có thay đổi nào, cần sửa cách học thay vì chỉ kéo dài thời gian."
+    },
+    {
+      "position": 6,
+      "title": "Hiểu sâu rồi, hãy giúp người khác thấy đường học",
+      "interpretation": "Khi đã đi qua nhiều lần sai và sửa, bạn có thể giải thích điểm khó, làm rõ trình tự và giúp người học sau tránh ngộ nhận. Dạy lại không phải phô kiến thức hay làm thay bài. Giá trị lớn hơn nằm ở việc trao cho người khác cách tự kiểm chứng và tiếp tục học mà không lệ thuộc vào bạn."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "2.0"
+  }
+}

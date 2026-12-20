@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chỗ đứng ở nơi mới được tạo qua từng ngày thích nghi",
+    "coreMeaning": "Rời nơi quen không kết thúc khi bạn đến nơi. Khả năng tự xoay xở, hiểu nếp sống, xây quan hệ và thực hiện nghĩa vụ ở nơi mới đều cần thời gian. Mỗi bước nhỏ làm môi trường bớt xa lạ và lựa chọn của bạn có thêm nền. Tiến dần là bén rễ mà không đánh mất khả năng nhìn lại hướng đi.",
+    "shadow": "Ở một nơi đủ lâu không có nghĩa bạn đã hòa nhập. Nếu vẫn né tìm hiểu, lệ thuộc vào cách cũ hoặc để những việc thiết yếu luôn trong tình trạng tạm bợ, thời gian chỉ kéo dài cảm giác lạc chỗ. Mỗi chặng cần tăng thêm hiểu biết, quan hệ hoặc khả năng tự lo tại nơi đến.",
+    "distilledWisdom": "Đến nơi chỉ là bước đầu; chỗ đứng được tạo bằng cách bạn sống tại đó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mới đến còn lúng túng, đừng vội nghi ngờ toàn bộ lựa chọn",
+      "interpretation": "Những ngày đầu ở nơi lạ thường có việc chưa quen và lời nhận xét khiến bạn thấy mình không thuộc về. Sự vụng về ấy chưa đủ nói rằng việc rời đi là sai. Hãy học cách thu xếp nhu cầu thiết yếu, quan sát nếp nơi đến và giữ liên lạc cần thiết. Khả năng tự đứng vững cần được tập dần."
+    },
+    {
+      "position": 2,
+      "title": "Ổn định được một phần, hãy cho mình nhìn ngắm nơi mới",
+      "interpretation": "Khi chỗ ở, lịch trình hoặc việc thiết yếu đã tạm yên, bạn có thể nghỉ và tận hưởng điều nơi đến mang lại. Khoảng thư thả giúp hành trình có ý nghĩa hơn việc chỉ xử lý rắc rối. Tuy vậy, đừng quên các nghĩa vụ còn lại và những quan hệ cần tiếp tục xây để đời sống mới bền hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đi tiếp khi chỗ đứng hiện tại còn rỗng",
+      "interpretation": "Khao khát sang điểm đến khác hoặc mở rộng hành trình dễ làm bạn bỏ qua giấy tờ, nguồn lực, chỗ ở và nghĩa vụ chưa thu xếp. Nếu nền hiện tại còn bấp bênh, chuyển động thêm chỉ mang sự thiếu chuẩn bị đi xa hơn. Ổn định phần thiết yếu trước giúp bước kế tiếp có quyền lựa chọn thật."
+    },
+    {
+      "position": 4,
+      "title": "Ở nơi khác, kinh nghiệm cũ cần một cách dùng mới",
+      "interpretation": "Thói quen từng giúp bạn xoay xở ở nơi quen có thể không hợp với nhịp sống và quy tắc tại điểm đến. Hãy giữ những nguyên tắc bảo vệ mình, đồng thời học cách giao tiếp, sắp xếp và tham gia phù hợp hơn. Thích nghi không phải chối bỏ gốc cũ, mà là tìm cách đứng vững trong điều kiện mới."
+    },
+    {
+      "position": 5,
+      "title": "Chưa thấy thuộc về, hãy tiếp tục xây những điểm neo thật",
+      "interpretation": "Cảm giác ổn định ở nơi mới đôi khi đến chậm, nhưng thời gian không bảo đảm bạn sẽ tự nhiên hòa nhập. Kiên nhẫn có nghĩa là tiếp tục hiểu nơi sống, tạo quan hệ có qua có lại và tăng khả năng tự lo. Nếu thực tế liên tục cho thấy lựa chọn không phù hợp, bạn vẫn được quyền xem lại hướng đi."
+    },
+    {
+      "position": 6,
+      "title": "Kinh nghiệm đi xa có thể soi đường cho người đến sau",
+      "interpretation": "Sau khi đã học cách thu xếp và hòa nhập ở nơi mới, bạn có thể giúp người đến sau hiểu những điều dễ bị bỏ sót. Hỗ trợ không có nghĩa bảo đảm hành trình cho họ hoặc quyết định thay họ. Giá trị để lại nằm ở thông tin rõ, sự đón nhận và một lối vào bớt lạc lõng."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tin cậy lớn dần từ những điều hai người cùng giữ",
+    "coreMeaning": "Sự gần gũi bền không được tạo bằng một lời hứa lớn, mà bằng nhiều lần cả hai nói thật, giữ lời và tôn trọng lựa chọn của nhau. Mỗi bước tiến cần giúp hai người hiểu rõ hơn về mong đợi, ranh giới và mức sẵn sàng cam kết. Nhịp chậm vẫn có sức sống khi lòng tin đang có thêm căn cứ.",
+    "shadow": "Quen nhau lâu không có nghĩa mối quan hệ đang trưởng thành. Nếu những cuộc trò chuyện khó luôn bị hoãn, cam kết vẫn mơ hồ hoặc một người phải tự đoán ý người kia, thời gian chỉ che phủ khoảng cách. Mỗi chặng cần làm sự tự nguyện và tin cậy rõ hơn, không chỉ kéo dài tình trạng hiện có.",
+    "distilledWisdom": "Đừng dùng thời gian bên nhau thay cho sự rõ ràng giữa hai người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một khởi đầu vụng về chưa nói rằng hai người sai",
+      "interpretation": "Khi mối quan hệ còn mới, sự lúng túng và lời nhận xét từ bên ngoài dễ làm bạn mất phương hướng. Điều cần nhìn là hai người có lắng nghe, tôn trọng ranh giới và thành thật về ý định hay không. Sự non nớt có thể được học qua; thiếu tự nguyện mới là điều không nên bỏ qua."
+    },
+    {
+      "position": 2,
+      "title": "Tận hưởng sự gần gũi mà không ngừng chăm sóc lòng tin",
+      "interpretation": "Sau một lần hiểu nhau hơn hoặc cùng đi qua một chặng khó, hai người được quyền vui với cảm giác yên ổn vừa có. Nhưng một khoảnh khắc hòa hợp không thay thế cho việc tiếp tục giữ lời và đối thoại. Biết tận hưởng giúp tình cảm có chỗ thở; xem đó là điều đương nhiên khiến sự quan tâm dễ nguội đi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng thúc cam kết khi nền tin cậy còn rạn",
+      "interpretation": "Một bước tiến lớn nghe có vẻ giải quyết được sự bất an, nhưng nó không sửa những lời hứa đang bỏ dở hoặc tổn thương chưa được gọi đúng tên. Nếu nền tin cậy còn yếu, thúc quan hệ đi xa chỉ làm mâu thuẫn khó rút lại hơn. Hãy bảo vệ phần thiết yếu trước khi tăng mức ràng buộc."
+    },
+    {
+      "position": 4,
+      "title": "Bước sang giai đoạn mới cần một cách gần nhau mới",
+      "interpretation": "Khi hoàn cảnh sống, trách nhiệm hoặc mức cam kết thay đổi, cách hai người từng kết nối có thể không còn đủ. Mỗi bên cần nói lại nhu cầu, giới hạn và phần mình có thể gánh. Thích nghi không phải hòa tan vào nhau, mà là tìm một cách đồng hành vẫn giữ được tiếng nói của cả hai."
+    },
+    {
+      "position": 5,
+      "title": "Chưa thấy kết quả, đừng biến kiên nhẫn thành chờ đợi mù mờ",
+      "interpretation": "Có những mối quan hệ cần thời gian để lòng tin và mức sẵn sàng gặp nhau. Nhưng không ai nợ bạn một kết quả chỉ vì bạn đã chờ lâu. Kiên nhẫn có nghĩa là tiếp tục đối thoại, quan sát hành động và giữ ranh giới của mình, không phải đình lại đời sống để mong người kia tự thay đổi."
+    },
+    {
+      "position": 6,
+      "title": "Tình yêu trưởng thành để lại một cách đối đãi tử tế",
+      "interpretation": "Khi đã hiểu giá trị của tự nguyện, giữ lời và sửa sai, trải nghiệm của bạn có thể giúp người khác bớt nhầm kiểm soát với quan tâm. Giá trị ấy không nằm ở việc phán xử lựa chọn tình cảm của họ. Nó nằm ở cách bạn cho thấy gần gũi vẫn có thể đi cùng tôn trọng và tự do."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "2.0"
+  }
+}

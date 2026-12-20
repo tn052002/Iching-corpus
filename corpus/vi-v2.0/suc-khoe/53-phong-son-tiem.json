@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sức bền được nuôi bằng một nhịp sống có thể duy trì",
+    "coreMeaning": "Một nếp ăn, nghỉ, vận động và giải tỏa sức ép chỉ thành nền khi nó đi được vào ngày thường. Những điều chỉnh nhỏ nhưng giữ đều giúp bạn hiểu rõ giới hạn, nhu cầu và mức gắng sức phù hợp với đời sống thực. Tiến từng bước có giá trị khi mỗi bước làm nhịp sống bền hơn, không chỉ tạo cảm giác quyết tâm.",
+    "shadow": "Thay đổi chậm không tự bảo đảm nhịp sống đang tốt lên. Bạn vẫn có thể lặp lại một nếp làm mình quá tải rồi gọi đó là kiên trì. Nếu mức nghỉ, sức ép và khả năng duy trì không được nhìn lại, thời gian chỉ kéo dài sự mất cân bằng thay vì tạo thêm sức bền.",
+    "distilledWisdom": "Một thay đổi đáng giữ phải sống được cùng những ngày bình thường của bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp mới chưa trơn tru không có nghĩa là vô ích",
+      "interpretation": "Khi mới đổi nhịp ngủ, nghỉ, vận động hoặc cách sắp xếp sức lực, sự vụng về ban đầu là điều dễ gặp. Đừng để lời so sánh khiến bạn ép mình theo nhịp của người khác. Hãy quan sát mức đáp ứng trong đời sống thật và điều chỉnh để nếp mới vừa sức, thay vì bỏ ngay hoặc cố chứng minh."
+    },
+    {
+      "position": 2,
+      "title": "Có một nhịp tốt rồi, hãy cho mình tận hưởng",
+      "interpretation": "Khi đã giữ được khoảng nghỉ và mức gắng sức phù hợp trong một thời gian, cảm giác nhẹ hơn đáng được đón nhận. Đừng lập tức dùng phần năng lượng vừa có để nhồi thêm nghĩa vụ. Tận hưởng giúp cơ thể và tinh thần có khoảng thở, đồng thời củng cố lý do để tiếp tục nếp sống đang duy trì được."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tăng cường độ khi nền hồi sức còn yếu",
+      "interpretation": "Một mục tiêu mới dễ hấp dẫn đến mức bạn xem nhẹ giấc ngủ, khoảng nghỉ hoặc những giới hạn đã nhận ra. Khi khả năng hồi sức chưa theo kịp, cố tiến xa chỉ làm nhịp sống khó giữ hơn. Bảo vệ phần căn bản trước khi tăng tải là cách đi đường dài, không phải thiếu ý chí."
+    },
+    {
+      "position": 4,
+      "title": "Lịch sống đổi thì cách giữ sức cũng phải đổi",
+      "interpretation": "Một công việc, nơi ở hoặc trách nhiệm mới có thể làm nếp chăm sóc bản thân cũ không còn phù hợp. Hãy giữ nguyên tắc về nghỉ ngơi và giới hạn, đồng thời thay cách thực hiện theo hoàn cảnh mới. Thích nghi không phải bỏ mặc nhu cầu của mình, cũng không phải ép lịch mới phải giống hệt lịch cũ."
+    },
+    {
+      "position": 5,
+      "title": "Chưa thấy khác biệt vẫn cần nhìn vào khả năng duy trì",
+      "interpretation": "Không phải điều chỉnh nào cũng cho cảm nhận rõ ngay, nhưng thời gian không phải lời hứa về một kết quả sức khỏe. Điều đáng theo dõi là nếp mới có hợp với giới hạn, giảm sức ép không cần thiết và giữ được trong đời sống hay không. Kiên nhẫn đi cùng quan sát, không đi cùng chịu đựng mù quáng."
+    },
+    {
+      "position": 6,
+      "title": "Cách bạn giữ sức có thể làm môi trường chung nhẹ hơn",
+      "interpretation": "Khi đã hiểu giá trị của nhịp nghỉ và giới hạn, bạn có thể góp phần tạo một nếp làm việc hoặc sinh hoạt không tôn vinh kiệt sức. Kinh nghiệm riêng không phải chỉ dẫn sức khỏe cho mọi người. Giá trị của nó nằm ở việc mở chỗ để người khác nói rõ nhu cầu và tự chọn cách phù hợp."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "2.0"
+  }
+}

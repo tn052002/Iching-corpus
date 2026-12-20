@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà bền được tạo từ trách nhiệm giữ đều mỗi ngày",
+    "coreMeaning": "Hòa khí không đến từ một người gánh hết, mà từ nhiều lần người trong nhà giữ lời, chia việc và điều chỉnh khi nhu cầu thay đổi. Mỗi bước nhỏ cần làm trách nhiệm rõ hơn và tiếng nói của từng người được tôn trọng hơn. Một gia đình trưởng thành dần khi sự tin cậy có mặt trong đời sống thường ngày.",
+    "shadow": "Sống cùng nhau lâu không tự tạo ra một nếp nhà tốt. Nếu việc chăm nom luôn dồn vào một người, bất đồng bị ém lại hoặc vai vế thay cho đối thoại, thời gian chỉ làm thói quen bất công bám sâu. Chậm rãi chỉ có ích khi cách cùng sống đang thực sự được sửa và bồi đắp.",
+    "distilledWisdom": "Nếp nhà đổi bằng những trách nhiệm được chia lại, không bằng lời mong mọi người tự hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mới gánh việc nhà, vụng về là phần phải học",
+      "interpretation": "Khi nhận một trách nhiệm chăm nom hoặc việc chung còn mới, bạn có thể làm chưa khéo và bị người thân nghi ngờ. Lời chê chưa đủ kết luận rằng bạn không nên góp sức. Hãy hiểu nhu cầu thật, hỏi người có kinh nghiệm và giữ đều phần đã nhận. Năng lực chăm lo lớn lên qua việc làm, không qua sĩ diện."
+    },
+    {
+      "position": 2,
+      "title": "Sau một chặng căng thẳng, cả nhà cần được thảnh thơi",
+      "interpretation": "Khi một việc chung đã tạm ổn hoặc bất đồng vừa được tháo gỡ, hãy để mọi người tận hưởng khoảng yên ấy. Nghỉ không có nghĩa quên những thay đổi đã giúp gia đình nhẹ hơn. Giữ lại cách phân việc, lắng nghe và chăm nom vừa có hiệu quả giúp sự dễ chịu trở thành nền nếp thay vì một lần hiếm hoi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng theo việc mới mà bỏ phần nhà đang cần",
+      "interpretation": "Một cơ hội bên ngoài hoặc thay đổi lớn dễ cuốn hết sự chú ý khỏi những trách nhiệm thiết yếu trong nhà. Nếu người khác phải âm thầm bù vào phần bạn bỏ lại, bước tiến cá nhân sẽ làm nền chung yếu đi. Nói rõ tác động và thu xếp phần mình trước khi đi xa là cách tôn trọng người thân."
+    },
+    {
+      "position": 4,
+      "title": "Hoàn cảnh mới cần chia lại vai trò trong nhà",
+      "interpretation": "Khi nơi ở, công việc, tuổi tác hoặc nhu cầu chăm nom thay đổi, cách phân việc cũ có thể không còn công bằng. Gia đình cần tìm một trật tự mới dựa trên khả năng hiện tại, không chỉ dựa vào vai vế đã quen. Thích nghi giữ được điều cốt lõi của nếp nhà mà không bắt một người chịu mãi phần cũ."
+    },
+    {
+      "position": 5,
+      "title": "Thay đổi trong nhà cần thời gian và việc làm đều đặn",
+      "interpretation": "Một thói quen lâu năm hoặc khoảng cách giữa người thân hiếm khi đổi chỉ sau một cuộc nói chuyện. Tuy vậy, thời gian tự nó không chữa được cách ứng xử cũ. Kiên nhẫn có nghĩa là tiếp tục giữ ranh giới, làm phần trách nhiệm của mình và tạo cơ hội đối thoại, không phải chịu đựng tổn hại để chờ hòa khí."
+    },
+    {
+      "position": 6,
+      "title": "Điều tốt được truyền lại bằng nếp sống, không bằng áp đặt",
+      "interpretation": "Khi một gia đình đã tích lũy được cách chia sẻ trách nhiệm và giải quyết bất đồng, kinh nghiệm ấy có thể nâng đỡ người đến sau. Giá trị truyền lại nằm trong cách đối xử nhất quán, không ở quyền buộc thế hệ khác lặp lại mọi lựa chọn. Nếp nhà trưởng thành biết trao nền tảng rồi để mỗi người tự đứng."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "2.0"
+  }
+}

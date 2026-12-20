@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nền tài chính vững lên từ những bước tích lũy có căn cứ",
+    "coreMeaning": "Khả năng tạo thu nhập, thực hiện nghĩa vụ và giữ quyền xoay xở thường lớn lên từng bước. Một nguồn thu được hiểu rõ, một khoản phải trả được thu xếp và một kỹ năng tạo giá trị được củng cố đều làm nền tài chính chắc hơn. Tiến bộ đáng tin không nằm ở con số nhất thời, mà ở năng lực gánh tiền bạc ngày càng vững.",
+    "shadow": "Dành dụm chậm hoặc giữ nguyên cách kiếm tiền không tự bảo đảm bạn đang tiến lên. Nếu chi phí, nghĩa vụ và sức bền của nguồn thu vẫn mơ hồ, cảm giác an toàn chỉ dựa vào thời gian đã trôi qua. Mỗi bước cần làm rõ hơn tiền đến từ đâu, đi vào đâu và phần nào bạn thực sự gánh nổi.",
+    "distilledWisdom": "Tích lũy có ý nghĩa khi nó làm bạn bớt lệ thuộc vào một biến động ngắn hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nguồn thu mới cần thời gian để chứng minh sức bền",
+      "interpretation": "Khi cách kiếm tiền còn mới, khoản thu nhỏ hoặc không đều dễ khiến bạn và người liên quan nghi ngờ. Đừng lấy lời bàn tán làm bằng chứng duy nhất rằng hướng đi sai. Hãy hiểu chi phí, điều kiện thanh toán và công sức thực tế, rồi để dữ liệu qua từng lần thực hiện cho thấy nguồn thu ấy có đứng được hay không."
+    },
+    {
+      "position": 2,
+      "title": "Có thêm dư địa, hãy tận hưởng mà không phá nhịp",
+      "interpretation": "Sau khi thu nhập khá hơn hoặc một nghĩa vụ đã được thu xếp, bạn có thể dành một phần thành quả cho đời sống hiện tại. Tận hưởng không đồng nghĩa coi giai đoạn thuận lợi là trạng thái cố định. Giữ lại khả năng đáp ứng khoản phải trả và tiếp tục củng cố nguồn thu giúp niềm vui hôm nay không vay mượn từ ngày mai."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chạy theo khoản mới mà bỏ nghĩa vụ cũ",
+      "interpretation": "Một cơ hội tăng thu dễ hấp dẫn hơn việc xử lý các khoản phải trả, chi phí thiết yếu hoặc nguồn thu đang nuôi nền tảng. Nếu phần cũ bị bỏ mặc, tiền vào thêm vẫn có thể làm quyền xoay xở yếu đi. Bảo vệ phần thiết yếu trước khi nhận nghĩa vụ mới là tiến chậm nhưng có thật."
+    },
+    {
+      "position": 4,
+      "title": "Hoàn cảnh đổi thì cách quản tiền cũng phải đổi",
+      "interpretation": "Khi nguồn thu, mức chi hoặc trách nhiệm tài chính thay đổi, một nếp tiền bạc từng phù hợp có thể không còn đứng vững. Kinh nghiệm cũ giúp bạn nhận ra nguyên tắc cần giữ, nhưng các giới hạn phải được tính lại theo điều kiện mới. Thích nghi là bảo toàn quyền lựa chọn, không phải phủ nhận mọi cách làm trước đây."
+    },
+    {
+      "position": 5,
+      "title": "Khoản mong đợi chưa đến không phải lý do ngồi chờ",
+      "interpretation": "Công sức tạo thu nhập đôi khi cần thời gian mới cho thấy giá trị, nhưng thời gian không hứa rằng tiền sẽ tự xuất hiện. Kiên nhẫn đúng nghĩa là tiếp tục làm rõ điều người khác sẵn lòng trả, điều kiện nhận tiền và khả năng duy trì của mình. Chờ đợi thiếu kiểm chứng chỉ kéo dài sự mơ hồ."
+    },
+    {
+      "position": 6,
+      "title": "Kinh nghiệm tiền bạc có giá trị khi giúp người khác hiểu rõ",
+      "interpretation": "Sau những lần kiếm, chi và gánh nghĩa vụ, bạn có thể giúp người khác nhìn rõ điều khoản, cái giá và giới hạn họ dễ bỏ sót. Chia sẻ kinh nghiệm không trao quyền quyết định thay họ. Thành quả trưởng thành nằm ở việc làm các lựa chọn tiền bạc bớt mù mờ, không ở việc biến cách của mình thành công thức chung."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "2.0"
+  }
+}
