@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cắt bỏ cách học che giấu lỗ hổng thật",
+    "coreMeaning": "Khi một cách học liên tục tạo cảm giác bận rộn nhưng không giúp hiểu, nhớ hay làm được, tiếp tục chỉ làm lỗ hổng khó thấy hơn. Cần gọi đúng phần sai, bỏ phương pháp không còn tác dụng và kiểm chứng lại năng lực bằng bài làm hoặc thực hành. Quyết đoán trong học tập là sửa đúng trở ngại, không giận dữ phủ nhận toàn bộ nỗ lực trước đó.",
+    "shadow": "Kết quả kém dễ khiến bạn bỏ môn học, đổi tài liệu liên tục hoặc trách người hướng dẫn trước khi tìm nguyên nhân. Cắt bỏ trong bực bội có thể loại luôn phần nền đang cần giữ. Một thay đổi mạnh nhưng không có phản hồi và cách kiểm chứng chỉ thay hình thức học, không chữa được lỗ hổng.",
+    "distilledWisdom": "Bỏ một cách học chỉ có nghĩa khi lỗ hổng được nhìn rõ và kiểm chứng lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa biết lỗ hổng, đừng phá bỏ cả nền học",
+      "interpretation": "Một bài làm kém hoặc cảm giác bế tắc chưa đủ để kết luận phương pháp nào cũng vô ích. Cần xác định mình thiếu khái niệm, luyện tập hay phản hồi trước khi đổi toàn bộ hướng học. Nóng vội dễ làm bạn bỏ cả phần đã xây được mà vẫn mang nguyên điểm yếu sang tài liệu mới."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn lỗi như dữ liệu, không như lời phán",
+      "interpretation": "Khi đã có bài kiểm tra, nhận xét hoặc kết quả thực hành, bạn có căn cứ để chuẩn bị phần cần sửa. Không cần hoảng trước một lỗi lặp lại hay xem nó là giới hạn cố định của mình. Tách lỗi khỏi giá trị bản thân giúp bạn dùng phản hồi tỉnh táo và luyện đúng phần còn yếu."
+    },
+    {
+      "position": 3,
+      "title": "Giữ cách hiểu có căn cứ mà không tranh hơn",
+      "interpretation": "Có lúc bạn nhận ra một lời giải hoặc cách giải thích quen thuộc chưa thuyết phục dù nhóm vẫn chấp nhận. Không cần biến khác biệt thành cuộc thi thể hiện. Trình bày lập luận, nguồn và cách kiểm chứng rõ ràng; điều đúng trong học tập đứng bằng khả năng giải thích, không bằng giọng nói lớn hơn."
+    },
+    {
+      "position": 4,
+      "title": "Phản hồi tốt phải được quyền đổi cách học",
+      "interpretation": "Một người hướng dẫn hoặc kết quả thực hành có thể chỉ ra phương pháp bạn tin tưởng đang tạo điểm mù. Nếu bảo vệ thói quen chỉ vì đã đầu tư nhiều thời gian, việc học sẽ tiếp tục lặp lỗi. Tiếp nhận căn cứ và sửa cách luyện là dấu hiệu của hiểu biết đang trưởng thành."
+    },
+    {
+      "position": 5,
+      "title": "Sửa điều sai mà vẫn công bằng với người học",
+      "interpretation": "Khi xử lý một cách làm thiếu trung thực, một lập luận sai hay tiêu chuẩn không rõ, cần phân biệt lỗi với con người mắc lỗi. Nêu căn cứ, yêu cầu sửa và áp dụng cùng một chuẩn cho mọi người. Sự nghiêm túc có giá trị khi khôi phục việc học, không khi biến sai sót thành nhãn dán lâu dài."
+    },
+    {
+      "position": 6,
+      "title": "Lỗ hổng bị né lâu sẽ khóa phần học tiếp",
+      "interpretation": "Một khái niệm nền chưa hiểu hoặc kỹ năng cơ bản chưa luyện không tự biến mất khi bạn học sang phần mới. Nội dung sau sẽ tiếp tục dựa lên chỗ trống ấy và làm việc sửa khó hơn. Nhận ra dấu hiệu lặp lỗi sớm giúp bạn còn đủ thời gian quay lại củng cố đúng nền."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "2.0"
+  }
+}

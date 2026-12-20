@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói rõ ranh giới mà không biến thành tối hậu thư",
+    "coreMeaning": "Khi một cách đối xử lặp lại làm niềm tin suy giảm, né tránh không còn là giữ hòa khí. Điều không thể tiếp tục cần được nói thẳng, cùng hệ quả thật đối với lựa chọn và cam kết của hai người. Quyết đoán trong tình cảm là bảo vệ sự tự nguyện và tôn trọng, không dùng đe dọa để buộc người kia thay đổi.",
+    "shadow": "Tổn thương tích tụ dễ khiến bạn muốn công khai lỗi của người kia, đòi một câu trả lời ngay hoặc dùng chia tay như công cụ gây sức ép. Cực đoan biến ranh giới thành hình phạt và làm cuộc trò chuyện xoay quanh nỗi sợ. Một quyết định đúng không cần hạ nhục hay kiểm soát người khác.",
+    "distilledWisdom": "Ranh giới rõ bảo vệ sự tự nguyện; tối hậu thư chỉ thay nó bằng sợ hãi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa hiểu đủ, đừng quyết thay cả mối quan hệ",
+      "interpretation": "Một khoảnh khắc giận dữ hoặc một dấu hiệu mơ hồ chưa đủ để kết luận về lựa chọn của hai người. Trước khi đưa ra quyết định lớn, cần phân biệt sự việc, cách nó lặp lại và giới hạn thật của mình. Nóng vội dễ biến nhu cầu được tôn trọng thành một lời phán không còn đường đối thoại."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn thẳng dấu hiệu mà không nuôi hoảng sợ",
+      "interpretation": "Nhận ra khoảng cách, lời hứa bị bỏ quên hay một ranh giới bị chạm giúp bạn chuẩn bị cuộc nói chuyện cần thiết. Nhưng cảnh giác không đồng nghĩa suy diễn mọi im lặng thành nguy cơ. Khi biết mình cần hỏi gì và không chấp nhận điều gì, bạn có thể đối diện bình tĩnh hơn."
+    },
+    {
+      "position": 3,
+      "title": "Giữ ranh giới riêng mà không làm nhục nhau",
+      "interpretation": "Có lựa chọn đúng với bạn nhưng người kia hoặc người xung quanh chưa hiểu ngay. Không cần phơi bày chuyện riêng, nói nặng hay liên tục chứng minh mình mạnh. Nêu rõ điều bạn chịu trách nhiệm và điều bạn không đồng ý tiếp tục là đủ để ranh giới có trọng lượng."
+    },
+    {
+      "position": 4,
+      "title": "Lắng nghe để biết mình đang bảo vệ điều gì",
+      "interpretation": "Một phản hồi chân thành có thể chỉ ra rằng bạn đang bảo vệ phẩm giá hay chỉ giữ một cách diễn giải cố định. Nếu mọi ý kiến khác đều bị xem là phủ nhận cảm xúc, cuộc nói chuyện sẽ bế tắc. Tiếp nhận điều có căn cứ giúp bạn sửa cách nói mà không từ bỏ giới hạn cần thiết."
+    },
+    {
+      "position": 5,
+      "title": "Dứt khoát với hành vi, không kết án con người",
+      "interpretation": "Khi phải quyết định điều gì còn được chấp nhận trong mối quan hệ, hãy dựa trên sự tự nguyện, nhất quán và trách nhiệm đôi bên. Gọi đúng hành vi và hệ quả thay vì dùng cơn giận để định nghĩa toàn bộ con người kia. Công bằng giữ quyết đoán khỏi biến thành trả đũa."
+    },
+    {
+      "position": 6,
+      "title": "Điều bị né quá lâu sẽ làm niềm tin cạn dần",
+      "interpretation": "Một ranh giới liên tục bị bỏ qua hoặc một cam kết không bao giờ được làm rõ khiến cả hai phải sống trong suy đoán. Khi vấn đề đã gắn với nhiều tổn thương cũ, đối thoại trở nên khó hơn. Nhìn nhận sớm giúp mỗi người còn đủ bình tĩnh để lựa chọn bằng sự tự nguyện."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi hành trình khi điều kiện cốt lõi không còn",
+    "coreMeaning": "Khi giấy tờ, chỗ ở, lịch trình hoặc trách nhiệm ở nơi đi và nơi đến đã không còn phù hợp, cứ giữ kế hoạch cũ không phải là kiên định. Cần nói rõ điều phải hoãn, đổi hay bỏ và phối hợp với người chịu ảnh hưởng. Quyết đoán trong xuất hành là bảo vệ mục đích thật của chuyến đi, không rời đi hoặc hủy bỏ chỉ để giải tỏa bức xúc.",
+    "shadow": "Lo lắng trước lúc đi dễ đẩy bạn sang hai cực: bất chấp mọi cảnh báo hoặc thay toàn bộ kế hoạch trong hoảng sợ. Một quyết định vội có thể chuyển gánh nặng sang người cùng đi, người ở lại hoặc nơi đang chờ bạn. Dứt khoát không có nghĩa bỏ qua thông tin và trách nhiệm.",
+    "distilledWisdom": "Hành trình nên đổi khi căn cứ đã đổi, không chỉ vì sợ hãi hay tức giận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đủ chuẩn bị, đừng ép mình lên đường",
+      "interpretation": "Mong muốn rời nơi quen không thay thế được giấy tờ, chỗ ở, lịch trình và khả năng tự xoay xở. Nếu những điều cốt lõi còn mơ hồ, một quyết định mạnh chỉ đẩy sự thiếu chuẩn bị sang nơi xa hơn. Hoãn hoặc thu hẹp hành trình đúng lúc là trách nhiệm, không phải thiếu can đảm."
+    },
+    {
+      "position": 2,
+      "title": "Có phương án rồi thì không cần đi trong hoảng",
+      "interpretation": "Nhận biết trục trặc về thời gian, hành lý hay nơi ở giúp bạn chuẩn bị lựa chọn thay thế. Nhưng kiểm tra liên tục mọi nguy cơ sẽ làm chuyến đi bị dẫn dắt bởi sợ hãi. Khi thông tin, đầu mối liên hệ và giới hạn đổi kế hoạch đã rõ, bạn có thể xử lý bình tĩnh hơn."
+    },
+    {
+      "position": 3,
+      "title": "Giữ lựa chọn dịch chuyển mà không thách thức ai",
+      "interpretation": "Có chuyến đi hoặc lần chuyển chỗ ở bị người khác nghi ngại dù bạn đã cân nhắc trách nhiệm. Không cần biến việc lên đường thành tuyên bố chống lại nơi cũ hay chứng minh mình gan dạ. Nói rõ căn cứ, giữ cam kết liên quan và để cách bạn chuẩn bị cho thấy quyết định có nền."
+    },
+    {
+      "position": 4,
+      "title": "Lời khuyên tại chỗ phải được quyền đổi lộ trình",
+      "interpretation": "Người hiểu địa phương, chỗ ở hoặc điều kiện di chuyển có thể thấy điều bạn bỏ sót. Bám vào kế hoạch chỉ vì đã công bố sẽ khiến sự cứng đầu đi trước thực tế. Tiếp nhận thông tin có căn cứ và điều chỉnh thời gian, điểm dừng hay cách đi giúp hành trình giữ đúng mục đích."
+    },
+    {
+      "position": 5,
+      "title": "Người chốt lịch đi phải xét phần người khác gánh",
+      "interpretation": "Khi quyết định hoãn, đổi hoặc tiếp tục một chuyến đi chung, đừng chỉ dựa vào sự thuận tiện của người có tiếng nói lớn nhất. Làm rõ lý do, trách nhiệm và ảnh hưởng lên người cùng đi hoặc người ở lại. Sự công bằng ngăn quyết đoán biến thành việc bắt người khác theo mình."
+    },
+    {
+      "position": 6,
+      "title": "Cảnh báo bị bỏ qua làm phương án thay thế ít đi",
+      "interpretation": "Giấy tờ chưa rõ, chỗ ở thiếu chắc chắn hay lịch trình liên tục lệch không tự ổn vì ngày đi đang gần. Khi các dấu hiệu ấy bị xem nhẹ, thời gian và lựa chọn điều chỉnh sẽ thu hẹp. Nhìn nhận sớm giúp bạn còn đủ khoảng để đổi kế hoạch hoặc tìm hỗ trợ phù hợp."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "2.0"
+  }
+}

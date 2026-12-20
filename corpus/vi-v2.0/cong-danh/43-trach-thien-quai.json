@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói rõ điều phải đổi bằng trách nhiệm nghề nghiệp",
+    "coreMeaning": "Khi một cách làm, vai trò hay vấn đề uy tín đã cản trở công việc quá lâu, im lặng không còn giữ được ổn định. Điều cần thay đổi phải được gọi đúng tên, dựa trên bằng chứng và gắn với người chịu trách nhiệm thực hiện. Sự quyết đoán nghề nghiệp có giá trị khi giải quyết đúng trở ngại và mở đường cho công việc tiếp tục, không nhằm hạ bệ một cá nhân.",
+    "shadow": "Bức xúc tích tụ dễ biến một yêu cầu thay đổi thành cuộc thanh trừng. Bạn có thể công khai quy lỗi, đòi thay người ngay hoặc xem mọi phản biện là chống đối. Cách làm cực đoan khiến vấn đề thật bị che bởi xung đột quyền lực và làm uy tín của chính người khởi xướng suy giảm.",
+    "distilledWisdom": "Quyết đoán trong công việc là sửa đúng vấn đề bằng căn cứ và trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đủ căn cứ, đừng mở cuộc đối đầu",
+      "interpretation": "Ý chí thay đổi không thay thế được bằng chứng, quyền hạn và khả năng thực hiện. Nếu mới thấy một phần vấn đề mà đã tuyên chiến với cách làm cũ, bạn dễ mất sự tín nhiệm trước khi đề xuất được kiểm chứng. Hãy làm rõ trở ngại, phạm vi ảnh hưởng và phần mình đủ sức gánh trước khi tiến."
+    },
+    {
+      "position": 2,
+      "title": "Chuẩn bị kỹ để đối diện phản ứng bình tĩnh",
+      "interpretation": "Một thay đổi cần thiết thường kéo theo câu hỏi, lo ngại hoặc sự phòng thủ. Khi đã có dữ liệu, phương án và giới hạn rõ, bạn không cần đáp lại mọi phản ứng bằng căng thẳng. Sự cảnh giác giúp nhìn thấy rủi ro; hoảng hốt chỉ làm quyết định nghề nghiệp mất độ chính xác."
+    },
+    {
+      "position": 3,
+      "title": "Giữ quyết định đúng mà không diễn sức mạnh",
+      "interpretation": "Có lúc lựa chọn có trách nhiệm chưa được đồng nghiệp hiểu ngay. Bạn không cần phô quyền, nói cứng hơn hay biến bất đồng thành màn chứng minh bản lĩnh. Giữ lập luận nhất quán, hành xử đúng mực và để kết quả chịu kiểm chứng sẽ bảo vệ quyết định tốt hơn sự hung hăng."
+    },
+    {
+      "position": 4,
+      "title": "Lắng nghe phản biện trước khi khóa hướng xử lý",
+      "interpretation": "Một đề xuất ban đầu có thể đúng về vấn đề nhưng sai về cách làm. Nếu chỉ nghe người đồng ý, bạn sẽ bỏ qua thông tin giúp giảm tổn thất khi triển khai. Tiếp nhận phản biện có căn cứ và sửa phương án không làm bạn yếu đi; nó làm trách nhiệm nghề nghiệp đáng tin hơn."
+    },
+    {
+      "position": 5,
+      "title": "Có quyền quyết định càng phải xử lý công bằng",
+      "interpretation": "Khi bạn có quyền đổi quy trình, phân lại trách nhiệm hoặc xử lý sai phạm, mục tiêu phải là khôi phục tiêu chuẩn chung. Làm rõ căn cứ, phạm vi và hệ quả thay vì trút giận lên người yếu thế. Quyền hạn chỉ tạo ra thay đổi bền khi được dùng nhất quán và minh bạch."
+    },
+    {
+      "position": 6,
+      "title": "Rủi ro bị im lặng sẽ thu hẹp đường sửa sai",
+      "interpretation": "Một lỗi lặp lại, trách nhiệm mơ hồ hay hành vi làm mất uy tín không biến mất vì chưa ai nói ra. Càng để lâu, quyết định sửa đổi càng đụng đến nhiều cam kết và con người hơn. Nhận diện sớm và đưa vấn đề vào đúng nơi xử lý giữ lại nhiều lựa chọn hơn cho công việc."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "2.0"
+  }
+}
