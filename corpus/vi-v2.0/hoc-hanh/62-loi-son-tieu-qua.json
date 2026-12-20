@@ -1,0 +1,23 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Năng lực lớn lên khi phần căn bản được làm kỹ",
+    "coreMeaning": "Trong học hành, tiến nhanh qua nhiều nội dung không thay thế được việc hiểu chắc từng phần nền. Khi kiến thức, thời gian hoặc khả năng thực hành còn hạn chế, một bài tập được sửa đến nơi và một khái niệm được kiểm chứng có giá trị hơn mục tiêu quá rộng. Tiểu Quá đề cao sự chính xác ở bước nhỏ, đúng trình tự và mức thử sức đủ để năng lực phát triển mà không bị quá tải.",
+    "shadow": "Chú trọng căn bản không có nghĩa học mãi điều quen, chờ hoàn hảo rồi mới thử hay tự xem mình kém. Điểm mù nằm ở việc nhảy lên phần khó để chứng minh năng lực, hoặc dùng sự cẩn thận để né phản hồi thật. Học vừa sức vẫn phải có độ khó đủ làm lộ điều chưa hiểu.",
+    "distilledWisdom": "Đi xa trong học tập bắt đầu từ phần nhỏ đã được hiểu và kiểm chứng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Căn bản chưa chắc thì đừng vội học phần cao", "interpretation": "Thuật ngữ mới và bài khó dễ tạo cảm giác tiến bộ khi kỹ năng nền vẫn còn lỗ hổng. Bỏ qua trình tự khiến mỗi bước sau phải gánh phần chưa hiểu trước đó. Quay lại luyện đúng chỗ không phải tụt lùi; đó là xây nền để kiến thức mới có thể được dùng, không chỉ được nhận ra trên mặt chữ."},
+    {"position": 2, "title": "Chọn bài học đúng mức và đúng người hướng dẫn", "interpretation": "Một nội dung phù hợp với nền hiện có, được phản hồi bởi người hiểu vấn đề và đi theo trình tự rõ sẽ tạo tiến bộ tốt hơn việc chỉ chọn thử thách cao nhất. Học đúng vị trí nghĩa là đủ khó để lộ điểm yếu nhưng không quá xa khả năng thực hành. Mức phù hợp giúp nỗ lực biến thành hiểu biết."},
+    {"position": 3, "title": "Lỗi nhỏ lặp lại đang chỉ đúng chỗ cần học", "interpretation": "Một bước thường làm sai, khái niệm hay nhầm hoặc phản hồi liên tục xuất hiện không phải chi tiết nên bỏ qua. Tự tin rằng mình đã hiểu dễ che lỗ hổng cho đến lúc cần vận dụng. Xem lại lỗi và nguyên nhân của nó giúp phần yếu được sửa trước khi kéo lệch cả chuỗi kiến thức phía sau."},
+    {"position": 4, "title": "Phương pháp học phải đổi khi bằng chứng đã khác", "interpretation": "Cách ghi nhớ, luyện tập hoặc nhận phản hồi từng hữu ích có thể không còn hợp với mục tiêu mới. Lặp lại chỉ vì quen thuộc biến kiên trì thành trì trệ. Giữ mục tiêu hiểu và làm được, nhưng thay cách học khi kết quả cho thấy phương pháp cũ không còn đưa kiến thức vào thực hành."},
+    {"position": 5, "title": "Thời gian ít thì làm sâu một phần thiết yếu", "interpretation": "Khi thời gian, sự tập trung hoặc hỗ trợ còn hạn chế, ôm nhiều nội dung dễ tạo một bề mặt rộng nhưng mỏng. Chọn phần nền có ảnh hưởng lớn, luyện đủ và nhận phản hồi giúp nguồn lực ít vẫn tạo tiến bộ thật. Thu hẹp phạm vi lúc này là chuẩn bị cho chiều rộng sau, không phải từ bỏ tham vọng học."},
+    {"position": 6, "title": "Đừng chọn thử thách vượt xa khả năng kiểm chứng", "interpretation": "Nhảy vào mục tiêu quá cao khi chưa có nền và cách nhận phản hồi dễ khiến bạn chỉ tích lũy cảm giác thất bại hoặc hiểu sai. Thử sức cần đặt ngay ngoài vùng đã biết, không ở nơi kết quả trở nên mơ hồ. Biết giới hạn hiện tại cho phép bạn chọn bước khó vừa đủ để năng lực thật sự lớn lên."}
+  ],
+  "source": {"file": "62-loi-son-tieu-qua.json", "reflectionQuestionId": 62, "editorialVersion": "2.0"}
+}

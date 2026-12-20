@@ -1,0 +1,23 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thu nhỏ bước đầu để dự định có chỗ đứng",
+    "coreMeaning": "Với một dự định sắp bắt tay làm, quy mô nhỏ và tiêu chí rõ thường giúp kiểm chứng điều kiện tốt hơn một khởi đầu phô trương. Khi người, thời gian hoặc cách vận hành chưa đủ, làm một phần cốt lõi đến nơi cho bạn bằng chứng để quyết định bước tiếp. Tiểu Quá không bác bỏ việc lớn; nó yêu cầu tham vọng đi sau khả năng thực hiện và những chi tiết quyết định độ bền.",
+    "shadow": "Khởi đầu nhỏ không có nghĩa trì hoãn vô hạn, chỉ làm việc vụn hoặc né quyết định quan trọng. Sai lầm xuất hiện khi người khởi xướng mở phạm vi để gây ấn tượng, hoặc liên tục thu nhỏ vì sợ dự định bị kiểm chứng. Bước vừa sức phải tạo ra thông tin thật và đưa việc tiến lên, không chỉ làm bạn thấy an toàn.",
+    "distilledWisdom": "Dự định lớn cần bắt đầu bằng phần nhỏ đủ rõ để kiểm chứng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng công bố lớn khi nền thực hiện còn mỏng", "interpretation": "Một ý tưởng mới dễ được đẩy thành kế hoạch rộng trước khi mục tiêu, người phụ trách và cách đo kết quả được làm rõ. Khởi động quá sớm khiến nhóm phải bảo vệ lời hứa thay vì học từ thực tế. Chọn một phạm vi nhỏ có thể hoàn thành giúp dự định có bằng chứng trước khi mang thêm kỳ vọng."},
+    {"position": 2, "title": "Chọn đúng phạm vi và đúng người quyết định", "interpretation": "Dự định tiến tốt hơn khi phần việc nằm trong khả năng, trình tự phụ thuộc được tôn trọng và quyết định đến từ người có đủ thông tin. Không cần chạm đến mục tiêu cao nhất ngay ở lượt đầu. Một vị trí triển khai phù hợp giúp trách nhiệm rõ, phản hồi nhanh và nguồn lực không bị kéo vào phần chưa cần thiết."},
+    {"position": 3, "title": "Rủi ro nhỏ bị lặp lại sẽ phá kế hoạch lớn", "interpretation": "Một giả định chưa kiểm chứng, đầu mối thường trễ hoặc điều kiện hay bị hiểu khác nhau không nên bị bỏ qua vì dự định vẫn đang chạy. Sự tự tin của người chủ trì không thay thế việc đánh giá rủi ro. Sửa điểm yếu sớm giúp một chi tiết nhỏ không trở thành nơi cả kế hoạch thất thoát thời gian và niềm tin."},
+    {"position": 4, "title": "Điều kiện đổi thì phương án triển khai phải đổi", "interpretation": "Một cách làm từng hợp lý có thể trở nên cưỡng ép khi dữ kiện, nguồn lực hoặc người tham gia đã khác. Giữ phương án chỉ để chứng minh mình nhất quán khiến dự định phục vụ kế hoạch cũ thay vì mục tiêu thật. Nguyên tắc cần được giữ; cách đi phải thay khi bằng chứng thực tế yêu cầu."},
+    {"position": 5, "title": "Nguồn lực mỏng thì hoàn thiện phần cốt lõi trước", "interpretation": "Khi chưa đủ người, thời gian hoặc khả năng vận hành, mở thêm hạng mục làm mỗi phần cùng thiếu chăm sóc. Hoàn thành một kết quả cốt lõi, sửa quy trình và làm rõ trách nhiệm hiện tại tạo nền cho mở rộng sau. Việc nhỏ chỉ có giá trị khi nó trực tiếp giảm điều chưa biết của dự định."},
+    {"position": 6, "title": "Đừng để quy mô dự định vượt khả năng vận hành", "interpretation": "Nhận thêm mục tiêu, người tham gia và cam kết khi hệ thống thực hiện chưa đứng vững có thể làm cả dự định mất kiểm soát. Tầm nhìn không bù được năng lực xử lý hằng ngày. Nếu kế hoạch chỉ tồn tại khi không có sai lệch, quy mô ấy đang vượt giới hạn và cần được kéo về phần có thể chịu trách nhiệm."}
+  ],
+  "source": {"file": "62-loi-son-tieu-qua.json", "reflectionQuestionId": 62, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,23 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm chắc việc nhỏ trước khi nhận vai trò lớn",
+    "coreMeaning": "Trong công việc, bước tiến đúng không nhất thiết là nhận thêm quyền hạn hay mở rộng phạm vi ngay lập tức. Khi kinh nghiệm, quy trình hoặc sự phối hợp còn mỏng, hoàn thành tốt trách nhiệm hiện tại tạo giá trị thực hơn một màn chứng minh tham vọng. Tiểu Quá nhắc bạn chọn việc vừa sức, sửa những chi tiết đang làm giảm chất lượng và để năng lực trưởng thành trước chức vị.",
+    "shadow": "Cẩn trọng không có nghĩa là tự thu nhỏ mình hoặc chờ đến khi không còn chút bất định nào. Điểm mù nằm ở hai cực: nhận trọng trách chỉ để tạo ấn tượng, hoặc dùng sự chưa hoàn hảo làm lý do né mọi cơ hội. Quy mô phù hợp phải dựa trên năng lực gánh trách nhiệm, không dựa trên sĩ diện hay sợ hãi.",
+    "distilledWisdom": "Vai trò nên lớn theo năng lực đã đứng vững, không theo nhu cầu chứng minh."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nền nghề chưa vững thì đừng vội nhận việc lớn", "interpretation": "Một chức danh mới hoặc phạm vi rộng hơn dễ hấp dẫn khi tay nghề và cách phối hợp chưa qua đủ tình huống thật. Nhận quá sớm khiến sai sót nhỏ nhanh chóng thành vấn đề uy tín. Tập trung làm chắc tiêu chuẩn cốt lõi giúp bước tiến sau có nền để đứng, thay vì chỉ có vẻ ngoài đi lên."},
+    {"position": 2, "title": "Chọn đúng vai trò thay vì chỉ nhắm vị trí cao", "interpretation": "Một nhiệm vụ phù hợp với năng lực, đúng người hướng dẫn và đúng trình tự có thể tạo tiến bộ rõ hơn việc tranh lấy phần nổi bật nhất. Vị trí có giá trị khi bạn thực hiện được trách nhiệm của nó và đóng góp cho công việc chung. Đứng đúng chỗ không làm giảm triển vọng; nó làm năng lực được dùng đúng."},
+    {"position": 3, "title": "Cảnh báo nhỏ về chất lượng không nên bị bỏ qua", "interpretation": "Một lỗi lặp lại, phản hồi dè dặt hoặc chỗ bàn giao thường xuyên vướng có thể báo trước vấn đề lớn hơn. Tin vào kinh nghiệm không thay thế việc kiểm tra rủi ro nghề nghiệp. Phòng ngừa đúng mức giữ cho một sơ suất có thể sửa không biến thành tổn thất về kết quả, quan hệ làm việc và uy tín."},
+    {"position": 4, "title": "Điều kiện đổi thì cách làm cũng phải đổi", "interpretation": "Phương pháp từng tạo kết quả có thể trở nên kém phù hợp khi trách nhiệm, con người hoặc tiêu chuẩn đã khác. Cố giữ cách cũ để chứng minh sự kiên định chỉ làm chất lượng suy giảm. Giữ nguyên nguyên tắc nghề nghiệp nhưng điều chỉnh cách phối hợp và thực hiện là dấu hiệu của phán đoán trưởng thành."},
+    {"position": 5, "title": "Chưa đủ nguồn lực thì nâng chất lượng việc đang làm", "interpretation": "Khi thời gian, người hỗ trợ hoặc năng lực vận hành chưa đủ cho một phạm vi lớn, mở rộng dễ làm mọi phần cùng yếu đi. Hoàn thiện quy trình, sửa điểm nghẽn và làm rõ trách nhiệm hiện tại không phải đứng yên. Đó là cách biến việc nhỏ thành nền đáng tin cho bước phát triển tiếp theo."},
+    {"position": 6, "title": "Đừng để tham vọng nghề nghiệp vượt sức gánh", "interpretation": "Nhận quá nhiều quyền hạn, dự án hoặc cam kết khi nền thực hiện chưa theo kịp có thể kéo cả thành quả cũ vào khủng hoảng. Giới hạn đáng nhìn không phải cảm giác tự tin, mà là chất lượng bạn còn duy trì được khi áp lực tăng. Biết dừng quy mô đúng lúc bảo vệ tương lai nghề nghiệp tốt hơn một bước tiến quá sức."}
+  ],
+  "source": {"file": "62-loi-son-tieu-qua.json", "reflectionQuestionId": 62, "editorialVersion": "2.0"}
+}

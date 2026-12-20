@@ -1,0 +1,23 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi một chặng vừa sức trước khi đổi cả hành trình",
+    "coreMeaning": "Khi đi xa, chuyển chỗ ở hoặc bắt đầu tại nơi mới, một hành trình gọn và điều kiện thiết yếu rõ ràng thường quan trọng hơn lịch trình lớn. Nếu thời gian, sức lực, chỗ ở hoặc khả năng thích nghi còn hạn chế, thu nhỏ chặng đầu giúp bạn quan sát nơi đến mà không gánh quá nhiều cam kết. Tiểu Quá đề cao chuẩn bị chi tiết, nhịp di chuyển vừa sức và quyền điều chỉnh theo thực tế.",
+    "shadow": "Thận trọng khi rời nơi quen không có nghĩa chờ mọi bất ngờ biến mất hoặc để nỗi sợ đóng kín cơ hội đi. Cực còn lại là nhồi quá nhiều điểm đến, kỳ vọng và nghĩa vụ vào một hành trình để chứng minh mình táo bạo. Cả hai đều làm bạn mất khả năng đáp lại điều kiện thật của nơi đến.",
+    "distilledWisdom": "Hành trình nên rộng dần theo khả năng thích nghi, không theo sự háo hức ban đầu."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Điều kiện thiết yếu chưa rõ thì đừng đi quá xa", "interpretation": "Rời nơi quen khi lịch trình, chỗ ở hoặc phần trách nhiệm để lại còn mơ hồ dễ khiến bước đầu phải gánh quá nhiều bất định. Sự háo hức không thay thế nền chuẩn bị tối thiểu. Làm rõ một chặng có thể xoay xở giúp bạn bước ra với khả năng ứng biến, thay vì bị khóa bởi quyết định quá lớn."},
+    {"position": 2, "title": "Chọn chặng đi phù hợp với mục đích thực", "interpretation": "Không phải điểm xa nhất, lịch dày nhất hay thay đổi lớn nhất mới tạo nên một hành trình có giá trị. Chặng phù hợp cần khớp với lý do đi, thời gian, sức lực và người liên quan. Đi đúng nơi cần đến theo đúng trình tự giúp việc di chuyển phục vụ đời sống, thay vì biến nó thành cuộc chứng minh."},
+    {"position": 3, "title": "Trục trặc nhỏ trên đường cần được xử lý sớm", "interpretation": "Một lịch nối quá sát, chỗ ở thiếu rõ ràng hoặc dấu hiệu người đi cùng không cùng nhịp có thể gây rắc rối lớn nếu liên tục bị bỏ qua. Tự tin xoay xở không có nghĩa phớt lờ cảnh báo. Điều chỉnh sớm giữ cho bất tiện nhỏ không lan sang toàn bộ thời gian, sức lực và trách nhiệm của hành trình."},
+    {"position": 4, "title": "Thực tế nơi đến khác thì lịch trình phải đổi", "interpretation": "Kế hoạch được lập từ nơi cũ có thể không còn phù hợp khi điều kiện di chuyển, chỗ ở hoặc nếp sống tại nơi đến đã rõ hơn. Cố giữ đủ mọi điểm chỉ vì đã lên lịch biến kiên định thành gánh nặng. Giữ mục đích chính, nhưng cho phép đường đi và nhịp ở thay đổi theo dữ kiện mới."},
+    {"position": 5, "title": "Nguồn lực hạn chế thì ổn định chặng đầu trước", "interpretation": "Khi thời gian, sức lực hoặc khả năng xoay xở còn mỏng, ưu tiên chỗ ở, nhịp sinh hoạt và một phạm vi di chuyển vừa phải giúp bạn hiểu nơi mới. Mở rộng sau khi nền đầu tiên đã ổn không làm hành trình kém giá trị. Nó tránh để quá nhiều điểm đến lấy mất khả năng thật sự hiện diện."},
+    {"position": 6, "title": "Đừng kéo hành trình vượt sức thích nghi", "interpretation": "Đi quá nhiều chặng, đổi nơi liên tục hoặc nhận nghĩa vụ ở nơi mới trước khi có nền sinh hoạt có thể làm toàn bộ chuyến đi mất cân bằng. Háo hức ban đầu không đo được sức duy trì. Khi mỗi thay đổi mới làm quyền điều chỉnh thu hẹp, quy mô hành trình đã vượt khả năng thích nghi thực tế."}
+  ],
+  "source": {"file": "62-loi-son-tieu-qua.json", "reflectionQuestionId": 62, "editorialVersion": "2.0"}
+}
