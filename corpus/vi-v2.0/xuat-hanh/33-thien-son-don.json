@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết hoãn, quay về hoặc rời một nơi không còn phù hợp",
+    "coreMeaning": "Một chuyến đi, lần chuyển chỗ ở hoặc khởi đầu nơi mới có thể mất cơ sở khi điều kiện thực tế khác xa dự tính. Hoãn lên đường, đổi lộ trình hoặc rời đúng lúc giúp bạn giữ nguồn lực và thu xếp nghĩa vụ với người liên quan. Độn không khuyên sợ nơi lạ; quẻ nhắc rằng đi tiếp chỉ để chứng minh lựa chọn ban đầu đúng có thể làm bạn mất quyền đổi hướng.",
+    "shadow": "Tiếc quãng đường đã đi, ngại thừa nhận nơi đến không hợp hoặc sợ người khác đánh giá dễ giữ bạn trong một hành trình đã hết lý do. Nhưng quay về ngay khi chưa kịp thích nghi cũng có thể là né khó. Cần phân biệt sự lạ lẫm có thể học qua với điều kiện nơi chốn đang buộc bạn đánh đổi nhu cầu và nghĩa vụ cốt lõi.",
+    "distilledWisdom": "Đã đi xa vẫn có quyền đổi đường khi thực tế không còn ủng hộ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lên đường vội không giải được thế bí",
+      "interpretation": "Khi lịch trình rối, nguồn lực thiếu hoặc nghĩa vụ chưa thu xếp, khởi hành gấp thường chỉ mang khó khăn sang một nơi khác. Hãy giữ phần mình kiểm soát và chưa nhận thêm cam kết ở nơi đến. Lúc chưa thể đi hoặc lui chủ động, tránh quyết định nóng giúp tình thế không phức tạp hơn."
+    },
+    {
+      "position": 2,
+      "title": "Đổi hành trình nhưng giữ những ràng buộc chính đáng",
+      "interpretation": "Hoãn đi, quay về hoặc rời nơi mới không có nghĩa bỏ mặc người liên quan và nghĩa vụ đã nhận. Hãy giữ điều cần thu xếp, mối liên hệ có giá trị và mục đích cốt lõi của chuyến đi nếu nó vẫn đúng. Điều nên thay là lộ trình không còn phù hợp, không phải chữ tín với những người đang chịu tác động."
+    },
+    {
+      "position": 3,
+      "title": "Quãng đường đã đi không quyết định chặng kế tiếp",
+      "interpretation": "Chi phí đã bỏ ra, chỗ ở vừa gây dựng hoặc lời hứa sẽ trụ lại dễ giữ bạn ở một nơi không còn phù hợp. Hãy phân biệt nghĩa vụ cần hoàn tất với nhu cầu chứng minh chuyến đi là đúng. Bám lại chỉ vì đã đi xa khiến quá khứ quyết định thay cho điều kiện sống hiện tại."
+    },
+    {
+      "position": 4,
+      "title": "Rời nơi cũ bằng cách thu xếp có trước có sau",
+      "interpretation": "Khi đổi lộ trình hoặc rời một nơi, hãy báo rõ cho người liên quan, hoàn tất phần chỗ ở và trách nhiệm còn lại, đồng thời tránh để người khác bất ngờ gánh hậu quả. Một cuộc rời đi tử tế không đòi mọi bên đồng tình. Nó giữ cho sự thay đổi nơi chốn không phá những quan hệ đáng được tôn trọng."
+    },
+    {
+      "position": 5,
+      "title": "Rời khi vẫn còn đủ khả năng thu xếp",
+      "interpretation": "Đừng chờ nguồn lực cạn, mọi nghĩa vụ dồn lại hoặc đời sống nơi đến hoàn toàn bế tắc mới cân nhắc quay về hay chuyển nơi khác. Rời đúng thời cho bạn khoảng lựa chọn và khả năng chuẩn bị chặng tiếp theo. Sự chủ động nằm ở việc đổi hướng trước khi hoàn cảnh lấy mất quyền quyết định."
+    },
+    {
+      "position": 6,
+      "title": "Ở lại lâu hơn không chứng minh chuyến đi đúng",
+      "interpretation": "Khi không còn dùng việc trụ lại, đi xa hơn hoặc không quay về để bảo vệ hình ảnh, bạn mới đánh giá được nơi nào thực sự phù hợp. Quãng đường đã đi vẫn có giá trị dù điểm đến thay đổi. Buông nhu cầu chứng minh giúp bạn chọn nơi sống và hành trình tiếp theo theo điều kiện hiện tại."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng một dự định khi giả định ban đầu không còn đứng vững",
+    "coreMeaning": "Có dự định càng thúc tiếp càng tiêu hao người, thời gian và uy tín vì điều kiện làm nên nó đã thay đổi. Thu hẹp hoặc kết thúc đúng lúc giúp bạn giữ nguồn lực cho việc khác và hoàn thành phần trách nhiệm còn lại. Độn không biến trở ngại thành lý do bỏ cuộc; quẻ đòi hỏi nhận ra khi nỗ lực đang giải quyết vấn đề thật và khi nó chỉ bảo vệ lòng tự ái của người khởi xướng.",
+    "shadow": "Tiếc công chuẩn bị, sợ phụ lòng cộng sự hoặc muốn chứng minh ý tưởng đúng dễ giữ một kế hoạch sống lâu hơn cơ sở của nó. Ở chiều ngược lại, rút ngay khi gặp phản biện cũng là trốn phép kiểm chứng. Cần phân biệt phần khó còn tháo gỡ được với giả định cốt lõi đã sai hoặc cái giá triển khai đã vượt xa giá trị dự định tạo ra.",
+    "distilledWisdom": "Một dự định đáng dừng khi tiếp tục chỉ còn phục vụ nhu cầu chứng minh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một bước cứu vãn vội sẽ làm kế hoạch lún sâu",
+      "interpretation": "Khi dữ kiện đang chống lại kế hoạch hoặc nguồn lực đã thu hẹp, một đợt triển khai vội để đảo ngược tình thế thường tạo thêm cam kết khó rút. Hãy giữ phần còn kiểm soát được và ngừng mở rộng phạm vi. Chưa thể kết thúc ngay thì càng cần tránh quyết định nóng làm cái giá của dự định lớn thêm."
+    },
+    {
+      "position": 2,
+      "title": "Dừng kế hoạch nhưng giữ phần cam kết đáng giữ",
+      "interpretation": "Rút khỏi một dự định không có nghĩa xóa mọi lời hứa, bỏ cộng sự hoặc vứt đi phần giá trị đã tạo được. Hãy giữ trách nhiệm còn hiệu lực, kết quả có thể dùng tiếp và quan hệ đáng tin. Điều cần kết thúc là cơ chế không còn khả thi, không phải nguyên tắc hợp tác đã giúp mọi người cùng làm."
+    },
+    {
+      "position": 3,
+      "title": "Danh dự của ý tưởng có thể giữ chân bạn",
+      "interpretation": "Một dự định dễ trở thành bản sắc của người khởi xướng, khiến phản biện nào cũng nghe như sự phủ nhận cá nhân. Hãy tách trách nhiệm với người cùng làm khỏi sự quyến luyến ý tưởng. Nếu kế hoạch chỉ tiếp tục vì bạn sợ mất mặt hoặc tiếc công, nó đã lấy mất tự do điều chỉnh theo bằng chứng."
+    },
+    {
+      "position": 4,
+      "title": "Kế hoạch kết thúc vẫn cần người chịu trách nhiệm",
+      "interpretation": "Khi quyết định dừng, hãy nói rõ căn cứ, phần việc còn dang dở và điều mỗi người cần thu xếp. Một kết thúc minh bạch giúp cộng sự bảo vệ công sức của họ và tránh thiệt hại bất ngờ. Cách bạn đóng một kế hoạch cho thấy trách nhiệm rõ hơn việc cố giữ nó hoạt động chỉ để không ai thất vọng."
+    },
+    {
+      "position": 5,
+      "title": "Dừng khi nguồn lực vẫn còn dùng được cho việc khác",
+      "interpretation": "Đừng chờ dự định tiêu hết thời gian, niềm tin và khả năng xoay xở mới thừa nhận điều kiện đã đổi. Rút đúng thời giúp bạn hoàn tất nghĩa vụ, lưu lại điều đã học và dành nguồn lực cho một hướng có cơ sở hơn. Sự chủ động nằm ở việc chọn điểm dừng trước khi hoàn cảnh buộc mọi người phải dừng."
+    },
+    {
+      "position": 6,
+      "title": "Ý tưởng không cần được cứu để chứng minh bạn đúng",
+      "interpretation": "Khi không còn phải khiến kế hoạch thành công bằng mọi giá, bạn mới nhìn được phần nào nên giữ và phần nào nên bỏ. Một dự định không đạt mục tiêu ban đầu vẫn có thể để lại hiểu biết hữu ích. Buông cuộc phân thắng với thực tế mở ra khả năng dùng kinh nghiệm cũ cho một vấn đề đáng giải quyết hơn."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "2.0"
+  }
+}

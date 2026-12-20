@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết lùi khi sự gắn bó đang làm mất tôn trọng",
+    "coreMeaning": "Có lúc hai người cần tạo khoảng cách hoặc kết thúc một mối quan hệ để không tiếp tục làm tổn thương phẩm giá của nhau. Rút lui đúng lúc không phủ nhận tình cảm từng có; nó thừa nhận rằng sự gắn bó không còn đáng để đổi bằng tự do, lòng tin hoặc sự tôn trọng. Điều này khác với bỏ đi mỗi khi tình yêu đòi hỏi một cuộc trò chuyện khó.",
+    "shadow": "Sợ cô đơn, tiếc thời gian đã bên nhau hoặc muốn chứng minh tình yêu có thể thắng mọi thứ dễ khiến bạn bám vào điều đã mất nền tảng. Ở chiều ngược lại, im lặng biến mất để tránh đối diện cũng không phải rút lui sáng suốt. Cần phân biệt khoảng lặng có trách nhiệm với cách dùng khoảng cách để trừng phạt hoặc né câu trả lời.",
+    "distilledWisdom": "Rời đi có tôn trọng tốt hơn ở lại chỉ để tiếp tục giằng co."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoảng lặng cần thiết hơn một lần đối đầu nữa",
+      "interpretation": "Khi cả hai đang ở thế phòng vệ hoặc tiếng nói của bạn không được đón nhận, cố buộc một câu trả lời thường làm vết nứt sâu thêm. Hãy giữ ranh giới, tránh lời hứa hoặc quyết định nóng và cho tình thế đủ khoảng lặng. Chưa thể rời dứt khoát thì ít nhất đừng tạo thêm ràng buộc từ lúc bất an."
+    },
+    {
+      "position": 2,
+      "title": "Giữ điều đáng quý dù hai người cần lùi lại",
+      "interpretation": "Tạo khoảng cách không có nghĩa phủ nhận mọi tình cảm, lời hứa hoặc sự tử tế từng tồn tại. Nếu còn cam kết chính đáng, hãy nói rõ phần bạn vẫn giữ và điều không thể tiếp tục. Rút lui trưởng thành bảo vệ sự thật và lòng tôn trọng; nó không dùng việc bỏ đi để xóa trách nhiệm với người kia."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhầm quen thuộc với trách nhiệm yêu thương",
+      "interpretation": "Nỗi sợ cô đơn, ký ức đẹp hoặc cảm giác mắc nợ có thể giữ hai người trong một cách gắn bó không còn tự nguyện. Hãy phân biệt phần trách nhiệm cần hoàn tất với sự quyến luyến chỉ làm cả hai mất tự do. Ở lại vì không dám buông khác hẳn với chọn nhau bằng lòng tin và sự tôn trọng hiện có."
+    },
+    {
+      "position": 4,
+      "title": "Nói lời rời đi mà không hạ thấp nhau",
+      "interpretation": "Bạn có thể kết thúc hoặc lùi khỏi một mối quan hệ mà không biến chuyện riêng thành vũ khí. Nói rõ quyết định, thừa nhận phần trách nhiệm của mình và tôn trọng ranh giới giúp cả hai bớt tổn hại không cần thiết. Cách rời đi không làm hết đau, nhưng cho thấy tình cảm từng có không bị đổi thành sự trả đũa."
+    },
+    {
+      "position": 5,
+      "title": "Đừng chờ đến khi tình cảm chỉ còn khinh miệt",
+      "interpretation": "Khi những cuộc trò chuyện lặp lại chỉ làm lòng tin và sự tôn trọng mòn thêm, kéo dài chưa chắc là kiên trì. Nhìn nhận đúng thời điểm để lùi giúp hai người còn khả năng nói thật và tự quyết. Một quyết định chín chắn được đưa ra trước khi nhu cầu thắng thua thay thế hoàn toàn phần tình cảm từng gắn kết."
+    },
+    {
+      "position": 6,
+      "title": "Buông nhu cầu chứng minh ai đã phụ ai",
+      "interpretation": "Bạn thực sự rời một mối quan hệ khi không còn cần người kia thừa nhận mọi lỗi lầm để mình được thanh thản. Điều đã xảy ra vẫn có ý nghĩa, nhưng không cần chi phối cách bạn yêu hoặc nhìn nhận bản thân về sau. Thoát khỏi cuộc phân xử cũ mở lại tự do lựa chọn một cách gắn bó khác."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt một nhịp sống đang liên tục lấy mất thời gian hồi phục",
+    "coreMeaning": "Có lúc điều cần làm không phải cố thêm mà là rời bớt những cam kết đang lấn đều vào giấc ngủ, giờ nghỉ và khoảng thư thái của bạn. Thu hẹp đúng lúc giúp giữ nguồn lực cho nhu cầu căn bản và một nếp sống có thể duy trì. Đây không phải né mọi áp lực, mà là nhận ra nhịp nào đang đòi cái giá không còn hợp lý.",
+    "shadow": "Tự hào vì chịu đựng giỏi dễ khiến bạn xem việc giảm tải là yếu đuối. Ngược lại, bỏ mọi nếp sinh hoạt khi thấy khó cũng không tạo ra hồi phục bền vững. Điều cần phân định là áp lực tạm thời còn có khoảng nghỉ và giới hạn, hay cách sống hiện tại đang đều đặn lấy mất khả năng nghỉ ngơi của bạn.",
+    "distilledWisdom": "Giữ sức đôi khi bắt đầu từ việc thôi chứng minh mình chịu được bao nhiêu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhịp đã quá sức không chứa thêm việc mới",
+      "interpretation": "Khi giờ ngủ, bữa ăn hoặc thời gian nghỉ đã liên tục bị xáo trộn, thêm một cam kết để cứu tiến độ thường làm nhịp sống khó phục hồi hơn. Trước mắt cần giữ phần căn bản và tránh thay đổi cực đoan từ sự sốt ruột. Chưa giảm tải được ngay thì càng không nên mở rộng điều mình phải gánh."
+    },
+    {
+      "position": 2,
+      "title": "Giảm tải nhưng giữ những nếp đang nâng đỡ bạn",
+      "interpretation": "Rời bớt một trách nhiệm không có nghĩa bỏ luôn giờ nghỉ, vận động phù hợp hoặc những thói quen giúp ngày sống có nhịp. Hãy giữ phần có thể lặp lại và điều chỉnh phần đang làm sức ép tăng thêm. Rút lui sáng suốt bỏ đi gánh nặng không cần thiết, không phá luôn nền nếp giúp bạn đứng vững."
+    },
+    {
+      "position": 3,
+      "title": "Thói quen chịu đựng cũng có thể thành xiềng xích",
+      "interpretation": "Bạn có thể tiếp tục một nhịp sống chỉ vì mọi người đã quen trông cậy hoặc vì sợ bị xem là kém bền bỉ. Hãy phân biệt trách nhiệm thiết yếu với nhu cầu chứng minh sức chịu đựng. Khi việc luôn có mặt lấy hết khoảng nghỉ, sự gắn bó với hình ảnh mạnh mẽ đang làm bạn mất quyền điều chỉnh nhịp sống."
+    },
+    {
+      "position": 4,
+      "title": "Bớt trách nhiệm bằng cách nói rõ giới hạn",
+      "interpretation": "Bạn có thể giảm một phần việc mà không bất ngờ đẩy nó sang người khác. Nói rõ khả năng hiện tại, thời điểm thay đổi và phần mình vẫn đảm đương giúp việc chuyển giao bớt xáo trộn. Cách lùi minh bạch bảo vệ cả thời gian hồi phục của bạn lẫn sự tin cậy của những người đang phối hợp cùng bạn."
+    },
+    {
+      "position": 5,
+      "title": "Giảm nhịp trước khi lịch sống mất hết khoảng nghỉ",
+      "interpretation": "Đừng chờ đến lúc mọi giờ nghỉ đều bị chiếm và bạn không còn khoảng trống cho nhu cầu căn bản mới thay đổi lịch sống. Thu hẹp sớm giúp bạn sắp xếp nghĩa vụ và giữ một nhịp có thể duy trì. Biết dừng đúng thời khác với buông xuôi; đó là không để cố gắng lấy mất nền tảng của chính nó."
+    },
+    {
+      "position": 6,
+      "title": "Sức chịu đựng không phải thước đo giá trị",
+      "interpretation": "Khi không còn phải vượt qua người khác hoặc phiên bản cũ của mình, việc nghỉ ngơi mới thôi mang theo mặc cảm. Một giai đoạn bận rộn không cần trở thành tiêu chuẩn cho mọi ngày về sau. Buông cuộc đua sức bền giúp bạn chọn nếp sinh hoạt theo điều kiện hiện tại thay vì theo hình ảnh phải luôn mạnh mẽ."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "2.0"
+  }
+}

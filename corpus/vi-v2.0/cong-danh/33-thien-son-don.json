@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết rời một vị trí không còn đáng để đánh đổi",
+    "coreMeaning": "Có lúc tiếp tục tranh một vai trò, danh tiếng hoặc quyền quyết định chỉ làm uy tín và năng lực của bạn bị tiêu hao. Rút khỏi cuộc đua đúng lúc giúp bạn giữ phẩm giá, hoàn thành phần trách nhiệm còn lại và dành sức cho một hướng nghề phù hợp hơn. Đây không phải né việc khó, mà là nhận ra nơi nỗ lực không còn tạo giá trị xứng đáng.",
+    "shadow": "Sợ bị xem là thất bại khiến bạn dễ bám vào chức vị hoặc cuộc tranh hơn thua đã mất ý nghĩa. Ở chiều ngược lại, gọi mọi bất đồng là lý do để rời đi cũng chỉ là trốn tránh. Điều cần phân định là công việc đang khó nhưng còn đáng làm, hay chính cách vận hành đã không còn cho phép bạn giữ tiêu chuẩn nghề nghiệp.",
+    "distilledWisdom": "Lùi khỏi một cuộc tranh vô ích có thể giữ lại uy tín cho chặng nghề tiếp theo."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đang ở thế yếu, đừng vội tạo thêm đối đầu",
+      "interpretation": "Khi quyền quyết định đã thu hẹp hoặc vị trí của bạn đang bất lợi, phản ứng mạnh để giành lại ảnh hưởng thường làm tình thế xấu hơn. Hãy giữ đúng trách nhiệm, tránh cam kết mới và bảo vệ chất lượng phần việc còn trong tay. Lúc chưa thể rời đi chủ động, sự điềm tĩnh giữ cho uy tín không bị cuốn vào tranh chấp."
+    },
+    {
+      "position": 2,
+      "title": "Rời vị trí nhưng vẫn giữ tiêu chuẩn nghề nghiệp",
+      "interpretation": "Rút khỏi một vai trò không có nghĩa buông những cam kết còn giá trị. Bạn vẫn cần hoàn thành phần đã nhận, giữ kín điều phải giữ và bảo vệ những quan hệ nghề nghiệp đáng tin. Điều nên bỏ là cuộc giằng co không còn ích lợi, không phải nguyên tắc làm việc đã tạo nên uy tín của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Chức vị quen thuộc cũng có thể thành ràng buộc",
+      "interpretation": "Một danh xưng quen thuộc, nỗi sợ mất ảnh hưởng hoặc cảm giác mắc nợ tập thể có thể khiến bạn ở lại quá lâu. Hãy phân biệt trách nhiệm cần hoàn tất với sự quyến luyến vị thế. Khi công việc không còn phù hợp mà bạn chỉ cố giữ hình ảnh, chính điều từng đem lại uy tín bắt đầu lấy mất quyền lựa chọn của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Một cuộc bàn giao tử tế bảo vệ uy tín",
+      "interpretation": "Bạn có thể kết thúc một vai trò mà không làm tổn hại người tiếp nhận hoặc biến bất đồng thành lời công kích. Nói rõ phạm vi còn dang dở, chuyển giao thông tin cần thiết và giữ lời đến ngày cuối cho thấy phẩm chất nghề nghiệp. Cách rời đi minh bạch thường bảo vệ danh tiếng tốt hơn một nỗ lực ở lại miễn cưỡng."
+    },
+    {
+      "position": 5,
+      "title": "Rút lui khi bạn vẫn còn quyền lựa chọn",
+      "interpretation": "Đừng chờ đến khi uy tín cạn, năng lực bị bào mòn hoặc mọi quan hệ đều thành đối đầu mới tính đường khác. Nhận ra thời điểm nên dừng giúp bạn hoàn tất trách nhiệm trong thế chủ động và chuẩn bị cho bước nghề tiếp theo. Sự chín chắn nằm ở việc rời đúng lúc, không ở khả năng chịu đựng lâu nhất."
+    },
+    {
+      "position": 6,
+      "title": "Không cần thắng cuộc tranh đã mất ý nghĩa",
+      "interpretation": "Khi không còn phải chứng minh ai đúng, ai có quyền hơn hoặc ai được ghi nhận nhiều hơn, bạn mới thực sự thoát khỏi vị trí cũ. Thành bại của một giai đoạn không cần quyết định toàn bộ giá trị nghề nghiệp. Buông nhu cầu phân thắng bại mở lại khoảng trống để bạn chọn công việc bằng tiêu chuẩn của hiện tại."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "2.0"
+  }
+}

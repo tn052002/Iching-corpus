@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết bỏ một cách học không còn phục vụ mục tiêu",
+    "coreMeaning": "Một khóa học, phương pháp hoặc cuộc chạy theo thành tích có thể từng hữu ích nhưng nay chỉ tiêu hao thời gian mà không làm bạn hiểu sâu hơn. Rời hoặc đổi hướng đúng lúc giúp bạn giữ kiến thức nền, khả năng học và nguồn lực cho mục tiêu phù hợp hơn. Độn không khuyên bỏ khi bài trở nên khó; quẻ yêu cầu nhìn xem khó khăn ấy còn dẫn tới năng lực đáng xây hay không.",
+    "shadow": "Tiếc công đã học, sợ thua kém hoặc muốn có bằng chứng mình đủ giỏi dễ giữ bạn trong một hướng không còn giá trị. Nhưng nhảy sang phương pháp mới mỗi khi gặp phần khó cũng là tránh thử thách. Cần phân biệt trở ngại phải luyện qua với dấu hiệu mục tiêu, cách học hoặc tiêu chuẩn thành công đã không còn phù hợp.",
+    "distilledWisdom": "Bỏ đúng phương pháp giúp bạn giữ sức học cho điều thực sự đáng hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hụt nền thì bài khó hơn chỉ làm lỗi chồng lỗi",
+      "interpretation": "Khi kiến thức căn bản còn đứt đoạn, cố tăng độ khó để theo kịp người khác thường làm lỗi chồng lên lỗi. Hãy ngừng mở rộng mục tiêu và giữ phần mình còn có thể hiểu chắc. Chưa thể đổi hướng ngay thì việc tránh thêm cam kết học tập giúp bạn không biến một bất lợi tạm thời thành khoảng trống lớn hơn."
+    },
+    {
+      "position": 2,
+      "title": "Đổi hướng nhưng giữ lại phần kiến thức có giá trị",
+      "interpretation": "Rời một khóa học hoặc phương pháp không làm những gì bạn đã hiểu trở nên vô nghĩa. Hãy giữ khái niệm nền, thói quen kiểm chứng và cam kết còn chính đáng với người cùng học. Điều cần bỏ là cách học không còn tạo tiến bộ, không phải kỷ luật và khả năng tự học đã được bồi đắp."
+    },
+    {
+      "position": 3,
+      "title": "Tiếc công dễ giữ bạn trong cách học sai",
+      "interpretation": "Thời gian đã bỏ ra, điểm số từng đạt hoặc nỗi sợ bị xem là bỏ cuộc có thể giữ bạn với một mục tiêu không còn phù hợp. Hãy phân biệt phần khó cần vượt qua với sự quyến luyến thành tích cũ. Tiếp tục chỉ để chứng minh mình không thất bại làm việc học mất quyền được sửa hướng bằng hiểu biết mới."
+    },
+    {
+      "position": 4,
+      "title": "Rời nhóm học mà vẫn hoàn tất phần đã nhận",
+      "interpretation": "Nếu đổi khóa, dừng một chương trình hoặc rút khỏi việc học chung, hãy nói rõ thời điểm và hoàn thành phần trách nhiệm còn lại. Một cuộc chuyển hướng minh bạch không để người khác bất ngờ gánh việc của bạn. Cách rời đi có trật tự giữ được quan hệ học tập và giúp kiến thức đã tích lũy không bị phủ nhận bởi xung đột cuối cùng."
+    },
+    {
+      "position": 5,
+      "title": "Đổi cách trước khi việc học chỉ còn đối phó",
+      "interpretation": "Đừng chờ đến lúc bạn chỉ học để qua bài, giữ điểm hoặc bảo vệ một lựa chọn cũ mới chịu xem lại mục tiêu. Đổi hướng khi còn sự tò mò và khả năng sắp xếp giúp bạn mang nền tảng đã có sang chặng mới. Biết rời đúng lúc bảo vệ năng lực học, không phải phủ nhận giá trị của nỗ lực trước đây."
+    },
+    {
+      "position": 6,
+      "title": "Hoàn thành mọi thứ không chứng minh được năng lực",
+      "interpretation": "Khi không còn dùng chứng chỉ, thứ hạng hoặc một mục tiêu dang dở để phán xét giá trị bản thân, bạn mới thật sự tự do chọn điều cần học. Có những phần việc nên khép lại dù chưa đạt hình dung ban đầu. Buông nhu cầu chứng minh giúp tiêu chuẩn học tập trở về với hiểu biết và khả năng vận dụng hiện tại."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "2.0"
+  }
+}
