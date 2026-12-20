@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đến nơi mới với sự tự tin không phô trương",
+    "coreMeaning": "Khi rời nơi quen, khiêm nhường là biết kinh nghiệm của mình có giá trị nhưng không đủ để hiểu ngay mọi quy tắc và con người ở nơi đến. Bạn có thể chủ động hỏi, quan sát và thích nghi mà không làm mình nhỏ lại. Người biết mình mang theo gì và còn phải học gì thường bước vào môi trường mới bằng sự tôn trọng vững vàng.",
+    "shadow": "Tỏ ra biết hết dễ khiến bạn áp thói quen cũ lên nơi mới, còn tự ti có thể khiến bạn không dám hỏi, nêu nhu cầu hoặc dùng khả năng mình có. Nếu chuyến đi trở thành sân khấu chứng minh mình từng trải hay dễ hòa nhập, những tín hiệu thực tế sẽ bị bỏ qua.",
+    "distilledWisdom": "Đi xa vững vàng khi bạn mang theo năng lực mà vẫn chừa chỗ cho nơi mới dạy mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa quen nơi mới thì hỏi trước khi đi sâu",
+      "interpretation": "Lịch trình, cách di chuyển, chỗ ở hoặc nếp sống tại nơi đến có thể khác điều bạn từng biết. Hỏi người phù hợp và chuẩn bị phần thiết yếu không làm bạn kém tự lập. Nó giúp kinh nghiệm có giới hạn được bổ sung trước khi một bất tiện nhỏ trở thành trở ngại lớn."
+    },
+    {
+      "position": 2,
+      "title": "Được chào đón mà không xem sự thuận tiện là đương nhiên",
+      "interpretation": "Sự giúp đỡ và thiện chí ở nơi mới cho thấy cách ứng xử của bạn đang được đón nhận. Hãy nhận điều ấy bằng sự biết ơn, nhưng đừng lệ thuộc vào việc luôn được ưu tiên hoặc khen là dễ hòa nhập. Quan hệ với nơi đến bền hơn khi sự tôn trọng không cần phần thưởng liên tục."
+    },
+    {
+      "position": 3,
+      "title": "Từng đi nhiều không bảo đảm lần này đã hiểu đúng",
+      "interpretation": "Kinh nghiệm hành trình giúp bạn chuẩn bị, nhưng mỗi nơi có điều kiện và giới hạn riêng. Nếu số nơi từng qua khiến bạn bỏ qua hướng dẫn, tập quán hoặc thông tin mới, sự từng trải đã thành điểm mù. Thành công của chuyến trước chỉ là tham khảo, không phải bảo chứng cho chuyến này."
+    },
+    {
+      "position": 4,
+      "title": "Tôn trọng nơi đến phải hiện ra trong cách cư xử",
+      "interpretation": "Nói rằng mình cởi mở không đủ nếu bạn vẫn áp nhịp quen, xem nhẹ quy tắc hoặc chỉ tiếp xúc với điều giống ở nhà. Cách lắng nghe người địa phương, sửa một ứng xử không phù hợp và chia sẻ không gian chung mới là bằng chứng. Sự hòa nhập được tạo trong những lựa chọn cụ thể."
+    },
+    {
+      "position": 5,
+      "title": "Lịch thiệp không buộc bạn im lặng trước điều gây hại",
+      "interpretation": "Bạn có thể tôn trọng người và tập quán nơi mới mà vẫn nói rõ giới hạn khi một yêu cầu xâm phạm quyền lợi, trách nhiệm hoặc sự an toàn của mình. Chiều theo chỉ để tránh mang tiếng khó hòa nhập sẽ tạo thêm rủi ro. Sự cứng rắn đúng mức không phải thái độ bề trên."
+    },
+    {
+      "position": 6,
+      "title": "Muốn hòa nhập, hãy sửa phần ứng xử thuộc về mình",
+      "interpretation": "Môi trường mới có thể chưa thuận, nhưng bạn vẫn có thể xem lại cách hỏi, cách giữ cam kết và thói quen mình đang áp vào nơi đến. Điều chỉnh phần ấy không có nghĩa nhận lỗi cho mọi khó khăn. Nó mở một điểm thay đổi cụ thể trước khi kết luận rằng nơi mới không phù hợp."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "2.0"
+  }
+}

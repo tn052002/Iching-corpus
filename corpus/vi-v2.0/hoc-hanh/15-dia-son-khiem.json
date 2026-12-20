@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết mình biết gì để còn học được điều mới",
+    "coreMeaning": "Khiêm nhường trong học tập là nhận ra phần đã hiểu và phần chưa đủ căn cứ mà không giả vờ kém đi. Bạn có thể tự tin dùng kiến thức của mình, đồng thời để câu hỏi, phản hồi và bằng chứng sửa cách hiểu cũ. Người học vững không cần lấy sự hơn thua làm động lực; họ để năng lực được kiểm chứng qua mức hiểu và thực hành.",
+    "shadow": "Giấu khả năng để tránh kỳ vọng hoặc không dám nêu điều mình biết sẽ làm việc học mất cơ hội phát triển. Ngược lại, một kết quả tốt dễ khiến bạn bảo vệ đáp án cũ, coi phản hồi là sự hạ thấp. Tự ti và tự mãn đều đóng cánh cửa mà sự khiêm nhường đáng lẽ phải mở.",
+    "distilledWisdom": "Người học thật không phủ nhận điều đã biết và không che giấu điều chưa biết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa có nền thì hỏi và luyện trước bài khó",
+      "interpretation": "Một môn mới hoặc kỹ năng phức tạp thường chứa những khái niệm bạn chưa có kinh nghiệm xử lý. Thừa nhận lỗ hổng giúp bạn tìm giải thích, nhận phản hồi và xây phần căn bản còn thiếu. Vội thể hiện sự hiểu biết chỉ làm sai lầm bị giấu đến khi bài toán đã khó hơn."
+    },
+    {
+      "position": 2,
+      "title": "Được đánh giá cao mà không học chỉ vì điểm số",
+      "interpretation": "Một kết quả tốt cho thấy nỗ lực và mức hiểu của bạn đã được nhận ra. Hãy nhận sự công nhận ấy mà không biến mọi lựa chọn thành cách giữ hình ảnh người giỏi. Khi điểm số hay lời khen thành mục tiêu duy nhất, bạn dễ né phần khó có thể bộc lộ điều mình chưa biết."
+    },
+    {
+      "position": 3,
+      "title": "Thành tích trước không bảo đảm cách hiểu sau vẫn đúng",
+      "interpretation": "Kiến thức từng giúp bạn giải quyết một bài toán không tự động đúng trong bối cảnh khác. Nếu thành công cũ khiến bạn bỏ qua dữ kiện mới hoặc phản hồi trái ý, kinh nghiệm đang ngăn việc học tiếp. Năng lực trưởng thành khi điều đã biết vẫn được đem ra kiểm chứng."
+    },
+    {
+      "position": 4,
+      "title": "Khiêm nhường thể hiện ở cách nhận và sửa phản hồi",
+      "interpretation": "Nói mình còn phải học không có nghĩa nếu bạn luôn giải thích lỗi, chỉ nghe người đồng ý hoặc sửa cho có. Đọc kỹ nhận xét, phân biệt phản hồi có căn cứ và thay đổi cách làm nơi cần thiết mới là hành động cụ thể. Người học không mất giá trị khi một phần hiểu biết được sửa lại."
+    },
+    {
+      "position": 5,
+      "title": "Cởi mở học hỏi vẫn cần tiêu chuẩn với điều sai",
+      "interpretation": "Tôn trọng người dạy và ý kiến khác không buộc bạn chấp nhận mọi khẳng định. Khi dữ kiện, lập luận hoặc cách đánh giá có vấn đề, bạn vẫn cần hỏi đến nơi và bảo vệ tiêu chuẩn học tập. Sự cứng rắn phục vụ việc hiểu đúng, không phục vụ nhu cầu thắng tranh luận."
+    },
+    {
+      "position": 6,
+      "title": "Muốn tiến bộ, hãy sửa cách học thuộc quyền mình",
+      "interpretation": "Tài liệu, người hướng dẫn và điều kiện học có thể chưa như ý, nhưng bạn vẫn có thể rà cách chuẩn bị, luyện tập và dùng phản hồi của chính mình. Bắt đầu từ phần ấy giúp khó khăn trở thành thông tin cụ thể. Nhận trách nhiệm không có nghĩa tự trách cho mọi kết quả."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "2.0"
+  }
+}

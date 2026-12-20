@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết rõ giá trị tiền bạc mà không dùng nó để hơn thua",
+    "coreMeaning": "Khiêm nhường về tiền không phải phủ nhận công sức tạo thu nhập hay từ chối nói rõ quyền lợi. Đó là biết nguồn lực của mình đến đâu, nghĩa vụ nào đang phải gánh và tiền nên phục vụ điều gì. Khi không cần dùng mức kiếm hay mức chi để chứng minh giá trị, bạn dễ giữ các quyết định tài chính sát với khả năng thực hơn.",
+    "shadow": "Ngại nói về thù lao, nhường quyền lợi vô điều kiện hoặc giả vờ không cần tiền có thể khiến công sức bị xem nhẹ. Ngược lại, một giai đoạn thu nhập tốt dễ tạo ảo tưởng rằng mọi phán đoán tiền bạc đều đáng tin. Tự hạ thấp và tự mãn đều làm con số mất tiếng nói.",
+    "distilledWisdom": "Tôn trọng tiền là nhìn đúng khả năng và quyền lợi, không biến chúng thành địa vị."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa hiểu nghĩa vụ thì đừng ngại hỏi về tiền",
+      "interpretation": "Một nguồn thu, khoản vay hay thỏa thuận mới có thể chứa phần trách nhiệm bạn chưa từng gánh. Hỏi rõ cách tính, quyền sử dụng và nghĩa vụ liên quan giúp bạn chuẩn bị đúng. Giả vờ đã hiểu để giữ thể diện dễ khiến một cam kết nhỏ biến thành áp lực kéo dài."
+    },
+    {
+      "position": 2,
+      "title": "Thu nhập được công nhận nhưng không định nghĩa giá trị của bạn",
+      "interpretation": "Công sức tạo ra kết quả xứng đáng được trả và ghi nhận đầy đủ. Tuy vậy, nếu mọi lựa chọn đều nhằm duy trì hình ảnh thành công, tiền sẽ bắt đầu điều khiển cách bạn sống và làm việc. Nhận đúng phần mình tạo ra mà không lệ thuộc vào sự so sánh là một thế đứng vững hơn."
+    },
+    {
+      "position": 3,
+      "title": "Một kết quả tốt không làm mọi tính toán thành đúng",
+      "interpretation": "Khoản tiền từng kiếm được hoặc quản lý tốt chỉ cho thấy điều đã xảy ra trong điều kiện cụ thể. Nó không bảo đảm quyết định tiếp theo cũng hợp lý. Khi tự tin làm bạn bỏ qua dòng tiền, nghĩa vụ và giới hạn chịu đựng, thành quả cũ đang che mất rủi ro hiện tại."
+    },
+    {
+      "position": 4,
+      "title": "Sự đúng mực thể hiện ở cách chia tiền và nhận công",
+      "interpretation": "Nói mình không coi trọng tiền không có ý nghĩa nếu phần lợi vẫn nghiêng về bạn hoặc công sức người khác bị xóa mờ. Cách thỏa thuận thù lao, chia chi phí và sửa một phân bổ thiếu công bằng mới là bằng chứng. Khiêm nhường về tài chính phải đi cùng sự minh bạch có thể kiểm tra."
+    },
+    {
+      "position": 5,
+      "title": "Mềm mỏng không có nghĩa chấp nhận điều khoản gây hại",
+      "interpretation": "Bạn có thể trao đổi bình tĩnh mà vẫn từ chối một nghĩa vụ bất công, khoản chi bị đẩy sang mình hoặc cách dùng tiền làm tổn hại người liên quan. Né cuộc nói chuyện để giữ hòa khí chỉ kéo dài sự nhập nhằng. Sự cứng rắn đúng mức bảo vệ ranh giới, không nhằm thắng thế."
+    },
+    {
+      "position": 6,
+      "title": "Muốn ổn định tiền bạc, hãy sửa phần mình kiểm soát",
+      "interpretation": "Hoàn cảnh và người khác có thể ảnh hưởng đến tài chính, nhưng không thay bạn xử lý những khoản thuộc trách nhiệm của mình. Nhìn lại cách ghi nhận thu chi, cam kết đã nhận và quyết định đang lặp lại giúp vấn đề trở nên cụ thể. Sửa từ phần gần nhất có ích hơn trách móc điều ngoài tầm tay."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "2.0"
+  }
+}
