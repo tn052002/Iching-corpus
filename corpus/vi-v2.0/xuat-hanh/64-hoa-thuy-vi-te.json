@@ -1,0 +1,23 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gần đến nơi vẫn cần giữ tỉnh táo cho chặng cuối",
+    "coreMeaning": "Vé đã có, hành lý gần xong hoặc đời sống ở nơi mới bắt đầu ổn chưa có nghĩa việc xuất hành đã hoàn tất. Chặng cuối còn những điều thực tế về lịch trình, chỗ ở, nghĩa vụ nơi cũ và khả năng thích nghi. Vị Tế nhắc bạn giữ sự linh hoạt cho tới khi thật sự đứng vững ở điểm đến, không để hình dung về nơi mới đi trước điều đang diễn ra.",
+    "shadow": "Tâm lý sắp tới nơi dễ khiến bạn bỏ kiểm tra, dồn lịch hoặc xem nhẹ sự mệt mỏi và nhu cầu của người đi cùng. Khi đã bỏ nhiều công sức, bạn cũng có thể bám lộ trình cũ dù điều kiện thay đổi. Hành trình dễ rối nhất khi mong được đến đích làm mất khả năng điều chỉnh.",
+    "distilledWisdom": "Chuyến đi chỉ trọn khi bạn còn thích nghi được ở nơi đến."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Mới chuẩn bị, đừng vội lên đường bằng hy vọng", "interpretation": "Khi lịch trình, nơi ở hoặc nghĩa vụ phải thu xếp còn mơ hồ, khởi hành sớm chỉ chuyển phần dang dở theo bạn. Làm rõ điều tối thiểu cần có và khả năng tự xoay xở trước giúp bước đầu không quá tải. Mong muốn rời đi không thay thế được nền cho hành trình."},
+    {"position": 2, "title": "Đang thuận đường vẫn nên chậm để nhìn lại", "interpretation": "Một chặng đi suôn sẻ dễ khiến bạn kéo dài lịch, bỏ khoảng nghỉ hoặc tiếp tục theo quán tính. Giảm nhịp để xem sức mình, điều kiện nơi đến và nhu cầu người liên quan giúp lộ trình còn khả năng đổi. Chậm một lúc có thể giữ cả hành trình khỏi bị đẩy quá xa."},
+    {"position": 3, "title": "Chưa đủ điều kiện thì đừng cưỡng qua chặng lớn", "interpretation": "Một chuyến đi dài, lần chuyển chỗ ở hoặc bắt đầu ở nơi mới cần nguồn lực, thông tin và cách thu xếp phù hợp. Ép tiến khi những phần ấy còn thiếu làm mọi khó khăn dồn về điểm đến. Chuẩn bị cho bước vượt xa không phải sợ đi; đó là nhận đúng quy mô thay đổi."},
+    {"position": 4, "title": "Ổn định nơi mới cần sức bền và mục tiêu rõ", "interpretation": "Hòa nhập, gây dựng nếp sống và giải quyết việc còn lại ở nơi cũ thường lâu hơn dự tính. Kiên trì có giá trị khi từng nỗ lực giúp bạn hiểu môi trường và đứng vững hơn. Bám một điểm đến chỉ vì đã đi xa không còn sáng suốt nếu mục tiêu ban đầu đã mất cơ sở."},
+    {"position": 5, "title": "Giữ lời giúp bạn tạo chỗ đứng nơi mới", "interpretation": "Báo tin đúng hẹn, tôn trọng thỏa thuận về chỗ ở và làm đủ phần trách nhiệm với người đi cùng tạo lòng tin hơn mọi lời khoe về khởi đầu mới. Sự nhất quán giúp các quan hệ tại điểm đến có nền. Hòa nhập bắt đầu từ cách bạn sống, không từ hình ảnh bạn muốn dựng."},
+    {"position": 6, "title": "Đến gần đích vẫn đừng buông khả năng điều chỉnh", "interpretation": "Nhìn thấy điểm đến hoặc vừa ổn định được vài việc dễ tạo cảm giác có thể bỏ hết giới hạn. Vui với chặng đã qua mà vẫn xem lại lịch, chỗ nghỉ và phần chưa thu xếp giúp bạn không đánh mất mình trong hưng phấn. Tới nơi không đồng nghĩa đã thích nghi xong."}
+  ],
+  "source": {"file": "64-hoa-thuy-vi-te.json", "reflectionQuestionId": 64, "editorialVersion": "2.0"}
+}

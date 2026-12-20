@@ -1,0 +1,23 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khoản tiền gần về vẫn chưa phải tiền đã có",
+    "coreMeaning": "Một nguồn thu đang hình thành, giao dịch gần khép hoặc gánh nặng sắp giảm có thể mở ra nhiều khả năng, nhưng phần chưa hoàn tất vẫn cần được nhìn đúng. Giữ rõ nghĩa vụ, điều kiện thanh toán và sức xoay xở cho đến khi tiền thật sự thuộc quyền sử dụng. Vị Tế đặt trọng tâm vào việc hoàn thành chu trình tạo thu nhập, không tiêu trước thành quả chỉ mới có triển vọng.",
+    "shadow": "Hy vọng gần thành hiện thực dễ bị dùng làm lý do để tăng chi, nhận thêm nghĩa vụ hoặc hứa một khoản mình chưa nắm chắc. Bạn cũng có thể ép một thỏa thuận đi nhanh vì sợ mất cơ hội. Khi kỳ vọng được đối xử như tiền đã có, một chậm trễ nhỏ cũng đủ làm quyền xoay xở co lại.",
+    "distilledWisdom": "Khả năng tài chính chỉ đổi khi nguồn lực thực đã đổi."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nguồn thu còn mỏng, khoan nhận nghĩa vụ lớn", "interpretation": "Một khoản thu mới hoặc tín hiệu làm ăn thuận chưa chứng minh dòng tiền đã bền. Cam kết chi dài hạn ở bước đầu dễ làm phần vốn và công sức ít ỏi bị khóa. Giữ quy mô phù hợp giúp bạn học cách nguồn thu vận hành trước khi để nó gánh những trách nhiệm lớn hơn."},
+    {"position": 2, "title": "Tạm chậm một thỏa thuận để hiểu điều mình gánh", "interpretation": "Khi cuộc trao đổi đang tiến nhanh, dừng lại để làm rõ giá, thời hạn và nghĩa vụ không làm cơ hội tự nhiên xấu đi. Nó giúp phân biệt khoản tiền hấp dẫn với thỏa thuận thật sự có thể thực hiện. Sự tự chủ tài chính thể hiện ở khả năng chưa nhận lời khi dữ kiện cốt lõi còn mơ hồ."},
+    {"position": 3, "title": "Chưa đủ lực thì đừng ép nguồn thu mở rộng", "interpretation": "Tăng quy mô bằng cách cũ khi thời gian, năng lực giao hàng hoặc khoảng xoay xở chưa theo kịp dễ biến doanh thu thành áp lực. Điều cần chuẩn bị là cách tạo giá trị và thực hiện nghĩa vụ ở mức mới. Không phải mọi cơ hội tăng tiền đều nên được theo đuổi ngay."},
+    {"position": 4, "title": "Gỡ khó tài chính cần bền bỉ và đúng trọng tâm", "interpretation": "Khôi phục một nguồn thu, xử lý nghĩa vụ kéo dài hoặc làm lại cách kiếm tiền thường đòi hỏi nhiều vòng điều chỉnh. Kiên trì có giá trị khi công sức tiếp tục cải thiện khả năng tạo tiền và giảm phần rò rỉ thực. Chỉ cố thêm vào một cách làm đã mất cơ sở sẽ kéo dài tổn hao."},
+    {"position": 5, "title": "Giữ cam kết tiền bạc làm nên độ đáng tin", "interpretation": "Thực hiện khoản phải trả, nói rõ điều mình chưa đáp ứng và ghi nhận phần của người cùng làm tạo nền tin cậy hơn lời hứa về tương lai lớn. Khi gần đạt mục tiêu tài chính, sự nhất quán ấy càng quan trọng. Chữ tín giúp quan hệ tiền bạc đứng vững ngay cả khi kết quả chưa hoàn toàn như dự tính."},
+    {"position": 6, "title": "Có thành quả rồi vẫn đừng chi trước ngày mai", "interpretation": "Một khoản tiền về hoặc giai đoạn khó vừa qua đáng để nhẹ lòng, nhưng cảm giác dư dả có thể khiến bạn nhanh chóng tạo nghĩa vụ mới. Nhìn lại phần thiết yếu, phần còn phải thực hiện và khả năng xoay xở giữ niềm vui không biến thành áp lực kế tiếp. Ăn mừng không cần phủ nhận giới hạn."}
+  ],
+  "source": {"file": "64-hoa-thuy-vi-te.json", "reflectionQuestionId": 64, "editorialVersion": "2.0"}
+}

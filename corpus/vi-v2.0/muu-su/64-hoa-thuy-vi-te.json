@@ -1,0 +1,23 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Kế hoạch gần thành vẫn cần vượt chặng cuối",
+    "coreMeaning": "Một dự định đã có người làm, có kết quả thử hoặc gần tới ngày triển khai vẫn còn khoảng cách giữa triển vọng và khả năng vận hành thật. Hãy nhìn kỹ điều kiện cuối, phần phụ thuộc và người chịu trách nhiệm trước khi gọi kế hoạch là hoàn tất. Vị Tế giữ cho hy vọng đi cùng kiểm chứng: chặng dang dở vẫn mở cơ hội sửa đúng điều cần sửa và tạo ra một kết quả khác.",
+    "shadow": "Đà tiến dễ khiến người khởi xướng mở rộng phạm vi, công bố kết quả hoặc ép mọi đầu mối chạy nhanh khi nền chưa khớp. Gần đến đích cũng làm người ta tiếc công đến mức không dám đổi phương án. Kế hoạch trượt ở chặng cuối khi mong hoàn thành quan trọng hơn dữ kiện đang cảnh báo.",
+    "distilledWisdom": "Một dự định chỉ thành khi phần cuối chịu được thực tế."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Mới khởi động, đừng để tham vọng vượt nền", "interpretation": "Khi mục tiêu, nguồn lực hoặc cách phối hợp còn chưa rõ, tạo quá nhiều cam kết ngay từ đầu sẽ khóa kế hoạch vào hình dạng chưa được kiểm chứng. Bắt đầu bằng phần đủ sức làm và quan sát kết quả thật. Quy mô nhỏ đúng lúc cho dự định chỗ để học trước khi phải gánh kỳ vọng lớn."},
+    {"position": 2, "title": "Đang tiến thuận vẫn cần hãm trước quyết định lớn", "interpretation": "Phản hồi tích cực hoặc tiến độ nhanh dễ tạo sức ép phải tiếp tục mở rộng. Dừng lại để kiểm tra giả định, trách nhiệm và điều kiện chuyển giai đoạn giúp bạn biết đà tiến có nền hay chỉ là hứng khởi. Tự kiềm chế bảo vệ quyền sửa kế hoạch trước khi cam kết trở nên đắt giá."},
+    {"position": 3, "title": "Điều kiện chưa đủ thì chưa nên cưỡng triển khai", "interpretation": "Một dự định cần bước chuyển lớn nhưng thiếu người, nguồn lực hoặc cách xử lý phần phụ thuộc không thể được cứu bằng ý chí. Tiếp tục theo cách cũ chỉ đưa điểm yếu sang quy mô mới. Chuẩn bị cho cuộc vượt chặng là tạo đủ phương tiện và năng lực, không phải chờ mọi thứ hoàn hảo."},
+    {"position": 4, "title": "Việc khó cần bền bỉ nhưng phải còn đúng đích", "interpretation": "Tháo một điểm nghẽn lớn hoặc hoàn tất kế hoạch dài hạn có thể cần nhiều vòng làm lại. Sức bền chỉ đáng dùng khi mục tiêu vẫn chính đáng và bằng chứng cho thấy mỗi vòng đang đưa việc tiến lên. Nếu dữ kiện đã bác bỏ nền tảng, cố thêm chỉ bảo vệ quá khứ."},
+    {"position": 5, "title": "Giữ cam kết khiến người khác còn muốn đồng hành", "interpretation": "Ở chặng gần hoàn tất, người khởi xướng tạo lòng tin bằng việc nói đúng tình trạng, nhận phần sai và làm đủ điều đã hứa. Sự nhất quán ấy quy tụ người cùng làm tốt hơn lời tuyên bố chắc thắng. Một kế hoạch đáng tin không cần che phần chưa xong để giữ hình ảnh."},
+    {"position": 6, "title": "Có kết quả rồi vẫn phải khép việc tỉnh táo", "interpretation": "Một lần ra mắt, ký kết hoặc hoàn thành phần khó đáng để vui, nhưng thả lỏng trước khi bàn giao và xử lý phần còn sót dễ làm thành quả mất nền. Ghi nhận cột mốc mà không gọi nó là kết thúc sớm. Niềm vui đúng chỗ giúp lấy sức cho đoạn cuối, không thay đoạn cuối."}
+  ],
+  "source": {"file": "64-hoa-thuy-vi-te.json", "reflectionQuestionId": 64, "editorialVersion": "2.0"}
+}

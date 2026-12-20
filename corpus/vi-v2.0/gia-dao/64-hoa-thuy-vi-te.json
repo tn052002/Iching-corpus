@@ -1,0 +1,23 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà mới cần được sống qua mới thành ổn định",
+    "coreMeaning": "Một lần phân lại trách nhiệm, chuyển sang cách sống mới hoặc vừa giải quyết chuyện căng trong nhà mới chỉ mở ra khả năng ổn định. Mỗi người còn cần thời gian hiểu phần mình, điều chỉnh kỳ vọng và chứng minh nếp mới có thể tồn tại trong ngày thường. Vị Tế khuyên giữ sự kiên nhẫn ở chặng cuối, không gọi một thỏa thuận ban đầu là vấn đề đã hoàn toàn khép lại.",
+    "shadow": "Muốn gia đình yên nhanh dễ khiến một người áp quy tắc, phân vai thay người khác hoặc buộc mọi người tỏ ra đã ổn. Vẻ ngoài trật tự khi đó che sự chưa sẵn sàng và những trách nhiệm còn lệch. Nếp nhà khó bền nếu kết quả được công bố trước khi người sống trong nó thật sự thích nghi.",
+    "distilledWisdom": "Hòa khí thành nếp qua cách mỗi người giữ phần trách nhiệm của mình."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nếp mới chưa rõ, đừng vội đặt thêm quy tắc", "interpretation": "Khi gia đình vừa đổi cách phân việc hoặc bước qua một biến động, thêm nhiều yêu cầu cùng lúc dễ làm mọi người quá tải. Hãy xem phần nào đang được thực hiện và ai còn cần được lắng nghe. Một nền nếp nhỏ nhưng sống được tốt hơn trật tự lớn chỉ tồn tại trên lời nói."},
+    {"position": 2, "title": "Đang muốn thu xếp vẫn nên chậm một nhịp", "interpretation": "Người có trách nhiệm thường muốn giải quyết nhanh chuyện còn dang dở, nhưng quyết định hộ người khác có thể tạo yên lặng thay vì đồng thuận. Dừng lại để hiểu tác động và mức sẵn sàng của từng người giúp việc chung có nền thật. Chậm đúng lúc ngăn sự chu toàn trượt thành kiểm soát."},
+    {"position": 3, "title": "Chưa đủ đồng thuận thì đừng ép thay đổi lớn", "interpretation": "Chuyển nơi ở, đổi cách chăm sóc hoặc phân lại một trách nhiệm dài hạn cần nguồn lực và tiếng nói của người chịu ảnh hưởng. Ép tiến bằng uy quyền chỉ để sớm ổn định sẽ chuyển căng thẳng sang nếp mới. Chuẩn bị kỹ cho thay đổi là phần của trách nhiệm gia đình."},
+    {"position": 4, "title": "Việc nhà khó cần bền bỉ mà không độc đoán", "interpretation": "Sửa một nếp lệch hoặc gây dựng lại cách phối hợp có thể cần nhiều lần trao đổi và điều chỉnh. Kiên trì đáng quý khi mọi người còn được tôn trọng, phần việc rõ hơn và gánh nặng dần công bằng hơn. Giữ nguyên một cách làm gây tổn hại chỉ vì đã theo lâu không phải tận tâm."},
+    {"position": 5, "title": "Giữ phần việc của mình tạo lòng tin trong nhà", "interpretation": "Một lời hứa được làm đủ, một quyết định có hỏi người liên quan và một lỗi được nhận thẳng tạo ảnh hưởng sâu hơn việc luôn nói mình lo cho gia đình. Sự nhất quán giúp người thân biết họ có thể dựa vào đâu. Uy tín trong nhà lớn lên từ trách nhiệm, không từ vai vế."},
+    {"position": 6, "title": "Nhà vừa yên vẫn còn phần cần được chăm", "interpretation": "Một dịp sum họp thuận hoặc giai đoạn bớt căng đáng để mọi người vui, nhưng niềm vui không tự giải quyết việc phân công, khoảng cách hay lời hứa còn bỏ ngỏ. Thừa nhận phần dang dở không phá hòa khí. Nó giúp sự êm ấm không phụ thuộc vào việc ai đó phải im lặng."}
+  ],
+  "source": {"file": "64-hoa-thuy-vi-te.json", "reflectionQuestionId": 64, "editorialVersion": "2.0"}
+}

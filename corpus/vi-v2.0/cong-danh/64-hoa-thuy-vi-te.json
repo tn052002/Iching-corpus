@@ -1,0 +1,23 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gần hoàn tất vẫn phải giữ chất lượng đến cùng",
+    "coreMeaning": "Một dự án sắp bàn giao, vai trò mới đang định hình hoặc mục tiêu nghề nghiệp đã gần đạt vẫn còn những phần quyết định chưa xong. Đây là lúc giữ đầu óc sáng, kiểm tra điều kiện cuối và hoàn thành trách nhiệm thay vì sống trước trong thành quả. Vị Tế nhắc rằng năng lực không chỉ nằm ở khởi đầu mạnh, mà còn ở cách bạn đưa công việc qua chặng cuối còn nhiều biến động.",
+    "shadow": "Thấy đích đến ở gần dễ khiến bạn công bố sớm, nhận thêm việc hoặc xem phần còn lại chỉ là thủ tục. Nóng lòng chứng minh thành công cũng có thể đẩy cả nhóm qua những điều kiện chưa đủ. Uy tín thường không mất ở việc lớn, mà ở khoảnh khắc chủ quan trước khi trách nhiệm thật sự khép lại.",
+    "distilledWisdom": "Công việc chỉ hoàn tất khi kết quả đã đứng vững ngoài lời tuyên bố."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nền chưa vững, đừng vội đưa mình ra trước", "interpretation": "Khi kinh nghiệm, cách phối hợp hoặc tiêu chuẩn công việc còn chưa rõ, nhận vai trò lớn để tạo ấn tượng dễ làm lộ phần chuẩn bị mỏng. Hãy xây một kết quả có thể kiểm chứng và hiểu trách nhiệm cốt lõi trước. Khởi đầu đúng quy mô bảo vệ uy tín tốt hơn một màn xuất hiện quá sớm."},
+    {"position": 2, "title": "Đang có đà vẫn cần hãm để kiểm tra hướng", "interpretation": "Tiến độ nhanh hoặc sự ủng hộ ban đầu không thay thế việc xem lại chất lượng, quyền hạn và người chịu tác động. Chủ động giảm tốc ở một quyết định quan trọng giúp bạn phát hiện phần chưa khớp trước khi cam kết trở nên khó sửa. Tự kiềm chế lúc này là năng lực điều hành, không phải thiếu quyết đoán."},
+    {"position": 3, "title": "Điều kiện chưa đủ thì chưa nên cưỡng ép bước tiến", "interpretation": "Một lần thăng vai trò, đổi hướng nghề hoặc đưa công việc sang giai đoạn mới cần năng lực, sự đồng thuận và cách vận hành tương ứng. Ép tiến bằng cách cũ khi những nền ấy còn thiếu chỉ chuyển rủi ro sang chặng sau. Chuẩn bị cho bước chuyển khác với tự buộc mình phải tiến ngay."},
+    {"position": 4, "title": "Việc khó cần sức bền đi cùng mục tiêu đúng", "interpretation": "Chỉnh một hệ thống yếu, gây dựng lại lòng tin hoặc hoàn tất nhiệm vụ dài hạn hiếm khi có kết quả tức thì. Sự bền bỉ đáng giá khi từng nỗ lực còn phục vụ mục tiêu chính đáng và được kiểm tra bằng thực tế. Kéo dài công việc chỉ để bảo vệ quyết định cũ không phải kiên trì."},
+    {"position": 5, "title": "Giữ lời đến cuối tạo nên uy tín thật", "interpretation": "Khi thành quả đã gần nhìn thấy, cách bạn thực hiện cam kết nhỏ, nhận lỗi và bảo vệ tiêu chuẩn nói nhiều hơn mọi tuyên bố về năng lực. Người khác tin cậy bạn vì lời nói và việc làm còn khớp dưới áp lực. Ánh sáng nghề nghiệp đến từ sự nhất quán, không từ việc tự xưng đã thành công."},
+    {"position": 6, "title": "Mừng kết quả nhưng đừng bỏ quên phần bàn giao", "interpretation": "Một cột mốc đáng được ghi nhận, nhưng hưng phấn quá sớm dễ khiến tài liệu, trách nhiệm còn sót hoặc phản hồi cuối bị xem nhẹ. Hãy để niềm vui đi cùng việc khép phần việc rõ ràng. Thành quả không giảm giá trị vì bạn vẫn tỉnh táo; chính sự tỉnh táo giúp nó thuộc về tập thể lâu hơn."}
+  ],
+  "source": {"file": "64-hoa-thuy-vi-te.json", "reflectionQuestionId": 64, "editorialVersion": "2.0"}
+}
