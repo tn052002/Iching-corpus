@@ -1,8 +1,3 @@
-# Bàn giao vi-v2.0
+# vi-v2.0 · Bắt đầu chuỗi 02–64
 
-- Quẻ: 01 · Thuần Càn
-- Lượt: attempt 0 · NEXT
-- Kết quả biên tập: PASS G1–G10, đủ tám lĩnh vực.
-- Tệp đầu ra: `corpus/vi-v2.0/<domain>/01-thuan-can.json`.
-- Nhật ký: `workflow/vi-v2.0/review-log/01.md`.
-- Điều phối: `finish 01` trả `TOKA_V2_EDITORIAL_ROUND_DONE hex=01`; `pauseAfter=1` đã tắt hàng đợi và được xóa đúng quy trình. Không tự nhận quẻ tiếp theo.
+Đã rà Thuần Càn, đủ 8 JSON và 48 hào. Dùng [bản đọc thử](previews/01-thuan-can.md) để đối chiếu giọng. Đọc yêu cầu G4 bổ sung tại editorial/vi-v2.0/standard.md. Hàng đợi không còn pauseAfter. Tiếp theo Thuần Khôn. Mỗi phiên một quẻ và tám lĩnh vực theo AGENTS.md. Không tự đặt thêm mốc dừng. Giữ nguyên corpus/vi.
