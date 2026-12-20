@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết dừng khi một khoản chi lấn vào tiền thiết yếu",
+    "coreMeaning": "Một khoản chi từng nằm trong khả năng của bạn có thể trở nên quá sức khi nguồn thu hoặc nghĩa vụ thay đổi. Nếu để duy trì khoản ấy bạn phải liên tục dùng đến tiền dành cho những nhu cầu thiết yếu, điều đáng giữ là khả năng trang trải cuộc sống. Dừng đúng lúc giúp bạn còn tiền để xoay xở khi có việc bất ngờ.",
+    "shadow": "Tiếc số tiền đã bỏ ra, bạn dễ chấp nhận chi thêm chỉ để khỏi phải thừa nhận mình đã tính sai. Ngược lại, quyết định dừng chi từ hôm nay cũng không xóa được những khoản bạn đã cam kết thanh toán.",
+    "distilledWisdom": "Cái giá của việc tiếp tục nằm ở những nhu cầu bạn sẽ phải gác lại để có tiền chi thêm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội nhận thêm nghĩa vụ để bù khoản thiếu",
+      "interpretation": "Khi chưa biết lấy đâu ra tiền trang trải các khoản đến hạn, bạn dễ nhận một nghĩa vụ lớn hơn để có tiền ngay. Nếu nguồn thu vẫn vậy, phần phải trả thêm sẽ khiến bạn càng khó xoay xở trong những kỳ sau."
+    },
+    {
+      "position": 2,
+      "title": "Dừng chi thêm vẫn cần giữ phần đã cam kết",
+      "interpretation": "Bạn có quyền từ chối bỏ thêm tiền cho một việc không còn phù hợp. Phần chi phí bạn đã nhận chịu vẫn cần được tính đến, vì người khác có thể đã dựa vào lời cam kết ấy để thu xếp tiền của họ."
+    },
+    {
+      "position": 3,
+      "title": "Tiền đã bỏ ra không buộc bạn phải chi tiếp",
+      "interpretation": "Có những khoản bạn vẫn muốn duy trì chỉ vì dừng lại thì tiếc cả số tiền đã bỏ ra từ trước. Nếu chẳng còn nghĩa vụ phải trả, giá trị bạn nhận được từ lần chi tới mới là điều đáng cân nhắc."
+    },
+    {
+      "position": 4,
+      "title": "Rút khỏi việc chung cần minh bạch về tiền bạc",
+      "interpretation": "Khi bạn ngừng góp tiền, người cùng gánh chi phí cần biết phần nào bạn còn chịu và từ lúc nào họ phải tự thu xếp. Sự rõ ràng ấy giúp họ tránh phải bất ngờ trả thay cả phần từng trông đợi ở bạn."
+    },
+    {
+      "position": 5,
+      "title": "Đừng đợi cạn tiền dự phòng mới thu hẹp chi tiêu",
+      "interpretation": "Khi một khoản chi thường xuyên bắt đầu ăn dần vào tiền dự phòng, bạn vẫn còn quyền chọn khoản nào nên giảm. Đợi đến khi phát sinh việc cấp thiết dễ buộc bạn phải cắt cả những khoản có giá trị lâu dài."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để lần mất tiền trước quyết định mức rủi ro mới",
+      "interpretation": "Nếu bạn chỉ thấy một cơ hội đáng giá khi nó đủ sức bù lại số tiền từng mất, mong muốn gỡ lại vẫn đang dẫn dắt bạn. Khi thôi lấy số tiền cũ làm đích, bạn mới nhìn rõ mình còn chịu được bao nhiêu tổn thất."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "1.1"
+  }
+}

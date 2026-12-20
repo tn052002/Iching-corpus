@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết lùi lại khi chỉ mình bạn muốn gần hơn",
+    "coreMeaning": "Sự gần gũi cần đến mong muốn của cả hai người. Khi người kia đã nói rõ giới hạn của họ, càng cố thuyết phục, bạn càng dễ phải nài xin điều vốn chỉ có ý nghĩa khi được tự nguyện trao đi. Lùi lại giúp bạn giữ lòng tự trọng và dành cho người kia quyền quyết định họ muốn gần bạn đến đâu.",
+    "shadow": "Bạn dễ coi việc theo đuổi đến cùng là bằng chứng của tình yêu. Nhưng nếu bạn im lặng rút đi chỉ để người kia lo sợ mà tìm đến, bạn vẫn đang tìm cách buộc họ đáp lại theo ý mình.",
+    "distilledWisdom": "Biết lùi trong tình yêu là tôn trọng cả lời từ chối của người kia lẫn nhu cầu của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng ép người kia trả lời khi lòng tin đang lung lay",
+      "interpretation": "Khi người kia còn ngờ vực và bạn chưa thể làm sáng tỏ điều khiến họ bất an, thúc ép họ xác nhận tình cảm dễ làm họ thêm dè chừng. Một lời trấn an miễn cưỡng khó đem lại sự gần gũi bạn mong đợi."
+    },
+    {
+      "position": 2,
+      "title": "Điều riêng tư vẫn đáng được giữ kín",
+      "interpretation": "Dù tình cảm có thay đổi, điều người kia từng tin cậy kể riêng với bạn vẫn cần được tôn trọng. Nỗi thất vọng vì hai người không còn gần gũi chẳng cho bạn quyền đem chuyện ấy ra phân trần với người khác."
+    },
+    {
+      "position": 3,
+      "title": "Quen có nhau dễ khiến bạn ngỡ mình còn tin nhau",
+      "interpretation": "Nỗi nhớ một người thường đến rất rõ vào những lúc bạn vẫn quen chia sẻ với họ. Điều đáng phân biệt là bạn còn đủ tin cậy để mở lòng với người ấy hay chỉ thấy trống trải khi thiếu đi sự hiện diện quen thuộc."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ khi bạn không còn muốn tiến xa hơn",
+      "interpretation": "Nếu đã quyết định lùi lại, sự thân mật lúc gần lúc xa dễ khiến người kia tiếp tục chờ đợi. Nói thật về điều bạn còn muốn chia sẻ và giới hạn của mình là cách tôn trọng thời gian lẫn tình cảm của họ."
+    },
+    {
+      "position": 5,
+      "title": "Lùi lại trước khi mong đợi biến thành oán trách",
+      "interpretation": "Khi phải liên tục bỏ qua điều mình cần để đổi lấy chút gần gũi, bạn có lý do để lùi lại. Bạn còn có thể chọn khoảng cách phù hợp trong lúc cả hai vẫn đủ thiện chí để lắng nghe nhau."
+    },
+    {
+      "position": 6,
+      "title": "Bạn được tự do khi thôi chờ người kia tiếc nuối",
+      "interpretation": "Nếu vẫn mong người ấy một ngày nhận ra đã bỏ lỡ cơ hội ở bên bạn, lòng bạn còn phụ thuộc vào cách họ nhìn mình. Bạn thực sự bước ra khỏi sự chờ đợi ấy khi niềm vui riêng chẳng còn cần người kia chứng kiến."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "1.1"
+  }
+}

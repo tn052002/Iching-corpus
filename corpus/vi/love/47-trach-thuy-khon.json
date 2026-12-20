@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn không còn sức để chiều lòng nhau",
+    "coreMeaning": "Có lúc bạn đã giải thích nhiều lần mà hai người vẫn thấy xa nhau. Phần sức ít ỏi còn lại dễ bị tiêu vào những lời trấn an cho người kia yên lòng. Điều đáng giữ là sự chân thành, kể cả khi bạn chỉ đủ sức nói rõ mình còn muốn gần gũi đến đâu. Người kia cần biết điều ấy để tự quyết định họ có muốn tiếp tục hay không.",
+    "shadow": "Cảm giác không được lắng nghe dễ khiến bạn nói điều người kia muốn nghe cho cuộc căng thẳng mau qua. Bạn được yên một lúc, còn họ lại dựa vào lời ấy để chờ đợi một sự gắn bó vượt quá điều bạn muốn trao.",
+    "distilledWisdom": "Đừng đổi sự thành thật về tình cảm lấy vài phút yên lòng cho cả hai."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhiều lần hiểu lầm nhau dễ khiến bạn thôi bày tỏ",
+      "interpretation": "Khi cứ nói đến điều mình cần là lại bị hiểu lầm, bạn dễ tin rằng chẳng ai hiểu nổi mình. Khoảng cách còn lớn thêm khi bạn coi mọi dịp gần gũi đều vô ích trước cả khi biết người kia có sẵn lòng lắng nghe hay không."
+    },
+    {
+      "position": 2,
+      "title": "Được chăm lo đủ đầy vẫn có thể thấy gò bó",
+      "interpretation": "Khi người kia dành cho bạn nhiều tiện nghi, bạn dễ thấy mình có bổn phận phải vui và đáp lại mọi mong muốn của họ. Sự biết ơn trở thành sức ép nếu bạn ngại nói cả những điều khiến mình không thoải mái khi ở bên nhau."
+    },
+    {
+      "position": 3,
+      "title": "Nỗi cô đơn dễ khiến bạn tin người từng thất hứa",
+      "interpretation": "Một lời ngỏ ý ở bên có sức nặng đặc biệt khi bạn đã phải chịu đựng cô đơn quá lâu. Nếu người ấy thường biến mất lúc bạn cần, sự có mặt hôm nay chưa đủ để bạn giao cho họ niềm tin một lần nữa."
+    },
+    {
+      "position": 4,
+      "title": "Một lời hứa cũ khiến bạn khó nói thật lòng",
+      "interpretation": "Khi tình cảm đã khác với điều từng bày tỏ, bạn dễ chần chừ vì sợ mang tiếng phụ lời. Có những mong đợi hai người cần thời gian để cùng nhìn lại. Sự chân thành nằm ở chỗ bạn không nuôi thêm hy vọng mình biết khó thành trong lúc ấy."
+    },
+    {
+      "position": 5,
+      "title": "Có quyền chọn đi hay ở vẫn khó lấy lại lòng tin",
+      "interpretation": "Dù bạn là người định đoạt chuyện đi hay ở, bạn vẫn không thể buộc người kia tin mình. Nếu lòng tin từng bị tổn thương, mỗi lần bạn tôn trọng lời từ chối của họ, kể cả khi điều ấy trái ý bạn, đều có giá trị hơn một lời đòi hỏi được tin."
+    },
+    {
+      "position": 6,
+      "title": "Sợ bị tổn thương có thể giữ bạn trong cảnh thấp thỏm",
+      "interpretation": "Nếu từng đau vì mở lòng, bạn dễ giữ khoảng cách ngay cả khi muốn gần hơn. Cứ để người kia phải đoán tình cảm của bạn cũng khiến bạn mãi đoán lòng họ. Điều đáng cân nhắc là cách họ đón nhận sự chân thành của bạn hôm nay."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "1.1"
+  }
+}

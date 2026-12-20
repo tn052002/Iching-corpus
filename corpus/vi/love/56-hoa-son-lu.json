@@ -1,0 +1,51 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn chưa biết mình có chỗ nào trong lòng người ấy",
+    "coreMeaning": "Có những lúc bạn không còn dựa được vào những dấu hiệu thân quen để biết hai người gần nhau đến đâu. Bạn nhớ người ấy nhưng lại ngại mình là người mong gặp nhiều hơn. Bạn vẫn có quyền bày tỏ nỗi nhớ và để người kia tự chọn cách đáp lại. Sự tự trọng nằm cả trong cách bạn đón nhận một câu trả lời khác điều mình mong.",
+    "shadow": "Để tỏ ra mình chẳng cần ai, bạn lạnh nhạt đúng lúc muốn được gần gũi nhất. Người kia chỉ thấy bạn lùi xa. Càng cố giữ thế chủ động bằng cách che giấu tình cảm, bạn càng khó biết họ thực lòng muốn gì.",
+    "distilledWisdom": "Bạn vẫn giữ được lòng tự trọng khi nói thật tình cảm mà chưa biết người kia sẽ đáp lại ra sao."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một cử chỉ vụng về chưa nói hết lòng người",
+      "interpretation": "Khi chưa yên lòng về tình cảm của người ấy, bạn dễ tính xem ai chủ động nhiều hơn sau mỗi lần gặp. Mải phân hơn thiệt từng cử chỉ, bạn dễ bỏ qua cách họ vẫn dành thời gian cho bạn khi rất bận."
+    },
+    {
+      "position": 2,
+      "title": "Một lời hẹn đáng tin cho cả hai khoảng riêng",
+      "interpretation": "Khi chưa quen với nhịp sống của nhau, biết người ấy sẽ giữ hẹn giúp bạn yên tâm lo việc riêng. Sự tin cậy ấy lớn dần khi cả hai đều báo cho nhau biết nếu phải lỡ hẹn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng chuyện riêng của người ấy để thắng một cuộc cãi vã",
+      "interpretation": "Người ấy từng kể bạn nghe điều họ ngại nhất vì tin rằng ở bên bạn, họ được phép yếu lòng. Đem điều đó ra để giành phần đúng dễ khiến họ khép lại ngay cả khi hai người đã làm hòa."
+    },
+    {
+      "position": 4,
+      "title": "Được chăm chút mà vẫn thấy xa nhau",
+      "interpretation": "Người ấy lo cho bạn đủ đầy, còn điều bạn mong nhất lại là được nghe họ nói về lòng mình. Trước khi cho rằng mình đã yêu nhầm người, bạn cần nhận ra sự khác biệt giữa được chăm lo và được chia sẻ tâm tình."
+    },
+    {
+      "position": 5,
+      "title": "Đổi một nếp riêng để có thời gian bên nhau",
+      "interpretation": "Nhường một phần giờ riêng cho nhau đáng quý khi nhờ đó cả hai có lúc thảnh thơi trò chuyện. Nếu cứ một người phải bỏ mọi dự định để người kia tiện gặp, sự nhường nhịn đã đi quá xa."
+    },
+    {
+      "position": 6,
+      "title": "Được yêu thương dễ khiến bạn coi nhẹ lời hứa",
+      "interpretation": "Sau những lần được người ấy bỏ qua, bạn dễ tin rằng mình thất hứa thêm lần nữa họ vẫn sẽ thương. Khi lời bạn nói dần mất giá trị, người từng hết lòng với bạn cũng khó còn yên tâm tính chuyện chung."
+    }
+  ],
+  "source": {
+    "file": "56-hoa-son-lu.json",
+    "reflectionQuestionId": 56,
+    "editorialVersion": "1.1"
+  }
+}

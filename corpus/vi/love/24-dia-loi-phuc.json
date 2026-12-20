@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tìm lại sự gần gũi bằng một lời thật lòng",
+    "coreMeaning": "Có lúc hai người vẫn chuyện trò đều đặn mà bạn đã thôi nói về những điều thực sự khiến mình vui buồn. Sự gần gũi có thể bắt đầu trở lại từ một lần bạn dám nói điều vẫn giấu vì sợ mất lòng. Điều đáng quý là cả hai còn muốn nghe nhau, kể cả khi câu trả lời khác với điều mình mong đợi.",
+    "shadow": "Nhớ cảm giác được yêu lúc ban đầu, bạn dễ chiều theo người ấy để có lại những ngày êm đẹp. Nếu trước đây chính bạn đã phải giấu bao điều để giữ sự êm đẹp ấy, càng cố làm như xưa bạn càng thấy mình xa cách.",
+    "distilledWisdom": "Hai người có dịp gần nhau trở lại khi điều từng phải giấu đã có thể nói ra."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói lại cho đúng điều bạn muốn trong tình yêu",
+      "interpretation": "Một lời thuận miệng dễ khiến người ấy tưởng bạn đã sẵn lòng gắn bó hơn. Khi nhận ra lời mình vừa nói đi xa hơn tình cảm thật, bạn càng sớm nói rõ, người ấy càng ít phải dựa vào một lời hứa ngoài ý bạn."
+    },
+    {
+      "position": 2,
+      "title": "Điều khiến bạn muốn mở lòng lần nữa",
+      "interpretation": "Sau một lần làm người ấy buồn, bạn dễ nhận lời cả những điều mình không muốn để bù đắp. Nhớ lại cảm giác được thương khi chính mình dám nói thật giúp bạn dành cho cả hai quyền nói ra mong muốn riêng."
+    },
+    {
+      "position": 3,
+      "title": "Sau mỗi lần làm lành, bạn hiểu thêm điều gì về mình?",
+      "interpretation": "Nếu cứ sợ người ấy rời xa là bạn im lặng, chuyện khiến bạn buồn dễ lặp lại sau mỗi lần làm lành. Hai người đã có cơ hội hiểu nhau hơn khi bạn nhận ra nỗi sợ ấy sớm hơn và dám kể cả phần mình thường giấu."
+    },
+    {
+      "position": 4,
+      "title": "Bạn có quyền thôi thử lòng người mình thương",
+      "interpretation": "Dù mọi người quanh bạn đều cho rằng phải tỏ ra hờ hững mới biết ai thật lòng, sự lạnh nhạt dễ khiến người ấy tin bạn muốn rời xa. Bạn vẫn có quyền bày tỏ tình cảm trước dù chẳng ai tán thành."
+    },
+    {
+      "position": 5,
+      "title": "Lòng tin trở lại từ cách bạn đón nhận lời từ chối",
+      "interpretation": "Nếu từng khiến người ấy khó xử vì cứ nài nỉ, lời xin lỗi của bạn được kiểm chứng trong những lần họ nói không. Khi bạn vẫn đối xử ân cần dù không được như ý, người ấy mới có cơ sở để tin lời bạn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng lấy tình cảm ngày trước thay câu trả lời hôm nay",
+      "interpretation": "Khi người ấy đã nói rõ họ muốn dừng lại, bạn dễ bám vào những lần họ từng mong được gần bạn. Cứ tin rằng mình hiểu lòng họ hơn chính họ khiến bạn biến nỗ lực hàn gắn thành sức ép."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "1.1"
+  }
+}

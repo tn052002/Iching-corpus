@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Con đường bạn chọn đang đòi ai trả giá?",
+    "coreMeaning": "Có những dự định bạn theo đuổi được suốt nhiều năm vì một người khác cứ lùi kế hoạch của họ lại. Khi sự nhường bước đã vượt quá điều họ từng nhận lời, bạn cần thay đổi phần dự định đang buộc họ chờ. Quyền chọn đường đi của mình đi cùng trách nhiệm gánh lấy những đánh đổi do lựa chọn ấy tạo ra.",
+    "shadow": "Nhận ra người khác đã hy sinh nhiều, bạn dễ nghĩ mình phải từ bỏ cả hướng đi mới công bằng. Một quyết định lớn vì áy náy vẫn có thể bỏ sót điều họ thực sự cần lấy lại, kể cả quyền tự định đoạt thời gian của mình.",
+    "distilledWisdom": "Một hướng đi đáng theo đuổi cần chừa cho người đồng hành quyền chọn lấy cuộc đời họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ giới hạn ngay từ lần đầu đi ngược điều mình tin",
+      "interpretation": "Khi một cơ hội đòi bạn nhượng bộ một giá trị mình muốn sống theo, điều đáng ngại là lần sau bạn sẽ dễ lấy lần này làm tiền lệ. Bạn vẫn kịp rút lại một nhượng bộ nhỏ mà không phải phủ nhận cả con đường đã chọn."
+    },
+    {
+      "position": 2,
+      "title": "Một lần chậm bước chưa đáng để từ bỏ cả ước nguyện",
+      "interpretation": "Khi bạn lỡ một mốc tự đặt ra, điều cần điều chỉnh có khi chỉ là khoảng thời gian dành cho dự định ấy. Tự gạt mình khỏi con đường còn muốn đi vì một lần trễ hẹn là cái giá quá lớn cho một sai lệch nhỏ."
+    },
+    {
+      "position": 3,
+      "title": "Có những cơ hội đã qua trong lúc bạn nhường bước",
+      "interpretation": "Khi trở lại với hướng đi từng gác lại vì người khác, bạn có thể nhận ra mình vẫn tiếc một cơ hội đã qua hẳn. Đừng vội cho rằng chỉ cần thu xếp lại thời gian là đã giải quyết được nỗi ấm ức tích tụ suốt những năm phải chờ đợi."
+    },
+    {
+      "position": 4,
+      "title": "Đổi hướng mà vẫn giữ sự ngay thẳng với người đồng hành",
+      "interpretation": "Khi một cam kết cũ cản trở hướng đi bạn muốn chọn, điều đáng theo đến cùng là làm rõ mình thực sự đã hứa gì và người khác đã dựa vào đó để quyết định ra sao. Đừng kể lại lời hứa theo cách thuận tiện cho cuộc đổi hướng của mình."
+    },
+    {
+      "position": 5,
+      "title": "Khi bạn có quyền định đoạt một bước ngoặt chung",
+      "interpretation": "Nếu tiếng nói của bạn có sức nặng nhất trong một lựa chọn ảnh hưởng đến nhiều năm sắp tới, đừng chỉ tính cơ hội mở ra cho mình. Dự định người khác phải từ bỏ cũng đáng được cân nhắc như dự định bạn muốn theo đuổi."
+    },
+    {
+      "position": 6,
+      "title": "Mỗi lần hẹn lại, bạn còn bao nhiêu lựa chọn?",
+      "interpretation": "Khi bạn đã nhiều lần nhận ra con đường hiện tại đang lấy hết thời gian dành cho điều mình coi trọng, lời tự nhủ “sau này vẫn kịp” rất dễ đánh lừa bạn. Có những lối rẽ chỉ còn mở trong một quãng đời nhất định."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "1.1"
+  }
+}

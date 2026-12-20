@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Yêu nhiều không cho bạn quyền quyết thay cả hai",
+    "coreMeaning": "Bạn biết mình đã dành bao nhiêu tình cảm cho một người. Điều ấy cho bạn cơ sở để nói rõ mình mong hai người gắn bó đến đâu. Còn người kia có muốn tiến xa như vậy hay không, chỉ họ mới trả lời được. Tình cảm của bạn vẫn có giá trị ngay cả khi hai người chưa cùng một mong muốn.",
+    "shadow": "Sợ gây sức ép, bạn dễ bảo rằng với mình thế nào cũng được. Nếu thật lòng bạn mong một sự gắn bó rõ ràng, câu nói ấy khiến người kia tưởng điều họ đang dành cho bạn đã đủ.",
+    "distilledWisdom": "Bạn có quyền nói trọn mong muốn của mình và người kia có quyền trả lời bằng ý muốn của họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi chưa biết cách an ủi, để người kia chỉ cho bạn",
+      "interpretation": "Trước một nỗi buồn bạn chưa từng trải, cách bạn vẫn dùng để tự khuây khỏa chưa chắc giúp người kia dễ chịu hơn. Chịu nghe họ nói mình cần gì giúp bạn tránh biến sự quan tâm thành áp lực phải mau vui trở lại."
+    },
+    {
+      "position": 2,
+      "title": "Được yêu vì dễ tính, bạn vẫn có quyền nói khác",
+      "interpretation": "Thật dễ chịu khi nghe người kia nói ở bên bạn họ thấy nhẹ lòng. Nhưng nếu bạn bắt đầu giấu mọi điều khiến mình khó chịu để giữ lời khen ấy, họ sẽ ngày càng ít biết về con người thật của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Từng hiểu đúng ý nhau vẫn có lúc đoán sai",
+      "interpretation": "Có lần bạn nhận ra người kia muốn được gần gũi dù họ chưa nói thành lời. Kỷ niệm ấy dễ khiến bạn quá tin vào khả năng đoán ý của mình. Mong muốn họ bày tỏ hôm nay đáng tin hơn điều bạn nhớ về lần trước."
+    },
+    {
+      "position": 4,
+      "title": "Lắng nghe thể hiện ở cách bạn gần gũi",
+      "interpretation": "Khi người kia nói một cách bày tỏ tình cảm khiến họ ngượng, bạn dễ phân trần rằng mình chỉ muốn họ vui. Họ biết lời mình có trọng lượng đến đâu qua cách bạn bày tỏ tình cảm trong những lần gặp sau."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lời từ chối ngay cả khi người kia phật ý",
+      "interpretation": "Khi người kia tiếp tục đòi hỏi sự thân mật dù bạn đã nói rõ mình không muốn, bạn có quyền dừng lại. Nỗi sợ làm họ thất vọng dễ khiến bạn nhượng bộ cả điều mình cần để thấy an toàn bên nhau."
+    },
+    {
+      "position": 6,
+      "title": "Muốn người kia nói thật, để ý cách bạn đón nhận lời thật",
+      "interpretation": "Nếu mỗi lần người kia nói điều trái ý, bạn lại đem tình cảm của họ ra chất vấn, nói thật trở thành một việc đầy rủi ro. Phần bạn làm được là để họ nói khác mình mà không phải chứng minh họ còn yêu."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lời với mình cả khi chẳng ai biết",
+    "coreMeaning": "Khi bạn tự nhủ sẽ thay đổi, điều đáng nhìn lại là cách bạn phản ứng mỗi lần thói quen cũ trỗi dậy. Nếu đã nhận ra mình hay gạt đi lời góp ý, việc chịu nghe hết một điều khó nghe cho bạn lý do để tin vào quyết tâm của mình. Cả những lần bạn vẫn phản ứng như cũ cũng cần được nhìn nhận thành thật.",
+    "shadow": "Thừa nhận khuyết điểm đôi khi đem lại cảm giác nhẹ nhõm đến mức bạn tưởng mình đã đổi khác. Bạn được tiếng biết nhìn lại mình, còn người từng góp ý vẫn phải dè chừng phản ứng của bạn mỗi khi họ muốn nói thật.",
+    "distilledWisdom": "Bạn có thêm lý do để tin mình mỗi lần cách bạn phản ứng gần hơn với điều bạn muốn sửa."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Phân biệt mong muốn sửa mình với mong muốn hết áy náy.",
+      "interpretation": "Sau một lần cư xử khiến mình ân hận, bạn dễ tự hứa sẽ thay đổi để lòng nhẹ đi. Nếu vừa hết áy náy bạn đã thấy chẳng cần sửa gì nữa, điều bạn muốn xoa dịu từ đầu là cảm giác có lỗi."
+    },
+    {
+      "position": 2,
+      "title": "Thừa nhận mình đang phòng thủ giúp người góp ý dễ nói thật.",
+      "interpretation": "Khi nhận ra mình đang cố cãi cho thắng, nói thật rằng bạn thấy khó tiếp nhận lời chê có thể làm dịu cuộc trò chuyện. Người góp ý dễ tự nguyện nói thêm điều họ nhận thấy khi bạn chịu lắng nghe dù còn tự ái."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để hứng thú quyết định lời hứa với chính mình.",
+      "interpretation": "Có ngày bạn rất muốn rèn một thói quen, có ngày bạn thấy chán dù vẫn đủ sức làm. Mỗi lần giữ được phần mình đã hứa trong một ngày như thế, bạn hiểu rằng mình có thể tin vào quyết định lúc tỉnh táo."
+    },
+    {
+      "position": 4,
+      "title": "Thôi chiều lòng người khác khi bạn có trách nhiệm mới.",
+      "interpretation": "Khi thói quen chiều lòng người khác khiến bạn bỏ bê trách nhiệm mới, một lời từ chối thành thật có thể làm thay đổi cách người quen nhìn bạn. Điều cần phân biệt là bạn đang giữ sức cho việc mình phải lo hay chỉ muốn tránh phần khó."
+    },
+    {
+      "position": 5,
+      "title": "Công bằng cả khi bạn là người mắc lỗi.",
+      "interpretation": "Nếu bạn vẫn mong người khác nhận lỗi mà đến lượt mình lại luôn tìm cớ, người đối diện khó tin rằng bạn muốn hiểu chuyện cho công bằng. Giữ cùng một tiêu chuẩn cho mình và người khác giúp cả hai dễ tự nguyện nhận phần sai."
+    },
+    {
+      "position": 6,
+      "title": "Lần phản ứng tiếp theo nói rõ bạn đã thay đổi đến đâu.",
+      "interpretation": "Sau khi bình tĩnh lại, bạn dễ tin rằng mình đã biết kiềm chế. Khi chạm đúng điều từng khiến bạn nổi nóng, việc bạn có còn trút giận lên người khác hay không mới cho thấy lời tự nhận ấy đúng đến đâu."
+    }
+  ],
+  "source": {
+    "file": "61-phong-trach-trung-phu.json",
+    "reflectionQuestionId": 61,
+    "editorialVersion": "1.1"
+  }
+}

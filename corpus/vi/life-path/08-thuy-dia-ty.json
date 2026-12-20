@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Người đi cùng giúp bạn sống gần hơn với điều mình tin",
+    "coreMeaning": "Đôi khi bạn chỉ dám chọn một lối sống ít người quanh mình theo đuổi sau khi gặp người cũng coi trọng điều ấy. Có người cùng chia sẻ những đánh đổi giúp bạn vững lòng hơn ở các bước ngoặt. Dù đi cùng nhau bao lâu, bạn vẫn cần biết vì sao cuộc sống ấy đáng để mình dành nhiều năm theo đuổi.",
+    "shadow": "Nỗi sợ phải đi một mình dễ khiến bạn lấy đích đến của những người thân thiết làm đích đến của mình. Đến khi họ đổi hướng, bạn mới thấy bao nhiêu dự định của mình chỉ nhằm giữ cho mọi người ở bên nhau.",
+    "distilledWisdom": "Người đồng hành đáng quý giúp bạn vững lòng với hướng đi mà chính bạn thấy đáng theo đuổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhìn cách người đồng hành giữ điều họ coi trọng qua năm tháng",
+      "interpretation": "Một lời tâm sự về ước nguyện chung dễ khiến bạn thấy mình đã gặp người cùng chí hướng. Qua những lần phải từ bỏ một điều có lợi trước mắt để giữ cách sống đã chọn, bạn mới hiểu họ thực lòng coi trọng điều ấy đến đâu."
+    },
+    {
+      "position": 2,
+      "title": "Một hướng đi bạn tự nguyện chọn lại",
+      "interpretation": "Khi cùng quý một lối sống, bạn và những người đồng hành ít phải thuyết phục nhau rằng những điều mình từ bỏ là xứng đáng. Dấu hiệu rõ nhất là nếu được tự do chọn lại, bạn vẫn muốn dành những năm tới cho lối sống ấy."
+    },
+    {
+      "position": 3,
+      "title": "Ai phải trả giá cho lý tưởng của người bạn định đi cùng?",
+      "interpretation": "Bạn dễ bị cuốn hút bởi người dám đánh đổi nhiều thứ để sống theo lý tưởng. Nếu họ thường bỏ mặc những người từng trông cậy ở mình để được tự do, đi theo họ có thể khiến bạn xa dần lối sống có trách nhiệm mà mình quý trọng."
+    },
+    {
+      "position": 4,
+      "title": "Người đi lối khác vẫn có thể cùng bạn giữ một lý tưởng",
+      "interpretation": "Hai người cùng coi trọng sự tự do đôi khi lại chọn những nhịp sống rất khác nhau. Gặp gỡ người đi lối khác giúp bạn thấy thêm cách sống đúng với điều mình tin mà không cần từ bỏ những cam kết mình muốn giữ."
+    },
+    {
+      "position": 5,
+      "title": "Để người khác tự nguyện cùng bạn đi xa",
+      "interpretation": "Khi bạn sẵn lòng đón cả những người chỉ muốn đi chung một quãng, họ có thể nói thật về dự định lâu dài của mình. Người chọn đi tiếp với bạn cũng hiểu rằng họ được quý trọng ngay cả khi muốn rẽ sang hướng khác."
+    },
+    {
+      "position": 6,
+      "title": "Muốn đi cùng nhau chưa đủ để chọn một tương lai chung",
+      "interpretation": "Bạn và người đồng hành có thể cùng muốn thay đổi cuộc sống nhưng mỗi người lại hình dung một tương lai khác. Nếu cả hai né tránh chuyện ai phải từ bỏ điều gì và bất đồng sẽ được giải quyết ra sao, những dự định chung dễ mất phương hướng."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "1.1"
+  }
+}

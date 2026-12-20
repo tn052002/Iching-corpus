@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm tròn phần mình trong lúc chờ đợi",
+    "coreMeaning": "Có những kết quả bạn chưa thể hứa vì còn phụ thuộc vào phần việc của người khác. Nhưng bạn vẫn biết mình cần chuẩn bị những gì để công việc có thể tiếp tục. Khi trở ngại được tháo gỡ, đừng để mọi người phải chờ thêm vì một việc bạn làm được ngay từ hôm nay.",
+    "shadow": "Nỗi sợ phải chịu trách nhiệm về kết quả dễ khiến bạn đòi thêm thời gian cho chắc. Khi điều từng khiến công việc phải dừng đã được giải quyết mà bạn vẫn ngại nhận phần quyết định của mình, người khác lại phải chờ bạn.",
+    "distilledWisdom": "Bạn đã dùng tốt thời gian chờ khi công việc có thể tiếp tục ngay lúc trở ngại được tháo gỡ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội hứa điều bạn chưa đủ sức làm",
+      "interpretation": "Khi chưa cần ấn định ngày hoàn tất, bạn có thời gian để biết công việc thực sự đòi hỏi những gì. Một lời hứa sớm cho yên lòng người khác dễ đặt uy tín của bạn vào thế khó."
+    },
+    {
+      "position": 2,
+      "title": "Phân biệt lời giục với cảnh báo chậm tiến độ",
+      "interpretation": "Có người sốt ruột vì chưa thấy kết quả. Có người thấy trước một chỗ chậm trễ sẽ khiến công việc của cả nhóm đình trệ. Điều đáng để bạn điều chỉnh kế hoạch là trở ngại họ chỉ ra được, dù lời góp ý có khó nghe."
+    },
+    {
+      "position": 3,
+      "title": "Lời hứa của bạn có thể làm khó cả người khác",
+      "interpretation": "Khi bạn nhận một thời hạn dựa vào phần việc chưa ai đồng ý đảm đương, người khác có thể dựa vào lời hứa ấy để sắp xếp công việc của họ. Một điều còn bỏ ngỏ đã thành rủi ro chung từ lúc bạn nhận lời."
+    },
+    {
+      "position": 4,
+      "title": "Biết dừng khi càng làm càng sai",
+      "interpretation": "Nếu một sai sót đang lan sang những phần việc khác, cố làm tiếp để chứng minh mình vẫn kịp hạn chỉ khiến công sửa chữa tăng thêm. Tạm dừng phần đang gây sai hỏng giúp bạn giữ được những kết quả còn dùng được."
+    },
+    {
+      "position": 5,
+      "title": "Niềm vui trong phần việc đang làm",
+      "interpretation": "Khi mải chờ một kết quả lớn, bạn dễ xem những việc thường ngày là chuyện làm cho qua. Một phần việc được làm chu đáo vẫn có ích cho người nhận, và bản thân bạn cũng có quyền vui vì đã làm tốt."
+    },
+    {
+      "position": 6,
+      "title": "Người hợp sức với bạn có thể đến bất ngờ",
+      "interpretation": "Một người ngoài dự tính đôi khi nhận ra cách giải quyết chỗ công việc đang vướng. Khi hiểu rõ kết quả cần đạt và phần mình còn thiếu, bạn dễ nhận ra giá trị của lời đề nghị hợp tác ấy."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "1.1"
+  }
+}

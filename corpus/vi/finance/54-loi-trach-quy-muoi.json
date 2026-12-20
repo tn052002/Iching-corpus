@@ -1,0 +1,51 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cái giá lâu dài của một khoản tiền vừa sức hôm nay",
+    "coreMeaning": "Một cơ hội hấp dẫn dễ khiến bạn nhận lời ngay khi thấy mình lo được khoản tiền đầu tiên. Nhưng nếu còn phải góp thêm hoặc chi trả thường xuyên, bạn cần tính đến cả những tháng thu nhập giảm. Cam kết vừa sức là cam kết bạn vẫn giữ được mà không phải cắt vào tiền dành cho nhu cầu thiết yếu.",
+    "shadow": "Khi quá mong được hưởng một lợi ích trước mắt, bạn dễ lấy tháng dư dả nhất để tính sức mình. Chỉ cần nguồn thu giảm, khoản tiền từng có vẻ nhỏ đã chiếm gần hết phần bạn dành để phòng khi có việc bất ngờ.",
+    "distilledWisdom": "Sức gánh một nghĩa vụ tài chính nằm ở phần thu nhập còn lại sau những chi phí thiết yếu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đóng góp ít nhưng đều trong khả năng của mình",
+      "interpretation": "Khi số tiền dư còn ít, một phần đóng góp nhỏ mà bạn giữ được đều đặn vẫn có ích cho khoản chi chung. Bạn vừa làm tròn phần mình vừa giữ được tiền cho những chi phí không thể hoãn."
+    },
+    {
+      "position": 2,
+      "title": "Giữ giới hạn góp tiền khi chưa rõ phần phải bù",
+      "interpretation": "Nếu chưa biết ai sẽ gánh khoản thiếu hụt, số tiền góp ban đầu chưa cho bạn biết mình có thể mất bao nhiêu. Giữ giới hạn ở mức tổn thất bạn chịu được giúp bạn còn khả năng xoay xở khi phát sinh chi phí."
+    },
+    {
+      "position": 3,
+      "title": "Đừng gánh phần lỗ quá sức để được chia lời",
+      "interpretation": "Vì sợ mất cơ hội có thêm thu nhập, bạn dễ chấp nhận gánh phần lớn khoản lỗ trong khi chỉ được hưởng một phần nhỏ tiền lời. Nếu phải dùng cả tiền sinh hoạt để bù, cái giá để tham gia đã quá sức bạn."
+    },
+    {
+      "position": 4,
+      "title": "Hạn chót không quyết định khả năng chi trả",
+      "interpretation": "Khi thời gian nhận ưu đãi sắp hết, bạn dễ tiếc số tiền được giảm hơn là cân nhắc số tiền phải chi. Chờ qua cơn sốt ruột giúp bạn thấy rõ khoản chi ấy có đáng để mình bớt tiền ở những việc khác hay không."
+    },
+    {
+      "position": 5,
+      "title": "Sự dư dả khó nhìn ra từ mức chi tiêu",
+      "interpretation": "Một người chi tiêu giản dị vẫn có thể lo đủ các khoản đến hạn và còn tiền dự phòng. Khả năng tự trang trải khi thu nhập giảm cho thấy sức vững vàng về tài chính của bạn rõ hơn những món đồ đắt tiền."
+    },
+    {
+      "position": 6,
+      "title": "Lời hứa chi trả mất chỗ dựa khi nguồn tiền đã cạn",
+      "interpretation": "Khi nguồn tiền để thực hiện một lời hứa chi trả đã cạn, con số ghi trong thỏa thuận vẫn còn nguyên. Nếu tính cả số ấy vào tiền sẵn có, bạn dễ nhận thêm những khoản phải trả mà mình không có tiền trang trải."
+    }
+  ],
+  "source": {
+    "file": "54-loi-trach-quy-muoi.json",
+    "reflectionQuestionId": 54,
+    "editorialVersion": "1.1"
+  }
+}

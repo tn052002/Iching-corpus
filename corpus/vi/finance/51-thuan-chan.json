@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khoản thiếu hụt bất ngờ cho thấy sức chịu đựng tài chính",
+    "coreMeaning": "Khi một khoản tiền về trễ cũng đủ làm bạn lỡ nhiều khoản phải trả, điều đáng lo còn nằm ở cách bạn sắp xếp chi tiêu lâu nay. Có thể bạn đã dành gần hết số tiền dự tính sẽ có cho những nghĩa vụ khó hoãn. Khoảng dư sau các khoản bắt buộc cho biết bạn còn xoay xở được đến đâu nếu thu nhập không về đúng lúc.",
+    "shadow": "Bạn dễ coi chuyện thiếu tiền đã qua ngay khi nhận đủ khoản đang chờ. Cảm giác nhẹ nhõm ấy khiến bạn quên rằng chỉ cần một lần lệch hẹn nữa, những khoản chi thiết yếu cũng có thể bị ảnh hưởng.",
+    "distilledWisdom": "Khả năng xoay xở của bạn lộ rõ nhất khi tiền chưa về mà các khoản phải trả đã đến hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nỗi lo nhắc bạn tính kỹ phần tiền thực có",
+      "interpretation": "Một khoản chi ngoài dự tính dễ khiến bạn tưởng mình không còn đủ tiền trang trải. Nỗi lo ấy có ích khi bạn biết phân biệt số tiền đang có với phần thực sự còn được dùng sau khi tính đủ các khoản phải trả."
+    },
+    {
+      "position": 2,
+      "title": "Đừng mạo hiểm thêm chỉ để bù lại số tiền vừa mất",
+      "interpretation": "Sau một lần hụt tiền, bạn dễ chấp nhận rủi ro mà lúc bình thường bạn sẽ từ chối, chỉ vì muốn bù lại thật nhanh. Số tiền đã mất không làm tăng khả năng chịu thêm tổn thất của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Chần chừ khi đã rõ thiếu hụt khiến bạn ít đường xoay xở",
+      "interpretation": "Khi đã biết số tiền hiện có khó đủ cho những khoản sắp đến hạn, bạn dễ trì hoãn vì ngại cắt giảm. Càng để những khoản chi còn hoãn được trở thành nghĩa vụ phải trả, bạn càng khó dành đủ tiền cho nhu cầu thiết yếu."
+    },
+    {
+      "position": 4,
+      "title": "Xoay đủ tiền đến hạn chưa giải quyết được cảnh chi vượt thu",
+      "interpretation": "Nếu lần nào đến hạn bạn cũng phải dùng trước phần thu nhập dành cho kỳ sau, xoay tiền nhanh hơn chỉ giúp bạn qua được một lần. Chỗ cần điều chỉnh là khoảng chênh kéo dài giữa khoản chi thường xuyên và nguồn thu thực tế."
+    },
+    {
+      "position": 5,
+      "title": "Giữ phần tiền thiết yếu giữa nhiều khoản chi bất ngờ",
+      "interpretation": "Khi nhiều khoản phát sinh liên tiếp, bạn dễ ưu tiên khoản nào bị thúc giục nhiều nhất. Nếu bạn dồn hết tiền cho việc ấy, những nhu cầu căn bản lại thiếu phần. Mức thiệt hại khi chậm trả đáng cân nhắc hơn sức ép của người đang giục."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn người khác hụt thu để biết mình chịu được đến đâu",
+      "interpretation": "Thấy người khác chật vật khi thu nhập gián đoạn, bạn có dịp nhìn lại những khoản mình vẫn phải trả dù kiếm được ít hơn. Phần tiền sẵn có để trang trải các khoản ấy cho biết bạn cần chuẩn bị thêm đến mức nào."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "1.1"
+  }
+}

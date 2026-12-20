@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi cố giữ bình tĩnh làm bạn kiệt sức",
+    "coreMeaning": "Có những lúc bạn vẫn tỏ ra điềm tĩnh, nhưng phải dùng hết sức để nén một cơn bực dọc trước đây vẫn dễ dàng cho qua. Khi sức chịu đựng giảm đi, điều đáng giữ là khả năng nhận ra mình đang giận và lựa chọn cách đáp lại. Bạn cần đủ khoảng lặng để hiểu cảm xúc ấy trước khi nó quyết định thay mình.",
+    "shadow": "Khi đã quen tự hào rằng chuyện gì mình cũng chịu được, bạn dễ xem việc thừa nhận giới hạn là yếu đuối. Cứ thế, bạn ép mình nín nhịn cho đến khi một chuyện nhỏ cũng đủ khiến bạn trút giận lên người vô can.",
+    "distilledWisdom": "Bạn còn làm chủ cơn giận khi vẫn chọn được cách đáp lại dù lòng chưa nguôi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoảng nghỉ mất dần trước khi bạn mất bình tĩnh",
+      "interpretation": "Nếu chút thời gian để đầu óc lắng xuống ngày càng hiếm, bạn dễ phải mang nguyên nỗi bực từ chuyện này sang chuyện khác. Đừng đợi đến lúc mình nổi nóng mới coi khoảng nghỉ ấy là một nhu cầu chính đáng."
+    },
+    {
+      "position": 2,
+      "title": "Gạt cảm xúc sang một bên cũng thành thói quen",
+      "interpretation": "Có lúc bạn cần tạm gác nỗi buồn để làm cho xong việc. Nếu lần nào bạn cũng tìm thêm việc để khỏi phải nghĩ đến điều làm mình buồn, dần dần chính bạn cũng khó nhận ra mình đang cần gì."
+    },
+    {
+      "position": 3,
+      "title": "Bạn không cần tự mắng mình để biết nhận lỗi",
+      "interpretation": "Dù những người xung quanh quen xem việc tự dằn vặt là dấu hiệu biết hối lỗi, bạn vẫn có thể nhìn thẳng vào điều mình làm sai mà không hạ thấp bản thân. Tự kết tội mình dễ lấn át việc hiểu vì sao mình đã phản ứng như vậy."
+    },
+    {
+      "position": 4,
+      "title": "Khi cơn giận đã quyết định lời bạn nói",
+      "interpretation": "Nếu bạn thường chỉ nhận ra mình đã nói lời cay nghiệt sau khi thấy người khác tổn thương, cơn giận đã chi phối cách bạn cư xử. Viện vào tính nóng rồi cho qua khiến bạn bỏ lỡ cơ hội nhận diện lúc mình bắt đầu mất tự chủ."
+    },
+    {
+      "position": 5,
+      "title": "Đừng dành hết kiên nhẫn cho người khó chiều nhất",
+      "interpretation": "Nếu bạn dồn hết sức giữ hòa khí với người khó chiều rồi dễ nổi nóng với người biết cảm thông, chính người ít đòi hỏi nhất lại chịu thiệt. Biết giới hạn những yêu cầu mình nhận lời giúp bạn còn đủ kiên nhẫn để lắng nghe cả những người khác."
+    },
+    {
+      "position": 6,
+      "title": "Giữ khả năng lắng nghe mình khi nếp cũ thay đổi",
+      "interpretation": "Một thói quen từng giúp bạn tĩnh tâm có thể không còn hợp với nhịp sống hiện tại. Điều quý nhất bạn đã rèn được là khả năng nhận ra lúc lòng mình bắt đầu xao động. Đó là điểm tựa để bạn tìm cách khác giúp mình bình tâm."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "1.1"
+  }
+}

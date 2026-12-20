@@ -1,0 +1,51 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Phần việc bạn nhận trong nhà sẽ kéo dài bao lâu?",
+    "coreMeaning": "Thấy người thân cần giúp, bạn muốn đỡ đần ngay. Có việc bạn thu xếp được trong vài hôm nhưng sẽ khó cáng đáng nếu cả nhà mặc nhiên coi đó là phần của bạn từ nay về sau. Muốn chăm lo cho nhau lâu dài, mỗi người cần hiểu rõ mình nhận việc gì, trong bao lâu và khi nào cần có người chia sẻ.",
+    "shadow": "Niềm vui được người nhà trông cậy dễ khiến bạn nhận lời mà bỏ qua giới hạn của mình. Bạn nghĩ mình chỉ giúp một thời gian, còn người thân lại dựa vào lời hứa ấy để sắp xếp cuộc sống lâu dài.",
+    "distilledWisdom": "Giúp được người thân một lần chưa có nghĩa là bạn đủ sức lo việc ấy thường xuyên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một việc nhỏ làm đều cũng đỡ gánh cho cả nhà",
+      "interpretation": "Dù thời gian eo hẹp, bạn vẫn giúp được người thân khi nhận hẳn một việc vừa sức. Biết việc ấy đã có bạn lo, người thường phải quán xuyến mọi chuyện mới yên lòng dành sức cho phần còn lại."
+    },
+    {
+      "position": 2,
+      "title": "Nghe một phía chưa đủ để phân xử chuyện nhà",
+      "interpretation": "Khi một người thân kể nỗi ấm ức của họ, bạn có lý do để cảm thông. Nhưng nếu chưa biết những người khác đã trải qua chuyện gì, vội nhận lời đứng ra phân xử dễ khiến bạn đối xử thiếu công bằng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng ôm hết việc nhà để được coi trọng",
+      "interpretation": "Càng muốn người nhà thấy mình là chỗ dựa, bạn càng dễ nhận cả những việc người khác vẫn tự lo được. Khi mọi người đã quen để bạn gánh thay, chính bạn lại khó nhờ họ đỡ đần lúc quá sức."
+    },
+    {
+      "position": 4,
+      "title": "Cho mình thời gian trước khi nhận việc lâu dài trong nhà",
+      "interpretation": "Khi cả nhà mong bạn nhận hẳn một việc lâu dài, bạn dễ thấy mình phải đồng ý ngay để người thân yên lòng. Nếu chưa rõ việc ấy sẽ ảnh hưởng thế nào đến nếp sống riêng, bạn cần thời gian để cân nhắc trước khi nhận lời."
+    },
+    {
+      "position": 5,
+      "title": "Chăm sóc đúng ý người thân quý hơn làm cho thật nhiều",
+      "interpretation": "Có lúc người thân chỉ cần bạn đỡ một phần để họ vẫn tự lo được phần còn lại. Sự chu đáo nằm ở chỗ bạn hiểu điều họ muốn tự làm và biết dừng tay đúng lúc, dù ít ai thấy công bạn."
+    },
+    {
+      "position": 6,
+      "title": "Khi nếp nhà chỉ còn là chuyện làm cho đủ lệ",
+      "interpretation": "Nếu mỗi lần sum họp, ai cũng lo có mặt cho đủ mà chẳng còn muốn biết dạo này người nhà sống ra sao, giữ đúng lệ cũ khó làm mọi người gần lại. Điều từng khiến buổi gặp đáng mong đợi là sự quan tâm dành cho nhau."
+    }
+  ],
+  "source": {
+    "file": "54-loi-trach-quy-muoi.json",
+    "reflectionQuestionId": 54,
+    "editorialVersion": "1.1"
+  }
+}

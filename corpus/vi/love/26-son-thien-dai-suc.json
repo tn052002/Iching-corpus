@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm sâu đến đâu, lời hứa nên đi đến đâu",
+    "coreMeaning": "Càng yêu một người, bạn càng dễ muốn hứa với họ thật nhiều. Phải qua những lúc mong muốn của hai người trái ngược nhau, bạn mới biết mình giữ được lời nào mà vẫn tôn trọng lựa chọn của người kia. Để tình yêu đủ sức đi xa, đôi khi bạn cần giữ lại một lời hứa cho đến khi cả hai hiểu điều lời hứa ấy đòi hỏi.",
+    "shadow": "Sự dè dặt từng giúp bạn tránh hứa vội cũng có thể khiến người kia phải chờ mãi. Khi đã biết mình muốn gì và đủ sức gìn giữ tình cảm này, việc cứ để ngỏ câu trả lời khiến họ khó tự quyết định tương lai của mình.",
+    "distilledWisdom": "Lời hứa đáng tin nhất là lời bạn còn giữ được khi hai người bất đồng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa chuyện lâu dài chỉ vì sợ mất nhau",
+      "interpretation": "Khi chưa biết người kia mong đợi điều gì ở một mối quan hệ lâu dài, lời hứa gắn bó dễ khiến mỗi người tin vào một tương lai khác nhau. Nỗi sợ mất nhau càng lớn, bạn càng cần biết dừng trước lời hứa ấy."
+    },
+    {
+      "position": 2,
+      "title": "Chưa cùng muốn tiến xa, vẫn có thể vun đắp lòng tin",
+      "interpretation": "Khi một người cần thêm thời gian, thúc họ trả lời dễ biến tình cảm thành sức ép. Khoảng chờ có ích nếu qua những điều đã hẹn, cả hai hiểu rõ hơn mình có thể trông cậy vào nhau đến đâu."
+    },
+    {
+      "position": 3,
+      "title": "Học cách nghe nhau khi bất đồng còn nhỏ",
+      "interpretation": "Cách bạn đón nhận một lời từ chối trong chuyện nhỏ cho người kia biết họ có được nói thật khi chuyện lớn hơn hay không. Hai người càng quen lắng nghe điều trái ý, càng dễ cùng bàn những chuyện khó nói."
+    },
+    {
+      "position": 4,
+      "title": "Gần gũi đến đâu vẫn cần tôn trọng điều riêng tư",
+      "interpretation": "Khi người kia bắt đầu kể cho bạn nghe những chuyện riêng, họ đang đặt lòng tin vào bạn. Nếu sự cởi mở ấy dần thành nghĩa vụ phải kể hết, chính điều từng khiến hai người gần nhau lại trở thành gánh nặng."
+    },
+    {
+      "position": 5,
+      "title": "Nhìn vào điều khiến hai người cứ phải dò xét nhau",
+      "interpretation": "Nếu hai người hiểu khác nhau về sự chung thủy, những lời trấn an chỉ xoa dịu được một lúc. Điều cả hai cần làm rõ là giới hạn nào mình thực lòng đồng ý giữ, để lòng tin có chỗ dựa ngoài những lời phân trần."
+    },
+    {
+      "position": 6,
+      "title": "Khi cả hai đã sẵn lòng, đừng để lời hứa lửng lơ",
+      "interpretation": "Nếu hai người đã biết giữ lời cả lúc khó khăn, hiểu rõ trách nhiệm với nhau và cùng muốn gắn bó hơn, bạn có đủ cơ sở để nói rõ điều mình cam kết. Để người kia phải đoán mãi dễ làm họ ngờ vực chính tình cảm bạn muốn gìn giữ."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "1.1"
+  }
+}

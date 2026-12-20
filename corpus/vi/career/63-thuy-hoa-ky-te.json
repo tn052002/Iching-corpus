@@ -1,0 +1,51 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ chất lượng khi công việc đã vào guồng",
+    "coreMeaning": "Khi bạn làm tốt một việc, người khác có lý do để trông đợi chất lượng ấy ở những lần sau. Điều từng giúp bạn làm kịp một lần, như tự mình lo hết những phần khó, chưa chắc còn phù hợp khi khối lượng tăng lên. Trách nhiệm của bạn sau thành công là tìm ra cách giữ lời với người trông cậy vào kết quả ấy.",
+    "shadow": "Bạn dễ tin rằng mình đã quen việc nên cứ làm như cũ là đủ. Nếu mỗi lần hoàn tất đều cần thêm người sửa vào phút chót, kết quả tốt đang che khuất một chỗ yếu trong cách phối hợp.",
+    "distilledWisdom": "Uy tín của bạn phụ thuộc vào chất lượng công việc cả những lần sau khi điều kiện đã khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm tốt một lần chưa đủ để nhận thêm việc",
+      "interpretation": "Trước khi nhận thêm việc vì vừa làm xong sớm, bạn cần biết mình đã tiết kiệm được thời gian ở đâu. Nếu phần thời gian ấy đến từ một lần có người giúp sức, lời hẹn mới của bạn đang dựa vào sự hỗ trợ chưa chắc còn có."
+    },
+    {
+      "position": 2,
+      "title": "Đừng hứa quá sức để giành lại tín nhiệm",
+      "interpretation": "Khi người khác bớt giao cho bạn những việc quan trọng, một lời hứa táo bạo dễ đem lại cảm giác mình đang lấy lại vị thế. Điều bạn còn làm chủ được là độ tin cậy của từng lời hẹn trong phần việc hiện có."
+    },
+    {
+      "position": 3,
+      "title": "Cái giá của một lần về đích đúng hẹn",
+      "interpretation": "Bạn đã giữ được hạn giao việc, nhưng những người góp sức có thể đã phải gác cả phần việc của họ. Khả năng cùng nhau vượt qua một đợt căng thẳng rất đáng quý. Khi tính sức nhận việc mới, bạn cần kể đến cả phần việc họ còn nợ từ lần ấy."
+    },
+    {
+      "position": 4,
+      "title": "Những lỗi nhỏ cứ phải sửa trước khi giao",
+      "interpretation": "Một lỗi được sửa kịp thường biến mất khỏi kết quả cuối cùng. Nếu bạn cứ phải sửa cùng một lỗi mỗi lần nhận việc từ người khác, chỗ hai bên bàn giao đã cần được xem lại, ngay cả khi chưa ai phàn nàn."
+    },
+    {
+      "position": 5,
+      "title": "Một câu trả lời đúng lúc giúp công việc tiếp diễn",
+      "interpretation": "Khi người khác cần quyết định của bạn để làm tiếp, một câu trả lời rõ ràng đúng hẹn đáng giá hơn lời cam đoan sẽ lo chu toàn mọi việc. Giá trị phần đóng góp của bạn nằm ở chỗ nó tháo được vướng mắc khi người kia còn kịp xoay xở."
+    },
+    {
+      "position": 6,
+      "title": "Khi cách kiểm tra cũ khiến bạn khó sửa sai",
+      "interpretation": "Dành thời gian kiểm lại một lượt vào cuối buổi từng giúp bạn yên tâm về việc mình làm. Khi công việc phức tạp hơn, đợi đến lúc xong hết mới kiểm dễ khiến bạn phát hiện sai sót quá muộn. Muốn giữ chất lượng, bạn cần nhận ra lỗi sớm hơn."
+    }
+  ],
+  "source": {
+    "file": "63-thuy-hoa-ky-te.json",
+    "reflectionQuestionId": 63,
+    "editorialVersion": "1.1"
+  }
+}

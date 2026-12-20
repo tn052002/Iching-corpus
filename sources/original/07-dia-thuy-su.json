@@ -1,0 +1,61 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người biết dẫn dắt",
+    "artwork": "07.webp",
+    "naturalImage": "Nước nằm trong lòng đất.",
+    "symbolicInterpretation": "Nước được đất dung chứa và tích tụ thành một nguồn sức mạnh lớn. Những nguồn lực riêng lẻ có thể làm được nhiều hơn khi được tổ chức cùng nhau.",
+    "coreMeaning": "Một tập thể vững vàng cần mục tiêu chung, kỷ luật, lòng tin và người dẫn dắt biết chịu trách nhiệm. Sức mạnh chung có thể tạo ra những điều từng cá nhân khó đạt được.",
+    "shadow": "Nhưng đông người không đồng nghĩa với mạnh. Sức mạnh tập thể thiếu nguyên tắc và trách nhiệm có thể gây ra tổn thất nghiêm trọng.",
+    "distilledWisdom": "Lãnh đạo chân chính không phải là khiến nhiều người làm theo ý mình, mà là quy tụ sức mạnh chung để thực hiện điều chính đáng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kỷ luật phải được thiết lập từ đầu",
+      "interpretation": "Trong một tổ chức, đó là tình trạng không ai biết giới hạn quyền hạn của mình. Nhưng kỷ luật cần hợp lý, nhất quán và phục vụ mục tiêu chung, không phải công cụ áp đặt tùy tiện. Một tập thể vững mạnh bắt đầu từ những nguyên tắc được hiểu rõ và thực hiện công bằng."
+    },
+    {
+      "position": 2,
+      "title": "Người dẫn dắt phải giữ được lòng tin",
+      "interpretation": "Người dẫn dắt đáng tin biết phân công, lắng nghe và chịu trách nhiệm khi gặp khó khăn. Lòng tin không hình thành chỉ nhờ chức danh. Nó được xây dựng từ phẩm chất, sự công bằng và khả năng làm tốt công việc."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao trọng trách cho người thiếu năng lực",
+      "interpretation": "Một tổ chức xem nhẹ năng lực thực tế có thể phải trả giá bằng thời gian, nguồn lực và lòng tin của tập thể. Đặt sai người vào vị trí quan trọng không chỉ làm hại công việc, mà còn khiến những người khác phải gánh chịu hậu quả."
+    },
+    {
+      "position": 4,
+      "title": "Rút lui đúng lúc không phải thất bại",
+      "interpretation": "Một người lãnh đạo có thể tạm dừng dự án khi nguồn lực chưa đủ. Nếu chỉ vì sợ mất uy tín mà tiếp tục một kế hoạch không còn phù hợp, người đứng đầu có thể đặt cả tập thể vào nguy hiểm. Bản lĩnh lãnh đạo không chỉ là biết tiến lên, mà còn là dám thay đổi quyết định để bảo vệ lợi ích chung."
+    },
+    {
+      "position": 5,
+      "title": "Sử dụng sức mạnh đúng người, đúng việc",
+      "interpretation": "Sự nhiệt tình không thể thay thế năng lực. Lòng trung thành cũng không bảo đảm một người phù hợp với mọi nhiệm vụ. Quyết định đúng không chỉ là chọn điều cần làm, mà còn là giao việc ấy cho người có đủ khả năng và phẩm chất."
+    },
+    {
+      "position": 6,
+      "title": "Đừng giao thành quả cho người thiếu đức",
+      "interpretation": "Một người giỏi thực hiện nhiệm vụ chưa chắc phù hợp với vai trò quản lý lâu dài. Một người từng giúp vượt qua khủng hoảng chưa chắc có đủ đức độ để sử dụng quyền lực đúng đắn. Giành được thành quả là một thử thách."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.md",
+    "sha256": "a10161fa269ad7d51296974afb886a50ec9f8d42f4344f58b3496a71007ab7c0"
+  }
+}

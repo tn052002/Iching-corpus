@@ -1,0 +1,51 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà đổi từ những việc người thân sẵn lòng làm cùng",
+    "coreMeaning": "Muốn người thân cùng lo việc nhà, bạn cần hiểu vì sao có việc họ sẵn lòng nhận, có việc họ cứ ngần ngại. Khi được tin tưởng giao hẳn một phần việc vừa sức, họ có cơ hội góp sức đều đặn. Qua nhiều lần như thế, việc chung dần bớt phụ thuộc vào một người đứng ra nhắc nhở.",
+    "shadow": "Sợ người thân phật ý, bạn dễ nhận làm thay ngay khi có người than khó. Lâu dần, cả nhà quen coi bạn là người lo liệu mọi chuyện, còn những người vốn đủ sức gánh vác lại ít có dịp tự thu xếp.",
+    "distilledWisdom": "Bạn giúp thay đổi nếp nhà khi người thân dần chủ động làm phần việc từng phải đợi bạn nhắc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ phần việc nhà bạn nhận lo",
+      "interpretation": "Nếu ai trong nhà lên tiếng bạn cũng đổi lời, người thân khó biết việc nào đã có người lo. Có việc bạn cần tự cân nhắc sức mình rồi dứt khoát nhận hoặc từ chối để cả nhà còn thu xếp."
+    },
+    {
+      "position": 2,
+      "title": "Ít góp sức chưa hẳn là ít quan tâm",
+      "interpretation": "Một người thân thường đứng ngoài việc chung có thể đã nhiều lần góp tay rồi bị gạt đi. Nhìn lại những lần họ muốn giúp và nghe chính họ kể điều gì khiến họ ngại tham gia sẽ giúp bạn tránh kết luận oan."
+    },
+    {
+      "position": 3,
+      "title": "Tình thân không buộc bạn phải gánh thay mãi",
+      "interpretation": "Đỡ đần người thân lúc khó khăn khác với việc luôn phải bỏ dở việc mình để làm phần họ đủ sức lo. Khi lời nhờ vả đã thành đòi hỏi, bạn có quyền trả lại trách nhiệm ấy cho người trong cuộc."
+    },
+    {
+      "position": 4,
+      "title": "Biết sức từng người để việc chăm lo được chu toàn",
+      "interpretation": "Người thường xuyên có mặt dễ nhận ra những nhu cầu nhỏ. Người ít có mặt vẫn có thể lo những việc thu xếp được từ xa. Khi bạn hiểu mỗi người làm được gì, gia đình bớt bỏ sót việc và người trực tiếp chăm lo cũng có lúc nghỉ."
+    },
+    {
+      "position": 5,
+      "title": "Việc nhà chia đều chưa chắc đã vừa sức",
+      "interpretation": "Trước khi đổi cách chia việc, mỗi người cần biết phần mình nhận đòi hỏi bao nhiêu thời gian và công sức. Nếu sau một thời gian vẫn chỉ một người phải nhớ và nhắc mọi việc, phần lo toan ấy cũng cần được chia lại."
+    },
+    {
+      "position": 6,
+      "title": "Để người nhà quyết hộ quá lâu, bạn dần mất khả năng tự xoay xở",
+      "interpretation": "Nếu lâu nay việc riêng lớn nhỏ đều do người thân quyết hộ, bạn dần ít có dịp tự xoay xở và chịu trách nhiệm. Đến khi muốn sống khác nếp nhà, bạn dễ thấy mình thiếu cả kinh nghiệm lẫn sự tự tin để lựa chọn."
+    }
+  ],
+  "source": {
+    "file": "57-thuan-ton.json",
+    "reflectionQuestionId": 57,
+    "editorialVersion": "1.1"
+  }
+}

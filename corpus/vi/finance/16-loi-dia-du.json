@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một dự định đáng mong giúp bạn vui lòng dành dụm",
+    "coreMeaning": "Một dự định khiến bạn háo hức thường giúp bạn vui lòng bớt chi cho những thứ trước đây tưởng khó bỏ. Nhờ biết mình dành tiền để làm gì, bạn có lý do để tiếp tục dành dụm cả khi phải chờ lâu. Mức dành dụm phù hợp là mức bạn giữ được mà vẫn lo đủ những khoản phải trả.",
+    "shadow": "Lúc rất muốn có đủ tiền cho một dự định, bạn dễ nhìn khoản nào cũng thấy cắt bớt được. Nếu thường xuyên phải lấy lại tiền đã để riêng để trang trải sinh hoạt, số tiền bạn tưởng mình dành được đang cao hơn phần thực sự còn dư.",
+    "distilledWisdom": "Một mục tiêu đáng mong giúp bạn dành dụm, còn phần dư thực tế quyết định bạn dành được bao nhiêu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng khoe khoản tiền còn chưa kiếm được",
+      "interpretation": "Một cơ hội tăng thu nhập dễ khiến bạn vui miệng kể về số tiền mình sắp có như thể đã cầm chắc trong tay. Để giữ thể diện sau lời khoe ấy, bạn dễ nhận chi cả phần vượt quá số tiền hiện có."
+    },
+    {
+      "position": 2,
+      "title": "Khi ai cũng muốn góp tiền ngay",
+      "interpretation": "Khi nhiều người hào hứng góp tiền, bạn dễ nghĩ hẳn đã có ai đó tính kỹ nguồn thu. Nếu chưa ai giải thích được tiền sẽ từ đâu về, bạn có lý do để từ chối ngay dù bao nhiêu người đã nhận lời."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng tiền để giữ chỗ trong một nhóm",
+      "interpretation": "Khi rất muốn được những người bạn nể trọng coi là người trong cuộc, bạn dễ vui vẻ góp tiền chỉ để được họ đón nhận. Nếu phải giấu chuyện mình không kham nổi, cái giá của sự công nhận ấy đã lấn vào tiền sinh hoạt."
+    },
+    {
+      "position": 4,
+      "title": "Người góp tiền cần hiểu khoản tiền chung dùng vào việc gì",
+      "interpretation": "Lòng tin vào người đứng ra kêu gọi dễ khiến bạn hào hứng góp ngay. Khi mọi người cùng coi trọng một mục đích và nhất trí khoản nào được phép chi, mỗi người đều có căn cứ để nhận ra lúc tiền chung bị dùng sai."
+    },
+    {
+      "position": 5,
+      "title": "Khi thu nhập cao mà bạn chẳng còn tiền tự quyết",
+      "interpretation": "Dù thu nhập cao, bạn vẫn có thể chẳng còn bao nhiêu tiền để tự quyết sau khi lo các khoản đã nhận chi. Nếu tình trạng ấy kéo dài, điều đáng xem lại là những khoản nào bạn vẫn gánh chỉ để giữ tiếng dư dả."
+    },
+    {
+      "position": 6,
+      "title": "Khi thú mua sắm lấn vào tiền phải trả",
+      "interpretation": "Niềm vui có thêm thứ mình thích dễ khiến bạn quen với việc để những khoản phải trả lùi lại. Dù đã chi quá tay nhiều lần, bạn vẫn có thể dừng những khoản mua tùy hứng để dành lại tiền cho nghĩa vụ đến hạn."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "1.1"
+  }
+}

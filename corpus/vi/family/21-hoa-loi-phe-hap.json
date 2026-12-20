@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để người hay đỡ đần phải gánh hết",
+    "coreMeaning": "Trong nhà, có việc cứ thiếu người lo là bạn lại nhận lấy cho yên chuyện. Lâu dần, cả nhà coi sự có mặt của bạn là đương nhiên, còn người đã nhận lời lại được phép quên. Khi đã rõ việc gì thường xuyên bị bỏ lại, điều cần làm là trả phần trách nhiệm ấy về cho người đã nhận và còn đủ sức đảm đương.",
+    "shadow": "Bực vì phải lo quá nhiều, bạn dễ trách người ít xuất hiện nhất. Nhưng có những phần chăm nom diễn ra khi bạn vắng mặt. Nếu chỉ tính những gì mình nhìn thấy, bạn lại bỏ quên công sức của một người khác.",
+    "distilledWisdom": "Chia việc nhà cho công bằng là tính cả sức của mỗi người lẫn những việc họ đã gánh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để lời hứa thay người thân thành nếp",
+      "interpretation": "Khi người nhà nhận lời thay bạn mà chưa hỏi, nói rõ ngay việc nào bạn đảm đương được sẽ giúp cả nhà tránh trông chờ nhầm. Bạn vẫn giữ được quyền quyết định của mình mà không cần làm người thân mất mặt."
+    },
+    {
+      "position": 2,
+      "title": "Một lần quên việc có làm mất quyền góp ý?",
+      "interpretation": "Nếu bạn đứng ra thu xếp việc nhà, một lần người thân quên phần đã nhận là lý do để yêu cầu họ lo bù. Gạt họ khỏi mọi quyết định chung vì sơ suất ấy khiến họ khó còn thấy mình có phần trong gia đình."
+    },
+    {
+      "position": 3,
+      "title": "Sau chuyện chia việc là những năm tháng ít ai nhớ",
+      "interpretation": "Khi người thân phản ứng gay gắt dù phần việc lần này khá nhẹ, bạn cần tính đến quãng thời gian họ từng một mình cáng đáng mà chẳng ai hay. Chia đều việc hôm nay chưa chắc đã chạm tới nỗi tủi vì bao năm công sức bị xem nhẹ."
+    },
+    {
+      "position": 4,
+      "title": "Phân rõ công chăm nom mà không kéo người về phe mình",
+      "interpretation": "Trong chuyện chăm lo cho gia đình, mỗi người thường nhớ rõ nhất những lúc mình vất vả. Khi lời kể trái nhau, bạn cần kiên trì làm rõ từng người thực sự đã lo được gì. Lôi kéo họ hàng bênh mình chỉ khiến người ít tiếng nói càng khó được nghe."
+    },
+    {
+      "position": 5,
+      "title": "Khi chia việc nhà, bạn dành phần thuận tiện cho ai?",
+      "interpretation": "Nếu bạn được cả nhà tin cậy giao thu xếp việc chung, thời gian của người hay nhường cũng đáng quý như thời gian của bạn. Đừng mặc nhiên dành phần dễ xoay xở cho mình rồi để họ đổi hết dự định riêng mỗi khi nhà có việc."
+    },
+    {
+      "position": 6,
+      "title": "Lời kêu mệt bị bỏ qua quá nhiều lần",
+      "interpretation": "Khi người vẫn lo việc nhà nói đã quá sức mà bạn cứ trông vào tính hay thương của họ, mỗi lần họ gắng thêm lại che đi một lời cảnh báo. Đợi đến lúc họ không thể tiếp tục, cả nhà vừa thiếu người đỡ đần vừa khó hàn gắn tình thân."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "1.1"
+  }
+}

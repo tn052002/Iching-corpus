@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tạo dựng giá trị bằng khả năng hợp tác",
+    "coreMeaning": "Hãy phát huy khả năng lắng nghe, phối hợp và biến những ý tưởng thành kết quả thực tế. Một tập thể cần những người biết kết nối nguồn lực, giải quyết những vấn đề thầm lặng và tạo điều kiện để người khác phát huy năng lực. Sự tận tâm, đáng tin cậy và khả năng hoàn thành công việc đến nơi đến chốn là nền tảng để bạn xây dựng vị thế lâu dài.",
+    "shadow": "Khi luôn sẵn lòng nhận thêm việc, bạn dễ trở thành người phải giải quyết cả những vấn đề thuộc trách nhiệm của người khác. Lâu dần, sự giúp đỡ của bạn trở thành điều hiển nhiên, trong khi những đóng góp thực sự lại ít được ghi nhận.",
+    "distilledWisdom": "Hãy trở thành người mà tập thể có thể tin cậy và biết bảo vệ giá trị của chính mình."
+  },
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ qua những sai sót nhỏ lặp đi lặp lại.",
+      "interpretation": "Một quy trình thiếu chặt chẽ, một lời hứa thường xuyên bị thất hẹn hay một trách nhiệm liên tục bị đùn đẩy đều có thể trở thành vấn đề lớn. Hãy xử lý ngay khi những dấu hiệu đầu tiên xuất hiện."
+    },
+    {
+      "position": 2,
+      "title": "Giữ vững nguyên tắc trong cách làm việc.",
+      "interpretation": "Bạn có thể linh hoạt với từng người, từng hoàn cảnh nhưng cần nhất quán về chất lượng, trách nhiệm và chữ tín. Đừng hạ thấp tiêu chuẩn của mình chỉ để làm hài lòng người khác."
+    },
+    {
+      "position": 3,
+      "title": "Có năng lực, hãy để kết quả lên tiếng.",
+      "interpretation": "Bạn có thể đóng góp quan trọng vào thành công chung mà không cần tranh giành công trạng. Tuy vậy, hãy bảo đảm vai trò và những đóng góp của mình được ghi nhận một cách công bằng."
+    },
+    {
+      "position": 4,
+      "title": "Thận trọng với lời nói khi tình hình chưa rõ ràng.",
+      "interpretation": "Khi nội bộ có bất đồng hoặc công việc đang đứng trước những thay đổi, đừng vội đứng về một phía hay đưa ra cam kết. Hãy quan sát, kiểm chứng thông tin và chỉ lên tiếng khi đã hiểu rõ sự việc."
+    },
+    {
+      "position": 5,
+      "title": "Người có thực lực không cần thường xuyên thể hiện quyền hạn.",
+      "interpretation": "Khi đã có vị thế, hãy tạo điều kiện để người khác đóng góp và trưởng thành. Sự khiêm nhường, công bằng và khả năng nâng đỡ đồng nghiệp sẽ củng cố uy tín của bạn."
+    },
+    {
+      "position": 6,
+      "title": "Nhẫn nhịn quá lâu dễ dẫn đến đối đầu.",
+      "interpretation": "Nếu bạn liên tục nhận phần thiệt về mình để giữ hòa khí, sự bất mãn sẽ ngày càng tích tụ. Hãy xác lập lại trách nhiệm và quyền lợi trước khi những bất đồng biến thành xung đột khó giải quyết."
+    }
+  ]
+}

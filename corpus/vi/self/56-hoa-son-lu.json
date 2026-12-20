@@ -1,0 +1,51 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn cư xử thế nào giữa những người chưa hiểu mình?",
+    "coreMeaning": "Ở giữa những người chưa biết mình, bạn dễ để ý từng ánh mắt rồi sửa cả cách nói cười cho vừa lòng họ. Biết hòa theo mọi người giúp bạn bớt bỡ ngỡ. Nhưng nếu đến điều mình thấy khó chịu bạn cũng phải tỏ ra thích thú, bạn đang dần mất khả năng nhận ra mình thực sự muốn gì.",
+    "shadow": "Sợ người khác thấy mình lúng túng, bạn cố tỏ ra sành sỏi ngay cả với những chuyện mình chưa biết. Càng được tán thưởng, bạn càng phải dè chừng từng lời để khỏi lộ ra điều mình đang cố giấu.",
+    "distilledWisdom": "Bạn có thể thay đổi cách cư xử mà vẫn thành thật với cảm giác của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để một lời nhận xét nhỏ chiếm hết tâm trí",
+      "interpretation": "Khi còn thấy mình lạc lõng, bạn dễ nhớ mãi một câu bâng quơ và nghĩ đi nghĩ lại xem đáng lẽ nên đáp thế nào. Càng mải sửa câu trả lời trong đầu, bạn càng khó chú tâm vào điều mình đang làm."
+    },
+    {
+      "position": 2,
+      "title": "Một nơi bạn được phép thôi gồng mình",
+      "interpretation": "Giữa những ngày phải để ý từng lời ăn tiếng nói, bạn cần lúc được thả lỏng để lấy lại sức. Có người từng nghe bạn kể chuyện vụng về mà vẫn giữ kín, bạn cũng đỡ phải giấu cả những lúc mình thấy yếu lòng."
+    },
+    {
+      "position": 3,
+      "title": "Phản ứng gay gắt dễ khiến người hiểu bạn thôi góp ý",
+      "interpretation": "Khi đang cố tỏ ra tự tin, bạn dễ nổi nóng với người nhận ra mình đang lo. Nếu lần nào nói thật họ cũng bị bạn chế giễu, bạn dễ mất đi người giúp mình nhận ra những cảm xúc còn khó gọi tên."
+    },
+    {
+      "position": 4,
+      "title": "Đã có chỗ nghỉ mà lòng vẫn phải đề phòng",
+      "interpretation": "Chỗ ở yên tĩnh, giờ nghỉ cũng đủ, nhưng trong đầu bạn vẫn diễn lại từng cuộc trò chuyện vì sợ mình đã làm phật ý ai. Điều bạn cần để thư thái còn là cảm giác được phép có lúc vụng về."
+    },
+    {
+      "position": 5,
+      "title": "Chịu một chút ngượng để học điều mình chưa biết",
+      "interpretation": "Thừa nhận mình chưa quen có thể khiến bạn ngượng trong chốc lát, bù lại bạn được hỏi và học cho đến khi tự làm được. Sự bỡ ngỡ đáng chấp nhận ấy khác xa việc phải chịu người khác hạ thấp mình mỗi ngày."
+    },
+    {
+      "position": 6,
+      "title": "Vừa thấy mình vững vàng đã vội bỏ nếp nghỉ ngơi",
+      "interpretation": "Sau vài lần giữ được bình tĩnh ở nơi lạ, bạn dễ tin mình chẳng còn cần những khoảng lặng riêng. Đến khi thấy mình cáu gắt vì cả chuyện nhỏ, bạn mới nhận ra mình đã bỏ mất thói quen giúp mình lấy lại sức."
+    }
+  ],
+  "source": {
+    "file": "56-hoa-son-lu.json",
+    "reflectionQuestionId": 56,
+    "editorialVersion": "1.1"
+  }
+}

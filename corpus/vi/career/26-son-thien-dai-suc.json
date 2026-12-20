@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết mình đủ sức nhận việc gì",
+    "coreMeaning": "Làm tốt phần việc của mình dễ khiến bạn muốn nhận luôn trách nhiệm về kết quả chung. Trách nhiệm ấy còn đòi hỏi bạn biết phối hợp với người khác, lường trước trở ngại và giữ lời khi công việc không diễn ra như dự tính. Kinh nghiệm trở thành năng lực khi bạn biết lúc nào nên từ chối một lời đề nghị và lúc nào đủ sức đứng ra đảm đương.",
+    "shadow": "Bạn dễ bằng lòng với việc ai cũng hỏi ý kiến mình. Nếu cứ để người khác quyết định và chịu trách nhiệm ngay cả khi bạn đã đủ sức đảm đương, kinh nghiệm của bạn chỉ dừng ở những lời góp ý.",
+    "distilledWisdom": "Chỉ nhận trách nhiệm về một kết quả khi bạn đủ sức theo việc đến cùng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa đúng hạn khi còn thiếu sự phối hợp cần thiết",
+      "interpretation": "Một cơ hội tốt dễ khiến bạn nhận lời trước khi biết phần việc nào còn phụ thuộc vào người khác. Nếu sự phối hợp ấy chưa được bảo đảm, lời hứa của bạn đặt cả uy tín lẫn công sức của những người cùng làm vào thế rủi ro."
+    },
+    {
+      "position": 2,
+      "title": "Chưa được giao việc khó, hãy rèn phần còn yếu",
+      "interpretation": "Khi chưa có dịp đảm nhận công việc bạn mong muốn, những việc đang làm vẫn cho thấy chỗ nào bạn còn cần người khác sửa giúp. Nếu bạn đã tự xử lý được những phần ấy, thời gian chờ đợi đã có ích."
+    },
+    {
+      "position": 3,
+      "title": "Rèn cách phối hợp ngay khi công việc còn thuận lợi",
+      "interpretation": "Bạn làm nhanh đến đâu cũng khó cứu được tiến độ nếu mỗi người hiểu một kiểu về kết quả cần đạt. Tập cùng nhau điều chỉnh công việc khi có thay đổi nhỏ giúp mọi người biết trông cậy vào ai khi gặp trở ngại lớn."
+    },
+    {
+      "position": 4,
+      "title": "Quyền quyết định cần đi cùng giới hạn trách nhiệm",
+      "interpretation": "Ngay khi được giao thêm quyền, bạn cần phân biệt việc mình được tự quyết với việc cần có tiếng nói của người cùng chịu hậu quả. Một lần quyết thay cho tiện dễ thành tiền lệ khiến người khác phải gánh những cam kết họ chưa từng nhận."
+    },
+    {
+      "position": 5,
+      "title": "Vì sao sai sót cứ đến lúc khó sửa mới lộ ra?",
+      "interpretation": "Nếu người báo tin xấu luôn bị quy trách nhiệm, ai cũng có lý do để giấu lỗi cho đến khi không giấu được nữa. Muốn phát hiện sai sót sớm, bạn cần phân biệt trách nhiệm gây ra lỗi với việc lên tiếng báo lỗi."
+    },
+    {
+      "position": 6,
+      "title": "Đã đủ sức chịu trách nhiệm thì đứng ra nhận việc",
+      "interpretation": "Khi bạn từng giải quyết được những việc khó tương tự, được người cùng làm tin cậy và có đủ quyền để thực hiện điều mình cam kết, cơ hội nhận một trọng trách lớn hơn đáng để bạn nắm lấy."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "1.1"
+  }
+}

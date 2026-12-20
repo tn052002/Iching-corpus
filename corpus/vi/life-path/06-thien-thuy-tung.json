@@ -1,0 +1,51 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn có cần mọi người đồng ý mới đi con đường mình chọn?",
+    "coreMeaning": "Điều bạn muốn dành nhiều năm để theo đuổi có thể khác hẳn điều người thân mong ở bạn. Bạn có quyền chọn hướng sống cho mình. Chỗ cần tìm tiếng nói chung là những lời hứa và trách nhiệm mà lựa chọn ấy ảnh hưởng đến, dù mỗi người vẫn giữ một quan niệm riêng về cuộc đời đáng sống.",
+    "shadow": "Khi đã mất nhiều công sức bảo vệ một lựa chọn, bạn dễ thấy đổi hướng là chịu thua những người từng phản đối. Thế là chính ý kiến của họ lại quyết định bạn sẽ dành những năm tháng sắp tới cho điều gì.",
+    "distilledWisdom": "Bạn có quyền đi một hướng khác mà không cần chứng minh cách sống của người khác là sai."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ một dự định trước khi nó thành chuyện bất hòa",
+      "interpretation": "Điều bạn đang cân nhắc có thể được người cùng bạn tính chuyện lâu dài hiểu thành quyết định đã rồi. Nói rõ phần nào còn để ngỏ giúp cả hai tránh tranh cãi về một tương lai mà bạn chưa hề chọn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để người đồng hành phải chờ một sự tán thành khó có",
+      "interpretation": "Nếu biết mình khó lòng thuyết phục được tất cả, bạn cần cân nhắc cái giá của việc tiếp tục tranh luận. Một người đang cùng bạn tính đường dài có thể phải gác lại cả dự định riêng chỉ để đợi người khác đồng ý với bạn."
+    },
+    {
+      "position": 3,
+      "title": "Cùng nhau đi một chặng đường không cho bạn quyền chọn thay",
+      "interpretation": "Những năm tháng nâng đỡ nhau đáng được trân trọng ngay cả khi mỗi người muốn đi một hướng. Bạn có quyền đòi sự công bằng cho những gì mình đã hy sinh, nhưng kể công để giành quyền chọn thay người kia dễ làm mất cả nghĩa tình."
+    },
+    {
+      "position": 4,
+      "title": "Đổi hướng vì nhận ra điều đáng coi trọng hơn",
+      "interpretation": "Có khi người từng phản đối bạn lại nhìn ra một điều bạn sẽ phải từ bỏ nếu đi tiếp. Khi nhận ra điều ấy quý hơn cả đích đến mình từng bảo vệ, bạn có đủ lý do để chọn lại."
+    },
+    {
+      "position": 5,
+      "title": "Một lựa chọn chung cần tính đủ những hy sinh riêng",
+      "interpretation": "Khi hai người không thống nhất được hướng đi lâu dài, mỗi người cần có tiếng nói về phần đời mình sẽ phải thay đổi. Một lựa chọn khó gọi là công bằng nếu lợi ích của người này được tính rất kỹ còn cơ hội người kia phải bỏ qua lại chẳng được nhắc đến."
+    },
+    {
+      "position": 6,
+      "title": "Được đi theo ý mình mà mất người muốn đi cùng",
+      "interpretation": "Sau nhiều lần tranh cãi, người kia có thể gác lại ước nguyện riêng và đồng ý đi theo hướng bạn chọn. Nếu họ gật đầu chỉ vì đã quá mệt mỏi, bạn đã có được sự đồng ý mà chưa chắc còn người thật lòng muốn đi cùng."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "1.1"
+  }
+}

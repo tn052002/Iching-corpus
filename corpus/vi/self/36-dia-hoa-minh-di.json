@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lòng thành thật với những gì bạn đang cảm thấy",
+    "coreMeaning": "Khi nỗi buồn của bạn thường bị đem ra chế giễu, chọn người để giãi bày là điều dễ hiểu. Ngay cả khi chưa muốn nói với ai, bạn vẫn cần nhận ra điều gì làm mình đau và vì sao mình phản ứng mạnh đến thế. Bạn hiểu mình rõ nhất khi dám thừa nhận cả những cảm xúc mà người khác cho là vô lý.",
+    "shadow": "Bạn dễ tốn hết sức giải thích để người khác công nhận mình có lý do để buồn. Cũng có khi, vì đã quen tỏ ra thản nhiên, bạn chỉ nhận ra mình còn giận qua cách mình cáu gắt với những người chẳng liên quan.",
+    "distilledWisdom": "Bạn được quyền chọn người để giãi bày mà vẫn thành thật với chính mình về điều làm mình đau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chịu mang tiếng yếu đuối để giữ được tự chủ",
+      "interpretation": "Khi cơn giận đã lên đến mức bạn chỉ muốn tìm câu làm người khác đau, bỏ dở cuộc tranh cãi có thể khiến bạn bị xem là đuối lý. Chịu phần ấm ức ấy còn hơn buông lời trái với cách bạn muốn đối đãi với người khác."
+    },
+    {
+      "position": 2,
+      "title": "Khi đang tự trách, một góc nhìn khác rất quý",
+      "interpretation": "Sau một lời chê cay nghiệt, bạn dễ lấy một lần vụng về để kết luận mình chẳng làm được gì. Một người hiểu bạn có thể giúp bạn nhìn lại chuyện đã xảy ra, nhận đúng phần lỗi của mình mà vẫn thấy những gì mình đã làm tốt."
+    },
+    {
+      "position": 3,
+      "title": "Bạn cần thời gian để tin lại vào cảm nhận của mình",
+      "interpretation": "Khi những lời chê bai dai dẳng đã dứt, thói quen nghi ngờ cảm nhận của mình vẫn có thể còn nguyên. Mỗi lần nhận ra mình đã mệt và cho phép mình nghỉ đúng lúc, bạn lại có thêm căn cứ để tin vào điều mình cảm thấy."
+    },
+    {
+      "position": 4,
+      "title": "Biết rời nơi lấy điểm yếu của bạn ra mua vui",
+      "interpretation": "Có người lỡ đùa quá lời rồi biết dừng khi hiểu bạn đau. Nếu một nhóm người cứ lấy những mặc cảm bạn đã thổ lộ ra mua vui, bạn có lý do để rời khỏi nhóm thay vì ép mình quen với cảm giác xấu hổ."
+    },
+    {
+      "position": 5,
+      "title": "Giữ khả năng nhận lỗi khi chưa thể giãi bày",
+      "interpretation": "Khi mọi lời thừa nhận đều dễ bị đem ra bêu riếu, bạn có lý do để chọn lúc nói về sai sót của mình. Điều cần giữ trong lúc chờ đợi là khả năng nhìn thẳng vào phần ích kỷ trong phản ứng của chính bạn."
+    },
+    {
+      "position": 6,
+      "title": "Được nể trọng dễ làm bạn mất thói quen tự xét",
+      "interpretation": "Khi mọi người quen tìm đến bạn xin lời khuyên, bạn dễ tin mình cũng hiểu rõ mọi động cơ của bản thân. Nếu ai góp ý bạn cũng tìm cách giảng giải lại cho họ, sự từng trải đang giúp bạn biện hộ cho chính điều mình cần sửa."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "1.1"
+  }
+}

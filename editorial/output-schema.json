@@ -117,7 +117,10 @@
           "maximum": 64
         },
         "editorialVersion": {
-          "const": "1.0"
+          "enum": [
+            "1.0",
+            "1.1"
+          ]
         }
       },
       "additionalProperties": false

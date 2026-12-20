@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Xây dựng nền tảng tài chính vững chắc",
+    "coreMeaning": "Hãy tập trung quản lý tốt những nguồn lực đang có, duy trì thu nhập, kiểm soát chi tiêu và tích lũy đều đặn. Khả năng giữ gìn và sử dụng tiền bạc hợp lý sẽ tạo điều kiện để tài sản phát triển lâu dài. Đây cũng là nền tảng giúp bạn nâng đỡ người thân khi cần thiết.",
+    "shadow": "Sự cả nể, lòng thương người và cảm giác có trách nhiệm với gia đình dễ khiến bạn nhận lấy những nghĩa vụ vượt quá khả năng. Khi liên tục dùng tiền của mình để giải quyết hậu quả cho người khác, bạn đang làm suy yếu sự ổn định tài chính của chính mình.",
+    "distilledWisdom": "Muốn trở thành chỗ dựa tài chính cho người khác, trước hết hãy giữ vững nền tảng của mình."
+  },
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Những khoản thất thoát nhỏ có thể trở thành gánh nặng lớn.",
+      "interpretation": "Một khoản chi thường xuyên vượt dự tính, một món nợ liên tục bị trì hoãn hay thói quen tiêu trước trả sau đều cần được xem xét sớm. Đừng đợi đến khi mất cân đối tài chính mới bắt đầu điều chỉnh."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nguyên tắc rõ ràng trong chuyện tiền bạc.",
+      "interpretation": "Hãy minh bạch khi vay mượn, góp vốn hoặc chia sẻ chi phí. Dù đối phương là người thân hay bạn bè, những thỏa thuận rõ ràng từ đầu sẽ giúp bảo vệ quyền lợi và gìn giữ mối quan hệ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng xem nhẹ những đóng góp tài chính gián tiếp.",
+      "interpretation": "Quản lý chi tiêu, chăm sóc gia đình hay hỗ trợ công việc của người khác đều có thể tạo ra giá trị kinh tế. Khi phân chia thành quả, hãy tính đến cả những đóng góp không trực tiếp tạo ra thu nhập."
+    },
+    {
+      "position": 4,
+      "title": "Chưa hiểu rõ thì chưa nên cam kết tiền bạc.",
+      "interpretation": "Hãy thận trọng trước những lời mời góp vốn, đề nghị cho vay hay yêu cầu đứng ra bảo lãnh. Khi thông tin còn thiếu và trách nhiệm chưa rõ ràng, hãy giữ quyền từ chối hoặc trì hoãn quyết định."
+    },
+    {
+      "position": 5,
+      "title": "Có của cải, hãy giữ sự chừng mực.",
+      "interpretation": "Khi điều kiện tài chính trở nên dư dả, hãy tiếp tục quản lý tiền bạc một cách có trách nhiệm. Việc phô trương mức sống dễ kéo theo những khoản chi và kỳ vọng xã hội không cần thiết."
+    },
+    {
+      "position": 6,
+      "title": "Sự cả nể trong tiền bạc dễ dẫn đến tranh chấp.",
+      "interpretation": "Nếu đã nhiều lần cho vay, trả nợ thay hoặc hỗ trợ vượt quá khả năng, hãy xác lập lại giới hạn. Sự nhượng bộ kéo dài có thể khiến bạn mất cả tiền bạc lẫn tình cảm với người mình từng muốn giúp đỡ."
+    }
+  ]
+}

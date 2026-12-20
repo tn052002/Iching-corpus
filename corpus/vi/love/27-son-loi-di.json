@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cách hai người đón nhận lời thật nuôi dưỡng lòng tin",
+    "coreMeaning": "Mỗi lần bạn nói ra một điều khó nói, cách người kia đón nhận sẽ ảnh hưởng đến điều bạn dám chia sẻ lần sau. Người ấy cũng học được điều tương tự từ cách bạn lắng nghe. Lòng tin lớn dần khi cả hai vẫn được đối xử tử tế ngay cả lúc nói ra điều người kia không muốn nghe.",
+    "shadow": "Bạn dễ coi những lần chiều ý nhau là dấu hiệu hai người ngày càng gần gũi. Nếu sự êm đẹp ấy đòi hỏi một người phải giấu đi điều mình mong muốn, cả hai dần chỉ biết phần dễ yêu của nhau.",
+    "distilledWisdom": "Hai người càng tin nhau khi mỗi lần nói thật lại giúp họ hiểu nhau hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lấy cách người khác được yêu làm thước đo",
+      "interpretation": "Khi chỉ mong nhận được những cử chỉ mình thấy ở các đôi khác, bạn dễ bỏ qua sự để tâm riêng người ấy dành cho bạn. Có những điều bạn chỉ nói một lần mà người ấy vẫn nhớ rất lâu."
+    },
+    {
+      "position": 2,
+      "title": "Được chú ý nhiều chưa đủ để bạn tin cậy",
+      "interpretation": "Nếu điều khiến bạn bất an là lời nói và cách cư xử của người ấy thường trái nhau, được hỏi han nhiều hơn cũng chỉ giúp bạn yên lòng nhất thời. Điều bạn cần thấy là người ấy làm đúng điều đã nói."
+    },
+    {
+      "position": 3,
+      "title": "Thử lòng nhiều lần làm vơi lòng tin",
+      "interpretation": "Cố tình tỏ ra lạnh nhạt để người kia tìm đến dỗ dành có thể khiến bạn thấy mình được yêu. Khi chuyện ấy lặp lại, người kia dần phải đoán xem lúc nào bạn thật sự muốn giữ khoảng cách."
+    },
+    {
+      "position": 4,
+      "title": "Học cách sẻ chia một nỗi khó bạn chưa từng trải",
+      "interpretation": "Khi người ấy trải qua điều bạn chưa từng gặp, lời an ủi quen thuộc đôi khi khiến họ thấy cô độc hơn. Học từ người từng trải giúp bạn hiểu cách sẻ chia mà vẫn tôn trọng những điều người ấy muốn giữ riêng."
+    },
+    {
+      "position": 5,
+      "title": "Dành cho nhau sự quan tâm bạn có thể giữ đều",
+      "interpretation": "Khi bạn đã mệt mỏi, hứa lúc nào cũng sẵn lòng lắng nghe dễ khiến người ấy hụt hẫng mỗi lần bạn thất hẹn. Sự quan tâm đều đặn vừa sức và sự hỗ trợ từ người đáng tin giúp cả hai bớt quá tải."
+    },
+    {
+      "position": 6,
+      "title": "Lời hứa của bạn ảnh hưởng đến lựa chọn của người ấy",
+      "interpretation": "Khi người ấy dựa vào lời bạn để tính chuyện lâu dài, một lời hứa chỉ để họ yên lòng có thể khiến họ chờ đợi trong vô vọng. Họ cần biết bạn sẵn sàng gắn bó đến đâu để tự quyết định có nên chờ hay không."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "1.1"
+  }
+}

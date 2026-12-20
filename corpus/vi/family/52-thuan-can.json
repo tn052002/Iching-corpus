@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn vẫn quan tâm dù chưa vội đứng ra lo liệu",
+    "coreMeaning": "Trong nhà có chuyện, người quen đứng ra lo thường thấy mình vô tâm nếu chưa làm gì ngay. Nhưng khi nỗi sốt ruột lắng xuống, bạn mới dễ nhận ra người thân đang cần được giúp ở đâu và phần nào họ muốn tự lo. Có lúc, điều khó nhất với người biết chăm sóc gia đình là để cho người mình thương được tự xoay xở.",
+    "shadow": "Đôi khi bạn vẫn bảo người thân cần tự lập dù họ đã nói rõ điều vượt quá sức mình. Khi phần trách nhiệm của bạn đã rõ, tiếp tục đứng ngoài chỉ khiến một người khác trong nhà phải gánh thêm.",
+    "distilledWisdom": "Sự sốt ruột của bạn chưa nói lên người thân cần bạn làm thay bao nhiêu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng trước khi nhận thêm một việc nhà khó kham nổi",
+      "interpretation": "Khi vừa nghe người nhà nhờ, bạn dễ nhận lời theo thói quen. Nếu lần nào nhận thêm bạn cũng phải bỏ dở việc chăm sóc đã có người trông cậy, đó là dấu hiệu cần dừng sớm, dù bạn vẫn muốn đỡ đần."
+    },
+    {
+      "position": 2,
+      "title": "Người thân có quyền làm khác điều bạn khuyên",
+      "interpretation": "Bạn nhìn thấy một lựa chọn sẽ khiến người thân vất vả và đã nói rõ điều mình lo. Nếu đó là việc họ đủ sức tự quyết, bạn không cần buộc mình phải ngăn cho bằng được mới tròn tình với gia đình."
+    },
+    {
+      "position": 3,
+      "title": "Giữ hòa khí bằng cách giấu mệt dễ sinh tủi thân",
+      "interpretation": "Khi việc chăm lo cho gia đình đã thành nếp, bạn dễ ngại nói mình cần nghỉ vì sợ cả nhà xáo trộn. Cứ nhịn cho yên, bạn lại dễ trách người thân vô tâm trong khi họ vẫn tưởng bạn thấy cách chia việc ấy ổn."
+    },
+    {
+      "position": 4,
+      "title": "Dừng kể công khi bàn chuyện chia việc nhà",
+      "interpretation": "Khi người thân nhắc lại những gì họ đã hy sinh, bạn dễ muốn kể hết phần thiệt của mình. Dù họ chưa chịu thôi so bì, bạn vẫn có thể đưa câu chuyện về việc ai còn đủ sức lo phần nào."
+    },
+    {
+      "position": 5,
+      "title": "Lời góp ý trong nhà cũng cần đúng lúc",
+      "interpretation": "Một điều bạn nói đúng về cách người thân lo việc nhà vẫn dễ làm họ mất mặt nếu đem ra trách trước mọi người. Khi chỉ người ấy cần nghe, nói riêng về việc cần thay đổi giúp họ dễ tiếp nhận hơn một lời chê tính nết."
+    },
+    {
+      "position": 6,
+      "title": "Bình tâm nghe người thân đề nghị thay đổi nếp nhà",
+      "interpretation": "Khi người thân muốn lo việc gia đình theo cách khác, bạn vẫn có thể quý nếp cũ mà nghe hết lý do của họ. Điều đáng cân nhắc là mọi người có còn được chăm lo chu đáo khi cách làm thay đổi hay không."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "1.1"
+  }
+}

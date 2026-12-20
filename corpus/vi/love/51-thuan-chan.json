@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi một điều bất ngờ làm lung lay niềm tin",
+    "coreMeaning": "Đôi khi một lời nói khiến bạn sững sờ vì người kia hiểu chuyện giữa hai người khác hẳn bạn. Cảm giác hụt hẫng ấy đáng để bạn nhìn lại điều mình vẫn tin là cả hai đã đồng lòng. Có những mong đợi rất chính đáng của bạn mà người kia chưa từng biết, càng chưa từng nhận lời đáp ứng.",
+    "shadow": "Sợ mất nhau, bạn dễ bằng lòng với một lời trấn an miễn là hai người lại vui vẻ. Nếu điều khiến bạn tổn thương vẫn chưa được nói rõ, sự gần gũi trở lại cũng dễ khiến cả hai bỏ qua chỗ còn hiểu lầm.",
+    "distilledWisdom": "Sau một lần hụt hẫng, hãy phân biệt điều bạn mong đợi với điều hai người thực sự đã hứa với nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chút lo lắng giúp bạn nghe kỹ hơn",
+      "interpretation": "Một câu nói bất ngờ dễ khiến bạn sợ người kia đã đổi lòng. Khi nhận ra mình sợ điều gì, bạn sẽ bớt vội gán cho họ một ý định và có thể nghe trọn điều họ muốn bày tỏ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đòi người kia phải lập tức thân mật như trước",
+      "interpretation": "Khi sự thân mật bỗng giảm đi, bạn dễ mong người kia lập tức âu yếm như trước để mình yên lòng. Nếu mọi cử chỉ đều thành bằng chứng của tình yêu, họ khó còn tự do bày tỏ tình cảm theo cách của mình."
+    },
+    {
+      "position": 3,
+      "title": "Im lặng vì sợ mất nhau dễ khiến người kia hiểu lầm",
+      "interpretation": "Khi bạn đã biết mình không chấp nhận một cách đối xử, nỗi sợ người kia rời đi dễ khiến bạn nín nhịn. Sự im lặng kéo dài có thể khiến họ tưởng rằng bạn vẫn thấy ổn và tiếp tục làm điều khiến bạn đau lòng."
+    },
+    {
+      "position": 4,
+      "title": "Hỏi mãi một câu chưa chắc giúp bạn tin hơn",
+      "interpretation": "Nếu mỗi lời khẳng định tình cảm chỉ giúp bạn yên lòng một lát, thêm một lời nữa cũng khó giải quyết nỗi bất an. Điều đáng nói giữa hai người là hành động cụ thể nào đã khiến bạn khó tin vào lời họ nói."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lòng tin khi dự định chung liên tục thay đổi",
+      "interpretation": "Khi hoàn cảnh liên tục đảo lộn dự định chung, bạn dễ hứa nhiều hơn để bù cho người kia. Sự tin cậy còn tùy vào việc bạn có thành thật về điều mình khó làm và giữ được những lời hứa vẫn trong khả năng hay không."
+    },
+    {
+      "position": 6,
+      "title": "Chuyện của người khác gợi ra điều hai người chưa nói",
+      "interpretation": "Thấy một đôi xa nhau vì mỗi người chờ đợi một kiểu gắn bó khác nhau, bạn dễ lo cho tình yêu của mình. Điều đáng học là nhận ra mong muốn nào bạn vẫn mặc nhiên cho rằng người kia cũng chia sẻ."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "1.1"
+  }
+}

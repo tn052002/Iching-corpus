@@ -1,0 +1,61 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Giữ điều không đổi giữa cuộc đời luôn biến đổi",
+    "artwork": "32.webp",
+    "naturalImage": "Sấm và gió cùng chuyển động, tạo nên một nhịp vận hành liên tục.",
+    "symbolicInterpretation": "Sấm và gió cùng chuyển động, tạo nên một nhịp vận hành liên tục. Sự bền lâu không nhất thiết đòi hỏi mọi thứ đứng yên.",
+    "coreMeaning": "Những điều có giá trị cần được gìn giữ qua thời gian bằng sự nhất quán và nỗ lực. Bền bỉ giúp các cam kết không chỉ tồn tại trong những lúc thuận lợi.",
+    "shadow": "Nhưng bền vững không phải giữ nguyên mọi thứ. Cách thực hiện cần thay đổi theo hoàn cảnh để điều cốt lõi có thể tiếp tục tồn tại.",
+    "distilledWisdom": "Điều bền vững nhất không phải là hình thức không bao giờ đổi, mà là giá trị có thể tiếp tục sống qua những cách thể hiện khác nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đòi hỏi sự bền vững ngay từ đầu",
+      "interpretation": "Một mối quan hệ mới không thể lập tức có lòng tin của nhiều năm. Một kỹ năng mới không thể thành thạo chỉ bằng quyết tâm. Sự bền vững cần được xây dựng từng bước; đòi hỏi quá sớm có thể làm tổn hại điều đang hình thành."
+    },
+    {
+      "position": 2,
+      "title": "Giữ trung đạo để không hối tiếc",
+      "interpretation": "Khi hoàn cảnh thay đổi, ta có thể giữ sự đúng mực mà không quá nóng vội hay cố giữ nguyên điều đã không còn phù hợp. Sự kiên định có trí tuệ giúp con người tránh cả hai cực đoan: thay đổi tùy tiện và cố chấp bất động."
+    },
+    {
+      "position": 3,
+      "title": "Thiếu nhất quán sẽ đánh mất lòng tin",
+      "interpretation": "Một người thường xuyên thay đổi lời hứa theo lợi ích trước mắt khó tạo được sự tin tưởng. Phẩm chất không được chứng minh bằng một hành động tốt riêng lẻ, mà bằng cách con người sống nhất quán qua thời gian."
+    },
+    {
+      "position": 4,
+      "title": "Kiên trì sai hướng không mang lại kết quả",
+      "interpretation": "Một người có thể làm việc chăm chỉ nhưng không tiến bộ nếu cứ lặp lại cách làm sai. Bền bỉ có giá trị khi hướng đến điều đúng; kiên trì sai phương hướng chỉ khiến nguồn lực bị tiêu hao."
+    },
+    {
+      "position": 5,
+      "title": "Sự bền bỉ cần phù hợp vai trò",
+      "interpretation": "Khi liên hệ hiện đại, bài học không nằm ở giới tính mà ở trách nhiệm của từng hoàn cảnh. Có lúc cần kiên định theo nguyên tắc chung; có lúc người có trách nhiệm phải chủ động đưa ra quyết định. Bền bỉ không phải là giữ một cách ứng xử trong mọi vai trò, mà là thực hiện trách nhiệm phù hợp mà không đánh mất phẩm chất."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến sự bền bỉ thành bất an liên tục",
+      "interpretation": "Một người có thể liên tục thay đổi vì lo lắng nhưng lại mong cuộc sống ổn định. Một tổ chức có thể đưa ra quá nhiều quyết định mới mà chưa đủ thời gian để điều gì phát huy tác dụng. Sự bền vững cần nhịp độ thích hợp; thay đổi liên tục vì bất an có thể phá hủy điều đang được xây dựng."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.md",
+    "sha256": "fa3240b1fefe5e708942bead9925771b7c0dbe823f48492d742acf2a710f9715"
+  }
+}

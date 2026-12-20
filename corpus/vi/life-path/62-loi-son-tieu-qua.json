@@ -1,0 +1,51 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dành chỗ cho điều bạn coi trọng ngay trong đời sống hiện tại",
+    "coreMeaning": "Khi chưa đủ điều kiện đổi hẳn hướng sống, bạn vẫn có quyền quyết định điều gì xứng đáng với một phần thời gian của mình. Khi dành đều đặn một buổi cho điều ấy, bạn bắt đầu thấy rõ mình muốn bớt việc gì để theo đuổi nó lâu dài. Đó là căn cứ để cân nhắc một bước ngoặt lớn hơn.",
+    "shadow": "Bạn dễ coi những năm tháng hiện tại là thời gian chờ đợi vì nghĩ phải thay đổi tất cả mới sống được như mình muốn. Nhưng khi đã đủ điều kiện đi xa hơn, giữ mãi một lựa chọn nhỏ cũng có thể là cách tránh một quyết định khó.",
+    "distilledWisdom": "Trước khi đổi hướng, hãy xem bạn có sẵn lòng dành chỗ cho điều mình muốn ngay từ hôm nay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng chọn cả một đời từ phút đầu say mê",
+      "interpretation": "Một hướng sống mới thường hấp dẫn nhất khi bạn mới thấy phần mình ao ước. Trước khi từ bỏ những gì đang có, bạn cần hiểu những đòi hỏi thường ngày của con đường ấy và biết mình có sẵn lòng chấp nhận chúng hay không."
+    },
+    {
+      "position": 2,
+      "title": "Một điều quý không nhất thiết phải chiếm trọn đời bạn",
+      "interpretation": "Có những điều bạn muốn theo đuổi lâu dài nhưng chỉ thấy vui khi còn thời gian cho những điều quan trọng khác. Dành cho mỗi điều một vị trí vừa phải cũng là cách chọn đời sống phù hợp với mình."
+    },
+    {
+      "position": 3,
+      "title": "Coi chừng điều quan trọng cứ phải nhường chỗ",
+      "interpretation": "Một lần gác điều bạn quý để lo việc cấp bách chưa làm bạn lạc hướng. Nhưng nếu lần nào bạn cũng hy sinh cùng một điều, những ngoại lệ ấy đang dần quyết định bạn sẽ sống một cuộc đời ra sao."
+    },
+    {
+      "position": 4,
+      "title": "Đổi con đường khi nó đưa bạn xa điều từng chọn",
+      "interpretation": "Có con đường bạn chọn vì muốn được tự quyết nhiều hơn. Nếu hoàn cảnh đã đổi và đi tiếp lại đòi bạn từ bỏ ngày càng nhiều quyền lựa chọn, đổi hướng có khi là cách trung thành với lý do ban đầu."
+    },
+    {
+      "position": 5,
+      "title": "Sống một phần cuộc đời bạn đang hướng tới",
+      "interpretation": "Khi chưa thể dành phần lớn đời mình cho một điều, bạn vẫn học được nhiều từ việc theo đuổi nó đều đặn trong quỹ thời gian đang có. Chính những ngày hết mới lạ cho bạn biết mình còn muốn gắn bó với điều ấy đến đâu."
+    },
+    {
+      "position": 6,
+      "title": "Giữ cho mình khả năng chọn lại sau bước ngoặt",
+      "interpretation": "Nếu một bước ngoặt đòi bạn từ bỏ mọi chỗ dựa trước khi tự đứng vững trên đường mới, cái giá còn lớn hơn những gì bạn bỏ lại. Bạn dễ phải đi tiếp ngay cả khi đã nhận ra hướng ấy không còn phù hợp."
+    }
+  ],
+  "source": {
+    "file": "62-loi-son-tieu-qua.json",
+    "reflectionQuestionId": 62,
+    "editorialVersion": "1.1"
+  }
+}

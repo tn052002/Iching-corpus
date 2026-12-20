@@ -1,0 +1,51 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lúc làm được nhiều nhất, bạn mất bao lâu để hồi sức?",
+    "coreMeaning": "Những ngày đầu óc sáng suốt và tinh thần hào hứng là dịp tốt để rèn một thói quen bạn hằng mong muốn. Nhưng nếu cùng một nhịp sinh hoạt đang khiến bạn cần nhiều thời gian hơn để hồi sức, sức bền của bạn đã thay đổi. Khi còn dồi dào năng lượng, bạn có điều kiện tìm ra nhịp rèn luyện mình vẫn giữ được cả những hôm ít hứng thú.",
+    "shadow": "Bạn dễ coi một ngày làm được rất nhiều là mức tối thiểu mình phải đạt mỗi ngày. Khi cần nghỉ lâu hơn, bạn lại trách mình thiếu kỷ luật và cố bù bằng cách cắt bớt chính khoảng nghỉ đang cần.",
+    "distilledWisdom": "Nhịp rèn luyện hợp sức cho bạn đủ thời gian hồi phục để ngày mai còn muốn tiếp tục."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Gặp người cùng muốn tiến bộ mà không cần hơn thua",
+      "interpretation": "Khi đang có hứng rèn luyện, bạn dễ bị cuốn vào việc so thành tích. Một người bạn cùng tập biết vui khi bạn vượt qua giới hạn cũ và dám nhận chỗ họ còn yếu giúp cả hai học được từ nhau."
+    },
+    {
+      "position": 2,
+      "title": "Thành thật với cảm giác trái ngược lời khen",
+      "interpretation": "Khi ai cũng bảo bạn đang ở lúc tốt nhất, bạn dễ gạt đi cảm giác chán chường vì thấy mình đáng lẽ phải vui. Cho phép mình gọi đúng tên cảm xúc ấy giúp bạn nhận ra điều gì đã thôi đem lại niềm vui."
+    },
+    {
+      "position": 3,
+      "title": "Khi đầu óc đã mệt, cố thêm dễ thành tự trách",
+      "interpretation": "Có lúc bạn phải mất rất lâu mới hiểu được một chuyện vốn rất đơn giản với mình. Nhận ra sức tập trung đang tạm thời suy giảm giúp bạn dành sức để hồi phục thay vì vội kết luận mình đã kém đi."
+    },
+    {
+      "position": 4,
+      "title": "Người gần bạn có thể nhận ra bạn dễ cáu hơn trước",
+      "interpretation": "Bạn vẫn thấy mình hăng hái như thường, nhưng người gần gũi lại nhận xét bạn hay nổi nóng mỗi khi bị ngắt lời. Điều họ nhận ra giúp bạn để ý đến sự căng thẳng mà cảm giác làm được nhiều việc đã che mất."
+    },
+    {
+      "position": 5,
+      "title": "Để người có sở trường khác dẫn dắt bạn",
+      "interpretation": "Nếu quen được khen là người có kỷ luật, bạn dễ bác bỏ cách rèn luyện khác với mình. Khi để người khác hướng dẫn theo sở trường của họ, bạn có dịp rèn cả những kỹ năng mà thói quen cũ ít khi đòi hỏi."
+    },
+    {
+      "position": 6,
+      "title": "Giữ vẻ mạnh mẽ khiến bạn phải giấu cả lúc cần giúp đỡ",
+      "interpretation": "Càng tự hào vì luôn tự xoay xở được, bạn càng dễ thấy xấu hổ khi cần một người lắng nghe. Nếu lần nào được hỏi bạn cũng nói mình ổn, những người muốn ở bên bạn khó biết lúc nào bạn thực sự cần họ."
+    }
+  ],
+  "source": {
+    "file": "55-loi-hoa-phong.json",
+    "reflectionQuestionId": 55,
+    "editorialVersion": "1.1"
+  }
+}

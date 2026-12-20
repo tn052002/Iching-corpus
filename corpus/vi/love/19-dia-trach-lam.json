@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thân nhau đến đâu vẫn cần nghe nhau",
+    "coreMeaning": "Khi người ấy tin bạn đến mức chuyện gì cũng muốn kể, lời bạn nói có sức nặng hơn trước. Đó là dịp để hiểu điều họ mong muốn, kể cả khi chính họ còn ngập ngừng. Nếu bên bạn, họ dần nói được cả những điều sợ làm bạn buồn, hai người sẽ có chỗ dựa khi mong muốn của mỗi bên thay đổi.",
+    "shadow": "Bạn dễ lấy sự ăn ý làm lý do để nói thay người mình yêu. Mỗi lần bạn gạt đi một lời đính chính vì nghĩ mình đã quá hiểu họ, người ấy lại có thêm một lý do để giữ kín cảm xúc thật.",
+    "distilledWisdom": "Sự gần gũi đáng quý khi người ấy đủ tin bạn để nói cả điều bạn không muốn nghe."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lời tâm sự cần được nghe cho trọn",
+      "interpretation": "Khi người ấy thổ lộ một nỗi buồn, bạn dễ vội tìm cách làm họ vui theo ý mình. Điều khiến họ thấy được yêu đôi khi chỉ là bạn chịu nghe vì sao chuyện ấy lại có ý nghĩa với họ đến vậy."
+    },
+    {
+      "position": 2,
+      "title": "Cả hai cùng học cách yêu nhau",
+      "interpretation": "Khi người ấy đủ tin để nói rằng cách bạn bày tỏ tình cảm khiến họ khó xử, họ đang học cách nói rõ nhu cầu của mình. Bạn cũng có dịp hiểu sự khác biệt giữa cách mình quen yêu và cách người ấy cảm nhận được tình yêu."
+    },
+    {
+      "position": 3,
+      "title": "Đừng hứa chuyện lâu dài để được gần nhau",
+      "interpretation": "Một lời hứa gắn bó dễ khiến người đang do dự mở lòng với bạn. Nếu bạn chỉ muốn có được sự thân mật trước mắt, người ấy đang đặt niềm tin vào một tương lai mà bạn chưa sẵn lòng cùng họ vun đắp."
+    },
+    {
+      "position": 4,
+      "title": "Để người ấy có lúc được ở riêng",
+      "interpretation": "Có lúc người mình yêu muốn biết bạn vẫn ở bên nhưng chưa muốn kể chuyện đang khiến họ bận lòng. Nếu bạn đòi họ nói ngay để chứng tỏ hai người thân thiết, sự quan tâm của bạn lại khiến họ khó mở lòng."
+    },
+    {
+      "position": 5,
+      "title": "Dành cho nhau quyền cân nhắc một lời cam kết",
+      "interpretation": "Nếu bạn đã hình dung rõ chuyện của hai người, người ấy dễ gật đầu theo vì sợ làm bạn thất vọng. Nói rõ bạn trông đợi gì ở nhau giúp họ tự xét điều mình sẵn lòng vun đắp và điều mình chưa thể hứa."
+    },
+    {
+      "position": 6,
+      "title": "Vui khi người mình yêu tự đứng vững",
+      "interpretation": "Có những điều người ấy từng phải dựa vào bạn mới dám làm. Khi họ đã đủ tự tin để tự lo, việc bạn vẫn ủng hộ dù họ ít cần đến mình cho thấy tình yêu ấy còn chỗ cho cả hai trưởng thành."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "1.1"
+  }
+}

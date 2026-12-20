@@ -1,0 +1,61 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Sức mạnh của sự mềm mại và thâm nhập",
+    "artwork": "57.webp",
+    "naturalImage": "Gió nối tiếp gió, len qua những khoảng trống nhỏ và lan tỏa khắp nơi.",
+    "symbolicInterpretation": "Gió len qua những khoảng trống nhỏ và lan tỏa khắp nơi. Nó có thể tạo ra thay đổi dần dần mà không cần sức mạnh của một cú va đập.",
+    "coreMeaning": "Một lời góp ý đúng lúc, một thói quen nhỏ hoặc sự lắng nghe bền bỉ có thể tạo ảnh hưởng sâu sắc. Mềm mại là một cách tác động không cần áp đặt.",
+    "shadow": "Nhưng mềm mại không có nghĩa là thiếu lập trường. Nếu chỉ thay đổi theo người khác, ta có thể đánh mất phương hướng vốn cần được giữ vững.",
+    "distilledWisdom": "Sức mạnh của Tốn không nằm ở việc cưỡng ép người khác thay đổi, mà ở khả năng tạo điều kiện để thay đổi được tiếp nhận và phát triển."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để sự linh hoạt biến thành do dự",
+      "interpretation": "Khi quá chú trọng ý kiến và phản ứng của người khác, ta có thể liên tục thay đổi quyết định. Nhưng linh hoạt không có nghĩa là thiếu lập trường. Có những lúc cần đủ quyết đoán để chọn một hướng đi và chịu trách nhiệm về lựa chọn ấy. Mềm mại trong cách hành động cần đi cùng sự vững vàng trong điều mình muốn thực hiện."
+    },
+    {
+      "position": 2,
+      "title": "Tìm hiểu điều ẩn giấu mà không mê muội",
+      "interpretation": "Một tổ chức vận hành thiếu hiệu quả có thể có nguyên nhân sâu hơn những sai sót dễ thấy. Nhưng tìm hiểu cần phương pháp rõ ràng, không phải liên tục suy đoán. Muốn giải quyết vấn đề từ bên trong, cần đủ kiên nhẫn tìm hiểu nguyên nhân và đủ tỉnh táo để không bị suy đoán dẫn dắt."
+    },
+    {
+      "position": 3,
+      "title": "Đừng liên tục nhượng bộ đến mức mất mình",
+      "interpretation": "Trong quan hệ, không phải mọi yêu cầu đều cần đáp ứng. Trong công việc, biết lắng nghe không có nghĩa là luôn đồng ý. Sự mềm mại chỉ là sức mạnh khi con người vẫn giữ được khả năng nói không trước điều không chính đáng."
+    },
+    {
+      "position": 4,
+      "title": "Thận trọng để tạo nên kết quả",
+      "interpretation": "Một người giỏi hợp tác có thể kết nối những năng lực khác nhau. Một người lãnh đạo biết lắng nghe có thể tìm ra giải pháp phù hợp hơn quyết định đơn phương. Sự linh hoạt đáng quý khi nó giúp hành động hiệu quả hơn, chứ không chỉ khiến con người tránh được bất đồng."
+    },
+    {
+      "position": 5,
+      "title": "Thay đổi cần được chuẩn bị và theo dõi",
+      "interpretation": "Trong tổ chức, một quyết định tốt chưa chắc thành công nếu người thực hiện không hiểu mục tiêu hoặc thiếu điều kiện thích hợp. Một quyết định sáng suốt không kết thúc ở lúc được ban hành, mà cần được thực hiện và điều chỉnh để tạo nên kết quả thực tế."
+    },
+    {
+      "position": 6,
+      "title": "Khi mềm mại trở thành đánh mất tự chủ",
+      "interpretation": "Một người liên tục thỏa hiệp có thể mất quyền quyết định. Một tổ chức quá chiều theo áp lực bên ngoài có thể đánh mất bản sắc và năng lực cốt lõi. Sự thích nghi không còn là trí tuệ khi nó khiến con người đánh mất những nguồn lực và nguyên tắc giúp mình tự đứng vững."
+    }
+  ],
+  "source": {
+    "file": "57-thuan-ton.md",
+    "sha256": "3902653684e6dcd3fa8f939b4f207d69a342050aab08c5a175e804c7a7f87615"
+  }
+}

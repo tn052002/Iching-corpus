@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều chỉnh mức chi theo khả năng thực sự của bạn",
+    "coreMeaning": "Khi nguồn thu hoặc những khoản phải lo thay đổi, mức chi từng vừa sức có thể không còn phù hợp. Có lúc bạn đủ dư dả để chi thêm cho điều mình coi trọng. Có lúc chính điều ấy cần bạn hoãn một khoản chi hôm nay để còn tiền lo cho nó về sau.",
+    "shadow": "Thấy những người có thu nhập ngang mình đều chi được, bạn dễ cho rằng mình cũng đủ sức. Điều ít khi lộ ra là mỗi người còn bao nhiêu khoản phải trả và có thể xoay xở được bao lâu nếu nguồn thu giảm.",
+    "distilledWisdom": "Mức chi vừa sức phụ thuộc vào số tiền bạn còn cần cho những việc đã nhận lo."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mức để dành cần thay đổi theo thu chi",
+      "interpretation": "Một mức để dành từng giúp bạn yên tâm có thể khiến bạn thường xuyên thiếu tiền cho nhu cầu thiết yếu khi chi phí tăng. Điều chỉnh số tiền để dành cho vừa sức cũng là cách giữ thói quen tích lũy lâu dài."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chỉ nghe người bảo bạn dư sức chi",
+      "interpretation": "Khi đã thích một món gì, bạn dễ tìm đến người đồng tình với quyết định mua. Người nhắc bạn về khoản sắp phải trả có khi lại giúp bạn thấy rõ cái giá của việc tiêu số tiền ấy ngay hôm nay."
+    },
+    {
+      "position": 3,
+      "title": "Lời khuyên tốt giúp bạn tự xét phần rủi ro",
+      "interpretation": "Người đáng tin giúp bạn hiểu mình có thể mất bao nhiêu và khoản mất ấy sẽ ảnh hưởng thế nào đến sinh hoạt. Nếu bạn chỉ yên tâm vì có họ quyết thay, bạn vẫn chưa tự xét được rủi ro mình phải gánh."
+    },
+    {
+      "position": 4,
+      "title": "Giữ tiếng rộng rãi cũng có cái giá của nó",
+      "interpretation": "Khi thường được khen là hào phóng, bạn dễ ngại góp ít đi dù khả năng đã khác. Nếu phải vay để giữ mức đóng góp khiến mọi người nể mình, lời khen hôm nay đang khiến bạn gánh thêm một khoản phải trả về sau."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để món lợi trước mắt lấn vào khoản tiền đã nhận lo",
+      "interpretation": "Một cơ hội kiếm thêm dễ khiến bạn muốn dùng tạm cả phần tiền đã dành cho một nghĩa vụ sắp đến hạn. Cách tạo thêm thu nhập có thể thay đổi, còn khả năng chu toàn việc đã nhận cần được giữ ngay cả khi khoản lợi ấy không đến."
+    },
+    {
+      "position": 6,
+      "title": "Góp tiền chung vì còn muốn lo việc chung",
+      "interpretation": "Khi cùng góp cho một mục đích, bạn và những người khác cần được nói thật về khả năng tiếp tục. Nếu ai cũng ngại mang tiếng nên cứ góp như cũ, khoản tiền chung dễ trở thành gánh nặng mà chẳng ai dám nhắc đến."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "1.1"
+  }
+}

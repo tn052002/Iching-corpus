@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều bạn dành thời gian gìn giữ dần thành hướng sống",
+    "coreMeaning": "Bạn có thể coi một điều là lẽ sống nhưng lần nào bận cũng gác nó sang bên. Qua nhiều năm, chính những việc bạn vẫn dành thời gian cho dù phải từ chối cơ hội khác mới định hình con đường bạn đi. Muốn biết một lựa chọn có hợp với mình, hãy nhìn xem nó còn dành chỗ cho điều bạn quý đến đâu trong đời sống thường ngày.",
+    "shadow": "Bạn dễ coi việc có nhiều lựa chọn là dấu hiệu mình đang sống tự do. Nhưng nếu cơ hội nào cũng đáng để bạn gác lại điều mình muốn theo đuổi, qua nhiều năm bạn vẫn chưa dành cho điều ấy đủ thời gian để nó thành một phần đời mình.",
+    "distilledWisdom": "Con đường hợp với bạn dành chỗ cho điều bạn quý cả trong những ngày bình thường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng quên khoảng tự do bạn đang có",
+      "interpretation": "Khi nhìn vào những cột mốc người khác đã đạt được, bạn dễ thấy mình chậm chân. Quyền tự chọn nơi sống, cách dùng thời gian hay người mình đồng hành đều đáng được tính đến trước khi bạn đổi lấy một cột mốc tương tự."
+    },
+    {
+      "position": 2,
+      "title": "Danh tiếng khó bù cho một hướng đi thiếu ý nghĩa",
+      "interpretation": "Nếu bạn đang thiếu một lý do để đi tiếp, sự ngưỡng mộ của người khác dễ làm bạn tưởng mình đã tìm thấy câu trả lời. Điều đáng xét là phần nào của cuộc sống ấy bạn vẫn muốn giữ khi không còn ai biết đến."
+    },
+    {
+      "position": 3,
+      "title": "Mải tìm cảm giác khởi đầu dễ làm bạn bỏ dở điều đáng theo",
+      "interpretation": "Một hướng đi mới thường hấp dẫn vì bạn còn được hình dung đủ điều tốt đẹp về nó. Nếu cứ đến đoạn phải sống với những việc lặp lại là bạn lại đổi hướng, rất ít điều bạn yêu thích có đủ thời gian để đơm hoa."
+    },
+    {
+      "position": 4,
+      "title": "Giúp người đang chọn đường gặp người đã sống qua lựa chọn ấy",
+      "interpretation": "Khi ai đó hỏi bạn về một ngã rẽ bạn chưa từng đi qua, kinh nghiệm riêng của bạn chỉ soi sáng được một phần. Kết nối họ với người đã đi con đường ấy giúp họ hiểu cả những đánh đổi ít ai nhìn thấy từ bên ngoài."
+    },
+    {
+      "position": 5,
+      "title": "Giữ chỗ dựa để còn đi được đường dài",
+      "interpretation": "Khi sức bạn chỉ vừa đủ duy trì cuộc sống hiện tại, đánh đổi mọi chỗ dựa cùng lúc dễ khiến bạn phải bỏ dở hướng đi mình quý. Giữ phần nền tảng còn vững và tìm người từng trải đồng hành giúp bạn theo đuổi hướng ấy trong sức mình."
+    },
+    {
+      "position": 6,
+      "title": "Người đi cùng bạn cũng cần được biết cái giá phải trả",
+      "interpretation": "Khi nhiều người quyết định đi cùng bạn, điều bạn sẵn sàng từ bỏ có thể là chỗ dựa duy nhất của họ. Bạn có trách nhiệm nói rõ những đánh đổi mình đã thấy để mỗi người còn được tự chọn con đường của họ."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều gì giữ mọi người cùng làm đến nơi đến chốn?",
+    "coreMeaning": "Một người giỏi có thể khiến bạn muốn góp sức. Nhưng để làm việc lâu dài với nhau, mỗi người cần hiểu mình đang góp vào kết quả nào và ai trông cậy vào phần việc của mình. Lòng tin giữa những người cùng làm còn thể hiện ở chỗ họ biết sẽ đỡ việc cho nhau thế nào khi một người bất ngờ vắng mặt.",
+    "shadow": "Khi mọi người đều tán thành ý kiến của người đứng ra tập hợp, bạn dễ cho rằng ai cũng đã nhận trách nhiệm. Đến lúc công việc gặp trục trặc, có khi phần khó nhất vẫn nằm nguyên vì ai cũng chờ người ấy giải quyết.",
+    "distilledWisdom": "Khi người khởi xướng vắng mặt, cách mọi người lo cho kết quả chung cho thấy họ gắn bó đến đâu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để lời bàn thay bạn đánh giá cộng sự",
+      "interpretation": "Khi còn lạ với cách mọi người phối hợp, bạn dễ chùn lòng vì nghe nói ai đó hay đùn việc. Cách họ nói rõ phần mình chưa làm được và chủ động thu xếp với người đang chờ đáng tin hơn lời truyền miệng."
+    },
+    {
+      "position": 2,
+      "title": "Một lời hẹn nhỏ cũng ảnh hưởng đến việc chung",
+      "interpretation": "Có khi điều khiến người khác yên tâm làm cùng bạn chỉ là họ nhận được phần việc đã hẹn đúng lúc cần dùng. Giữ lời trong những việc ít ai để ý giúp người cùng làm biết họ có thể dựa vào bạn."
+    },
+    {
+      "position": 3,
+      "title": "Có phần đóng góp mà vẫn thấy mình đứng ngoài",
+      "interpretation": "Bạn có mặt mỗi khi cần bàn việc, nhưng người khác thường nói về kết quả chung như thể phần bạn làm tự nhiên mà có. Cảm giác lạc lõng ấy có thể bắt nguồn từ việc công sức của bạn chưa từng được nhìn nhận."
+    },
+    {
+      "position": 4,
+      "title": "Công sức của nhiều người đã đem lại kết quả gì?",
+      "interpretation": "Lời hứa về cơ hội lớn dễ khiến nhiều người dốc sức. Khi cân nhắc có nên tiếp tục làm cùng một người, điều đáng nhìn là họ đã giúp mọi người phối hợp tốt hơn và làm ra kết quả gì từ công sức ấy."
+    },
+    {
+      "position": 5,
+      "title": "Uy tín thể hiện cả lúc nhận phần lỗi",
+      "interpretation": "Khi bạn có tiếng nói quyết định, người cùng làm đôi khi ngại nói rằng việc đang đi chệch hướng. Họ có thêm lý do để nói thật nếu qua nhiều lần, bạn vẫn nhận trách nhiệm về quyết định của mình dù điều đó ảnh hưởng đến uy tín cá nhân."
+    },
+    {
+      "position": 6,
+      "title": "Nỗi nhớ những người từng sát cánh trong công việc",
+      "interpretation": "Có những việc bạn vẫn làm thành thạo mà lòng chùng xuống vì thiếu người từng chia sẻ bao nỗi lo và niềm vui trong công việc. Buồn khi không còn làm cùng nhau là cách bạn nhận ra tình đồng nghiệp ấy quý đến đâu."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "1.1"
+  }
+}

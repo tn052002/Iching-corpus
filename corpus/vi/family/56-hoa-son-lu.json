@@ -1,0 +1,51 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi việc nhà không còn theo nếp bạn quen",
+    "coreMeaning": "Có lúc bạn phải nhờ người thân lo giúp những việc trước đây vẫn tự thu xếp được. Họ có giờ giấc và cách chăm nom riêng. Nhận sự giúp đỡ ấy, bạn vẫn có tiếng nói về điều mình thực sự cần. Biết đâu là chuyện có thể thuận theo nếp của nhau giúp cả nhà đỡ khó xử khi phải nương nhờ nhau.",
+    "shadow": "Ngại mang tiếng làm phiền, bạn nhận lại hết việc nhà ngay cả khi chưa đủ sức. Người thân tưởng bạn đã tự lo được nên thu xếp việc riêng. Đến lúc bạn đuối sức, cả nhà lại phải vội vàng đổi kế hoạch.",
+    "distilledWisdom": "Bạn có thể thuận theo nếp của người đang giúp mình mà vẫn nói rõ điều mình cần."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một việc làm khác ý chưa hẳn là thiếu chu đáo",
+      "interpretation": "Khi người thân lo việc nhà theo thứ tự khác với bạn, từng chỗ trái ý dễ khiến bạn bực mình. Nếu mọi người vẫn được chăm sóc đầy đủ, bắt bẻ từng việc nhỏ chỉ làm người đang đỡ đần thêm ngại."
+    },
+    {
+      "position": 2,
+      "title": "Có người thay tay thì mới yên lòng nghỉ",
+      "interpretation": "Giữa lúc nếp nhà xáo trộn, một khoảng nghỉ quý nhất khi bạn biết người thân vẫn được chăm nom. Người nhận thay bạn hôm nay cũng cần tin rằng đến phiên họ nghỉ, bạn sẽ có mặt như đã hẹn."
+    },
+    {
+      "position": 3,
+      "title": "Chê bai người đang đỡ đần dễ làm cả nhà mất chỗ trông cậy",
+      "interpretation": "Bạn muốn chứng tỏ mình hiểu việc nhà nhất nên gạt đi mọi cách thu xếp của người đang lo giúp. Nếu làm gì cũng bị chê trước mặt cả nhà, họ dễ thôi đứng ra nhận việc khi bạn còn cần đến họ."
+    },
+    {
+      "position": 4,
+      "title": "Được lo đủ mọi thứ mà vẫn thấy mình là khách",
+      "interpretation": "Người thân đã lo cho bạn ăn ở đủ đầy, nhưng những chuyện liên quan đến sinh hoạt của bạn lại do mọi người bàn với nhau. Điều còn thiếu đôi khi là được hỏi ý để thấy mình cũng là người trong nhà."
+    },
+    {
+      "position": 5,
+      "title": "Nhường một phần giờ riêng để người thân kịp thích nghi",
+      "interpretation": "Khi người nhà chưa quen tự lo một việc, dành thêm thời gian làm cùng giúp họ dần vững tay. Sự thu xếp ấy vừa sức nếu bạn vẫn còn giờ nghỉ và biết khi nào họ có thể tự đảm đương."
+    },
+    {
+      "position": 6,
+      "title": "Khi đã tự lo được, đừng quên người từng chăm nom bạn",
+      "interpretation": "Vừa thu xếp ổn cuộc sống riêng, bạn dễ cho rằng người từng lo được cho bạn hẳn vẫn còn dư sức. Nếu bỏ quên phần đã hứa đỡ đần, bạn dễ làm tổn thương chính người mà mình vẫn nghĩ có chuyện gì cũng nhờ được."
+    }
+  ],
+  "source": {
+    "file": "56-hoa-son-lu.json",
+    "reflectionQuestionId": 56,
+    "editorialVersion": "1.1"
+  }
+}

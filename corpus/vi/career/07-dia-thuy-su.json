@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Quyền quyết việc chung đi cùng trách nhiệm về kết quả",
+    "coreMeaning": "Khi nhiều người cùng làm một việc, mỗi người cần biết phần mình làm sẽ giúp người khác đạt kết quả gì. Nếu bạn đứng ra điều phối, đồng nghiệp trông vào bạn để phân việc vừa sức từng người và giữ những nguyên tắc cả nhóm đã thống nhất. Họ cũng cần biết bạn sẽ đứng ra chịu trách nhiệm khi quyết định của mình khiến công việc gặp khó.",
+    "shadow": "Bạn dễ thấy yên tâm khi ai cũng bận rộn. Nhưng nếu mỗi người đều có quyền đổi yêu cầu mà chẳng ai chịu trách nhiệm về kết quả cuối cùng, càng nhiều người làm, càng nhiều công sức đổ vào việc sửa đi sửa lại.",
+    "distilledWisdom": "Người điều phối giỏi biết dùng công sức của cả nhóm cho kết quả mà mọi người cùng cam kết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa thay người khác khi chưa rõ quyền hạn",
+      "interpretation": "Một lời hứa về thời hạn có thể buộc người khác làm thêm. Ngay từ đầu, quyền nhận việc thay cả nhóm cần có giới hạn rõ ràng, áp dụng cả với bạn dù bạn là người phân công."
+    },
+    {
+      "position": 2,
+      "title": "Khi công việc gặp khó, người phân công cần đứng ra chịu trách nhiệm",
+      "interpretation": "Khi người trực tiếp làm báo rằng phần việc vượt quá sức, cách bạn nghe và chia lại việc quan trọng hơn chức danh của bạn. Nếu bạn đã tính sai, nhận phần sai ấy giúp người khác dám nói thật về những vướng mắc của họ."
+    },
+    {
+      "position": 3,
+      "title": "Giao sai việc cho một người khiến nhiều người phải làm lại",
+      "interpretation": "Một phần việc càng có nhiều người phụ thuộc, cái giá của việc giao cho người chưa đủ sức càng lớn. Nếu bạn bỏ qua năng lực thực tế, những người làm phần sau vừa phải sửa sai vừa phải kịp thời hạn đã hẹn."
+    },
+    {
+      "position": 4,
+      "title": "Biết thu hẹp công việc để giữ chất lượng",
+      "interpretation": "Khi sức người không còn đủ để làm trọn phần đã nhận, bạn dễ cố giữ nguyên kế hoạch vì ngại mất uy tín. Dám bớt việc để cả nhóm làm đến nơi đến chốn phần thiết yếu cũng là trách nhiệm của người đứng ra nhận việc."
+    },
+    {
+      "position": 5,
+      "title": "Chọn người đủ chuyên môn và công tâm để đánh giá công việc",
+      "interpretation": "Khi cần phân định phần việc nào đã đạt yêu cầu, người nhiệt tình ủng hộ bạn chưa chắc là người thích hợp. Việc ấy cần người hiểu tiêu chuẩn và dám dùng cùng một thước đo cho cả phần bạn làm."
+    },
+    {
+      "position": 6,
+      "title": "Có công lớn chưa chắc biết chia thành quả công bằng",
+      "interpretation": "Người từng giúp cả nhóm vượt khó xứng đáng được ghi nhận. Nhưng nếu họ thường nhận phần hơn về mình và gạt công sức của đồng nghiệp sang bên, trao cho họ quyền quyết định ai được hưởng gì sẽ làm tổn thương lòng tin của cả nhóm."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "1.1"
+  }
+}

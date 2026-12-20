@@ -1,0 +1,51 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận một phần việc nhà mà bạn gánh được đều đặn",
+    "coreMeaning": "Trong gia đình, có những việc làm một lần thì nhẹ, nhưng ngày nào cũng phải nhớ lại rất mệt. Khi bạn chưa đủ sức lo hết, hãy nhận trọn một phần vừa sức, kể cả việc nhớ lúc nào cần làm. Người thân mới thực sự được nghỉ khi họ không còn phải để mắt đến phần đã giao cho bạn.",
+    "shadow": "Bạn dễ nhận lo mọi chuyện trong lúc thương người nhà vất vả rồi để chính họ phải thu xếp khi bạn bận. Cũng có lúc bạn chỉ chọn việc tiện tay dù đủ sức chia bớt phần nặng nhất mà một người vẫn gánh.",
+    "distilledWisdom": "Phần việc bạn nhận có ích nhất khi người nhà yên tâm thôi lo về nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp được một lần chưa chắc đã gánh được lâu",
+      "interpretation": "Khi có nhiều thời gian hơn thường lệ, bạn dễ nhận luôn một việc người nhà cần giúp thường xuyên. Trước khi để cả nhà sắp xếp theo lời mình, hãy tính đến những ngày bạn quay lại nhịp sống quen thuộc."
+    },
+    {
+      "position": 2,
+      "title": "Đỡ việc cho người thân mà vẫn để họ tự quyết",
+      "interpretation": "Khi nhờ bạn đỡ một phần việc, người thân chưa chắc đã muốn bạn quyết định thay họ. Biết dừng ở chỗ họ cần giúp vừa làm nhẹ gánh cho họ vừa giữ được tiếng nói của họ trong chuyện riêng."
+    },
+    {
+      "position": 3,
+      "title": "Để ý người vẫn thường xuyên phải làm thay",
+      "interpretation": "Cả nhà dễ nghĩ mọi việc đã ổn khi lần nào cũng có người đứng ra lo nốt. Nếu người ấy bắt đầu phải bỏ dở việc riêng để bù vào phần người khác quên, sự phân công đã có chỗ cần sửa."
+    },
+    {
+      "position": 4,
+      "title": "Chia lại việc khi sức mỗi người đã đổi",
+      "interpretation": "Một việc từng rất nhẹ với người thân có thể đã thành gánh nặng khi thời gian hay sức lực của họ thay đổi. Nếu muốn ai cũng góp được phần mình, bạn cần nhìn vào sức hiện giờ của từng người thay vì giữ lệ cũ."
+    },
+    {
+      "position": 5,
+      "title": "Lấp khoảng trống trong việc chăm nom hằng ngày",
+      "interpretation": "Khi chưa thể thu xếp lại chuyện chăm sóc trong nhà, bạn vẫn giúp được nhiều bằng cách đảm nhận những lúc người thường lo việc ấy cần nghỉ. Một khoảng nghỉ mà họ biết chắc mình sẽ có giúp họ tính được cả việc riêng."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để việc chăm lo cho cả nhà vắt kiệt sức bạn",
+      "interpretation": "Khi thường xuyên phải bớt giờ ngủ để lo cho cả nhà, bạn khó giữ được sự kiên nhẫn với người thân. Bớt nhận việc khi đã đến giới hạn giúp bạn còn có mặt những lúc gia đình thật sự cần."
+    }
+  ],
+  "source": {
+    "file": "62-loi-son-tieu-qua.json",
+    "reflectionQuestionId": 62,
+    "editorialVersion": "1.1"
+  }
+}

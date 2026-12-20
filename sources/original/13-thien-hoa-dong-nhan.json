@@ -1,0 +1,61 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi những con người khác biệt cùng chung chí hướng",
+    "artwork": "13.webp",
+    "naturalImage": "Trời rộng lớn phía trên, ngọn lửa bốc lên từ mặt đất.",
+    "symbolicInterpretation": "Ngọn lửa bốc lên hướng về bầu trời rộng lớn. Những sức mạnh khác nhau có thể cùng hướng đến một điểm chung.",
+    "coreMeaning": "Hợp tác có giá trị khi con người vượt khỏi lợi ích riêng và những nhóm quen thuộc để cùng theo đuổi mục đích lớn hơn. Không cần giống nhau mới có thể đồng hành.",
+    "shadow": "Nhưng đồng lòng không có nghĩa là xóa bỏ khác biệt. Sự hợp tác mất giá trị nếu chỉ phục vụ phe nhóm hoặc đòi mọi người từ bỏ những khác biệt chính đáng.",
+    "distilledWisdom": "Đồng lòng không phải là tất cả cùng nghĩ một điều, mà là có thể cùng hành động vì điều chính đáng dù mỗi người nhìn cuộc đời từ một vị trí khác nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mở cửa để gặp gỡ",
+      "interpretation": "Nếu chỉ tin tưởng người giống mình, ta dễ bỏ lỡ những khả năng mới. Nhưng mở lòng không có nghĩa là tin tưởng thiếu suy xét. Sự đồng lòng bắt đầu khi con người đủ cởi mở để gặp gỡ mà vẫn giữ được khả năng nhận biết điều đúng đắn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng giới hạn tình đồng đạo trong phe nhóm",
+      "interpretation": "Một tổ chức thiên vị người cùng phe dễ khiến người có năng lực khác bị gạt bỏ. Đồng Nhân nhắc rằng mục tiêu chung phải lớn hơn quan hệ cá nhân. Sự đoàn kết trở nên hạn hẹp khi chỉ dành cho những người thuộc về nhóm của mình."
+    },
+    {
+      "position": 3,
+      "title": "Nghi kỵ làm suy yếu hợp tác",
+      "interpretation": "Khi con người xem người khác là đối thủ, họ có thể dành quá nhiều nguồn lực để đề phòng thay vì hợp tác. Một tập thể mất lòng tin sẽ khó hành động dù sở hữu nhiều năng lực. Khi lòng nghi kỵ chiếm chỗ của lòng tin, sức mạnh có thể được tích lũy rất nhiều mà không tạo nên thành quả."
+    },
+    {
+      "position": 4,
+      "title": "Biết dừng trước xung đột",
+      "interpretation": "Trong quan hệ, không phải bất đồng nào cũng cần phân thắng bại. Trong công việc, có những cuộc cạnh tranh đem lại tổn thất lớn hơn lợi ích. Có đủ sức đối đầu nhưng lựa chọn không gây tổn hại đôi khi là biểu hiện cao hơn của bản lĩnh."
+    },
+    {
+      "position": 5,
+      "title": "Vượt qua chia cách để gặp nhau",
+      "interpretation": "Không phải mọi mối quan hệ tốt đẹp đều hình thành dễ dàng. Có khi con người hiểu lầm nhau, bị hoàn cảnh ngăn trở hoặc phải vượt qua những khác biệt sâu sắc trước khi tìm được tiếng nói chung. Nhưng sự đoàn tụ chỉ có giá trị khi các bên cùng hướng đến điều chính đáng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ sự hòa hợp mà không cưỡng cầu",
+      "interpretation": "Ta vẫn có thể gắn bó và hợp tác mà không cố tìm kiếm sự đồng thuận bằng mọi giá. Có những người ta không thể cùng đường. Có những khác biệt không cần biến thành xung đột. Hòa hợp không đòi hỏi phải gần gũi với tất cả."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.md",
+    "sha256": "980753d3d77c741a6371e17307bb11081023ae6c6acc8b066b9aca3e2c216e09"
+  }
+}

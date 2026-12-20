@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn nhận sở trường mà không cần so hơn kém",
+    "coreMeaning": "Bạn nhận ra mình giỏi một điều qua những việc trước đây khiến bạn lúng túng mà nay bạn đã làm chủ được. Nếu chỉ thấy mình có giá trị khi làm tốt hơn người bên cạnh, gặp người giỏi hơn cũng đủ khiến bạn nghi ngờ cả quãng đường đã đi. Biết rõ mình tiến bộ ở đâu giúp bạn bình thản nhận ra phần còn vụng.",
+    "shadow": "Mỗi lần làm tốt, bạn lại tự nhủ chẳng qua là may. Lâu dần, bạn khó nhận ra sự kiên nhẫn hay khả năng tập trung đã giúp mình đi đến cùng, nên cũng ít tin vào những điểm mạnh ấy khi gặp khó.",
+    "distilledWisdom": "Bạn thấy rõ sức mình hơn khi nhận ra cả điều đã thành thạo lẫn chỗ vẫn dễ vấp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Có những phản ứng người khác nhìn thấy trước bạn",
+      "interpretation": "Trong một tình huống lạ, bạn có thể thấy mình vẫn bình thường dù giọng đã gắt lên. Khi chưa quen nhận ra dấu hiệu căng thẳng của mình, lời nhắc từ người ở cạnh giúp bạn kịp hiểu điều đang xảy ra bên trong."
+    },
+    {
+      "position": 2,
+      "title": "Được khen điềm tĩnh vẫn có quyền thấy mình đang giận",
+      "interpretation": "Người khác quý cách bạn giữ bình tĩnh khi gặp chuyện. Nếu quá cần hình ảnh ấy, bạn dễ phủ nhận cả cơn giận mình đang cảm thấy. Thừa nhận mình giận giúp bạn hiểu điều gì đã chạm tới mình trước khi chọn cách đáp lại."
+    },
+    {
+      "position": 3,
+      "title": "Một lần tự chủ chưa đủ để coi nhẹ cám dỗ",
+      "interpretation": "Lần bạn cưỡng lại được một thôi thúc quen thuộc là một tiến bộ đáng ghi nhận. Nhưng khi mệt mỏi, bạn dễ chiều theo thói quen cũ hơn. Sự tự tin từ lần trước đôi khi che mất chính lúc bạn dễ xiêu lòng nhất."
+    },
+    {
+      "position": 4,
+      "title": "Biết nghe góp ý cả khi bạn muốn phản bác",
+      "interpretation": "Bạn vẫn nghĩ mình biết lắng nghe cho đến khi có người chỉ ra bạn thường ngắt lời lúc bất đồng. Gật đầu nhận thiếu sót thì dễ. Để họ nói hết ngay khi bạn đang nóng lòng phản bác mới là lúc thói quen ấy thực sự đổi khác."
+    },
+    {
+      "position": 5,
+      "title": "Chặn lời xúc phạm mà không cần trả đũa",
+      "interpretation": "Khi bị xúc phạm, bạn có thể sợ mang tiếng khó chịu nếu lên tiếng, rồi ấm ức đến mức muốn làm người kia bẽ mặt. Nói rõ bạn sẽ dừng cuộc trao đổi nếu họ tiếp tục xúc phạm là cách bảo vệ mình mà không trả đũa."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn vào phần mình góp trong cơn bực lặp lại",
+      "interpretation": "Nếu bạn thường nổi cáu khi được góp ý, hãy để ý xem mình đã nghe gì trong lời người khác. Có khi họ chỉ chê một việc bạn làm, còn bạn lại hiểu rằng họ coi thường cả con người mình. Cách diễn giải ấy là phần bạn có thể sửa."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "1.1"
+  }
+}

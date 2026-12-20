@@ -1,16 +1,16 @@
-# Hai lượt rà soát độc lập về tiêu chí
+# Kiểm định v1.1
 
-## So với nguồn
+Rà thông điệp, mặt trái, đúc kết và từng hào ở cả sáu lĩnh vực. Đọc ngang theo hào rồi đọc dọc từng lĩnh vực. Đánh giá riêng từng tiêu chí sau.
 
-- Đúng số, tên và câu hỏi tương ứng. Đối chiếu từng vị trí 1 đến 6 theo đúng thứ tự nguồn.
-- Giữ chủ thể, điều kiện, mức độ và chiều khuyên răn. Ghi lại chỗ có nhiều cách hiểu.
-- Đọc ngang cùng một hào ở sáu lĩnh vực. Phải truy được cả sáu về cùng một ý gốc.
-- Không phóng tác sự kiện, thời hạn, lời đảm bảo hay gán câu hiện đại thành lời kinh.
+| Mã | Tiêu chí | Điều kiện đạt |
+|---|---|---|
+| G1 | Trung thành | Giữ chủ thể, điều kiện, sắc thái, thứ tự và hướng của lời khuyên. Không dự đoán. |
+| G2 | Đúng lĩnh vực | Chuyển sang lĩnh vực khác phải viết lại nguyên nhân hoặc hệ quả. |
+| G3 | Đủ rộng | Hai hoàn cảnh khác nhau đều nhận ra mình. Không phụ thuộc tình huống cá biệt. |
+| G4 | Giọng văn | Trực diện, chắc ý, tôn trọng người đọc, không ra lệnh dồn dập. |
+| G5 | Câu hỏi nền | Đúng điểm mù của quẻ, không đưa câu hỏi lên thẻ. |
+| G6 | Độc lập | Tách mỗi tín hiệu ra vẫn hiểu được và có giá trị. |
+| G7 | Nhất quán với mẫu | So với Càn, Khôn, Truân về giọng và mức khái quát. Tránh lỗi của mẫu âm. |
+| G8 | Phân biệt | Sáu hào có sáu ý riêng, chỉ rõ khác biệt với quẻ gần nghĩa. |
 
-## So với trải nghiệm đọc
-
-- Đọc dọc từng lĩnh vực. Phân biệt rõ thông điệp, mặt trái, lời đúc kết và sáu tín hiệu.
-- Mỗi tiêu đề tự mang nghĩa. Mỗi lời giải có chi tiết riêng, không phụ thuộc tín hiệu trước.
-- Không giả định giới tính, tình trạng hôn nhân hay quyền lực của người đọc. Không cổ vũ chịu đựng tổn hại.
-- Đọc cạnh quẻ gần nghĩa. Chỉ rõ dấu hiệu nào khiến lời giải thuộc về quẻ này.
-- Ghi kết quả thật, điểm đã sửa và điểm chưa giải quyết vào log. Schema không kiểm chứng ngữ nghĩa.
+Trong log ghi bằng chứng ngắn cho từng tiêu chí và mã lĩnh vực hoặc hào cần sửa. Chốt kết quả bằng tám dòng riêng dạng G1 PASS đến G8 PASS, sau đó dòng PASS. Chỉ dùng khi cả tám thực sự đạt. Còn bất kỳ lỗi bắt buộc nào sau khi rà thì ghi mã FAIL, lý do và FAIL attempt=K theo AGENTS.md. Trình kiểm tra xác nhận hình thức, worker chịu trách nhiệm về nội dung.

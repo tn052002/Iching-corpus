@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng lấy khoản tiền đang mong đợi để hứa chắc với ai",
+    "coreMeaning": "Một khoản thu bạn rất tin sẽ có vẫn có thể về muộn. Khi nhận một nghĩa vụ chi trả, điều đáng cân nhắc là bạn còn xoay xở được đến đâu nếu tiền chưa về đúng hẹn. Nếu lời hứa chỉ giữ được khi mọi dự tính đều thuận lợi, người trông vào khoản tiền ấy cần biết điều đó từ đầu.",
+    "shadow": "Ngay cả khi đã tính toán cẩn thận, bạn vẫn có thể gặp một khoản chi ngoài dự kiến. Vì muốn giữ tiếng đã hứa là làm, bạn dễ giấu phần thiếu hụt rồi nhận thêm nghĩa vụ để bù vào, khiến những lần chi trả sau càng khó khăn.",
+    "distilledWisdom": "Mức bạn hứa chi trả cần dựa vào số tiền bạn thực sự có thể thu xếp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lùi ngày trả tiền chỉ vì mong thêm chút lợi.",
+      "interpretation": "Khi một khoản đã đến hạn, số tiền phải trả đã rõ và bạn có đủ tiền dành cho việc ấy, kéo dài chỉ vì mong kiếm thêm chút lợi khiến người đang chờ nhận tiền phải chịu sự chậm trễ của bạn."
+    },
+    {
+      "position": 2,
+      "title": "Phần tiền để dành cần có chỗ trong đời sống hằng ngày.",
+      "interpretation": "Mải nhìn vào số tiền muốn tích lũy, bạn dễ đặt mức dành dụm cao đến nỗi thường xuyên phải lấy lại để chi dùng. Một khoản nhỏ còn giữ được sau khi trang trải nhu cầu thiết yếu mới thực sự góp vào phần tích lũy."
+    },
+    {
+      "position": 3,
+      "title": "Tiền về trễ có khi do quyết định của người khác.",
+      "interpretation": "Bạn đã làm đủ phần mình mà bên trả tiền vẫn lùi hẹn. Thiếu tiền đúng lúc là thiệt hại có thật, dù bạn không gây ra sự chậm trễ ấy. Việc thu xếp cho những khoản sắp đến hạn cần được tách khỏi chuyện quy lỗi."
+    },
+    {
+      "position": 4,
+      "title": "Giữ sự minh bạch khi phải đổi hẹn trả tiền.",
+      "interpretation": "Nếu khả năng chi trả thay đổi, bạn vẫn có thể bàn lại thời hạn với người đang trông vào khoản tiền ấy. Họ cần biết mức bạn thực sự thu xếp được để tự cân nhắc liệu họ có chịu nổi việc chờ thêm hay không."
+    },
+    {
+      "position": 5,
+      "title": "Phân biệt tiền về lệch ngày với thiếu hụt kéo dài.",
+      "interpretation": "Có lúc chi nhiều hơn thu trong một quãng ngắn vì ngày nhận tiền và ngày phải trả không trùng nhau. Nếu vẫn đủ trang trải đúng hạn, chưa cần đảo lộn mọi khoản chi. Điều đáng ngại là thu nhập thường xuyên không đủ cho các nhu cầu thiết yếu."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cố giữ mức hỗ trợ đã vượt quá sức mình.",
+      "interpretation": "Khoản tiền bạn từng dễ dàng dành để giúp người khác có thể trở thành gánh nặng khi nguồn thu giảm. Nếu phải liên tục lấy tiền dành cho những nghĩa vụ đến hạn để giúp, lòng tốt đang khiến bạn khó giữ những cam kết khác."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "1.1"
+  }
+}

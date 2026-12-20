@@ -1,0 +1,61 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết dừng trước hiểm trở",
+    "artwork": "39.webp",
+    "naturalImage": "Nước ở trên núi.",
+    "symbolicInterpretation": "Nước ở trên núi, con đường bị ngăn bởi địa hình hiểm trở. Có những nơi mà đi thẳng không còn là cách tiến phù hợp.",
+    "coreMeaning": "Khi gặp trở ngại, cần xem xét lại cách đi, khả năng hiện có và những sự hỗ trợ có thể tìm được. Quay lại củng cố nền tảng cũng có thể là một bước tiến.",
+    "shadow": "Cố gắng nhiều hơn không giải quyết được mọi trở ngại. Bám lấy một hướng đi đã bị chặn có thể khiến ta tiêu hao sức lực mà không tiến gần mục tiêu.",
+    "distilledWisdom": "Trở ngại có thể khiến bước đi chậm lại, nhưng cũng tạo cơ hội để con người nhìn rõ điều còn thiếu trước khi tiếp tục."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết dừng đúng lúc",
+      "interpretation": "Khi phía trước đã thấy rõ nguy hiểm, không cần cố tiến để chứng minh lòng can đảm. Dừng trước một bước đi thiếu cơ sở có thể sáng suốt hơn việc tiếp tục chỉ vì sợ bị đánh giá là thất bại."
+    },
+    {
+      "position": 2,
+      "title": "Chấp nhận khó khăn vì trách nhiệm",
+      "interpretation": "Có những khó khăn không thể tránh vì trách nhiệm với điều lớn hơn lợi ích cá nhân. Tuy vậy, sự chịu đựng cần đi cùng tỉnh táo, không phải hy sinh thiếu giới hạn. Không phải mọi gian khó đều đáng để kiên trì."
+    },
+    {
+      "position": 3,
+      "title": "Quay lại để giữ điều quan trọng",
+      "interpretation": "Trở về không nhất thiết là thụt lùi. Có lúc cần quay lại với người thân, nền tảng hoặc những trách nhiệm chưa hoàn thành. Trở về đúng lúc có thể giúp con người tìm lại nguồn lực để chuẩn bị cho một bước tiến tốt hơn."
+    },
+    {
+      "position": 4,
+      "title": "Tìm sự gắn kết để vượt khó",
+      "interpretation": "Không phải khó khăn nào cũng cần tự mình giải quyết. Khi sức riêng không đủ, biết tìm sự hợp tác và kết nối với người phù hợp có thể mở ra con đường mà một mình ta không nhìn thấy."
+    },
+    {
+      "position": 5,
+      "title": "Khó khăn lớn cần những người đồng hành",
+      "interpretation": "Khi người dẫn dắt có phẩm chất và lòng tin, những người có năng lực có thể cùng chung sức. Giá trị của lòng tin được nhìn thấy rõ nhất khi khó khăn xuất hiện và con người vẫn tự nguyện đồng hành."
+    },
+    {
+      "position": 6,
+      "title": "Biết trở về và tìm người sáng suốt",
+      "interpretation": "Khi một hướng đi đã không còn phù hợp, quay lại và tìm sự hướng dẫn có thể đem đến kết quả tốt hơn. Thay đổi phương hướng không làm mất đi mục tiêu chính đáng; đôi khi đó là cách để tiếp tục hướng đến mục tiêu ấy."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.md",
+    "sha256": "b14997e8b2b272b86ab36fbae748707b40a3e1da29d8360e4dea8f93a93ecc02"
+  }
+}

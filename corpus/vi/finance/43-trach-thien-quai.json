@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng khoản chi đang lấn vào tiền dành cho việc thiết yếu",
+    "coreMeaning": "Khi một khoản chi cứ đến hạn là bạn lại phải lấy tiền dành cho nhu cầu thiết yếu để bù, việc xoay đủ tiền lần này chỉ đẩy khó khăn sang lần sau. Bạn cần xác định khoản nào mình không còn đủ sức duy trì và nói rõ giới hạn ấy với người có liên quan. Những nghĩa vụ đã nhận vẫn cần được tính đủ khi bạn quyết định dừng chi.",
+    "shadow": "Bực vì tiền cứ thiếu, bạn dễ cắt ngay những khoản mình có thể cắt, dù chúng chẳng gây ra phần thiếu hụt lớn nhất. Đời sống trở nên chật vật hơn trong khi khoản chi vượt sức vẫn còn nguyên.",
+    "distilledWisdom": "Điều cần dừng là việc lấy tiền dành cho nhu cầu thiết yếu để duy trì một khoản chi vượt sức."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội bỏ nguồn thu khi chưa đủ tiền trang trải",
+      "interpretation": "Muốn thoát khỏi những ràng buộc đi kèm một nguồn thu là lý do để tính chuyện thay đổi. Nếu số tiền hiện có chưa đủ cho những khoản phải trả trước khi có thu nhập thay thế, quyết định quá sớm dễ buộc bạn vay để sống."
+    },
+    {
+      "position": 2,
+      "title": "Đã có tiền dự phòng, đừng để nỗi lo quyết định mức cắt giảm",
+      "interpretation": "Khi nguồn thu bị gián đoạn, điều đáng quan tâm là khoản thiếu thực tế so với số tiền bạn đã dành cho tình huống này. Cắt cả những chi phí cần thiết vì sợ hết tiền dễ làm bạn chịu thiệt ngay khi vẫn còn đủ sức trang trải."
+    },
+    {
+      "position": 3,
+      "title": "Giữ giới hạn tiền bạc dù bị cho là tính toán",
+      "interpretation": "Từ chối gánh thêm một khoản chi vượt sức đôi khi khiến bạn mang tiếng so đo. Bạn chỉ cần nói rõ mình còn đủ khả năng đóng góp bao nhiêu. Không cần công khai những khó khăn tiền bạc của người khác để chứng minh mình có lý."
+    },
+    {
+      "position": 4,
+      "title": "Nghe lời nhắc về khoản tiền bạn chưa tính đến",
+      "interpretation": "Khi đã muốn bỏ một khoản chi, bạn dễ chỉ nhìn vào số tiền sẽ tiết kiệm được. Nếu có người nhắc đến những chi phí phát sinh khi phải tìm cách thay thế, bạn cần tính cả phần ấy mới biết mình có thực sự bớt tốn tiền hay không."
+    },
+    {
+      "position": 5,
+      "title": "Giữ tiền chung cần công bằng cả khi có người chi sai",
+      "interpretation": "Nếu bạn có quyền định đoạt tiền chung, một khoản vượt mức thỏa thuận cần được làm rõ với người đã chi. Vì tức giận mà cắt cả phần họ được hưởng theo thỏa thuận sẽ khiến bạn cũng tự ý phá vỡ nguyên tắc chung."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để tiền dự phòng che lấp khoản thiếu kéo dài",
+      "interpretation": "Mỗi lần rút một ít tiền để bù chi tiêu, bạn vẫn trả được đủ các khoản đến hạn. Nếu cứ coi phần thiếu lặp lại ấy là chuyện nhỏ, đến khi thật sự có việc bất ngờ, số tiền còn lại có thể không đủ để bạn xoay xở."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cách bạn bày tỏ có nói đúng lòng mình?",
+    "coreMeaning": "Một lời yêu được nói đúng lúc giúp người kia hiểu điều bạn vốn khó nói. Một cử chỉ ân cần cho họ biết bạn đã để ý đến điều gì. Sự lãng mạn đáng quý ở chỗ ấy. Qua cách bạn bày tỏ, người kia nhận ra mình được yêu thương ra sao và bạn thực lòng muốn gần họ đến mức nào.",
+    "shadow": "Bạn dễ chăm chút cho một khoảnh khắc thật đẹp để khỏi phải nói về điều mình còn phân vân. Khi bạn để người kia hiểu đó là một lời hứa, họ có thể đặt cả niềm tin vào điều bạn chưa hề quyết định.",
+    "distilledWisdom": "Lời yêu đẹp khi người nghe hiểu đúng tình cảm và cả điều bạn sẵn lòng trao."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự gần gũi đôi khi cần rất ít sắp đặt",
+      "interpretation": "Nếu mải lo làm sao cho một lần gặp gỡ thật đặc biệt, bạn dễ bỏ lỡ điều người kia đang muốn chia sẻ. Một khoảng thời gian đủ thảnh thơi để lắng nghe nhau cũng đáng quý."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để lời hẹn đi xa hơn lòng mình",
+      "interpretation": "Khi bạn muốn được gần một người nhưng còn chưa rõ mình muốn gắn bó đến đâu, lời nói về tương lai rất dễ gây hiểu lầm. Bạn vẫn có thể bày tỏ nỗi nhớ mà không hứa điều mình chưa chắc."
+    },
+    {
+      "position": 3,
+      "title": "Được yêu vì biết chiều cũng có cái giá",
+      "interpretation": "Nếu người kia thích ở bên bạn vì bạn luôn dễ tính, việc nói ra một điều mình không muốn sẽ khó hơn. Tình cảm của họ đáng quý, và bạn vẫn có quyền từ chối những gì khiến mình không thoải mái."
+    },
+    {
+      "position": 4,
+      "title": "Ít lời ngọt ngào chưa hẳn là hờ hững",
+      "interpretation": "Có người lúng túng khi bày tỏ tình cảm nhưng lại rất chú ý đến điều bạn từng nói. Cách họ tôn trọng mong muốn của bạn qua nhiều lần gặp gỡ đáng cân nhắc hơn vẻ vụng về ban đầu."
+    },
+    {
+      "position": 5,
+      "title": "Cử chỉ nhỏ cho thấy bạn đã lắng nghe",
+      "interpretation": "Một điều người kia từng nhắc thoáng qua lại được bạn nhớ đến vào đúng lúc họ cần. Cử chỉ ấy có sức lay động vì trong đó có sự chú tâm dành riêng cho họ, dù chẳng tốn kém bao nhiêu."
+    },
+    {
+      "position": 6,
+      "title": "Tình yêu hiện rõ cả khi chỉ có hai người",
+      "interpretation": "Khi sự dịu dàng bạn dành cho người kia trước mặt mọi người vẫn còn nguyên lúc hai người bất đồng riêng với nhau, bạn chẳng cần kể nhiều về tình yêu ấy. Người trong cuộc cảm nhận được nó."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "1.1"
+  }
+}

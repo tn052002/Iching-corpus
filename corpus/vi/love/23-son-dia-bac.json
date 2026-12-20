@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều gì còn nuôi được lòng tin giữa hai người?",
+    "coreMeaning": "Khi hai người ngày càng ít tâm sự, bạn dễ mong chỉ cần gần nhau thường xuyên như trước là tình cảm sẽ trở lại. Nhưng nếu mỗi lần gặp, cả hai đều phải giấu điều mình thực sự nghĩ để giữ hòa khí, chính sự gần gũi đang mất dần. Điều đáng giữ là sự tin cậy để mỗi người dám nói thật lòng, kể cả khi mong muốn của hai bên đã khác.",
+    "shadow": "Vì sợ một lời thành thật sẽ làm thay đổi tình cảm giữa hai người, bạn dễ chỉ nói những gì người kia muốn nghe. Càng cố giữ vẻ êm đẹp, bạn càng khó biết họ còn muốn gần gũi với con người thật của mình đến đâu.",
+    "distilledWisdom": "Sự thân mật còn chỗ để lớn lên khi cả hai vẫn dám nói thật với nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự dè dặt có thể đến trước khoảng cách",
+      "interpretation": "Hai người vẫn chuyện trò đều đặn, nhưng nếu bạn ngày càng phải cân nhắc chuyện gì kể ra sẽ bị cười nhạo, lòng tin đã bắt đầu suy giảm. Điều đáng lưu tâm là những tâm sự bạn dần giữ lại cho riêng mình."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để thất hẹn không báo trước thành chuyện thường",
+      "interpretation": "Một lần lỡ hẹn có thể có lý do chính đáng. Khi một người cứ để người kia chờ mà chẳng thấy cần báo, cả hai dần quen với việc lời hẹn chỉ còn ràng buộc người phải chờ."
+    },
+    {
+      "position": 3,
+      "title": "Yêu nhau không cho bạn quyền dò xét",
+      "interpretation": "Dù những người quanh bạn coi việc biết mọi chuyện riêng của nhau là bằng chứng của tình yêu, bạn vẫn có quyền từ chối cách chứng minh ấy. Tôn trọng điều người kia chưa muốn chia sẻ cũng là cách giữ lòng tin."
+    },
+    {
+      "position": 4,
+      "title": "Khi bạn đã sợ nói ra điều mình không muốn",
+      "interpretation": "Nếu bạn thường gật đầu vì sợ phản ứng của người kia khi mình từ chối, quyền tự quyết của bạn trong mối quan hệ đã bị tổn hại. Gọi sự miễn cưỡng ấy là chiều nhau chỉ khiến giới hạn của bạn dễ bị bỏ qua hơn."
+    },
+    {
+      "position": 5,
+      "title": "Thời gian bên nhau cần vừa sức cả hai",
+      "interpretation": "Khi quỹ thời gian thu hẹp, nếu lần gặp nào cũng đòi hỏi cùng một người gác lại việc riêng, niềm vui dễ thành gánh nặng. Một nhịp gặp gỡ thưa hơn mà cả hai cùng thu xếp được vẫn dành chỗ cho sự tự nguyện."
+    },
+    {
+      "position": 6,
+      "title": "Có những lời hứa cần buông để giữ lòng tin",
+      "interpretation": "Khi hai người không còn cùng muốn điều đã hẹn, giữ lời bằng sự miễn cưỡng dễ khiến cả hai ngờ vực cả những tình cảm chân thành. Dám nói rõ điều đã đổi khác giữ cho mỗi người khả năng tin vào lời yêu sau này."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "1.1"
+  }
+}

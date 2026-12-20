@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi người cùng làm cứ phải chờ bạn quyết",
+    "coreMeaning": "Có những việc bạn làm rất nhanh, còn người đang đảm đương lại loay hoay mãi. Nếu lần nào bạn cũng làm thay, công việc trước mắt sẽ nhẹ đi nhưng lần sau cả hai vẫn vướng ở chỗ cũ. Khi còn đủ thời gian để cùng làm, điều đáng chia sẻ nhất là cách bạn nhận ra vấn đề và cân nhắc hướng xử lý.",
+    "shadow": "Khi ai cũng hỏi ý mình, bạn dễ tưởng đó là dấu hiệu của uy tín. Nhưng nếu một cách làm khác dù đạt yêu cầu vẫn bị bạn sửa lại, người cùng làm sẽ dần quen với việc chờ chỉ dẫn để khỏi mất công làm lại.",
+    "distilledWisdom": "Cách bạn dìu dắt hôm nay thể hiện rõ nhất ở những việc vẫn suôn sẻ khi bạn vắng mặt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nghe người trực tiếp làm nói về chỗ khó",
+      "interpretation": "Điều bạn thấy vụng về ở cách làm của một người đôi khi bắt nguồn từ hai yêu cầu trái ngược mà họ phải đáp ứng. Nghe họ nói rõ chỗ vướng giúp bạn biết kinh nghiệm nào của mình thực sự hữu ích."
+    },
+    {
+      "position": 2,
+      "title": "Người bạn hướng dẫn cũng có điều để bạn học",
+      "interpretation": "Khi tin rằng bạn coi trọng cả ý kiến trái chiều, người cùng làm mới dám hỏi vì sao một việc phải làm theo lối cũ. Trong lúc giải thích cho họ hiểu yêu cầu công việc, bạn cũng có dịp nhận ra công đoạn nào đã trở nên thừa."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng lời khen để giao thêm việc",
+      "interpretation": "Khen một người giỏi xoay xở rất dễ khiến họ nhận thêm phần khó. Nếu bạn biết họ thiếu điều kiện để làm tốt mà vẫn chỉ động viên cho họ nhận lời, lần sau họ có lý do để dè chừng cả lời khen thật lòng."
+    },
+    {
+      "position": 4,
+      "title": "Giúp đúng chỗ công việc đang vướng",
+      "interpretation": "Một người cần bạn tháo gỡ một trở ngại vẫn có thể tự lo phần việc còn lại. Nếu từ đó bạn theo sát từng động tác, họ phải dành công sức giải trình cả những việc vốn nằm trong khả năng của mình."
+    },
+    {
+      "position": 5,
+      "title": "Cho người nhận việc biết căn cứ để tự quyết",
+      "interpretation": "Khi hai yêu cầu công việc xung đột, một lời chỉ dẫn chỉ giải quyết được trường hợp trước mắt. Hiểu vì sao có yêu cầu được phép điều chỉnh và có tiêu chuẩn phải giữ, người nhận việc mới biết tự lựa chọn khi tình hình thay đổi."
+    },
+    {
+      "position": 6,
+      "title": "Để người khác tự đảm đương trọn vẹn công việc",
+      "interpretation": "Khi người cùng làm đã đủ sức chịu trách nhiệm về kết quả, đừng giữ riêng những mối liên hệ và hiểu biết cần thiết để hoàn thành công việc. Chia sẻ cả những gì từng khiến bạn khó thay thế giúp họ thực sự đảm đương được việc ấy."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "1.1"
+  }
+}

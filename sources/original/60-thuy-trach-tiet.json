@@ -1,0 +1,61 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Tự do bắt đầu từ việc biết giới hạn",
+    "artwork": "60.webp",
+    "naturalImage": "Nước ở trên đầm.",
+    "symbolicInterpretation": "Nước trong đầm cần được điều hòa để không tràn bờ hay cạn kiệt. Giới hạn phù hợp giúp nguồn sống được duy trì lâu dài.",
+    "coreMeaning": "Thời gian, sức lực và nguồn lực đều cần được sử dụng đúng mức. Ranh giới rõ ràng có thể giúp công việc và các mối quan hệ vận hành ổn định hơn.",
+    "shadow": "Nhưng tiết chế không phải sống trong thiếu thốn hay từ bỏ mọi niềm vui. Giới hạn quá khắt khe có thể trở thành nguyên nhân của khổ sở và mất cân bằng.",
+    "distilledWisdom": "Tiết chế đúng đắn không nhằm làm cuộc sống nhỏ lại, mà giúp con người có đủ nguồn lực và tự do để theo đuổi những điều thực sự quan trọng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết khi nào chưa nên bước ra",
+      "interpretation": "Một lời nói chưa được suy xét có thể tốt hơn nếu tạm giữ lại. Nhưng sự thận trọng chỉ có giá trị khi dựa trên đánh giá thực tế. Biết giữ mình trước lúc cần hành động là một dạng tự chủ, không phải thiếu can đảm."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để thận trọng trở thành bỏ lỡ",
+      "interpretation": "Một người chuẩn bị quá lâu có thể đánh mất khả năng hành động. Một tổ chức sợ rủi ro đến mức không dám đổi mới có thể bị bỏ lại. Giới hạn chỉ có ích khi phù hợp với thời thế."
+    },
+    {
+      "position": 3,
+      "title": "Không biết tiết chế sẽ phải hối tiếc",
+      "interpretation": "Một người làm việc thiếu nghỉ ngơi có thể đánh mất sức khỏe. Nhưng nhận ra sai lầm vẫn có giá trị nếu nó dẫn đến thay đổi. Hối tiếc chỉ trở nên hữu ích khi giúp con người hiểu giới hạn và sửa cách sống trước khi hậu quả tiếp tục lớn hơn."
+    },
+    {
+      "position": 4,
+      "title": "Giới hạn tự nhiên đem lại sự hanh thông",
+      "interpretation": "Một tổ chức có nguyên tắc rõ ràng có thể vận hành ổn định. Sự điều độ khi ấy không còn là gánh nặng, mà trở thành một phần tự nhiên của đời sống. Giới hạn tốt không liên tục khiến con người cảm thấy bị tước đoạt, mà giúp họ sống ổn định và tự do hơn."
+    },
+    {
+      "position": 5,
+      "title": "Tiết chế có chừng mực",
+      "interpretation": "Khi sự tiết chế phù hợp, nó tạo nên nền tảng phát triển lâu dài. Sự điều độ đáng quý không phải là chịu đựng nhiều nhất, mà là tìm được mức phù hợp để những điều tốt đẹp có thể duy trì."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến kỷ luật thành khắc nghiệt",
+      "interpretation": "Một người có thể theo đuổi lối sống kỷ luật đến mức không còn niềm vui. Một tổ chức có thể kiểm soát quá chặt khiến sáng tạo bị hạn chế. Tiết chế vì thế cần được điều chỉnh theo hoàn cảnh. Kỷ luật chỉ có giá trị khi phục vụ cuộc sống."
+    }
+  ],
+  "source": {
+    "file": "60-thuy-trach-tiet.md",
+    "sha256": "280cc759f443823595e4033891ef25ab40ec8de0adfb01547e917f4f14a2c971"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng hứa quá điều bạn biết mình làm được",
+    "coreMeaning": "Khi rất muốn nhận một phần việc, bạn dễ coi những điều kiện mình mong có là những điều kiện đã có. Người khác lại dựa vào lời bạn hứa để sắp xếp công việc của họ. Một lời nhận việc đáng tin cho người cùng làm biết rõ phần nào bạn đủ sức đảm đương và phần nào còn tùy thuộc vào những việc chưa ngã ngũ.",
+    "shadow": "Nói thật về giới hạn của mình đôi khi khiến bạn mất cơ hội. Vì sợ điều đó, bạn dễ nhận lời trước rồi trông chờ mọi việc diễn ra suôn sẻ. Đến khi gặp trở ngại, người cùng làm mới biết họ cũng đang gánh phần rủi ro ấy.",
+    "distilledWisdom": "Lời hứa trong công việc chỉ đáng tin khi bạn nói rõ cả điều kiện để giữ lời."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng chờ chắc người khác hài lòng mới báo khó khăn.",
+      "interpretation": "Khi đã xác định được trở ngại ảnh hưởng đến việc chung và bạn có trách nhiệm báo cho người liên quan, cứ nói rõ điều mình biết. Chờ đến khi có một câu trả lời dễ nghe có thể khiến họ lỡ lúc thu xếp."
+    },
+    {
+      "position": 2,
+      "title": "Phần việc ít ai nhìn thấy vẫn cần được làm kỹ.",
+      "interpretation": "Nếu chỉ dồn sức vào phần dễ được ghi nhận, bạn dễ bỏ qua những chỗ người làm tiếp sẽ phải mất công sửa. Chất lượng công việc của bạn còn thể hiện ở việc người khác dùng được kết quả ấy đến đâu."
+    },
+    {
+      "position": 3,
+      "title": "Việc chung đổ vỡ chưa đủ để quy lỗi cho bạn.",
+      "interpretation": "Một quyết định đổi hướng của người khác có thể khiến phần việc bạn đã làm kỹ trở nên vô ích. Bạn chịu trách nhiệm về cách mình thực hiện phần đã nhận. Việc kết quả ấy còn được dùng hay không đôi khi vượt khỏi quyền của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Cách làm được đổi, chất lượng cần được nói thật.",
+      "interpretation": "Khi không còn đủ thời gian để làm như dự tính, bạn có thể cùng người liên quan thu hẹp phần việc. Điều cần giữ là sự trung thực về những gì đã hoàn tất và những gì vẫn chưa đạt yêu cầu."
+    },
+    {
+      "position": 5,
+      "title": "Một nhịp làm chậm chưa hẳn cần thúc ép.",
+      "interpretation": "Có phần việc cần nhiều thời gian hơn dự tính lúc đầu. Nếu người cùng làm vẫn xoay xở được và cam kết chung chưa bị đe dọa, việc liên tục giục họ báo tiến độ dễ làm mất thêm thời gian. Điều đáng theo sát là nguy cơ trễ hẹn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng làm thay khi người khác đã nắm được việc.",
+      "interpretation": "Bạn từng giúp gỡ khó nên dễ tiếp tục quyết định thay cho người đang phụ trách. Khi họ đã đủ sức tự xử lý, việc bạn cứ sửa theo ý mình khiến họ chịu trách nhiệm về một kết quả mà họ không còn được quyền quyết định."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "1.1"
+  }
+}

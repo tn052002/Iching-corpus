@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chọn cách đi xứng với điều bạn theo đuổi",
+    "coreMeaning": "Một hướng sống bạn tin là đúng vẫn có thể đòi hỏi những đánh đổi lớn hơn bạn từng hình dung. Khi đứng trước một bước ngoặt, điều cần cân nhắc là cách bạn đi tới đó có còn giữ được những gì bạn coi trọng hay không. Có khi bạn cần can đảm từ bỏ một lối đi ngắn để giữ trọn lý do mình đã lên đường.",
+    "shadow": "Bạn có thể đi qua đủ những cột mốc của một cuộc đời được xem là thành đạt mà ngày càng ít được sống theo ý mình. Mải chứng minh đã chọn đúng đường, bạn dễ quên mình từng mong những thành tựu ấy mang lại cuộc sống ra sao.",
+    "distilledWisdom": "Một hướng đi đáng theo đuổi cần có chỗ cho những giá trị bạn muốn sống mỗi ngày."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu từ cuộc sống bạn thực lòng mong muốn",
+      "interpretation": "Một con đường nghe đầy hứa hẹn dễ hấp dẫn bạn bởi vị thế mà nó đem lại. Nếu vẫn muốn sống những ngày bình thường trên con đường ấy dù chẳng ai ngưỡng mộ, bạn đã có một lý do vững vàng để bắt đầu."
+    },
+    {
+      "position": 2,
+      "title": "Chọn hướng đi riêng mà không sợ chậm chân",
+      "interpretation": "Khi đã biết mình muốn dành những năm tháng tới cho điều gì, bạn bớt thấy mình chậm chân trước thành tựu của người khác. Điềm tĩnh theo đuổi ưu tiên riêng vẫn đòi hỏi ở bạn rất nhiều ý chí."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhầm lòng quyết tâm với sức đi đường dài",
+      "interpretation": "Một lựa chọn lớn có thể đòi hỏi bạn sống nhiều năm trong những điều kiện mình mới chỉ chịu được một thời gian ngắn. Nếu xem nhẹ giới hạn ấy, bạn dễ tự buộc mình vào một cuộc sống khó lòng duy trì."
+    },
+    {
+      "position": 4,
+      "title": "Có những bước ngoặt vẫn đáng đi qua dù còn sợ",
+      "interpretation": "Rời một lối sống quen thuộc thường khiến bạn lo mất những điều đã dày công gây dựng. Khi đã hiểu rõ mình phải từ bỏ điều gì và chấp nhận cái giá ấy, bạn không cần đợi nỗi lo biến mất mới chọn hướng đi."
+    },
+    {
+      "position": 5,
+      "title": "Tự chọn đường vẫn nên nghe người từng trải",
+      "interpretation": "Người đã sống cuộc đời bạn đang hướng tới thường biết những cái giá ít ai nhìn thấy từ bên ngoài. Lắng nghe cả điều khiến họ tiếc nuối giúp bạn xem lại hình dung của mình mà vẫn tự quyết định tương lai."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại những lựa chọn đã thành nếp sống",
+      "interpretation": "Có những việc bạn từng định làm một thời gian rồi lại dành cho chúng nhiều năm. Nhìn lại vì sao mình tiếp tục sau mỗi lần có cơ hội đổi hướng giúp bạn phân biệt điều còn đáng theo đuổi với điều chỉ còn quen thuộc."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "1.1"
+  }
+}

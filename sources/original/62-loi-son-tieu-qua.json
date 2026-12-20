@@ -1,0 +1,61 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết hạ mình",
+    "artwork": "62.webp",
+    "naturalImage": "Sấm vang trên núi.",
+    "symbolicInterpretation": "Sấm vang trên núi, âm thanh lan rộng nhưng nền tảng bên dưới vẫn tĩnh lặng. Không phải mọi sức động đều cần biến thành hành động lớn.",
+    "coreMeaning": "Có những thời điểm nguồn lực chưa đủ cho việc lớn. Chú tâm vào những trách nhiệm nhỏ và điều vừa sức có thể đem lại giá trị thiết thực hơn.",
+    "shadow": "Nhưng chú trọng việc nhỏ không phải sợ hãi mọi bước tiến. Điều quan trọng là hành động đúng mức, không để tham vọng khiến ta vượt quá khả năng.",
+    "distilledWisdom": "Tiểu Quá nhắc rằng khi chưa đến lúc làm việc lớn, sự sáng suốt nằm ở việc làm tốt những điều nhỏ và tránh để tham vọng vượt quá điều kiện thực tế."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bay quá sớm",
+      "interpretation": "Một người mới học chưa nên xem thường việc rèn luyện cơ bản. Một tổ chức chưa ổn định không nên mở rộng chỉ để tạo ấn tượng. Có những bước tiến chỉ thực sự đáng thực hiện khi con người đã đủ khả năng đứng vững sau bước tiến ấy."
+    },
+    {
+      "position": 2,
+      "title": "Biết chọn vị trí phù hợp",
+      "interpretation": "Có lúc tìm đúng người phụ trách, thực hiện đúng trình tự hoặc lựa chọn phạm vi vừa sức lại đem đến kết quả tốt hơn. Trí tuệ không phải lúc nào cũng là đến được nơi cao nhất, mà là nhận ra vị trí phù hợp để công việc được thực hiện đúng đắn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng xem nhẹ sự phòng ngừa",
+      "interpretation": "Một người có thể xem nhẹ lời cảnh báo vì tin rằng mình đủ sức xử lý mọi việc. Nhưng nhiều tổn thất lớn bắt đầu từ điều tưởng như không đáng kể. Nó nhắc rằng sự tin tưởng cần đi cùng khả năng đánh giá rủi ro. Phòng ngừa đúng mức không làm con người trở nên yếu đuối, mà giúp họ tránh những tổn thất không đáng có."
+    },
+    {
+      "position": 4,
+      "title": "Không cưỡng ép khi hoàn cảnh chưa thuận",
+      "interpretation": "Một phương pháp từng tốt có thể không còn phù hợp. Sự kiên trì từng đem lại lợi ích có thể trở thành cố chấp nếu điều kiện đã đổi khác. Giữ nguyên tắc không có nghĩa là giữ mãi một phương pháp; sự sáng suốt đòi hỏi khả năng điều chỉnh đúng thời."
+    },
+    {
+      "position": 5,
+      "title": "Khi nguồn lực chưa đủ để tạo nên điều lớn",
+      "interpretation": "Một tổ chức chưa đủ nguồn lực mở rộng có thể hoàn thiện chất lượng công việc hiện tại. Khi điều kiện cho việc lớn chưa chín muồi, làm tốt việc nhỏ không phải là thụt lùi mà là một cách chuẩn bị sáng suốt."
+    },
+    {
+      "position": 6,
+      "title": "Đừng vượt quá giới hạn của mình",
+      "interpretation": "Một tổ chức mở rộng thiếu nền tảng có thể tự gây khủng hoảng. Đó là khả năng nhận ra điều kiện thực tế để lựa chọn bước đi phù hợp. Người hiểu giới hạn không vì thế mà nhỏ bé; họ có đủ sáng suốt để không đánh mất tương lai vì một bước tiến quá sức."
+    }
+  ],
+  "source": {
+    "file": "62-loi-son-tieu-qua.md",
+    "sha256": "b53ac5c58a9853e420464a8c969d9b6e623d147b40a2b62835fe8eef6a8a2273"
+  }
+}

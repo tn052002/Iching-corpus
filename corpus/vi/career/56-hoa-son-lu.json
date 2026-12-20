@@ -1,0 +1,51 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn đã thạo việc nhưng còn lạ người cùng làm",
+    "coreMeaning": "Có những việc bạn đã làm thành thạo nhưng đến nơi khác lại phải nhờ người chỉ dẫn. Người cùng làm chưa biết có thể giao cho bạn đến đâu, còn bạn chưa hiểu họ dựa vào nhau thế nào. Cứ linh hoạt trong cách phối hợp và giữ đúng chất lượng đã nhận lời. Đó là phần uy tín bạn mang được từ nơi này sang nơi khác.",
+    "shadow": "Muốn được nể ngay, bạn dễ nhận cả những việc trước đây phải có người khác hỗ trợ mới làm nổi. Đến lúc thiếu người, lời hứa để chứng tỏ năng lực lại thành gánh nặng cho cả người đang phối hợp với bạn.",
+    "distilledWisdom": "Bạn được quyền hỏi lại cách làm ở nơi mới dù đã thạo nghề từ lâu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng mất cả buổi chỉ để bảo vệ cách làm quen",
+      "interpretation": "Khi hai cách làm đều đạt yêu cầu, việc buộc người khác theo cách bạn quen dễ làm chậm phần việc chung. Điều đáng để bạn tranh luận đến cùng là khác biệt có ảnh hưởng đến chất lượng công việc."
+    },
+    {
+      "position": 2,
+      "title": "Có người để hỏi khi gặp việc ngoài dự tính",
+      "interpretation": "Ở nơi chưa quen việc, bạn đỡ phải xoay xở một mình nếu còn thời gian sửa sai và biết ai sẵn lòng chỉ dẫn. Người đã gác việc của mình để giúp bạn cũng cần thấy bạn giữ lời khi đến lượt họ cần nhờ."
+    },
+    {
+      "position": 3,
+      "title": "Gạt bỏ kinh nghiệm của người đang giúp mình",
+      "interpretation": "Một khâu có vẻ rườm rà đôi khi giúp người cùng làm phát hiện sai sót cho bạn. Nếu vội bỏ khâu ấy để chứng tỏ mình giỏi hơn, bạn dễ mất cả người vẫn chịu khó xem lại phần việc của mình."
+    },
+    {
+      "position": 4,
+      "title": "Có đủ điều kiện làm việc mà lòng vẫn chưa yên",
+      "interpretation": "Công việc thuận tay, có đủ phương tiện, bạn vẫn thấy xa lạ nếu chưa hiểu kết quả mình làm ra có ích cho ai. Cảm giác ấy đáng được lắng nghe trước khi bạn kết luận mình đã chọn nhầm việc."
+    },
+    {
+      "position": 5,
+      "title": "Đáng dành thời gian học lại phần việc nào?",
+      "interpretation": "Chậm đi một chút để hiểu cách người khác dùng kết quả của bạn là cái giá đáng cân nhắc. Thời gian học lại có ích khi giúp hai bên bớt sửa đi sửa lại và bạn vẫn lo trọn những việc đã hẹn."
+    },
+    {
+      "position": 6,
+      "title": "Một lần được trọng dụng dễ khiến bạn quên người từng giúp",
+      "interpretation": "Khi vừa được giao việc lớn, bạn dễ xem nhẹ lời hẹn với những người từng cùng mình lo việc nhỏ. Đến lúc công việc gặp khó, chính những người hiểu rõ cách bạn làm nhất lại có lý do để ngần ngại cộng tác."
+    }
+  ],
+  "source": {
+    "file": "56-hoa-son-lu.json",
+    "reflectionQuestionId": 56,
+    "editorialVersion": "1.1"
+  }
+}

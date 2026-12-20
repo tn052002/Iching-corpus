@@ -1,0 +1,51 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lời hứa với mình lúc đang đầy hứng khởi",
+    "coreMeaning": "Khi hình dung ra con người mình muốn trở thành, bạn dễ đặt ra một nếp sống mà chỉ những ngày đầy hứng khởi mới theo nổi. Một thói quen phù hợp cần có chỗ trong cả những ngày bạn mệt hoặc bận. Mức bạn vẫn tự nguyện duy trì khi niềm hào hứng lắng xuống mới cho thấy lời hứa nào vừa sức mình.",
+    "shadow": "Niềm vui lúc bắt đầu dễ khiến bạn đánh giá quá cao sức mình. Đến khi không theo nổi nhịp đã đặt ra, bạn lại trách mình thiếu ý chí mà quên rằng ngay từ đầu bạn đã đòi hỏi quá nhiều.",
+    "distilledWisdom": "Đừng lấy sức của ngày hào hứng nhất làm mức tối thiểu cho mọi ngày."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ được một thay đổi nhỏ cũng là tiến bộ",
+      "interpretation": "Dù chưa bỏ được một thói quen, đôi khi bạn đã kịp nhận ra mình sắp lặp lại nó và dừng được một lần. Chính trong quãng ngắn giữa lúc nảy ra thôi thúc và lúc hành động, bạn học cách tự chủ."
+    },
+    {
+      "position": 2,
+      "title": "Chưa hiểu hết cảm xúc, đừng vội kết luận về mình",
+      "interpretation": "Sau một lần phản ứng khác thường, bạn dễ cho rằng mình vốn là người như thế. Khi chưa hiểu điều gì đã khiến mình phản ứng mạnh, cứ thành thật nhìn nhận hành vi ấy và để ngỏ khả năng mình sẽ ứng xử khác."
+    },
+    {
+      "position": 3,
+      "title": "Cố tỏ ra mạnh mẽ khiến bạn khó nhận ra giới hạn",
+      "interpretation": "Khi nhất quyết phải là người chẳng bao giờ yếu lòng, bạn dễ ép mình chịu đựng cả lúc đã kiệt sức. Càng sợ thừa nhận mình mệt, bạn càng khó cho bản thân nghỉ ngơi khi cần."
+    },
+    {
+      "position": 4,
+      "title": "Đừng vội sửa mình theo một lời nhận xét",
+      "interpretation": "Cảm giác bị chê dễ khiến bạn muốn thay đổi ngay để được nhìn nhận khác đi. Khi nỗi ngượng ngùng lắng xuống, bạn mới dễ phân biệt thói quen mình thật sự muốn sửa với nét riêng mình vẫn quý."
+    },
+    {
+      "position": 5,
+      "title": "Sự thành thật với mình khi chẳng ai hay biết",
+      "interpretation": "Có những lúc bạn nhận ra mình đã sai dù chẳng ai trách cứ. Dám nhìn nhận cả động cơ có phần ích kỷ của mình trong khoảnh khắc ấy đáng quý hơn việc luôn tỏ ra là người biết lắng nghe góp ý."
+    },
+    {
+      "position": 6,
+      "title": "Khi giữ thói quen chỉ để khỏi đứt quãng",
+      "interpretation": "Một thói quen từng giúp bạn bình tâm sẽ mất ý nghĩa nếu suốt lúc thực hiện, bạn chỉ nóng lòng làm cho xong để khỏi bỏ một ngày. Điều đáng quý là những phút bạn thật sự lắng lại và nhận ra mình đang cảm thấy gì."
+    }
+  ],
+  "source": {
+    "file": "54-loi-trach-quy-muoi.json",
+    "reflectionQuestionId": 54,
+    "editorialVersion": "1.1"
+  }
+}

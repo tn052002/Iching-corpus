@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hai người có thể yêu khác cách mà vẫn biết nghĩ cho nhau",
+    "coreMeaning": "Điều khiến bạn cảm thấy được yêu đôi khi lại khiến người kia thấy ngột ngạt. Khi cả hai cùng coi trọng sự gần gũi, mong muốn của mỗi người đều đáng được lắng nghe. Tình cảm ấy hiện ra ở cách bạn điều chỉnh sự quan tâm của mình để người kia được đón nhận hoặc từ chối mà vẫn thấy mình được yêu quý.",
+    "shadow": "Bạn dễ lấy cách mình yêu làm thước đo tình cảm của người kia. Nếu chỉ những lời nói và cử chỉ giống điều bạn mong đợi mới được tính là yêu, người ấy sẽ khó bày tỏ tình cảm một cách chân thành.",
+    "distilledWisdom": "Hai người cùng vun đắp tình yêu khi cả hai đều được nói thật điều mình mong muốn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khác cách bày tỏ chưa hẳn là không hợp nhau",
+      "interpretation": "Người ít nói về tình cảm vẫn có thể quan tâm sâu sắc đến bạn. Dành thời gian để hiểu cách họ yêu cũng là dịp để bạn nhận ra họ có tôn trọng những giới hạn bạn nói rõ hay không."
+    },
+    {
+      "position": 2,
+      "title": "Chuyện tình cảm không thể quyết theo số người bênh bạn",
+      "interpretation": "Khi bất đồng, bạn dễ tìm đến những người hiểu và bênh mình. Nhưng dù bao nhiêu người đồng ý với bạn, họ cũng không thể thay người kia quyết định mức độ gắn bó mà người ấy sẵn lòng đón nhận."
+    },
+    {
+      "position": 3,
+      "title": "Càng dò xét, hai người càng khó nói thật lòng",
+      "interpretation": "Khi nghi người kia đang thử lòng, bạn dễ mải đoán xem phải trả lời thế nào để khỏi lộ ra mình yêu nhiều hơn. Cả hai càng giữ ý để tự bảo vệ, càng khó biết tình cảm thật của nhau."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dùng chuyện riêng người ấy từng kể để thắng khi cãi nhau",
+      "interpretation": "Bạn biết lời nào sẽ khiến người kia không còn gì để đáp lại. Nếu lời ấy chạm đúng nỗi đau họ từng tin cậy kể cho bạn, cái giá của phần thắng là cảm giác an toàn trong những lần tâm sự về sau."
+    },
+    {
+      "position": 5,
+      "title": "Muốn gần lại, cả hai cần cùng vun đắp lòng tin",
+      "interpretation": "Sau một hiểu lầm khiến hai người xa cách, nhớ nhau chưa đủ để hai người yên lòng trở lại. Sự gần gũi đáng để gây dựng lại khi cả hai cùng muốn hiểu chuyện đã xảy ra và sẵn lòng sửa cách mình đối xử với nhau."
+    },
+    {
+      "position": 6,
+      "title": "Quý mến nhau vẫn cho phép hai người giữ khoảng cách",
+      "interpretation": "Khi mong muốn gắn bó của hai người khác nhau, bạn có quyền giữ giới hạn của mình và người kia cũng vậy. Trân trọng tình cảm đã có không buộc ai phải nhận lời tiến xa hơn để người còn lại khỏi buồn."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "1.1"
+  }
+}

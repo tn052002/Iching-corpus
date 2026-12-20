@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ hướng sống khi điều bạn coi trọng chưa được nhìn nhận",
+    "coreMeaning": "Có những lựa chọn càng giải thích với người khác, bạn càng bị thúc ép phải chứng minh chúng đáng giá ngay hôm nay. Khi chưa tiện công khai dự định, bạn vẫn cần biết mình muốn dành những năm tháng tới cho điều gì. Có cơ hội rất hấp dẫn mà bạn vẫn sẵn lòng bỏ qua vì nó lấy hết thời gian dành cho điều ấy.",
+    "shadow": "Nóng lòng chứng minh mình dám sống theo ý mình dễ khiến bạn cắt đứt cả những chỗ dựa còn cần thiết. Nhưng nếu cứ chọn theo điều được tán thưởng, bạn dễ đi rất xa rồi mới nhận ra mình đang theo đuổi ước muốn của người khác.",
+    "distilledWisdom": "Bạn có thể chờ thời điểm thuận lợi mà vẫn giữ quyền chọn cách mình muốn sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Rời một con đường được trọng vọng có cái giá riêng",
+      "interpretation": "Một hướng đi từng đem lại cho bạn sự nể trọng có thể đòi hỏi bạn hy sinh ngày càng nhiều điều mình quý. Nếu chọn rời đi, bạn phải chấp nhận cả khoảng thời gian người khác chỉ thấy những gì bạn đã bỏ phí."
+    },
+    {
+      "position": 2,
+      "title": "Người từng đồng hành giúp bạn thấy lối đi sau đổ vỡ",
+      "interpretation": "Sau khi mất cơ hội theo đuổi một dự định lớn, bạn dễ nghĩ những năm tháng dành cho nó đều vô ích. Người từng đi cùng bạn có thể giúp bạn thấy những khả năng đã rèn được và những hướng đi vẫn còn rộng mở."
+    },
+    {
+      "position": 3,
+      "title": "Được tự do lựa chọn chưa có nghĩa là đã biết mình muốn gì",
+      "interpretation": "Khi sức ép từng buộc bạn sống theo ý người khác đã hết, thói quen chờ người khác tán thành vẫn còn. Khả năng tự định hướng lớn dần qua những lựa chọn bạn tự cân nhắc và tự chịu trách nhiệm về phần phải đánh đổi."
+    },
+    {
+      "position": 4,
+      "title": "Phân biệt đoạn đường khó với hướng đi trái lòng mình",
+      "interpretation": "Có trở ngại chỉ khiến bạn đến đích chậm hơn. Nhưng nếu càng tiến gần đích, bạn càng phải sống trái với điều khiến mình chọn con đường ấy từ đầu, bạn có lý do để chọn một con đường khác."
+    },
+    {
+      "position": 5,
+      "title": "Nuôi dưỡng khả năng cho con đường chưa thể chọn",
+      "interpretation": "Khi hoàn cảnh chưa cho phép bạn dành trọn thời gian cho điều mình muốn theo đuổi, phần thời gian âm thầm rèn luyện vẫn có giá trị. Dù chưa ai coi đó là một hướng đi nghiêm túc, bạn đang giữ cho mình khả năng lựa chọn khi hoàn cảnh đổi khác."
+    },
+    {
+      "position": 6,
+      "title": "Khi địa vị bắt đầu quyết định thay bạn",
+      "interpretation": "Vị thế bạn gây dựng được thường cho bạn thêm quyền lựa chọn. Nhưng nếu bạn gạt bỏ mọi hướng đi khiến mình bớt được trọng vọng, chính thành công lại thu hẹp cuộc đời bạn vào một việc duy nhất là giữ lấy địa vị ấy."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "1.1"
+  }
+}

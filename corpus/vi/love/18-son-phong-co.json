@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi làm lành đã thành chuyện quen",
+    "coreMeaning": "Hai người có thể rất giỏi làm lành mà vẫn khiến nhau đau vì cùng một chuyện. Cảm giác gần gũi trở lại dễ làm bạn quên mất điều mình đã ngại nói, hoặc lời hứa cả hai vẫn hiểu khác nhau. Muốn gây dựng lại lòng tin, hai người cần đối diện với điều thường bị bỏ qua mỗi khi hết giận.",
+    "shadow": "Một nỗi thất vọng lặp lại dễ khiến bạn nghi ngờ cả những lần người kia từng thật lòng với mình. Phủ nhận hết những gì tốt đẹp đã có cũng khiến bạn khó nhận ra điều gì giữa hai người vẫn đáng vun đắp.",
+    "distilledWisdom": "Điều đáng tin sau một lần làm lành là cách hai người đối xử với nhau khi chuyện cũ trở lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ sự ân cần, bỏ thói quen giấu nỗi buồn",
+      "interpretation": "Nếu từng thấy người ta nhường nhịn để giữ tình cảm, bạn dễ coi việc giấu nỗi buồn của mình là biết yêu. Bạn vẫn có thể giữ sự ân cần đã học được và nói thật với người kia khi một điều làm mình tổn thương."
+    },
+    {
+      "position": 2,
+      "title": "Nói rõ điều làm bạn đau mà không làm đau nhau",
+      "interpretation": "Bạn có quyền nói thẳng giới hạn nào đã bị vượt qua. Khi lời nói nhắm vào việc buộc người kia cũng phải đau như mình, điều bạn muốn họ hiểu về cách hai người đối xử với nhau dễ bị lấp đi."
+    },
+    {
+      "position": 3,
+      "title": "Giữ khoảng riêng mà vẫn gần gũi nhau",
+      "interpretation": "Khi cách hai người bày tỏ sự quan tâm đã nhiều lần khiến bạn thấy ngột ngạt, bạn cần nói rõ khoảng riêng mình muốn giữ. Gạt đi mọi cử chỉ gần gũi lại dễ làm tổn thương cả phần tình cảm bạn vẫn quý."
+    },
+    {
+      "position": 4,
+      "title": "Tha thứ không buộc bạn chịu đựng thêm",
+      "interpretation": "Bạn có thể hiểu vì sao người kia từng làm mình tổn thương. Nếu lần nào sự cảm thông cũng khép lại câu chuyện trong khi cách đối xử ấy vẫn tiếp diễn, chính bạn phải chịu cái giá ngày càng lớn của việc giữ yên mối quan hệ."
+    },
+    {
+      "position": 5,
+      "title": "Cho lòng tin một chỗ dựa mới",
+      "interpretation": "Khi từng thất hứa, bạn khó đòi người kia tin mình chỉ vì chuyện đã qua lâu. Việc nhận rõ điều mình đã làm và giữ những lời hứa vừa sức giúp họ dần có căn cứ để tin mà không phải liên tục dò xét."
+    },
+    {
+      "position": 6,
+      "title": "Danh nghĩa không giữ được tình yêu",
+      "interpretation": "Bạn có quyền rời một mối quan hệ không còn phù hợp dù từng rất trân trọng vị trí của mình trong lòng người kia. Dù dừng lại, bạn vẫn chịu trách nhiệm về cách mình đã đối xử với họ và phần mình đã nhận trong những việc chung."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi một cách sống khiến bạn muốn đổi hướng",
+    "coreMeaning": "Có khi chỉ một lần nhìn thấy cách người khác sống cũng đủ đánh thức một ước muốn bạn đã gác lại nhiều năm. Cảm hứng ấy giúp bạn nhận ra điều đáng dành phần đời sắp tới để theo đuổi. Hướng đi ấy có cơ sở khi bạn hiểu mình quý điều gì ở cuộc sống đó và sẵn lòng nhận cả những trách nhiệm đi cùng.",
+    "shadow": "Lúc đang háo hức, bạn dễ hình dung rất rõ những gì mình sẽ được tự do làm mà ít nghĩ đến những điều từ nay phải tự lo. Bỏ qua phần ấy, bạn dễ chọn một cuộc sống chỉ hấp dẫn khi nhìn từ xa.",
+    "distilledWisdom": "Một hướng sống đáng theo đuổi khi điều bạn trân quý đủ sức khiến bạn tự nguyện nhận cả phần khó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội tuyên bố đã tìm thấy lẽ sống",
+      "interpretation": "Khi một hướng đi mới khiến bạn thấy đời mình có ý nghĩa, bạn dễ muốn nói với mọi người rằng cuối cùng mình đã tìm ra con đường của cả đời. Lời tuyên bố ấy dễ khiến bạn ngại nhìn lại những điều còn chưa hợp với mình."
+    },
+    {
+      "position": 2,
+      "title": "Biết điều gì đáng giữ khi nhiều người cùng đổi hướng",
+      "interpretation": "Thấy nhiều người háo hức bắt đầu lại, bạn dễ nghĩ mình sắp bỏ lỡ dịp đổi đời. Khi biết rõ cái giá của lối sống ấy là từ bỏ điều bạn còn muốn gìn giữ lâu dài, bạn có thể quyết định ở lại mà không cần đợi họ đi thử."
+    },
+    {
+      "position": 3,
+      "title": "Khi người bạn ngưỡng mộ thôi tán thưởng lựa chọn của bạn",
+      "interpretation": "Một lời khích lệ từ người bạn ngưỡng mộ có thể khiến cả một con đường bỗng sáng rõ. Nếu chỉ một lần họ tỏ ý thất vọng đã khiến bạn thấy con đường ấy vô nghĩa, bạn đang để sự công nhận của họ quyết định ý nghĩa lựa chọn của mình."
+    },
+    {
+      "position": 4,
+      "title": "Cùng theo đuổi một lý tưởng mà vẫn tự chọn đường đi",
+      "interpretation": "Một người sống đúng điều họ tin có thể khơi dậy trong bạn ước muốn đi cùng họ. Khi hiểu rõ giá trị mình muốn gìn giữ, bạn vẫn biết vì sao mình chọn cách sống ấy ngay cả khi người từng truyền cảm hứng đã rẽ sang lối khác."
+    },
+    {
+      "position": 5,
+      "title": "Khi chỗ đứng có được khiến bạn thấy mắc kẹt",
+      "interpretation": "Bạn vẫn ở vị trí mình từng ao ước mà đã lâu chẳng thấy có gì đáng mong chờ trong những năm tới. Điều đáng tìm hiểu là từ bao giờ việc giữ lấy chỗ đứng ấy đã chiếm hết thời gian dành cho điều từng khiến bạn chọn nó."
+    },
+    {
+      "position": 6,
+      "title": "Khi niềm say mê khởi đầu khiến bạn liên tục đổi hướng",
+      "interpretation": "Nếu cứ đến lúc phải gắn bó lâu dài bạn lại bị cuốn hút bởi một ngã rẽ mới, những điều bạn quý dễ mãi nằm trong dự định. Dù đã nhiều lần bỏ dở, bạn vẫn có thể chọn ở lại đủ lâu để xây dựng điều mình muốn."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "1.1"
+  }
+}

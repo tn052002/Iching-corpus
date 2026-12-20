@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gần nhau hơn để cả hai được sống thật hơn",
+    "coreMeaning": "Khi người ấy tin bạn đủ để nói ra một điều khó nói, bạn hiểu thêm về người mình yêu. Cách bạn đón nhận lời tâm sự ấy còn quyết định lần sau họ có dám nói thật hay không. Sự thân mật lớn lên khi cả hai ngày càng dễ bày tỏ cả những mong muốn khác nhau mà vẫn thấy mình được yêu thương.",
+    "shadow": "Được người ấy dành thêm thời gian dễ khiến bạn yên lòng. Nhưng nếu họ thường phải gác lại điều mình yêu thích vì sợ bạn buồn, số giờ ở bên nhau tăng lên trong khi niềm vui được gặp nhau lại vơi đi.",
+    "distilledWisdom": "Hai người thực sự gần nhau hơn khi cả lời từ chối cũng có chỗ trong tình yêu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dành thời gian bên nhau để hiểu điều người ấy mong đợi",
+      "interpretation": "Có thêm dịp ở bên nhau, bạn dễ dành hết thời gian cho những điều cả hai vốn đã thích. Một cuộc trò chuyện về điều mỗi người mong ở mối quan hệ đáng giá hơn nhiều lần gặp mà vẫn phải đoán lòng nhau."
+    },
+    {
+      "position": 2,
+      "title": "Đón nhận tình cảm bằng sự thành thật về lòng mình",
+      "interpretation": "Khi được quan tâm nhiều hơn mức bạn sẵn lòng đáp lại, cảm giác được yêu dễ khiến bạn ngại nói rõ lòng mình. Người ấy cần biết bạn mong muốn gắn bó đến đâu để tự quyết định mình có muốn đi tiếp."
+    },
+    {
+      "position": 3,
+      "title": "Sau bất hòa, điều đáng học là cách nghe nhau",
+      "interpretation": "Làm lành giúp hai người thấy nhẹ lòng. Nếu điều khiến bạn tổn thương là mỗi lần lên tiếng lại bị gạt đi, sự thay đổi đáng quý nằm ở lần bất đồng sau, khi cả hai đều được nói hết điều mình nghĩ."
+    },
+    {
+      "position": 4,
+      "title": "Một bước gắn bó cần sự tự nguyện của cả hai",
+      "interpretation": "Nếu người ấy thường chiều theo ý bạn, lời đồng ý chưa chắc đã nói hết lòng họ. Khi muốn tiến xa hơn, bạn cần nói rõ điều mình mong đợi và dành cho họ quyền đề nghị thêm thời gian suy nghĩ."
+    },
+    {
+      "position": 5,
+      "title": "Đừng lấy sự ân cần để đổi lấy gần gũi",
+      "interpretation": "Một cử chỉ dịu dàng có thể khiến người ấy thấy được yêu thương. Nếu sau đó bạn chờ họ phải gần gũi hơn để đáp lại, điều vốn xuất phát từ tình cảm lại trở thành một sức ép khó nói."
+    },
+    {
+      "position": 6,
+      "title": "Đòi được trấn an mãi dễ làm cả hai xa nhau",
+      "interpretation": "Khi bất an, bạn cần được người ấy lắng nghe. Nếu bạn luôn đòi họ chứng minh tình yêu mà hiếm khi hỏi họ đang lo điều gì, người từng sẵn lòng an ủi bạn cũng dần ngại mở lòng."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "1.1"
+  }
+}

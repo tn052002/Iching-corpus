@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Việc bất ngờ cho thấy ai vẫn âm thầm gánh việc nhà",
+    "coreMeaning": "Có những việc trong gia đình chỉ được mọi người để ý khi người vẫn lo việc ấy bỗng không thể tiếp tục. Lúc cả nhà lúng túng cũng là lúc bạn thấy rõ bao nhiêu trách nhiệm lâu nay dồn vào một người. Điều cần thay đổi là cách chia sẻ việc chăm lo cho nhau, kể cả khi người ấy đã có thể trở lại với nếp cũ.",
+    "shadow": "Vì mong nhà sớm yên, bạn dễ thở phào ngay khi người quen lo liệu lại đứng ra thu xếp. Nếu ai cũng quay về phần việc cũ, người vừa trải qua khó khăn lại phải gánh cả phần mà mọi người đã thấy là quá sức.",
+    "distilledWisdom": "Sau một phen xáo trộn, hãy nhìn xem ai đang phải làm quá sức để cả nhà được sống như thường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lo cho người thân càng cần hiểu họ đang cần gì",
+      "interpretation": "Khi nghe tin người thân gặp khó khăn, bạn dễ sốt ruột muốn quyết thay họ. Nỗi lo sẽ giúp bạn chăm sóc chu đáo hơn nếu nó khiến bạn chịu khó hỏi kỹ việc gì họ muốn tự lo và việc gì họ cần bạn giúp."
+    },
+    {
+      "position": 2,
+      "title": "Đừng ép cả nhà sớm trở lại nếp cũ",
+      "interpretation": "Sau một biến động, bạn dễ nhớ những sinh hoạt từng khiến gia đình thấy gần gũi. Cố duy trì bằng được nếp ấy khi sức người đã khác có thể làm chính người đang cần được đỡ đần phải vất vả chiều lòng cả nhà."
+    },
+    {
+      "position": 3,
+      "title": "Người thân phải chờ khi ai cũng ngại đứng ra",
+      "interpretation": "Có lúc bạn biết rõ người thân đang cần giúp mà vẫn ngại đứng ra vì sợ làm phật ý người khác trong nhà. Khi chưa ai nhận lo, việc bạn nói rõ phần mình có thể đảm đương giúp người cần chăm sóc bớt phải chờ."
+    },
+    {
+      "position": 4,
+      "title": "Càng ôm việc, bạn càng khó chia sẻ gánh nặng",
+      "interpretation": "Nếu cứ mỗi lần nhà có chuyện bạn lại nhận làm thay cho nhanh, những người khác càng ít có dịp biết việc để cùng lo. Khi bạn đã quá tải, điều cần đổi là cách phân công mỗi khi gia đình gặp khó khăn."
+    },
+    {
+      "position": 5,
+      "title": "Giữa nhiều chuyện dồn dập, đừng quên việc chăm nhau hằng ngày",
+      "interpretation": "Khi hết việc gấp này đến việc gấp khác, cả nhà dễ dồn sức cho chuyện vừa xảy ra. Nếu phải tạm gác phần chăm sóc bạn đã nhận, điều quan trọng là người thân vẫn có người lo những nhu cầu hằng ngày."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn chuyện nhà khác để biết ai cần được đỡ đần",
+      "interpretation": "Thấy người thân trong một gia đình khác bỗng thiếu người chăm sóc, bạn có dịp nhìn lại nhà mình. Nếu một người muốn nghỉ dù chỉ một ngày cũng không biết nhờ ai lo thay, cả nhà đã có lý do để san sẻ từ bây giờ."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "1.1"
+  }
+}

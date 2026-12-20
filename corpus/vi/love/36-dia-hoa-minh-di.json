@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lòng thành thật khi chưa thể nói hết lòng mình",
+    "coreMeaning": "Có những điều càng cố giãi bày trong lúc bị xét nét, bạn càng dễ bị tổn thương. Bạn có quyền giữ lại chuyện riêng khi chưa đủ tin cậy để chia sẻ. Điều cần giữ cho rõ là mình thực sự muốn gần người ấy đến đâu và có sẵn lòng đi xa như điều người ấy đang mong đợi hay không.",
+    "shadow": "Muốn được thấu hiểu ngay, bạn dễ kể cả những điều mình chưa sẵn lòng chia sẻ. Nhưng khi sợ mất lòng đến mức cứ thuận theo mọi mong muốn của người ấy, bạn lại để họ tin vào một lời hứa mình chưa từng muốn trao.",
+    "distilledWisdom": "Bạn có quyền giữ kín chuyện riêng và có trách nhiệm nói thật về điều mình sẵn lòng cam kết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đôi khi rời đi khiến bạn mang tiếng bạc lòng",
+      "interpretation": "Khi biết mình chỉ còn ở lại vì mang ơn, bạn dễ hứa gắn bó để khỏi làm người ấy thất vọng. Rời đi dù mất một người từng rất gần gũi và bị hiểu lầm vẫn thành thật hơn để họ chờ một tình cảm bạn không còn."
+    },
+    {
+      "position": 2,
+      "title": "Sau tổn thương, bạn cần một người biết lắng nghe",
+      "interpretation": "Khi lòng tin bị tổn thương, bạn dễ ngờ vực cả mong muốn được gần gũi của chính mình. Một người biết lắng nghe mà không quyết thay sẽ giúp bạn nói rõ điều mình còn mong ở tình yêu và điều mình chưa sẵn sàng đón nhận."
+    },
+    {
+      "position": 3,
+      "title": "Điều làm bạn mất lòng tin đã dứt, nỗi ngờ vực vẫn còn",
+      "interpretation": "Chấm dứt việc giấu giếm đã làm hai người xa nhau là điều cần thiết. Sự an tâm còn tùy vào những lần sau đó, khi lời người ấy nói khớp với việc họ làm, kể cả trong những chuyện khó nói thật."
+    },
+    {
+      "position": 4,
+      "title": "Khi lời tâm sự trở thành cái cớ để làm bạn đau",
+      "interpretation": "Một lần vụng lời còn có thể nói lại cho nhau hiểu. Nếu người ấy biết rõ điều gì khiến bạn tổn thương mà vẫn dùng lời tâm sự của bạn để thắng mỗi lần bất đồng, bạn có lý do để rời đi."
+    },
+    {
+      "position": 5,
+      "title": "Giữ kín điều người ấy đã tin bạn mà kể",
+      "interpretation": "Khi bị hiểu lầm trong chuyện tình cảm, đôi khi bạn chỉ cần kể một chuyện riêng của người ấy là đủ để tự minh oan. Nếu chuyện ấy chỉ liên quan đến quá khứ riêng tư của họ, giữ lời hứa vẫn đáng quý dù bạn phải chờ dịp khác để giãi bày."
+    },
+    {
+      "position": 6,
+      "title": "Được nhường nhiều dễ khiến bạn quên hỏi lòng người ấy",
+      "interpretation": "Khi bạn có tiếng nói quyết định trong chuyện của hai người, sự chiều chuộng dễ khiến bạn tin rằng cả hai cùng muốn như nhau. Nếu bạn gạt đi mỗi lời từ chối, người ấy càng khó thành thật và bạn càng ít hiểu người mình yêu."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "1.1"
+  }
+}

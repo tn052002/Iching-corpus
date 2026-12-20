@@ -1,0 +1,51 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi nơi bạn dừng chân chưa phải nơi bạn muốn gắn bó",
+    "coreMeaning": "Có những chặng bạn đã rời nếp sống cũ mà chưa biết mình muốn gắn bó lâu dài với nơi nào. Một chỗ dừng tạm vẫn đáng quý nếu ở đó bạn còn sống được theo điều mình coi trọng. Bạn được quyền học cách sống của người xung quanh mà chưa cần nhận ước muốn của họ làm đích đến cho đời mình.",
+    "shadow": "Giữa những người đã tìm được chỗ đứng, bạn dễ sốt ruột muốn chứng tỏ mình cũng đã chọn xong đường. Một lời tuyên bố chắc nịch hôm nay dễ khiến bạn ngại rẽ sang lối phù hợp hơn sau này chỉ vì sợ mang tiếng đổi ý.",
+    "distilledWisdom": "Điều bạn vẫn dành thời gian vun đắp dù ở đâu cho thấy hướng bạn muốn đi lâu dài."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để vài bất tiện quyết định cả hướng đời",
+      "interpretation": "Khi chưa quen nhịp sống ở một nơi, bạn dễ muốn quay về chỉ vì những điều trước kia chẳng cần để tâm. Có những bất tiện sẽ nhẹ đi khi đã quen, còn lý do khiến bạn lên đường vẫn nguyên giá trị."
+    },
+    {
+      "position": 2,
+      "title": "Một chặng nghỉ cũng giúp bạn giữ hướng đi",
+      "interpretation": "Có nơi yên ổn để sống và một khoản dành dụm, bạn bớt phải chọn vội chỉ để sớm ổn định cuộc đời. Người đã giữ lời với bạn qua những lần đổi thay cũng là người đáng để cùng bàn chuyện đường dài."
+    },
+    {
+      "position": 3,
+      "title": "Đừng phủ nhận nơi từng cho bạn cơ hội bắt đầu",
+      "interpretation": "Muốn chứng tỏ mình đã đi xa, bạn dễ xem thường cả cách sống của những người từng cưu mang mình. Bạn có quyền chọn một đời sống khác. Coi rẻ lựa chọn của họ lại khiến bạn xa những người từng giúp mình có quyền lựa chọn ấy."
+    },
+    {
+      "position": 4,
+      "title": "Có nơi ở ổn định vẫn chưa hẳn đã thuộc về",
+      "interpretation": "Bạn đã có đủ điều kiện để ở lại lâu dài mà vẫn chưa thấy điều gì ở đây đáng để mình dành nhiều năm vun đắp. Sự trống trải ấy chưa đủ để kết luận bạn đã đi sai. Nó cho thấy bạn còn cần một lý do để gắn bó."
+    },
+    {
+      "position": 5,
+      "title": "Bớt tiện nghi để dành chỗ cho điều đáng theo đuổi",
+      "interpretation": "Sống giản dị hơn một thời gian có thể đổi lại cho bạn những giờ được làm việc mình thấy có ý nghĩa. Sự đánh đổi ấy đáng giá chừng nào bạn thực sự dùng được khoảng thời gian đó và còn đủ sức sống theo cách đã chọn."
+    },
+    {
+      "position": 6,
+      "title": "Được chào đón ở nơi mới, đừng vội cắt đường về",
+      "interpretation": "Niềm vui được đón nhận dễ khiến bạn tưởng mình đã tìm thấy nơi gắn bó trọn đời. Nếu vì thế mà quay lưng với những người từng cùng mình vượt khó, sau này khi cần đổi hướng, bạn dễ mất cả nơi từng sẵn lòng đón mình về."
+    }
+  ],
+  "source": {
+    "file": "56-hoa-son-lu.json",
+    "reflectionQuestionId": 56,
+    "editorialVersion": "1.1"
+  }
+}

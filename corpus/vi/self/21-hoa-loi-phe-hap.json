@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn thẳng vào phần sai của mình",
+    "coreMeaning": "Bạn có lý do để nổi giận và vẫn phải chịu trách nhiệm về lời mình nói khi giận. Nếu lần nào tìm ra nguyên nhân khiến mình đau cũng là lần bạn cho qua cách mình làm đau người khác, phản ứng ấy sẽ còn lặp lại. Điều cần chặn lại là thói quen lấy cơn giận làm cớ để nói cho hả.",
+    "shadow": "Sau một lần mất bình tĩnh, bạn dễ đi từ bênh vực mình đến kết tội cả con người mình. Cả hai cách đều khiến bạn tránh nhìn vào khoảnh khắc cụ thể mình đã chọn nói thêm dù biết lời ấy sẽ làm người khác đau.",
+    "distilledWisdom": "Công bằng với mình là thừa nhận cảm xúc và chịu trách nhiệm về cách mình bộc lộ nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra lời quá đáng ngay khi vừa thốt ra",
+      "interpretation": "Khi bạn vừa buông một lời châm chọc để đỡ ngượng, thừa nhận ngay mình đã nói quá giúp bạn dừng trước khi phải tìm thêm lý lẽ để bênh mình. Bạn sửa được cách phản ứng ấy mà không cần tự hạ thấp mình."
+    },
+    {
+      "position": 2,
+      "title": "Một lần bỏ dở có đáng để bạn phạt mình?",
+      "interpretation": "Khi bạn bỏ lỡ một ngày trong nếp sinh hoạt mình muốn giữ, ép mình làm gấp đôi để chuộc lỗi dễ khiến việc ấy trở thành gánh nặng. Mức kỷ luật phù hợp là mức giúp bạn trở lại với nhịp mình muốn duy trì."
+    },
+    {
+      "position": 3,
+      "title": "Vì sao một lời góp ý lại khiến bạn đau đến thế?",
+      "interpretation": "Nếu một nhận xét nhỏ khiến bạn muốn bỏ cuộc, có khi bạn đang nghe cả những lời chê cũ trong câu nói hôm nay. Vội ép mình phải bình thản dễ khiến bạn bỏ qua nỗi xấu hổ đã âm thầm lớn lên sau nhiều lần bị so sánh."
+    },
+    {
+      "position": 4,
+      "title": "Nhìn đủ bằng chứng về một thói quen khó sửa",
+      "interpretation": "Khi muốn biết mình đã bớt nóng nảy chưa, bạn cần nhớ cả những lúc đã kịp dừng lẫn những lần vẫn trút giận lên người khác. Chỉ chọn những ngày dễ chịu để tự đánh giá sẽ che mất cách bạn phản ứng mỗi khi chịu sức ép."
+    },
+    {
+      "position": 5,
+      "title": "Bạn có dành cho mình một ngoại lệ?",
+      "interpretation": "Bạn biết rõ mình có ý tốt nên dễ bỏ qua hậu quả của một lời nói thiếu cân nhắc. Nhưng nếu cùng lời ấy từ người khác lại khiến bạn thấy bị xúc phạm, sự chênh lệch trong cách đánh giá đáng để bạn nhìn thẳng vào."
+    },
+    {
+      "position": 6,
+      "title": "Khi bạn chỉ còn nghe thấy lời chỉ trích",
+      "interpretation": "Nếu cứ nghe ai góp ý là bạn lập tức tìm điểm sai trong lời họ, bạn dễ bỏ qua cả những nhận xét trùng nhau từ nhiều người. Khi chẳng còn ai muốn nhắc nữa, một phản ứng từng dễ sửa có thể đã thành thói quen bạn khó tự nhận ra."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ bình tĩnh có khi cần một khoảng lặng",
+    "coreMeaning": "Bạn tập giữ bình tĩnh để lúc bực nhất vẫn nói được điều mình muốn nói mà không làm đau người khác. Có hôm bạn đủ sức lựa lời ngay. Có hôm bạn cần xin một lúc yên tĩnh rồi mới quay lại chuyện đang nói dở. Cả hai cách đều cần bạn nhận ra cơn nóng của mình mỗi lần bị trái ý.",
+    "shadow": "Bạn dễ coi vẻ điềm tĩnh là bằng chứng mình đã làm chủ cảm xúc. Nếu lần nào bực bạn cũng im cho qua, nỗi ấm ức có thể tích lại đến mức chỉ một chuyện nhỏ cũng khiến bạn nổi nóng.",
+    "distilledWisdom": "Bạn giữ được bình tĩnh khi vẫn chọn được cách đáp lại, dù phải mất lâu hơn để nguôi giận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đòi mình hết nóng ngay khi mới tập kiềm chế",
+      "interpretation": "Chỉ vì một lần lỡ lời, bạn dễ kết luận bao công tập kiềm chế đã uổng phí. Đòi mình hết nóng ngay từ đầu khiến bạn bỏ qua một tiến bộ đáng kể là đã biết dừng trước khi nói thêm lời gây đau."
+    },
+    {
+      "position": 2,
+      "title": "Biết giảm sức ép mà vẫn giữ nếp rèn mình",
+      "interpretation": "Một hôm mệt, ép mình tập đủ như ngày sung sức dễ làm bạn thêm ngại lần sau. Nhưng nếu cứ thấy hơi khó là bỏ cả buổi, bạn cũng khó thành nếp. Mức vừa sức cho phép bạn còn muốn quay lại vào ngày mai."
+    },
+    {
+      "position": 3,
+      "title": "Dễ dãi với lời hứa khiến bạn khó tin chính mình",
+      "interpretation": "Khi hứng thú, bạn giữ rất nghiêm điều đã hứa với mình. Nếu cứ gặp việc thích hơn là bạn tự cho phép mình thất hứa, dần dần chính bạn cũng khó tin vào quyết tâm của mình, kể cả những lúc rất thành tâm."
+    },
+    {
+      "position": 4,
+      "title": "Giấu giỏi cơn giận vẫn chưa giúp bạn hiểu mình",
+      "interpretation": "Nếu mỗi lần bực bạn đều cố chứng minh mình chẳng hề giận, bạn dễ mất cả buổi để canh chừng nét mặt và giọng nói. Công sức ấy ít giúp bạn hiểu điều gì cứ khiến mình phản ứng mạnh mỗi khi bị chạm tới."
+    },
+    {
+      "position": 5,
+      "title": "Biết nghe góp ý và tự chọn điều cần sửa",
+      "interpretation": "Khi nghe người khác nói họ bị tổn thương, bạn cần tôn trọng trải nghiệm của họ. Còn nhận ra thói quen nào của mình đã góp phần gây ra chuyện ấy là việc bạn phải tự làm. Gật đầu theo mọi lời nhận xét dễ khiến bạn sửa cả điều chẳng liên quan."
+    },
+    {
+      "position": 6,
+      "title": "Sốt ruột với mình khiến nếp mới khó thành",
+      "interpretation": "Cứ vài hôm chưa thấy mình khá lên, bạn lại đổi cách tập vì sợ phí thời gian. Mỗi lần bắt đầu lại đem đến chút yên tâm, nhưng cũng khiến bạn khó biết nếp vừa bỏ có giúp mình ứng xử khác đi hay chưa."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "1.1"
+  }
+}

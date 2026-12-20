@@ -1,0 +1,61 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi gia đình là nơi đạo đức bắt đầu",
+    "artwork": "37.webp",
+    "naturalImage": "Gió sinh từ lửa, lan tỏa hơi ấm ra bên ngoài.",
+    "symbolicInterpretation": "Gió sinh từ lửa, mang hơi ấm lan ra bên ngoài. Những gì được nuôi dưỡng ở nơi gần gũi có thể ảnh hưởng đến đời sống rộng hơn.",
+    "coreMeaning": "Gia đình và các mối quan hệ gần gũi tạo nên nền tảng của cuộc sống. Sự ổn định đến từ trách nhiệm, cách ứng xử và sự tôn trọng giữa các thành viên.",
+    "shadow": "Tình cảm thôi chưa đủ để gìn giữ một gia đình. Nếu thiếu những nguyên tắc và trách nhiệm phù hợp, sự gần gũi không nhất thiết giúp mọi người trưởng thành.",
+    "distilledWisdom": "Gia đình bền vững không chỉ nhờ tình thương, mà còn nhờ sự nhất quán giữa điều mỗi người nói và cách họ sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đặt nguyên tắc từ đầu",
+      "interpretation": "Khi mọi người hiểu kỳ vọng của nhau, nhiều bất đồng có thể được ngăn ngừa. Nguyên tắc tốt không làm tình thân mất đi sự ấm áp, mà giúp mỗi người cảm thấy được tôn trọng và an toàn."
+    },
+    {
+      "position": 2,
+      "title": "Giữ trách nhiệm trong công việc thường ngày",
+      "interpretation": "Ý nghĩa có thể mở rộng thành sự tận tâm trong những trách nhiệm thiết yếu mà mỗi thành viên cùng chia sẻ. Một gia đình không được giữ vững chỉ bằng những lời nói lớn, mà còn bởi những công việc nhỏ được thực hiện đều đặn."
+    },
+    {
+      "position": 3,
+      "title": "Nghiêm khắc mà không hà khắc",
+      "interpretation": "Quá nghiêm khắc có thể làm tổn thương. Quá dễ dãi có thể khiến trách nhiệm bị bỏ qua. Kỷ luật trong gia đình cần nhằm giúp mọi người trưởng thành, không phải duy trì quyền lực của một người."
+    },
+    {
+      "position": 4,
+      "title": "Chăm lo nền tảng gia đình",
+      "interpretation": "Sự sung túc không chỉ nằm ở tiền bạc, mà còn ở lòng tin, sự chăm sóc và những điều kiện giúp mọi người phát triển. Gia đình giàu có theo nghĩa sâu xa khi mỗi thành viên có cơ hội sống tốt hơn nhờ sự nâng đỡ chung."
+    },
+    {
+      "position": 5,
+      "title": "Dẫn dắt gia đình bằng lòng tin",
+      "interpretation": "Người có trách nhiệm cần biết lắng nghe, công bằng và tạo điều kiện để từng thành viên phát triển. Uy tín trong gia đình được xây dựng bằng phẩm chất và sự quan tâm, không chỉ bằng vai vế."
+    },
+    {
+      "position": 6,
+      "title": "Giữ lòng thành và sự nghiêm chính",
+      "interpretation": "Một gia đình chỉ có tình cảm nhưng thiếu trách nhiệm khó giữ sự ổn định. Ngược lại, chỉ có kỷ luật mà thiếu lòng thương cũng dễ trở nên xa cách. Tình thân bền vững cần sự chân thành đủ sâu và những nguyên tắc đủ rõ để mỗi người biết tôn trọng nhau."
+    }
+  ],
+  "source": {
+    "file": "37-phong-hoa-gia-nhan.md",
+    "sha256": "c2fe62064f7a3f7fcea9604daae1f47a82e615db32543bcddb2151d5e40dcd6a"
+  }
+}

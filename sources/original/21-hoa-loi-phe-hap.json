@@ -1,0 +1,61 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi điều cản trở cần được giải quyết",
+    "artwork": "21.webp",
+    "naturalImage": "Sấm vang, chớp sáng.",
+    "symbolicInterpretation": "Sấm và ánh chớp cùng xuất hiện, khiến điều bị che khuất trở nên rõ ràng. Muốn gỡ bỏ một vật mắc giữa hai hàm răng, phải xử lý đúng vật cản ấy.",
+    "coreMeaning": "Có những vấn đề không thể giải quyết chỉ bằng nhẫn nhịn. Khi trở ngại đã rõ, cần sự quyết đoán và nguyên tắc công bằng để khôi phục trật tự.",
+    "shadow": "Nhưng giải quyết trở ngại không có nghĩa là dùng sức mạnh tùy tiện. Nếu nhận diện sai vấn đề hoặc hành động thiếu công bằng, ta có thể tạo ra tổn thất mới.",
+    "distilledWisdom": "Muốn giải quyết trở ngại bền vững, cần đủ sáng suốt để nhận ra nguyên nhân và đủ quyết đoán để xử lý đúng mức."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ngăn sai lầm khi còn nhỏ",
+      "interpretation": "Trong đời sống, những giới hạn được đặt ra sớm có thể giúp con người tránh hậu quả nghiêm trọng hơn. Nhưng việc sửa sai cần tương xứng với hành vi, nhằm giáo dục và ngăn tái phạm chứ không phải làm nhục. Ngăn một sai lầm nhỏ đúng cách có thể tránh được tổn thất lớn về sau."
+    },
+    {
+      "position": 2,
+      "title": "Xử lý sai phạm mà không quá mức",
+      "interpretation": "Khi nắm quyền giải quyết sai phạm, con người phải biết giới hạn của sự nghiêm khắc. Một lỗi nhỏ cần được sửa chữa, nhưng không nên trở thành lý do để trừng phạt quá nặng hoặc gây tổn thương không cần thiết. Sự công minh không chỉ nằm ở việc xử lý điều sai, mà còn ở mức độ xử lý phù hợp."
+    },
+    {
+      "position": 3,
+      "title": "Đối diện hậu quả bất ngờ",
+      "interpretation": "Một xung đột kéo dài có thể chứa những tổn thương sâu hơn điều biểu hiện bên ngoài. Vì vậy, cần thận trọng khi xử lý những vấn đề đã tích tụ lâu ngày. Không phải trở ngại nào cũng bộc lộ toàn bộ bản chất ngay từ đầu."
+    },
+    {
+      "position": 4,
+      "title": "Kiên định trước vấn đề khó",
+      "interpretation": "Lúc này, chỉ có thiện chí chưa đủ. Cần chứng cứ, nguyên tắc và sự kiên định. Nhưng muốn vượt qua khó khăn, con người không nên sử dụng thủ đoạn để đạt mục tiêu. Giải quyết vấn đề khó đòi hỏi sự kiên trì, nhưng sự kiên trì chỉ đáng quý khi phương pháp vẫn chính đáng."
+    },
+    {
+      "position": 5,
+      "title": "Công bằng khi nắm quyền quyết định",
+      "interpretation": "Người có quyền phân xử cần công tâm, không vì lợi ích hoặc cảm xúc riêng mà thiên lệch. Quyền lực càng lớn càng cần sự công bằng, bởi một quyết định thiếu công bằng có thể làm tổn hại lòng tin của nhiều người."
+    },
+    {
+      "position": 6,
+      "title": "Hậu quả của việc không chịu lắng nghe",
+      "interpretation": "Những cảnh báo ban đầu có thể đã bị bỏ qua. Các giới hạn từng có thể giúp ngăn hậu quả không còn được tôn trọng. Khi con người không còn chịu lắng nghe, những sai lầm nhỏ có thể phát triển đến mức rất khó cứu vãn."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.md",
+    "sha256": "9fea83c56a284eb51c7f6d4e5572deba2d996ed0a1d879a8545e9cf3f6d4693f"
+  }
+}

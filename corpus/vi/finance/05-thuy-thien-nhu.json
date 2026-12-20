@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chờ đến khi bạn đủ sức gánh khoản chi",
+    "coreMeaning": "Một khoản tiền bạn trông đợi có thể về muộn hơn lúc bạn cần dùng. Trong thời gian chờ, giữ đủ tiền cho những khoản phải trả giúp bạn bảo vệ dự định lâu dài. Một dấu hiệu cho thấy bạn đã sẵn sàng là dù nguồn thu đến chậm, bạn vẫn lo được những nhu cầu thiết yếu sau khi nhận thêm nghĩa vụ.",
+    "shadow": "Sợ quyết định sai dễ khiến bạn cứ muốn dành thêm một ít nữa mới yên tâm. Nếu khoản cần chi đã nằm trong khả năng mà bạn vẫn lùi ngày thanh toán, sự chậm trễ ấy đôi khi còn khiến bạn tốn kém hơn.",
+    "distilledWisdom": "Điều đáng đợi là đủ sức chi trả ngay cả khi tiền về chậm hơn dự tính."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ tiền sinh hoạt ngoài phần có thể mất",
+      "interpretation": "Khi một cơ hội còn nhiều rủi ro, bạn có quyền chờ đến khi tích lũy được một khoản riêng. Nếu chỉ một lần hụt tiền đã ảnh hưởng đến sinh hoạt thường ngày, cái giá của việc nhập cuộc sớm là quá cao."
+    },
+    {
+      "position": 2,
+      "title": "Lời thúc giục không làm bạn dư tiền hơn",
+      "interpretation": "Nghe nhiều người nói chậm một chút sẽ thiệt, bạn dễ quên xét sức mình. Lời cảnh báo đáng nghe là lời chỉ ra khoản nào sắp tăng hoặc đến hạn và vì sao điều đó ảnh hưởng đến khả năng chi trả của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Tiền chưa về mà ngày trả đã định",
+      "interpretation": "Khi hứa trả tiền vào đúng ngày dự kiến có thu, bạn tự đặt mình vào thế phải xoay xở nếu tiền về chậm. Chỗ dễ khiến bạn hụt tiền nằm ở việc đã coi một ngày dự kiến là điều chắc chắn."
+    },
+    {
+      "position": 4,
+      "title": "Biết dừng khi tiền thiết yếu đang hao hụt",
+      "interpretation": "Khi khoản đang thua lỗ đã ăn vào tiền dành cho những nhu cầu thiết yếu, cố bỏ thêm chỉ để gỡ lại dễ khiến bạn mất cả khả năng trang trải. Chấp nhận dừng lại giúp giữ phần còn lại cho những việc cấp thiết."
+    },
+    {
+      "position": 5,
+      "title": "Vẫn được sống dễ chịu khi đang dành dụm",
+      "interpretation": "Một mục tiêu còn xa dễ khiến bạn thấy áy náy với bất cứ khoản chi nào cho niềm vui hiện tại. Nếu vẫn lo đủ những khoản đến hạn và giữ được mức dành dụm cần thiết, bạn có quyền tận hưởng phần tiền còn lại."
+    },
+    {
+      "position": 6,
+      "title": "Một nguồn thu khác với điều bạn trông đợi",
+      "interpretation": "Trong lúc chờ nguồn thu quen thuộc khá lên, bạn có thể gặp một cách kiếm tiền ngoài dự tính. Khi đã biết mình cần bù đắp bao nhiêu mỗi tháng, bạn dễ nhận ra liệu số tiền còn lại sau chi phí có đáp ứng được nhu cầu ấy."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "1.1"
+  }
+}

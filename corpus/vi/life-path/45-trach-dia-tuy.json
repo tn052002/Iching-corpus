@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều gì còn đáng theo đuổi khi người dẫn đường rời đi?",
+    "coreMeaning": "Một người bạn ngưỡng mộ có thể mở ra cho bạn cả một hướng sống. Điều giúp bạn gắn bó lâu dài với những người cùng đi là biết mình muốn cùng họ gìn giữ điều gì và sẵn lòng đánh đổi những gì vì điều ấy. Khi người dẫn đường đổi hướng, giá trị đã chọn vẫn giúp bạn cân nhắc nên ở lại hay rẽ lối.",
+    "shadow": "Thấy nhiều người dành cả đời cho một lý tưởng, bạn dễ tưởng mình cũng đã tìm thấy lẽ sống. Nếu điều hấp dẫn nhất vẫn là cơ hội được ở gần một người, bạn dễ giao luôn cho họ quyền định đoạt những năm tháng của mình.",
+    "distilledWisdom": "Biết mình và người cùng đường coi trọng điều gì giúp bạn tự chọn lối đi khi người dẫn đường đổi hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để lời bàn quyết định chỗ của bạn trên đường dài",
+      "interpretation": "Khi còn mong được những người cùng chí hướng đón nhận, một lời bóng gió rằng bạn không hợp cũng đủ khiến bạn chùn bước. Những trao đổi chân thành về điều mỗi người muốn theo đuổi giúp bạn nhận ra hai bên thực sự gặp nhau ở đâu."
+    },
+    {
+      "position": 2,
+      "title": "Chí hướng chung hiện ra trong những lựa chọn nhỏ",
+      "interpretation": "Bạn nhận ra người cùng đường qua những lần họ dành thời gian cho điều cả hai coi trọng dù chẳng có dịp nào đặc biệt. Những lựa chọn âm thầm ấy cho bạn cơ sở để tin vào lời hẹn đồng hành lâu dài."
+    },
+    {
+      "position": 3,
+      "title": "Sống giống mọi người mà vẫn thấy mình lạc lối",
+      "interpretation": "Bạn đã đi qua những cột mốc mà người quanh mình đều xem là đáng quý, nhưng vẫn thấy đơn độc. Có khi trong viễn cảnh tương lai mọi người hào hứng kể cho nhau, điều bạn tha thiết muốn dành đời mình để làm chưa từng được nhắc tới."
+    },
+    {
+      "position": 4,
+      "title": "Người dẫn đường đã đưa những người đi trước đến đâu?",
+      "interpretation": "Trước khi dành nhiều năm cho lý tưởng một người khơi dậy, điều đáng nhìn là cuộc sống của những người đã đi theo họ. Sau bao đánh đổi, những người ấy đang đến gần hay ngày càng xa điều họ từng mong mỏi?"
+    },
+    {
+      "position": 5,
+      "title": "Người dẫn đường cũng phải sống theo điều mình tin",
+      "interpretation": "Nếu người khác nhìn vào bạn để chọn hướng đi, những lời tán thưởng dễ che khuất nỗi phân vân của họ. Qua năm tháng, điều tạo nên lòng tin là bạn vẫn sống theo giá trị mình đề cao cả khi phải bỏ qua một cơ hội riêng."
+    },
+    {
+      "position": 6,
+      "title": "Rẽ sang lối khác vẫn có thể tiếc người cùng đường",
+      "interpretation": "Bạn có thể hiểu rất rõ vì sao mình cần đổi hướng mà vẫn đau lòng khi nghĩ đến những người từng cùng mình hình dung một tương lai. Nỗi buồn ấy cho thấy quãng đời đi chung đã có ý nghĩa với bạn đến đâu."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "1.1"
+  }
+}

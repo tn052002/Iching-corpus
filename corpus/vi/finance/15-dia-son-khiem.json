@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết sức mình khi cùng người khác góp tiền",
+    "coreMeaning": "Cùng góp tiền cho một việc, bạn dễ nhìn vào số tiền người khác bỏ ra để định phần mình. Nhưng hai người góp ngang nhau có thể phải hy sinh rất khác nhau. Mức bạn có thể gánh phụ thuộc vào số tiền còn lại sau những khoản phải trả và khả năng xoay xở nếu nguồn thu giảm đi.",
+    "shadow": "Vì ngại bị cho là kể công, bạn dễ bỏ qua những khoản mình vẫn âm thầm trả hộ. Khi cả phần ấy cũng được tính là tiền bạn còn dư, người khác dễ trông đợi bạn góp thêm quá sức.",
+    "distilledWisdom": "Phần đóng góp vừa sức cho phép bạn giữ cả lời hứa chung lẫn những nghĩa vụ riêng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chi phí dễ bỏ sót khi nhận một nghĩa vụ mới",
+      "interpretation": "Khi lần đầu nhận một nghĩa vụ tài chính, bạn dễ chỉ tính khoản tiền phải bỏ ra ngay. Người từng gánh khoản tương tự có thể giúp bạn thấy những chi phí kéo dài sau đó, lúc thu nhập của bạn có thể đã khác."
+    },
+    {
+      "position": 2,
+      "title": "Tiếng rộng rãi không nên quyết định số tiền bạn cho",
+      "interpretation": "Được cảm ơn vì đã giúp ai đó qua lúc túng thiếu là điều đáng vui. Khi lời khen khiến bạn thấy mình phải cho bằng lần trước, bạn dễ lấy cả tiền đã dành cho những khoản sắp đến hạn."
+    },
+    {
+      "position": 3,
+      "title": "Từng xoay đủ tiền chưa bảo đảm lần này cũng đủ",
+      "interpretation": "Bạn từng xoay đủ tiền vào lúc khó khăn. Nhưng nếu nguồn tiền giúp bạn vượt qua lần ấy chỉ đến một lần, dựa vào kinh nghiệm cũ để nhận thêm một khoản phải trả đều đặn sẽ khiến bạn dễ hụt tiền."
+    },
+    {
+      "position": 4,
+      "title": "Góp nhiều tiền vẫn cần nghe người góp ít",
+      "interpretation": "Khi bạn chịu phần lớn chi phí chung, một khoản phát sinh có vẻ nhỏ với bạn lại có thể vượt sức người cùng góp. Tôn trọng họ thể hiện ở việc bạn chịu điều chỉnh mức chi chung khi nghe rõ giới hạn ấy."
+    },
+    {
+      "position": 5,
+      "title": "Có lúc phải từ chối để giữ tiền cho việc thiết yếu",
+      "interpretation": "Nếu một đề nghị chi thêm đụng tới tiền sinh hoạt thiết yếu, ngại mất lòng dễ khiến bạn nhận lời rồi phải vay để bù vào. Bạn có đủ lý do để từ chối mà vẫn tôn trọng nhu cầu của người đề nghị."
+    },
+    {
+      "position": 6,
+      "title": "Muốn tiền chung rõ ràng, nhìn lại khoản mình tự chi",
+      "interpretation": "Nếu bạn thường lấy tiền chung dùng trước rồi quên báo lại, người cùng lo chi phí phải tính toán trên một số dư không còn đúng. Sự minh bạch bạn mong ở họ bắt đầu từ cả những khoản nhỏ bạn đã tự quyết."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "1.1"
+  }
+}

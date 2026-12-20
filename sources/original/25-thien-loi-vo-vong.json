@@ -1,0 +1,61 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Sống chân thực mà không cưỡng cầu",
+    "artwork": "25.webp",
+    "naturalImage": "Sấm vang dưới trời, sức động xuất hiện thuận theo quy luật tự nhiên.",
+    "symbolicInterpretation": "Tiếng sấm vang lên dưới bầu trời theo nhịp vận động tự nhiên. Không phải mọi chuyển động đều cần được thúc ép theo ý muốn của con người.",
+    "coreMeaning": "Sống chân thực là hành động dựa trên điều mình thấy đúng, thay vì để những tính toán thiếu cơ sở và kỳ vọng sai lệch dẫn dắt.",
+    "shadow": "Nhưng chân thực không bảo đảm mọi việc sẽ thuận lợi. Ta có thể làm điều đúng mà vẫn gặp trở ngại; cuộc đời không nhất thiết phải diễn ra theo ý mình.",
+    "distilledWisdom": "Sống chân thực là hành động hết lòng vì điều đúng đắn mà không để ham muốn kết quả làm sai lệch phương pháp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bước đi với lòng ngay thẳng",
+      "interpretation": "Có những việc ta biết nên làm nhưng vẫn do dự vì muốn bảo đảm thành công. Khi động cơ ngay thẳng, phương hướng rõ ràng và điều kiện phù hợp, không cần thêm những tính toán phức tạp chỉ để loại bỏ mọi bất định."
+    },
+    {
+      "position": 2,
+      "title": "Làm việc mà không chỉ nghĩ đến thành quả",
+      "interpretation": "Học tập cần sự kiên nhẫn. Quan hệ cần lòng chân thành. Những giá trị ấy khó phát triển nếu ta chỉ nghĩ đến phần thưởng. Làm tốt việc đang làm là nền tảng của thành quả; quá bận tâm đến thành quả có thể khiến ta quên mất nền tảng ấy."
+    },
+    {
+      "position": 3,
+      "title": "Có những tai họa không do mình gây ra",
+      "interpretation": "Có thể chuẩn bị cẩn thận mà vẫn chịu ảnh hưởng từ quyết định của người khác. Vô Vọng nhắc rằng không nên đồng nhất mọi bất hạnh với lỗi lầm cá nhân. Sống đúng đắn không bảo đảm tránh mọi tổn thất, nhưng giúp ta không tự tạo thêm sai lầm khi đối diện điều bất ngờ."
+    },
+    {
+      "position": 4,
+      "title": "Giữ vững điều chính đáng",
+      "interpretation": "Có những giá trị như lòng trung thực, trách nhiệm và sự tôn trọng cần được giữ vững dù kết quả trước mắt chưa thuận lợi. Sự kiên định đáng quý không nằm ở việc giữ nguyên mọi cách làm, mà ở khả năng giữ điều đúng khi hoàn cảnh thay đổi."
+    },
+    {
+      "position": 5,
+      "title": "Đừng vội can thiệp vào mọi bất ổn",
+      "interpretation": "Một thay đổi tự nhiên có thể không cần bị kiểm soát. Tuy nhiên, hình tượng này không phải lời khuyên bỏ qua việc điều trị bệnh thực tế. Trí tuệ nằm ở việc phân biệt điều cần chủ động xử lý với điều có thể tốt hơn khi được theo dõi và để phát triển tự nhiên."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến sự chân thành thành cưỡng cầu",
+      "interpretation": "Một người có thể chân thành muốn giúp đỡ nhưng can thiệp khi người khác chưa cần. Có thể kiên trì với mục tiêu tốt nhưng không nhận ra hoàn cảnh đã đổi. Sự chân thực phải đi cùng khả năng hiểu thời thế. Ý định tốt không thay thế được sự sáng suốt."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.md",
+    "sha256": "0bb7c845ae4c1b81bb527d4c9489b09bdd87e6beb7c6e8f4f556b9cdf351f694"
+  }
+}

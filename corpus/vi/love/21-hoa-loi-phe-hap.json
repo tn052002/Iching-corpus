@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sự yên ổn đang đòi ai phải nhường?",
+    "coreMeaning": "Khi một người cứ phải đồng ý với điều mình không muốn để giữ cho cả hai vui vẻ, sự gần gũi ấy đang có cái giá quá đắt. Nếu bạn đã nói rõ giới hạn mà người kia vẫn vượt qua, bạn có quyền dừng điều khiến mình khó chịu. Tình cảm chỉ có chỗ để lớn lên khi lời từ chối của cả hai đều có trọng lượng.",
+    "shadow": "Cảm giác bị tổn thương dễ khiến bạn tin rằng người kia phải chiều theo mọi yêu cầu để bù đắp. Khi bạn dùng một lần họ làm mình buồn để quyết định thay họ từ đó về sau, sự bất công chỉ đổi phía.",
+    "distilledWisdom": "Bạn có quyền giữ giới hạn của mình và có bổn phận tôn trọng giới hạn của người kia."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ giới hạn ngay khi chuyện riêng bị tiết lộ",
+      "interpretation": "Khi người kia vô tình kể cho người khác điều bạn muốn giữ kín, nói rõ điều gì chỉ nên ở lại giữa hai người giúp tránh lần sau. Bạn vẫn bảo vệ được sự riêng tư của mình mà không cần làm họ bẽ mặt."
+    },
+    {
+      "position": 2,
+      "title": "Một lần thất hứa không trao cho bạn quyền kiểm soát",
+      "interpretation": "Khi người kia thất hứa một việc nhỏ, bạn có lý do để đòi hỏi họ giữ lời hơn. Nhưng nếu từ đó họ phải giải thích từng lúc vắng mặt để bạn yên lòng, yêu cầu ấy đã vượt xa điều cần sửa."
+    },
+    {
+      "position": 3,
+      "title": "Một chuyện nhỏ có thể chạm vào vết đau cũ",
+      "interpretation": "Nếu hai người cứ bất hòa về chuyện ai chủ động tìm đến ai, điều khó nói có khi là cảm giác mình chỉ được nhớ tới lúc người kia cần. Bạn dễ bỏ sót nỗi tủi thân đã tích lại từ lâu nếu chỉ phân bua về lần liên lạc gần nhất."
+    },
+    {
+      "position": 4,
+      "title": "Tìm sự thật mà vẫn giữ lòng tự trọng",
+      "interpretation": "Khi lời người kia nói nhiều lần trái với điều bạn tận mắt thấy, bạn có lý do để hỏi cho rõ và giữ nguyên điều mình cần được giải đáp. Sự nghi ngờ dù dai dẳng đến đâu cũng không cho bạn quyền lén đọc những lời riêng tư của họ."
+    },
+    {
+      "position": 5,
+      "title": "Đừng giữ người khác chờ bằng hy vọng mơ hồ",
+      "interpretation": "Khi bạn biết người kia đang đợi một lời cam kết từ mình, sự lửng lơ có thể rất thuận tiện cho bạn. Nói thật về mức gắn bó bạn sẵn lòng dành cho họ là cách trả lại cho họ quyền quyết định có tiếp tục hay không."
+    },
+    {
+      "position": 6,
+      "title": "Khi lời từ chối không còn được lắng nghe",
+      "interpretation": "Nếu bạn cứ nài thêm mỗi khi người kia nói không, cuối cùng họ có thể thôi nói điều mình muốn. Sự im lặng ấy dễ bị hiểu lầm là đồng thuận, trong khi lòng tin để họ dám nói thật với bạn đã vơi đi rất nhiều."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "1.1"
+  }
+}

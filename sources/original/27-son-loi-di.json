@@ -1,0 +1,61 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Nuôi dưỡng điều gì, ta trở thành điều ấy",
+    "artwork": "27.webp",
+    "naturalImage": "Sấm động dưới núi, sức sống vận hành trong một giới hạn nhất định.",
+    "symbolicInterpretation": "Sấm động dưới núi, sức sống vận hành trong những giới hạn nhất định. Sự sống cần được nuôi dưỡng bằng những thứ phù hợp để tiếp tục phát triển.",
+    "coreMeaning": "Ta không chỉ được nuôi dưỡng bằng thức ăn, mà còn bằng lời nói, tri thức, thói quen và các mối quan hệ. Những gì tiếp nhận mỗi ngày dần định hình cuộc sống.",
+    "shadow": "Không phải mọi thứ ta đưa vào đời mình đều có ích. Cần xem xét cả cách nuôi dưỡng bản thân lẫn cách hỗ trợ người khác để không làm suy yếu điều đáng chăm sóc.",
+    "distilledWisdom": "Nuôi dưỡng đúng đắn không chỉ là có đủ những gì cần thiết, mà còn là biết điều gì thực sự giúp thân thể, tâm trí và phẩm chất phát triển lành mạnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đánh mất điều mình đã có",
+      "interpretation": "Sự so sánh có thể khiến ta không còn nhận ra những khả năng và điều kiện đáng quý đang hiện hữu. Khi luôn nhìn vào điều người khác sở hữu, con người dễ đánh mất khả năng nuôi dưỡng giá trị của chính mình."
+    },
+    {
+      "position": 2,
+      "title": "Đừng lệ thuộc vào nguồn nuôi dưỡng không phù hợp",
+      "interpretation": "Một người có thể lệ thuộc vào sự công nhận thay vì tự phát triển năng lực. Có thể tìm cách giải quyết nhu cầu bên trong bằng những lợi ích bên ngoài không phù hợp. Muốn được nuôi dưỡng bền vững, trước hết phải hiểu điều mình thực sự thiếu và tìm nguồn đáp ứng thích hợp."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nuôi dưỡng điều làm mình suy yếu",
+      "interpretation": "Một lối sống thiếu điều độ, những thông tin gây bất an hoặc những mối quan hệ liên tục làm tổn thương đều có thể trở thành nguồn nuôi dưỡng sai lệch. Không phải điều gì đem lại khoái cảm trước mắt cũng có khả năng nuôi dưỡng cuộc sống lâu dài."
+    },
+    {
+      "position": 4,
+      "title": "Biết tìm nguồn lực để giúp người khác",
+      "interpretation": "Không phải ai có trách nhiệm nâng đỡ người khác cũng phải tự mình sở hữu mọi điều. Một người lãnh đạo có thể tìm chuyên gia. Một người thầy có thể học thêm để hướng dẫn tốt hơn. Biết mình cần sự giúp đỡ ở đâu là một phần của năng lực chăm sóc và nâng đỡ người khác."
+    },
+    {
+      "position": 5,
+      "title": "Biết giới hạn của khả năng nuôi dưỡng",
+      "interpretation": "Khi nguồn lực còn hạn chế, nên giữ sự ổn định và tìm người phù hợp để hỗ trợ. Trách nhiệm không có nghĩa là tự mình gánh vác tất cả, mà là biết làm điều cần thiết trong giới hạn năng lực của mình."
+    },
+    {
+      "position": 6,
+      "title": "Trách nhiệm của người nuôi dưỡng",
+      "interpretation": "Khi nhiều người phụ thuộc vào mình, trách nhiệm càng cao. Một người lãnh đạo, người thầy hay người chăm sóc cần biết rằng những quyết định của họ có thể ảnh hưởng sâu sắc đến cuộc sống người khác. Khả năng nâng đỡ người khác chỉ thực sự đáng quý khi đi cùng trách nhiệm và sự sáng suốt."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.md",
+    "sha256": "ee4cb9049c16885ff957fbf533e8e759d43a388d89a53a1ab22f4ded88d038e8"
+  }
+}

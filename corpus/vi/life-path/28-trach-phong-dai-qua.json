@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi những điều bạn chọn không còn cùng tồn tại được",
+    "coreMeaning": "Mỗi điều bạn chọn theo đuổi đều đòi một phần thời gian của đời mình. Có những giai đoạn bạn cần dồn sức cho một mục tiêu lớn. Nhưng nếu để đi tiếp, bạn phải bỏ dần cả những điều từng khiến con đường ấy đáng đi, đã đến lúc cân nhắc lại mình còn muốn giữ những cam kết nào.",
+    "shadow": "Bạn dễ đánh giá từng lựa chọn riêng rẽ và thấy điều nào cũng đáng. Cái giá chỉ lộ ra khi những lời hứa dài lâu cộng lại, chiếm hết thời gian và quyền tự quyết mà bạn từng mong có được.",
+    "distilledWisdom": "Dám chọn một hướng sống cũng là dám giới hạn những điều mình sẽ theo đuổi cùng lúc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ một chút tự do trước lựa chọn lâu dài",
+      "interpretation": "Một điều kiện tưởng nhỏ như quyền quyết định thời gian của riêng mình có thể rất đáng giá khi bạn chọn một hướng đi lâu dài. Nếu hoàn cảnh thay đổi, phần tự do ấy giúp bạn còn chỗ để điều chỉnh đường đi."
+    },
+    {
+      "position": 2,
+      "title": "Một chí hướng cũ vẫn có thể tìm được lối đi mới",
+      "interpretation": "Có điều bạn từng muốn dành đời mình để làm nhưng đã gác lại vì cách theo đuổi quá sức. Nếu điều ấy vẫn đáng với bạn, một cách sống khác phù hợp với khả năng hiện tại có thể cho ước nguyện cũ cơ hội thành hình."
+    },
+    {
+      "position": 3,
+      "title": "Nhận thêm vai trò có thể thu hẹp quyền chọn đường",
+      "interpretation": "Khi những bổn phận hiện có đã chiếm gần hết thời gian, nhận thêm một vai trò lâu dài vì tin mình kham nổi dễ khiến bạn mắc kẹt. Bạn vẫn bận rộn tiến về nhiều phía mà ngày càng khó chọn hướng mình thực sự muốn đi."
+    },
+    {
+      "position": 4,
+      "title": "Chỗ dựa mới cần dành cho hướng đi quan trọng nhất",
+      "interpretation": "Khi có người cùng gánh những bổn phận lâu dài, bạn mới có thời gian theo đuổi điều từng phải gác lại. Nếu vội nối lại mọi dự định cùng lúc, bạn dễ đánh mất cơ hội đi xa với điều mình coi trọng nhất."
+    },
+    {
+      "position": 5,
+      "title": "Niềm háo hức trở lại chưa đủ để đi đường dài",
+      "interpretation": "Một cơ hội mới có thể khiến bạn lại yêu con đường từng làm mình mỏi mệt. Nếu bạn vẫn phải trả cái giá từng khiến mình muốn bỏ cuộc, niềm háo hức ấy khó giúp bạn đi xa."
+    },
+    {
+      "position": 6,
+      "title": "Điều đáng sống vẫn có thể đòi một cái giá lớn",
+      "interpretation": "Bạn có thể tự nguyện dành nhiều năm cho một lý tưởng và vẫn tiếc những năm tháng không được sống theo cách khác. Nhìn nhận phần đời đã bỏ lỡ không làm lựa chọn ấy kém giá trị, cũng không buộc bạn phải hy sinh thêm."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "1.1"
+  }
+}

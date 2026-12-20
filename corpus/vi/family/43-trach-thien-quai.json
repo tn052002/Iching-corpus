@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để việc cả nhà thành bổn phận của một người",
+    "coreMeaning": "Khi một người thân phải gác việc riêng hết lần này đến lần khác vì cả nhà mặc nhiên trông vào họ, đã đến lúc thay đổi cách chia việc. Bạn cần nói rõ phần nào đang quá sức một người và phần nào mình sẽ đảm đương. Sự chăm lo cho nhau chỉ bền khi người vẫn thường đứng ra lo liệu cũng được quyền có lúc bận, mệt hoặc cần giúp đỡ.",
+    "shadow": "Sau nhiều lần phải lo thay, bạn dễ muốn buông hết cho người nhà biết mình đã vất vả thế nào. Người chịu thiệt trước tiên có khi lại là người đang cần được chăm sóc và ít có khả năng tự xoay xở nhất.",
+    "distilledWisdom": "Việc chung được chia công bằng khi người vẫn chăm lo cho cả nhà cũng có lúc được nghỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa gánh thay người thân nhiều hơn sức mình",
+      "interpretation": "Thấy một người trong nhà đã quá mệt, bạn dễ sốt ruột nhận hết việc về mình. Nếu thời gian của bạn chỉ đủ giúp trong ít ngày, một lời hứa dài lâu dễ khiến cả nhà thôi tìm người cùng chia sẻ trách nhiệm."
+    },
+    {
+      "position": 2,
+      "title": "Khi nhà có việc gấp, dựa vào phần mỗi người đã nhận",
+      "interpretation": "Nếu cả nhà đã bàn kỹ ai có thể giúp việc gì khi có chuyện bất ngờ, bạn vẫn cần để ý nhu cầu thực tế của người thân. Quá lo mà tự mình ôm hết việc lại khiến những người đã sẵn sàng giúp không biết nên góp sức vào đâu."
+    },
+    {
+      "position": 3,
+      "title": "Không làm thay người thân dù bị trách là vô tâm",
+      "interpretation": "Khi bạn để một người trong nhà tự lo phần việc họ đủ sức đảm đương, những người quen thấy bạn làm thay có thể trách bạn bớt quan tâm. Bạn vẫn có thể giữ quyết định ấy mà không cần kể công hay phê phán người thân trước cả nhà."
+    },
+    {
+      "position": 4,
+      "title": "Nghe người trực tiếp chăm lo khi sắp xếp việc nhà",
+      "interpretation": "Một việc tưởng chỉ mất ít phút có khi buộc người thân phải dành sẵn cả buổi để chờ. Khi họ chỉ ra phần thời gian bạn chưa tính đến, điều đáng sửa là cách chia việc từng có vẻ hợp lý trên giấy."
+    },
+    {
+      "position": 5,
+      "title": "Chia việc theo sức từng người, đừng nhân dịp tính nợ cũ",
+      "interpretation": "Khi bạn được cả nhà giao thu xếp việc chung, sự bực bội với người từng ít góp sức dễ khiến bạn dồn hết việc khó cho họ. Phần mỗi người nhận cần căn cứ vào sức họ có hôm nay và nhu cầu thực sự của gia đình."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đợi người vẫn lo việc nhà kiệt sức mới san sẻ",
+      "interpretation": "Khi người thân thường xuyên phải bỏ cả giờ nghỉ để lo việc chung, bạn dễ yên tâm vì mọi việc vẫn đâu vào đấy. Nếu đợi đến lúc họ kiệt sức mới đỡ đần thì dù có người gánh thay, sức khỏe của họ cũng khó hồi phục ngay."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "1.1"
+  }
+}

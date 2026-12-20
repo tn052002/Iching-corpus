@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Từ một lần sum họp vui đến một nếp nhà",
+    "coreMeaning": "Một dịp cả nhà vui bên nhau thường khơi dậy ý muốn gặp gỡ, hỏi han nhau nhiều hơn. Niềm vui ấy giúp mỗi người nhận ra mình muốn giữ điều gì trong tình thân. Một nếp nhà dần hình thành khi người mong được sum họp cũng chủ động dành thời gian cho người thân và góp công thu xếp những lần sau.",
+    "shadow": "Trong lúc đầm ấm, ai cũng dễ nói rằng từ nay cả nhà sẽ thường xuyên quây quần. Nếu bạn coi lời hưởng ứng ấy là đủ, việc lo cho mọi người được vui lại dễ dồn vào người vẫn đứng ra thu xếp.",
+    "distilledWisdom": "Niềm vui sum họp dễ thành nếp khi người muốn gặp nhau cũng góp sức để có dịp gặp nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội khoe cả nhà đã thuận hòa",
+      "interpretation": "Một dịp người thân vui vẻ bên nhau sau những bất đồng dễ khiến bạn muốn báo với mọi người rằng chuyện cũ đã êm. Vội mừng như thế, bạn dễ bỏ qua nỗi ấm ức mà người nhà còn ngại nhắc trong ngày vui."
+    },
+    {
+      "position": 2,
+      "title": "Giữa lúc cả nhà hào hứng, nhớ sức người đứng ra lo",
+      "interpretation": "Khi cả nhà cùng muốn làm một việc vui, ai cũng dễ nghĩ người thường lo liệu sẽ xoay xở được. Nếu bạn biết họ đã quá bận chăm sóc người thân, lên tiếng ngay giúp cả nhà chọn cách vui vừa sức hơn."
+    },
+    {
+      "position": 3,
+      "title": "Khi bạn lo việc nhà để được một người công nhận",
+      "interpretation": "Nếu chỉ thấy vui khi được người có tiếng nói trong nhà khen chu đáo, bạn dễ sốt sắng với những việc họ nhìn thấy. Có khi điều người thân cần hơn cả lại là thời gian bạn dành riêng để lắng nghe họ."
+    },
+    {
+      "position": 4,
+      "title": "Để cả nhà hiểu vì sao một nếp cũ đáng giữ",
+      "interpretation": "Có những dịp mọi người tề tựu chỉ vì quý người đứng ra mời. Khi cùng hiểu rằng gặp nhau là để không ai trong nhà thấy mình bị lãng quên, mỗi người đều có lý do để chủ động hỏi han cả người không đến được."
+    },
+    {
+      "position": 5,
+      "title": "Khi người quán xuyến gia đình chẳng còn ngày thảnh thơi",
+      "interpretation": "Được cả nhà tin cậy có thể khiến bạn vui ngay cả khi đã lâu chẳng dám vắng mặt. Nếu mọi việc vẫn ổn chỉ nhờ bạn luôn có mặt, điều cần hiểu là vì sao người khác chưa thể thay bạn lo liệu."
+    },
+    {
+      "position": 6,
+      "title": "Khi cuộc vui của gia đình khiến người thân ngại gặp nhau",
+      "interpretation": "Vì quá thích không khí đông đủ, bạn dễ nài người thân có mặt bằng được. Dù những lời nài nỉ đã khiến họ ngại cả những dịp sum họp, bạn vẫn có thể để họ tự chọn lúc về mà không sợ bị trách."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "1.1"
+  }
+}

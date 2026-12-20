@@ -1,0 +1,61 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi chưa hoàn thành là khởi đầu của một hành trình mới",
+    "artwork": "64.webp",
+    "naturalImage": "Lửa ở trên, nước ở dưới.",
+    "symbolicInterpretation": "Lửa ở trên, nước ở dưới, hai yếu tố vận động theo những hướng khác nhau và chưa tạo được sự điều hòa. Những gì chưa ổn định vẫn có thể được sắp xếp lại.",
+    "coreMeaning": "Công việc chưa hoàn thành vẫn còn cơ hội để học hỏi, điều chỉnh và tạo nên điều mới. Gần đến đích cũng là lúc cần chú ý đến những bước còn lại.",
+    "shadow": "Nhưng gần đạt mục tiêu không có nghĩa là có thể chủ quan. Một dự án sắp xong vẫn cần kiểm tra; một mối quan hệ vừa vượt khó vẫn cần thời gian xây dựng lại lòng tin.",
+    "distilledWisdom": "Chưa hoàn thành không chỉ là một trạng thái thiếu hụt. Đó còn là khoảng không gian để con người tiếp tục học hỏi, điều chỉnh và tạo nên điều mới."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội vàng khi mới bắt đầu",
+      "interpretation": "Một người mới học chưa nên bỏ qua những kiến thức nền tảng. Một tổ chức mới bắt đầu chưa cần mở rộng trước khi có cách vận hành phù hợp. Bước đầu tiên không cần thật lớn. Điều quan trọng là nó tạo nên một nền tảng đủ vững để những bước tiếp theo có thể thực hiện."
+    },
+    {
+      "position": 2,
+      "title": "Biết kiềm chế sức tiến",
+      "interpretation": "Khi công việc còn chưa ổn định, điều cần thiết là kiểm tra, điều chỉnh và bảo đảm phương hướng đúng đắn. Một quyết định chậm nhưng có cơ sở có thể tốt hơn hành động nhanh vì nóng lòng. Sự tự chủ không làm sức mạnh giảm đi, mà giúp sức mạnh được sử dụng đúng thời và đúng hướng."
+    },
+    {
+      "position": 3,
+      "title": "Chưa đủ điều kiện thì đừng cưỡng tiến",
+      "interpretation": "Nếu tiếp tục theo cách cũ khi điều kiện chưa đủ, con người dễ gặp tổn thất. Nó nhắc rằng cần nhận ra sự khác biệt giữa hành động vội vàng và chuẩn bị cho một bước chuyển quan trọng. Muốn vượt sông lớn, phải có phương tiện và khả năng phù hợp. Không phải cứ tiến lên là trưởng thành."
+    },
+    {
+      "position": 4,
+      "title": "Kiên trì để hoàn thành việc khó",
+      "interpretation": "Người thực hiện việc lớn phải thường xuyên xem xét mục tiêu, nguồn lực và hậu quả của hành động. Thành quả lớn cần sự bền bỉ, nhưng sự bền bỉ chỉ thực sự có giá trị khi được dẫn dắt bởi mục tiêu chính đáng và sự sáng suốt."
+    },
+    {
+      "position": 5,
+      "title": "Ánh sáng của người giữ được lòng tin",
+      "interpretation": "Một người lãnh đạo biết giữ lời hứa có thể quy tụ tập thể. Một người có phẩm chất nhất quán có thể tạo ảnh hưởng mà không cần dùng sức ép. Điều khiến con người đáng tin không phải là lời tuyên bố rằng mình sẽ thành công, mà là cách họ giữ điều chính đáng trong suốt hành trình."
+    },
+    {
+      "position": 6,
+      "title": "Biết vui với thành quả mà không đánh mất mình",
+      "interpretation": "Trong Ký Tế, nguy hiểm đến từ việc không nhận ra giới hạn của trạng thái đã hoàn thành. Trong Vị Tế, nguy hiểm có thể xuất hiện ngay khi con người vừa đến gần thành quả nhưng đã vội buông sự thận trọng. Biết vui với thành tựu là điều đáng quý."
+    }
+  ],
+  "source": {
+    "file": "64-hoa-thuy-vi-te.md",
+    "sha256": "175e28c96ff21528fd2e0e31df2ee8727c4a603696bfe6706643b44608345668"
+  }
+}

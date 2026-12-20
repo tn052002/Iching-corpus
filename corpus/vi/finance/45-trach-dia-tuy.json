@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Góp tiền chung cần cùng hiểu phần trách nhiệm",
+    "coreMeaning": "Khi nhiều người cùng góp, một khoản chi quá sức từng người có thể trở nên vừa sức. Trước khi nhận phần của mình, bạn cần biết mọi người có cùng hiểu tiền dùng vào đâu và phần thiếu sẽ do ai gánh nếu một người không còn góp được như trước. Biết giới hạn trách nhiệm của nhau giúp giữ lòng tin khi thu nhập thay đổi.",
+    "shadow": "Bạn dễ yên tâm khi thấy nhiều người sẵn lòng giao tiền cho cùng một người có uy tín. Nhưng mỗi bên có thể trông đợi một quyền lợi khác nhau từ khoản chung ấy, trong khi chưa ai nhận phần thiệt nếu số tiền còn lại không đủ.",
+    "distilledWisdom": "Lòng tin khi góp tiền cần cả sự đồng thuận về cách chia phần thiếu hụt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lời đồn làm lung lay niềm tin khi góp tiền",
+      "interpretation": "Khi chưa rõ người khác đã góp đến đâu, bạn dễ nghi ngại vì nghe nói họ không giữ lời. Cách họ công khai khoản đã góp và nói thật về phần còn thiếu cho bạn căn cứ để đánh giá trách nhiệm của họ."
+    },
+    {
+      "position": 2,
+      "title": "Giữ hẹn cả với khoản tiền góp nhỏ",
+      "interpretation": "Khi có người trông vào phần bạn góp để lo một khoản chi chung, số tiền dù nhỏ vẫn có ý nghĩa. Việc bạn góp đúng như đã hẹn giúp họ yên tâm thu xếp phần tiền của mình."
+    },
+    {
+      "position": 3,
+      "title": "Góp tiền nhưng thiếu tiếng nói trong cách chi",
+      "interpretation": "Bạn vẫn góp tiền đều nhưng chỉ được biết khoản chung đã dùng vào đâu sau khi mọi người chi xong. Cảm giác đứng ngoài có lý do khi người khác tính đến tiền của bạn mà bỏ qua ý kiến của bạn về cách dùng nó."
+    },
+    {
+      "position": 4,
+      "title": "Tiền huy động được đã đem lại lợi ích cho ai?",
+      "interpretation": "Một người nói rất thuyết phục về lợi ích của việc góp chung có thể thu hút nhiều người tham gia. Điều đáng xét là khoản tiền họ đứng ra tập hợp đã đáp ứng được bao nhiêu nhu cầu thực của những người cùng góp."
+    },
+    {
+      "position": 5,
+      "title": "Người giữ tiền cũng phải chịu phần thiệt đã nhận",
+      "interpretation": "Nếu bạn được giao trông coi tiền chung, sự im lặng của mọi người chưa chắc đã là đồng thuận. Điều khiến họ tin bạn qua thời gian là bạn vẫn giữ đúng cách chia đã thống nhất ngay cả khi phần mình nhận về ít đi."
+    },
+    {
+      "position": 6,
+      "title": "Nỗi buồn khi không còn cùng nhau lo chi phí",
+      "interpretation": "Điều làm bạn buồn khi một khoản góp chung chấm dứt đôi khi vượt xa số tiền phải tự lo thêm. Bạn còn nhớ cảm giác từng có những người sẵn lòng chia với mình nỗi lo thiếu trước hụt sau."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "1.1"
+  }
+}

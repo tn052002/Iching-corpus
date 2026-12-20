@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi tin nhau, bạn dám nói thẳng về công việc",
+    "coreMeaning": "Có những thiếu sót bạn chỉ nhận ra nhờ người cùng làm. Khi tin nhau, bạn dám nói phần mình chưa làm được để người khác kịp góp sức. Bạn cũng dám lên tiếng khi cách làm chung có nguy cơ ảnh hưởng đến chất lượng. Đó là lúc sự gắn bó giúp mỗi người làm nghề tử tế hơn.",
+    "shadow": "Vì sợ lần sau không còn ai rủ làm cùng, bạn dễ im lặng trước một sai sót có lợi cho cả nhóm. Mọi người vẫn bênh nhau, còn người nhận kết quả công việc lại phải chịu thiệt vì sự im lặng ấy.",
+    "distilledWisdom": "Người đáng cùng làm lâu dài là người bạn vẫn tin cậy sau khi cả hai nói thẳng về sai sót."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự tin cậy bắt đầu từ lời hẹn vừa sức",
+      "interpretation": "Nói thật khả năng của mình giúp người khác sắp xếp phần việc liên quan. Sau nhiều lần bạn giao đúng phần đã nhận và báo sớm khi gặp trở ngại, họ mới có cơ sở để dựa vào lời hẹn của bạn."
+    },
+    {
+      "position": 2,
+      "title": "Cùng coi trọng chất lượng thì ít phải giục nhau",
+      "interpretation": "Khi bạn và người cùng làm đều quan tâm đến người sẽ dùng kết quả, mỗi bên có lý do để sửa cả những thiếu sót ít ai thấy. Sự tự giác ấy đáng quý hơn việc ai cũng làm đủ phần cho khỏi bị chê."
+    },
+    {
+      "position": 3,
+      "title": "Cách người cùng làm nhận lỗi cho thấy họ có đáng tin",
+      "interpretation": "Khi một người đẩy hết lỗi cho bên vắng mặt, bạn dễ thấy nhẹ nhõm vì cả nhóm tránh được phiền phức. Điều đáng cân nhắc trước khi gắn bó lâu dài là họ có chịu nhận phần trách nhiệm của mình khi công việc gặp trục trặc hay không."
+    },
+    {
+      "position": 4,
+      "title": "Khác cách làm vẫn có thể cùng giữ chuẩn nghề",
+      "interpretation": "Người có cách làm khác bạn thường nhìn thấy những chỗ người quen việc dễ bỏ qua. Bạn có thêm cơ hội học nghề khi sẵn lòng hợp tác với họ mà vẫn giữ yêu cầu về chất lượng đã hứa với người nhận."
+    },
+    {
+      "position": 5,
+      "title": "Để người khác có quyền từ chối lần hợp tác tới",
+      "interpretation": "Cách bạn ghi nhận công sức và chia phần việc khó ảnh hưởng đến việc người khác có muốn làm cùng bạn lần nữa. Nếu từ chối một lời mời mà vẫn được đối xử công bằng, họ mới thật sự có quyền chọn."
+    },
+    {
+      "position": 6,
+      "title": "Hợp tính chưa đủ để làm chung lâu dài",
+      "interpretation": "Bạn và người cùng làm có thể rất ăn ý cho đến khi phải chọn giữa giao đúng hẹn và sửa cho đạt. Nếu chưa thống nhất điều gì cần ưu tiên, ai chịu trách nhiệm và cách giải quyết bất đồng, việc dễ bị bỏ dở."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà bằng cách chia lại phần chăm lo",
+    "coreMeaning": "Khi việc nhà đã đâu vào đấy, điều dễ bị quên nhất là sức người đứng sau nếp sinh hoạt ấy. Người từng có nhiều thời gian lo cho gia đình cũng có lúc cần được đỡ đần. Muốn người thân tiếp tục được chăm sóc chu đáo, bạn cần nhìn vào sức mỗi người hôm nay khi phân chia việc chung.",
+    "shadow": "Bạn dễ nghĩ người thân vẫn thu xếp được vì lâu nay chưa từng nghe họ than phiền. Có những việc trong nhà vẫn xong đúng lúc chỉ vì một người liên tục lùi những dự định riêng mà cả nhà ít khi biết đến.",
+    "distilledWisdom": "Nếp nhà bền khi mỗi người còn đủ sức lo phần mình mà vẫn có đời sống riêng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lo trọn một lần chưa chắc gánh được lâu dài",
+      "interpretation": "Sau một lần thu xếp ổn thỏa việc chung, bạn dễ nhận luôn phần ấy về mình. Trước khi để cả nhà trông cậy vào một lời hứa lâu dài, điều cần cân nhắc là bạn đã phải gác những gì để lo được lần vừa rồi."
+    },
+    {
+      "position": 2,
+      "title": "Khi người nhà ít hỏi ý bạn hơn",
+      "interpretation": "Cảm giác mất đi tiếng nói trong nhà dễ khiến bạn muốn quyết thay người thân như trước. Nếu điều bạn mong là họ còn muốn bàn bạc với mình, việc giành lại quyền quyết định dễ làm họ càng ngại chia sẻ."
+    },
+    {
+      "position": 3,
+      "title": "Việc nhà đã yên, người đứng ra lo còn mệt",
+      "interpretation": "Cùng vượt qua lúc khó khăn cho thấy gia đình biết nương tựa vào nhau. Bạn cũng cần nhận ra ai đã phải bỏ dở việc riêng lâu nhất. Khi cả nhà trở về nếp cũ, người ấy vẫn còn phần đời sống của mình phải thu xếp lại."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để những lần làm thay thành phận sự mặc nhiên",
+      "interpretation": "Thỉnh thoảng đỡ người nhà một tay là chuyện thường. Nếu cùng một người cứ phải lấp vào chỗ trống mỗi khi việc chung bị bỏ sót, cách chia việc đã có chỗ bất ổn. Bạn không cần đợi đến lúc người ấy nổi giận mới coi là đáng bàn."
+    },
+    {
+      "position": 5,
+      "title": "Đỡ đúng việc khi người thân đang thiếu tay",
+      "interpretation": "Một phần việc nhỏ bạn nhận đúng lúc người thân cần nghỉ có khi quý hơn một dịp sum họp linh đình để cảm ơn họ. Sự quan tâm có ý nghĩa thiết thực khi người đang gánh việc nhà thật sự có được chút thời gian cho mình."
+    },
+    {
+      "position": 6,
+      "title": "Biết lúc nào nên thôi lo thay người thân",
+      "interpretation": "Có lúc bạn phải đứng ra thu xếp mọi việc vì người thân chưa tự lo được. Khi họ đã đủ sức đảm đương, tiếp tục quyết thay lại khiến họ khó làm chủ cuộc sống. Tình thương vẫn còn chỗ trong sự sẵn lòng giúp khi họ cần."
+    }
+  ],
+  "source": {
+    "file": "63-thuy-hoa-ky-te.json",
+    "reflectionQuestionId": 63,
+    "editorialVersion": "1.1"
+  }
+}

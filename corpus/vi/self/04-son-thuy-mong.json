@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "self",
+  "locale": "vi",
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.1"
+  },
+  "editorial": {
+    "title": "Có những phản ứng của mình bạn vẫn chưa hiểu hết",
+    "coreMeaning": "Bạn biết mình vừa nổi giận hay im lặng, nhưng chưa chắc đã biết điều gì khiến mình phản ứng như vậy. Có khi bạn tưởng mình im lặng vì bình tĩnh, đến lúc muốn lên tiếng mới nhận ra mình sợ mất lòng. Hiểu mình đòi hỏi bạn sẵn lòng nhìn lại cả những phản ứng lâu nay vẫn được khen là tốt.",
+    "shadow": "Bạn dễ tin lời nhận xét hợp với hình ảnh mình muốn giữ. Khi chỉ nhận mình là người biết nhường nhịn, bạn khó thừa nhận nỗi ấm ức mỗi lần nói lời đồng ý trong khi lòng muốn từ chối.",
+    "distilledWisdom": "Bạn hiểu mình thêm một chút mỗi khi dám nhìn vào cảm xúc trái với điều mình vẫn tin về bản thân."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kỷ luật giúp bạn nhận ra điều gì khiến thói quen cũ trở lại",
+      "interpretation": "Nếu cứ mệt là bạn quay về một thói quen muốn bỏ, sự mệt mỏi cũng cần được tính đến trong cách bạn rèn mình. Tự mắng sau mỗi lần tái diễn chỉ khiến bạn thêm ngại nhìn lại lúc mình bắt đầu mất tự chủ."
+    },
+    {
+      "position": 2,
+      "title": "Kiên nhẫn với mình mà vẫn nhận trách nhiệm khi lỡ lời",
+      "interpretation": "Bạn cần thời gian để học cách bày tỏ nỗi bực bội mà không làm đau người khác. Dù chưa giữ được bình tĩnh mỗi lần trái ý, bạn vẫn đủ sức thừa nhận mình đã nặng lời và chịu trách nhiệm về tổn thương mình gây ra."
+    },
+    {
+      "position": 3,
+      "title": "Mong được tán thành dễ khiến bạn quên cảm nhận của mình",
+      "interpretation": "Khi quá cần một cái gật đầu, bạn dễ dò xem người khác muốn nghe gì trước cả khi biết mình nghĩ gì. Càng giỏi làm vừa lòng mọi người, bạn càng khó nhận ra lúc nào mình thật sự đồng ý."
+    },
+    {
+      "position": 4,
+      "title": "Câu “tính tôi vốn thế” dễ khép lại cơ hội hiểu mình",
+      "interpretation": "Nếu đã tin mình vốn nóng tính, bạn dễ bỏ qua những lần cũng bị trái ý mà vẫn bình tĩnh. Chính sự khác biệt giữa hai lần ấy đáng để bạn tìm hiểu. Một cái tên quen thuộc cho tính cách chưa giải thích được phản ứng của bạn."
+    },
+    {
+      "position": 5,
+      "title": "Người khác đôi khi nhận ra cảm xúc của bạn sớm hơn bạn",
+      "interpretation": "Đôi khi người khác nhận ra giọng bạn đổi đi trước khi chính bạn biết mình đang căng thẳng. Khi bớt bận tâm đến việc giữ hình ảnh điềm đạm, bạn dễ nhận ra điều hữu ích trong lời góp ý ấy để hiểu phản ứng của mình hơn."
+    },
+    {
+      "position": 6,
+      "title": "Dừng lời gây tổn thương mà không tự kết tội vì cơn giận",
+      "interpretation": "Bạn cần ngăn mình dùng lời cay nghiệt để trút giận. Còn cảm giác tức giận vẫn đáng được lắng nghe, kể cả khi người khác cho rằng bạn quá nhạy cảm. Ép mình hết giận dễ khiến bạn giấu đi điều đã làm mình đau."
+    }
+  ]
+}

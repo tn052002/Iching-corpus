@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi một lời nhận xét khiến bạn thấy mình được thấu hiểu",
+    "coreMeaning": "Đôi khi một lời nhận xét bất ngờ giúp bạn nhìn mình theo cách khác hẳn. Cảm giác được người khác gọi đúng điều mình chưa nói thành lời có sức hút rất lớn. Điều đáng giữ là phần giúp bạn hiểu rõ phản ứng của mình, kể cả khi người ấy không còn ở bên để giải thích hộ bạn.",
+    "shadow": "Cảm giác được hiểu dễ khiến bạn tin luôn mọi nhận xét sau đó của cùng một người. Bạn dần chờ họ nói mình đang cảm thấy gì, rồi cũng quen gọi tên cảm xúc của người khác trước khi nghe họ nói hết.",
+    "distilledWisdom": "Đừng để ai nói thay cảm xúc của bạn, cũng đừng vội nói thay cảm xúc của người khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi bạn bắt đầu lệ thuộc vào lời trấn an",
+      "interpretation": "Nếu cứ bứt rứt là bạn tìm ngay một lời trấn an, cảm giác dễ chịu sau lần đầu rất dễ thành điều bạn cần mỗi lần bất an. Dấu hiệu đáng lưu ý là bạn dần không còn tin nổi nhận định của mình khi chưa được ai đồng tình."
+    },
+    {
+      "position": 2,
+      "title": "Có điều bạn cần nghiệm thêm trước khi khuyên người khác",
+      "interpretation": "Một cách nhìn mới vừa giúp bạn bình tâm có thể khiến bạn muốn chia sẻ ngay với mọi người. Trải qua thêm những lúc cảm xúc đổi khác, bạn mới hiểu cách nhìn ấy giúp mình ở điểm nào và có giới hạn ở đâu."
+    },
+    {
+      "position": 3,
+      "title": "Biết mình đang né tránh mà vẫn muốn được yên",
+      "interpretation": "Bạn nhận ra mỗi lần lảng sang chuyện khác, điều khiến mình khó chịu vẫn còn nguyên. Vậy mà cảm giác nhẹ nhõm ngay khi thôi nghĩ đến nó vẫn rất lôi cuốn. Hiểu được sức hút ấy giúp bạn thấy vì sao mình còn lưỡng lự dù đã rõ vấn đề."
+    },
+    {
+      "position": 4,
+      "title": "Muốn nghe lời thật cần biết đón nhận góp ý",
+      "interpretation": "Nếu lần nào nghe một nhận xét trái ý bạn cũng vội gạt đi, người từng thẳng thắn với bạn có thể chọn im lặng. Sốt ruột ép họ nói thật càng khiến họ dè chừng phản ứng của bạn."
+    },
+    {
+      "position": 5,
+      "title": "Biết lắng nghe, bạn có thể bất ngờ hiểu thêm về mình",
+      "interpretation": "Khi đủ bình tĩnh để nghe cả điều trái với hình dung về bản thân, bạn có thể chợt nhận ra một thói quen lâu nay mình không thấy. Bạn rèn được khả năng lắng nghe, còn khoảnh khắc hiểu ra đôi khi đến từ một câu rất tình cờ."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra lúc mình chỉ còn nghe để phản bác",
+      "interpretation": "Khi cả bạn lẫn người đối diện đều bận nghĩ câu đáp trả, một lời góp ý dù có thiện ý cũng dễ nghe như lời công kích. Nhận ra mình đang muốn thắng giúp bạn dừng cuộc đối đáp trước khi buột miệng nói điều khiến mình ân hận."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "1.1"
+  }
+}

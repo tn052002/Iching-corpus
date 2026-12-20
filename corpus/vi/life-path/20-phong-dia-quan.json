@@ -1,0 +1,51 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn vào cuộc sống phía sau một lựa chọn",
+    "coreMeaning": "Một hướng đi hấp dẫn thường cho bạn thấy rất rõ điều mình có thể trở thành. Khó thấy hơn là những gì bạn sẽ phải dành thời gian cho mỗi ngày và những điều đành gác lại. Nhìn vào cách mình đã sống với những đánh đổi tương tự, bạn sẽ hiểu thêm vì sao mình muốn chọn con đường ấy.",
+    "shadow": "Bạn dễ hình dung rất kỹ khoảnh khắc mình đạt điều mong ước rồi xem đó là hình ảnh của cả cuộc đời sau này. Khi ấy, niềm vui được công nhận có thể che khuất một nếp sống bạn vốn không muốn duy trì.",
+    "distilledWisdom": "Điều đáng nhìn kỹ ở một con đường là cuộc sống bạn sẽ lặp lại trên đường đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một hướng đi mới còn liên quan đến những ai?",
+      "interpretation": "Ấn tượng ban đầu đủ để bạn muốn tìm hiểu một lối sống khác. Khi bước ngoặt của bạn đòi hỏi người đồng hành cũng phải đổi hướng, sức hút của viễn cảnh ấy chưa đủ để bạn quyết thay phần đời của họ."
+    },
+    {
+      "position": 2,
+      "title": "Bạn chỉ thấy một phần con đường người khác đã đi",
+      "interpretation": "Nhìn người khác được tự do chọn cách sống, bạn dễ nghĩ mình cũng sẽ bằng lòng nếu đi theo họ. Những ràng buộc họ đã chấp nhận và những điều họ sẵn lòng từ bỏ có thể rất khác với phần bạn từng hình dung."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn lại quãng đời đã qua để biết nên đi tiếp không",
+      "interpretation": "Nếu điều thôi thúc bạn đi tiếp là mong được công nhận, hãy nhìn lại những lần mình đã đạt điều từng ao ước. Bạn có thêm thời gian cho điều mình quý hay ngày càng xa nó? Câu trả lời ấy đáng cân nhắc khi bạn quyết định giữ hướng hay rẽ sang đường khác."
+    },
+    {
+      "position": 4,
+      "title": "Tìm phần mình trong một lý tưởng đáng theo đuổi",
+      "interpretation": "Một việc có ý nghĩa thường được duy trì bằng nhiều năm làm những điều ít được nhắc đến. Khi hiểu những người đi trước đã bền bỉ làm gì để giữ lý tưởng ấy, bạn mới biết mình muốn dành năm tháng cho phần việc nào."
+    },
+    {
+      "position": 5,
+      "title": "Ai đang gác lại ước nguyện để bạn đi tiếp?",
+      "interpretation": "Bạn có thể dành nhiều năm theo đuổi một hướng đi vì muốn những người đồng hành được sống tốt hơn. Nếu họ phải gác lại ước nguyện riêng để bạn đi tiếp, phần đời họ đánh đổi cũng là kết quả của lựa chọn ấy."
+    },
+    {
+      "position": 6,
+      "title": "Càng đi xa, càng cần thận trọng khi khuyên người khác chọn đường",
+      "interpretation": "Khi thành tựu khiến lời bạn được coi trọng, một nhận xét của bạn có thể ảnh hưởng đến lựa chọn lâu dài của người khác. Càng xa thời mình còn loay hoay tìm hướng, bạn càng cần nhận rõ điều mình chưa biết về những ngả đường họ đang có."
+    }
+  ],
+  "source": {
+    "file": "20-phong-dia-quan.json",
+    "reflectionQuestionId": 20,
+    "editorialVersion": "1.1"
+  }
+}

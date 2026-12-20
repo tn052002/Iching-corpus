@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn biết mình được yêu",
+    "coreMeaning": "Biết người kia thương mình, bạn có thêm tự tin để nói thật điều mình mong muốn. Sự tin cậy ấy càng đáng quý khi người kia cũng được tự do nói ra một mong muốn trái với ý bạn mà vẫn cảm thấy mình được yêu thương. Đó là cách cả hai cùng hưởng sự gần gũi đã gây dựng.",
+    "shadow": "Được chiều nhiều lần, bạn dễ coi sự nhường nhịn là điều đương nhiên. Nếu mỗi lần người kia từ chối, bạn lại nghi ngờ tình cảm của họ, rồi sẽ có những lần họ đồng ý chỉ vì ngại làm bạn buồn.",
+    "distilledWisdom": "Tình yêu bạn nhận được đáng quý cả ở sự tự do bạn dành cho người yêu mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lấy tình cảm đã có để đòi một lời hứa",
+      "interpretation": "Biết người kia có tình cảm với mình dễ khiến bạn tin rằng họ đã sẵn sàng gắn bó theo cách bạn muốn. Một lời hứa vội để chiều lòng bạn có thể trở thành gánh nặng cho cả hai."
+    },
+    {
+      "position": 2,
+      "title": "Lời hứa ở bên nhau cần chỗ trong đời sống hằng ngày",
+      "interpretation": "Khi tình cảm dồi dào, bạn dễ hứa sẽ luôn có mặt lúc người kia cần. Điều họ thực sự trông cậy được là phần thời gian và sự quan tâm bạn vẫn dành được cho họ cả những ngày bận rộn."
+    },
+    {
+      "position": 3,
+      "title": "Dành thời gian bên nhau cho điều cả hai cùng mong",
+      "interpretation": "Nếu bạn chủ động thu xếp được nhiều thời gian hơn, những lần gặp gỡ dễ xoay quanh sở thích của bạn. Khoảng thời gian ấy mới thực sự là của chung khi điều người kia mong đợi cũng có phần trong đó."
+    },
+    {
+      "position": 4,
+      "title": "Bạn không cần chứng tỏ mình yêu nhiều hơn",
+      "interpretation": "Một cử chỉ chu đáo dễ mất đi sự ấm áp khi bạn đem nó ra so với những gì người kia đã làm. Bạn vẫn có thể yêu hết lòng mà không biến sự tận tâm của mình thành món nợ tình cảm."
+    },
+    {
+      "position": 5,
+      "title": "Chân thành cả khi nói điều bạn không chấp nhận",
+      "interpretation": "Nếu cứ im lặng cho người kia vui, bạn dễ khiến họ tưởng rằng cách đối xử làm bạn tổn thương vẫn được chấp nhận. Nói rõ giới hạn của mình và lắng nghe lời họ đáp giúp hai người hiểu nhau mà không phải sợ nhau."
+    },
+    {
+      "position": 6,
+      "title": "Sự gần gũi hôm nay có phần vun đắp của cả hai",
+      "interpretation": "Bạn đã bỏ nhiều tâm sức để đến gần người kia. Cũng cần nhớ những lần họ chủ động mở lòng và những lúc hoàn cảnh cho phép hai người ở bên nhau. Nhận hết công về mình dễ khiến bạn xem nhẹ tình cảm họ đã trao."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người biết nâng đỡ",
+    "artwork": "02.webp",
+    "naturalImage": "Đất nối tiếp đất.",
+    "symbolicInterpretation": "Đất không quyết định hình dáng của cây. Nó tạo điều kiện để hạt giống phát triển theo bản tính của mình.",
+    "coreMeaning": "Không phải mọi đóng góp đều đến từ việc dẫn đầu. Lắng nghe, hỗ trợ và tạo điều kiện cho người khác trưởng thành cũng là một dạng sức mạnh.",
+    "shadow": "Nhưng bao dung không có nghĩa là chịu đựng vô hạn. Ta có thể giúp người khác vượt qua khó khăn, nhưng không thể sống thay họ hay gánh vác mọi thứ đến mức kiệt sức.",
+    "distilledWisdom": "Sức mạnh của sự nâng đỡ không nằm ở việc gánh vác tất cả, mà ở khả năng giúp những điều tốt đẹp tự đứng vững và phát triển."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra nguy cơ từ những dấu hiệu nhỏ",
+      "interpretation": "Trong đời sống, nhiều biến cố cũng bắt đầu từ những điều nhỏ: sự thiếu quan tâm trong một mối quan hệ, những sai sót liên tục bị bỏ qua hoặc một thói quen không tốt dần trở nên khó sửa. Nhận ra dấu hiệu sớm giúp ta điều chỉnh trước khi hậu quả trở nên nghiêm trọng."
+    },
+    {
+      "position": 2,
+      "title": "Ngay thẳng từ bên trong",
+      "interpretation": "Người có nền tảng vững vàng không cần liên tục thay đổi nguyên tắc để được chấp nhận. Họ biết linh hoạt trong ứng xử nhưng vẫn giữ sự nhất quán bên trong. Sự tự nhiên ấy là kết quả của phẩm chất được bồi đắp đủ lâu."
+    },
+    {
+      "position": 3,
+      "title": "Có tài mà không tranh công",
+      "interpretation": "Một người tận tâm có thể giúp tập thể thành công mà không cần mọi thành tựu mang tên mình. Nhưng khiêm nhường không đồng nghĩa với tự hạ thấp bản thân hay chấp nhận để người khác lợi dụng. Không tranh công là đức khiêm nhường."
+    },
+    {
+      "position": 4,
+      "title": "Biết giữ mình khi hoàn cảnh chưa rõ",
+      "interpretation": "Khi tình thế chưa rõ ràng, lời nói dễ bị hiểu sai và quyết định thiếu cân nhắc có thể gây hậu quả không cần thiết. Nhưng im lặng cũng có giới hạn. Nếu luôn lấy sự an toàn làm lý do để né tránh trách nhiệm, thận trọng có thể trở thành sự thụ động. Biết khi nào nên im lặng là trí tuệ."
+    },
+    {
+      "position": 5,
+      "title": "Cao quý mà không phô trương",
+      "interpretation": "Khi có vị thế, con người vẫn có thể giữ sự khiêm nhường. Điều đó không làm suy giảm giá trị của họ, mà giúp quyền lực không biến thành kiêu ngạo và xa cách. Sự cao quý không nằm ở việc khiến người khác thấy mình lớn lao."
+    },
+    {
+      "position": 6,
+      "title": "Khi nhẫn nhịn đi đến cực điểm",
+      "interpretation": "Vấn đề không nằm ở mong muốn khẳng định bản thân, mà ở việc những giới hạn cần thiết đã không được xác lập từ trước. Sự mềm mại chỉ thực sự bền vững khi bên trong có một điều không dễ bị lay chuyển."
+    }
+  ],
+  "specialReading": {
+    "type": "dungLuc",
+    "title": "Giữ đức bền bỉ",
+    "interpretation": "Con người cần biết lắng nghe, tiếp nhận và thích nghi, nhưng không vì thế mà thay đổi phẩm chất theo mọi tác động bên ngoài. Có những điều có thể linh hoạt: phương pháp, vai trò, cách ứng xử. Nhưng lòng trung thực, trách nhiệm và sự tôn trọng con người phải được gìn giữ.",
+    "distilledWisdom": "Biết thuận theo hoàn cảnh là sự linh hoạt. Giữ được điều chính đáng qua những đổi thay là sức mạnh."
+  },
+  "source": {
+    "file": "02-thuan-khon.md",
+    "sha256": "4baa55148bd801030be7dd459d576ccf157c266fa84c99e5bc68441708909385"
+  }
+}

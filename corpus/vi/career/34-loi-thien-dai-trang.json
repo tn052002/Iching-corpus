@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận việc đến đâu, chịu trách nhiệm đến đó",
+    "coreMeaning": "Khi đủ sức đảm đương việc khó, bạn có quyền chủ động hơn trong cách làm và có tiếng nói hơn trong những quyết định chung. Một lời nhận việc của bạn cũng khiến người khác sắp xếp công việc theo lời hứa ấy. Giới hạn đáng giữ là phần kết quả bạn thực sự chịu trách nhiệm được, kể cả khi công việc gặp trở ngại.",
+    "shadow": "Bạn làm nhanh nên dễ nghĩ rằng ai cùng làm cũng theo kịp. Nếu bạn tự rút ngắn thời gian rồi để người khác gánh phần việc phát sinh, thành tích của bạn có khi được đổi bằng sai sót ở phần việc của họ.",
+    "distilledWisdom": "Chỉ nên hứa phần kết quả mà bạn đủ sức bảo đảm bằng cách làm có trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần làm nhanh chưa đủ để hứa lâu dài",
+      "interpretation": "Khi vừa hoàn thành tốt một việc khó, bạn dễ nhận thêm nhiều việc với cùng thời hạn. Nếu lần ấy thuận lợi nhờ những điều kiện hiếm có, lời hứa mới sẽ đặt cả chất lượng lẫn uy tín của bạn vào thế bấp bênh."
+    },
+    {
+      "position": 2,
+      "title": "Biết lúc nào nên để người khác tự làm",
+      "interpretation": "Dù biết cách làm nhanh hơn, bạn vẫn cần cân nhắc khi nào nên can thiệp. Khi người cùng làm vẫn bảo đảm chất lượng và tiến độ, việc bạn sửa theo ý mình chỉ khiến họ mất dần sự chủ động trong phần việc họ chịu trách nhiệm."
+    },
+    {
+      "position": 3,
+      "title": "Thắng một cuộc tranh luận có thể khiến bạn mất thông tin",
+      "interpretation": "Nếu bạn dùng kinh nghiệm để bác ngay mọi ý kiến trái chiều, người nắm rõ vướng mắc dễ chọn im lặng. Bạn càng quyết chứng minh phương án của mình đúng, cả nhóm càng khó phát hiện chỗ cần sửa trước khi giao kết quả."
+    },
+    {
+      "position": 4,
+      "title": "Khi phối hợp đã thông, bạn có thể nhận việc lớn",
+      "interpretation": "Khi mỗi người đã làm tốt phần mình và những khâu từng gây chậm trễ đã thông suốt, bạn có cơ sở để nhận việc lớn hơn. Sự ăn ý ấy giúp mọi người làm được nhiều hơn trong cùng một khoảng thời gian."
+    },
+    {
+      "position": 5,
+      "title": "Giữ tiêu chuẩn, nhường quyền chọn cách làm",
+      "interpretation": "Khi cách làm khác vẫn đem lại kết quả bạn đòi hỏi, điều gì khiến bạn còn muốn người khác làm theo mình? Buông nhu cầu chứng tỏ ai giỏi hơn giúp bạn giữ được cả chất lượng công việc lẫn sự hợp tác."
+    },
+    {
+      "position": 6,
+      "title": "Lời hứa quá cứng đang cản trở công việc",
+      "interpretation": "Nếu bạn đã chốt cả thời hạn lẫn khối lượng đến mức làm tiếp thì sai mà dừng lại thì trễ, thúc mọi người nhanh hơn chỉ làm tình hình tệ đi. Bạn cần nhìn lại phần việc thực tế và bàn lại điều đã hứa với người chịu ảnh hưởng."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "1.1"
+  }
+}

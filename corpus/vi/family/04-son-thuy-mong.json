@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "family",
+  "locale": "vi",
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.1"
+  },
+  "editorial": {
+    "title": "Thân thuộc đến đâu cũng còn điều phải học về nhau",
+    "coreMeaning": "Bạn từng biết người thân cần mình giúp gì và đã quen lo cho họ theo cách ấy. Khi hoàn cảnh thay đổi, có việc họ muốn tự đảm đương, có việc họ lại cần bạn ở bên nhiều hơn trước. Muốn chăm lo cho nhau cho đúng, bạn cần để người trong cuộc nói rõ phần nào họ đang thấy khó.",
+    "shadow": "Nếu chỉ nghe những người đồng ý với cách thu xếp của mình, bạn dễ cho rằng cả nhà đều ổn. Người đang gánh phần nặng nhất đôi khi lại là người ít có dịp nói về cái khó của họ nhất.",
+    "distilledWisdom": "Kinh nghiệm chăm lo cho gia đình chỉ còn hữu ích khi bạn vẫn chịu nghe người thân nói họ cần gì."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp nhà cần giúp mọi người hiểu vì sao phải giữ lời",
+      "interpretation": "Khi bạn không làm tròn phần việc đã nhận, một người khác trong nhà thường phải gánh thay. Hiểu mình đã làm ai vất vả thêm giúp bạn biết điều cần sửa. Nếu chỉ sợ bị mắng, bạn dễ giấu cả lúc mình cần người đỡ đần."
+    },
+    {
+      "position": 2,
+      "title": "Chừa cho người thân phần việc họ đủ sức lo",
+      "interpretation": "Khi người thân còn lúng túng với việc chung, bạn dễ sốt ruột làm thay cho xong. Họ cần được biết cả nhà trông cậy ở mình điều gì, được giúp ở chỗ khó và được tự sửa phần mình chưa làm tròn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng ôm hết việc gia đình chỉ để được tiếng chu toàn",
+      "interpretation": "Lời khen của gia đình dễ khiến bạn nhận thêm việc khi chưa biết mình có đủ sức theo đến cùng hay không. Đến lúc bạn đuối sức, người thân cũng khó xoay xở vì lâu nay vẫn đinh ninh đã có bạn lo."
+    },
+    {
+      "position": 4,
+      "title": "Đừng giữ người thân mãi trong vai trò cũ",
+      "interpretation": "Một người từng cần cả nhà giúp đỡ vẫn có thể trở thành chỗ dựa cho bạn. Nếu lần nào họ muốn góp sức bạn cũng nhắc lại những lần họ làm chưa khéo, bạn sẽ khó biết hôm nay họ đã đủ sức lo được những gì."
+    },
+    {
+      "position": 5,
+      "title": "Dám nhận mình đã hiểu sai điều người thân cần",
+      "interpretation": "Khi người thân nói cách bạn giúp khiến họ khó xử, thật khó nhận rằng mình đã đoán sai nhu cầu của họ. Gác lại mong muốn được công nhận công sức, bạn mới nghe rõ lúc nào họ cần giúp và lúc nào họ muốn tự lo."
+    },
+    {
+      "position": 6,
+      "title": "Bảo vệ người trong nhà mà không ép cả nhà theo ý bạn",
+      "interpretation": "Khi một người trong gia đình bị sỉ nhục, bạn cần lên tiếng để việc ấy dừng lại. Còn chuyện người thân chọn cách thu xếp đời sống khác nếp nhà chưa đủ để bạn lấy danh nghĩa bảo vệ họ mà can thiệp."
+    }
+  ]
+}

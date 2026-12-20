@@ -1,0 +1,61 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi điều cũ được chuyển hóa thành giá trị mới",
+    "artwork": "50.webp",
+    "naturalImage": "Gỗ cháy thành lửa.",
+    "symbolicInterpretation": "Gỗ thành lửa, lửa làm chín thức ăn trong vạc. Những nguyên liệu thô được chuyển hóa thành thứ có thể nuôi sống con người.",
+    "coreMeaning": "Giá trị của thay đổi nằm ở những gì được tạo dựng sau đó. Nguồn lực, kinh nghiệm và khả năng cần được chuyển thành điều hữu ích cho đời sống.",
+    "shadow": "Từ bỏ cách sống cũ hoặc thay đổi bộ máy chưa đủ. Nếu chưa tạo ra giá trị thiết thực, sự thay đổi có thể chỉ dừng ở hình thức.",
+    "distilledWisdom": "Sự chuyển hóa chỉ xảy ra khi những yếu tố cần thiết biết hỗ trợ nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lật đỉnh để bỏ cặn cũ",
+      "interpretation": "Một người muốn sống khác đi có thể phải xem lại những thói quen từng được coi là bình thường. Một tổ chức muốn phục hồi cần dám nhận ra những cách làm không còn hiệu quả. Điểm chung giữa hai hình tượng có thể hiểu là sự xem xét giá trị và công dụng thực tế thay vì chỉ nhìn vào hình thức bên ngoài."
+    },
+    {
+      "position": 2,
+      "title": "Khi trong đỉnh đã có thực chất",
+      "interpretation": "Khi có năng lực được xây dựng vững vàng, một người bớt phụ thuộc vào việc liên tục tự chứng minh. Khi một công việc thật sự hữu ích, nó không cần chỉ dựa vào lời quảng bá. Có thực chất bên trong là một điều tốt; bảo vệ thực chất ấy để nó không bị phá hỏng cũng quan trọng."
+    },
+    {
+      "position": 3,
+      "title": "Khi có giá trị nhưng chưa đưa ra được",
+      "interpretation": "Một người có kiến thức nhưng thiếu cách truyền đạt. Một tổ chức có sản phẩm tốt nhưng không đưa được đến người cần. Một người muốn giúp đỡ nhưng cách thể hiện khiến người khác không thể tiếp nhận. Khi ấy, vấn đề chưa chắc nằm ở chất lượng của điều bên trong."
+    },
+    {
+      "position": 4,
+      "title": "Khi nền móng không chịu nổi trách nhiệm",
+      "interpretation": "Một người được trao trách nhiệm lớn hơn năng lực có thể khiến công việc đổ vỡ. Một tổ chức mở rộng quá nhanh có thể làm tổn hại chính những điều đã xây dựng. Khi gánh vác một việc ảnh hưởng đến nhiều người, ta cần trung thực với giới hạn của mình."
+    },
+    {
+      "position": 5,
+      "title": "Khi sức mạnh đi cùng sự đúng mực",
+      "interpretation": "Người lãnh đạo cũng vậy. Có lúc sức mạnh của họ nằm ở khả năng lắng nghe, phân công, sử dụng nhân tài và giữ nguyên tắc. Nó nói về một vị trí trung tâm đủ vững để những giá trị bên trong có thể được nâng lên và đưa vào đời sống."
+    },
+    {
+      "position": 6,
+      "title": "Sức mạnh đã được tinh luyện",
+      "interpretation": "Một người trưởng thành không chỉ biết làm được nhiều việc. Họ còn biết làm việc một cách đúng mực, khiến người khác được nâng đỡ thay vì bị tổn thương bởi năng lực của mình. Đỉnh hoàn thành ý nghĩa khi sức mạnh trở thành khả năng nuôi dưỡng."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.md",
+    "sha256": "5013622051a07d6a8606362a59880b0dc9a0ccaba924775e62e3f37760ec6269"
+  }
+}

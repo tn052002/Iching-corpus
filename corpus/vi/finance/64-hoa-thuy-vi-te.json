@@ -1,0 +1,51 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sắp đủ tiền vẫn còn cơ hội tính lại",
+    "coreMeaning": "Khi gần dành đủ tiền cho một dự định, bạn đã biết rõ hơn mỗi tháng mình thực sự để ra được bao nhiêu. Đó là lúc đáng xem lại cả những khoản sẽ phải chi để theo đuổi dự định ấy về sau. Nếu mức chi lâu dài vượt sức, bạn vẫn còn dịp chọn cách khác để có được điều mình cần.",
+    "shadow": "Bạn dễ mải nhìn số tiền còn thiếu mà quên mình đã phải hoãn bao nhiêu khoản chi cần thiết để tiến gần mục tiêu. Đến khi những khoản ấy cùng đến hạn, số tiền tưởng đã dành riêng lại phải chia cho nhiều việc.",
+    "distilledWisdom": "Số tiền đủ để bắt đầu một dự định có khi vẫn chưa đủ để bạn theo nổi nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết khoản nào phải giữ lại ngay từ đầu",
+      "interpretation": "Khi mới bắt đầu dành dụm, một khoản để dành lớn dễ đem lại cảm giác phấn chấn. Mức bạn giữ được sau khi trang trải sinh hoạt mới là cơ sở để tính xem mình có thể góp đều bao nhiêu cho dự định ấy."
+    },
+    {
+      "position": 2,
+      "title": "Khoan nhận thêm khoản chi khi thu nhập chưa ổn định",
+      "interpretation": "Thấy tiền về nhiều hơn, bạn dễ muốn tăng ngay mức chi thường xuyên. Khi chưa rõ phần thu nào sẽ lặp lại, giữ mức chi trong khả năng của những kỳ thu thấp giúp bạn có thời gian đánh giá sức mình."
+    },
+    {
+      "position": 3,
+      "title": "Tính cả những ngày chưa có tiền về",
+      "interpretation": "Tính cả những khoản sắp nhận, bạn thấy mình đã đủ tiền cho một dự định. Nhưng nếu phải trả tiền trước khi thu được, cố làm ngay dễ khiến bạn phải vay. Điều kiện để tiến xa hơn là đủ sức trang trải cả quãng chờ ấy."
+    },
+    {
+      "position": 4,
+      "title": "Đừng bỏ dở mục tiêu chỉ vì chi phí đã đổi",
+      "interpretation": "Một dự định kéo dài có thể tốn kém hơn nhiều so với tính toán ban đầu. Nếu lợi ích lâu dài vẫn xứng với công sức dành dụm, bạn có lý do để theo đuổi đến cùng, kể cả khi phải đổi cách thực hiện để bớt tốn kém."
+    },
+    {
+      "position": 5,
+      "title": "Giữ chữ tín khi chưa xoay đủ tiền",
+      "interpretation": "Khi biết mình khó thu xếp đủ khoản đã hẹn, im lặng đến sát ngày khiến người trông vào số tiền ấy mất cơ hội xoay xở. Sự đáng tin nằm ở việc báo thật từ sớm và thực hiện đúng phần bạn vẫn đủ sức đảm đương."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiêu trước khoản tiền sắp về",
+      "interpretation": "Bạn có lý do để vui khi khoản thu mong đợi đã gần đến tay. Nếu dùng số tiền ấy để hứa chi ngay, chỉ một lần tiền về chậm cũng đủ khiến bạn phải lấy tiền sinh hoạt bù vào."
+    }
+  ],
+  "source": {
+    "file": "64-hoa-thuy-vi-te.json",
+    "reflectionQuestionId": 64,
+    "editorialVersion": "1.1"
+  }
+}

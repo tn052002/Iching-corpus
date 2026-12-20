@@ -1,0 +1,51 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Phân biệt điều người ấy bày tỏ với điều bạn mong đợi",
+    "coreMeaning": "Một lời hẹn có thể khiến bạn tin rằng cả hai đã nghĩ đến chuyện lâu dài. Điều lời hẹn ấy thực sự có nghĩa với người kia còn tùy vào cách họ hiểu sự gắn bó và những gì họ sẵn lòng cùng bạn vun đắp. Muốn hiểu người mình yêu, bạn cũng cần nhận ra phần hy vọng của mình trong cách nghe lời họ nói.",
+    "shadow": "Khi sợ bị bỏ rơi, bạn dễ coi một lần người ấy muốn ở riêng là dấu hiệu tình cảm đã nhạt. Nếu bạn trách họ vì điều mình suy đoán, họ sẽ khó nói thật về nhu cầu gần gũi hay khoảng riêng của mình.",
+    "distilledWisdom": "Muốn hiểu người mình yêu, bạn cần chừa chỗ cho điều họ nói khác với điều bạn mong."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cảm xúc nhất thời chưa đủ cho một lời hứa",
+      "interpretation": "Một khoảnh khắc gần gũi đủ để bạn nhận ra mình muốn đến gần một người hơn. Khi lời hứa của bạn khiến họ tính lại những dự định riêng, bạn cần hiểu rõ mình sẵn lòng gắn bó đến đâu cả khi cảm xúc lắng xuống."
+    },
+    {
+      "position": 2,
+      "title": "Mỗi người có một cách bày tỏ tình yêu",
+      "interpretation": "Bạn thường nói ra điều mình nhớ, điều mình thương nên dễ thấy thiếu thốn khi người kia ít nói. Cách bạn muốn được yêu cho biết điều bạn cần. Muốn hiểu tình cảm của họ, còn phải nhìn cách họ dành chỗ cho bạn trong đời mình."
+    },
+    {
+      "position": 3,
+      "title": "Điều gì đang khiến bạn muốn gắn bó hơn?",
+      "interpretation": "Nỗi sợ mất một người cũng có thể khiến bạn nóng lòng muốn đi xa hơn. Nhìn lại những lần bạn đã nói thật lòng và cách hai người đón nhận nhau sẽ giúp bạn biết nên tiến gần hay giữ thêm khoảng cách."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu điều gì giúp hai người tin nhau",
+      "interpretation": "Vẻ tự nhiên của hai người khi ở bên nhau thường đến từ nhiều lần họ được nói thật mà vẫn được tôn trọng. Muốn vun đắp sự gần gũi ấy, bạn cần hiểu cách mình đón nhận những điều khó nghe góp phần tạo nên lòng tin ra sao."
+    },
+    {
+      "position": 5,
+      "title": "Sự quan tâm có để người ấy được từ chối?",
+      "interpretation": "Bạn muốn người mình yêu cảm thấy được chăm sóc. Nếu mỗi lần từ chối sự chăm sóc ấy họ lại phải dỗ dành bạn, điều bạn trao đi với lòng tốt đã khiến họ khó nói ra điều mình thực sự muốn."
+    },
+    {
+      "position": 6,
+      "title": "Được chiều theo chưa chắc đã hiểu lòng nhau",
+      "interpretation": "Nếu bạn thường là người quyết định chuyện tình cảm của cả hai, người kia có thể dần ít nói về những điều họ muốn mà bạn không muốn. Càng quen được chiều theo, bạn càng dễ lầm tưởng mình hiểu rõ lòng họ."
+    }
+  ],
+  "source": {
+    "file": "20-phong-dia-quan.json",
+    "reflectionQuestionId": 20,
+    "editorialVersion": "1.1"
+  }
+}

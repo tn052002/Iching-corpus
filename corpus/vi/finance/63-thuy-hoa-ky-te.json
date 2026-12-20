@@ -1,0 +1,51 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ phần dư khi các khoản phải chi thay đổi",
+    "coreMeaning": "Khi thu nhập đã đủ trang trải và bạn bắt đầu để dành được tiền, sự ổn định ấy còn tùy vào những khoản bạn nhận trả về sau. Một khoản chi vừa sức hôm nay có thể theo bạn lâu hơn nguồn thu đang có. Điều đáng giữ là khả năng lo đủ những nhu cầu thiết yếu ngay cả khi tiền về ít hơn trước.",
+    "shadow": "Bạn dễ lấy số tiền còn lại cuối mỗi tháng làm bằng chứng rằng mình vẫn dư dả. Nếu trong đó có cả tiền dành cho những khoản chưa đến hạn, một phần bạn tưởng được tự do tiêu đã có việc cần dùng.",
+    "distilledWisdom": "Phần tiền bạn thực sự còn dư phải tính cả những nghĩa vụ đã nhận nhưng chưa đến hạn trả."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội tăng mức chi thường xuyên sau một lần dư tiền",
+      "interpretation": "Một lần còn dư nhiều tiền có thể do vài khoản chi chưa tới cùng lúc. Trước khi nhận thêm một khoản phải trả đều đặn, bạn cần phân biệt phần thu tăng lâu dài với khoản tiền tạm thời chưa phải dùng đến."
+    },
+    {
+      "position": 2,
+      "title": "Nóng lòng bù khoản hụt dễ khiến bạn mất thêm",
+      "interpretation": "Khi số tiền dành dụm vơi đi, bạn dễ chấp nhận một rủi ro mà ngày thường bạn sẽ từ chối. Mong muốn sớm thấy lại con số cũ không làm tăng khả năng chịu thêm tổn thất của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Thanh toán xong vẫn cần tính phần dự phòng đã dùng",
+      "interpretation": "Xoay đủ tiền cho một khoản lớn cho thấy bạn có khả năng thu xếp tài chính. Nếu phần lớn số tiền ấy lấy từ khoản phòng thân, bạn đã trả xong một nghĩa vụ nhưng lại còn ít thời gian xoay xở hơn nếu nguồn thu bị gián đoạn."
+    },
+    {
+      "position": 4,
+      "title": "Khi tiền để dành thường xuyên phải bù chi tiêu",
+      "interpretation": "Một lần rút tiền để dành cho việc bất thường chưa nói lên nhiều điều. Nếu ngay cả những khoản sinh hoạt quen thuộc cũng liên tiếp phải bù từ đó, mức chi thường ngày đã đáng xem lại dù bạn vẫn còn tiền trong tay."
+    },
+    {
+      "position": 5,
+      "title": "Có tiền đúng hạn quý hơn con số lớn trên giấy",
+      "interpretation": "Một khoản vừa đủ mà bạn dùng được đúng ngày cần trả có giá trị hơn khoản thu lớn còn chưa rõ ngày nhận. Khi đã hẹn thanh toán, điều đáng tin cậy là số tiền bạn có thể dùng ngay khi đến hạn."
+    },
+    {
+      "position": 6,
+      "title": "Khi cố giữ mức tiết kiệm lại khiến bạn phải vay",
+      "interpretation": "Mức để dành từng giúp bạn có của phòng thân có thể trở nên quá sức khi chi phí thiết yếu tăng. Nếu bạn phải vay để giữ nguyên mức ấy, điều cần thay đổi là số tiền dành ra mỗi kỳ để bảo vệ sự tự chủ về tiền bạc."
+    }
+  ],
+  "source": {
+    "file": "63-thuy-hoa-ky-te.json",
+    "reflectionQuestionId": 63,
+    "editorialVersion": "1.1"
+  }
+}

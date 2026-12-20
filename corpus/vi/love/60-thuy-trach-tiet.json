@@ -1,0 +1,51 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gần gũi mà vẫn có khoảng riêng",
+    "coreMeaning": "Bạn có thể muốn ở bên một người nhiều hơn mức họ sẵn lòng chia sẻ. Cách hai người đón nhận lời từ chối của nhau cho thấy mỗi người có bao nhiêu tự do trong tình yêu. Khi được nói rõ mình cần gần gũi đến đâu mà không sợ làm người kia giận, cả hai dễ thành thật hơn về điều mình mong muốn.",
+    "shadow": "Bạn dễ coi việc giữ kín mọi cảm xúc là cách bảo vệ mình. Nếu người kia luôn phải đoán họ có ý nghĩa gì với bạn, khoảng riêng bạn muốn giữ cũng khiến họ khó biết liệu tình cảm của mình có được đón nhận.",
+    "distilledWisdom": "Sự gần gũi đáng quý khi cả hai đều có quyền lựa chọn mức độ thân mật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng hứa nhiều hơn điều bạn thực lòng muốn",
+      "interpretation": "Trong một phút xúc động, bạn dễ hứa điều mình chưa cân nhắc kỹ. Nếu chưa rõ mình có muốn gắn bó đến mức ấy hay không, hãy nói thật về tình cảm hiện có và khoan hứa chuyện lâu dài."
+    },
+    {
+      "position": 2,
+      "title": "Giữ ý quá lâu dễ lỡ dịp bày tỏ",
+      "interpretation": "Khi đã hiểu lòng mình và người kia sẵn sàng lắng nghe, bạn vẫn có thể ngần ngại vì chưa chắc được đáp lại. Sự im lặng kéo dài dễ khiến họ hiểu rằng bạn không muốn gần gũi hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đòi hỏi quá nhiều lời trấn an dễ khiến cả hai mệt mỏi",
+      "interpretation": "Nếu mỗi lần bất an bạn lại đòi người kia chứng minh tình yêu, cả hai dễ mệt mỏi vì cùng một nỗi lo. Khi nhận ra mình đã gây sức ép, điều cần thay đổi là cách bạn tìm kiếm sự yên tâm ở họ."
+    },
+    {
+      "position": 4,
+      "title": "Khoảng riêng dễ giữ khi hai người hiểu ý nhau",
+      "interpretation": "Khi cả hai đã quen nói rõ nhu cầu ở một mình và tôn trọng nhu cầu ấy của nhau, một buổi không gặp nhau ít gây ngờ vực. Bạn được dành thời gian cho mình mà người kia vẫn yên lòng."
+    },
+    {
+      "position": 5,
+      "title": "Dành cho nhau sự quan tâm mà bạn muốn duy trì",
+      "interpretation": "Sự săn sóc vượt quá sức mình dễ trở thành bổn phận khiến bạn thấy nặng lòng. Biết dành cho nhau vừa đủ thời gian và tâm sức giúp cả hai còn mong được gặp gỡ, còn muốn lắng nghe nhau sau những ngày bận rộn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để nỗi sợ tổn thương quyết định mọi khoảng cách",
+      "interpretation": "Nếu nguyên tắc tự bảo vệ khiến bạn luôn rút lui mỗi khi bắt đầu thấy gắn bó, người đáng tin cũng khó đến gần. Bạn mở lòng đến đâu còn tùy vào cách người ấy tôn trọng ranh giới của bạn."
+    }
+  ],
+  "source": {
+    "file": "60-thuy-trach-tiet.json",
+    "reflectionQuestionId": 60,
+    "editorialVersion": "1.1"
+  }
+}

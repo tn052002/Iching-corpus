@@ -1,0 +1,51 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Mỗi người cần gì để cảm thấy gần nhau?",
+    "coreMeaning": "Bạn muốn kể cho nhau nghe mọi chuyện, còn người kia thấy gần gũi nhất khi cả hai được yên lặng bên nhau. Chỗ khác nhau ấy giúp bạn nhận ra điều mình vẫn trao đi chưa chắc là điều người kia mong nhận. Sự thân mật có chỗ cho cả hai khi mỗi người được nói thật về cách mình muốn yêu và được yêu.",
+    "shadow": "Lấy cách mình bày tỏ tình cảm làm thước đo, bạn dễ thấy mình cho đi nhiều hơn. Người kia càng bị đòi hỏi phải yêu giống bạn càng ngại bộc lộ những tình cảm vốn rất tự nhiên với họ.",
+    "distilledWisdom": "Sự gần gũi sâu thêm khi hai người hiểu được cả những cách yêu khác mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự gần gũi cần cả những khoảng riêng",
+      "interpretation": "Sau một bất đồng, bạn muốn được gần nhau để yên lòng, còn người kia cần thời gian bình tâm. Đòi họ lập tức âu yếm như cũ dễ biến sự thân mật thành nghĩa vụ trấn an bạn."
+    },
+    {
+      "position": 2,
+      "title": "Chuyện khó nói đôi khi dễ thổ lộ vào lúc bình thường",
+      "interpretation": "Khi cả hai đều thấy áp lực phải nói cho ra lẽ về tình cảm, mỗi lời dễ thành một lời tự vệ. Giữa một câu chuyện thường ngày, bạn và người ấy đôi khi lại nói thật được điều mình nhớ, điều mình mong ở nhau."
+    },
+    {
+      "position": 3,
+      "title": "Một lần vụng lời chưa đủ để kết luận hai người không hợp",
+      "interpretation": "Một lần bày tỏ vụng về dễ khiến bạn nghĩ hai người chẳng hiểu nhau. Nếu cả hai còn muốn nghe điều người kia định nói và chịu nhìn lại cách mình đáp lời, ấn tượng ban đầu ấy vẫn có thể thay đổi."
+    },
+    {
+      "position": 4,
+      "title": "Khi cô đơn, đừng nhầm được chiều ý với được tôn trọng",
+      "interpretation": "Cảm giác lạc lõng khiến bạn dễ tin người luôn nói đúng điều mình muốn nghe. Bạn hiểu rõ hơn lòng tôn trọng của người ấy qua cách họ đối xử với bạn khi bạn nói lời từ chối."
+    },
+    {
+      "position": 5,
+      "title": "Đón nhận tình cảm dù lời yêu chưa như bạn mong",
+      "interpretation": "Có người khó nói lời trìu mến nhưng nhớ rất kỹ điều khiến bạn thấy được yêu và dành thời gian cho điều ấy. Một lời chân thành cho họ biết bạn đã nhận ra sự chăm chút đó cũng đủ giúp hai người gần nhau hơn."
+    },
+    {
+      "position": 6,
+      "title": "Khi nỗi nghi ngờ khiến lời quan tâm nghe như dò xét",
+      "interpretation": "Nếu đã sợ bị kiểm soát, bạn dễ nghe một lời hỏi han thành đòi hỏi phải giải trình. Khi người ấy tôn trọng cả những điều bạn muốn giữ riêng, nhận ra mình đã hiểu lầm có thể giúp bạn mở lòng trở lại."
+    }
+  ],
+  "source": {
+    "file": "38-hoa-trach-khue.json",
+    "reflectionQuestionId": 38,
+    "editorialVersion": "1.1"
+  }
+}

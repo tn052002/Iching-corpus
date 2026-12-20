@@ -1,0 +1,61 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi cuộc đời không còn nơi chốn quen thuộc",
+    "artwork": "56.webp",
+    "naturalImage": "Lửa cháy trên núi.",
+    "symbolicInterpretation": "Lửa cháy trên núi, sáng rực nhưng không lưu lại mãi một nơi. Nó chuyển động theo những điều kiện có thể nuôi dưỡng nó.",
+    "coreMeaning": "Ai cũng có lúc bước vào môi trường xa lạ, chưa có chỗ đứng ổn định hay chỗ dựa quen thuộc. Sự đúng mực và khả năng thích nghi giúp ta giữ phương hướng.",
+    "shadow": "Trong hoàn cảnh tạm thời, phô trương hoặc xử lý thiếu cân nhắc có thể tạo thêm gánh nặng. Thiếu chỗ dựa không có nghĩa là phải đánh mất phẩm chất của mình.",
+    "distilledWisdom": "Khi chưa có chỗ đứng vững chắc, sự khiêm nhường và khả năng thích nghi thường đáng quý hơn nhu cầu khẳng định bản thân."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để những điều nhỏ nhặt làm mất phương hướng",
+      "interpretation": "Khi bước vào môi trường mới, một lời nhận xét hoặc sự bất tiện có thể khiến ta phản ứng quá mức. Nhưng nếu liên tục tranh cãi vì những điều không đáng, con người có thể tự làm khó hành trình của mình. Ở nơi xa lạ, biết bỏ qua những điều nhỏ nhặt có thể giúp giữ sức lực cho những việc thực sự quan trọng."
+    },
+    {
+      "position": 2,
+      "title": "Tìm chỗ nghỉ và giữ người đáng tin",
+      "interpretation": "Một nơi ở an toàn, nguồn lực được quản lý cẩn thận và những người đồng hành đáng tin có thể giúp hành trình trở nên ổn định. Nhưng lòng tin cần được xây dựng qua hành động. Giữa hoàn cảnh chưa quen thuộc, những điểm tựa giản dị và đáng tin thường quan trọng hơn sự tiện nghi hào nhoáng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng phá hủy chính nơi đang nương tựa",
+      "interpretation": "Một người mới đến tổ chức có thể quá nóng lòng thay đổi mọi thứ mà không hiểu nền tảng sẵn có. Một người sống nhờ sự giúp đỡ của người khác có thể làm mất lòng tin vì thái độ thiếu tôn trọng. Đừng để mong muốn khẳng định bản thân khiến ta phá hủy những điều đang âm thầm nâng đỡ mình."
+    },
+    {
+      "position": 4,
+      "title": "Có chỗ ở chưa chắc đã có sự bình an",
+      "interpretation": "Có thể đầy đủ vật chất nhưng chưa tìm thấy ý nghĩa trong môi trường mới. Điều ấy không nhất thiết chứng tỏ lựa chọn trước đó sai lầm. Nó nhắc rằng đời sống còn có những nhu cầu tinh thần mà nguồn lực vật chất không thể thay thế. Có nơi để ở là một điều kiện cần thiết."
+    },
+    {
+      "position": 5,
+      "title": "Mất mát nhỏ để đạt giá trị lớn hơn",
+      "interpretation": "Khi bước vào môi trường mới, con người có thể phải học lại, dành thêm thời gian và từ bỏ một phần sự thoải mái quen thuộc. Nhưng những đánh đổi ấy cần có mục đích và giới hạn. Không phải mọi mất mát đều là thất bại."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để thành công nhất thời làm mất nơi trở về",
+      "interpretation": "Khi quá tự tin ở một nơi chưa thực sự vững chắc, con người có thể xem nhẹ quan hệ, trách nhiệm hoặc những nền tảng đang có. Đến khi tổn thất xuất hiện, niềm vui trước đó dễ chuyển thành hối tiếc. Kiêu ngạo có thể làm ta mất đi những điểm tựa cần thiết."
+    }
+  ],
+  "source": {
+    "file": "56-hoa-son-lu.md",
+    "sha256": "bc7514bfd96a4daf5022f9e88fa7c3f0719cabb3f60add0db7b74ebecc9de905"
+  }
+}

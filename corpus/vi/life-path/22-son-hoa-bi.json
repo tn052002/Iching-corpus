@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều gì còn lại sau câu chuyện đẹp về đời bạn?",
+    "coreMeaning": "Bạn có quyền tự hào khi kể về con đường mình đã chọn. Một câu chuyện đẹp giúp người nghe hiểu vì sao bạn chấp nhận bỏ qua những cơ hội khác để giữ điều mình quý. Cũng chính những gì bạn sẵn lòng dành nhiều năm theo đuổi, kể cả trong những ngày chẳng có gì đáng kể lại, cho thấy lựa chọn ấy có ý nghĩa đến đâu.",
+    "shadow": "Một hướng đi càng khiến người nghe ngưỡng mộ, bạn càng khó thừa nhận mình không muốn sống như thế lâu dài. Bạn dễ mất thêm nhiều năm chỉ để giữ cho câu chuyện về đời mình có một cái kết đẹp trong mắt người khác.",
+    "distilledWisdom": "Con đường đáng theo đuổi còn có ý nghĩa với bạn trong những ngày chẳng có gì để khoe."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một cuộc đời bình dị cũng đáng để lựa chọn",
+      "interpretation": "Khi một hướng đi cho bạn đủ thời gian và tự do để sống theo điều mình quý, bạn không cần chọn con đường nhiều danh vọng hơn chỉ để có câu trả lời ấn tượng về tương lai."
+    },
+    {
+      "position": 2,
+      "title": "Tên gọi đẹp cần nói đúng điều bạn đánh đổi",
+      "interpretation": "Một hướng đi mà bạn gọi là tự do thường có cả phần trách nhiệm bạn phải tự gánh lấy. Khi cách bạn kể về lựa chọn của mình chứa được cả niềm vui lẫn cái giá ấy, người nghe mới hiểu tự do có nghĩa gì với bạn."
+    },
+    {
+      "position": 3,
+      "title": "Sự ngưỡng mộ dễ làm bạn quên lý do khởi hành",
+      "interpretation": "Nếu để giữ vị thế vừa có được, bạn phải từ bỏ chính điều khiến mình chọn hướng này, cái giá ấy đáng được nhìn thẳng. Lời tán thưởng của người khác khó bù đắp cho điều bạn muốn gìn giữ cả đời."
+    },
+    {
+      "position": 4,
+      "title": "Một lối đi lạ dễ bị nhìn nhầm thành bước lùi",
+      "interpretation": "Có những ngả rẽ trông kém hứa hẹn vì chẳng mấy ai quanh bạn từng đi qua. Điều đáng xét là cuộc sống lâu dài mà ngả rẽ ấy mở ra có hợp với những giá trị bạn muốn giữ hay không."
+    },
+    {
+      "position": 5,
+      "title": "Một phần thời gian nhỏ cũng nói lên điều bạn quý",
+      "interpretation": "Bạn ngại nhận một điều là lẽ sống vì chưa làm được gì lớn lao cho nó. Nhưng chút thời gian bạn vẫn dành đều đặn cho điều ấy qua bao năm đã nói lên lòng gắn bó của bạn."
+    },
+    {
+      "position": 6,
+      "title": "Cách bạn sống đã nói rõ hướng bạn đi",
+      "interpretation": "Khi những lựa chọn qua nhiều năm cùng thể hiện điều bạn coi trọng, bạn không còn cần một danh xưng để giải thích mình đã trở thành ai. Người khác nhận ra điều ấy qua cách bạn sống."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "1.1"
+  }
+}

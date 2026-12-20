@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "love",
+  "locale": "vi",
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.1"
+  },
+  "editorial": {
+    "title": "Đừng vội cho rằng bạn đã hiểu lòng người kia",
+    "coreMeaning": "Bạn biết mình cảm thấy thế nào khi hai người ở bên nhau. Còn người kia mong đợi điều gì ở mối quan hệ này, bạn cần nghe chính họ nói. Tình cảm càng sâu, bạn càng dễ tin rằng điều mình tha thiết cũng là điều cả hai cùng muốn. Muốn hiểu nhau, bạn phải sẵn lòng nghe cả câu trả lời khác với điều mình hy vọng.",
+    "shadow": "Khi mong được yêu, bạn dễ nhớ rất rõ một cử chỉ ân cần mà bỏ ngoài tai lời người kia nói về giới hạn của họ. Cứ thế, bạn đặt niềm tin vào một lời hứa mà họ chưa từng đưa ra.",
+    "distilledWisdom": "Bạn hiểu người kia đến đâu còn tùy vào điều bạn chịu nghe khi họ nói trái ý mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu lời hứa có ý nghĩa gì với người mình yêu",
+      "interpretation": "Một lời hứa cho người kia cơ sở để tin vào bạn. Khi một trong hai thất hứa, điều cần hiểu là sự tin cậy đã bị ảnh hưởng ra sao. Dùng sự lạnh nhạt để phạt nhau dễ khiến lần sau cả hai chỉ tìm cách tránh bị giận."
+    },
+    {
+      "position": 2,
+      "title": "Học cách yêu nhau cần cả kiên nhẫn lẫn trách nhiệm",
+      "interpretation": "Người kia cần thời gian để hiểu cách bạn muốn được quan tâm. Bạn có quyền nói rõ điều mình cần và chờ đợi sự cố gắng vừa sức từ họ. Sự vụng về ban đầu khác với việc lần nào cũng để bạn chịu phần thiệt vì một lời hứa bị quên."
+    },
+    {
+      "position": 3,
+      "title": "Đừng vì muốn được yêu mà nhận lời trái với lòng mình",
+      "interpretation": "Cảm giác được một người bạn ngưỡng mộ để ý dễ khiến bạn đồng ý với mức độ gần gũi mình chưa sẵn sàng đón nhận. Khi nỗi sợ mất họ quyết định thay bạn, điều bạn thật sự muốn trong tình yêu cũng khó được người kia biết đến."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để ấn tượng cũ lấn át lời người kia đang nói",
+      "interpretation": "Khi đã tin người kia chỉ giận dỗi nhất thời, bạn dễ bỏ qua cả lúc họ nói rõ điều khiến họ tổn thương. Chừng nào bạn còn cho rằng mình biết họ nghĩ gì hơn chính họ, những cuộc trò chuyện khó giúp hai người hiểu nhau hơn."
+    },
+    {
+      "position": 5,
+      "title": "Dám nhận mình hiểu lầm giúp hai người gần nhau hơn",
+      "interpretation": "Có khi bạn tin mình đang quan tâm đúng cách nhưng người kia lại cảm thấy bị bỏ quên. Dám nhận rằng mình chưa hiểu họ cần gì giúp bạn nghe được nỗi lòng của họ, thay vì dành cả cuộc trò chuyện để chứng minh mình đã yêu thương đủ nhiều."
+    },
+    {
+      "position": 6,
+      "title": "Bảo vệ giới hạn của bạn mà vẫn tôn trọng quyền từ chối",
+      "interpretation": "Bạn có quyền ngăn người kia ép mình gần gũi hơn mức bạn muốn. Họ cũng có quyền từ chối điều bạn mong đợi. Dùng lời đe dọa để buộc nhau đồng ý chỉ khiến sự gần gũi mất đi phần tự nguyện."
+    }
+  ]
+}

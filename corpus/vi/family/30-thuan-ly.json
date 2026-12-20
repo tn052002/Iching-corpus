@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu việc nhà từ phía người đang gánh vác",
+    "coreMeaning": "Biết rõ nếp nhà giúp bạn thu xếp việc chung nhanh hơn. Muốn biết cách chia việc còn hợp lý hay không, bạn cần nghe cả người vẫn âm thầm làm cho mọi chuyện được chu toàn. Có những việc trông rất nhẹ vì người đảm đương đã quen tự xoay xở mỗi khi cả nhà đổi ý.",
+    "shadow": "Bạn dễ lấy câu “nhà mình vẫn thế” để bênh một cách phân công quen thuộc. Khi người hay nhường nhất phải tiếp tục nhường chỉ vì họ làm việc ấy giỏi, sự yên ổn của cả nhà che khuất cái mệt của một người.",
+    "distilledWisdom": "Muốn biết nếp nhà còn công bằng đến đâu, hãy nghe người ít có dịp nghỉ tay nhất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa thấy hết việc nhà thì khoan chê người thân chậm",
+      "interpretation": "Khi mới đứng ra lo một việc chung, bạn dễ thấy ngay phần còn dang dở. Người lo việc ấy lâu nay biết những nhu cầu nào trong nhà thường trùng giờ hoặc trái ý nhau. Nghe họ kể giúp bạn hiểu vì sao việc tưởng đơn giản lại kéo dài."
+    },
+    {
+      "position": 2,
+      "title": "Giúp cả nhà nhìn thấy phần việc ít ai để ý",
+      "interpretation": "Người nhớ lịch, nhắc việc và lo thay khi có thay đổi thường khó kể mình đã làm được bao nhiêu. Khi chia việc nhà, bạn giúp mọi người thấy rõ công sức của nhau bằng cách tính cả phần lo liệu ít người nhìn thấy ấy."
+    },
+    {
+      "position": 3,
+      "title": "Khi sức đã khác, cách lo cho nhà cũng cần khác",
+      "interpretation": "Nếu từng cáng đáng nhiều việc, bạn dễ thấy mình thành gánh nặng khi phải nhờ người thân làm thay. Vẫn có những lúc cả nhà cần sự am hiểu của bạn về thói quen của từng người hơn là cần bạn tự tay lo hết."
+    },
+    {
+      "position": 4,
+      "title": "Nhận lo hết một lúc dễ hụt sức về sau",
+      "interpretation": "Mong người thân sớm được thảnh thơi, bạn dễ nhận luôn những việc cần có người lo đều đặn. Nếu cách thu xếp ấy chỉ đứng vững khi bạn bỏ hết giờ nghỉ, chính việc chăm sóc lâu dài cũng trở nên bấp bênh."
+    },
+    {
+      "position": 5,
+      "title": "Khi bạn nhận lời, ai trong nhà phải làm thay?",
+      "interpretation": "Một lời đồng ý giúp người thân đôi khi buộc một người khác trong nhà phải gánh phần việc bạn bỏ trống. Nếu điều đó khiến bạn áy náy, hãy xét lại mình có thể nhận đến đâu mà vẫn giữ được phần trách nhiệm đã có."
+    },
+    {
+      "position": 6,
+      "title": "Chuyện của một người đừng bắt cả nhà chịu",
+      "interpretation": "Khi một người nhiều lần thất hứa về việc chung, bạn cần giải quyết đúng phần họ đã nhận mà bỏ dở. Trách cả nhà vô tâm vừa làm tủi người vẫn âm thầm gánh đỡ, vừa để người thất hứa lẫn vào số đông."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "1.1"
+  }
+}

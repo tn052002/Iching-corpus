@@ -1,0 +1,51 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cho mình đủ thời gian để đáp lại theo cách khác",
+    "coreMeaning": "Một phản ứng đã thành thói quen thường xảy ra trước khi bạn kịp nhận ra mình đang khó chịu. Chỉ cần nhận ra cảm giác ấy sớm hơn một chút, bạn đã có thêm thời gian để chọn lời mình muốn nói. Mỗi lần cho mình khoảng ngừng ấy, bạn bớt bị cuốn theo phản ứng đầu tiên.",
+    "shadow": "Bạn dễ tưởng mình đã bình tĩnh hơn vì không còn nói ra điều làm người khác khó chịu. Nếu sau đó bạn vẫn phải tự trách mình suốt buổi vì đã im lặng, điều bạn học được có khi chỉ là cách giấu cảm xúc khéo hơn.",
+    "distilledWisdom": "Bạn làm chủ phản ứng của mình khi có thể nói điều khó nói mà vẫn chọn được cách nói."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để từng lời khen chê quyết định bạn phải sửa mình ra sao",
+      "interpretation": "Cùng một tính cách có người khen, có người chê. Nếu cứ chạy theo từng lời nhận xét, hôm nay bạn ép mình nói nhiều, hôm sau lại cố im lặng. Điều đáng sửa là phản ứng thường khiến bạn làm trái ý mình."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn kỹ những lần bạn phản ứng mạnh hơn mình muốn",
+      "interpretation": "Khi tự gọi mình là người nóng nảy, bạn dễ bỏ qua những lúc vẫn bình tĩnh trước cùng một lời chê. So sánh hoàn cảnh của những lần ấy giúp bạn nhận ra điều thực sự khiến mình nổi giận."
+    },
+    {
+      "position": 3,
+      "title": "Bạn không buộc phải vui vẻ để người khác dễ chịu",
+      "interpretation": "Mỗi lần bị giục bỏ qua một chuyện còn làm mình buồn, bạn dễ ép mình tỏ ra ổn cho xong. Bạn có quyền nói mình vẫn buồn, ngay cả khi người nghe muốn bạn mau quên chuyện ấy."
+    },
+    {
+      "position": 4,
+      "title": "Biết nghe góp ý mà vẫn giữ được sự tự nhiên",
+      "interpretation": "Khi có người nhận xét bạn quá thẳng, điều hữu ích là hiểu câu nào khiến họ thấy bị coi thường. Biết lời mình tác động ra sao giúp bạn sửa cách diễn đạt mà vẫn nói được điều mình thực sự nghĩ."
+    },
+    {
+      "position": 5,
+      "title": "Cách giữ bình tĩnh có giúp bạn ngay cả khi mệt mỏi?",
+      "interpretation": "Nếu muốn bớt phản ứng vội vàng, bạn cần biết lúc nào mình dễ mất bình tĩnh để có đủ thời gian lắng lại. Khi cách tự trấn tĩnh chỉ có tác dụng lúc thảnh thơi, bạn cần điều chỉnh nó cho những lúc chịu áp lực."
+    },
+    {
+      "position": 6,
+      "title": "Khi bạn phải nhìn nét mặt người khác mới biết mình có làm tốt",
+      "interpretation": "Nếu lần nào cũng lấy sự hài lòng của người khác làm thước đo, bạn dần quên cách tự đánh giá hành vi của mình. Ngay cả khi đã cư xử đúng với điều mình tin, một cái cau mày cũng đủ khiến bạn nghi ngờ bản thân."
+    }
+  ],
+  "source": {
+    "file": "57-thuan-ton.json",
+    "reflectionQuestionId": 57,
+    "editorialVersion": "1.1"
+  }
+}

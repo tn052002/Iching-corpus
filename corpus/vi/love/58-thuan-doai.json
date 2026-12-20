@@ -1,0 +1,51 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Ở bên nhau mà vẫn nói được điều mình muốn",
+    "coreMeaning": "Có người khiến bạn vui vì họ thích mọi điều bạn nói. Có người khiến bạn vui vì sau một hồi trò chuyện, cả hai hiểu thêm một điều rất riêng về nhau. Sự gần gũi lớn lên khi bạn dám bày tỏ cách mình muốn được yêu, kể cả lúc mong muốn ấy khác điều người kia chờ đợi.",
+    "shadow": "Mỗi lần bạn giả vờ thích một cách gần gũi chỉ để người kia vui lòng, họ lại có thêm lý do để tin rằng bạn muốn thế. Càng được chiều theo điều đã nói, bạn càng thấy mình ít được thấu hiểu.",
+    "distilledWisdom": "Hai người hiểu nhau hơn khi một lời thật lòng vẫn được đón nhận dù trái ý."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khác sở thích vẫn vui khi ở bên nhau",
+      "interpretation": "Bạn đâu cần thuyết phục người mình thích rằng điều bạn mê cũng đáng cho họ mê. Đôi khi chỉ cần được nghe người kia hào hứng kể về một thú vui rất khác mình, bạn đã thấy buổi gặp đáng nhớ."
+    },
+    {
+      "position": 2,
+      "title": "Tin nhau để nói mình muốn gần nhau đến đâu",
+      "interpretation": "Một lời yêu dễ nghe có thể làm cả hai yên lòng trong chốc lát. Lòng tin sâu hơn khi bạn nói được mức gắn bó mình thực sự mong muốn và người kia cũng dám nói họ chưa sẵn sàng."
+    },
+    {
+      "position": 3,
+      "title": "Khi niềm vui chỉ còn là được người ấy tìm đến",
+      "interpretation": "Nếu cứ vắng sự chú ý của người kia là bạn thấy trống trải, một lần được săn đón chỉ giúp bạn yên lòng đến lần chờ đợi tiếp theo. Ngay cả những giờ riêng từng rất thú vị cũng thành thời gian chờ người ấy."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ niềm vui được thấy người kia ghen",
+      "interpretation": "Thấy người kia ghen dễ khiến bạn thích thú vì biết mình còn quan trọng. Từ bỏ cách khơi gợi ấy có phần hụt hẫng, nhưng hai người sẽ dễ tận hưởng sự âu yếm hơn khi chẳng ai phải lo mất người mình yêu."
+    },
+    {
+      "position": 5,
+      "title": "Được chiều chuộng dễ khiến bạn bỏ qua lời thất hứa",
+      "interpretation": "Một cử chỉ ngọt ngào sau lần thất hẹn dễ khiến bạn tin rằng mình có thể tiếp tục trông cậy vào người ấy. Điều đáng cân nhắc là họ có giữ lời cả khi bạn đã nguôi giận và chẳng còn đòi hỏi gì."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đem sự âu yếm đổi lấy lời cam kết",
+      "interpretation": "Khi bạn chỉ tỏ ra âu yếm lúc người kia bằng lòng tiến xa hơn, họ dễ nhận lời vì sợ mất sự gần gũi đang có. Một lời cam kết tự nguyện cần cả quyền được nói mình còn muốn đợi."
+    }
+  ],
+  "source": {
+    "file": "58-thuan-doai.json",
+    "reflectionQuestionId": 58,
+    "editorialVersion": "1.1"
+  }
+}

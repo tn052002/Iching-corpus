@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt theo dõi mình trong mắt người khác",
+    "coreMeaning": "Nếu sau mỗi cuộc trò chuyện bạn cứ mải đoán người khác nghĩ gì về mình, bạn khó nhận ra chính mình đã thấy vui, khó chịu hay miễn cưỡng ở đâu. Bớt bận tâm đến từng ánh mắt, từng lời khen chê giúp bạn có được khoảng lặng để hiểu cảm xúc của mình trước khi đáp lại người khác.",
+    "shadow": "Muốn bớt nhạy cảm, bạn dễ tập cho mình thói quen gạt đi mọi điều khiến mình khó chịu. Cảm giác bực bội bị bỏ qua nhiều lần có thể bật ra thành lời gay gắt với cả người chẳng liên quan.",
+    "distilledWisdom": "Bớt phần suy diễn về người khác để nghe rõ hơn điều mình đang cảm thấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết lúc mình cần nghỉ để còn lắng nghe",
+      "interpretation": "Khi đã mệt mà vẫn cố nghe người khác trút hết nỗi lòng, bạn dễ cáu với chính người mình muốn giúp. Biết lúc nào mình cần nghỉ giúp bạn tránh cảnh ngồi bên một người mà chỉ mong họ kể cho xong."
+    },
+    {
+      "position": 2,
+      "title": "Bạn không cần lo thay mới là người biết cảm thông",
+      "interpretation": "Nếu một lời tâm sự cứ khiến bạn trằn trọc tìm cách giải quyết thay người kể, bạn đang mang thêm một nỗi lo về mình. Đôi khi kể lại điều từng giúp bạn bình tâm đã đủ cho họ một chỗ dựa."
+    },
+    {
+      "position": 3,
+      "title": "Bớt giao du vì sợ phải ở một mình",
+      "interpretation": "Nỗi sợ lạc lõng dễ khiến bạn nhận lời gặp bất cứ ai rồi lại phải gồng mình để hòa vào câu chuyện. Bớt những cuộc gặp ấy giúp bạn gần gũi hơn với vài người bạn hợp tính. Ở bên họ, ngay cả khi im lặng bạn cũng thấy dễ chịu."
+    },
+    {
+      "position": 4,
+      "title": "Thôi tự mắng mình vì một lỗi đã nhận ra",
+      "interpretation": "Mỗi lần lặp lại lời trách móc trong đầu, bạn lại sống qua cảm giác xấu hổ mà chẳng hiểu thêm mình đã sai ở đâu. Dừng việc tự mắng giúp bạn lấy lại bình tĩnh để nhìn thẳng vào cách phản ứng cần sửa."
+    },
+    {
+      "position": 5,
+      "title": "Bớt thanh minh để nghe được lời góp ý có ích",
+      "interpretation": "Khi mải nghĩ xem phải nói gì để người khác hiểu mình có ý tốt, bạn dễ bỏ qua điều họ nhận thấy trong giọng nói của bạn. Bớt vội tự bênh vực giúp bạn đón nhận một lời nhắc về thói quen mình khó tự thấy."
+    },
+    {
+      "position": 6,
+      "title": "Khi đã hồi sức, bạn còn có thể tiếp sức cho người khác",
+      "interpretation": "Có những lúc bạn cần yên tĩnh để lấy lại bình tâm. Khi đã đủ thư thái để nghe chuyện khó của người khác mà lòng vẫn yên, bạn chẳng cần tiếp tục thu mình. Sự điềm tĩnh của bạn lúc ấy giúp họ có chỗ để nói hết nỗi lòng."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "1.1"
+  }
+}

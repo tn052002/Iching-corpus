@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để tiền kiếm thêm giúp bạn bớt lệ thuộc",
+    "coreMeaning": "Khi thu nhập tăng, bạn có thêm cơ hội thoát cảnh cứ đến hạn chi lại phải trông vào người khác. Dành một phần tiền kiếm thêm cho những khoản chắc chắn phải trả giúp bạn chủ động cả những lúc tiền về chậm. Người thường phải xoay xở giúp bạn cũng yên tâm dùng tiền của họ cho những việc riêng.",
+    "shadow": "Một khoản thu vừa tăng đã dễ kéo theo những khoản chi đều đặn. Nếu nguồn thu ấy chỉ có trong một thời gian còn nghĩa vụ chi trả kéo dài, lúc hết tiền dư bạn lại phải nhờ người khác bù vào chỗ thiếu.",
+    "distilledWisdom": "Tiền kiếm thêm có ích lâu dài khi bạn giữ được cam kết cả trong những tháng thu ít."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng khoản thu tăng thêm để bồi đắp khả năng kiếm sống",
+      "interpretation": "Có những khoản chi giúp bạn làm được việc trước đây phải bỏ lỡ vì thiếu điều kiện. Khi có thêm tiền, điều đáng cân nhắc là khoản chi ấy giúp bạn tự tạo thu nhập về sau đến đâu, sau khi đã tính cả chi phí duy trì."
+    },
+    {
+      "position": 2,
+      "title": "Tôn trọng mục đích của khoản tiền được trao",
+      "interpretation": "Khi ai đó hỗ trợ bạn một khoản tiền cho việc cụ thể, họ đã cân nhắc dựa trên nhu cầu bạn nói với họ. Dù phát sinh việc cấp thiết hơn, đổi cách dùng khoản tiền ấy vẫn cần sự đồng thuận của người đã giúp."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn ra nguyên nhân sau một lần hụt tiền",
+      "interpretation": "Có khi bạn thiếu tiền vì thu nhập về muộn, có khi vì các khoản phải trả đã vượt sức kiếm của bạn. Nếu lần nào cũng chỉ xoay cho đủ, bạn dễ bỏ qua điều đáng lẽ phải nhận ra từ lần hụt trước. Có những khoản dù lùi ngày trả, bạn vẫn khó kham nổi."
+    },
+    {
+      "position": 4,
+      "title": "Người cùng gánh rủi ro cần được cùng quyết định",
+      "interpretation": "Nếu bạn đề xuất dùng tiền chung cho một cơ hội mới, người khác dễ chú ý đến khoản lợi bạn kỳ vọng. Sự hợp tác bền hơn khi họ cũng biết mình phải bù bao nhiêu nếu hụt thu và có quyền cân nhắc."
+    },
+    {
+      "position": 5,
+      "title": "Đã cho tiền, đừng đòi người nhận phải mang ơn",
+      "interpretation": "Khi bạn tự nguyện cho một khoản tiền, người nhận có thể nhờ đó mà qua lúc túng thiếu. Nhắc lại khoản đã cho mỗi lần bạn cần họ làm theo ý mình khiến họ vẫn thấy mắc nợ dù chẳng phải trả một đồng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ phần lời và đẩy phần lỗ dễ mất người góp sức",
+      "interpretation": "Nếu bạn đòi phần hơn khi có lời nhưng lại trông người khác bù vào lúc thua lỗ, họ khó tiếp tục tin vào cách chia của bạn. Khoản lợi trước mắt có thể khiến bạn mất chính nguồn vốn họ từng sẵn lòng góp chung."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "1.1"
+  }
+}

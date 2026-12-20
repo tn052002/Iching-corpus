@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng chịu trách nhiệm về kết quả dù khác cách làm",
+    "coreMeaning": "Người thường phản đối cách làm của bạn đôi khi lại là người nhìn rõ nhất chỗ công việc dễ hỏng. Khi cả hai cùng muốn làm tốt điều đã nhận, sự khác biệt ấy có ích cho công việc. Căn cứ để chọn người cùng làm là phần họ làm được và trách nhiệm họ sẵn lòng nhận ngay cả khi kết quả chưa như ý.",
+    "shadow": "Làm việc với người hợp ý thường dễ chịu. Nhưng nếu mọi người phải đồng ý với bạn mới được góp sức, những người thấy trước sai sót sẽ có lý do để im lặng. Đến khi việc hỏng, cả nhóm cùng chịu hậu quả.",
+    "distilledWisdom": "Người cùng lo cho kết quả công việc có lúc phải nói điều bạn không muốn nghe."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ qua người có cách làm khác bạn",
+      "interpretation": "Một cách làm bạn chưa quen vẫn đáng được xem xét nếu giải quyết được chỗ công việc đang vướng. Sự cởi mở khi chọn người hợp tác đi cùng với yêu cầu rõ ràng về chất lượng công việc."
+    },
+    {
+      "position": 2,
+      "title": "Sự thân quen không thay được năng lực làm việc",
+      "interpretation": "Khi bạn dành phần việc quan trọng cho người thân cận chỉ vì dễ trao đổi, người đủ sức đảm đương lại đứng ngoài. Sự ăn ý giữa vài người có thể khiến cả nhóm phải làm lại phần việc ấy."
+    },
+    {
+      "position": 3,
+      "title": "Giữ thông tin để phòng nhau khiến công việc đình trệ",
+      "interpretation": "Nếu ai cũng sợ người khác giành công, mỗi người sẽ có lý do để giữ riêng những gì mình biết. Từng người vẫn làm việc chăm chỉ mà công việc chung cứ chờ vì thiếu thông tin từ chính những người cùng làm."
+    },
+    {
+      "position": 4,
+      "title": "Thắng một cuộc tranh luận có thể khiến bạn mất người góp ý",
+      "interpretation": "Ngay cả khi có đủ bằng chứng để bác bỏ một ý kiến, bạn vẫn có quyền dừng ở việc chỉ ra chỗ sai. Làm người góp ý mất mặt khiến lần sau họ ngại lên tiếng khi thấy công việc có vấn đề."
+    },
+    {
+      "position": 5,
+      "title": "Bất đồng cũ có thể nhường chỗ cho trách nhiệm chung",
+      "interpretation": "Có những người từng hiểu lầm nhau đến mức khó ngồi lại làm việc. Điều đáng để bạn nối lại hợp tác là cả hai vẫn muốn làm tròn điều đã hứa và đều sẵn lòng nhận phần khó để sửa những gì còn dang dở."
+    },
+    {
+      "position": 6,
+      "title": "Chỉ cùng làm phần việc mà hai bên thực sự nhất trí",
+      "interpretation": "Bạn và người khác có thể nhất trí về chất lượng cần đạt ở một phần công việc dù còn bất đồng về cách làm những phần khác. Phối hợp tốt trong phạm vi ấy đã có giá trị, dù hai bên không tiếp tục cộng tác lâu dài."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "1.1"
+  }
+}

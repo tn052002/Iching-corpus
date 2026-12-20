@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sự đỡ đần trong nhà cần thời gian để thành nếp",
+    "coreMeaning": "Lần đầu nhận lo một việc trong nhà, bạn còn phải hỏi người vẫn thường làm. Qua vài lần, bạn biết khi nào người thân cần giúp và tự thu xếp cho đến khi việc xong. Một gia đình dần biết san sẻ khi mỗi người làm chủ thêm phần việc của mình, để người từng phải lo hết có thể yên tâm nghỉ ngơi.",
+    "shadow": "Cả nhà có thể đã chia việc từ lâu mà một người vẫn phải nhớ thay, nhắc từng lần rồi đứng ra lo nốt. Nếu vắng người ấy là mọi việc đình lại, phần nặng nhất của trách nhiệm vẫn chưa được chia.",
+    "distilledWisdom": "Việc nhà thực sự được san sẻ khi người giao lại công việc có thể yên tâm buông tay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa quen chăm lo cho người thân, bạn còn cần học",
+      "interpretation": "Khi mới gánh một việc trong nhà, bạn dễ bị so với người đã làm việc ấy nhiều năm. Đừng vì vài lời chê mà vội trả việc lại. Để ý xem người thân cần gì ở bạn có ích hơn cố làm giống hệt người đi trước."
+    },
+    {
+      "position": 2,
+      "title": "Dành cho nhau những lúc được thảnh thơi",
+      "interpretation": "Khi cả nhà vừa thu xếp ổn thỏa một việc khó, bạn không cần vội lấp thời gian vừa có bằng những việc còn dang dở. Một khoảng thảnh thơi bên nhau giúp mọi người lấy lại sức để lo những việc chung lâu dài."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để việc mới làm gián đoạn việc chăm lo cho người thân",
+      "interpretation": "Một dự định có lợi cho cả nhà vẫn có thể khiến người đang cần giúp bị bỏ quên. Nếu để thực hiện dự định ấy, bạn phải bỏ phần chăm sóc chưa ai thay được, gia đình còn thiếu một điều kiện quan trọng để tiến hành."
+    },
+    {
+      "position": 4,
+      "title": "Đổi cách giúp khi người thân đã tự lo được nhiều hơn",
+      "interpretation": "Có những việc trước đây người thân cần bạn làm thay, nay họ muốn tự đảm đương. Nhờ đã quen chăm lo, bạn biết chỗ nào họ còn gặp khó. Dành sức giúp đúng chỗ ấy cho họ cơ hội tự lo phần còn lại."
+    },
+    {
+      "position": 5,
+      "title": "Một nếp nhà mới cần nhiều lần cùng giữ",
+      "interpretation": "Nếu việc chung đôi lúc vẫn cần người nhắc, đừng vội kết luận chia việc chẳng ích gì. Khi người nhận việc đã tự nhớ nhiều hơn và biết thu xếp lúc mình bận, công sức cả nhà bỏ ra đang dần có tác dụng."
+    },
+    {
+      "position": 6,
+      "title": "Để người nhận việc sau bạn hiểu cả nếp riêng của người thân",
+      "interpretation": "Qua nhiều lần chăm sóc, bạn biết khi nào người thân muốn được hỏi han, khi nào họ cần được yên. Chia sẻ những điều ấy với người thay bạn giúp họ sớm hiểu cách chăm lo mà vẫn tôn trọng ý muốn của người trong nhà."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "1.1"
+  }
+}

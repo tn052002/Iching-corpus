@@ -1,0 +1,61 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi những chỗ dựa quen thuộc không còn",
+    "artwork": "47.webp",
+    "naturalImage": "Một cái đầm đã cạn nước.",
+    "symbolicInterpretation": "Đầm nước đã cạn, nơi từng đầy sức sống chỉ còn dấu vết của những gì đã mất. Khi nguồn nuôi dưỡng suy giảm, sức vận động cũng bị hạn chế.",
+    "coreMeaning": "Có lúc hoàn cảnh vây hãm, nguồn lực cạn kiệt và những cách làm quen thuộc không còn hiệu quả. Khi ấy, việc giữ phẩm chất và sử dụng nguồn lực còn lại trở nên quan trọng.",
+    "shadow": "Khó khăn không chỉ là thiếu vật chất. Nó còn là cảm giác không được lắng nghe, không tìm được đường tiến hay nơi nghỉ ngơi; lời nói thôi không thể thay đổi mọi tình thế.",
+    "distilledWisdom": "Có những thứ khi mất đi cần tìm cách gây dựng lại. Nhưng cũng có những nguyên tắc, nếu tự mình phản bội, con người sẽ khó tìm lại sự bình thản ngay cả khi hoàn cảnh trở nên thuận lợi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi nỗi khốn cùng khiến tầm nhìn tối lại",
+      "interpretation": "Một người gặp khó khăn kéo dài dễ đánh mất khả năng nhìn thấy những con đường khác. Cái nguy hiểm không chỉ nằm ở tình thế bên ngoài, mà còn ở việc ta ngày càng tin rằng không thể có lối thoát."
+    },
+    {
+      "position": 2,
+      "title": "Khi đầy đủ vật chất vẫn chưa hết khốn",
+      "interpretation": "Một người có thể sống trong điều kiện vật chất đầy đủ nhưng bị vây hãm bởi trách nhiệm, lễ nghi và những mong đợi. Những điều ấy có thể đem lại cơ hội, đồng thời cũng khiến con người mất tự do hành động."
+    },
+    {
+      "position": 3,
+      "title": "Khi tự tìm chỗ dựa nơi nguy hiểm",
+      "interpretation": "Ta có thể lựa chọn một mối quan hệ thiếu tin cậy chỉ vì sợ cô độc, hoặc chấp nhận một giải pháp sai lầm vì không chịu nổi cảm giác bế tắc. Không phải thứ gì ở gần tay cũng đáng để nương tựa."
+    },
+    {
+      "position": 4,
+      "title": "Bước đến chậm chạp vì bị ràng buộc",
+      "interpretation": "Danh tiếng, tài sản, địa vị hay những cam kết cũ đôi khi khiến ta không thể hành động theo điều mình thực sự nhận thấy là cần thiết. Nếu vẫn hướng về điều đúng và kiên trì tháo gỡ những ràng buộc, tình thế còn có thể có kết quả."
+    },
+    {
+      "position": 5,
+      "title": "Khi quyền lực cũng bị tổn thương",
+      "interpretation": "Ngay cả người có địa vị cao cũng có thể rơi vào cảnh bất lực. Khi quyền lực không còn giải quyết được vấn đề, cần nhìn lại nền tảng bên trong, từng bước phục hồi lòng tin và tìm về những điều có ý nghĩa vượt khỏi địa vị."
+    },
+    {
+      "position": 6,
+      "title": "Khi chính sự sợ hãi trở thành xiềng xích",
+      "interpretation": "Khi đã gặp nhiều thất bại, ta có thể xem mọi lựa chọn mới đều là nguy hiểm. Nhưng nếu cứ đứng ở nơi chông chênh vì sợ di chuyển, sự bất ổn sẽ không tự biến mất. Đôi khi sự giải thoát bắt đầu từ việc thôi tin rằng mình buộc phải sống mãi trong cảnh khốn đã quen."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.md",
+    "sha256": "4a76139669575e7f46f26ecde1ad769d2a6556ed050a8ca35ef3d17043b06173"
+  }
+}

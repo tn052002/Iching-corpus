@@ -1,0 +1,51 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng lo cho người thân, mỗi người một cách",
+    "coreMeaning": "Có người thấy việc gì khó là muốn làm thay cho người thân. Người khác lại muốn để họ tự lo phần còn đủ sức. Nếu bạn chỉ nhìn vào ai làm nhiều hơn, bạn dễ bỏ sót cả nhu cầu được đỡ đần lẫn mong muốn được tự quyết của người trong cuộc. Hai cách chăm lo có thể bổ sung cho nhau khi cùng tính đến điều người thân thực sự cần.",
+    "shadow": "Trong nhà, người quen đứng ra lo liệu dễ cho rằng ai làm khác mình đều thiếu quan tâm. Lời trách ấy khiến người thân ngại góp sức theo cách riêng, còn bạn càng thêm nặng gánh vì việc gì cũng muốn tự tay thu xếp.",
+    "distilledWisdom": "Một nhà có thể giữ nhiều nếp chăm sóc khác nhau mà người cần giúp vẫn được lo chu đáo."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần sum họp miễn cưỡng khó làm nguôi chuyện nhà",
+      "interpretation": "Khi người thân còn giận nhau, việc bạn cố kéo mọi người về sum họp dễ khiến họ phải giấu nỗi ấm ức. Cho nhau thời gian nguôi giận đôi khi có ích cho tình ruột thịt hơn một lần gặp gỡ miễn cưỡng."
+    },
+    {
+      "position": 2,
+      "title": "Chuyện nhà dễ nói hơn giữa những lời hỏi thăm",
+      "interpretation": "Có điều người thân ngại nói trước cả nhà vì sợ mang tiếng kể công. Trong lúc hỏi han nhau thường ngày, bạn lại dễ nghe được phần vất vả họ vẫn âm thầm gánh và hiểu vì sao họ mong có người san sẻ."
+    },
+    {
+      "position": 3,
+      "title": "Lần đầu chia việc nhà chưa thuận vẫn còn đường thu xếp",
+      "interpretation": "Khi mới chia nhau việc chăm lo cho gia đình, có phần tưởng nhẹ lại chiếm rất nhiều thời gian. Nếu mỗi người đều chịu nhìn lại phần mình và hiểu thêm sức của người khác, cả nhà còn cơ hội thu xếp cho vừa sức nhau."
+    },
+    {
+      "position": 4,
+      "title": "Giữa bất hòa trong nhà, ai giữ được lòng tin của bạn?",
+      "interpretation": "Khi thấy mình lẻ loi giữa người thân, bạn dễ tìm đến người đứng về phía mình. Điều đáng quý ở người bạn chọn để giãi bày là họ biết giữ kín chuyện riêng của bạn và vẫn đối xử công bằng với người đang bất hòa với bạn."
+    },
+    {
+      "position": 5,
+      "title": "Chừa chỗ cho người thân đỡ đần theo cách của họ",
+      "interpretation": "Người thân muốn đỡ đần nhưng lại không quen nếp bạn vẫn làm. Khi họ có lòng và đủ sức lo liệu, để họ tự thu xếp phần việc ấy theo cách riêng cũng là cách bạn đón nhận sự quan tâm của họ."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để thành kiến biến lời hỏi thăm thành lời can thiệp",
+      "interpretation": "Nếu đã quen nghĩ người nhà luôn muốn quyết thay, bạn dễ bực ngay khi họ hỏi chuyện riêng. Khi hiểu họ chỉ muốn biết bạn có cần giúp và vẫn tôn trọng quyết định của bạn, việc chia sẻ chuyện nhà có thể lại trở nên tự nhiên."
+    }
+  ],
+  "source": {
+    "file": "38-hoa-trach-khue.json",
+    "reflectionQuestionId": 38,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ chữ tín với những khoản tiền người khác đang trông đợi",
+    "coreMeaning": "Khi bạn hứa góp một khoản tiền, người khác có thể dựa vào đó mà nhận thêm nghĩa vụ. Nếu khoản bạn định góp còn phụ thuộc vào nguồn thu chưa chắc chắn, họ cần biết điều ấy trước khi quyết định. Sự sòng phẳng bắt đầu từ việc nói thật về khả năng của mình và chịu trách nhiệm về phần tiền đã cam kết.",
+    "shadow": "Muốn người khác yên tâm bỏ tiền cùng mình, bạn dễ nói chắc về phần thu mà lướt qua khả năng thiếu hụt. Nếu tính toán sai, người tin lời bạn có thể phải bù vào một khoản mà họ chưa từng đồng ý gánh.",
+    "distilledWisdom": "Lời hứa góp tiền đáng tin khi bạn nói đúng khả năng và gánh đúng phần đã nhận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ khoản tiền bạn đưa có cần hoàn lại hay không.",
+      "interpretation": "Nếu bạn mong nhận lại tiền mà lại nói cứ cầm lấy cho yên lòng, người nhận dễ coi đó là khoản được cho. Họ cần hiểu đúng ý bạn để cân nhắc liệu mình có đủ sức hoàn lại trước khi dùng tiền."
+    },
+    {
+      "position": 2,
+      "title": "Sự sòng phẳng dễ được đáp lại từ những khoản chênh lệch nhỏ.",
+      "interpretation": "Khi bạn chủ động trả lại phần tiền được chia thừa dù không ai đòi, người cùng góp thấy rằng bạn giữ đúng thỏa thuận cả lúc có lợi cho mình. Họ cũng dễ tự giác báo lại khi phần thiệt rơi vào bạn."
+    },
+    {
+      "position": 3,
+      "title": "Hết hào hứng vẫn còn phần chi phí bạn đã nhận.",
+      "interpretation": "Một khoản chi chung có thể không còn khiến bạn hào hứng như lúc đầu. Nếu người khác đã bỏ tiền dựa trên phần bạn hứa góp, đổi ý lúc này không xóa đi trách nhiệm của bạn với chi phí đã phát sinh."
+    },
+    {
+      "position": 4,
+      "title": "Rút khỏi một khoản góp chung cũng cần giữ chữ tín.",
+      "interpretation": "Khi một nghĩa vụ mới buộc bạn phải dành tiền cho việc khác, nói rõ thời điểm ngừng góp giúp những người còn lại tính lại phần chi của họ. Rút tiền chỉ để hưởng lợi riêng trong khi đẩy phần thiếu cho người khác dễ làm mất lòng tin."
+    },
+    {
+      "position": 5,
+      "title": "Thỏa thuận chia tiền phải đứng vững cả khi có thiệt hại.",
+      "interpretation": "Người cùng góp dễ yên tâm khi ai cũng có tiếng nói trong việc chia lợi và chịu thiệt. Giữ đúng thỏa thuận cả lúc phần thiệt rơi vào mình giúp bạn giữ được lòng tin mà không cần viện tình thân để đòi người khác nhượng bộ."
+    },
+    {
+      "position": 6,
+      "title": "Lời bảo đảm về tiền cần được chứng minh bằng khoản thực trả.",
+      "interpretation": "Bạn có thể rất tin vào nguồn thu sắp tới, nhưng người đang chờ tiền còn có những khoản phải chi đúng hạn. Điều chứng thực lời hứa của bạn là số tiền thực sự đến tay họ vào ngày đã hẹn."
+    }
+  ],
+  "source": {
+    "file": "61-phong-trach-trung-phu.json",
+    "reflectionQuestionId": 61,
+    "editorialVersion": "1.1"
+  }
+}

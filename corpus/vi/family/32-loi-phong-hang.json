@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp chăm nom khi cuộc sống mỗi người đổi khác",
+    "coreMeaning": "Có những việc trong nhà lâu nay cứ đến lúc là bạn lo, chẳng ai phải nhắc. Khi hoàn cảnh thay đổi, điều quý nhất trong nếp ấy là người thân vẫn biết lúc cần họ có thể cậy vào bạn việc gì. Có khi bạn làm ít hơn trước, nhưng phần đã nhận vẫn được lo đến nơi, kể cả những hôm bạn bận.",
+    "shadow": "Vì sợ người nhà nghĩ mình bớt quan tâm, bạn cứ cố lo đủ mọi việc như xưa. Đến khi hụt sức, việc nào bạn cũng chỉ làm được một phần, người thân lại phải để mắt đến cả những chuyện họ tưởng đã có bạn lo.",
+    "distilledWisdom": "Nếp nhà có thể đổi mà người thân vẫn biết việc gì cứ đến lúc là có bạn lo."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp mới trong nhà chưa thể thành quen ngay",
+      "interpretation": "Khi cả nhà vừa thống nhất cách chia việc, bạn dễ coi một lần quên là dấu hiệu người thân thiếu trách nhiệm. Vội giành lại phần ấy khiến họ ít có dịp tập nhớ và tự lo cho trọn."
+    },
+    {
+      "position": 2,
+      "title": "Đỡ đần người thân vừa với sức họ lúc này",
+      "interpretation": "Thấy người thân có hôm tự lo được, bạn chưa cần rút hẳn sự giúp đỡ. Cứ làm thay như cũ lại dễ lấy mất phần họ muốn tự làm. Mức đỡ đần phù hợp còn tùy sức họ duy trì được qua nhiều ngày."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chỉ nhận phần việc nhà lúc thuận tiện",
+      "interpretation": "Nếu cứ có việc riêng hấp dẫn hơn là bạn để người thân gánh thay, họ vẫn phải chừa sẵn thời gian cho phần bạn đã nhận. Một hôm bạn làm hết việc nhà khó khiến họ yên tâm nghỉ vào những lần sau."
+    },
+    {
+      "position": 4,
+      "title": "Có việc bạn làm mãi mà người thân vẫn tất bật",
+      "interpretation": "Bạn có thể tốn nhiều công vun vén những việc người nhà vốn tự thu xếp được. Nếu phần khiến họ thường xuyên phải bỏ dở việc riêng vẫn chẳng ai đỡ, công bạn bỏ thêm ít giúp họ được thảnh thơi."
+    },
+    {
+      "position": 5,
+      "title": "Khi người được giao lo việc nhà cần tự quyết",
+      "interpretation": "Nếp chung giúp mỗi người biết mình phải lo phần nào. Khi nhu cầu của người bạn chăm sóc thay đổi, có những việc cả nhà đã giao bạn toàn quyền thu xếp. Cứ chờ cả nhà nhắc từng việc dễ khiến người cần chăm phải đợi."
+    },
+    {
+      "position": 6,
+      "title": "Lo việc nhà không xuể nên cứ chia đi chia lại",
+      "interpretation": "Vừa giao việc cho người thân, bạn đã sợ họ quên nên chuyển sang người khác. Cứ đổi người lo trước khi ai kịp quen phần mình, cả nhà dễ rơi vào cảnh việc nào cũng có người hỏi mà chẳng rõ ai làm."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "1.1"
+  }
+}

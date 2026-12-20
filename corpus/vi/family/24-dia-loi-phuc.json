@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để người nhà lại tìm đến nhau khi cần",
+    "coreMeaning": "Khi chuyện nhờ vả trong nhà dần thành chuyện ngại mở lời, mỗi người dễ quen với việc có khó khăn cũng tự xoay xở. Có khi tình thân ấm lại từ một việc rất nhỏ bạn nhận đỡ đúng lúc người nhà cần. Điều đáng gây dựng lại là sự tin cậy để người gặp khó dám lên tiếng và người giúp cũng nói được mình lo đến đâu.",
+    "shadow": "Bạn dễ nhớ những ngày cả nhà quây quần mà quên mất ai đã phải lo toan để mọi người có mặt đông đủ. Khôi phục nguyên nếp cũ đôi khi khiến chính người bạn muốn gần gũi lại phải tất bật phục vụ cả nhà.",
+    "distilledWisdom": "Khi người trong nhà lại dám nhờ nhau cả những chuyện khó nói, tình thân đã bắt đầu ấm lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trả lại tiếng nói cho người bạn vừa quyết thay",
+      "interpretation": "Nếu lỡ nhận lời thay người thân, bạn còn kịp hỏi ý họ khi cả nhà chưa thu xếp theo lời bạn. Một câu đính chính sớm giúp họ được tự chọn mà không mang tiếng làm lỡ việc chung."
+    },
+    {
+      "position": 2,
+      "title": "Tìm lại niềm vui khi góp sức với gia đình",
+      "interpretation": "Vì áy náy đã có lúc ít đỡ đần, bạn dễ nhận hết việc nhà về mình. Nhớ lại niềm vui khi mỗi người góp một tay giúp bạn tìm được phần việc vừa sức mà vẫn muốn làm lâu dài."
+    },
+    {
+      "position": 3,
+      "title": "Vì sao việc nhà cứ quay về tay bạn?",
+      "interpretation": "Nếu đã nhiều lần chia việc rồi lại làm thay, bạn cần nhìn vào lúc mình bắt đầu sốt ruột. Có khi người thân vẫn lo được theo cách riêng. Nhận ra điều ấy giúp bạn bớt giành lại phần việc vừa giao."
+    },
+    {
+      "position": 4,
+      "title": "Nối lại lời hỏi han khi cả nhà còn giữ ý",
+      "interpretation": "Có những lúc ai trong nhà cũng chờ người kia hỏi han trước vì sợ mình xuống nước là nhận hết lỗi về phần mình. Dù chỉ mình bạn lên tiếng, một lời thăm hỏi vẫn nói đúng lòng bạn còn thương và lo cho người thân."
+    },
+    {
+      "position": 5,
+      "title": "Nhận lại việc nhà là nhận cả phần ghi nhớ",
+      "interpretation": "Nếu đã hứa đỡ đần mà mỗi lần đến việc người thân vẫn phải nhắc, bạn mới chỉ gánh giúp họ một phần. Lời hứa ấy đáng tin dần khi đến lượt bạn, cả nhà yên tâm lo chuyện khác."
+    },
+    {
+      "position": 6,
+      "title": "Khi người thân đã tự lo được mà bạn vẫn quyết thay",
+      "interpretation": "Từng có lúc người nhà cần bạn lo liệu mọi việc. Nếu họ đã đủ sức tự thu xếp mà bạn vẫn gạt ý họ đi vì sợ mình hết quan trọng, chính cách chăm sóc từng rất cần thiết lại cản họ tự lập."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để người khác thấy rõ giá trị công việc bạn làm",
+    "coreMeaning": "Bạn làm tốt một việc nhưng người cần dùng kết quả ấy lại không biết nó giúp họ giải quyết được gì. Đó là lúc bạn cần chăm chút cách trình bày. Một lời giải thích sáng rõ giúp người khác nhận ra chỗ khó bạn đã tháo gỡ, hiểu phần nào đã xong và biết họ có thể dựa vào kết quả ấy đến đâu.",
+    "shadow": "Khi được khen vì nói chuyện thuyết phục, bạn dễ dành thêm công sức cho phần người khác sẽ thấy ngay. Nếu phần khó nhất của công việc vẫn còn bỏ ngỏ, người tin vào lời bạn lại phải gánh lấy phần khó ấy.",
+    "distilledWisdom": "Cách trình bày tốt giúp người dùng kết quả hiểu đúng cả giá trị lẫn giới hạn của nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cách làm đơn giản cũng cho thấy tay nghề",
+      "interpretation": "Khi một cách làm gọn đã đáp ứng yêu cầu, thêm nhiều công đoạn để người khác thấy việc của bạn khó đến đâu chỉ khiến họ vất vả hơn khi tiếp nhận phần việc ấy."
+    },
+    {
+      "position": 2,
+      "title": "Điều bạn nhấn mạnh cần có kết quả làm căn cứ",
+      "interpretation": "Một kết quả tốt trong phạm vi hẹp vẫn đáng ghi nhận. Khi bạn nói rõ điều kiện nào giúp mình làm được như vậy, người cùng làm mới biết họ có thể trông đợi điều gì ở những lần sau."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để lời khen làm thay đổi chuẩn làm việc",
+      "interpretation": "Nếu thường được khen là nhanh, bạn dễ ngại lên tiếng khi một việc cần thêm thời gian để làm cho đúng. Chất lượng bạn đã nhận trách nhiệm bảo đảm vẫn quan trọng hơn tiếng khen lần này."
+    },
+    {
+      "position": 4,
+      "title": "Một lời góp ý vụng về vẫn đáng được xem xét",
+      "interpretation": "Người chỉ ra chỗ chưa ổn trong công việc đôi khi nói thiếu khéo. Trước khi cho rằng họ muốn hạ thấp bạn, hãy xem điều họ nêu có giúp bạn tránh một sai sót thực sự hay không."
+    },
+    {
+      "position": 5,
+      "title": "Lời cảm ơn quý ở chỗ ghi nhận đúng công sức",
+      "interpretation": "Có những đóng góp chỉ người làm cùng mới nhận ra. Khi bạn nói rõ ai đã giúp mình vượt qua chỗ khó nào, một lời cảm ơn ngắn cũng đủ để người ấy biết công sức của họ được nhìn nhận."
+    },
+    {
+      "position": 6,
+      "title": "Uy tín hiện ra trong cách bạn giữ lời",
+      "interpretation": "Khi những gì bạn nhận làm và những gì bạn giao lại khớp nhau qua nhiều lần, người khác có căn cứ để tin bạn. Bạn không cần tô đậm vai trò của mình trong từng kết quả chung."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "1.1"
+  }
+}

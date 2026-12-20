@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Việc cứ phải làm lại dù bạn đã bỏ thêm công",
+    "coreMeaning": "Khi bạn làm đi làm lại mà kết quả vẫn vướng ở cùng một chỗ, thêm giờ làm chỉ có ích nếu bạn đã biết lần này mình sẽ làm khác đi thế nào. Có việc cần quay lại làm cho chắc từ đầu. Có việc chỉ tiến được khi bạn tìm đúng người hiểu phần mà mình còn lúng túng.",
+    "shadow": "Vì đã hứa sẽ làm xong, bạn ngại nói ra điều mình chưa giải quyết được. Càng cố âm thầm bù bằng công sức, bạn càng để người trông vào kết quả ấy có ít thời gian hơn để cùng bạn tìm cách khác.",
+    "distilledWisdom": "Việc cứ phải làm lại cho bạn biết cần sửa cách làm hay cần thêm người có kinh nghiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Từ chối nhận thêm khi lời hẹn cũ đã khó giữ",
+      "interpretation": "Khi biết rõ nhận thêm việc sẽ khiến mình lỡ hẹn với người đang chờ, bạn có lý do để dừng. Nỗi ngại bị đánh giá là kém năng lực dễ khiến bạn hứa nhiều hơn mức mình làm được."
+    },
+    {
+      "position": 2,
+      "title": "Phần việc khó vẫn có người trông vào bạn",
+      "interpretation": "Có những việc dù ít mang lại lợi ích riêng, bạn vẫn cần làm đến nơi vì người khác dựa vào đó để hoàn thành phần của họ. Trách nhiệm ấy có giới hạn ở phần bạn đã nhận, kể cả khi bạn đủ sức làm thay."
+    },
+    {
+      "position": 3,
+      "title": "Trở lại với phần việc còn dang dở",
+      "interpretation": "Nếu mỗi việc mới đều buộc bạn phải quay lại chữa cùng một thiếu sót cũ, phần việc dở dang ấy đáng được ưu tiên. Làm cho chắc chỗ mà những việc khác dựa vào giúp bạn bớt mất công sửa về sau."
+    },
+    {
+      "position": 4,
+      "title": "Tìm người làm được phần bạn còn thiếu",
+      "interpretation": "Khi công việc đòi hỏi một khả năng bạn chưa có, tự xoay xở dễ khiến bạn chỉ nghĩ ra những cách quen thuộc. Người thành thạo phần ấy có thể cùng bạn tìm ra cách làm mà cả hai đều góp được sở trường."
+    },
+    {
+      "position": 5,
+      "title": "Người giỏi nhìn vào cách bạn nhận trách nhiệm",
+      "interpretation": "Khi bạn đứng ra lo một việc khó, người đủ sức giúp thường muốn biết ai sẽ chịu trách nhiệm nếu kết quả không như ý. Những lần bạn nhận phần sai của mình và ghi nhận đúng công người khác cho họ lý do để tự nguyện góp sức."
+    },
+    {
+      "position": 6,
+      "title": "Hỏi người hiểu nghề khi cách làm đã bế tắc",
+      "interpretation": "Khi cách làm quen thuộc không còn cho ra kết quả cần thiết, điều đáng giữ là lời hứa về chất lượng công việc. Một người từng giải quyết việc tương tự có thể giúp bạn nhận ra khâu nào nên bỏ hẳn để giữ được lời hứa ấy."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "1.1"
+  }
+}

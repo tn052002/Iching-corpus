@@ -1,0 +1,61 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Trí tuệ của sự chờ đợi",
+    "artwork": "05.webp",
+    "naturalImage": "Mây nước tụ trên trời, báo hiệu cơn mưa nhưng chưa đổ xuống.",
+    "symbolicInterpretation": "Mây đã tụ nhưng mưa chưa xuống. Dù nóng lòng đến đâu, con người cũng không thể khiến mưa rơi theo ý muốn.",
+    "coreMeaning": "Có những việc cần thời gian để điều kiện chín muồi. Chờ đợi có thể là một lựa chọn chủ động khi ta dùng thời gian ấy để chuẩn bị và giữ vững phương hướng.",
+    "shadow": "Nhưng có người chờ vì sợ thất bại hoặc không muốn chịu trách nhiệm. Sự khác biệt giữa kiên nhẫn và trì hoãn nằm ở mục đích và cách sử dụng thời gian.",
+    "distilledWisdom": "Chờ đợi sáng suốt là giữ vững phương hướng, chuẩn bị điều cần thiết và không để nỗi bất an quyết định hành động."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ khoảng cách với hiểm nguy",
+      "interpretation": "Một người chưa đủ nguồn lực để bắt đầu dự án lớn có thể dành thời gian học hỏi. Một người đứng trước thay đổi quan trọng nên kiểm tra những điều kiện thiết yếu trước khi quyết định. Biết giữ khoảng cách với nguy hiểm khi chưa cần đối diện không phải yếu đuối, mà là sự thận trọng có cơ sở."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để lời bàn tán làm lệch hướng",
+      "interpretation": "Điều quan trọng là phân biệt lời bàn tán thiếu căn cứ với những cảnh báo đáng suy xét. Sự kiên định không phải là không nghe ai, mà là biết lắng nghe mà không để mọi ý kiến làm mình mất phương hướng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tự đưa mình vào nguy hiểm",
+      "interpretation": "Có những nguy cơ xuất hiện từ chính cách ta lựa chọn vị trí và thời điểm hành động. Trước khi trách hoàn cảnh khó khăn, hãy xem mình có đang tiến quá gần điều chưa đủ khả năng đối diện hay không."
+    },
+    {
+      "position": 4,
+      "title": "Bình tĩnh tìm lối thoát",
+      "interpretation": "Có những lúc rút lui giúp tránh tổn thất lớn hơn. Có những vấn đề cần tạm ngừng tranh luận để tìm cách giải quyết an toàn. Khi tình thế trở nên nguy cấp, bảo toàn điều cốt lõi quan trọng hơn việc cố chứng minh mình không chịu lùi bước."
+    },
+    {
+      "position": 5,
+      "title": "An nhiên khi chưa đến thời",
+      "interpretation": "Ngay cả khi những mục tiêu lớn chưa thành, con người vẫn có thể sống trọn vẹn với hiện tại mà không né tránh trách nhiệm. Biết chờ không chỉ là giữ lòng kiên nhẫn, mà còn là không đánh mất cuộc sống hiện tại vì một tương lai chưa đến."
+    },
+    {
+      "position": 6,
+      "title": "Đón nhận điều không nằm trong dự tính",
+      "interpretation": "Con người có thể chuẩn bị rất kỹ nhưng cuộc sống vẫn đem đến những hoàn cảnh không thể lường hết. Một cơ hội có thể đến từ nơi ta không ngờ. Một người từng xa lạ có thể trở thành cộng sự quan trọng. Một thay đổi bất ngờ có thể mở ra hướng đi mới. Sự chuẩn bị giúp ta sẵn sàng."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.md",
+    "sha256": "44cb4ff095bbc11fff634fe12f26b72b61c6af1baffafea736306848e7f34b56"
+  }
+}

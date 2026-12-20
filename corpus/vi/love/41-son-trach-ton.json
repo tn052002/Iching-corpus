@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt những lần phải chứng minh mình yêu nhau",
+    "coreMeaning": "Nếu mỗi lần một người bận, người kia lại cần một lời giải thích thật dài mới yên lòng, cả hai dễ dành hết thời gian bên nhau để chứng minh tình cảm. Khi bạn bớt đòi hỏi người ấy phải trấn an mình, họ có thêm dịp kể về những điều đang khiến họ vui hay lo lắng. Chính những câu chuyện ấy giúp bạn hiểu người mình thương.",
+    "shadow": "Bạn dễ gọi việc thôi nói ra mong muốn của mình là biết điều. Khi chỉ một người phải bớt nhu cầu để cả hai khỏi bất hòa, vẻ êm ấm bên ngoài che mất nỗi tủi thân của người vẫn luôn nhường.",
+    "distilledWisdom": "Điều đáng bớt là những phép thử tình yêu, còn nhu cầu được yêu thương vẫn cần được nói ra."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ở bên người ấy mà vẫn giữ được lời mình đã hứa",
+      "interpretation": "Khi người bạn thương cần bạn ở bên, bạn dễ gác lại mọi việc riêng để họ thấy mình được yêu. Một khoảng thời gian bạn dành trọn cho người ấy đáng quý hơn lời hứa luôn có mặt mà bạn phải thất hẹn với bao người mới giữ được."
+    },
+    {
+      "position": 2,
+      "title": "Bạn vẫn có thể yêu thương mà không quyết định thay",
+      "interpretation": "Trước một lựa chọn khó của người ấy, bạn dễ nhận luôn phần quyết định để họ đỡ lo. Chia sẻ điều bạn từng trải và lắng nghe điều họ muốn cũng đủ để họ thấy có người bên cạnh mà vẫn được tự chọn."
+    },
+    {
+      "position": 3,
+      "title": "Sự gần gũi cần nhiều hơn vài phút chú ý",
+      "interpretation": "Khi bạn cố giữ mọi cuộc trò chuyện khỏi nguội đi, người thực sự hợp với bạn có khi chỉ nhận được vài lời vội vã. Bớt những cuộc gặp vì nể nang giúp bạn có những khoảng riêng đủ dài để hai người hiểu nhau sâu hơn."
+    },
+    {
+      "position": 4,
+      "title": "Thôi dùng sự lạnh nhạt để dò lòng nhau",
+      "interpretation": "Nếu bạn cố tình xa cách để xem người ấy có tìm đến mình, họ khó biết lúc nào bạn cần được gần gũi, lúc nào bạn muốn ở một mình. Nói thật nỗi nhớ giúp cả hai bớt phải dè chừng mỗi lần muốn đến gần."
+    },
+    {
+      "position": 5,
+      "title": "Đón nhận sự quan tâm dù cách bày tỏ khác mong đợi",
+      "interpretation": "Khi chỉ chờ đúng một câu dỗ dành, bạn dễ bỏ qua việc người ấy đã dành thời gian ngồi nghe mình. Bớt khắt khe về cách thể hiện giúp bạn nhận ra sự chăm sóc nào thực sự làm mình thấy được yêu."
+    },
+    {
+      "position": 6,
+      "title": "Dành sự quan tâm cho ước muốn riêng của người ấy",
+      "interpretation": "Khi hai người đã thôi so đo ai quan tâm đến ai nhiều hơn, bạn đâu cần yêu ít đi. Sự ân cần từng dành để chứng minh tình yêu giờ có thể giúp người ấy vững lòng theo đuổi điều họ vẫn ấp ủ."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "1.1"
+  }
+}

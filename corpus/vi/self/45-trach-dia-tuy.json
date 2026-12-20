@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn được là mình đến đâu giữa mọi người?",
+    "coreMeaning": "Ở bên những người coi trọng sự chân thành, bạn dễ nói ra cả những cảm xúc mình thường giấu. Bạn cũng góp phần tạo nên lòng tin ấy qua cách đón nhận một người đang buồn giữa lúc ai nấy đều vui. Khi tâm trạng mỗi người mỗi khác, sự gần gũi càng cần đến khả năng lắng nghe nhau.",
+    "shadow": "Bạn dễ nhầm cảm giác phấn chấn bên một người mình ngưỡng mộ với sự thoải mái được là chính mình. Nếu cứ nhìn nét mặt người ấy để biết mình nên vui hay buồn, lâu dần bạn khó nhận ra cảm xúc thật của bản thân.",
+    "distilledWisdom": "Lòng tin đủ vững khi cả bạn lẫn người bên cạnh đều có thể nói mình đang buồn giữa một cuộc vui."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi một lời bàn khiến bạn mất tự nhiên",
+      "interpretation": "Càng muốn hòa nhập, bạn càng dễ nghe một lời nhận xét vu vơ thành lời chê nhắm vào mình. Trước khi thu mình lại, điều đáng dựa vào là cách mọi người trực tiếp đối xử với bạn khi bạn bộc lộ điều mình nghĩ."
+    },
+    {
+      "position": 2,
+      "title": "Một cử chỉ nhỏ giúp bạn bớt dè chừng",
+      "interpretation": "Khi bạn ngập ngừng kể một điều khó nói, có người vẫn kiên nhẫn chờ bạn nói hết. Chính những lần được lắng nghe như thế giúp bạn dần tin rằng mình có thể bộc lộ sự lúng túng mà vẫn được tôn trọng."
+    },
+    {
+      "position": 3,
+      "title": "Càng cố hòa vào đám đông càng thấy lạc lõng",
+      "interpretation": "Bạn cười theo mọi người và góp chuyện rất tự nhiên, nhưng lúc về lại thấy cô đơn. Nếu suốt buổi bạn chỉ nói những điều dễ được tán thành, phần con người bạn mong được thấu hiểu nhất vẫn chưa có dịp xuất hiện."
+    },
+    {
+      "position": 4,
+      "title": "Ảnh hưởng của người bạn ngưỡng mộ hiện rõ khi bạn mắc lỗi",
+      "interpretation": "Có người khiến bạn hào hứng đến mức muốn làm theo mọi điều họ nói. Muốn hiểu họ ảnh hưởng đến mình ra sao, hãy nhìn vào lúc bạn mắc lỗi. Bạn bình tĩnh nhận ra điều cần sửa hay chỉ thấy mình đáng trách vì làm họ thất vọng?"
+    },
+    {
+      "position": 5,
+      "title": "Dám nhận sai cả khi được mọi người nể trọng",
+      "interpretation": "Khi đã quen được hỏi ý kiến, bạn dễ coi sự tán thành là bằng chứng mình luôn nhìn đúng. Người khác có lý do để tin vào sự thành thật của bạn khi bạn vẫn nhận ra và nói rõ chỗ mình sai, kể cả lúc sợ mất mặt."
+    },
+    {
+      "position": 6,
+      "title": "Đừng lấy việc hết buồn làm thước đo trưởng thành",
+      "interpretation": "Khi rời xa những người từng cho mình cảm giác thuộc về, bạn có thể bật khóc vì một kỷ niệm rất nhỏ. Thừa nhận mình còn nhớ họ cũng là một cách thành thật với tình cảm của chính mình."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "1.1"
+  }
+}

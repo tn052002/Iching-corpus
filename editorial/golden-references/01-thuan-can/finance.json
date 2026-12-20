@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chủ động gây dựng năng lực tài chính",
+    "coreMeaning": "Muốn cải thiện tài chính, hãy bắt đầu từ khả năng tạo ra giá trị của mình. Nâng cao chuyên môn, phát triển nguồn thu và tìm kiếm những cơ hội phù hợp với năng lực thực tế. Nền tảng tài chính vững chắc được gây dựng qua khả năng kiếm tiền, quản lý tiền và duy trì thành quả lâu dài.",
+    "shadow": "Một vài thành công có thể khiến bạn tin rằng mình đủ khả năng kiểm soát mọi rủi ro. Khi tham vọng tăng nhanh hơn năng lực tài chính, bạn dễ vay mượn quá mức, mở rộng quá sớm hoặc đặt quá nhiều tiền vào một cơ hội.",
+    "distilledWisdom": "Hãy phát triển khả năng tạo ra của cải trước khi gia tăng những rủi ro mình phải gánh chịu."
+  },
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hãy tích lũy đủ trước khi tính chuyện mở rộng.",
+      "interpretation": "Khi nguồn lực còn hạn chế hoặc chưa hiểu rõ cơ hội trước mắt, hãy ưu tiên củng cố nền tảng tài chính. Một quyết định quá sớm có thể tiêu hao những gì bạn đã vất vả tích lũy."
+    },
+    {
+      "position": 2,
+      "title": "Hãy biến năng lực thành nguồn thu.",
+      "interpretation": "Một kỹ năng, kinh nghiệm hoặc mối quan hệ nghề nghiệp có thể mở ra cơ hội kiếm tiền. Hãy chủ động tìm hiểu nhu cầu thực tế và học hỏi những người đã có kinh nghiệm trong lĩnh vực ấy."
+    },
+    {
+      "position": 3,
+      "title": "Kiếm được tiền vẫn cần biết mình đang mất tiền ở đâu.",
+      "interpretation": "Hãy thường xuyên kiểm tra dòng tiền, các khoản chi và nghĩa vụ tài chính. Thu nhập tăng có thể che khuất những khoản thất thoát hoặc những rủi ro đang âm thầm tích tụ."
+    },
+    {
+      "position": 4,
+      "title": "Trước một cơ hội lớn, hãy tính cả khả năng thất bại.",
+      "interpretation": "Khi cân nhắc đầu tư, kinh doanh hoặc thay đổi nguồn thu, hãy xác định rõ số tiền có thể mất và khả năng phục hồi nếu kế hoạch không thành. Chỉ tiến xa trong giới hạn mình có thể chịu đựng."
+    },
+    {
+      "position": 5,
+      "title": "Hãy dùng nguồn lực hiện có để tạo ra giá trị lâu dài.",
+      "interpretation": "Khi tài chính đã vững vàng hơn, hãy phân bổ nguồn lực một cách có trách nhiệm. Ưu tiên những khoản giúp củng cố năng lực, duy trì nguồn thu và bảo vệ cuộc sống của những người phụ thuộc vào bạn."
+    },
+    {
+      "position": 6,
+      "title": "Tham vọng quá mức có thể lấy đi thành quả đã có.",
+      "interpretation": "Sau một giai đoạn thuận lợi, ham muốn kiếm thêm thường khiến con người xem nhẹ rủi ro. Hãy biết dừng việc mở rộng khi lợi ích tăng thêm không còn tương xứng với những gì bạn đặt vào nguy hiểm."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết dừng cuộc hơn thua trong lòng mình",
+    "coreMeaning": "Khi một lời nhận xét cứ trở đi trở lại trong đầu, bạn dễ dành cả ngày tìm cách chứng minh người kia đã hiểu sai mình. Nếu nghĩ thêm chỉ khiến bạn thêm ấm ức mà chẳng hiểu rõ hơn cách mình đã cư xử, đã đến lúc rời cuộc tranh cãi ấy. Bạn vẫn còn quyền chọn điều gì đáng để mình bận tâm.",
+    "shadow": "Bạn sợ thôi tự bênh vực nghĩa là thừa nhận mọi lời chê đều đúng. Nhưng gạt hết những gì khó nghe để khỏi chạm vào lòng tự ái cũng khiến bạn bỏ qua phần mình thực sự cần nhìn lại.",
+    "distilledWisdom": "Bạn đã nghĩ đủ khi nhận ra phần mình cần sửa mà chẳng cần thắng cuộc tranh luận trong đầu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội thanh minh khi bạn còn đang tự ái",
+      "interpretation": "Khi chưa tách được điều mình nghe khỏi cảm giác bị coi thường, bạn dễ phản ứng với cả những ý người kia chưa hề nói. Cố giải thích cho bằng được trong cơn ấm ức dễ khiến bạn nói thêm những lời phải ân hận."
+    },
+    {
+      "position": 2,
+      "title": "Thôi tự trách vẫn cần thành thật với mình",
+      "interpretation": "Bạn có thể ngừng dằn vặt mà vẫn thừa nhận một lần mình đã cư xử thiếu công bằng. Điều đáng giữ là khả năng nhìn thẳng vào hành vi của mình, kể cả khi chẳng còn ai nhắc bạn về chuyện đó."
+    },
+    {
+      "position": 3,
+      "title": "Phân biệt nhu cầu hiểu mình với mong muốn được bênh vực",
+      "interpretation": "Nếu đã hiểu vì sao mình phản ứng như vậy mà chỉ thấy yên khi có người bênh, điều níu bạn lại là nhu cầu được công nhận. Càng trông vào sự đồng tình, bạn càng khó tin vào nhận xét của chính mình."
+    },
+    {
+      "position": 4,
+      "title": "Từ bỏ một thói quen mà không khinh ghét mình",
+      "interpretation": "Một cách phản ứng từng giúp bạn đỡ tủi thân có thể khiến bạn xa cách với người khác hôm nay. Bạn dễ từ bỏ thói quen ấy hơn khi hiểu vì sao mình từng cần đến nó và vẫn dành cho mình sự cảm thông."
+    },
+    {
+      "position": 5,
+      "title": "Lùi lại khi bạn còn chọn được lời mình nói",
+      "interpretation": "Khoảnh khắc bạn bắt đầu lục tìm điểm yếu của người khác để đáp trả là lúc đáng dừng lại. Bạn vẫn còn đủ tỉnh táo để nhận ra mình đang muốn làm họ đau và quyết định có nên tiếp tục đối đáp."
+    },
+    {
+      "position": 6,
+      "title": "Cuộc tranh cãi kết thúc khi lòng bạn thôi đối đáp",
+      "interpretation": "Dù đã im lặng từ lâu, bạn vẫn có thể mải nghĩ ra những câu đáp sắc hơn để giành phần thắng. Dấu hiệu bạn đã thực sự buông là khi nhớ lại chuyện ấy mà chẳng còn cần sửa đoạn kết cho mình."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "1.1"
+  }
+}

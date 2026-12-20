@@ -1,0 +1,51 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chi tiêu trong mức bạn có thể duy trì",
+    "coreMeaning": "Số tiền đang có trong tay thường bao gồm cả những khoản bạn sẽ phải trả. Phần bạn thực sự được tự do sử dụng còn tùy vào thời gian số tiền ấy phải trang trải cho cuộc sống. Một mức chi hợp lý giúp bạn lo đủ những khoản đến hạn mà vẫn dành được tiền cho điều mình coi trọng.",
+    "shadow": "Bạn dễ lấy số tiền tiết kiệm được làm thước đo duy nhất cho cách quản lý tiền bạc. Nếu ngay cả những nhu cầu thiết yếu trong khả năng chi trả cũng liên tục bị gác lại, sự dè sẻn đã làm giảm chất lượng cuộc sống.",
+    "distilledWisdom": "Biết mình có thể chi bao nhiêu giúp bạn dùng tiền mà vẫn giữ trọn các cam kết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa rõ tiền còn dư, đừng vội hứa góp",
+      "interpretation": "Trước khi hứa góp tiền, bạn cần biết bao nhiêu trong số tiền đang có đã dành cho các nghĩa vụ khác. Một lời hứa dựa vào khoản thu chưa chắc đến đúng lúc dễ khiến bạn thiếu tiền khi cần thực hiện."
+    },
+    {
+      "position": 2,
+      "title": "Chậm chi cho việc cần thiết cũng có cái giá của nó",
+      "interpretation": "Khi đã dành đủ tiền cho một nhu cầu có thời hạn, bạn vẫn dễ chần chừ vì ngại thấy tiền vơi đi. Nếu để quá hạn khiến chi phí tăng lên, giữ tiền thêm ít lâu lại làm bạn tốn kém hơn."
+    },
+    {
+      "position": 3,
+      "title": "Tiếc tiền sau khi tiêu quá tay chưa đủ",
+      "interpretation": "Nếu lần nào chi theo hứng bạn cũng phải lấy tiền sinh hoạt bù vào, cảm giác tiếc nuối chỉ có ích khi làm thay đổi mức chi. Giới hạn cho những món bạn thích nằm ở số tiền còn dư sau khi đã dành đủ cho sinh hoạt."
+    },
+    {
+      "position": 4,
+      "title": "Biết phần được tiêu giúp bạn bớt đắn đo",
+      "interpretation": "Khi việc dành riêng tiền cho các khoản phải trả đã thành nếp, bạn biết phần còn lại có thể dùng đến đâu. Những khoản chi thường ngày vừa với phần ấy ít khiến bạn lo mình sẽ thiếu tiền vào lúc đến hạn."
+    },
+    {
+      "position": 5,
+      "title": "Mức dành dụm tốt là mức bạn giữ được lâu",
+      "interpretation": "Nếu bạn thường xuyên phải lấy lại tiền vừa để dành để trang trải sinh hoạt, mục tiêu tích lũy đang vượt quá phần thu nhập còn dư. Một mức vừa sức cho phép bạn tích lũy qua cả những tháng có nhiều khoản phải lo."
+    },
+    {
+      "position": 6,
+      "title": "Đừng giữ mức chi cũ bằng cách cắt cả nhu cầu thiết yếu",
+      "interpretation": "Khi chi phí sinh hoạt tăng, giữ nguyên hạn mức bằng mọi giá dễ khiến bạn phải bớt cả những thứ cần dùng. Nếu khả năng tài chính cho phép, điều chỉnh mức chi hợp lý hơn là chịu thiếu thốn chỉ để giữ đúng một con số."
+    }
+  ],
+  "source": {
+    "file": "60-thuy-trach-tiet.json",
+    "reflectionQuestionId": 60,
+    "editorialVersion": "1.1"
+  }
+}

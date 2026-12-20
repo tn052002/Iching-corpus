@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi những thay đổi của bạn được nhìn nhận",
+    "coreMeaning": "Có những thay đổi bạn âm thầm rèn luyện rất lâu mới được người khác nhận ra. Khi họ bắt đầu tin bạn đủ bình tĩnh để cùng bàn chuyện khó, bạn có dịp dùng điều đã rèn vào lúc cần đến nó nhất. Sự điềm tĩnh của bạn còn giúp người đang bối rối có đủ thời gian nói rõ điều họ muốn.",
+    "shadow": "Được khen là người biết lắng nghe dễ khiến bạn yên tâm rằng mình đã bỏ được thói quen tự vệ. Đến khi bị chạm tự ái, bạn vẫn có thể mải nghĩ cách đáp trả mà chẳng còn nghe rõ người kia đang nói gì.",
+    "distilledWisdom": "Điều bạn rèn được càng có giá trị khi nhờ đó người bên cạnh cũng thấy dễ chịu hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi người khác vẫn nhìn bạn bằng con mắt cũ",
+      "interpretation": "Bạn đã bớt nóng nảy mà vẫn có người dè chừng mỗi khi bất đồng. Cảm giác bị đánh giá oan dễ khơi lại phản ứng cũ. Nhận ra cơn bực trước khi buông lời nặng nề đã là một bước tiến đáng giữ."
+    },
+    {
+      "position": 2,
+      "title": "Bạn vẫn có thể tiến bộ khi còn bất an",
+      "interpretation": "Lo mình sẽ lại phản ứng vụng về dễ khiến bạn tránh cả những người sẵn lòng góp ý. Thành thật về điều mình còn sợ giúp bạn đón nhận sự nhắc nhở đúng lúc từ người hiểu mình."
+    },
+    {
+      "position": 3,
+      "title": "Sự tự chủ khiến người khác yên tâm trông cậy",
+      "interpretation": "Người khác tin bạn biết giữ lời khi thấy bạn vẫn làm điều đã nhận cả những hôm chẳng còn hứng thú. Chính cách bạn tự thu xếp để vượt qua sự chán nản khiến lời hứa của bạn có sức nặng."
+    },
+    {
+      "position": 4,
+      "title": "Càng muốn được nể phục, bạn càng sợ lộ điểm yếu",
+      "interpretation": "Khi được khen là vững vàng, bạn dễ chỉ kể những lần mình vượt khó để nhận thêm lời thán phục. Càng quen với cảm giác ấy, bạn càng lo bị nhìn thấy trong những lúc chính mình cũng cần được nâng đỡ."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để từng lời khen chê định đoạt sự tiến bộ",
+      "interpretation": "Nếu điều bạn đang rèn là biết nghe hết ý người khác, một lời chê vẫn có ích khi giúp bạn nhận ra lúc mình hay ngắt lời. Bớt bận lòng về việc được đánh giá ra sao, bạn dễ cảm ơn người đã chỉ ra điều ấy."
+    },
+    {
+      "position": 6,
+      "title": "Dùng sự tự chủ để sửa tính hiếu thắng",
+      "interpretation": "Bạn có thể giữ giọng rất ôn hòa mà vẫn cố dồn người khác đến chỗ phải nhận thua. Khi đã làm chủ được lời nói, điều đáng để tâm hơn là vì sao bạn vẫn cần thắng bằng được."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "1.1"
+  }
+}

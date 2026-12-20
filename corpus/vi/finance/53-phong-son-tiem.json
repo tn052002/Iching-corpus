@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khả năng xoay xở lớn dần trước khi tiền dư ra",
+    "coreMeaning": "Bạn chưa để dành được nhiều nhưng đã lo được một khoản chi lớn từng khiến mình phải vay mượn. Phần tiền dành trước qua từng lần có thu nhập đã giúp bạn chủ động khi đến hạn. Đó cũng là tiến bộ về tài chính. Mỗi nghĩa vụ bạn tự trang trải được hôm nay giúp bạn bớt phải dùng thu nhập ngày mai để trả cho hôm qua.",
+    "shadow": "Bạn dễ yên lòng vì đã chi tiêu dè sẻn suốt một thời gian dài. Nếu những khoản biết trước vẫn liên tục đẩy bạn vào cảnh thiếu tiền khi đến hạn, sự dè sẻn ấy chưa giúp bạn chủ động hơn với đồng tiền.",
+    "distilledWisdom": "Một dấu hiệu bạn đang vững hơn về tiền bạc là bớt phải vay cho những khoản đã biết trước."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lần đầu tự lo chi phí, khó tránh tính thiếu",
+      "interpretation": "Khi mới tự trang trải một khoản chi, bạn chưa chắc đã biết hết những gì phải trả kèm theo. Một lần tính hụt và vài lời chê trách không quyết định khả năng quản lý tiền của bạn. Điều đáng nhớ là phần chi phí mình đã bỏ sót."
+    },
+    {
+      "position": 2,
+      "title": "Bạn được quyền hưởng một phần thành quả tích lũy",
+      "interpretation": "Khi đã dành đủ tiền cho những khoản cần trả và giữ được phần dành cho dự định lâu dài, bạn có quyền tận hưởng một phần tiền dư. Thấy đời sống hiện tại cũng khá lên giúp bạn có thêm lý do để duy trì thói quen tích lũy."
+    },
+    {
+      "position": 3,
+      "title": "Tiền sắp phải trả không phải là tiền nhàn rỗi",
+      "interpretation": "Nếu một cơ hội đòi bạn dùng cả tiền dành cho những nghĩa vụ sắp đến hạn, chỉ cần tiền về chậm là bạn đã khó xoay xở. Khoản lợi còn chưa chắc chắn khó bù cho việc mất khả năng thanh toán đúng lúc."
+    },
+    {
+      "position": 4,
+      "title": "Dành tiền đủ dùng đến lần có thu nhập tiếp theo",
+      "interpretation": "Khi thời điểm nhận tiền thay đổi, cách chia tiền từng rất vừa vặn có thể khiến bạn thiếu trước hụt sau. Kinh nghiệm về mức chi thiết yếu vẫn còn nguyên giá trị. Điều cần tính lại là số ngày khoản tiền hiện có phải trang trải."
+    },
+    {
+      "position": 5,
+      "title": "Bớt phải rút tiền dành dụm cũng là tiến bộ",
+      "interpretation": "Nếu trước đây bạn thường xuyên phải rút hết tiền dành dụm để bù vào sinh hoạt, việc giữ lại được một phần qua nhiều kỳ đã có ý nghĩa. Kiên nhẫn tích lũy có cơ sở khi khoảng thiếu hụt thực sự thu hẹp dần."
+    },
+    {
+      "position": 6,
+      "title": "Giúp người khác hiểu giới hạn tài chính của chính họ",
+      "interpretation": "Người đi sau dễ nhìn vào số tiền bạn có hôm nay mà đánh giá thấp rủi ro bạn từng chịu. Khi kể rõ một lần thu nhập giảm đã ảnh hưởng đến việc trả các khoản đến hạn ra sao, bạn giúp họ tự cân nhắc sức mình."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "1.1"
+  }
+}

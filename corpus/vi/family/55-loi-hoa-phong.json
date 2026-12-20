@@ -1,0 +1,51 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi nhà vẫn yên, ai đang phải gắng sức hơn trước?",
+    "coreMeaning": "Lúc nhiều người còn đủ sức chăm lo cho gia đình, bạn có dịp san sẻ những việc vốn chỉ một người biết làm. Mọi chuyện trong nhà vẫn đâu vào đấy đôi khi là nhờ người ấy lặng lẽ bớt dần thời gian nghỉ ngơi. Chia nhau gánh vác từ khi còn dư sức giúp cả nhà giữ được nếp chăm sóc nhau khi hoàn cảnh mỗi người thay đổi.",
+    "shadow": "Bạn dễ nghĩ người thân vẫn vui lòng lo liệu vì họ chưa từng từ chối. Mỗi lần họ thu xếp ổn thỏa, cả nhà lại mặc nhiên giao thêm việc. Cứ thế, người tận tâm nhất cũng khó tìm được lúc nghỉ.",
+    "distilledWisdom": "Nếp nhà bền khi một người được nghỉ mà những người cần chăm lo vẫn có chỗ dựa."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng chăm lo theo điều người thân thực sự cần",
+      "interpretation": "Khi gặp người thân sẵn lòng góp sức, bạn có thêm cơ hội lo chu toàn một việc lớn trong nhà. Hai người dễ phối hợp lâu dài hơn khi cùng tôn trọng nguyện vọng của người được chăm sóc, dù mỗi người có sở trường riêng."
+    },
+    {
+      "position": 2,
+      "title": "Để cả nhà hiểu phần việc ít ai nhìn thấy",
+      "interpretation": "Khi mọi việc đều tươm tất, lời than bạn quá bận dễ khiến người nhà ngạc nhiên. Kể thật những gì bạn phải thu xếp từ trước để mọi người được thảnh thơi giúp họ hiểu vì sao bạn cần được đỡ đần."
+    },
+    {
+      "position": 3,
+      "title": "Khi sức có hạn, giữ phần chăm lo bạn còn kham nổi",
+      "interpretation": "Có lúc hoàn cảnh khiến bạn không thể chu toàn việc nhà như trước. Nói rõ phần cần người thay giúp bạn giữ sức cho những việc thiết yếu và có thời gian hồi phục để lại góp phần chăm lo cho gia đình."
+    },
+    {
+      "position": 4,
+      "title": "Người ít lên tiếng đôi khi thấy rõ ai đang chịu thiệt",
+      "interpretation": "Khi bạn tin việc nhà đã chia đều, một người thân có thể nhắc rằng cứ có việc đột xuất là cùng một người phải đổi kế hoạch. Lời nhận xét ấy giúp bạn nhìn ra gánh nặng khó thấy nếu chỉ đếm số việc."
+    },
+    {
+      "position": 5,
+      "title": "Để người có khả năng lo việc nhà được tự quyết",
+      "interpretation": "Nếu mọi việc lớn nhỏ đều phải theo ý bạn, người thân dù giỏi thu xếp cũng ít có dịp phát huy. Lắng nghe đề nghị của họ và tin họ quyết trong phần đã nhận giúp cả nhà có thêm người biết đứng ra gánh vác."
+    },
+    {
+      "position": 6,
+      "title": "Giữ tiếng êm ấm có thể khiến người nhà xa nhau",
+      "interpretation": "Nếu bạn gạt đi mọi chuyện không vui vì sợ gia đình mang tiếng bất hòa, người thân sẽ dần ngại tìm đến bạn khi gặp khó khăn. Cả nhà càng được khen thuận hòa, mỗi người càng khó thú nhận mình cần giúp đỡ."
+    }
+  ],
+  "source": {
+    "file": "55-loi-hoa-phong.json",
+    "reflectionQuestionId": 55,
+    "editorialVersion": "1.1"
+  }
+}

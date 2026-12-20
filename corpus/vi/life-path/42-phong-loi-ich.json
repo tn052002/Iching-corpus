@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có thêm lựa chọn để sống theo điều bạn coi trọng",
+    "coreMeaning": "Khi có thêm nhiều lựa chọn, bạn dễ thấy con đường nào cũng đáng đi. Điều đáng quý ở sự tự do ấy là bạn có thể dành những năm tháng sắp tới cho một điều mình vẫn coi trọng mà trước đây chưa đủ điều kiện theo đuổi. Hướng đi ấy càng có ý nghĩa khi người đồng hành cũng có thêm cơ hội sống theo điều họ tin.",
+    "shadow": "Cứ giữ mọi ngả đường rộng mở, bạn dễ trì hoãn những cam kết cần nhiều năm mới đơm hoa kết trái. Trong lúc bạn tận hưởng quyền đổi ý, người chờ bạn quyết định có khi phải để những dự định riêng của họ nằm yên.",
+    "distilledWisdom": "Quyền lựa chọn có giá trị khi giúp bạn thực sự sống theo điều mình vẫn nói là quan trọng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biến cơ hội đổi hướng thành một lựa chọn có ý nghĩa",
+      "interpretation": "Khi hoàn cảnh cho phép bạn chọn lại cách sống, sức hấp dẫn của cái mới dễ lấn át lý do bạn muốn thay đổi. Một cơ hội đáng nắm lấy khi nhờ nó, bạn có thể theo đuổi đến cùng một việc có ích mà mình hằng mong làm."
+    },
+    {
+      "position": 2,
+      "title": "Nhận sự nâng đỡ mà vẫn giữ điều mình tin",
+      "interpretation": "Khi có người mở đường cho bạn, lòng biết ơn dễ khiến bạn hứa đi xa hơn mức mình sẵn lòng. Nói rõ ngay từ đầu những giá trị bạn muốn giữ giúp người nâng đỡ bạn hiểu họ đang góp sức cho một hướng sống như thế nào."
+    },
+    {
+      "position": 3,
+      "title": "Một ngã rẽ không như ý giúp bạn xét lại cách chọn",
+      "interpretation": "Nếu từng chọn một lối sống vì được nhiều người ngưỡng mộ, bạn dễ thất vọng khi chính mình lại chẳng thấy vui. Điều đáng rút ra trước một ngã rẽ khác là phân biệt cuộc sống bạn muốn sống với hình ảnh bạn muốn người khác nhìn thấy."
+    },
+    {
+      "position": 4,
+      "title": "Cùng chọn hướng đi khi bước ngoặt ảnh hưởng đến cả hai",
+      "interpretation": "Khi lựa chọn của bạn làm thay đổi cả tương lai của người đồng hành, niềm tin họ dành cho bạn có sức nặng lớn. Nói rõ điều đáng theo đuổi và những gì mỗi người phải từ bỏ giúp cả hai cùng tìm một hướng đi có thể gắn bó lâu dài."
+    },
+    {
+      "position": 5,
+      "title": "Có những đóng góp đáng theo đuổi dù ít ai biết tên bạn",
+      "interpretation": "Một hướng sống thầm lặng vẫn có thể giúp nhiều người có cơ hội mà trước đây họ thiếu. Nếu sau nhiều năm bạn vẫn thấy công sức ấy xứng đáng ngay cả khi người hưởng lợi chẳng biết tên bạn, chính niềm vui được góp sức là lý do để bạn đi tiếp."
+    },
+    {
+      "position": 6,
+      "title": "Đừng mở rộng đường mình bằng cách thu hẹp đường người khác",
+      "interpretation": "Nếu mỗi cơ hội mới của bạn đều đòi người đồng hành gác lại dự định của họ, đến một lúc hai người khó còn chung hướng. Sự tự do bạn đang có cũng dựa vào những cam kết mà họ đã bền lòng gìn giữ."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "1.1"
+  }
+}

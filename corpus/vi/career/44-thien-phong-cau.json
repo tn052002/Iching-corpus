@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một lời mời bất ngờ đáng để bạn nhận đến đâu?",
+    "coreMeaning": "Một lời mời ngoài dự tính có thể giúp bạn nhận ra năng lực lâu nay mình ít có dịp dùng. Điều đáng cân nhắc là phần việc còn lại sau khi điều mới mẻ nhất đã làm xong. Nếu tiếp tục hợp tác, bạn cần biết mình có sẵn lòng chịu trách nhiệm về kết quả mà người khác trông đợi ở bạn hay không.",
+    "shadow": "Cảm giác được trọng dụng dễ khiến bạn nhận lời ngay khi người ta còn đang thăm dò. Bạn mới chỉ nghĩ đến việc góp một ý hay, còn người cùng làm đã tính cả phần thực hiện vào lời hứa ấy.",
+    "distilledWisdom": "Trước khi nhận việc, bạn cần hiểu người khác sẽ dựa vào lời hứa của mình để làm gì."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Việc bạn làm giúp dễ thành trách nhiệm mặc định",
+      "interpretation": "Khi bạn đứng ra giải quyết một việc ngoài phần mình phụ trách mà không nói rõ giới hạn, người khác dễ mặc nhiên giao bạn việc ấy lần sau. Càng nhiều người sắp xếp công việc dựa vào ngoại lệ này, bạn càng khó rút lui."
+    },
+    {
+      "position": 2,
+      "title": "Cách làm mới cần có thời gian chứng tỏ giá trị",
+      "interpretation": "Một cách làm vừa cho kết quả tốt trong tay bạn chưa chắc đã phù hợp để nhiều người cùng áp dụng. Giữ phạm vi thử nghiệm vừa sức giúp bạn hiểu kết quả ấy do đâu mà có trước khi người khác thay đổi cách họ làm việc."
+    },
+    {
+      "position": 3,
+      "title": "Vẫn muốn nhận thêm việc dù biết khó làm tròn",
+      "interpretation": "Có việc hấp dẫn đến mức từ chối thì tiếc, nhận thêm lại khó giữ lời với những người đang chờ bạn hoàn thành việc cũ. Nỗi tiếc nuối cho thấy bạn thích công việc ấy đến đâu, còn khả năng đảm đương lại tùy vào thời gian thực sự còn lại."
+    },
+    {
+      "position": 4,
+      "title": "Lời mời cộng tác cũng cần được đáp lại",
+      "interpretation": "Nếu bạn để người muốn cùng làm chờ mãi mà chẳng dành thời gian bàn việc, họ có lý do để tìm người khác. Đòi họ gạt lời hẹn mới sang một bên vì từng ngỏ lời với bạn chỉ làm họ thêm ngại hợp tác."
+    },
+    {
+      "position": 5,
+      "title": "Uy tín có thể mở ra việc bạn chưa từng tính đến",
+      "interpretation": "Cách bạn làm đến nơi đến chốn cả những việc ít ai để ý cho người khác biết họ có thể tin bạn ở đâu. Khi nảy sinh một nhu cầu mới, họ có thể nghĩ đến bạn. Thời điểm ấy nằm ngoài dự tính của bạn."
+    },
+    {
+      "position": 6,
+      "title": "Biết lúc nào nên khép lại cuộc bàn việc",
+      "interpretation": "Khi mỗi bên chỉ còn tìm cách bác đề nghị của bên kia, rất khó thống nhất ai sẽ chịu trách nhiệm về kết quả. Khép lại cuộc bàn bạc trước khi nhận lời giúp cả hai tránh một cam kết mà mỗi người hiểu một cách."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "1.1"
+  }
+}

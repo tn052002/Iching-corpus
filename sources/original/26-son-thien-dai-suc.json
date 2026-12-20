@@ -1,0 +1,61 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người biết tích lũy",
+    "artwork": "26.webp",
+    "naturalImage": "Trời vận động mạnh mẽ bên trong núi.",
+    "symbolicInterpretation": "Sức vận động của trời được giữ lại trong núi. Năng lực chưa bộc lộ ngay có thể được tích lũy và rèn luyện cho lúc cần thiết.",
+    "coreMeaning": "Tri thức, kinh nghiệm, nguồn lực và phẩm chất cần thời gian để trở thành năng lực thực sự. Biết kiềm giữ sức mạnh cũng là một phần của sự chuẩn bị.",
+    "shadow": "Nhưng tích lũy không phải giữ lại càng nhiều càng tốt. Nguồn lực chỉ phát huy giá trị khi được chuyển thành hành động phù hợp với hoàn cảnh.",
+    "distilledWisdom": "Mục đích của tích lũy không phải là sở hữu nhiều nhất, mà là đủ năng lực và sự sáng suốt để thực hiện những điều đáng làm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết dừng trước nguy hiểm",
+      "interpretation": "Một cơ hội hấp dẫn có thể khiến con người muốn hành động ngay. Nhưng nếu thiếu nguồn lực hoặc chưa hiểu rủi ro, tiến lên có thể gây tổn thất. Biết dừng trước nguy hiểm là khả năng làm chủ sức mạnh, không phải dấu hiệu thiếu sức mạnh."
+    },
+    {
+      "position": 2,
+      "title": "Chấp nhận sự kiềm giữ cần thiết",
+      "interpretation": "Có những người tài năng nhưng chưa gặp môi trường thích hợp. Thay vì nóng lòng, con người cần củng cố phần còn thiếu. Dừng lại để chuẩn bị khác với trì hoãn vì sợ hãi: một bên tạo thêm năng lực, bên kia chỉ kéo dài sự do dự."
+    },
+    {
+      "position": 3,
+      "title": "Rèn luyện để sẵn sàng tiến lên",
+      "interpretation": "Một người giỏi không chỉ dựa vào tài năng bẩm sinh. Họ cần thực hành, phối hợp và chuẩn bị cho những tình huống khó. Sự chuẩn bị tốt không làm mất cơ hội, mà giúp con người có đủ khả năng nắm bắt cơ hội khi nó đến."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn từ khi sức mạnh còn nhỏ",
+      "interpretation": "Một thói quen cần được định hướng từ đầu. Một quyền hạn mới phải có giới hạn rõ ràng. Một người trẻ có năng lực cần được giáo dục về trách nhiệm. Giới hạn hợp lý được hình thành sớm có thể giúp sức mạnh phát triển mà không trở thành nguy hiểm."
+    },
+    {
+      "position": 5,
+      "title": "Xử lý nguồn gốc của sự hung hăng",
+      "interpretation": "Trong đời sống, có những vấn đề cần được giải quyết từ điều kiện tạo ra chúng. Thay vì chỉ trách một người liên tục mắc lỗi, có thể cần nhìn lại môi trường khiến lỗi ấy lặp lại. Giải quyết nguyên nhân thường bền vững hơn việc liên tục chống đỡ những hậu quả phát sinh."
+    },
+    {
+      "position": 6,
+      "title": "Khi con đường lớn mở ra",
+      "interpretation": "Sức mạnh không còn cần bị giữ lại như trước, vì nó đã có nền tảng vững vàng. Nhưng sự hanh thông không chỉ đến từ nguồn lực lớn. Nó xuất phát từ sự kết hợp giữa năng lực, phẩm chất và thời điểm."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.md",
+    "sha256": "5f6cc2d93d60e1a9cb1670793239cc3d05f5a1eb7a28ee77915af588df40f043"
+  }
+}

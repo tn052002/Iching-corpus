@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thành thật về những phản ứng khiến bạn khó tự hào",
+    "coreMeaning": "Bạn dễ hiểu vì sao mình nổi nóng khi bị đối xử bất công. Khó hơn là nhận ra có lúc bạn cũng nổi nóng chỉ vì người khác nói trúng chỗ mình sai. Muốn hiểu mình lâu dài, bạn cần đủ thành thật để nhận ra sự khác biệt ấy ngay cả khi lời giải thích quen thuộc khiến bạn thấy dễ chịu hơn.",
+    "shadow": "Khi đã quen nghĩ mình là người thẳng tính, bạn dễ nhớ rất rõ điều mình nói có lý ở đâu. Cái tên đẹp bạn đặt cho tính cách ấy có thể che mất thói quen nói nặng lời mỗi khi bị chạm tự ái.",
+    "distilledWisdom": "Sự thành thật với mình bắt đầu ở phản ứng bạn muốn bào chữa nhất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoan dùng một phản ứng lạ để kết luận mình là ai",
+      "interpretation": "Trong một hoàn cảnh mới có nhiều điều khiến bạn bối rối, cách bạn phản ứng lúc đầu có khi chính bạn cũng không ngờ tới. Tìm hiểu điều gì khiến bạn mất bình tĩnh sẽ giúp bạn hiểu mình hơn là vội nhận đó là bản tính."
+    },
+    {
+      "position": 2,
+      "title": "Nói về cảm xúc của mình mà không giành phần đúng",
+      "interpretation": "Nhận ra mình im lặng vì xấu hổ giúp bạn giải thích cho người đối diện hiểu điều gì khiến bạn khó mở lời. Điều bạn hiểu rõ nhất là cảm giác của chính bạn. Sự im lặng ấy tác động đến họ ra sao, họ mới là người biết rõ."
+    },
+    {
+      "position": 3,
+      "title": "Biết quý phần bình tĩnh mình còn giữ được",
+      "interpretation": "Có những giai đoạn bạn mau mệt và dễ cáu hơn trước. Nếu chỉ tiếc lúc mình từng điềm đạm, bạn dễ bỏ qua một khả năng vẫn còn rất quý là nhận ra cơn giận đủ sớm để dừng một lời cay nghiệt."
+    },
+    {
+      "position": 4,
+      "title": "Nóng lòng sửa mình dễ làm đứt một thói quen tốt",
+      "interpretation": "Vừa thấy mình tiến bộ, bạn dễ tăng ngay mức đòi hỏi vì muốn thay đổi thật nhanh. Khi chỉ những ngày tràn đầy hứng khởi bạn mới theo nổi, một thói quen vốn vừa sức lại thành lý do khiến bạn ngại bắt đầu mỗi ngày."
+    },
+    {
+      "position": 5,
+      "title": "Để nỗi áy náy giúp bạn sửa cách phản ứng",
+      "interpretation": "Nếu cứ sau một lần bị góp ý bạn lại nghĩ mãi về câu mình đã nói, điều đáng xét là bạn đã gạt lời người khác đi ở đâu. Nỗi áy náy có ích khi nó giúp bạn quay lại nghe cho hết điều mình đã cắt ngang."
+    },
+    {
+      "position": 6,
+      "title": "Cơn giận cần được nhận ra trước khi trút nhầm người",
+      "interpretation": "Một chuyện nhỏ dễ làm bạn nổi nóng khi nỗi bực từ chuyện khác vẫn còn nguyên. Nhận đúng điều khiến mình ấm ức giúp bạn ngăn lời trách oan người vừa lên tiếng và đối diện với chuyện thật sự cần giải quyết."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "1.1"
+  }
+}

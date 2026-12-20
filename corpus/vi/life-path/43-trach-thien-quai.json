@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói rõ điều bạn không còn muốn đánh đổi",
+    "coreMeaning": "Khi một hướng đi đòi bạn liên tục gác lại điều mình quý nhất, thêm một lần cố gắng có khi chỉ kéo dài sự đánh đổi ấy. Bạn cần nói rõ với những người cùng chịu ảnh hưởng rằng mình sẽ dừng theo đuổi điều gì và vẫn nhận trách nhiệm nào. Có những phần đáng quý của cuộc sống hiện tại bạn vẫn muốn mang theo khi đổi hướng.",
+    "shadow": "Tiếc những năm tháng đã bỏ ra dễ khiến bạn muốn đoạn tuyệt với mọi thứ gắn với con đường cũ. Vì giận mình đã đi quá lâu, bạn có thể bỏ cả những mối gắn bó và kinh nghiệm vẫn còn ý nghĩa với chặng đường sau.",
+    "distilledWisdom": "Biết mình muốn sống vì điều gì giúp bạn dứt khoát với cái giá mình không còn muốn trả."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Muốn rời lối cũ chưa đủ để đứng vững trên đường mới",
+      "interpretation": "Biết rõ cuộc sống nào mình không muốn tiếp tục là một phần của lựa chọn. Nếu bạn chưa có điều kiện để duy trì cách sống mình mong muốn, vội từ bỏ mọi chỗ dựa hiện tại dễ khiến bạn phải chọn bất cứ lối nào còn mở."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để một trở ngại đã lường trước làm bạn mất phương hướng",
+      "interpretation": "Khi bạn đã tính đến một quãng khó khăn và chuẩn bị đủ sức đi qua, việc nó xuất hiện vẫn đáng để bạn chú ý. Nỗi sợ dễ khiến bạn vội từ bỏ cả hướng đi dù cái giá thực tế vẫn nằm trong mức bạn đã chấp nhận."
+    },
+    {
+      "position": 3,
+      "title": "Giữ lựa chọn của mình dù người khác chưa hiểu",
+      "interpretation": "Khi bạn từ bỏ một đích đến nhiều người ao ước để sống gần hơn với điều mình quý, người thân quen có thể thấy tiếc thay. Bạn cứ đi con đường đã cân nhắc kỹ mà không cần chê bai lựa chọn của họ để bênh vực lựa chọn của mình."
+    },
+    {
+      "position": 4,
+      "title": "Nghe người chỉ ra cái giá lâu dài bạn đã bỏ sót",
+      "interpretation": "Có những điều bạn sẵn lòng hy sinh trong một năm nhưng không muốn thiếu suốt đời. Nếu ai đó giúp bạn nhận ra sự đánh đổi ấy sẽ kéo dài, đừng vì đã trót nói chắc về tương lai mà gạt đi lý do chính đáng để cân nhắc lại."
+    },
+    {
+      "position": 5,
+      "title": "Đổi hướng sống vẫn cần công bằng với người cùng đi",
+      "interpretation": "Khi quyền quyết định nằm ở bạn, sự bất mãn với lối sống cũ dễ khiến bạn muốn rũ bỏ cả những lời đã hứa. Người từng dựa vào cam kết của bạn để định hướng cuộc đời họ cần được biết điều gì sẽ thay đổi và phần nào bạn vẫn giữ lời."
+    },
+    {
+      "position": 6,
+      "title": "Có những hướng đi khép lại sau nhiều lần trì hoãn",
+      "interpretation": "Nếu lần nào bạn cũng gác lại điều mình muốn theo đuổi vì nghĩ sau này vẫn còn dịp, bạn dễ bỏ qua những điều kiện đang mất dần. Đến khi thật sự muốn đổi hướng, thời gian và sức lực còn lại có thể không đủ cho con đường ấy."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "1.1"
+  }
+}

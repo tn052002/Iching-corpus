@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn nhận cảm xúc thật dù bạn muốn mình khác đi",
+    "coreMeaning": "Bạn muốn mình rộng lượng nên khó thừa nhận có lúc mình ghen tị. Bạn muốn mình vững vàng nên ngại nhận là mình đang sợ. Càng cố giữ một hình ảnh đẹp về bản thân, bạn càng khó nhận ra điều gì đang chi phối cách mình cư xử. Thừa nhận một cảm xúc cho bạn cơ hội lựa chọn cách đáp lại nó.",
+    "shadow": "Gọi đúng tên một nỗi buồn chưa chắc đã làm bạn nhẹ lòng ngay. Nếu mong rằng cứ hiểu mình là sẽ hết buồn, bạn dễ quay sang trách bản thân yếu đuối, rồi lại giấu đi chính cảm xúc mình vừa nhận ra.",
+    "distilledWisdom": "Bạn được quyền có những cảm xúc mình không thích và vẫn chịu trách nhiệm về cách cư xử."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bạn có thể nhận mình đang giận dù chưa hiểu hết nguyên do.",
+      "interpretation": "Khi đã đủ bình tĩnh để nhận ra cơn giận đằng sau lời nói gay gắt của mình, bạn không cần tìm được một lý do thật chính đáng mới thừa nhận nó. Biết mình đang giận giúp bạn cân nhắc lời sắp nói."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chỉ đếm những lần bạn giữ được bình tĩnh.",
+      "interpretation": "Nếu chỉ coi những lần không nổi nóng là tiến bộ, bạn dễ bỏ qua lúc mình vừa kịp nhận ra giọng nói đang cao dần. Khả năng nhận biết phản ứng ngay khi nó diễn ra cũng là điều bạn đang rèn luyện."
+    },
+    {
+      "position": 3,
+      "title": "Lời trách khiến bạn day dứt chưa chắc đã đúng.",
+      "interpretation": "Một người có thể trút lên bạn nỗi bực dọc bắt nguồn từ chuyện riêng của họ. Cảm giác có lỗi sau khi nghe lời trách ấy rất thật. Điều cho biết bạn có gì cần sửa là cách bạn đã cư xử trong sự việc cụ thể."
+    },
+    {
+      "position": 4,
+      "title": "Thành thật với sức mình khi thay đổi thói quen.",
+      "interpretation": "Khi không còn đủ sức giữ nhịp rèn luyện quen thuộc, bạn dễ nói với mình rằng mọi việc vẫn ổn chỉ để khỏi phải thay đổi. Bạn vẫn giữ được lời hứa chăm sóc bản thân khi nhìn nhận đúng sức mình và chọn một nhịp nhẹ hơn."
+    },
+    {
+      "position": 5,
+      "title": "Có những cảm xúc chỉ cần được để yên.",
+      "interpretation": "Một thoáng buồn không nhất thiết đòi bạn phải tìm cho ra nguyên nhân để sửa mình. Nếu nỗi buồn tự lắng và sinh hoạt vẫn bình thường, cứ để nó qua. Điều cần chú ý là khi cảm xúc kéo dài và làm xáo trộn đời sống của bạn."
+    },
+    {
+      "position": 6,
+      "title": "Kỷ luật quá tay có thể nuôi thêm sự tự trách.",
+      "interpretation": "Bạn đặt ra một nếp rèn luyện để biết chăm sóc mình hơn. Khi hoàn cảnh đã đổi mà bạn vẫn ép mình làm đủ chỉ để khỏi thấy có lỗi, chính nếp rèn luyện ấy lại trở thành lý do để bạn khắt khe với bản thân."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "1.1"
+  }
+}

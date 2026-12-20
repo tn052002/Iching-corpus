@@ -1,0 +1,51 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận vừa sức để làm tròn điều đã hứa",
+    "coreMeaning": "Mỗi việc bạn nhận thêm đều lấy đi một phần thời gian dành cho những việc đã hứa. Khi cân nhắc một trách nhiệm mới, điều đáng tính đến là chất lượng bạn còn giữ được cho toàn bộ công việc. Nói rõ mình đảm đương được đến đâu cũng giúp những người cùng làm biết họ có thể trông cậy vào bạn ở phần nào.",
+    "shadow": "Bạn dễ viện vào phạm vi trách nhiệm để gạt đi cả những việc cần phối hợp. Nếu ai cũng làm đúng phần mình mà kết quả chung vẫn dang dở, cách phân chia công việc đã để sót một phần trách nhiệm.",
+    "distilledWisdom": "Lời hứa trong công việc đáng tin khi bạn dành đủ sức để thực hiện nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa rõ khối lượng công việc, đừng vội hẹn ngày xong",
+      "interpretation": "Một lời hẹn của bạn có thể trở thành căn cứ để người khác sắp xếp công việc. Nếu chưa biết phần việc còn lại đòi hỏi bao nhiêu thời gian, bạn nên nói rõ điều đó trước khi cam kết một thời hạn."
+    },
+    {
+      "position": 2,
+      "title": "Chờ đến khi nắm chắc mọi việc dễ làm lỡ cơ hội",
+      "interpretation": "Có những trách nhiệm bạn chỉ học được cách đảm đương khi trực tiếp làm. Nếu đã đủ năng lực cho phần cốt yếu và biết mình cần hỗ trợ ở đâu, chờ đến khi thành thạo mọi việc dễ khiến bạn bỏ qua cơ hội tiến bộ."
+    },
+    {
+      "position": 3,
+      "title": "Nhận quá nhiều việc khiến bạn khó giữ lời hẹn",
+      "interpretation": "Nếu bạn thường phải bỏ dở việc này để kịp giao việc khác, lời xin lỗi sau mỗi lần chậm trễ khó giữ được lòng tin. Điều cần sửa nằm ở khối lượng bạn nhận ngay từ khi thỏa thuận công việc."
+    },
+    {
+      "position": 4,
+      "title": "Phối hợp dễ hơn khi biết ai sẽ làm tiếp",
+      "interpretation": "Khi mọi người cùng hiểu phần việc của bạn hoàn tất ở đâu và ai chịu trách nhiệm tiếp theo, công việc ít bị bỏ dở giữa chừng. Bạn cũng yên tâm tập trung vào phần mình mà không phải liên tục trông chừng phần của người khác."
+    },
+    {
+      "position": 5,
+      "title": "Chừa thời gian để nâng cao tay nghề",
+      "interpretation": "Nếu mọi giờ làm việc đều dành để theo kịp những gì đã nhận, bạn khó có dịp tìm ra cách làm tốt hơn. Khối lượng vừa sức còn cho bạn thời gian học từ kết quả của chính mình và trau dồi chuyên môn."
+    },
+    {
+      "position": 6,
+      "title": "Quy định quá chặt dễ làm mất sáng kiến",
+      "interpretation": "Một quy định từng giúp hạn chế sai sót có thể trở nên bất hợp lý khi yêu cầu công việc thay đổi. Nếu người trực tiếp làm thấy cách đạt kết quả tốt hơn mà không được phép điều chỉnh, đã đến lúc xem lại quy định ấy."
+    }
+  ],
+  "source": {
+    "file": "60-thuy-trach-tiet.json",
+    "reflectionQuestionId": 60,
+    "editorialVersion": "1.1"
+  }
+}

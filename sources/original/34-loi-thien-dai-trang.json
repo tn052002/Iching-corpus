@@ -1,0 +1,61 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi sức mạnh cần biết giới hạn",
+    "artwork": "34.webp",
+    "naturalImage": "Sấm vang trên trời, sức mạnh phát triển đến mức lớn lao.",
+    "symbolicInterpretation": "Sấm vang trên bầu trời, biểu hiện một sức mạnh đang phát triển đến mức lớn lao. Khả năng tạo ra thay đổi cũng tăng theo sức mạnh ấy.",
+    "coreMeaning": "Năng lực, ý chí và nguồn lực dồi dào cho phép con người thực hiện những công việc lớn. Nhưng sử dụng sức mạnh đòi hỏi trách nhiệm tương xứng.",
+    "shadow": "Khi có đủ sức làm một việc, ta dễ quên hỏi liệu việc đó có nên làm hay không. Sức mạnh thiếu giới hạn có thể trở thành nguyên nhân của tổn thất.",
+    "distilledWisdom": "Sức mạnh trưởng thành không nằm ở việc có thể vượt qua mọi giới hạn, mà ở khả năng tự giữ mình trong những giới hạn chính đáng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội dùng sức khi chưa đúng thời",
+      "interpretation": "Khi vừa có sức, con người dễ muốn lao ngay về phía trước. Năng lực chưa được kiểm chứng mà tham vọng đã dẫn đường dễ tạo nên tổn thất. Có sức mạnh chưa phải là lý do để hành động ngay."
+    },
+    {
+      "position": 2,
+      "title": "Giữ trung đạo giữa sức mạnh",
+      "interpretation": "Có sức mạnh và biết dùng sức mạnh đúng mức là hai điều khác nhau. Người có bản lĩnh không cần luôn thể hiện mình mạnh hơn người khác. Sức mạnh trở nên đáng tin khi được điều hòa bằng sự đúng mực và tự chủ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để sức mạnh biến thành liều lĩnh",
+      "interpretation": "Một người có thể muốn giải quyết mọi trở ngại bằng cách đối đầu. Nhưng càng dùng sức, họ càng mắc kẹt. Sức mạnh không thể thay thế khả năng nhận ra khi nào một cuộc đối đầu là không cần thiết."
+    },
+    {
+      "position": 4,
+      "title": "Sức mạnh đúng hướng có thể mở đường",
+      "interpretation": "Sức mạnh được sử dụng đúng lúc có thể vượt qua trở ngại. Nhưng thành công không chỉ nhờ sức đẩy, mà còn nhờ nền tảng đủ vững và con đường đã thông. Khi sức mạnh, thời cơ và phương hướng phù hợp, bước tiến lớn không cần cưỡng ép."
+    },
+    {
+      "position": 5,
+      "title": "Biết buông bớt sự hung hăng",
+      "interpretation": "Có những lúc sự cứng rắn không còn cần thiết và con người đạt kết quả tốt hơn khi không tiếp tục tranh đấu. Biết buông sự hiếu thắng có thể giúp ta giữ được những giá trị quan trọng hơn phần thắng trước mắt."
+    },
+    {
+      "position": 6,
+      "title": "Khi càng húc mạnh càng mắc kẹt",
+      "interpretation": "Con người có thể mắc kẹt vì chính những quyết định quá cứng rắn của mình. Muốn thoát ra, cần ngừng cưỡng ép, nhìn lại tình thế và chấp nhận thay đổi cách hành động. Khi sức mạnh không còn giúp tiến lên, điều cần thiết không phải là mạnh hơn nữa, mà là sáng suốt hơn."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.md",
+    "sha256": "95d2e44f2afe6832a5e0f8c41eebc93bad602ea27a72bba76178631c33cc6d03"
+  }
+}

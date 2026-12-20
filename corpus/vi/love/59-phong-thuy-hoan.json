@@ -1,0 +1,51 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi chuyện cũ chen vào giữa hai người",
+    "coreMeaning": "Sau một lần bị tổn thương, bạn dễ tưởng người kia muốn xa bạn chỉ vì họ cần chút thời gian một mình. Nếu mỗi lần muốn có chút riêng tư, một người lại phải chứng minh tình cảm của mình, cả hai dần ngại nói thật. Điều cần gỡ là sự ngờ vực khiến hai người không còn tin vào lời nhau nói.",
+    "shadow": "Bạn có thể thôi đòi người kia phải cho mình biết mọi chuyện mà vẫn quan tâm đến điều họ đang trải qua. Nếu vì sợ mang tiếng kiểm soát mà cả hai chẳng còn dám hỏi han, sự dè dặt lại khiến hai người xa nhau.",
+    "distilledWisdom": "Hai người dễ gần nhau hơn khi mỗi người được nói điều mình cần mà không phải tự bào chữa."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để một lần lỡ hẹn thành lời từ chối ngầm",
+      "interpretation": "Khi bạn biết người kia hiểu sự vắng mặt của mình là dấu hiệu hết quan tâm, một lời giải thích sớm rất có giá trị. Càng phải tự đoán, họ càng dễ thu mình lại để tránh bị từ chối thêm lần nữa."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn cách người ấy đón nhận lời từ chối của bạn",
+      "interpretation": "Giữa lúc chưa rõ tình cảm của nhau, bạn dễ bám vào một lời hứa hẹn. Cách người ấy vẫn tôn trọng và quan tâm đến bạn ngay cả khi bạn chưa sẵn lòng tiến xa hơn là căn cứ đáng tin hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để nỗi ấm ức lấn át lời người ấy giãi bày",
+      "interpretation": "Khi người kia nói họ thấy bị bỏ rơi, mải chứng minh mình vô tội dễ khiến bạn bỏ qua nỗi cô đơn họ đang kể. Lắng nghe nỗi buồn ấy không buộc bạn phải nhận hết lỗi hay chịu lời xúc phạm."
+    },
+    {
+      "position": 4,
+      "title": "Để hai người tự quyết chuyện tình cảm của mình",
+      "interpretation": "Khi mỗi người chỉ kể chuyện cho những ai luôn bênh mình, một bất đồng dễ chia cả người thân quen thành hai phe. Dù nhận được bao nhiêu lời ủng hộ, bạn vẫn cần hiểu người kia thực sự muốn gì và cả hai còn tự nguyện đến đâu."
+    },
+    {
+      "position": 5,
+      "title": "Người ngỏ lời gắn bó cần sống đúng với lời mình nói",
+      "interpretation": "Nếu bạn chủ động đề nghị hai người nghiêm túc với nhau rồi lại lảng tránh mỗi khi họ hỏi về cam kết ấy, sự mập mờ bắt đầu từ bạn. Nói rõ điều mình sẵn lòng dành cho mối quan hệ và giữ lời là cách bạn tháo gỡ nỗi bất an ấy."
+    },
+    {
+      "position": 6,
+      "title": "Bạn có quyền rời xa người liên tục xâm phạm giới hạn",
+      "interpretation": "Khi lời từ chối của bạn nhiều lần bị phớt lờ, gần gũi thêm có thể khiến bạn tiếp tục chịu tổn thương. Dù còn tình cảm, bạn vẫn có quyền giữ khoảng cách hoặc chấm dứt mối quan hệ để bảo vệ mình."
+    }
+  ],
+  "source": {
+    "file": "59-phong-thuy-hoan.json",
+    "reflectionQuestionId": 59,
+    "editorialVersion": "1.1"
+  }
+}

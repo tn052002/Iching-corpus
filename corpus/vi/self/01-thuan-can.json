@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Không ngừng rèn luyện chính mình",
+    "coreMeaning": "Bạn có khả năng thay đổi những giới hạn hiện tại thông qua học hỏi, kỷ luật và hành động bền bỉ. Hãy nhìn thẳng vào những điểm yếu, sửa những thói quen đang cản trở mình và từng bước làm chủ cuộc sống. Mỗi lần vượt qua một khó khăn cũng là một lần bạn bồi đắp sức mạnh bên trong.",
+    "shadow": "Khi luôn cảm thấy mình phải tốt hơn, mạnh hơn và thành công hơn, bạn sẽ khó lòng hài lòng với chính mình. Nỗi sợ thua kém có thể khiến bạn liên tục cố gắng mà không bao giờ cảm thấy đủ.",
+    "distilledWisdom": "Sức mạnh thực sự nằm trong khả năng vượt lên chính mình và sự sáng suốt để nhận ra giới hạn của bản thân."
+  },
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hãy âm thầm bồi đắp nội lực.",
+      "interpretation": "Khi chưa đủ tự tin hay kinh nghiệm, hãy tập trung vào việc học hỏi và rèn luyện. Bạn không cần vội chứng minh giá trị của mình với bất kỳ ai."
+    },
+    {
+      "position": 2,
+      "title": "Hãy bước ra để biết mình còn thiếu điều gì.",
+      "interpretation": "Tiếp xúc với những người giỏi hơn và đặt mình vào môi trường mới sẽ giúp bạn nhận ra những khả năng chưa từng được sử dụng, cũng như những điểm yếu mà trước đây bạn không nhìn thấy."
+    },
+    {
+      "position": 3,
+      "title": "Kỷ luật cần đi cùng sự tự xét.",
+      "interpretation": "Cuối mỗi ngày, hãy nhìn lại những điều mình đã làm, những lời mình đã nói và những sai lầm cần sửa. Nếu thiếu sự tự xét, ngay cả một người rất chăm chỉ cũng có thể lặp lại sai lầm suốt nhiều năm."
+    },
+    {
+      "position": 4,
+      "title": "Đừng đợi đến khi hết sợ mới hành động.",
+      "interpretation": "Có những giới hạn chỉ được vượt qua khi bạn thực sự đối diện với chúng. Hãy phân biệt giữa nỗi sợ xuất phát từ nguy hiểm thực tế và nỗi sợ đơn thuần vì chưa từng thử sức."
+    },
+    {
+      "position": 5,
+      "title": "Khi đã vững vàng, hãy giúp người khác cùng trưởng thành.",
+      "interpretation": "Năng lực và trải nghiệm của bạn có thể trở thành nguồn động viên, chỉ dẫn cho người khác. Hãy chia sẻ những gì mình biết và tiếp tục đón nhận những lời góp ý chân thành."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến sự hoàn thiện bản thân thành một cuộc chạy đua vô tận.",
+      "interpretation": "Nếu mỗi thành tựu chỉ khiến bạn đặt ra một yêu cầu khắt khe hơn với chính mình, hãy dừng lại. Bạn cần nhận ra khi nào sự cầu tiến đã trở thành nỗi ám ảnh phải chứng minh giá trị bản thân."
+    }
+  ]
+}

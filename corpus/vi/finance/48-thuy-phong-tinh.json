@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tiền để dành có sẵn khi bạn cần đến không?",
+    "coreMeaning": "Một khoản tiền bạn để riêng cho lúc khó khăn chỉ giúp được bạn nếu đến lúc cần, bạn có quyền dùng nó và dùng kịp. Khi nhiều người cùng trông vào khoản ấy, mỗi người cần biết phần nào đã có nơi phải chi. Giữ được nguồn dự phòng lâu dài còn tùy vào việc những người cùng sử dụng có lo bù lại sau mỗi lần rút hay không.",
+    "shadow": "Nhìn số tiền tích lũy, bạn dễ thấy yên tâm mà quên rằng cùng một khoản có khi đã được tính cho vài việc. Khi hai việc đến cùng lúc, người tưởng mình đã có phần vẫn phải chạy vạy.",
+    "distilledWisdom": "Một khoản dự phòng đáng tin khi người cần dùng đến biết rõ mình có thể lấy bao nhiêu và vào lúc nào."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ quên khả năng kiếm sống từng giúp bạn tự lập",
+      "interpretation": "Khi thu nhập trước mắt đã đủ dùng, bạn dễ bỏ quên một tay nghề từng giúp mình kiếm sống. Sau một thời gian dài ít dùng đến, khoản thu bạn vẫn tính có thể kiếm thêm từ nghề ấy chưa chắc còn nằm trong tầm tay."
+    },
+    {
+      "position": 2,
+      "title": "Kiếm đủ tiền vẫn có thể tốn thêm vì trả chậm",
+      "interpretation": "Tổng thu trong một thời gian đủ trang trải mọi khoản chi, nhưng tiền về sau ngày bạn phải thanh toán. Nếu lần nào bạn cũng chịu thêm chi phí vì chậm trả, chỗ hao hụt nằm ở khoảng cách giữa hai thời điểm ấy."
+    },
+    {
+      "position": 3,
+      "title": "Để người cần tiền biết rõ phần đã có người lo",
+      "interpretation": "Bạn đã dành sẵn một khoản để đỡ đần người khác, nhưng họ vẫn chạy vạy vì chưa biết phần chi phí nào đã có người lo. Nói rõ khoản bạn nhận chi giúp họ tránh đi vay cho chính phần ấy."
+    },
+    {
+      "position": 4,
+      "title": "Khoản dự phòng đã dùng cần có cách bù lại",
+      "interpretation": "Sau khi lo xong việc gấp, bạn dễ trở về mức chi quen thuộc dù số tiền để phòng bất trắc đã vơi. Một phần được dành lại từ những lần có thu nhập giúp khôi phục khả năng ứng phó cho lần thiếu hụt tới."
+    },
+    {
+      "position": 5,
+      "title": "Tiền có mặt đúng lúc giữ được một lời hẹn",
+      "interpretation": "Khi một khoản thu đến muộn, phần tiền bạn đã dành sẵn để thanh toán đúng hẹn giúp cả người đang trông vào khoản ấy. Giá trị của sự chuẩn bị hiện rõ ở chỗ họ vẫn lo được việc của mình theo dự tính."
+    },
+    {
+      "position": 6,
+      "title": "Quyền dùng tiền chung đi cùng trách nhiệm giữ nguồn",
+      "interpretation": "Nếu nhiều người góp tiền để đỡ nhau lúc cần, ai đủ điều kiện cũng cần biết cách nhận phần hỗ trợ. Công khai khoản đã chi và phần còn lại giúp người nhận hôm nay hiểu mình có trách nhiệm gì với người cần đến sau này."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "1.1"
+  }
+}

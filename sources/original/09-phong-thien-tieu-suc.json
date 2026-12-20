@@ -1,0 +1,61 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Sức mạnh của những điều nhỏ bé",
+    "artwork": "09.webp",
+    "naturalImage": "Gió thổi trên trời, những đám mây dần tụ lại nhưng mưa chưa xuống.",
+    "symbolicInterpretation": "Mây dần tụ lại mà mưa vẫn chưa xuống. Những điều kiện cần thiết đã bắt đầu hình thành, nhưng chưa đủ để tạo ra kết quả lớn.",
+    "coreMeaning": "Có những giai đoạn ta đã học hỏi, đầu tư công sức và chuẩn bị nhiều điều mà thành quả vẫn chưa xuất hiện. Những tiến bộ nhỏ vẫn có giá trị.",
+    "shadow": "Nóng lòng muốn thấy kết quả có thể khiến ta cưỡng ép điều chưa đủ điều kiện. Kiên nhẫn cũng không phải chờ thụ động, mà là tiếp tục vun đắp những gì có thể làm.",
+    "distilledWisdom": "Sự trưởng thành bền vững bắt đầu từ những điều nhỏ được thực hiện đều đặn, đúng hướng và đúng thời."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở về con đường đúng",
+      "interpretation": "Đôi khi, ta đi chệch đường vì kỳ vọng bên ngoài, những cơ hội hấp dẫn hoặc mong muốn được công nhận. Quay về khi ấy không phải là thụt lùi, mà là điều chỉnh để không tiếp tục tiêu hao sức lực vào những việc thiếu ý nghĩa. Biết quay lại khi nhận ra mình đi sai đường cũng là một cách tiến lên."
+    },
+    {
+      "position": 2,
+      "title": "Cùng nhau giữ đúng phương hướng",
+      "interpretation": "Có những lúc ta khó nhận ra sự lệch hướng của chính mình. Một lời nhắc chân thành, một người bạn đáng tin hay một tập thể có nguyên tắc có thể giúp ta nhìn lại quyết định và tìm về điều đúng đắn. Nhưng ảnh hưởng của người khác cũng có hai mặt."
+    },
+    {
+      "position": 3,
+      "title": "Sức mạnh cần sự hòa hợp",
+      "interpretation": "Khi nền tảng hợp tác đã rạn nứt, việc cố thúc đẩy tiến độ có thể khiến mâu thuẫn nghiêm trọng hơn. Đôi khi, điều ta thiếu không phải là năng lực tiến lên, mà là sự hòa hợp để cùng tiến lên."
+    },
+    {
+      "position": 4,
+      "title": "Lòng thành giúp hóa giải hiểm nguy",
+      "interpretation": "Muốn tránh nguy hiểm, con người vẫn cần nhận thức rõ hoàn cảnh, giữ nguyên tắc và biết giới hạn của mình. Không phải mọi trở ngại đều cần vượt qua bằng sức mạnh. Có những điều được hóa giải nhờ lòng thành và cách ứng xử đúng mực."
+    },
+    {
+      "position": 5,
+      "title": "Tích lũy để cùng phát triển",
+      "interpretation": "Tuy vậy, chia sẻ chỉ bền vững khi đi cùng trách nhiệm và sự cân nhắc, không phải cho đi để được ngợi khen hay đánh đổi sự ổn định của chính mình. Sự giàu có bền vững không chỉ giúp một người mạnh hơn, mà còn tạo điều kiện để những người chung quanh cùng trưởng thành."
+    },
+    {
+      "position": 6,
+      "title": "Khi đã đủ, đừng tiếp tục cưỡng cầu",
+      "interpretation": "Một người đã trải qua thời gian dài nỗ lực cần biết phục hồi. Một tổ chức đang phát triển tốt cũng cần đánh giá khả năng trước khi mở rộng. Mỗi giai đoạn cần một cách hành động khác nhau. Biết tích lũy giúp ta tạo nên thành quả."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.md",
+    "sha256": "1658c4557fc639121507011951ea72bd929ab9c0c9c55ba294f374ed4ee54d5e"
+  }
+}

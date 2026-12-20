@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi cái đích đã xa rời điều bạn muốn cho đời mình",
+    "coreMeaning": "Một mục tiêu từng đáng để bạn dành nhiều năm theo đuổi vì nó hứa hẹn một cuộc sống bạn mong muốn. Nhưng nếu càng đến gần đích, bạn càng phải từ bỏ chính điều khiến mình chọn con đường ấy, đổi hướng đã trở nên cần thiết. Bước ngoặt ấy cần một hướng đi bạn có cơ sở để tin và đủ sức theo đuổi lâu dài.",
+    "shadow": "Một chặng đường quá mệt mỏi dễ làm bạn nghi ngờ cả lựa chọn của mình. Đôi khi bạn chỉ cần đi chậm lại. Từ bỏ một hướng đi còn ý nghĩa khi chưa biết mình sẽ sống vì điều gì khác có thể khiến bạn thêm mất phương hướng.",
+    "distilledWisdom": "Một con đường đã đến lúc phải đổi khi nó buộc bạn từ bỏ lý do mình lên đường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhìn rõ điều mình sẽ mất trước khi rẽ hướng",
+      "interpretation": "Nhận ra mình không còn thiết tha với đích đến cũ chưa có nghĩa là bạn đã biết nên đi đâu. Có những cam kết lâu dài gắn với hướng đi ấy. Bạn cần hiểu ai sẽ chịu ảnh hưởng và điều gì còn đáng giữ khi rẽ sang đường khác."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để những năm đã qua quyết định những năm sắp tới",
+      "interpretation": "Khi bạn đã hiểu điều mình muốn theo đuổi lâu dài, có đủ điều kiện để bắt đầu và tin mình chịu được những đánh đổi, nấn ná chỉ vì tiếc công đã bỏ ra cũng là đánh mất thời gian."
+    },
+    {
+      "position": 3,
+      "title": "Một lần thất vọng khác với cái giá phải trả suốt đường dài",
+      "interpretation": "Một lần lỡ cơ hội dễ làm bạn muốn bỏ đích đến. Nhưng nếu qua nhiều chặng, cả bạn lẫn những người hiểu bạn đều thấy bạn phải gác lại điều mình quý nhất để tiến xa hơn, chính hướng đi ấy đáng được xét lại."
+    },
+    {
+      "position": 4,
+      "title": "Người cùng bạn đổi hướng cần được tự mình lựa chọn",
+      "interpretation": "Bạn có quyền chọn lại cách sống, nhưng có những dự định lâu dài bạn đã cùng người khác vun đắp. Họ chỉ thực sự đồng hành khi hiểu lý do bạn đổi hướng và tin rằng bạn coi trọng cả những điều họ phải từ bỏ."
+    },
+    {
+      "position": 5,
+      "title": "Cách bạn dành thời gian cho thấy bạn đã đổi hướng",
+      "interpretation": "Bạn nói muốn dành những năm tới cho điều mình hằng ao ước. Người cùng bạn tính chuyện lâu dài sẽ nhìn vào những lần bạn phải chọn giữa ước muốn ấy và một cơ hội hấp dẫn trên đường cũ. Thời gian bạn thực sự dành cho ước muốn ấy khiến họ tin vào lựa chọn của bạn."
+    },
+    {
+      "position": 6,
+      "title": "Cho người đồng hành thời gian quen với hướng đi mới",
+      "interpretation": "Bạn đã thấy mình thuộc về cuộc sống mới, trong khi người đi cùng mới chỉ thu xếp lại sinh hoạt cho phù hợp. Thêm một bước ngoặt lớn dễ làm họ mất chỗ dựa. Khi cả hai đã tìm được nhịp sống ổn định, những dự định xa hơn mới có nền tảng."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "1.1"
+  }
+}

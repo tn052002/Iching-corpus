@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi một người phải giữ lòng tin cho cả hai",
+    "coreMeaning": "Bạn có thể dành nhiều thời gian hơn cho người mình yêu khi họ bất an. Nhưng khi bạn phải liên tục chứng minh tình cảm để người ấy yên lòng, ngay cả việc nói thật mong muốn của mình cũng có thể trở nên khó khăn. Lòng tin cần cả sự thành thật của bạn lẫn khả năng đón nhận sự thật của người kia.",
+    "shadow": "Những lần bạn chiều theo ý người ấy có thể làm dịu nỗi lo trước mắt. Điều dễ bỏ qua là mỗi lần giấu đi một điều quan trọng để được tin, bạn lại khiến người ấy hiểu mình ít hơn.",
+    "distilledWisdom": "Tình yêu cần đủ tin cậy để bạn nói được cả điều người kia khó nghe."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lời hứa quan trọng cần được hiểu giống nhau",
+      "interpretation": "Có những lời hứa nghe rất rõ cho đến khi mỗi người trông đợi một điều khác nhau. Nói rõ điều bạn thực lòng nhận lời ngay từ đầu giúp tránh cảm giác bị phụ lòng về sau."
+    },
+    {
+      "position": 2,
+      "title": "Tình cảm còn đó có thể tìm được cách bày tỏ mới",
+      "interpretation": "Khi cách bạn từng thể hiện tình cảm không còn khiến người kia cảm thấy gần gũi, sự quan tâm vẫn có chỗ để lớn lên. Một cách bày tỏ khác chỉ nuôi được tình cảm khi cả hai đều thấy tự nhiên và muốn đáp lại."
+    },
+    {
+      "position": 3,
+      "title": "Hứa thêm để được tin dễ làm mất lòng tin",
+      "interpretation": "Khi bạn đã khó giữ những điều mình từng hứa, một lời cam kết lớn hơn có sức xoa dịu nỗi thất vọng của người kia. Nhưng mỗi lần thất hứa lại khiến cả những lời chân thành của bạn trở nên khó tin."
+    },
+    {
+      "position": 4,
+      "title": "Lòng tin vừa vững lại cần cả hai cùng gìn giữ",
+      "interpretation": "Khi cả hai đã biết nói rõ điều mình cần và giữ lời với nhau, bạn có cơ sở để tính chuyện gắn bó hơn. Đòi hỏi quá nhiều cam kết cùng lúc dễ khiến một trong hai lại phải hứa cho người kia yên lòng."
+    },
+    {
+      "position": 5,
+      "title": "Một lần nồng nhiệt chưa đủ nói lên sự gần gũi",
+      "interpretation": "Sau một thời gian xa cách, cảm giác được yêu trở lại dễ khiến bạn yên tâm. Nếu cả hai vẫn phải tránh nhắc đến điều từng khiến mình xa nhau, sự thân mật ấy còn phụ thuộc vào việc giữ im lặng."
+    },
+    {
+      "position": 6,
+      "title": "Nhường người mình yêu vẫn có thể khiến bạn mất mát",
+      "interpretation": "Có những lúc bạn tự nguyện gác lại một mong muốn thiết thân vì điều người kia đang trải qua. Bạn vẫn có quyền tiếc điều đã bỏ lỡ. Độ sâu của tình cảm không đo bằng việc bạn chịu từ bỏ bao nhiêu."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "1.1"
+  }
+}

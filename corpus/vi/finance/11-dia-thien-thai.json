@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tiền đến đúng lúc cũng quan trọng như số tiền bạn có",
+    "coreMeaning": "Có những lúc bạn trang trải được mọi khoản đến hạn mà vẫn còn tiền cho điều mình thích. Sự thong thả ấy một phần đến từ cách bạn thu xếp cho lúc tiền về và lúc cần chi ăn khớp với nhau. Ngay cả khi thu nhập khá lên, khoản dự phòng vẫn giúp bạn giữ được thế chủ động giữa hai thời điểm ấy.",
+    "shadow": "Thấy tiền còn nhiều, bạn dễ tính cả phần đã dành cho những nghĩa vụ chưa đến hạn vào số tiền mình được tùy ý tiêu. Chỉ cần một khoản thu về muộn, những khoản chi tưởng vừa sức đã có thể dồn vào cùng một lúc.",
+    "distilledWisdom": "Bạn biết mình thực sự dư bao nhiêu khi đã tính cả những khoản phải trả trước lần tiền về tiếp theo."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng góp tiền thì phần lợi và rủi ro phải tương xứng",
+      "interpretation": "Khi có dịp góp tiền để cùng làm một việc có ích, bạn cần nhìn cả phần lợi và phần thiệt của từng bên. Nếu chỉ người quen của bạn được hưởng lợi còn rủi ro chia đều cho tất cả, người cùng góp khó lòng gắn bó."
+    },
+    {
+      "position": 2,
+      "title": "Linh động về thời hạn, công bằng về nghĩa vụ",
+      "interpretation": "Khi một người chưa xoay kịp tiền, bạn có thể cho họ thêm thời gian. Nếu việc chậm trả khiến người khác phải gánh chi phí phát sinh, bạn cần nói rõ ai có trách nhiệm bù khoản ấy, dù người trả chậm rất thân với bạn."
+    },
+    {
+      "position": 3,
+      "title": "Tận hưởng phần dư mà vẫn giữ khoản dự phòng",
+      "interpretation": "Khi tiền về đều hơn trước, bạn có quyền dùng một phần thành quả để sống dễ chịu hơn. Khoản để dành từng giúp bạn vượt qua những lúc thu không đủ chi vẫn có giá trị ngay cả khi đã lâu bạn chưa cần đến nó."
+    },
+    {
+      "position": 4,
+      "title": "Tin nhau vẫn cần rõ ràng về tiền chung",
+      "interpretation": "Khi đã tin người cùng lo một khoản tiền, bạn không cần xét nét từng lần họ chi trong phạm vi đã thống nhất. Sự tin cậy ấy có chỗ dựa khi mỗi bên đều biết còn bao nhiêu tiền và khoản nào vẫn chưa thanh toán."
+    },
+    {
+      "position": 5,
+      "title": "Góp nhiều hơn vẫn cần nghe người góp ít",
+      "interpretation": "Khi bạn lo phần lớn chi phí, người góp ít hơn dễ ngại nói rằng mức chi bạn đề nghị vượt sức họ. Việc bạn chấp nhận một mức thấp hơn giúp họ cùng quyết định mà vẫn đủ tiền lo những nghĩa vụ riêng."
+    },
+    {
+      "position": 6,
+      "title": "Mức chi cũ đã quá sức khi bạn liên tục phải bù thiếu",
+      "interpretation": "Nếu bạn liên tục phải lấy thu nhập kỳ sau bù cho sinh hoạt kỳ trước, cố duy trì mức sống cũ dễ làm phần thiếu hụt lớn thêm. Khi đã bớt những khoản có thể hoãn mà vẫn thiếu tiền, bạn cần xem lại nghĩa vụ nào đã vượt sức chi trả."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "1.1"
+  }
+}

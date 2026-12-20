@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra con đường mà hoàn cảnh đang mở ra",
+    "coreMeaning": "Hãy quan sát kỹ những điều kiện thực tế, những người đang đồng hành và những cơ hội đã hiện diện trong cuộc sống của bạn. Có những giai đoạn bạn sẽ tiến xa hơn khi biết thuận theo hoàn cảnh, học hỏi người đi trước và phát huy những gì đang có. Sự kiên nhẫn và khả năng thích nghi sẽ giúp bạn tìm được chỗ đứng phù hợp.",
+    "shadow": "Khi quá quen với việc làm theo kỳ vọng của gia đình, xã hội hay những người có ảnh hưởng, bạn dễ để người khác quyết định hướng đi của mình. Một cuộc sống có vẻ ổn định vẫn có thể đưa bạn ngày càng xa những điều mình thực sự trân trọng.",
+    "distilledWisdom": "Hãy linh hoạt với con đường mình đi và kiên định với những giá trị mình muốn gìn giữ."
+  },
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Những thay đổi lớn thường bắt đầu từ những dấu hiệu nhỏ.",
+      "interpretation": "Một cơ hội liên tục xuất hiện, một môi trường dần trở nên xa lạ hay cảm giác bất an kéo dài đều đáng được xem xét. Hãy nhận ra chiều hướng của sự việc trước khi hoàn cảnh buộc bạn phải thay đổi."
+    },
+    {
+      "position": 2,
+      "title": "Hãy lấy những giá trị cốt lõi làm phương hướng.",
+      "interpretation": "Bạn có thể thay đổi công việc, nơi sống hoặc cách theo đuổi mục tiêu. Nhưng trước mỗi lựa chọn, hãy xác định rõ điều gì trong cuộc đời mình không nên đánh đổi."
+    },
+    {
+      "position": 3,
+      "title": "Một cuộc đời có giá trị không nhất thiết phải nổi bật.",
+      "interpretation": "Bạn có thể tìm thấy ý nghĩa sâu sắc trong việc nuôi dưỡng một gia đình, hỗ trợ một người khác trưởng thành hoặc góp phần vào một công việc lớn hơn mình. Đừng để định nghĩa thành công của xã hội khiến bạn xem nhẹ con đường mình đã chọn."
+    },
+    {
+      "position": 4,
+      "title": "Khi phương hướng chưa rõ, hãy giữ lại những lựa chọn của mình.",
+      "interpretation": "Đừng vội đưa ra những quyết định khó đảo ngược chỉ vì áp lực phải có câu trả lời ngay. Hãy quan sát thêm, tìm hiểu hoàn cảnh và dành thời gian để hiểu điều mình thực sự muốn."
+    },
+    {
+      "position": 5,
+      "title": "Khi đã tìm được chỗ đứng, hãy giữ sự khiêm nhường.",
+      "interpretation": "Những thành tựu bạn có hôm nay cũng được tạo nên từ sự nâng đỡ của nhiều người và những điều kiện thuận lợi trong quá khứ. Hãy trân trọng điều đó và tạo thêm cơ hội cho những người đi sau."
+    },
+    {
+      "position": 6,
+      "title": "Đừng sống theo ý người khác đến mức phải chống lại tất cả để được là mình.",
+      "interpretation": "Nếu đã dành quá nhiều năm để đáp ứng kỳ vọng của gia đình hay xã hội, bạn có thể đi đến lúc muốn từ bỏ mọi thứ. Hãy xác lập lại quyền lựa chọn của mình trước khi sự dồn nén dẫn đến những quyết định cực đoan."
+    }
+  ]
+}

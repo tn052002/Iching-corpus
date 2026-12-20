@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói thật về mức mình có thể góp cho việc chung",
+    "coreMeaning": "Khi cùng muốn lo cho một việc, bạn dễ nghĩ ai cũng sẵn lòng góp bằng nhau. Cùng một số tiền, người này còn dư dả, người kia đã phải bớt cả phần chi thiết yếu. Hiểu hoàn cảnh của nhau giúp mỗi người nói thật mức mình lo được và cùng chọn một khoản chi vừa sức cho tất cả những ai góp tiền.",
+    "shadow": "Niềm vui được chung sức dễ khiến bạn hứa một khoản theo cảm hứng. Khi sự hào hứng qua đi, những khoản phải trả vẫn còn nguyên. Vì ngại làm người khác thất vọng, bạn dễ giấu cả việc mình đã bắt đầu thiếu hụt.",
+    "distilledWisdom": "Khi thực sự đồng lòng, người góp ít hơn vẫn thấy mình được tôn trọng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Muốn chung tay chưa cần hứa ngay một khoản tiền",
+      "interpretation": "Một câu chuyện khiến bạn xúc động có thể làm bạn muốn góp tiền ngay. Cảm xúc ấy cho biết điều gì đáng quý với bạn, còn số tiền bạn thực sự dành được còn tùy vào số dư sau khi trang trải các khoản bắt buộc."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vội nhận phần chi chỉ để người khác bớt lo",
+      "interpretation": "Trước vẻ sốt ruột của người đang thiếu tiền, bạn dễ nhận lời chi giúp để họ yên lòng. Nếu chưa rõ khoản ấy ảnh hưởng thế nào đến chi tiêu sắp tới, bạn cần thời gian cân nhắc trước khi hứa."
+    },
+    {
+      "position": 3,
+      "title": "Mức chi của mọi người chưa chắc vừa túi tiền bạn",
+      "interpretation": "Cảm giác được hòa vào một nhóm khiến bạn dễ chi ngang với những người mình quý mến. Khi phải lấy cả tiền dành cho nhu cầu thiết yếu để theo kịp họ, bạn đang để mong muốn được chấp nhận quyết định mức sống của mình."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ khoản bạn lo được kể cả khi khó mở lời",
+      "interpretation": "Khi vui bạn hứa góp nhiều, đến lúc phải trả lại ngại nói mình thiếu. Người cùng chi cần biết số tiền thực sự trông cậy được ở bạn. Sự thẳng thắn về giới hạn của mình giúp họ khỏi tính cả phần tiền chưa chắc có."
+    },
+    {
+      "position": 5,
+      "title": "Giúp tiền vẫn cần tôn trọng lựa chọn của người nhận",
+      "interpretation": "Khi đã thống nhất khoản hỗ trợ dùng vào việc gì, bạn vẫn có thể quan tâm đến khó khăn của người nhận mà để họ tự thu xếp chi tiêu. Việc bạn góp tiền không mặc nhiên cho bạn quyền quyết cả những khoản riêng của họ."
+    },
+    {
+      "position": 6,
+      "title": "Lời trấn an có giá trị gì nếu né tránh rủi ro?",
+      "interpretation": "Người khéo nói dễ khiến bạn yên lòng về một khoản tiền chung. Nếu họ chỉ nói đến phần cả hai cùng được hưởng mà lảng tránh chuyện ai gánh phần thiếu hụt, bạn chưa có đủ căn cứ để tin lời cam đoan ấy."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "1.1"
+  }
+}

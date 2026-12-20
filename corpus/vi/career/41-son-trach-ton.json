@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt việc phụ để làm đến nơi việc chính",
+    "coreMeaning": "Khi bạn nhận thêm một việc cho vừa lòng mọi người, phần việc cần đến năng lực của bạn nhất thường phải chờ. Có những việc bỏ đi cũng chẳng ảnh hưởng đến kết quả, trong khi một giờ dành cho chỗ còn vướng lại giúp cả nhóm làm tiếp. Giá trị của việc thu gọn trách nhiệm nằm ở phần công việc bạn làm tốt hơn nhờ đó.",
+    "shadow": "Bạn dễ thấy mình làm nhanh hơn khi bỏ qua phần giải thích cho người cùng làm. Nhưng nếu họ phải mất cả buổi để đoán ý hoặc làm lại, thời gian bạn tiết kiệm được đã trở thành công việc của người khác.",
+    "distilledWisdom": "Việc đáng bớt là việc lấy mất thời gian mà chẳng giúp kết quả tốt lên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp người cùng làm trong giới hạn của lời đã hứa",
+      "interpretation": "Khi bạn bỏ dở việc đã nhận để cứu một chỗ đang chậm, người chờ kết quả của bạn cũng phải dừng theo. Phần bạn nhận giúp cần vừa với thời gian còn lại sau khi tính đến những người đang trông vào mình."
+    },
+    {
+      "position": 2,
+      "title": "Chia sẻ cách làm cũng đủ để gỡ một việc khó",
+      "interpretation": "Có việc bạn chỉ cần nghe qua đã biết người cùng làm vướng ở đâu. Chỉ cho họ dấu hiệu mình từng bỏ sót giúp họ tự xử lý được cả những lần sau, trong khi bạn vẫn giữ được sức cho việc của mình."
+    },
+    {
+      "position": 3,
+      "title": "Bớt những cuộc hợp tác chỉ vì nể nang",
+      "interpretation": "Nếu nhận lời quá nhiều nơi, bạn dễ chỉ kịp góp mặt lúc đầu rồi để người khác làm tiếp. Cộng tác lâu dài với người hợp cách làm việc giúp hai bên hiểu rõ sở trường của nhau và biết phối hợp cả khi bất đồng."
+    },
+    {
+      "position": 4,
+      "title": "Đừng sửa mãi những chỗ chẳng ảnh hưởng đến kết quả",
+      "interpretation": "Nếu mỗi lần xem lại bạn chỉ đổi một chi tiết theo sở thích rồi lại đổi về như cũ, chính thói quen ấy đang làm bạn mệt. Dừng sửa ở những chỗ đã đạt yêu cầu giúp bạn lấy lại sự tập trung cho phần còn sai."
+    },
+    {
+      "position": 5,
+      "title": "Bớt ôm việc để nhận được sự hỗ trợ đúng chỗ",
+      "interpretation": "Khi muốn tự tay quyết định cả những việc vụn vặt, bạn dễ bỏ qua lời đề nghị của người hiểu một phần việc hơn mình. Chừa cho họ quyền xử lý phần ấy cũng là cách để kinh nghiệm của họ thực sự có ích."
+    },
+    {
+      "position": 6,
+      "title": "Dành thời gian giúp người cùng làm vững tay hơn",
+      "interpretation": "Khi đã hoàn thành tốt phần việc của mình, bạn chẳng cần ép mình làm nhanh hơn nữa. Dành thời gian còn dư để cùng một người tìm ra chỗ họ thường mắc lỗi giúp họ tự tin hơn khi nhận việc lần sau."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Niềm vui được nói thật điều mình cảm thấy",
+    "coreMeaning": "Có lúc bạn bước ra khỏi một cuộc trò chuyện với lòng nhẹ nhõm vì cuối cùng cũng gọi được tên điều mình đang cảm thấy. Người chịu nghe cả những điều vụng về giúp bạn hiểu mình hơn. Cái vui được chia sẻ như thế còn theo bạn về tận lúc ở một mình.",
+    "shadow": "Khi quen đo tâm trạng mình bằng nét mặt người đối diện, bạn dễ cười theo dù đang khó chịu. Dần dần bạn nhận ra rất nhanh ai đang mất vui, còn chính mình buồn từ bao giờ lại chẳng hay.",
+    "distilledWisdom": "Niềm vui được thấu hiểu bắt đầu khi bạn thôi giấu cảm xúc để được yêu mến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thôi cố làm người thú vị nhất trong cuộc trò chuyện",
+      "interpretation": "Nếu cứ mải nghĩ phải nói gì cho duyên hơn người vừa kể, bạn bỏ lỡ cả cái vui được nghe. Khi thôi so mình với họ, bạn thảnh thơi cười vì chuyện ấy thực sự buồn cười."
+    },
+    {
+      "position": 2,
+      "title": "Đủ tin nhau để nhận mình đã chạnh lòng",
+      "interpretation": "Thừa nhận một câu đùa làm bạn tủi thân đôi khi khó hơn cười cho qua. Ở bên người bạn tin cậy, bạn dám gọi đúng cảm xúc ấy mà chẳng phải tự chê mình quá nhạy cảm."
+    },
+    {
+      "position": 3,
+      "title": "Khoảng lặng trở nên khó chịu khi bạn luôn cần người góp vui",
+      "interpretation": "Khi vừa ở một mình đã vội tìm người trò chuyện cho đỡ trống trải, bạn khó biết mình thực sự muốn chia sẻ điều gì. Cuộc vui vừa dứt, cảm giác bồn chồn cũ lại có dịp trở về."
+    },
+    {
+      "position": 4,
+      "title": "Đừng đổi lòng tự trọng lấy một tràng cười",
+      "interpretation": "Tự đem điều mình vốn mặc cảm ra làm trò vui dễ được hưởng ứng. Bỏ thói quen ấy, bạn có lúc chẳng biết nói gì cho vui. Đổi lại, bạn đỡ phải nhắc đi nhắc lại về mình bằng những lời làm mình đau."
+    },
+    {
+      "position": 5,
+      "title": "Lời bênh vực dễ nuôi một phản ứng có hại",
+      "interpretation": "Khi đang giận, bạn dễ tin người luôn nói bạn có lý. Nếu lần nào nghe họ bênh bạn cũng thấy mình chẳng cần nhìn lại cách nổi nóng, sự dễ chịu ấy đang làm bạn khó tự chủ hơn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng bắt người khác chiều ý để bạn vui trở lại",
+      "interpretation": "Nếu cứ gặp ý trái chiều là bạn lạnh đi và chỉ vui vẻ trở lại khi người kia nhượng bộ, họ dễ học cách giấu ý mình. Điều đáng nhìn lại là cách bạn dùng chính tâm trạng của mình để điều khiển phản ứng của họ."
+    }
+  ],
+  "source": {
+    "file": "58-thuan-doai.json",
+    "reflectionQuestionId": 58,
+    "editorialVersion": "1.1"
+  }
+}

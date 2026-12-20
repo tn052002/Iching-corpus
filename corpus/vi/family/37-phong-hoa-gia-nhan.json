@@ -1,0 +1,51 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà từ phần mình đã nhận",
+    "coreMeaning": "Trong gia đình, nhiều việc vẫn đâu vào đấy vì có một người luôn nhớ và đứng ra lo. Nếu bạn mong người thân biết đỡ đần nhau, phần bạn nhận cần được lo đến nơi để người khác thực sự được nghỉ. Sự yên tâm ấy là một cách rất cụ thể để người trong nhà cảm nhận được tình thương.",
+    "shadow": "Bạn dễ cho rằng người thân làm một việc đã quen thì làm thêm cũng chẳng đáng bao nhiêu. Khi cả nhà mặc nhiên trông vào người ít khi từ chối, chính người ấy lại khó tìm được ai đỡ đần lúc mình cần.",
+    "distilledWisdom": "Khi bạn thực sự gánh vác một việc, người thân có thể yên tâm thôi lo việc ấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ từ đầu mình có thể đỡ đần đến đâu",
+      "interpretation": "Một lần bạn đứng ra lo giúp dễ thành điều cả nhà trông đợi về sau. Khi biết việc nào bạn nhận thường xuyên, việc nào bạn chỉ giúp được lần này, người thân dễ chủ động thu xếp mà không thấy hụt hẫng."
+    },
+    {
+      "position": 2,
+      "title": "Chủ động lo việc nhà mà không đợi nhắc",
+      "interpretation": "Nếu người thân vẫn phải nhớ việc, nhờ bạn rồi hỏi xem đã xong chưa, họ vẫn gánh phần lo liệu. Khi đã nhận chăm nom một việc thường ngày, sự đều đặn của bạn giúp họ nhẹ được cả công lẫn lòng."
+    },
+    {
+      "position": 3,
+      "title": "Để người thân chịu trách nhiệm vừa sức",
+      "interpretation": "Làm thay mỗi khi người thân sơ suất khiến họ ít có dịp tự sửa. Trách mắng đến mức họ sợ nhận việc cũng vậy. Điều giúp người thân trưởng thành là cơ hội tự khắc phục thiếu sót theo sức của họ."
+    },
+    {
+      "position": 4,
+      "title": "Cả nhà cùng khá lên khi ai cũng có phần",
+      "interpretation": "Một gia đình có thể đủ đầy mà người thường xuyên chăm lo cho cả nhà lại chẳng có lúc nghỉ ngơi. Cách mọi người chia nhau thời gian và công sức quyết định ai còn cơ hội học hỏi, hồi sức và theo đuổi dự định riêng."
+    },
+    {
+      "position": 5,
+      "title": "Người có tiếng nói trong nhà cần nghe người chịu ảnh hưởng",
+      "interpretation": "Khi người thân thường nghe theo bạn, rất dễ bỏ sót ý kiến của người sẽ vất vả nhất vì một quyết định chung. Sự công bằng nằm ở chỗ nỗi khó của họ được cân nhắc cả khi họ ít có tiếng nói trong nhà."
+    },
+    {
+      "position": 6,
+      "title": "Giữ nếp mà vẫn hiểu cái khó của nhau",
+      "interpretation": "Người thân có lúc cần được đỡ đần vì không kham nổi phần mình. Cảm thông với họ cũng cần đi cùng sự rõ ràng về phần việc còn lại, để lòng thương dành cho một người không thành sự bất công với người khác."
+    }
+  ],
+  "source": {
+    "file": "37-phong-hoa-gia-nhan.json",
+    "reflectionQuestionId": 37,
+    "editorialVersion": "1.1"
+  }
+}

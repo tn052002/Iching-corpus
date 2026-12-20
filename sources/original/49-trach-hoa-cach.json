@@ -1,0 +1,61 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi điều cũ đã đến lúc cần đổi thay",
+    "artwork": "49.webp",
+    "naturalImage": "Lửa ở trong đầm nước.",
+    "symbolicInterpretation": "Lửa và nước trong đầm tác động lẫn nhau, khó giữ nguyên trạng thái ban đầu. Có những điều kiện khiến hình thức cũ không còn phù hợp.",
+    "coreMeaning": "Thay đổi sâu sắc trở nên cần thiết khi cách làm cũ không đáp ứng được nhu cầu và hoàn cảnh mới. Sự cải đổi cần thời điểm, chuẩn bị và lòng tin.",
+    "shadow": "Nhưng không phải mọi đổi mới đều tốt. Có những việc chỉ cần sửa một phần; có những thay đổi lớn chưa đủ điều kiện để thực hiện.",
+    "distilledWisdom": "Đổi mới bắt đầu từ việc nhìn đúng thời thế."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đến lúc, hãy giữ chặt",
+      "interpretation": "Khi mới nhìn thấy một vấn đề, ta thường muốn sửa ngay. Nhưng hiểu rằng điều gì đó chưa ổn không có nghĩa là đã biết cách thay thế nó. Trước khi cải đổi, cần hiểu cấu trúc đang tồn tại, người sẽ chịu ảnh hưởng và những hệ quả khó dự đoán."
+    },
+    {
+      "position": 2,
+      "title": "Đúng thời thì có thể bắt đầu",
+      "interpretation": "Một sự thay đổi cần được chuẩn bị bằng nhận thức, lòng tin và khả năng thực hiện. Khi những điều ấy đã chín muồi, trì hoãn quá lâu cũng trở thành sai lầm. Sự thận trọng không phải lý do để giữ mãi một cách làm đã đến lúc phải đổi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng thay đổi chỉ vì một lần bất mãn",
+      "interpretation": "Có những điều khiến ta tức giận hôm nay nhưng chưa chắc đáng phá bỏ cả một hệ thống. Ngược lại, có vấn đề đã được nhiều người nhận thấy qua thời gian, không thể tiếp tục giải thích là sự khó chịu nhất thời."
+    },
+    {
+      "position": 4,
+      "title": "Khi lòng tin cho phép đổi mệnh",
+      "interpretation": "Người có quyền lực có thể ra lệnh đổi mới. Người có uy tín khiến người khác hiểu vì sao cần đổi và sẵn sàng cùng thực hiện. Nếu thiếu lòng tin, thay đổi có thể chỉ là sự thay thế một hình thức áp đặt bằng hình thức áp đặt khác."
+    },
+    {
+      "position": 5,
+      "title": "Sự thay đổi hiện rõ như vằn hổ",
+      "interpretation": "Một người lãnh đạo thực sự thay đổi sẽ không chỉ tuyên bố về nguyên tắc mới. Cách hành động, quyết định và đối xử của họ cũng đổi khác. Khi sự thay đổi đủ rõ ràng và nhất quán, lòng tin không còn chỉ dựa vào lời hứa."
+    },
+    {
+      "position": 6,
+      "title": "Khi điều mới cần được giữ ổn định",
+      "interpretation": "Một cuộc cải cách có thể đạt tới điểm mà những người dẫn dắt đã thay đổi sâu sắc, trong khi những người khác mới chỉ làm theo hình thức. Nếu tiếp tục thúc ép không ngừng, trật tự mới có thể chưa kịp ổn định đã lại bị xáo trộn. Có lúc cần tiến."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.md",
+    "sha256": "6252940fe25913bdca7cebabef2d879c3dd1fdcd4b581aba9416feba9bf7522b"
+  }
+}

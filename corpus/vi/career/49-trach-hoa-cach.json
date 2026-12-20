@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi làm đúng phần mình mà việc chung vẫn hỏng",
+    "coreMeaning": "Có những việc trước đây chỉ cần mỗi người làm tốt phần mình. Khi công việc đòi hỏi nhiều người cùng quyết định, chính cách chia việc ấy có thể khiến một sai sót đi qua nhiều tay mà chẳng ai có quyền sửa. Nếu ai cũng làm tròn bổn phận mà kết quả vẫn không đạt, đã đến lúc phân lại trách nhiệm sao cho người nhận việc có đủ quyền và được tin cậy để làm.",
+    "shadow": "Một lần chậm trễ dễ khiến bạn muốn sắp xếp lại toàn bộ công việc. Nếu chỉ thiếu một lời báo trước giữa hai người, việc đổi cả cách phối hợp lại khiến nhiều người mất thời gian học lại những phần vốn đang chạy tốt.",
+    "distilledWisdom": "Khi ai cũng làm đúng mà việc vẫn sai, hãy nhìn lại cách chia trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một phần việc tưởng thừa có thể đang giúp người khác",
+      "interpretation": "Bạn thấy một khâu làm chậm công việc của mình. Trước khi bỏ nó, cần hiểu ai đang dựa vào kết quả của khâu ấy để quyết định. Thời gian bạn tiết kiệm được có khi lại là thời gian người khác phải bỏ ra để kiểm tra từ đầu."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để người đã sẵn sàng phải chờ quyền quyết định",
+      "interpretation": "Khi những người cùng làm đã hiểu vì sao phải phân lại việc, tin vào năng lực của nhau và đủ sức nhận trách nhiệm, trì hoãn cũng có giá của nó. Người nắm rõ việc vẫn phải chờ người khác quyết thay."
+    },
+    {
+      "position": 3,
+      "title": "Một lần bực mình khác với trở ngại chung kéo dài",
+      "interpretation": "Một lần phải làm lại dễ khiến bạn muốn bỏ cách phối hợp hiện tại. Nhưng nếu nhiều người qua nhiều lần đều phải làm lại vì nhận tin quá muộn, cách chuyển thông tin cho nhau đã thực sự gây trở ngại."
+    },
+    {
+      "position": 4,
+      "title": "Quyền giao việc chưa đủ để có người cùng gánh",
+      "interpretation": "Bạn có quyền phân công mà vẫn gặp cảnh ai cũng chỉ làm cho xong phần được giao. Khi người cùng làm tin bạn đã cân nhắc sức của họ và hiểu cách chia mới giúp ích gì cho kết quả chung, họ mới có lý do để chủ động phối hợp."
+    },
+    {
+      "position": 5,
+      "title": "Cách bạn nhận lỗi cho thấy trách nhiệm đã đổi đến đâu",
+      "interpretation": "Nếu bạn đề nghị ai quyết định thì người ấy chịu trách nhiệm, đồng nghiệp sẽ nhìn vào những lần chính bạn quyết sai. Mỗi lần bạn đứng ra sửa sai thay vì đẩy lỗi cho người thực hiện, nguyên tắc ấy lại đáng tin hơn."
+    },
+    {
+      "position": 6,
+      "title": "Để mọi người quen cách phối hợp mới trước khi giao thêm quyền",
+      "interpretation": "Bạn đã quen tự quyết trong phần việc của mình, người khác còn theo mẫu và chờ bạn gật đầu. Đổi tiếp cách giao việc quá sớm dễ làm họ thêm lúng túng. Khi mọi người đã biết tự xử lý phần được giao, việc mở rộng trách nhiệm mới có chỗ dựa."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "1.1"
+  }
+}

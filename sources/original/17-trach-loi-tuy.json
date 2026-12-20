@@ -1,0 +1,61 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết thuận theo",
+    "artwork": "17.webp",
+    "naturalImage": "Sấm nằm trong lòng đầm.",
+    "symbolicInterpretation": "Tiếng sấm lắng xuống trong lòng đầm, nhường chỗ cho sự yên bình. Không phải lúc nào sự vận động cũng cần tiếp tục với cùng một nhịp.",
+    "coreMeaning": "Thích nghi là khả năng nhận ra hoàn cảnh đã thay đổi và điều chỉnh cách hành động cho phù hợp. Có lúc cần tiến, có lúc cần nghỉ ngơi.",
+    "shadow": "Nhưng thuận theo không phải để mặc mình bị cuốn đi. Sự linh hoạt chỉ có giá trị khi ta vẫn giữ được phương hướng và những giá trị cốt lõi.",
+    "distilledWisdom": "Trí tuệ của đạo Tùy là biết thay đổi cách đi mà không đánh mất phương hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thay đổi mà không đánh mất nguyên tắc",
+      "interpretation": "Khi hoàn cảnh đã khác, những phương pháp từng đem lại thành công chưa chắc còn phù hợp. Một người có thể phải học cách làm việc mới. Một tổ chức cần điều chỉnh cách vận hành. Một mối quan hệ cũng cần thay đổi khi những người trong cuộc đã trưởng thành."
+    },
+    {
+      "position": 2,
+      "title": "Không thể đi theo mọi điều",
+      "interpretation": "Có thể chiều theo những người luôn đồng ý với mình, rồi xa dần những người dám góp ý chân thành. Điều quan trọng không phải là có bao nhiêu người để đi theo, mà là nhận ra ai và điều gì thực sự xứng đáng với sự gắn bó của mình."
+    },
+    {
+      "position": 3,
+      "title": "Chọn đúng người đồng hành",
+      "interpretation": "Nếu chỉ làm theo người khác mà không tự suy xét, sự học hỏi có thể biến thành lệ thuộc. Điều quan trọng hơn là giữ sự chính trực trong quá trình đồng hành. Người đáng để đi theo không phải người khiến ta ngày càng phụ thuộc, mà là người giúp ta trưởng thành và tự đứng vững."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để sự ủng hộ làm mờ sáng suốt",
+      "interpretation": "Khi có quyền lực và sự công nhận, con người dễ xem những điều ấy là bằng chứng cho giá trị của bản thân. Họ có thể bắt đầu bảo vệ vị thế hơn là bảo vệ điều chính đáng, lắng nghe lời tán thưởng nhiều hơn những ý kiến khác biệt."
+    },
+    {
+      "position": 5,
+      "title": "Đặt lòng tin vào điều tốt đẹp",
+      "interpretation": "Khi có một nền tảng như vậy, con người có thể linh hoạt trước hoàn cảnh mà không dễ bị những hấp dẫn nhất thời làm lệch hướng. Sự trung thành đáng quý không phải là mãi đi theo một lựa chọn, mà là giữ lòng mình hướng về điều chính đáng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ sự gắn bó mà không biến thành ràng buộc",
+      "interpretation": "Một lý tưởng chung có thể gắn kết nhiều người. Tuy nhiên, nếu chỉ giữ nhau bằng nghĩa vụ, nỗi sợ hoặc thói quen, sự gắn bó có thể dần mất đi ý nghĩa ban đầu. Sự gắn bó sâu sắc không nhất thiết phải giữ nhau thật chặt."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.md",
+    "sha256": "bcb6ca910f6705c12a1c5c107e05f4990ef95015ff80819f37dd9fe1a3c016ac"
+  }
+}

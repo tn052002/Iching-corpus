@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Vượt qua sự hỗn độn của một khởi đầu mới",
+    "coreMeaning": "Khi bước sang một giai đoạn mới của cuộc đời, những điều từng giúp bạn đứng vững có thể không còn đủ để dẫn đường. Bạn cần thời gian để hiểu hoàn cảnh, xây dựng những mối quan hệ mới và tích lũy năng lực phù hợp. Hãy bắt đầu bằng việc xác định phương hướng và tạo ra những điều kiện cần thiết để có thể đi tiếp.",
+    "shadow": "Khi con đường phía trước còn mờ mịt, bạn có thể liên tục đổi hướng mỗi khi gặp trở ngại hoặc cố chấp theo đuổi một lựa chọn đã mất cơ sở. Nỗi sợ thất bại cũng có thể khiến bạn quay về với một cuộc sống quen thuộc mà mình từng quyết tâm rời bỏ.",
+    "distilledWisdom": "Khó khăn ban đầu chưa đủ để kết luận rằng bạn đã chọn sai đường. Hãy xem những khó khăn ấy có thể được giải quyết bằng điều gì."
+  },
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa cần đi nhanh khi phương hướng còn chưa rõ.",
+      "interpretation": "Hãy xác định điều bạn muốn xây dựng trong giai đoạn tiếp theo của cuộc đời. Tìm hiểu những gì con đường ấy đòi hỏi và chuẩn bị những nguồn lực cần thiết trước khi thực hiện những thay đổi lớn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chọn một con đường chỉ vì nó xuất hiện đúng lúc bạn đang hoang mang.",
+      "interpretation": "Khi chưa biết mình muốn đi đâu, bất kỳ lời đề nghị nào đem lại cảm giác ổn định cũng dễ trở nên hấp dẫn. Hãy cân nhắc xem lựa chọn ấy sẽ đưa bạn đến đâu sau vài năm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đi quá xa trên một con đường mình chưa hiểu.",
+      "interpretation": "Nếu chỉ nhìn thấy đích đến hấp dẫn mà chưa hiểu những gì phải trải qua, hãy tìm gặp những người đã từng đi con đường ấy. Những trải nghiệm thực tế của họ có thể giúp bạn tránh được một lựa chọn sai lầm."
+    },
+    {
+      "position": 4,
+      "title": "Một người đồng hành phù hợp có thể thay đổi cả hành trình.",
+      "interpretation": "Hãy chủ động tìm đến những người có cùng giá trị, có kinh nghiệm hoặc có khả năng bổ sung cho những gì bạn còn thiếu. Có những bước ngoặt trong đời chỉ trở nên khả thi khi bạn tìm được người cùng đi."
+    },
+    {
+      "position": 5,
+      "title": "Hãy thử sống một phần của cuộc đời mình mong muốn.",
+      "interpretation": "Trước khi từ bỏ công việc, chuyển nơi sống hay theo đuổi một hướng đi hoàn toàn mới, hãy tìm cách trải nghiệm nó ở quy mô nhỏ. Những gì bạn trực tiếp trải qua sẽ giúp bạn hiểu lựa chọn ấy có thực sự phù hợp với mình hay không."
+    },
+    {
+      "position": 6,
+      "title": "Đừng dành cả cuộc đời để chứng minh một lựa chọn trong quá khứ là đúng.",
+      "interpretation": "Nếu một con đường đã khiến bạn liên tục bế tắc và những điều kiện để tiếp tục ngày càng xa vời, hãy đủ can đảm để đánh giá lại. Bạn có quyền thay đổi phương hướng, kể cả khi đã từng đặt rất nhiều hy vọng vào nó."
+    }
+  ]
+}

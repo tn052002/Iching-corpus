@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ chữ tín khi công việc liên tiếp gặp trở ngại",
+    "coreMeaning": "Khi việc vừa gỡ xong lại phát sinh chuyện khác, điều bạn đã hẹn có khi vượt quá khả năng thực hiện. Người đang trông vào kết quả của bạn cần biết phần nào họ còn dựa vào được. Giữ chữ tín trong lúc khó khăn đòi hỏi bạn nói đúng tình hình và điều chỉnh cam kết khi người khác vẫn còn kịp xoay xở.",
+    "shadow": "Sợ mang tiếng thiếu năng lực, bạn dễ giữ nguyên lời hẹn dù biết công việc đã đổi khác. Đến lúc bạn buộc phải báo trễ, người khác đã dựa vào lời hẹn ấy để nhận thêm trách nhiệm của họ.",
+    "distilledWisdom": "Chữ tín nằm ở chỗ người khác vẫn biết họ có thể trông cậy vào bạn đến đâu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Che một lỗi nhỏ dễ khiến nhiều người làm sai theo",
+      "interpretation": "Nếu bạn báo công việc đã xong để có thêm thời gian sửa lỗi, người khác có thể dùng ngay kết quả chưa đạt ấy. Càng chậm đính chính, bạn càng để sai sót của mình lan sang phần việc của họ."
+    },
+    {
+      "position": 2,
+      "title": "Chọn phần việc vừa sức mà người khác dùng được",
+      "interpretation": "Giữa nhiều việc cùng gặp trở ngại, cố hoàn tất tất cả dễ khiến phần nào cũng còn dang dở. Một phần việc nhỏ bạn làm trọn vẹn có giá trị nếu người đang chờ nó có thể tiếp tục công việc của họ."
+    },
+    {
+      "position": 3,
+      "title": "Khi làm tiếp hay bỏ dở đều gây thiệt hại",
+      "interpretation": "Có lúc làm tiếp dễ hỏng thêm, còn bỏ dở lại khiến công sức của nhiều người mất trắng. Khi chưa rõ phần nào còn cứu được, bạn cần tạm dừng để xem xét. Cảm giác sốt ruột không cho biết cách nào ít gây thiệt hại hơn."
+    },
+    {
+      "position": 4,
+      "title": "Nói sớm chỗ vướng để người khác còn kịp góp sức",
+      "interpretation": "Bạn không cần đợi đến khi có lời giải thích thật chu toàn mới báo cho người cùng làm. Một lời nói thật về phần bạn chưa xoay xở được, đúng lúc họ còn giúp được, thường đủ để hai bên tìm ra cách phối hợp."
+    },
+    {
+      "position": 5,
+      "title": "Công việc vững dần khi bớt những lần phải làm lại",
+      "interpretation": "Một lần dồn sức làm bù giúp bạn kịp hạn nhưng chưa chắc đã giải quyết được chỗ thường xuyên gây chậm trễ. Mỗi lần bạn khắc phục được một nguyên nhân khiến công việc phải làm lại, bạn lại bớt phải trông vào những đợt làm bù."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đánh mất quyền tự quyết trong công việc vì thất tín",
+      "interpretation": "Khi bạn tự ý bỏ qua điều đã thỏa thuận, người giao việc có lý do để đòi kiểm tra cả những phần từng để bạn tự quyết. Quyền chủ động ấy khó lấy lại chỉ bằng một lời hứa sẽ làm tốt hơn."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "1.1"
+  }
+}

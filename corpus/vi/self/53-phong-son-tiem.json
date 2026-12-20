@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bạn nhận ra phản ứng quen thuộc của mình sớm hơn",
+    "coreMeaning": "Trước đây, phải đến khi bình tâm bạn mới nhận ra mình vừa nổi nóng vì cảm thấy bị coi thường. Nay bạn nhận ra cảm giác ấy ngay khi nó xuất hiện. Dù cơn giận vẫn còn, bạn đã có thêm thời gian để chọn lời mình sẽ nói. Khả năng làm chủ bản thân lớn dần qua những lần bạn kịp lựa chọn như thế.",
+    "shadow": "Bạn có thể dành nhiều năm tìm hiểu vì sao mình dễ nổi nóng và giải thích rất rành rọt sau mỗi lần lỡ lời. Nếu lần nào bạn cũng để cơn giận nói thay mình, sự hiểu biết ấy vẫn chưa đi vào cách bạn ứng xử.",
+    "distilledWisdom": "Bạn đang thay đổi khi điều từng chỉ nhận ra sau lúc lỡ lời nay giúp bạn kịp chọn cách đáp lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một cách phản ứng mới thường khiến bạn thấy gượng gạo",
+      "interpretation": "Khi mới tập nói thẳng điều khiến mình khó chịu, bạn dễ ngượng vì lời nói còn lúng túng. Dù người khác thấy bạn khác thường, đừng vội quay về thói quen nén giận. Mỗi lần lên tiếng giúp bạn hiểu rõ hơn cảm xúc mình muốn diễn đạt."
+    },
+    {
+      "position": 2,
+      "title": "Cho mình vui với một lần làm được điều khó",
+      "interpretation": "Nếu vừa giữ được bình tĩnh trong chuyện thường khiến mình mất tự chủ, bạn có quyền thấy hài lòng. Nghỉ một chút sau nỗ lực ấy giúp bạn nhớ rằng mình đã có khả năng lựa chọn, dù còn nhiều dịp phải rèn luyện."
+    },
+    {
+      "position": 3,
+      "title": "Đừng bớt cả giờ nghỉ để rèn thêm kỷ luật",
+      "interpretation": "Khi cố duy trì một thói quen mới bằng cách thường xuyên cắt bớt giấc ngủ, bạn dễ mất kiên nhẫn với chính mình. Cái giá của việc làm được nhiều hơn hôm nay là bớt đi sức lực cần cho ngày mai."
+    },
+    {
+      "position": 4,
+      "title": "Tìm khoảng lặng phù hợp với nhịp sống mới",
+      "interpretation": "Nếu giờ giấc mới khiến bạn khó duy trì khoảng lặng quen thuộc, hãy nhớ điều gì trong khoảng ấy từng giúp bạn dịu lại. Biết mình cần ít phút yên tĩnh trước khi đáp lời giúp bạn tìm được cách nghỉ phù hợp hơn với nhịp sống hiện tại."
+    },
+    {
+      "position": 5,
+      "title": "Đừng vội bỏ cuộc khi thói quen mới chưa thành tự nhiên",
+      "interpretation": "Có những việc bạn vẫn phải tự nhắc mình làm sau một thời gian dài rèn luyện. Nếu trước đây chỉ một hôm lỡ nhịp cũng đủ khiến bạn bỏ hẳn thì việc bạn biết quay lại sau mỗi lần gián đoạn đã là một bước tiến."
+    },
+    {
+      "position": 6,
+      "title": "Chia sẻ cả những lần bạn trở lại thói quen cũ",
+      "interpretation": "Người đang tập thay đổi dễ nhìn vẻ điềm tĩnh của bạn mà tự trách mình còn hay mất bình tĩnh. Kể lại cách bạn nhận ra và sửa một lần lỡ lời giúp họ hiểu mình vẫn có thể tiếp tục rèn luyện sau một lần vấp."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "1.1"
+  }
+}

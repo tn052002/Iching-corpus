@@ -1,0 +1,61 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi tan đi là khởi đầu của sự thông suốt",
+    "artwork": "59.webp",
+    "naturalImage": "Gió thổi trên mặt nước.",
+    "symbolicInterpretation": "Gió thổi trên mặt nước, làm những gì đông cứng dần tan ra. Khi vật cản được tháo bỏ, dòng chảy có thể trở lại.",
+    "coreMeaning": "Nghi kỵ, tổn thương và những quan niệm cũ có thể chia cách con người. Đôi khi muốn khôi phục sự gắn kết, trước tiên cần tháo bỏ điều đang ngăn trở nó.",
+    "shadow": "Không phải mọi sự tan đi đều là mất mát. Nhưng tháo gỡ ràng buộc cần hướng đến việc khôi phục những giá trị chung, chứ không chỉ làm mọi thứ phân tán.",
+    "distilledWisdom": "Sự đoàn kết bền vững không được tạo nên bằng cách giữ mọi người thật chặt, mà bằng việc tháo gỡ ngăn cách và khôi phục những giá trị chung."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp đỡ trước khi sự chia cách lan rộng",
+      "interpretation": "Một mối quan hệ vừa có hiểu lầm có thể được tháo gỡ bằng cuộc trò chuyện chân thành. Một tập thể bắt đầu mất lòng tin cần được quan tâm trước khi mâu thuẫn trở nên sâu sắc. Sự giúp đỡ kịp thời có thể ngăn những rạn nứt nhỏ phát triển thành chia cách lớn."
+    },
+    {
+      "position": 2,
+      "title": "Tìm về điểm tựa đáng tin",
+      "interpretation": "Điều quan trọng là chọn đúng chỗ dựa, không phải bám víu vào bất kỳ điều gì vì sợ bất an. Giữa biến động, một điểm tựa chân thực có thể giúp con người tìm lại phương hướng mà không cần cưỡng giữ mọi thứ như cũ."
+    },
+    {
+      "position": 3,
+      "title": "Buông bớt cái tôi để vượt qua chia cách",
+      "interpretation": "Khi biết buông bớt nhu cầu hơn thua, ta có thể lắng nghe điều trước đó chưa muốn nghe. Nhưng buông cái tôi không có nghĩa là từ bỏ phẩm giá hoặc nguyên tắc. Có những rào cản chỉ được tháo gỡ khi con người không còn xem việc bảo vệ lòng tự ái là điều quan trọng nhất."
+    },
+    {
+      "position": 4,
+      "title": "Vượt qua phe nhóm để tạo sự gắn kết lớn hơn",
+      "interpretation": "Một tổ chức có thể bị chia thành những bộ phận chỉ bảo vệ quyền lợi riêng. Muốn tạo nên sức mạnh lớn hơn, cần tháo bỏ sự khép kín ấy và xây dựng mục tiêu chung. Đôi khi phải làm tan những ranh giới cũ để con người có thể quy tụ quanh một giá trị rộng lớn hơn."
+    },
+    {
+      "position": 5,
+      "title": "Người dẫn dắt phải chủ động tháo gỡ bất ổn",
+      "interpretation": "Khi lòng tin suy yếu, sự im lặng hoặc những thông điệp mập mờ có thể khiến bất an lan rộng. Người dẫn dắt cần truyền đạt rõ ràng, hành động nhất quán và tạo điều kiện để những trở ngại được giải quyết. Nhưng mệnh lệnh chỉ thực sự có giá trị khi đi cùng hành động đáng tin."
+    },
+    {
+      "position": 6,
+      "title": "Rời khỏi điều đang gây tổn thương",
+      "interpretation": "Không phải sự gắn bó nào cũng đáng tiếp tục. Có những môi trường và mối quan hệ gây tổn hại đến mức giữ khoảng cách là điều cần thiết. Hoán không yêu cầu con người đoàn kết bằng mọi giá. Sự gắn kết chân chính không đòi hỏi phải ở lại nơi đang gây hại."
+    }
+  ],
+  "source": {
+    "file": "59-phong-thuy-hoan.md",
+    "sha256": "2ae4ed387aecad87ef8b1920c334ce6663ab669cbb7d5089bb7bef5865023a41"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết dừng tranh",
+    "artwork": "06.webp",
+    "naturalImage": "Trời hướng lên cao, nước chảy xuống thấp.",
+    "symbolicInterpretation": "Trời hướng lên cao, nước chảy xuống thấp. Khi hai sức mạnh đi theo những hướng khác nhau, chúng khó tìm được điểm gặp gỡ.",
+    "coreMeaning": "Tranh chấp có thể bắt đầu từ quyền lợi, cách nhìn hoặc mục tiêu khác nhau. Điều quan trọng không chỉ là xác định ai đúng, mà còn là tìm cách giải quyết bất đồng.",
+    "shadow": "Một người có thể thắng cuộc tranh luận nhưng đánh mất lòng tin. Khi mỗi bên chỉ muốn chứng minh mình đúng, mâu thuẫn càng khó được hóa giải.",
+    "distilledWisdom": "Lẽ phải cần được bảo vệ, nhưng không phải bằng mọi giá và không nhất thiết bằng cách kéo dài tranh chấp đến cùng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng kéo dài bất đồng nhỏ",
+      "interpretation": "Một hiểu lầm trong công việc có thể được tháo gỡ bằng đối thoại. Một bất đồng trong gia đình chưa cần biến thành cuộc tranh cãi kéo dài. Giải quyết bất đồng khi nó còn nhỏ thường sáng suốt hơn việc chờ đến lúc cả hai bên đều không muốn nhượng bộ."
+    },
+    {
+      "position": 2,
+      "title": "Biết rút lui khi không thể thắng",
+      "interpretation": "Một người lãnh đạo có thể thay đổi cách giải quyết để bảo vệ cả tập thể. Khi sức mình không đủ và hậu quả có thể lan đến nhiều người, cần cân nhắc trách nhiệm trước khi tiếp tục. Rút lui không phải lúc nào cũng là thất bại."
+    },
+    {
+      "position": 3,
+      "title": "Giữ điều đã có, không tranh công",
+      "interpretation": "Một người có uy tín không nên vì tranh giành công trạng mà đánh mất phẩm chất. Một tập thể có nền tảng tốt không nên để bất đồng nhất thời phá hủy lòng tin lâu dài. Nhưng giữ hòa khí không có nghĩa là chấp nhận bất công."
+    },
+    {
+      "position": 4,
+      "title": "Thay đổi lập trường khi nhận ra điều đúng",
+      "interpretation": "Người có bản lĩnh không cần bảo vệ mọi quyết định đã đưa ra. Họ có thể lắng nghe, thừa nhận sai sót và lựa chọn phương án hợp lý hơn. Thay đổi ý kiến khi nhận ra điều đúng không làm con người nhỏ bé đi."
+    },
+    {
+      "position": 5,
+      "title": "Công minh là nền tảng giải quyết tranh chấp",
+      "interpretation": "Khi bất đồng không thể tự hóa giải, con người cần đến những nguyên tắc rõ ràng hoặc một người đủ công tâm. Sự công minh không chỉ nằm ở việc đưa ra phán quyết, mà còn ở cách lắng nghe, xem xét chứng cứ và bảo đảm những bên liên quan được đối xử đúng mực."
+    },
+    {
+      "position": 6,
+      "title": "Chiến thắng trong tranh chấp chưa chắc đáng quý",
+      "interpretation": "Trong đời sống, có người chiến thắng một cuộc tranh luận nhưng đánh mất tình bạn. Có người giành được quyền lợi trước mắt nhưng làm suy yếu mối quan hệ hợp tác lâu dài. Điều quan trọng còn là cái giá phải trả và những gì còn lại sau cuộc tranh chấp."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.md",
+    "sha256": "fba70fb3b066bca5a35382ce1c743c6061b24b5170aa2bf36ab0c3c5be603cbf"
+  }
+}

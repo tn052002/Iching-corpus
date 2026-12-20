@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết lúc nào cần lên tiếng trong công việc",
+    "coreMeaning": "Có những việc bạn không có quyền quyết định nhưng lại là người thấy rõ nhất nguy cơ sai sót. Khi kết quả chung bị đe dọa, bạn có trách nhiệm nói rõ điều mình biết, kể cả với người có nhiều quyền hơn. Lời góp ý có sức nặng khi bạn phân biệt được hậu quả mình đã thấy với điều mình còn nghi ngại.",
+    "shadow": "Bạn có thể làm đúng từng phần việc được giao mà vẫn để một sai sót lan sang phần việc của người khác. Viện lý do đã làm đúng yêu cầu giúp bạn tránh bị trách, nhưng người cùng làm lại mất cơ hội sửa sai kịp thời.",
+    "distilledWisdom": "Tôn trọng quyền quyết định của người khác vẫn đòi hỏi bạn nói rõ rủi ro mình nhìn thấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu bằng việc bạn làm được đến nơi đến chốn",
+      "interpretation": "Khi mới nhận việc, bạn dễ chọn phần nổi bật để sớm được công nhận. Một phần việc bình thường mà người khác yên tâm giao cho bạn cũng đủ cho họ thấy năng lực thực sự của bạn."
+    },
+    {
+      "position": 2,
+      "title": "Có việc đáng làm dù chẳng ai tranh lấy",
+      "interpretation": "Khi đã rõ kết quả cần đạt, bạn ít phải bận tâm xem ai được chú ý hơn. Dành công sức tháo gỡ một vướng mắc chung đôi khi giúp công việc tiến xa hơn cả việc giành lấy vai trò chính."
+    },
+    {
+      "position": 3,
+      "title": "Chỉ hứa những kết quả bạn đủ sức bảo đảm",
+      "interpretation": "Làm tốt một phần công việc dễ khiến bạn tin mình đủ sức bảo đảm toàn bộ kết quả. Nếu bạn chưa đủ khả năng đánh giá phần khó nhất, những người dựa vào lời hứa của bạn cũng phải gánh rủi ro ấy."
+    },
+    {
+      "position": 4,
+      "title": "Một sai sót khó nói vẫn cần được nêu ra",
+      "interpretation": "Góp ý với người có ảnh hưởng đến công việc của bạn đòi hỏi sự thận trọng. Khi bạn đã thấy sai sót, nói rõ nó ảnh hưởng đến kết quả ra sao sẽ giúp đôi bên xử lý vấn đề mà không phải quy kết động cơ của nhau."
+    },
+    {
+      "position": 5,
+      "title": "Người trực tiếp làm có thể thấy điều bạn bỏ sót",
+      "interpretation": "Khi bạn có quyền quyết định cách làm, một mục tiêu hợp lý vẫn có thể đi kèm yêu cầu khó thực hiện. Lời phản biện của người phải làm theo quyết định ấy giúp bạn nhận ra chỗ cần điều chỉnh trước khi chốt việc."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại điều đã giúp bạn hoàn thành công việc",
+      "interpretation": "Có việc hoàn thành đúng hẹn nhờ phối hợp tốt, cũng có việc kịp hạn vì ai đó liên tục phải làm bù. Hiểu điều gì đã giúp bạn giữ lời hứa lần này mới biết cách làm ấy có đáng lặp lại hay không."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "1.1"
+  }
+}

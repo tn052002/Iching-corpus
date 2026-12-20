@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi cách yêu quen thuộc khiến hai người ngày càng xa",
+    "coreMeaning": "Có khi bạn tin rằng sự có mặt của mình đã nói lên tất cả, trong khi người kia ngày càng cần được nghe bạn bày tỏ tình cảm. Khi càng cố yêu theo cách quen thuộc, bạn càng thấy người kia cô đơn, đã đến lúc tìm cách gần nhau mà cả hai đều tin tưởng và sẵn lòng đón nhận.",
+    "shadow": "Một lần hụt hẫng có thể khiến bạn đòi người kia thay đổi hẳn cách yêu. Đôi khi điều còn thiếu chỉ là một lời nói rõ nhu cầu. Đòi một sự gần gũi mà người kia chưa sẵn sàng dễ khiến họ phải giả vờ để bạn yên lòng.",
+    "distilledWisdom": "Cách bạn bày tỏ tình yêu cần thay đổi khi người nhận mãi không cảm thấy được yêu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Điều bạn thấy gò bó có thể từng đem lại an tâm",
+      "interpretation": "Nếu một thói quen giữa hai người bắt đầu khiến bạn thấy mất tự do, bạn có quyền nói rõ giới hạn của mình. Khi chưa hiểu người kia dựa vào đâu để thấy an tâm, bạn khó biết cách gần gũi nào sẽ vừa sức cả hai."
+    },
+    {
+      "position": 2,
+      "title": "Khi cả hai đã sẵn lòng, đừng mãi giữ khoảng cách cũ",
+      "interpretation": "Hai người đã hiểu vì sao cần nói rõ tình cảm hơn, đủ tin nhau để nói thật và biết lắng nghe cả điều khó nghe. Nếu bạn vẫn đợi người kia mở lời trước, sự dè dặt dễ bị hiểu thành thờ ơ."
+    },
+    {
+      "position": 3,
+      "title": "Nỗi hụt hẫng lặp lại ở cả hai đáng được nhìn thẳng",
+      "interpretation": "Một lần lỡ hẹn chưa đủ để kết luận hai người muốn những điều khác nhau. Nhưng khi cả hai đều nhiều lần thấy mình phải chờ đợi tình cảm của nhau, cách hai người dành thời gian cho nhau cần được xem lại."
+    },
+    {
+      "position": 4,
+      "title": "Một lời đồng ý vì sợ mất bạn chưa đủ",
+      "interpretation": "Khi bạn muốn hai người gần gũi hơn, người kia cần hiểu điều ấy có ý nghĩa gì với bạn và tin rằng họ được quyền từ chối. Nếu phải nhận lời để giữ bạn ở lại, họ khó lòng tự nguyện bước đến gần."
+    },
+    {
+      "position": 5,
+      "title": "Cách bạn đón lời từ chối khiến lời hứa đáng tin",
+      "interpretation": "Bạn nói sẽ tôn trọng khoảng riêng của người mình yêu. Điều khiến họ tin là những lần bạn vẫn ân cần khi họ muốn ở một mình, kể cả hôm bạn rất mong được gặp. Sự thay đổi hiện rõ nhất khi bạn không được như ý."
+    },
+    {
+      "position": 6,
+      "title": "Để sự gần gũi mới trở nên tự nhiên",
+      "interpretation": "Bạn đã quen nói thẳng điều mình mong muốn, người kia vẫn phải tự nhắc mới dám mở lời. Đòi họ bộc bạch nhiều hơn ngay dễ khiến chuyện tâm tình thành bổn phận. Khi cả hai đã thoải mái nói thật, những chuyện sâu kín hơn mới dễ được sẻ chia."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "1.1"
+  }
+}

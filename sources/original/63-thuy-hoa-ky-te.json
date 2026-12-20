@@ -1,0 +1,61 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi thành công mở ra một thử thách mới",
+    "artwork": "63.webp",
+    "naturalImage": "Nước ở trên, lửa ở dưới.",
+    "symbolicInterpretation": "Nước ở trên lửa, hai yếu tố trái ngược được đặt đúng chỗ để cùng tạo ra điều hữu ích. Sự hài hòa ấy cần được duy trì.",
+    "coreMeaning": "Khi công việc đã hoàn thành và trật tự được thiết lập, một trách nhiệm mới xuất hiện: chăm sóc thành quả và thích nghi với những thay đổi tiếp theo.",
+    "shadow": "Thành công dễ khiến ta tin quá mức vào kinh nghiệm cũ và xem nhẹ các dấu hiệu bất ổn. Một trật tự đang vận hành tốt vẫn có thể thay đổi.",
+    "distilledWisdom": "Gìn giữ không phải là cố giữ nguyên mọi thứ, mà là biết điều chỉnh để những giá trị tốt đẹp tiếp tục tồn tại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thận trọng khi vừa thành công",
+      "interpretation": "Một công việc vừa thành công vẫn cần kiểm tra. Một quyết định đem lại kết quả tốt chưa phải lý do để lập tức mở rộng. Biết tiến là bản lĩnh. Biết tự hãm lại khi đang thuận lợi cũng là bản lĩnh."
+    },
+    {
+      "position": 2,
+      "title": "Giữ trung đạo trước mất mát",
+      "interpretation": "Khi đánh mất lợi thế hoặc điều từng đem lại cảm giác an toàn, con người thường muốn nhanh chóng giành lại. Nhưng hành động trong bất an có thể khiến ta mất nhiều hơn. “Bảy ngày” gợi sự trở lại theo chu kỳ, không phải thời hạn bảo đảm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng xem nhẹ cái giá của chiến thắng",
+      "interpretation": "Dù đạt mục tiêu, con người vẫn phải đối diện những hao tổn mà hành trình để lại. Một doanh nghiệp vượt qua khủng hoảng có thể đã suy giảm nội lực. Một người đạt đỉnh cao sự nghiệp có thể đã đánh đổi sức khỏe và các mối quan hệ. Chiến thắng chứng tỏ năng lực vượt qua thử thách."
+    },
+    {
+      "position": 4,
+      "title": "Phòng ngừa khi chưa có biến cố",
+      "interpretation": "Một con thuyền đang đi tốt vẫn có thể xuất hiện vết rò. Nếu phát hiện sớm, việc sửa chữa còn đơn giản. Nhiều biến cố trong đời sống cũng bắt đầu từ những dấu hiệu nhỏ. Sự ổn định được bảo vệ tốt nhất khi nguy cơ nhỏ được nhận ra trước lúc trở thành tổn thất lớn."
+    },
+    {
+      "position": 5,
+      "title": "Đúng thời quý hơn phô trương",
+      "interpretation": "Một lời hứa được thực hiện có thể đáng quý hơn những tuyên bố lớn. Một hành động nhỏ đúng lúc có thể đem lại lợi ích hơn việc phô trương nhưng không phù hợp. Điều lớn lao chưa chắc đã đúng."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra giới hạn của một chu kỳ",
+      "interpretation": "Sự kiên trì từng là sức mạnh có thể biến thành cố chấp. Nhưng điều cần từ bỏ đôi khi không phải mục tiêu phát triển, mà là cách tiến đã không còn hợp thời. Trí tuệ không chỉ là biết đi đến đích, mà còn là nhận ra khi nào một hành trình đã hoàn thành để thay đổi cách đi."
+    }
+  ],
+  "source": {
+    "file": "63-thuy-hoa-ky-te.md",
+    "sha256": "ec459284363db59c2ef7a931fe2ecb70712501679411b54aa0deccff544bd3a5"
+  }
+}

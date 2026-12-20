@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi sức người trong nhà đã đến giới hạn",
+    "coreMeaning": "Khi ai cũng mệt, việc nhà thường dồn về người ít kêu ca nhất. Bạn vẫn thấy mọi chuyện đâu vào đấy nên dễ quên rằng người ấy cũng cần nghỉ. Nếu cả nhà không còn đủ sức giữ nếp cũ, điều đáng giữ là sự công bằng trong cách chăm lo cho nhau. Có những việc đành làm ít đi để người hay đứng ra lo liệu cũng được chăm sóc.",
+    "shadow": "Bạn dễ kể hết những gì mình đã làm khi thấy người thân chẳng hiểu mình vất vả đến đâu. Nếu ai cũng phải chứng tỏ mình khổ hơn mới được nghỉ, người kiệt sức nhất có khi lại chẳng còn hơi để lên tiếng.",
+    "distilledWisdom": "Sự công bằng trong nhà thể hiện ở cả việc ai được nghỉ khi đã mệt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Gánh việc nhà quá lâu dễ tưởng chỉ mình lo được",
+      "interpretation": "Sau nhiều lần nhờ người thân mà chẳng ai đỡ được, bạn dễ mặc nhiên nhận hết mọi việc. Lâu dần, ngay cả khi hoàn cảnh của từng người đã khác, bạn vẫn tính phần chăm lo cho cả nhà theo những lần mình từng phải xoay xở một mình."
+    },
+    {
+      "position": 2,
+      "title": "Nhà đủ đầy vẫn có người không được thảnh thơi",
+      "interpretation": "Khi gia đình có điều kiện, bạn dễ thấy mình phải lo cho mọi dịp sum họp thật chu đáo. Nếu lần nào cũng bận tâm sao cho trọn lễ, có khi bạn lại là người ít được ngồi bên người thân nhất."
+    },
+    {
+      "position": 3,
+      "title": "Có sự giúp đỡ khiến cả nhà khó tự quyết",
+      "interpretation": "Khi việc chăm sóc vượt sức, bạn dễ nhận lời giúp của người vẫn hay lấy ơn nghĩa để ép người thân làm theo ý mình. Phần việc vơi đi trước mắt có thể khiến cả nhà phải nhường cả những quyết định vốn thuộc về người được chăm sóc."
+    },
+    {
+      "position": 4,
+      "title": "Người vẫn đứng ra lo cần thời gian để trao bớt việc",
+      "interpretation": "Nếu lâu nay bạn đã hứa lo liệu một việc trong nhà, người thân thường sắp xếp cuộc sống dựa vào lời ấy. Việc chia lại trách nhiệm có thể chậm. Điều quan trọng là mỗi phần có người nhận thay đều thực sự trả lại cho bạn một khoảng nghỉ."
+    },
+    {
+      "position": 5,
+      "title": "Có tiếng nói trong nhà chưa đủ để người thân tin",
+      "interpretation": "Nếu người thân quen nghe theo lời bạn, bạn khó biết ai đang thấy mình chịu thiệt. Nếu sự tin cậy đã sứt mẻ, cách bạn chia phần vất vả cho chính mình mỗi khi bàn việc chung có sức thuyết phục hơn việc nhắc lại vai vế."
+    },
+    {
+      "position": 6,
+      "title": "Sợ xáo trộn khiến cả nhà giữ mãi nếp quá sức",
+      "interpretation": "Sau vài lần phân chia việc nhà rồi lại cãi nhau, bạn dễ nghĩ cứ để như cũ cho yên. Nhưng nếu hễ một người bận là mọi việc đình lại, nếp ấy vốn đã mong manh. Khả năng đỡ đần nhau khi có người vắng mặt đáng để cả nhà tính lại."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "1.1"
+  }
+}

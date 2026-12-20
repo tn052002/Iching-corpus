@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cách chăm nhau hôm nay thành nếp nhà mai sau",
+    "coreMeaning": "Mỗi lần trong nhà có việc, ai đứng ra lo và ai được nhờ đến dần thành lệ. Khi bạn dành cho người thân phần việc vừa sức và coi trọng cách họ làm, họ có dịp học cách chăm lo cho nhau. Một nếp nhà đáng giữ là nếp mà khi người thường đứng ra lo liệu cần nghỉ, những người khác biết làm gì để đỡ đần.",
+    "shadow": "Bạn dễ thấy yên lòng khi tự tay thu xếp mọi việc đúng ý mình. Nhưng nếu lần nào bạn cũng giành lại việc người thân đang làm dở, họ dần quen chờ bạn quyết định cả những chuyện họ đủ sức tự lo.",
+    "distilledWisdom": "Cách chăm lo của bạn có ích lâu dài khi trong nhà có thêm người biết chăm lo cho nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để chuyện nhà khác che khuất lòng người nhà",
+      "interpretation": "Nhìn những dịp sum họp đông đủ của nhà khác, bạn dễ thấy gia đình mình thiếu gắn bó. Có khi người ít dịp gặp mặt lại là người vẫn đều đặn hỏi thăm và nhớ rõ trong nhà ai đang cần gì."
+    },
+    {
+      "position": 2,
+      "title": "Người đang gánh việc nhà cần được đỡ đúng việc",
+      "interpretation": "Khi một người thân đã lâu không có lúc nghỉ vì phải chăm nom người khác, quà cáp khó bù được điều họ thiếu. Có người tin cậy thay mình trông nom một buổi đôi khi quý hơn nhiều món quà."
+    },
+    {
+      "position": 3,
+      "title": "Làm hộ cho nhanh khiến việc nhà dồn vào một người",
+      "interpretation": "Mỗi lần thấy người thân làm chậm mà bạn làm thay cho xong, cả nhà được tiện ngay lúc ấy. Lâu dần, việc vốn có thể chia nhau lại dồn về bạn vì chẳng ai khác có dịp làm cho quen."
+    },
+    {
+      "position": 4,
+      "title": "Biết nhờ ai cũng là biết lo cho người thân",
+      "interpretation": "Khi một người trong nhà cần được giúp mà ngại nói với bạn, cố hỏi cho ra dễ khiến họ khép lòng. Nhờ một người họ tin cậy và sẵn lòng gặp gỡ đôi khi giúp bạn chăm lo cho họ chu đáo hơn."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nhịp chăm sóc người thân khi thiếu người đỡ đần",
+      "interpretation": "Khi ít người có thể đỡ đần, cố giữ mọi việc trong nhà y như cũ dễ làm người chăm sóc kiệt sức. Điều cần giữ đều là những việc người thân không tự lo được, với sự tiếp sức của người biết làm và có mặt đúng lúc."
+    },
+    {
+      "position": 6,
+      "title": "Người đứng ra thu xếp việc nhà cần tính sức từng người",
+      "interpretation": "Khi cả nhà quen nghe theo bạn, một lời phân công của bạn có thể lấy hết thời giờ nghỉ ngơi của người ít lên tiếng nhất. Trách nhiệm của bạn bao gồm cả việc nhận ra cái giá người ấy phải chịu để mọi chuyện được êm xuôi."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "1.1"
+  }
+}

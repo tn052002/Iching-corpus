@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn đã có thể chọn lại cách mình muốn sống",
+    "coreMeaning": "Có quãng đời bạn phải chọn con đường giúp mình đứng vững trước khi nghĩ đến điều mình muốn theo đuổi. Khi hoàn cảnh đã bớt ngặt nghèo, bạn cần phân biệt trách nhiệm còn phải giữ với những giới hạn từng buộc mình phải gác lại ước nguyện. Điều từng giúp bạn đi qua lúc khó chưa hẳn còn đáng để bạn dành cả đời.",
+    "shadow": "Bạn dễ thấy mình vô ơn nếu rời con đường từng cho mình chỗ dựa. Nhưng nếu chỉ vì mang ơn mà tiếp tục từ bỏ điều mình quý, hoàn cảnh cũ vẫn quyết định cách bạn dùng những năm tháng sắp tới.",
+    "distilledWisdom": "Bạn được tự do chọn đường khi biết lời hứa nào còn phải giữ và nỗi sợ nào đã qua."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa cần một bước ngoặt để bù những năm tháng khó khăn",
+      "interpretation": "Khi cuộc sống vừa ổn định, bạn dễ muốn đổi hướng thật nhanh vì tiếc quãng đời đã phải chờ đợi. Cho mình thời gian sống với những lựa chọn vừa có lại giúp bạn nhận ra điều gì thực sự đáng theo đuổi lâu dài."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn nhận phần đánh đổi do chính bạn lựa chọn",
+      "interpretation": "Nếu bạn từng chọn sự ổn định dù biết sẽ phải gác một ước nguyện, quy hết cho người từng khuyên mình dễ khiến bạn lặp lại lựa chọn cũ. Muốn đổi hướng, bạn cần thành thật về cái giá mình vẫn ngại trả."
+    },
+    {
+      "position": 3,
+      "title": "Được người khác noi theo cũng là nhận trách nhiệm",
+      "interpretation": "Khi có người muốn theo con đường bạn từng đi, kể riêng những năm tháng thuận lợi dễ khiến họ đánh giá thấp cái giá phải trả. Lòng tin họ dành cho bạn đòi hỏi bạn nói rõ cả những cơ hội mình từng có mà họ chưa chắc gặp."
+    },
+    {
+      "position": 4,
+      "title": "Người đồng hành đáng tin cũng có lúc trái ý bạn",
+      "interpretation": "Nếu chỉ muốn đi cùng người luôn đồng ý với mình, bạn dễ bỏ qua người dám nói thật về những đánh đổi phía trước. Khi thôi cần sự tán thành ấy, bạn mới dễ nhận ra ai đáng tin để bàn chuyện đường dài."
+    },
+    {
+      "position": 5,
+      "title": "Trả lại quyền lựa chọn cho người cùng đi",
+      "interpretation": "Nếu bạn từng quyết định tương lai chung thay cho cả hai, nói rằng mình đã biết lắng nghe vẫn chưa đủ. Sự thay đổi nằm ở việc bạn sẵn lòng sửa cả dự định lâu năm khi người đồng hành không còn muốn sống theo cách ấy."
+    },
+    {
+      "position": 6,
+      "title": "Điều kiện còn ràng buộc bạn sau một lần đổi hướng",
+      "interpretation": "Bạn đã rời con đường cũ nhưng vẫn dựa vào sự giúp đỡ của người mong bạn sẽ quay về. Trước khi dựa vào sự hỗ trợ ấy cho một dự định dài lâu, bạn cần biết họ có còn sẵn lòng giúp nếu bạn đi hẳn một hướng khác."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lắng nghe người khác mình mà vẫn giữ chính kiến",
+    "coreMeaning": "Khi bạn muốn hiểu rõ cách mình cư xử, người có phản ứng khác bạn thường thấy được điều bạn đã quen đến mức chẳng còn để ý. Bạn và họ có thể cùng muốn hiểu cho đúng chuyện đã xảy ra dù mỗi người nhớ nhất một chi tiết khác nhau. Điều đáng học nằm ở chỗ lời họ nói giúp bạn nhận ra một thói quen của chính mình.",
+    "shadow": "Cảm giác được bênh vực rất dễ chịu, nhất là khi bạn đang nghi ngờ bản thân. Nếu chỉ tin những người luôn giải thích có lợi cho mình, bạn dễ nhầm sự nhẹ nhõm sau khi được an ủi với việc đã hiểu rõ mình.",
+    "distilledWisdom": "Bạn vẫn giữ được chính kiến khi thừa nhận người khác nhìn đúng một điều mình chưa thấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nghe một lời trái ý mà chưa vội tin hay gạt đi",
+      "interpretation": "Phản ứng khó chịu đầu tiên chưa nói được lời góp ý có đúng hay không. Điều đáng để bạn cân nhắc là mình có nhận ra cách cư xử ấy trong những lần khác, kể cả khi chẳng ai nhắc tới."
+    },
+    {
+      "position": 2,
+      "title": "Chỉ tìm người bênh mình khiến bạn khó thấy thói quen xấu",
+      "interpretation": "Khi chỉ tìm lời an ủi từ người có cùng cách phản ứng với mình, bạn dễ tin rằng ai ở vào chỗ bạn cũng sẽ làm như thế. Niềm tin ấy khiến bạn bỏ qua tác động của cách mình cư xử lên người khác."
+    },
+    {
+      "position": 3,
+      "title": "Mải đoán ác ý, bạn khó nhận ra mình đang sợ gì",
+      "interpretation": "Nếu cứ nghe lời nhận xét nào cũng thấy người khác muốn hạ thấp mình, bạn sẽ bận tìm bằng chứng để đề phòng họ. Nỗi sợ bị coi thường khi ấy có thể chi phối cách bạn đáp lời mà bạn không hề hay biết."
+    },
+    {
+      "position": 4,
+      "title": "Biết mình có thể đáp trả mà vẫn dừng lại",
+      "interpretation": "Khi bị chạm tự ái, bạn thường nhìn ra ngay điểm yếu của người vừa chê mình. Khoảnh khắc bạn nhận thấy mình chỉ muốn họ cũng thấy đau là lúc bạn còn kịp chọn cách đáp lời khác."
+    },
+    {
+      "position": 5,
+      "title": "Dám nhìn lại mình sau một lần hiểu lầm",
+      "interpretation": "Có khi vì xấu hổ về cách mình đã phản ứng, bạn tránh cả người từng muốn giúp bạn hiểu rõ mình hơn. Khi cả hai còn muốn hiểu đúng chuyện cũ, thừa nhận phần mình đã hiểu sai giúp bạn nghe được điều từng khiến mình khép lòng."
+    },
+    {
+      "position": 6,
+      "title": "Bạn không cần được tất cả mọi người hiểu hết",
+      "interpretation": "Khi đã nói thật điều mình cảm thấy mà người khác vẫn nhìn bạn theo cách riêng của họ, bạn có thể dừng giải thích. Chấp nhận có người chưa hiểu mình giúp bạn bớt lệ thuộc vào sự tán thành của họ."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "1.1"
+  }
+}

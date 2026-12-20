@@ -1,0 +1,51 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Phân rõ đúng sai rồi, việc chung vẫn còn đó",
+    "coreMeaning": "Hai người cùng chịu trách nhiệm về một kết quả vẫn có thể bất đồng về việc nào đáng ưu tiên. Bạn có lý do để bảo vệ cách làm của mình. Nhưng nếu sau cuộc tranh luận, mỗi người vẫn chờ người kia nhượng bộ mới chịu làm tiếp, điều quan trọng nhất còn bỏ ngỏ là cả hai sẽ phối hợp ra sao.",
+    "shadow": "Khi bạn chỉ chăm chú tìm lỗi để chứng minh mình làm đúng, người làm cùng dễ dành hết công sức để tự bào chữa. Đến lúc cần cùng nhau sửa một sai sót, mỗi bên lại sợ nhận việc là nhận lỗi thay cho bên kia.",
+    "distilledWisdom": "Bảo vệ điều giúp công việc tiến triển, kể cả khi bạn phải nhường người khác lời cuối."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ phần việc ngay khi hai bên hiểu khác nhau",
+      "interpretation": "Đôi khi bạn nghĩ người kia đã nhận một phần việc mà họ chỉ đồng ý hỗ trợ. Nói rõ từ lúc vừa thấy hai bên hiểu khác nhau dễ hơn nhiều so với phân bua trách nhiệm khi việc đã trễ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để cuộc đôi co của bạn giữ chân cả nhóm",
+      "interpretation": "Khi bạn không đủ sức thay đổi một quyết định bằng cách tranh luận thêm, người chịu thiệt có khi là những người đang chờ để làm tiếp. Rút khỏi cuộc đôi co cũng là cách chịu trách nhiệm với phần việc chung."
+    },
+    {
+      "position": 3,
+      "title": "Ghi nhận đúng công sức mà không giành công",
+      "interpretation": "Uy tín bạn gây dựng qua nhiều lần làm việc cùng nhau đáng quý hơn một lần được kể tên đầu tiên. Bạn vẫn cần lên tiếng nếu công sức của mình bị gán cho người khác. Điều công bằng là mỗi người được ghi nhận đúng phần mình làm."
+    },
+    {
+      "position": 4,
+      "title": "Bạn có quyền bỏ cách làm do chính mình đề xuất",
+      "interpretation": "Khi người làm cùng chỉ ra một cách đáp ứng yêu cầu tốt hơn, việc bạn từng ra sức bảo vệ đề xuất cũ dễ khiến bạn ngại đổi ý. Nhận ra chỗ thiếu sót và sửa sớm cũng là một biểu hiện của năng lực làm việc."
+    },
+    {
+      "position": 5,
+      "title": "Phân xử trách nhiệm cần nghe cả người trực tiếp làm",
+      "interpretation": "Khi đôi bên đổ lỗi qua lại, người phân xử cần biết mỗi bên đã nhận việc gì và thực tế được quyền quyết định đến đâu. Sẽ thiếu công bằng nếu chỉ nghe người giao việc rồi quy mọi thiếu sót cho người thực hiện."
+    },
+    {
+      "position": 6,
+      "title": "Thắng một cuộc tranh luận có thể khiến bạn mất người phản biện",
+      "interpretation": "Bạn có thể khiến mọi người công nhận cách làm của mình bằng cách vạch từng lỗi của người phản đối trước tập thể. Cái giá đôi khi chỉ lộ ra ở lần sau, khi một người thấy rõ rủi ro nhưng ngại lên tiếng với bạn."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "1.1"
+  }
+}

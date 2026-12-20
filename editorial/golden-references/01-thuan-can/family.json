@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trở thành người mà gia đình có thể tin cậy",
+    "coreMeaning": "Hãy chủ động gánh vác trách nhiệm, giải quyết những vấn đề tồn đọng và giữ lời với người thân. Khi gia đình gặp khó khăn, sự vững vàng của bạn có thể giúp mọi người tìm lại phương hướng. Hãy xây dựng ảnh hưởng của mình bằng cách sống và hành động mỗi ngày.",
+    "shadow": "Khi đã quen đứng ra giải quyết mọi việc, bạn dễ cho rằng mình có quyền quyết định thay cả gia đình. Việc bao bọc quá mức cũng khiến những người xung quanh mất dần khả năng tự chịu trách nhiệm.",
+    "distilledWisdom": "Một chỗ dựa vững chắc giúp những người thân yêu dần có thể tự đứng vững."
+  },
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hãy hiểu rõ sự việc trước khi đứng ra giải quyết.",
+      "interpretation": "Có những chuyện trong gia đình cần được lắng nghe từ nhiều phía. Đừng vội can thiệp khi bạn chưa hiểu hết nguyên nhân hoặc chưa đủ khả năng xử lý hậu quả."
+    },
+    {
+      "position": 2,
+      "title": "Đã đến lúc nhận lấy phần trách nhiệm của mình.",
+      "interpretation": "Nếu có việc bạn đủ khả năng đảm đương, hãy chủ động chia sẻ với người thân. Sự hiện diện và những đóng góp thiết thực sẽ tạo dựng lòng tin trong gia đình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để trách nhiệm khiến bạn trở nên khắt khe.",
+      "interpretation": "Áp lực chu toàn cho gia đình dễ khiến bạn mất kiên nhẫn với những người gần gũi nhất. Hãy nhìn lại cách mình nói chuyện, đặt kỳ vọng và phản ứng khi mọi việc không được như ý."
+    },
+    {
+      "position": 4,
+      "title": "Một thay đổi lớn cần sự đồng thuận của gia đình.",
+      "interpretation": "Trước những quyết định liên quan đến nơi ở, công việc, con cái hay tương lai chung, hãy cân nhắc khả năng thích nghi của từng thành viên. Đừng để sự quyết đoán của mình trở thành gánh nặng cho người khác."
+    },
+    {
+      "position": 5,
+      "title": "Hãy dùng tiếng nói của mình để gắn kết gia đình.",
+      "interpretation": "Khi được mọi người tin tưởng, bạn có khả năng hóa giải bất đồng và giúp các thành viên cùng hướng về lợi ích chung. Hãy công bằng, giữ chữ tín và bảo vệ cả những người ít có tiếng nói."
+    },
+    {
+      "position": 6,
+      "title": "Đã đến lúc để người thân tự quyết định.",
+      "interpretation": "Có những việc trước đây bạn phải làm thay, nhưng giờ đây người thân đã đủ khả năng tự đảm đương. Tiếp tục can thiệp có thể khiến sự quan tâm của bạn trở thành nguồn gốc của mâu thuẫn."
+    }
+  ]
+}

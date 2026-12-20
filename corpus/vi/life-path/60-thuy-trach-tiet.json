@@ -1,0 +1,51 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết điều gì bạn sẵn lòng đánh đổi",
+    "coreMeaning": "Chọn một hướng đi cũng là dành cho nó những năm tháng bạn từng định dùng vào việc khác. Biết mình sẵn lòng đánh đổi đến đâu giúp bạn nhận ra cơ hội nào đáng theo đuổi và cơ hội nào sẽ lấy mất phần đời bạn muốn giữ. Giới hạn ấy cho bạn tự do dốc lòng vào lựa chọn của mình.",
+    "shadow": "Một quyết định từng giúp bạn tập trung có thể dần trở thành lời ràng buộc. Khi chỉ còn nghĩ đến việc phải đi đúng đường đã định, bạn dễ bỏ qua những cách sống phù hợp hơn với điều mình thực sự coi trọng.",
+    "distilledWisdom": "Giới hạn đúng giúp bạn dành phần đời có hạn cho những điều có ý nghĩa nhất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội tuyên bố mình sẽ theo một con đường đến cùng",
+      "interpretation": "Một hướng đi hấp dẫn khi nhìn từ xa chưa chắc phù hợp với đời sống bạn mong muốn. Khi chưa hiểu mình sẽ phải từ bỏ những gì, một lời khẳng định quá sớm dễ khiến bạn ngại cân nhắc lại vì đã trót nói ra."
+    },
+    {
+      "position": 2,
+      "title": "Chờ một lựa chọn vẹn cả đôi đường dễ lỡ cơ hội",
+      "interpretation": "Nếu đã biết điều gì quan trọng hơn và chấp nhận được cái giá phải trả, bạn có đủ căn cứ để chọn. Chờ đến khi chẳng phải từ bỏ điều gì dễ khiến một hướng đi đang rộng mở dần khép lại."
+    },
+    {
+      "position": 3,
+      "title": "Theo đuổi quá nhiều hướng dễ khiến điều quan trọng bị bỏ dở",
+      "interpretation": "Khi nhìn lại những dự định dang dở, bạn dễ tiếc thời gian đã bỏ ra cho từng việc. Nếu nguyên nhân là muốn đi quá nhiều đường cùng lúc, biết gác lại vài dự định sẽ giúp bạn dành đủ năm tháng cho điều quan trọng nhất."
+    },
+    {
+      "position": 4,
+      "title": "Biết điều cần giữ giúp bạn dễ từ chối một ngả rẽ",
+      "interpretation": "Khi đã quen cân nhắc mỗi cơ hội theo những giá trị mình muốn gìn giữ, bạn ít bị giằng co trước những lựa chọn hấp dẫn. Bạn dễ từ chối một ngả rẽ đầy hứa hẹn nếu biết nó đòi mình từ bỏ điều cốt yếu trong đời."
+    },
+    {
+      "position": 5,
+      "title": "Chọn mức đánh đổi bạn chấp nhận được qua nhiều năm",
+      "interpretation": "Một hy sinh bạn sẵn lòng chịu trong thời gian ngắn có thể quá lớn nếu phải kéo dài suốt nhiều năm. Con đường đáng theo lâu dài vẫn dành chỗ cho những điều khiến bạn thấy cuộc đời mình có ý nghĩa."
+    },
+    {
+      "position": 6,
+      "title": "Kế hoạch cần đổi khi bạn phải sống trái với điều mình tin",
+      "interpretation": "Bạn chọn một con đường vì muốn sống theo điều mình tin. Nếu việc bám sát từng mốc đã định khiến bạn phải liên tục làm trái với niềm tin ấy, đã đến lúc cho mình quyền thay đổi kế hoạch."
+    }
+  ],
+  "source": {
+    "file": "60-thuy-trach-tiet.json",
+    "reflectionQuestionId": 60,
+    "editorialVersion": "1.1"
+  }
+}

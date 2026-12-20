@@ -1,0 +1,51 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi mức chi quen thuộc không còn vừa với túi tiền",
+    "coreMeaning": "Khi chi phí sinh hoạt thay đổi, cùng một khoản thu chưa chắc còn đủ dùng như trước. Bạn cần một mức chi cho phép mình trả được những khoản đã hẹn dù chưa có ai giúp lúc thiếu hụt. Chấp nhận sống giản dị hơn một thời gian giúp bạn giữ quyền tự xoay xở trong lúc chưa quen với mức chi mới.",
+    "shadow": "Bạn ngại để người khác thấy mình phải tính toán nên vẫn góp tiền theo mức cũ. Nếu lần nào cũng phải lấy tiền dành cho sinh hoạt để góp cho bằng mọi người, cái giá của việc giữ thể diện còn kéo dài sau mỗi lần chi.",
+    "distilledWisdom": "Mức chi vừa sức là mức bạn giữ được cả khi không còn ai bù giúp phần thiếu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mải tính từng khoản lẻ dễ bỏ sót khoản lớn",
+      "interpretation": "Khi chi phí sinh hoạt còn lạ, bạn dễ dồn hết sự chú ý vào vài khoản đắt hơn trước. Chút tiền tiết kiệm được ở đó chẳng bù nổi phần thiếu hụt nếu bạn tính sót một khoản phải trả đều đặn."
+    },
+    {
+      "position": 2,
+      "title": "Tiền sẵn dùng và chữ tín đều giúp bạn xoay xở",
+      "interpretation": "Một khoản đủ lo ăn ở cho bạn thời gian thu xếp khi tiền về muộn. Nếu vẫn phải nhờ người khác ứng giúp, những lần bạn trả đúng hẹn là căn cứ để họ biết có thể tin lời bạn đến đâu."
+    },
+    {
+      "position": 3,
+      "title": "Tự dời ngày trả dễ làm mất người sẵn lòng giúp",
+      "interpretation": "Khi được cho khất một lần, bạn dễ nghĩ mình có quyền trả lúc nào thuận tiện. Người đã thu xếp tiền cho bạn cũng có khoản phải lo. Tự ý đổi hẹn khiến họ bị động và khó lòng giúp bạn lần nữa."
+    },
+    {
+      "position": 4,
+      "title": "Đủ tiền sinh hoạt mà vẫn chưa thấy an tâm",
+      "interpretation": "Dù các khoản ăn ở đều có người lo đủ, bạn vẫn khó yên lòng nếu mỗi lần cần chi đều phải chờ người khác đồng ý. Điều bạn còn thiếu có khi là một phần tiền được tự quyết, dù chỉ là khoản nhỏ."
+    },
+    {
+      "position": 5,
+      "title": "Một khoản chi vừa sức giúp giữ nguồn thu",
+      "interpretation": "Khi điều kiện kiếm sống thay đổi, bỏ ra một phần tiền để học cách làm mới có thể giúp bạn tiếp tục có thu nhập. Khoản chi ấy cần gắn với việc bạn thực sự cần học và nằm trong phần tiền còn dư sau các nghĩa vụ."
+    },
+    {
+      "position": 6,
+      "title": "Vừa có tiền trong tay đã quên người từng ứng giúp",
+      "interpretation": "Một đợt thu khá dễ khiến bạn tin rằng lần sau mình cũng kiếm được chừng ấy. Nếu cứ tiêu trước rồi trông vào lần thu tới để hoàn tiền cho người đã giúp mình, bạn có thể mất cả chỗ trông cậy khi nguồn thu lại bấp bênh."
+    }
+  ],
+  "source": {
+    "file": "56-hoa-son-lu.json",
+    "reflectionQuestionId": 56,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều gì giữ người nhà gần nhau?",
+    "coreMeaning": "Nhiều gia đình có một người luôn nhớ hỏi thăm từng thành viên và đứng ra thu xếp mỗi khi nhà có việc. Tình thân bền hơn khi bạn và những người còn lại cũng biết ai đang cần được chăm nom và tự nguyện đỡ đần nhau. Nhờ vậy, ngay cả lúc người hay lo cho cả nhà cần nghỉ ngơi, họ cũng có người để dựa vào.",
+    "shadow": "Cả nhà có thể sum họp rất đông mỗi khi một người cất tiếng gọi. Nếu mọi chuyện lớn nhỏ đều qua người ấy, bạn dễ biết tin người thân mà ít khi trực tiếp hỏi họ đang sống ra sao, cần gì ở mình.",
+    "distilledWisdom": "Tình thân vững hơn khi người vẫn lo cho cả nhà cũng có thể yên lòng nhận sự chăm sóc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lời kể dễ làm bạn chạnh lòng với người thân",
+      "interpretation": "Khi mong được người nhà quan tâm, bạn dễ tủi vì nghe kể rằng một người chẳng mấy khi nhắc đến mình. Có những hiểu lầm chỉ tan đi khi hai người trực tiếp nói với nhau về điều mỗi bên vẫn âm thầm lo cho bên kia."
+    },
+    {
+      "position": 2,
+      "title": "Tình thân được vun đắp cả những ngày nhà không có việc",
+      "interpretation": "Khi bạn biết người nhà đang bận lòng, một lần hỏi thăm đúng lúc cũng giúp họ thấy mình có người chia sẻ. Sự quan tâm đều đặn ấy cho họ biết họ được nhớ đến cả khi trong nhà chẳng có dịp gì đặc biệt."
+    },
+    {
+      "position": 3,
+      "title": "Được cả nhà cần đến mà vẫn thấy lẻ loi",
+      "interpretation": "Nếu người nhà chỉ tìm bạn khi có việc cần lo, bạn dễ thấy mình có ích mà vẫn cô đơn. Đằng sau nỗi tủi thân ấy là mong muốn có người hỏi xem chính bạn đang sống thế nào."
+    },
+    {
+      "position": 4,
+      "title": "Người đứng giữa có giúp người nhà gần nhau hơn?",
+      "interpretation": "Một người có tiếng nói trong nhà dễ thu xếp để ai cũng có mặt. Điều đáng quý hơn là nhờ họ, những người vốn ít chuyện trò bắt đầu biết hỏi han và đỡ đần nhau ngay cả khi chẳng có ai đứng ra nhắc nhở."
+    },
+    {
+      "position": 5,
+      "title": "Lẽ công bằng trong nhà cũng áp dụng với bạn",
+      "interpretation": "Khi cả nhà thường nghe theo bạn, người đang gánh phần nặng hơn có thể ngại lên tiếng. Lòng tin lớn dần nếu bạn vẫn chia việc theo sức từng người, kể cả khi chính bạn phải nhận thêm phần vất vả."
+    },
+    {
+      "position": 6,
+      "title": "Khi những dịp sum vầy không còn như xưa",
+      "interpretation": "Có khi giữa lúc cả nhà đang cười nói, bạn lại nhớ da diết một người vắng mặt. Bạn được phép buồn vì những điều giản dị cả nhà từng làm cùng nhau mà giờ chẳng còn được như xưa."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi biến cố làm lộ cái giá của con đường đã chọn",
+    "coreMeaning": "Có những điều bạn vẫn hẹn lòng sau này sẽ dành thời gian để làm. Một biến cố bất ngờ có thể khiến bạn nhận ra mình đã nhiều lần gác lại chính điều mình coi trọng nhất. Lúc cân nhắc hướng đi lâu dài, hãy nhìn xem con đường ấy có dành chỗ cho điều bạn quý ngay trong những năm chưa tới đích hay không.",
+    "shadow": "Sợ mất thêm thời gian, bạn dễ muốn rẽ ngay sang một hướng hoàn toàn khác. Nếu vẫn sẵn lòng hy sinh điều quý nhất hôm nay để đổi lấy một ngày mai như ý, bạn có thể lặp lại sự đánh đổi cũ trên con đường mới.",
+    "distilledWisdom": "Điều bạn không còn muốn đánh đổi là căn cứ để chọn hướng đi sau một biến cố."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nỗi lo giúp bạn cân nhắc cái giá của một ngã rẽ",
+      "interpretation": "Khi phải tính đến một hướng đi ngoài dự định, cảm giác lo sợ dễ khiến bạn muốn gạt nó đi ngay. Hiểu mình sợ mất điều gì giúp bạn cân nhắc liệu cái giá của lựa chọn ấy có nằm trong giới hạn mình chấp nhận được."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vội dành cả tương lai để giành lại vị trí cũ",
+      "interpretation": "Khi mất đi một vị trí từng khiến bạn tự hào, mong muốn trở lại như xưa có thể lấn át mọi dự định khác. Trước khi dành thêm nhiều năm theo đuổi, điều đáng cân nhắc là cuộc sống ấy còn hợp với bạn đến đâu."
+    },
+    {
+      "position": 3,
+      "title": "Trì hoãn cũng có thể khép lại một con đường",
+      "interpretation": "Sau một biến cố, bạn dễ muốn chờ đến khi chắc chắn mình sẽ không chọn sai. Nếu đã rõ hướng nào đáng đi và cơ hội ấy có hạn, chờ cho hết sợ cũng đồng nghĩa với việc để hoàn cảnh chọn thay bạn."
+    },
+    {
+      "position": 4,
+      "title": "Đổi đường nhiều lần mà vẫn vướng cùng một sự đánh đổi",
+      "interpretation": "Nếu đi đâu bạn cũng chọn theo điều khiến người khác nể phục, đổi hướng thêm lần nữa khó giúp bạn sống theo ý mình. Điều giữ bạn mắc kẹt có khi là thước đo bạn vẫn dùng để quyết định con đường nào đáng theo."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều bạn coi trọng khi kế hoạch liên tục đổi thay",
+      "interpretation": "Khi dự định liên tiếp đổ vỡ, bạn dễ chọn bất cứ lối nào còn mở. Nếu điều bạn muốn giữ lâu dài là quyền tự quyết, một lối đi tạm thời cũng đáng cân nhắc kỹ khi nó buộc bạn giao quyền ấy cho người khác."
+    },
+    {
+      "position": 6,
+      "title": "Điều người khác tiếc nuối giúp bạn nhìn xa hơn",
+      "interpretation": "Thấy ai đó đến đích rồi mới tiếc những năm tháng đã bỏ lỡ, bạn có dịp nhìn lại điều mình đang gác sang một bên. Nếu đó cũng là phần đời bạn muốn sống, nó đáng có chỗ trong dự định của bạn từ hôm nay."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "1.1"
+  }
+}

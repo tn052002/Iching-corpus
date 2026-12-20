@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ điều mình coi trọng khi còn rất ít lựa chọn",
+    "coreMeaning": "Có lúc những điều từng cho bạn tự do lựa chọn đều lần lượt mất đi. Một lối thoát trước mắt dễ trở nên hấp dẫn đến mức bạn sẵn lòng sống trái điều mình coi trọng. Khi buộc phải thu nhỏ dự định, bạn vẫn còn một căn cứ để chọn đường. Đó là cách sống bạn còn có thể thanh thản tiếp tục ngay cả khi những ngày túng thế đã qua.",
+    "shadow": "Khi chẳng ai hiểu vì sao một hướng đi lại quan trọng với bạn, bạn dễ mải mê biện bạch đến mức cạn sức. Có những giá trị bạn vẫn giữ được trong phạm vi lựa chọn rất hẹp, dù chưa thuyết phục được ai về con đường mình đi.",
+    "distilledWisdom": "Một dự định có thể gây dựng lại, còn cách sống trái lòng dễ theo bạn lâu hơn cơn khốn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một con đường khép lại dễ che khuất cả tương lai",
+      "interpretation": "Khi đã mất nhiều năm tìm cách đi tiếp mà vẫn bế tắc, bạn dễ cho rằng điều mình theo đuổi không còn chỗ trong đời. Đôi khi thứ đã cạn là cơ hội đi theo lối bạn từng hình dung, trong khi điều khiến bạn chọn lối ấy vẫn đáng theo đuổi."
+    },
+    {
+      "position": 2,
+      "title": "Điều kiện thuận lợi đôi khi đi kèm một lối sống định sẵn",
+      "interpretation": "Những gì bạn được trao có thể mở ra nhiều cơ hội, đồng thời khiến bạn thấy mình phải sống theo kỳ vọng của người nâng đỡ. Cái giá ấy đặc biệt lớn khi bạn phải dành nhiều năm cho một đích đến mình chưa từng thực sự chọn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng vì mất phương hướng mà để người khác chọn đường thay bạn",
+      "interpretation": "Khi quá mệt vì phân vân, bạn dễ tin người quả quyết rằng họ biết bạn nên sống thế nào. Nếu họ gạt đi những mất mát mà chỉ bạn phải chịu, sự chắc chắn của họ là một chỗ dựa nguy hiểm cho quyết định lâu dài của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Danh tiếng từng gây dựng khiến bạn khó rẽ hướng",
+      "interpretation": "Khi mọi người đã biết đến bạn qua một con đường, đổi hướng dễ khiến bạn thấy mình phụ những người từng tin tưởng. Có những trách nhiệm cần thời gian để thu xếp cho trọn. Mỗi việc đã lo xong lại trả cho bạn thêm tự do để chọn đường riêng."
+    },
+    {
+      "position": 5,
+      "title": "Khi vị thế không còn cho bạn lý do để đi tiếp",
+      "interpretation": "Bạn có thể đã đến nơi nhiều người ngưỡng mộ mà vẫn thấy lạc hướng. Khi sự trọng vọng chẳng còn giúp bạn tin vào con đường đã chọn, niềm tin ấy có thể trở lại dần khi bạn dành thời gian mỗi ngày cho việc mình thấy đáng làm dù chẳng ai biết đến."
+    },
+    {
+      "position": 6,
+      "title": "Ở lại vì sợ chọn sai cũng là một lựa chọn",
+      "interpretation": "Sau vài lần rẽ hướng không thành, bạn dễ coi việc ở lại là cách tránh thêm một sai lầm. Nếu con đường hiện tại cứ buộc bạn từ bỏ dần những điều muốn gìn giữ, đứng yên cũng có cái giá lâu dài cần được cân nhắc như khi đổi hướng."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "1.1"
+  }
+}

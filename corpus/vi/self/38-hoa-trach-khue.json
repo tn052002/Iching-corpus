@@ -1,0 +1,51 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra lúc mình bắt đầu coi người khác là đối thủ",
+    "coreMeaning": "Có khi bạn đang tò mò muốn biết người khác nghĩ gì, rồi chỉ một câu trái ý đã khiến bạn bận tìm lời đáp trả. Khoảnh khắc ấy cho bạn thấy điều gì ở mình dễ bị chạm đến. Nếu còn nghe được chỗ có lý trong lời người kia, bạn có thêm một góc nhìn về chính mình mà vẫn giữ được điều bạn tin.",
+    "shadow": "Bạn càng muốn chứng minh mình bình tĩnh và biết lắng nghe, bạn càng khó nhận ra mình đã âm thầm bác bỏ từng lời người kia nói. Bề ngoài cuộc trò chuyện vẫn ôn hòa nhưng trong lòng bạn đã phân bên thắng thua.",
+    "distilledWisdom": "Bạn biết mình còn cởi mở khi vẫn tò mò về một ý kiến khiến mình khó chịu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để nỗi bất an thúc bạn níu kéo",
+      "interpretation": "Khi ai đó muốn lùi lại sau va chạm, cảm giác thấp thỏm dễ khiến bạn tìm mọi cách để họ trả lời ngay. Nhận ra mình đang cần được trấn an giúp bạn chịu được khoảng lặng cần thiết để cả hai bình tâm."
+    },
+    {
+      "position": 2,
+      "title": "Khi thôi tranh lý, bạn dễ nói thật lòng hơn",
+      "interpretation": "Có những lúc bạn ra sức bảo vệ một ý kiến chỉ vì thấy mình bị xem nhẹ. Trong một câu chuyện vu vơ, bạn lại dễ thừa nhận mình đã chạnh lòng. Lời thật ấy có thể giúp hai bên hiểu nhau hơn cả cuộc tranh luận."
+    },
+    {
+      "position": 3,
+      "title": "Phản ứng đầu tiên chưa nói hết khả năng lắng nghe của bạn",
+      "interpretation": "Có lúc bạn gạt phăng một nhận xét rồi mới nhận ra mình đã tự ái. Nếu cả hai còn muốn hiểu nhau và cùng nhìn lại phản ứng của mình, bạn vẫn có dịp nghe trọn điều lúc đầu mình không chịu nghe."
+    },
+    {
+      "position": 4,
+      "title": "Khi lạc lõng, bạn cần người đủ chân thành để nói thật",
+      "interpretation": "Khi thấy mình lạc lõng, bạn dễ tìm một người xác nhận rằng mình có lý. Sự chân thành của một người thể hiện ở chỗ họ vừa hiểu nỗi ấm ức của bạn vừa dám nói rõ khi bạn thiếu công bằng."
+    },
+    {
+      "position": 5,
+      "title": "Đón lấy một lời làm lành còn vụng về",
+      "interpretation": "Khi còn tự ái, bạn dễ để ý từng chữ chưa vừa tai trong lời làm lành. Nếu nhận ra người kia thực sự muốn hiểu bạn, nói thật điều mình còn buồn là một cách đáp lại mà không phải giả vờ đã nguôi."
+    },
+    {
+      "position": 6,
+      "title": "Khi nỗi sợ bị chê cười khiến lời khen nghe như mỉa mai",
+      "interpretation": "Nếu tin chắc ai đó vẫn coi thường mình, bạn dễ gán ý giễu cợt cho cả lời khen của họ. Khi nhận ra lời khen ấy chân thành, bạn có thể thôi đề phòng và đón nhận niềm vui họ muốn chia sẻ với mình."
+    }
+  ],
+  "source": {
+    "file": "38-hoa-trach-khue.json",
+    "reflectionQuestionId": 38,
+    "editorialVersion": "1.1"
+  }
+}

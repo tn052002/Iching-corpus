@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra mình đang thay đổi từ một khoảng dừng",
+    "coreMeaning": "Có những phản ứng trước đây bạn chỉ nhận ra khi đã nói hoặc làm điều khiến mình ân hận. Nếu giờ đây bạn kịp dừng lại ngay cả khi cảm xúc còn rất mạnh, bạn đã thay đổi. Khoảng dừng ban đầu dù ngắn cũng đáng được gìn giữ, vì đó là lúc bạn còn quyền chọn cách mình đáp lại.",
+    "shadow": "Nếu đòi mình phải hết hẳn những cảm xúc khó chịu, bạn dễ coi mỗi lần chúng trở lại là một thất bại. Nhưng chỉ tự nhủ rồi mình sẽ khác cũng chẳng giúp bạn nhận ra lúc thói quen cũ đang dẫn dắt mình.",
+    "distilledWisdom": "Bạn tiến bộ mỗi lần nhận ra cảm xúc đủ sớm để tự chọn cách đáp lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở về với nếp sống bạn thật sự muốn giữ",
+      "interpretation": "Khi quen lấy lời khen làm thước đo, bạn dễ ép mình duy trì những thói quen khiến mình kiệt sức. Trở lại với nếp sinh hoạt giúp bạn tỉnh táo và bình ổn hơn là một cách lấy lại quyền tự chủ."
+    },
+    {
+      "position": 2,
+      "title": "Người hiểu bạn thường nhận ra phản ứng cũ đang trở lại",
+      "interpretation": "Một người gần gũi có thể nhận ra giọng bạn đã gắt lên trước cả khi bạn biết mình đang bực. Lời nhắc cụ thể giúp bạn kịp dừng. Người luôn bênh bạn dù bạn cư xử ra sao lại dễ củng cố thói quen cũ."
+    },
+    {
+      "position": 3,
+      "title": "Khi mất lòng tin, lời nhắc dễ thành lời chê",
+      "interpretation": "Khi bạn và người vẫn giúp mình sửa một thói quen đã mất lòng tin ở nhau, mỗi lời thúc giục dễ khiến bạn tìm cách tự vệ. Càng bận chứng minh mình có cố gắng, bạn càng khó nhìn thẳng vào những lần mình lặp lại thói quen cũ."
+    },
+    {
+      "position": 4,
+      "title": "Thừa nhận mình cần dừng lại khi mất bình tĩnh",
+      "interpretation": "Khi cơn giận đã làm bạn khó nghe hết một câu, cố tranh luận cho ra lẽ dễ khiến bạn nói điều chính mình cũng thấy quá đáng. Thừa nhận mình cần dừng lại giúp bạn giữ được cách cư xử mà bạn coi trọng."
+    },
+    {
+      "position": 5,
+      "title": "Chia sẻ cách bạn vượt khó mà vẫn giữ sức cho mình",
+      "interpretation": "Kinh nghiệm vượt qua những lần nản lòng của bạn có thể giúp người khác bớt tự trách và tìm được cách đứng dậy. Nếu vì muốn mình luôn hữu ích mà bỏ cả giờ nghỉ cần thiết, bạn lại đánh mất nếp sống đã giúp mình hồi sức."
+    },
+    {
+      "position": 6,
+      "title": "Cho mình hồi sức khi thói quen đã thành nếp",
+      "interpretation": "Sau một thời gian dài gắng sức, bạn vừa làm được đều đặn điều từng rất khó. Vội nâng yêu cầu ngay khi thấy nhẹ hơn dễ khiến bạn kiệt sức. Giữ được nếp ấy mà vẫn có lúc nghỉ đã là một thành quả đáng gìn giữ."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "1.1"
+  }
+}

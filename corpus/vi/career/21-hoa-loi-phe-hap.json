@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Ai chịu trách nhiệm khi công việc gặp trở ngại?",
+    "coreMeaning": "Bạn làm thay một phần việc còn thiếu để kịp giữ lời với người khác. Nhưng nếu lần nào người phát hiện sai sót cũng phải gánh luôn phần sửa chữa, người làm việc cẩn thận nhất lại chịu thiệt nhất. Khi đã rõ sai sót phát sinh ở đâu, bạn cần yêu cầu người phụ trách phần việc ấy cùng chịu trách nhiệm khắc phục.",
+    "shadow": "Người giao kết quả cuối cùng thường là người đầu tiên bị chất vấn. Nếu chỉ nhìn vào chỗ công việc bị chậm, bạn dễ quy lỗi cho cả người đã mất công sửa những sai sót từ trước khi việc đến tay họ.",
+    "distilledWisdom": "Ai có quyền quyết định phần việc nào thì phải chịu trách nhiệm sửa sai trong phần việc ấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa ngay thiếu sót mà vẫn giữ thể diện cho người làm",
+      "interpretation": "Khi một phần việc vừa làm xong còn thiếu điều đã thống nhất, lời góp ý cụ thể giúp người làm biết cần sửa gì cho lần sau. Bạn chẳng cần đem một sơ suất nhỏ ra trước mọi người để bài học ấy có sức nặng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng tước quyền chủ động chỉ vì một sơ suất nhỏ",
+      "interpretation": "Nếu bạn có quyền giao việc, đừng vội tước hết quyền chủ động của một người vì một lỗi nhỏ. Chỉ phần việc có nguy cơ lặp lại sai sót mới cần được kiểm tra kỹ hơn. Giám sát mọi quyết định của họ dễ khiến họ ngại nhận trách nhiệm."
+    },
+    {
+      "position": 3,
+      "title": "Vì sao sai sót cứ đến sát hạn mới được báo?",
+      "interpretation": "Khi sai sót thường bị giấu đến sát hạn, bạn cần để ý điều từng xảy ra với người báo tin xấu. Nếu họ từng bị quy hết trách nhiệm chỉ vì lên tiếng trước, việc siết thời hạn báo cáo khó khiến họ nói thật sớm hơn."
+    },
+    {
+      "position": 4,
+      "title": "Bảo vệ công sức của bạn mà không giấu phần bất lợi",
+      "interpretation": "Khi có tranh cãi về phần việc bạn đã hoàn thành, căn cứ đáng tin là thỏa thuận ban đầu cùng những thay đổi đã được chấp nhận. Dù mất nhiều công đối chiếu, đừng chỉ dẫn ra những lời có lợi cho mình rồi bỏ qua phần bạn đã nhận thêm."
+    },
+    {
+      "position": 5,
+      "title": "Ghi nhận đóng góp cả khi bạn cũng được hưởng công",
+      "interpretation": "Nếu bạn là người thay mặt mọi người trình bày kết quả, người nghe dễ tưởng phần lớn thành quả thuộc về bạn. Chính lúc được khen, bạn càng cần nói rõ ai đã làm nên phần việc có giá trị nhất, kể cả khi điều đó làm phần công của bạn nhỏ đi."
+    },
+    {
+      "position": 6,
+      "title": "Khi người thấy rủi ro thôi báo cho bạn",
+      "interpretation": "Nếu bạn nhiều lần gạt đi cảnh báo vì công việc vẫn xong đúng hẹn, người làm cùng dần hiểu rằng lên tiếng cũng vô ích. Đến khi sai sót ảnh hưởng tới điều bạn đã cam kết, thời gian đủ để sửa có khi đã trôi qua."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "1.1"
+  }
+}

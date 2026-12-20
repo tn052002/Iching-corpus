@@ -1,0 +1,51 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để những ngày gần gũi che đi nhu cầu đã khác",
+    "coreMeaning": "Khi cả hai đều muốn dành nhiều thời gian cho nhau, bạn có dịp nói về những điều sâu kín hơn. Có khi hai người vẫn gặp nhau thường xuyên như trước, nhưng một người đã bắt đầu cần thêm khoảng riêng. Sự tin cậy vun đắp trong những ngày nồng ấm quý nhất ở chỗ cả hai đủ yên tâm nói ra một mong muốn mới.",
+    "shadow": "Bạn dễ lấy mức độ quấn quýt nhất làm thước đo tình cảm về sau. Nếu mỗi lần muốn ở một mình đều bị hiểu là bớt yêu, người kia sẽ khó nói thật ngay cả khi vẫn thiết tha với bạn.",
+    "distilledWisdom": "Sự gần gũi đủ sâu cho phép cả hai nói thật khi cách mình muốn được yêu thay đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Gặp người cùng mong muốn gắn bó như bạn",
+      "interpretation": "Sức hút giữa hai người mở ra cơ hội tìm hiểu nhau. Điều đáng quý hơn là khi cách bạn muốn đến gần cũng là điều người kia tự nguyện đón nhận, và cả hai đều muốn gìn giữ sự tin cậy của nhau."
+    },
+    {
+      "position": 2,
+      "title": "Nói thật điều bạn còn thiếu giữa những ngày vui",
+      "interpretation": "Khi người kia tin rằng cả hai đang rất hạnh phúc, lời trách họ vô tâm dễ khiến họ vội thanh minh. Nói rõ lúc nào bạn thấy cô đơn dù đang ở cạnh nhau giúp họ hiểu phần cảm xúc bạn vẫn giấu."
+    },
+    {
+      "position": 3,
+      "title": "Biết lúc mình không còn đủ sức lắng nghe",
+      "interpretation": "Có lúc bạn rất muốn hiểu người kia nhưng đã quá mệt để nghe trọn một câu mà không vội tự vệ. Thừa nhận giới hạn ấy và dành cho nhau thời gian hồi sức giúp hai người còn muốn trở lại với chuyện khó nói."
+    },
+    {
+      "position": 4,
+      "title": "Khi người kia nói họ thấy ngột ngạt vì được quan tâm",
+      "interpretation": "Bạn có thể rất vui vì hai người luôn biết nhau đang làm gì. Nếu người kia nói họ thấy phải giải thích cả những lúc muốn ở riêng, lời nói thẳng ấy giúp bạn thấy ranh giới mà sự ân cần của mình đã vô tình vượt qua."
+    },
+    {
+      "position": 5,
+      "title": "Để người kia cùng vun đắp tình yêu theo cách của họ",
+      "interpretation": "Khi bạn quen chủ động trong chuyện tình cảm, người kia dễ chỉ còn việc hưởng ứng. Dành chỗ cho họ khởi xướng những điều cả hai cùng thích giúp bạn khám phá cách họ đem lại niềm vui và sự gần gũi."
+    },
+    {
+      "position": 6,
+      "title": "Càng cố giữ vẻ đáng yêu, bạn càng khó được hiểu",
+      "interpretation": "Khi sợ mất đi sự ngưỡng mộ của người kia, bạn dễ chỉ kể những chuyện khiến mình có vẻ thú vị. Dù nhận được nhiều lời yêu mến, bạn vẫn có thể thấy đơn độc vì phải giấu cả những lúc mình yếu lòng."
+    }
+  ],
+  "source": {
+    "file": "55-loi-hoa-phong.json",
+    "reflectionQuestionId": 55,
+    "editorialVersion": "1.1"
+  }
+}

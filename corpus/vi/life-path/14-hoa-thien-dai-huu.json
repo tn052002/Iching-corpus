@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn có nhiều quyền chọn cách sống",
+    "coreMeaning": "Khi kinh nghiệm và điều kiện sống cho phép bạn chọn giữa nhiều con đường, điều đáng cân nhắc là bạn muốn dành những năm sắp tới cho ai và cho việc gì. Có những hướng đi vừa cho bạn cuộc sống mình mong muốn, vừa mở thêm cơ hội cho người ít được lựa chọn hơn bạn.",
+    "shadow": "Có nhiều cơ hội, bạn dễ đánh giá mỗi hướng đi bằng vị thế nó đem lại. Nếu chỉ nhìn vào chỗ mình sẽ đứng trong mắt người khác, bạn có thể dành nhiều năm cho một cuộc sống mà chính mình không muốn sống mỗi ngày.",
+    "distilledWisdom": "Giá trị của con đường bạn chọn còn nằm ở những cơ hội bạn tạo ra cho người khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhiều cơ hội dễ kéo bạn vào những cam kết trái chiều",
+      "interpretation": "Khi nhiều cơ hội cùng mở ra, bạn dễ muốn nhận lời ngay để khỏi bỏ phí lợi thế của mình. Những cam kết dài lâu theo các hướng khác nhau có thể lấy mất quyền lựa chọn mà bạn vừa có được."
+    },
+    {
+      "position": 2,
+      "title": "Chọn hướng đi mà bạn đủ sức sống cùng lâu dài",
+      "interpretation": "Có điều kiện bắt đầu một chặng đường mới là một lợi thế. Để theo đuổi điều mình coi trọng nhiều năm, bạn còn cần một nếp sống đủ bền để vừa đi tiếp vừa chu toàn những trách nhiệm đã nhận."
+    },
+    {
+      "position": 3,
+      "title": "Dành một phần đời để mở đường cho người khác",
+      "interpretation": "Khi bạn đã có chỗ đứng và được tự quyết cách dùng thời gian của mình, tiến thêm một bậc dễ trở thành mục tiêu mặc nhiên. Nhưng giúp người đi sau có cơ hội mà bạn từng rất cần cũng là một hướng đáng để bạn dành nhiều năm theo đuổi."
+    },
+    {
+      "position": 4,
+      "title": "Một lựa chọn ít người biết đến vẫn xứng với khả năng của bạn",
+      "interpretation": "Bạn dễ ngần ngại trước một hướng sống vừa ý mình nếu người khác cho rằng như thế là phí tài. Điều cần cân nhắc là hướng ấy cho bạn dùng năng lực vào việc gì khi không còn ai đứng ngoài khen ngợi."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều bạn tin ngay cả khi muốn được quý mến",
+      "interpretation": "Khi lựa chọn của bạn có sức dẫn dắt người khác, sự chân thành giúp họ hiểu vì sao bạn đi đường này. Nếu vì sợ mất lòng mà bạn tiếp tay cho điều mình vẫn cho là sai, họ khó còn tin vào những giá trị bạn theo đuổi."
+    },
+    {
+      "position": 6,
+      "title": "Thành tựu một đời còn có phần của thời thế và ân tình",
+      "interpretation": "Nhìn lại đường đã đi, bạn biết mình đã bền bỉ ra sao. Nhớ cả người từng trao cơ hội và thời điểm thuận lợi giúp bạn hiểu vì sao cùng một mức cố gắng, người đi sau chưa chắc có được những lựa chọn như bạn."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi thịnh vượng đi đến đỉnh cao",
+    "artwork": "55.webp",
+    "naturalImage": "Sấm vang trên lửa.",
+    "symbolicInterpretation": "Sấm và ánh sáng cùng xuất hiện, khiến mọi thứ trở nên rực rỡ. Khi mặt trời lên đến giữa trưa, bóng chiều cũng bắt đầu đến gần.",
+    "coreMeaning": "Có những thời kỳ cơ hội, nguồn lực và năng lực cùng phát triển mạnh mẽ. Sự đầy đủ tạo điều kiện để con người thực hiện những việc lớn hơn.",
+    "shadow": "Nhưng thịnh vượng không đồng nghĩa với bền vững. Thành công dễ khiến ta xem nhẹ nguy cơ, trong khi nguồn lực và quyền lực lớn càng cần sự sáng suốt.",
+    "distilledWisdom": "Thịnh vượng chỉ thực sự có giá trị khi con người biết sử dụng sự đầy đủ để tạo nên điều tốt đẹp, đồng thời chuẩn bị cho những biến đổi không thể tránh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Gặp đúng người, đúng thời",
+      "interpretation": "Một người có năng lực cần cộng sự đáng tin. Một tổ chức muốn lớn mạnh cần các bộ phận có khả năng phối hợp. Tuy nhiên, đồng hành không chỉ vì lợi ích trước mắt. Sự hợp tác tốt đẹp bắt đầu khi những người phù hợp gặp nhau và cùng hướng đến mục tiêu chính đáng."
+    },
+    {
+      "position": 2,
+      "title": "Giữ lòng thành khi ánh sáng bị che khuất",
+      "interpretation": "Một người có địa vị cao có thể chỉ được nghe những điều thuận tai. Khi sự thật chưa được nhìn nhận, nóng lòng giải thích hoặc đối đầu chưa chắc có ích. Khi sự thật bị che khuất, điều quan trọng không phải là nói lớn hơn, mà là tìm cách để sự thật được nhận ra."
+    },
+    {
+      "position": 3,
+      "title": "Nhận ra giới hạn khi mọi thứ trở nên mờ mịt",
+      "interpretation": "Có những tình thế cần thừa nhận giới hạn, bảo toàn nguồn lực và tìm cách khôi phục khả năng hành động. Sáng suốt không chỉ là biết mình có thể làm gì, mà còn là nhận ra khi nào hoàn cảnh đã khiến một năng lực tạm thời không thể phát huy."
+    },
+    {
+      "position": 4,
+      "title": "Tìm lại sự sáng rõ nhờ người đồng hành",
+      "interpretation": "Một cộng sự thẳng thắn, người thầy đáng tin hoặc một ý kiến khác biệt có thể giúp ta nhìn thấy điều đang bị bỏ qua. Giữa thành công và quyền lực, người đáng quý là người có thể giúp ta nhìn rõ sự thật, không chỉ người khiến ta hài lòng."
+    },
+    {
+      "position": 5,
+      "title": "Quy tụ người tài để giữ sự thịnh vượng",
+      "interpretation": "Nếu chỉ bảo vệ quyền lực riêng, sự thịnh vượng có thể dần suy yếu. Ngược lại, biết trao cơ hội và lắng nghe người có năng lực sẽ giúp tổ chức tiếp tục đổi mới. Thịnh vượng được gìn giữ tốt hơn khi người có quyền lực biết tạo điều kiện cho những người khác cùng phát huy giá trị."
+    },
+    {
+      "position": 6,
+      "title": "Khi sự giàu có biến thành cô lập",
+      "interpretation": "Khi con người chỉ tìm cách bảo vệ thành quả và vị thế, họ có thể tự xây nên khoảng cách với những người chung quanh. Thịnh vượng trở nên nghèo nàn khi những gì ta sở hữu ngày càng nhiều nhưng khả năng kết nối và chia sẻ ngày càng ít."
+    }
+  ],
+  "source": {
+    "file": "55-loi-hoa-phong.md",
+    "sha256": "7e0b9cee601b2954f68a5523c9def96f0688acb828cd37d58789ef1271ed024d"
+  }
+}

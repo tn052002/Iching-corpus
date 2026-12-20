@@ -1,0 +1,61 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Lòng thành từ bên trong",
+    "artwork": "61.webp",
+    "naturalImage": "Gió thổi trên đầm.",
+    "symbolicInterpretation": "Gió không có hình dạng, nhưng khi thổi qua mặt đầm, nó khiến nước chuyển động. Những gì ở bên trong có thể tạo nên ảnh hưởng hữu hình bên ngoài.",
+    "coreMeaning": "Lòng tin được xây dựng từ sự nhất quán giữa suy nghĩ, lời nói và hành động. Sự chân thành cần đi cùng trách nhiệm, sự công bằng và tôn trọng người khác.",
+    "shadow": "Một người có thể nói lời tốt đẹp, hứa rất nhiều hoặc xây dựng hình ảnh đáng tin mà chỉ quan tâm đến lợi ích riêng. Lòng tin như vậy khó bền.",
+    "distilledWisdom": "Lòng tin chân thực được hình thành khi phẩm chất bên trong và hành động bên ngoài không mâu thuẫn với nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ lòng tin không phân tán",
+      "interpretation": "Trong quan hệ và công việc, sự rõ ràng về ý định giúp các bên biết điều gì có thể mong đợi ở nhau. Lòng tin bắt đầu khi con người không dùng một lời hứa để che giấu một ý định khác."
+    },
+    {
+      "position": 2,
+      "title": "Lòng thành có khả năng lan tỏa",
+      "interpretation": "Không phải mọi ảnh hưởng đều cần sự phô trương. Một hành động đáng tin có thể khiến người khác tự nguyện đáp lại. Một lời nói chân thành có thể tạo nên sự gần gũi sâu sắc. Sự chân thành có sức lan tỏa vì nó khơi dậy mong muốn tự nguyện đáp lại, không phải vì ép buộc người khác phải tin mình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để lòng tin bị chi phối bởi cảm xúc",
+      "interpretation": "Một người hôm nay nhiệt tình, ngày mai lạnh nhạt có thể khiến người khác không biết nên tin vào điều gì. Lòng tin bền vững không đòi cảm xúc luôn giống nhau, mà đòi con người giữ trách nhiệm ngay cả khi cảm xúc thay đổi."
+    },
+    {
+      "position": 4,
+      "title": "Biết buông gắn bó không còn phù hợp",
+      "interpretation": "Không phải mọi người từng đồng hành đều cần tiếp tục cùng đường. Có những lúc, con người phải lựa chọn trách nhiệm và phương hướng mới, dù điều ấy khiến một mối liên hệ quen thuộc không còn nguyên vẹn. Nhưng sự tách rời cần được thực hiện với lòng chân thành, không phải vì lợi ích nhất thời."
+    },
+    {
+      "position": 5,
+      "title": "Gắn kết bằng lòng tin sâu sắc",
+      "interpretation": "Một người lãnh đạo có thể tạo nên sự hợp tác bền vững nếu hành động công bằng và nhất quán. Một gia đình có thể vượt qua khó khăn khi các thành viên tin rằng những cam kết quan trọng sẽ được gìn giữ. Nhưng lòng tin không nên trở thành ràng buộc cưỡng ép."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để lời nói bay cao hơn thực chất",
+      "interpretation": "Khi lời nói vượt quá thực chất, sự sụp đổ của lòng tin chỉ còn là vấn đề thời gian. Lòng thành không được đo bằng những lời tuyên bố lớn lao, mà bằng sự nhất quán của những hành động có thể kiểm chứng."
+    }
+  ],
+  "source": {
+    "file": "61-phong-trach-trung-phu.md",
+    "sha256": "7ae2892be7613290211638600a84b1368af07b3fd6bd58f1a56f349735f28406"
+  }
+}

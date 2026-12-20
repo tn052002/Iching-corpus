@@ -1,0 +1,51 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Niềm vui khi làm việc với người dám nói thật",
+    "coreMeaning": "Có những cuộc trao đổi khiến bạn muốn bắt tay vào việc ngay, dù vừa nghe chỉ ra một chỗ mình làm chưa tốt. Người cùng làm hiểu điều bạn muốn đạt tới và giúp bạn nhìn ra cách làm hay hơn. Đó là cái vui của việc được học ở nhau mà vẫn nói thẳng về chất lượng công việc.",
+    "shadow": "Vì muốn ai cũng thích làm việc với mình, bạn dễ gật đầu cả khi biết yêu cầu ấy vượt quá khả năng. Người khác dựa vào lời bạn để sắp xếp phần việc của họ. Đến khi bạn thất hẹn, chính sự cả nể ấy làm mất uy tín.",
+    "distilledWisdom": "Người hợp tác ăn ý với bạn vẫn nói rõ chỗ nào cần làm lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trao đổi cách làm đâu cần phân ai giỏi hơn",
+      "interpretation": "Khi bạn thôi coi một cách làm khác là lời thách thức năng lực của mình, chuyện bàn việc nhẹ đi nhiều. Bạn dễ nhận ra cái hay trong cách người khác làm và vui vì học thêm được một điều hữu ích."
+    },
+    {
+      "position": 2,
+      "title": "Tin nhau mới dám báo việc chưa đạt",
+      "interpretation": "Lời khen rất dễ nói khi mọi việc suôn sẻ. Bạn biết mình làm việc với người đáng tin khi họ dám nói kết quả còn thiếu ở đâu, dù biết bạn đã bỏ nhiều công sức và rất mong được công nhận."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để lời khen quyết định việc nào đáng làm",
+      "interpretation": "Nếu chỉ thấy vui khi có người ghi nhận, bạn dễ bỏ dở những phần việc ít ai thấy để tìm dịp được chú ý. Cảm giác tự mình làm tốt một việc khó cũng dần mất đi."
+    },
+    {
+      "position": 4,
+      "title": "Cái vui khi chê người khác khiến việc chung khó hơn",
+      "interpretation": "Cùng cười về sai sót của một người dễ tạo cảm giác thân tình giữa những người còn lại. Từ chối góp vui đôi khi khiến bạn thấy lạc lõng. Bù lại, ai làm sai cũng dễ tìm đến bạn để cùng sửa hơn."
+    },
+    {
+      "position": 5,
+      "title": "Lời tán thưởng có thể che khuất lỗi nghề",
+      "interpretation": "Khi người góp ý luôn khen đúng điều bạn tự hào, bạn dễ tin họ hơn cả những người trực tiếp chịu ảnh hưởng của sai sót. Nếu một lỗi vẫn tái diễn, lời khen ấy đang làm bạn khó nhận ra chỗ yếu của mình."
+    },
+    {
+      "position": 6,
+      "title": "Đừng dùng sự thân tình để buộc người khác nhận việc",
+      "interpretation": "Bạn khiến người khác thấy mình được quý trọng khi mời họ cùng làm. Nhưng nếu họ biết từ chối đồng nghĩa với mất đi sự thân tình ấy, lời nhận việc chẳng còn cho bạn biết họ có thực lòng muốn góp sức hay không."
+    }
+  ],
+  "source": {
+    "file": "58-thuan-doai.json",
+    "reflectionQuestionId": 58,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn ra điều làm nên kết quả công việc",
+    "coreMeaning": "Một việc xong đúng hẹn đôi khi nhờ người khác âm thầm làm lại phần đã bàn giao. Muốn đánh giá đúng năng lực của một người, bạn cần hiểu họ nhận việc trong điều kiện nào và để lại những gì cho người làm tiếp. Cách bạn giao việc và ghi nhận công sức cũng góp phần tạo nên kết quả bạn đang nhìn thấy.",
+    "shadow": "Bạn dễ nhớ người đứng ra giải quyết một trục trặc hơn người vẫn ngăn trục trặc ấy xảy ra. Nếu chỉ coi trọng công sức dễ thấy, bạn dễ giao thêm trách nhiệm cho một người và bỏ sót năng lực của người khác.",
+    "distilledWisdom": "Trước khi quy công hay quy lỗi, bạn cần biết phần việc nào mình chưa nhìn thấy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần làm tốt chưa đủ để giao trọng trách",
+      "interpretation": "Lúc mới làm việc cùng nhau, bạn thường dựa vào kết quả đầu tiên để nhận xét một người. Khi nhiều người sẽ phải trông cậy vào họ, điều đáng biết hơn là họ có giữ được chất lượng khi điều kiện thay đổi hay không."
+    },
+    {
+      "position": 2,
+      "title": "Chỗ bạn thấy chậm có thể vướng từ phần việc của mình",
+      "interpretation": "Bạn thấy mình phải chờ nên dễ cho rằng người khác làm chậm. Từ chỗ của họ, có khi công việc vẫn thiếu một quyết định mà bạn tưởng đã rõ. Cách phối hợp chỉ hiện ra đầy đủ khi bạn hiểu cả hai bên đang chờ gì ở nhau."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn lại việc đã làm trước khi nhận thêm",
+      "interpretation": "Nếu bạn thường nhận việc để chứng tỏ mình đủ sức, mỗi lời mời đều khó từ chối. Chất lượng những việc bạn đã nhận và những lời hẹn bạn còn giữ được cho biết bạn nên mở rộng hay thu hẹp trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Muốn góp sức, cần hiểu cách mọi người làm ra kết quả",
+      "interpretation": "Một tập thể làm việc ăn ý thường có những cách trao đổi và sửa sai ít ai bên ngoài nhận thấy. Khi hiểu vì sao họ giữ được chất lượng qua nhiều lần làm việc cùng nhau, bạn sẽ rõ năng lực nào của mình có ích cho việc chung."
+    },
+    {
+      "position": 5,
+      "title": "Làm giúp có thực sự bớt việc cho người khác?",
+      "interpretation": "Bạn muốn đẩy nhanh công việc nên làm thay phần người khác đang đảm nhiệm. Nếu sau đó họ phải dò lại những gì đã thay đổi để tiếp tục, thời gian bạn tiết kiệm được ở phần mình đã thành việc phát sinh ở phần họ."
+    },
+    {
+      "position": 6,
+      "title": "Càng có quyền đánh giá, càng cần gần công việc thực tế",
+      "interpretation": "Khi nhận xét của bạn ảnh hưởng đến cơ hội của người khác, họ dễ chỉ kể những việc đã thu xếp ổn thỏa. Càng ít trực tiếp làm cùng họ, bạn càng cần tự hỏi mình biết đến đâu về những khó khăn họ gặp."
+    }
+  ],
+  "source": {
+    "file": "20-phong-dia-quan.json",
+    "reflectionQuestionId": 20,
+    "editorialVersion": "1.1"
+  }
+}

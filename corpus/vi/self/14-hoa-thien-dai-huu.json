@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn đã hiểu mình hơn trước",
+    "coreMeaning": "Biết điều gì thường khiến mình nổi nóng hay thu mình lại, bạn có thêm tự do để chọn cách phản ứng. Người bên cạnh cũng được hưởng lợi từ sự thay đổi ấy. Khi nhận ra cơn tự ái vừa trỗi dậy, bạn dễ kìm được lời trách móc người vừa góp ý với mình.",
+    "shadow": "Sau vài lần làm chủ được cảm xúc, bạn dễ tin rằng mình luôn bình tĩnh và sáng suốt. Nếu ai nói họ bị tổn thương mà bạn chỉ nhớ mình đã nói bằng giọng ôn hòa, sự tự tin ấy đang che mất điều bạn cần nhìn lại.",
+    "distilledWisdom": "Hiểu mình sâu đến đâu bộc lộ qua cách bạn đối xử với người khác khi lòng tự ái bị chạm đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu mình vẫn có lúc hiểu lầm người khác",
+      "interpretation": "Quen nhận ra cảm xúc của mình, bạn dễ tin luôn vào cách mình lý giải nó. Cảm giác bị xem nhẹ là có thật, nhưng vội kết luận người khác coi thường mình dễ khiến bạn đáp trả một lời vô tình bằng lời cay nghiệt."
+    },
+    {
+      "position": 2,
+      "title": "Sức tự chủ cần có chỗ dựa lâu dài",
+      "interpretation": "Giữ được bình tĩnh khi đang thư thái dễ khiến bạn đánh giá quá cao sức chịu đựng của mình. Khả năng làm chủ phản ứng còn tùy vào việc bạn có dành đủ thời gian nghỉ ngơi trước khi mệt mỏi tích tụ hay không."
+    },
+    {
+      "position": 3,
+      "title": "Dùng sự điềm tĩnh để nghe hết một lời khó nói",
+      "interpretation": "Khi giữ được bình tĩnh trong lúc người khác lúng túng, bạn có lợi thế trong cuộc trò chuyện. Nếu kiềm được thôi thúc bắt bẻ từng lời vấp váp, bạn cho họ cơ hội nói trọn ý và cho mình cơ hội hiểu đúng."
+    },
+    {
+      "position": 4,
+      "title": "Bạn không cần lúc nào cũng tỏ ra vững vàng",
+      "interpretation": "Đã quen làm chủ cảm xúc, bạn dễ thấy xấu hổ khi một chuyện nhỏ vẫn làm mình buồn. Thừa nhận nỗi buồn không làm mất đi sự vững vàng bạn đã rèn được. Nó giúp bạn thôi gồng mình chỉ để giữ hình ảnh ấy."
+    },
+    {
+      "position": 5,
+      "title": "Thành thật với mình cả về nỗi đau lẫn lỗi sai",
+      "interpretation": "Quá khắt khe khiến bạn sợ nhìn lại lúc mình mất bình tĩnh. Quá dễ dãi lại khiến bạn lấy nỗi đau làm lý do cho lời xúc phạm. Bạn có thể hiểu vì sao mình nổi giận và vẫn nhận trách nhiệm về lời đã nói."
+    },
+    {
+      "position": 6,
+      "title": "Nhớ điều đã giúp bạn thay đổi một thói quen khó bỏ",
+      "interpretation": "Bạn có lý do để tự hào về những lần mình thắng được thôi thúc cũ. Cũng có những ngày việc ấy dễ hơn nhờ người bên cạnh kiên nhẫn hoặc hoàn cảnh bớt căng thẳng. Nhớ điều đó giúp bạn bớt khắt khe với người còn đang chật vật."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "1.1"
+  }
+}

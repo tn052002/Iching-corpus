@@ -1,0 +1,51 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm tròn phần việc người khác trông cậy ở bạn",
+    "coreMeaning": "Người làm việc cùng bạn cần biết họ có thể dựa vào bạn ở khâu nào. Khi bạn nhận một phần việc, người khác cũng sắp xếp công việc của họ theo lời bạn nhận. Sự tôn trọng giữa những người cộng tác thể hiện ở cách mỗi người giữ cam kết, nhất là khi một thay đổi nhỏ bên mình khiến người khác phải làm lại.",
+    "shadow": "Càng quen nhau, bạn càng dễ nghĩ người kia sẽ hiểu vì sao mình trễ hẹn. Nếu lần nào họ cũng phải làm bù cho bạn, sự nhiệt tình từng giúp hai bên hợp tác lại thành một gánh nặng cho riêng họ.",
+    "distilledWisdom": "Một lời hẹn đáng tin giúp người cùng làm yên tâm sắp xếp công việc của họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thống nhất từ đầu thế nào là làm xong",
+      "interpretation": "Cùng một việc, bạn thấy đã xong nhưng người nhận vẫn chưa dùng được kết quả. Khi hai bên hiểu rõ từ đầu mỗi người chịu trách nhiệm đến đâu, những chỗ bỏ sót ít có dịp trở thành chuyện đổ lỗi cho nhau."
+    },
+    {
+      "position": 2,
+      "title": "Việc nhỏ bạn chậm làm có thể khiến nhiều người phải đợi",
+      "interpretation": "Có những việc ít được ghi nhận vì ngày nào cũng phải làm. Nếu người khác thường xuyên phải chờ bạn chuyển thông tin hay xác nhận kết quả, sự chậm trễ ấy cũng là một phần trong chất lượng công việc của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Góp ý để người mắc lỗi biết cách sửa",
+      "interpretation": "Bỏ qua một sai sót vì nể nhau dễ khiến người khác phải sửa thay. Nhưng nếu mỗi lần góp ý đều làm người mắc lỗi mất mặt, họ sẽ ngại báo những chỗ chưa ổn. Điều cần làm rõ là phần nào chưa đạt và ai chịu trách nhiệm sửa."
+    },
+    {
+      "position": 4,
+      "title": "Để người cùng làm có dịp giỏi lên",
+      "interpretation": "Khi kinh nghiệm chỉ nằm trong tay một người, những người còn lại phải chờ chỉ dẫn mỗi khi gặp việc khó. Chia sẻ cả lý do đằng sau cách bạn xử lý công việc giúp người khác dần đủ sức tự phán đoán."
+    },
+    {
+      "position": 5,
+      "title": "Uy tín thể hiện qua cách bạn trao cơ hội",
+      "interpretation": "Khi có tiếng nói trong việc phân công, bạn dễ nghĩ ngay đến người đã quen việc. Lắng nghe cả những người ít được giao việc khó giúp bạn nhìn công bằng hơn vào năng lực và cơ hội tiến bộ của từng người."
+    },
+    {
+      "position": 6,
+      "title": "Giữ tình đồng nghiệp mà không thiên vị",
+      "interpretation": "Bạn có thể hiểu vì sao một người gặp khó và vẫn nói rõ phần việc họ cần bảo đảm. Sự giúp đỡ giữ được tình nghĩa khi bạn cũng tôn trọng công sức của những người phải gánh thêm việc."
+    }
+  ],
+  "source": {
+    "file": "37-phong-hoa-gia-nhan.json",
+    "reflectionQuestionId": 37,
+    "editorialVersion": "1.1"
+  }
+}

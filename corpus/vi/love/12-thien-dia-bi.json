@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một mình bạn không thể tạo nên sự gần gũi của hai người",
+    "coreMeaning": "Khi bạn muốn gần hơn mà người kia vẫn tránh nói về điều họ muốn, bày tỏ thêm bao nhiêu cũng khó thay cho một lời đáp tự nguyện. Bạn vẫn có quyền nói thật mình cần gì và để người kia tự chọn cách đáp lại, kể cả khi câu trả lời khiến bạn buồn.",
+    "shadow": "Khi tình cảm không được đáp lại như mong đợi, bạn dễ nghĩ mình chưa đủ tốt. Cố trở thành người chẳng đòi hỏi gì để giữ chút gần gũi, bạn dần khiến người kia tin rằng bạn bằng lòng với cả những điều làm mình đau.",
+    "distilledWisdom": "Tình cảm có chỗ để lớn lên khi cả hai còn được nói thật lòng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Người thương bạn vẫn tôn trọng quyền lựa chọn của người kia",
+      "interpretation": "Khi chuyện tình cảm bế tắc, có người đứng hẳn về phía mình dễ khiến bạn nhẹ lòng. Người bạn đáng tin còn biết nhắc bạn rằng dù yêu sâu đậm đến đâu, bạn cũng không có quyền ép người kia đáp lại."
+    },
+    {
+      "position": 2,
+      "title": "Đừng nói mình bằng lòng chỉ vì sợ mất nhau",
+      "interpretation": "Nhường nhau một sở thích khác xa với việc nhận lời gần gũi hơn mức bạn muốn. Nếu bạn phải giấu sự miễn cưỡng để người kia ở lại, chính lúc ở bên nhau bạn cũng khó thấy an lòng."
+    },
+    {
+      "position": 3,
+      "title": "Nỗi sợ mất nhau không biện hộ được cho lời làm đau nhau",
+      "interpretation": "Bạn có thể rất sợ bị bỏ rơi mà vẫn cần nhận ra mình đã nói lời khiến người kia thấy có lỗi vì muốn giữ khoảng riêng. Cảm giác áy náy giúp bạn thấy phần tổn thương mình gây ra thay vì chỉ thấy nỗi sợ của mình."
+    },
+    {
+      "position": 4,
+      "title": "Khi cả hai cùng muốn, một lời hẹn ước mới có cơ sở",
+      "interpretation": "Nếu hai người đã nói rõ điều mình mong đợi và cùng tự nguyện dành chỗ cho nhau trong đời sống, bạn có cơ sở để tiến xa hơn. Lời hẹn ước khi ấy diễn tả điều cả hai sẵn lòng vun đắp."
+    },
+    {
+      "position": 5,
+      "title": "Lúc ấm lại là lúc cần đổi cách nghe nhau",
+      "interpretation": "Một buổi trò chuyện dịu dàng dễ khiến bạn tin rằng hai người đã hiểu nhau. Nếu cứ nghe điều trái ý là một người ngắt lời còn người kia đành im, sự gần gũi ấy vẫn thiếu chỗ cho những lời khó nói."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn vào cách hai người đáp lại nhau hôm nay",
+      "interpretation": "Chờ lâu không khiến ai yêu bạn hơn. Nhưng nếu điều từng ngăn hai người đến gần đã thay đổi, người kia chủ động dành thời gian và bạn cũng đã sẵn lòng đón nhận tình cảm, đừng để nỗi sợ hụt hẫng lần nữa quyết định thay mình."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "1.1"
+  }
+}

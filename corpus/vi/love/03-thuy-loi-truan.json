@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình yêu cần thời gian để vượt qua những khác biệt ban đầu",
+    "coreMeaning": "Khi hai người bắt đầu một mối quan hệ hoặc bước sang một giai đoạn mới, những khác biệt về tính cách, thói quen và kỳ vọng sẽ dần bộc lộ. Hãy dành thời gian tìm hiểu nhau, xây dựng lòng tin và học cách giải quyết bất đồng. Cách hai người cùng vượt qua những khó khăn đầu tiên sẽ định hình nền tảng của mối quan hệ sau này.",
+    "shadow": "Bạn có thể vội kết luận rằng hai người không phù hợp chỉ vì những va chạm đầu tiên. Ngược lại, mong muốn tình yêu thành công cũng có thể khiến bạn xem nhẹ những khác biệt căn bản và kéo dài một mối quan hệ thiếu sự tôn trọng hoặc thiện chí.",
+    "distilledWisdom": "Hãy nhìn vào cách hai người cùng giải quyết khó khăn để biết tình yêu này có đáng tiếp tục hay không."
+  },
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội đưa mối quan hệ đi quá xa.",
+      "interpretation": "Hãy dành thời gian tìm hiểu cách đối phương suy nghĩ, đối xử với người khác và ứng xử khi gặp khó khăn. Sự hấp dẫn ban đầu cần được củng cố bằng hiểu biết và lòng tin."
+    },
+    {
+      "position": 2,
+      "title": "Đừng cam kết khi lòng mình còn chưa rõ.",
+      "interpretation": "Sự quan tâm từ một người có thể khiến bạn cảm động, nhất là khi đang cô đơn hoặc cần một chỗ dựa. Hãy cho mình thời gian để phân biệt tình yêu với cảm giác biết ơn và nhu cầu được yêu thương."
+    },
+    {
+      "position": 3,
+      "title": "Đừng theo đuổi một người chỉ bằng những điều bạn tự hình dung.",
+      "interpretation": "Nếu bạn chưa hiểu rõ tình cảm, hoàn cảnh và mong muốn của đối phương, hãy tìm kiếm sự rõ ràng. Đừng tiếp tục đầu tư tình cảm vào những hy vọng chỉ được nuôi dưỡng từ một phía."
+    },
+    {
+      "position": 4,
+      "title": "Hãy chủ động mở đường cho sự kết nối.",
+      "interpretation": "Nếu cả hai đều có thiện chí nhưng còn ngần ngại, một lời mời, một cuộc trò chuyện chân thành hoặc một bước chủ động có thể giúp mối quan hệ tiến triển. Đừng để sự e dè của cả hai kéo dài khoảng cách."
+    },
+    {
+      "position": 5,
+      "title": "Hãy xây dựng lòng tin từ những việc nhỏ.",
+      "interpretation": "Giữ một lời hứa, dành thời gian cho nhau và có mặt khi người kia cần là những việc thiết thực hơn nhiều lời hứa hẹn xa xôi. Hãy để tình cảm trưởng thành qua những điều cả hai có thể thực hiện mỗi ngày."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để những năm tháng đã qua quyết định phần đời còn lại.",
+      "interpretation": "Nếu mối quan hệ liên tục mang lại tổn thương và những nỗ lực thay đổi đều không đem lại kết quả, hãy nhìn thẳng vào hiện tại. Thời gian đã dành cho nhau không đủ để bảo đảm hai người còn có thể cùng đi tiếp."
+    }
+  ]
+}

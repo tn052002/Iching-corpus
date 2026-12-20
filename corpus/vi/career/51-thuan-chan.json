@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sự cố cho thấy chỗ yếu trong cách làm việc",
+    "coreMeaning": "Đôi khi chỉ một thay đổi nhỏ cũng đủ làm cả công việc đình trệ. Bạn mới nhận ra bấy lâu nay mỗi người vẫn tự tính phần việc của mình dựa trên một thời hạn mà chưa ai xác nhận. Sau khi giải quyết việc gấp, điều đáng xem lại là chỗ nào trong cách phối hợp khiến một trục trặc nhỏ có sức ảnh hưởng lớn đến vậy.",
+    "shadow": "Vì sợ bị đánh giá là thiếu năng lực, bạn dễ âm thầm làm bù cho kịp hẹn. Kết quả cuối cùng vẫn đạt, nhưng những người cùng làm lại có lý do để tin rằng cách làm cũ vẫn ổn.",
+    "distilledWisdom": "Khi việc gấp đã qua, điều cần sửa là chỗ khiến cả công việc dễ đình trệ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nỗi lo giúp bạn chuẩn bị kỹ hơn cho phần việc mới",
+      "interpretation": "Một trách nhiệm bất ngờ có thể khiến bạn nghi ngờ năng lực của mình. Khi nhận ra cụ thể khâu nào mình chưa thạo, bạn biết cần học thêm điều gì trước khi nhận lời về kết quả."
+    },
+    {
+      "position": 2,
+      "title": "Đừng hứa quá sức để lấy lại uy tín",
+      "interpretation": "Sau một lần làm người khác thất vọng, bạn dễ nhận cả những việc vượt quá khả năng chỉ để sớm được tin cậy như trước. Một lời hứa khó giữ lại đặt phần uy tín còn lại của bạn vào thế rủi ro."
+    },
+    {
+      "position": 3,
+      "title": "Sợ báo tin xấu dễ làm lỡ việc chung",
+      "interpretation": "Khi đã biết mình khó hoàn thành đúng hẹn, bạn càng ngại lên tiếng thì người đang chờ kết quả càng ít thời gian xoay xở. Báo sớm điều đã thay đổi là một phần trách nhiệm của bạn với công việc chung."
+    },
+    {
+      "position": 4,
+      "title": "Làm lại nhiều lần vẫn có thể sai cùng một chỗ",
+      "interpretation": "Nếu mỗi lần sửa xong bạn lại nghe một yêu cầu khác, thêm giờ làm chưa chắc giúp công việc tiến triển. Điều cần làm rõ là bạn và người nhận kết quả có cùng hiểu thế nào là đạt yêu cầu hay chưa."
+    },
+    {
+      "position": 5,
+      "title": "Để người cùng làm biết họ còn trông cậy được vào đâu",
+      "interpretation": "Khi kế hoạch thay đổi liên tiếp, người khác khó sắp xếp công việc nếu mỗi tin mới lại kéo theo một lời hứa khác. Dù chưa có đủ câu trả lời, bạn vẫn cần nói rõ phần kết quả nào họ còn có thể trông cậy ở bạn."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn sự cố của người khác để thấy chỗ mình còn phụ thuộc",
+      "interpretation": "Thấy công việc của người khác ngưng trệ vì thiếu một người nắm việc, bạn có dịp nhìn lại phần mình phụ trách. Nếu chỉ mình bạn biết công việc đang đến đâu, người tiếp nhận sẽ rất khó làm tiếp khi bạn vắng mặt."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "1.1"
+  }
+}

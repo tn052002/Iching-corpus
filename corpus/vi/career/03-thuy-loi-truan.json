@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng nền tảng trong giai đoạn khó khăn ban đầu",
+    "coreMeaning": "Một công việc mới, một dự án mới hay một sự nghiệp đang hình thành đều phải trải qua giai đoạn thiếu kinh nghiệm, thiếu nguồn lực và chưa có phương hướng rõ ràng. Hãy xác định những gì còn thiếu, thiết lập cách làm việc và tìm kiếm những người có thể bổ sung cho năng lực của bạn. Đây là lúc ưu tiên xây dựng nền móng trước khi theo đuổi những thành quả lớn.",
+    "shadow": "Khi kết quả chưa đến, bạn dễ nghi ngờ lựa chọn của mình, liên tục thay đổi kế hoạch hoặc trì hoãn hành động vì cảm thấy chưa sẵn sàng. Cả việc bỏ cuộc quá sớm lẫn việc chuẩn bị mãi mà không bắt tay vào làm đều có thể khiến bạn đánh mất cơ hội.",
+    "distilledWisdom": "Hãy dùng những khó khăn ban đầu để nhận ra điều mình còn thiếu và từng bước hoàn thiện nó."
+  },
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chậm lại để thiết lập nền móng.",
+      "interpretation": "Trước khi đẩy nhanh tiến độ, hãy làm rõ mục tiêu, phân định trách nhiệm và tập hợp những nguồn lực cần thiết. Một khởi đầu có tổ chức sẽ giúp bạn tránh được nhiều sai lầm tốn kém về sau."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vội nhận lời chỉ vì đang cần một cơ hội.",
+      "interpretation": "Một lời mời làm việc, một hợp đồng hay một đề nghị hợp tác có thể giải quyết khó khăn trước mắt nhưng lại hạn chế hướng phát triển lâu dài. Hãy xem xét kỹ những gì bạn phải cam kết và từ bỏ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiến sâu vào lĩnh vực mình chưa hiểu rõ.",
+      "interpretation": "Khi thiếu kinh nghiệm, thông tin và người hướng dẫn, sự nhiệt tình dễ dẫn bạn đến những quyết định sai lầm. Hãy tìm hiểu kỹ cách lĩnh vực ấy vận hành trước khi đầu tư thêm thời gian và công sức."
+    },
+    {
+      "position": 4,
+      "title": "Hãy tìm người có thể bổ sung cho năng lực của bạn.",
+      "interpretation": "Nếu công việc đang đình trệ vì thiếu chuyên môn hoặc kinh nghiệm, hãy chủ động tìm kiếm cố vấn, cộng sự hoặc đối tác phù hợp. Một người hiểu rõ điều bạn còn thiếu có thể giúp công việc tiến triển nhanh hơn đáng kể."
+    },
+    {
+      "position": 5,
+      "title": "Hãy hoàn thành một việc nhỏ trước khi mở rộng.",
+      "interpretation": "Khi nhân lực, thời gian và ngân sách còn hạn chế, hãy thu hẹp phạm vi công việc. Một kết quả cụ thể, dù nhỏ, sẽ giúp bạn kiểm chứng hướng đi và tạo cơ sở cho những bước tiếp theo."
+    },
+    {
+      "position": 6,
+      "title": "Nỗ lực kéo dài mà không có tiến triển là lúc phải xem lại cách làm.",
+      "interpretation": "Nếu những trở ngại cũ liên tục xuất hiện dù bạn đã bỏ ra nhiều công sức, hãy đánh giá lại mục tiêu, phương pháp và khả năng thực hiện. Đừng tiếp tục một kế hoạch chỉ vì đã dành quá nhiều thời gian cho nó."
+    }
+  ]
+}

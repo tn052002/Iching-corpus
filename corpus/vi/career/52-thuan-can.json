@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết lúc nào nên ngừng tay để nhìn lại công việc",
+    "coreMeaning": "Càng bị giục, bạn càng dễ làm tiếp cho người khác thấy việc vẫn đang tiến triển. Nhưng nếu chính bạn cũng chưa rõ làm thêm có giúp đạt kết quả đã hẹn hay không, cứ bận rộn chỉ khiến bạn khó nhận ra chỗ sai. Dừng tay một lúc để nhìn lại mục đích của công việc cũng là cách chịu trách nhiệm về kết quả.",
+    "shadow": "Có lúc bạn đã biết cần sửa gì và có đủ quyền để sửa, nhưng vẫn muốn xem xét thêm. Nếu điều duy nhất còn khiến bạn ngần ngại là phải thừa nhận mình đã làm sai, sự chậm trễ ấy đang làm khó cả người chờ kết quả.",
+    "distilledWisdom": "Khi bị thúc giục, bạn càng cần biết làm thêm có đưa công việc đến gần kết quả đã hẹn hay không."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng nhận thêm việc khi lời hẹn cũ đã bị đe dọa",
+      "interpretation": "Nếu nhận lời ngay đồng nghĩa với việc phải làm qua loa phần đã hứa, bạn đã có lý do để dừng trước khi cam kết. Việc mới dù khó vẫn đáng nhận khi bạn có đủ thời gian để làm tròn cả hai phần."
+    },
+    {
+      "position": 2,
+      "title": "Có những quyết định trong công việc thuộc về người khác",
+      "interpretation": "Khi thấy cách làm của người cùng việc dễ dẫn đến sai sót, bạn có trách nhiệm nói rõ hậu quả mình nhìn thấy. Nếu quyền quyết định thuộc về họ, việc họ không nghe theo không có nghĩa là bạn đã thất trách."
+    },
+    {
+      "position": 3,
+      "title": "Giấu tình trạng quá tải khiến người khác tính sai sức bạn",
+      "interpretation": "Bạn giữ bình tĩnh trước áp lực công việc mà vẫn có quyền nói mình cần thêm thời gian. Cứ âm thầm làm bù cho kịp, bạn khiến người cùng làm tưởng rằng khối lượng ấy vừa sức và tiếp tục dựa vào một dự tính sai."
+    },
+    {
+      "position": 4,
+      "title": "Công việc dễ mắc kẹt khi ai cũng muốn mình đúng",
+      "interpretation": "Khi cách làm của bạn bị phản đối, mong muốn bảo vệ uy tín dễ lấn át việc tìm ra chỗ vướng. Dù người kia vẫn gay gắt, bạn có thể ngừng tranh phần đúng để xem ý kiến nào giúp giải quyết công việc."
+    },
+    {
+      "position": 5,
+      "title": "Phân biệt lời hẹn với dự tính khi báo tiến độ",
+      "interpretation": "Một dự tính bạn nói quá chắc dễ thành lời hẹn trong tai người đang chờ việc. Nếu kết quả còn phụ thuộc vào điều bạn chưa kiểm soát được, nói rõ giới hạn ấy từ sớm giúp họ chủ động sắp xếp phần việc của mình."
+    },
+    {
+      "position": 6,
+      "title": "Được tín nhiệm cũng chưa cần vội nhận việc",
+      "interpretation": "Được tin tưởng giao một việc quan trọng dễ khiến bạn muốn nhận ngay. Khi đã hiểu sức mình, bạn vẫn vui vì được ghi nhận mà đủ bình tĩnh cân nhắc mình sẽ làm tốt phần nào và việc nào sẽ bị ảnh hưởng nếu bạn nhận lời."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "1.1"
+  }
+}

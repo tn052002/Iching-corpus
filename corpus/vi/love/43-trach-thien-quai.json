@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói rõ điều bạn không còn chấp nhận trong tình yêu",
+    "coreMeaning": "Khi phải liên tục bỏ qua cùng một cách đối xử để hai người còn vui vẻ bên nhau, bạn đang trả giá cho sự yên ổn bằng lòng tin của mình. Đã đến lúc nói rõ điều gì làm bạn tổn thương và bạn sẽ không tiếp tục chịu đựng điều gì. Người kia cần biết giới hạn ấy để có thể tự lựa chọn cách họ đối xử với bạn.",
+    "shadow": "Cơn giận dễ khiến bạn muốn người kia phải đau như mình đã đau. Một lời đe dọa có thể khiến họ nhượng bộ vì sợ mất bạn, nhưng bạn vẫn chưa biết họ có thực lòng tôn trọng điều bạn vừa nói hay không.",
+    "distilledWisdom": "Nói rõ cách đối xử bạn không chấp nhận và để người kia tự quyết định họ có sẵn lòng thay đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đặt điều kiện mà chính bạn chưa sẵn sàng giữ",
+      "interpretation": "Khi muốn người kia hiểu mình đã tổn thương đến đâu, bạn dễ tuyên bố sẽ rời đi dù lòng chưa sẵn sàng. Mỗi lần phải rút lại lời ấy, bạn càng khó làm cho họ hiểu đâu là giới hạn thật của mình."
+    },
+    {
+      "position": 2,
+      "title": "Bình tĩnh nghe cả câu trả lời bạn không mong đợi",
+      "interpretation": "Khi đã nghĩ kỹ mình cần gì và sẵn lòng đón nhận cả khả năng người kia muốn khác, bạn có cơ sở để nói chuyện thẳng thắn. Đừng vì sợ mất họ mà vội nhận lời một điều bạn biết mình không thể chấp nhận lâu dài."
+    },
+    {
+      "position": 3,
+      "title": "Bạn vẫn có quyền giữ khoảng riêng dù bị hiểu lầm",
+      "interpretation": "Người kia có thể nghĩ bạn bớt yêu khi bạn muốn giữ một phần đời sống riêng tư. Bạn cứ nói rõ điều mình muốn giữ và nhất quán với lựa chọn ấy. Cố tỏ ra lạnh nhạt để chứng tỏ mình độc lập chỉ khiến hai người xa nhau hơn."
+    },
+    {
+      "position": 4,
+      "title": "Lắng nghe khi người kia chỉ ra điều khiến họ khó nói thật",
+      "interpretation": "Nếu người kia nói rằng bạn thường ngắt lời để tự bênh vực mỗi khi họ bày tỏ điều trái ý, lời góp ý ấy đáng để bạn nhìn lại mình. Đòi hỏi sự thành thật chẳng ích gì khi bạn không để họ nói hết điều mình nghĩ."
+    },
+    {
+      "position": 5,
+      "title": "Đừng dùng một lần mất lòng tin để kiểm soát người kia",
+      "interpretation": "Bạn có quyền nói rõ cách đối xử nào phải chấm dứt thì mình mới sẵn lòng gắn bó. Nhưng khi lòng tin đã bị tổn thương, bạn dễ đi quá xa và đòi người kia giải trình cả những chuyện riêng chẳng liên quan đến điều đã xảy ra."
+    },
+    {
+      "position": 6,
+      "title": "Đừng xem nhẹ những lời hứa cả hai dần thôi nhắc tới",
+      "interpretation": "Khi một lời hứa cứ bị bỏ quên, người chờ có thể thôi nhắc vì đã thôi hy vọng. Nếu bạn coi sự im lặng ấy là dấu hiệu mọi chuyện đã qua, đến lúc muốn giữ lời, bạn có thể đã đánh mất lòng tin của họ."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "1.1"
+  }
+}

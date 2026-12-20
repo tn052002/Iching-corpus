@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu từng khoản mình phải trả trước khi ký",
+    "coreMeaning": "Một khoản trả góp có vẻ vừa với thu nhập hằng tháng, nhưng bạn có thể chưa rõ tổng số tiền mình phải trả. Xin bảng kê đầy đủ các kỳ thanh toán và nhờ bên cho vay giải thích từng khoản phí bạn chưa hiểu. Thử tự cộng lại để biết mỗi tháng bạn còn lại bao nhiêu cho sinh hoạt.",
+    "shadow": "Khi đã muốn mua một món đồ, bạn dễ chỉ hỏi cách giảm số tiền trả mỗi tháng. Kỳ hạn dài hơn có thể khiến tổng chi phí tăng lên, trong khi con số bạn thích nghe vẫn nằm trong khả năng chi trả.",
+    "distilledWisdom": "Trước khi nhận một nghĩa vụ tài chính, bạn cần tự tính được mình phải trả bao nhiêu và vào lúc nào."
+  },
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.0"
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ghi khoản chi vượt dự tính để tìm nguyên nhân",
+      "interpretation": "Nếu tiền đi lại thường vượt mức dự trù, ghi lại những chuyến phát sinh và lý do bạn phải đi. Việc cắt thật mạnh khoản chi tháng sau có thể khiến bạn ngại ghi đủ mà vẫn chưa hiểu vì sao mình luôn tính thiếu."
+    },
+    {
+      "position": 2,
+      "title": "Cùng tập quản lý một khoản tiền chung",
+      "interpretation": "Khi một người trong nhà mới tập lo tiền chợ, hai bên có thể thống nhất số tiền và những bữa cần chuẩn bị. Để người ấy tự chọn cách mua sắm rồi cùng xem lại khoản nào vượt dự tính và cần điều chỉnh."
+    },
+    {
+      "position": 3,
+      "title": "Món quà đi kèm có thể làm bạn quên nghĩa vụ",
+      "interpretation": "Một ưu đãi khi mở thẻ dễ khiến bạn chấp nhận mức chi tiêu cao hơn thường lệ. Trước khi đăng ký, thử tính phần phải chi thêm để nhận quà và các khoản phí bạn còn phải trả sau đó."
+    },
+    {
+      "position": 4,
+      "title": "Lịch chi tiêu cũ có thể không còn hợp với nguồn thu mới",
+      "interpretation": "Khi chuyển từ nhận lương cố định sang nhận tiền công từng đợt, bạn dễ vẫn tính như thể tiền luôn về đúng ngày. Thử đối chiếu những lần khách trả chậm với hạn đóng tiền nhà để thấy chỗ cần sửa trong cách dự trù."
+    },
+    {
+      "position": 5,
+      "title": "Cứ hỏi lại cách tính khoản phí bạn chưa hiểu",
+      "interpretation": "Nếu đã nghe giải thích mà vẫn chưa tính ra phí trả nợ trước hạn, bạn có thể đề nghị bên cho vay tính thử trên chính số dư của mình. Tự làm lại phép tính và hỏi tiếp ở bước còn vướng."
+    },
+    {
+      "position": 6,
+      "title": "Ngăn việc tự ý rút tiền khỏi quỹ chung",
+      "interpretation": "Nếu có người rút tiền ngoài thỏa thuận, bạn cần cùng những người góp quỹ kiểm tra giao dịch và ngăn việc rút tiếp trái phép. Một đề nghị thay đổi cách dùng quỹ vẫn đáng được bàn, dù bạn không đồng ý."
+    }
+  ]
+}

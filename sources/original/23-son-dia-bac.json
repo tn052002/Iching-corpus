@@ -1,0 +1,61 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi những điều không còn vững chắc bắt đầu rơi rụng",
+    "artwork": "23.webp",
+    "naturalImage": "Núi đứng trên đất.",
+    "symbolicInterpretation": "Những lớp đất đá dần bị bào mòn và rơi xuống khỏi núi. Ngay cả điều tưởng như vững chắc cũng có thể mất đi nền tảng nâng đỡ.",
+    "coreMeaning": "Có những thời kỳ nguồn lực suy giảm và các cấu trúc cũ không còn đứng vững. Nhận ra điều đang hao mòn giúp ta phân biệt những gì cần buông với những gì đáng giữ.",
+    "shadow": "Suy giảm không đồng nghĩa với mọi giá trị đều biến mất. Cố giữ nguyên những thứ đã mất nền tảng có thể làm ta bỏ lỡ việc bảo vệ phần còn quan trọng.",
+    "distilledWisdom": "Trí tuệ của thời Bác không phải là cố giữ nguyên mọi thứ, mà là nhận ra điều đang mất chỗ dựa để bảo vệ những giá trị còn có thể gìn giữ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra sự hao mòn từ nền móng",
+      "interpretation": "Những điều nâng đỡ đời sống thường ít được chú ý khi mọi việc còn thuận lợi. Nhưng một khi nền móng bị phá hủy, những phần bên trên khó giữ được sự ổn định. Đừng chờ đến khi thành quả lung lay mới quan tâm đến những điều âm thầm nâng đỡ nó."
+    },
+    {
+      "position": 2,
+      "title": "Sai lệch lan rộng khi không được ngăn chặn",
+      "interpretation": "Một sai lầm không được sửa có thể trở thành thói quen. Một thói quen xấu được dung túng có thể trở thành cách vận hành chung. Sự xuống cấp hiếm khi tự dừng lại nếu những điều gây ra nó vẫn tiếp tục tồn tại."
+    },
+    {
+      "position": 3,
+      "title": "Biết tách mình khỏi điều đang suy đồi",
+      "interpretation": "Khi môi trường chung trở nên thiếu lành mạnh, con người vẫn có thể lựa chọn cách sống đúng đắn. Ta không nhất thiết phải chấp nhận một sai lầm chỉ vì nhiều người đã xem nó là bình thường. Giữ được nguyên tắc giữa hoàn cảnh suy yếu là cách bảo vệ phần nền tảng tốt đẹp còn lại."
+    },
+    {
+      "position": 4,
+      "title": "Khi tổn thất đã đến gần",
+      "interpretation": "Một người có thể nhận ra hậu quả của việc xem nhẹ sức khỏe. Lúc này, điều cần thiết không phải là phủ nhận vấn đề mà là đối diện với thực tế. Khi tổn thất đã chạm đến điều cốt lõi, việc tiếp tục làm như không có gì xảy ra chỉ khiến tình hình nghiêm trọng hơn."
+    },
+    {
+      "position": 5,
+      "title": "Tìm lại trật tự giữa suy giảm",
+      "interpretation": "Ngay cả trong thời suy giảm, con người vẫn có thể giảm tổn thất bằng cách tổ chức lại nguồn lực và khôi phục những nguyên tắc cần thiết. Nhưng việc sắp đặt phải phục vụ sự ổn định chung, không phải chỉ bảo vệ quyền lợi của một người."
+    },
+    {
+      "position": 6,
+      "title": "Giữ lại hạt giống cho tương lai",
+      "interpretation": "Không phải mọi thứ đều cần giữ. Có những hình thức đã hoàn thành vai trò và có thể mất đi. Điều quan trọng là gìn giữ những giá trị còn khả năng tạo nên sự phát triển mới. Khi không thể giữ nguyên cả cái cây, giữ được hạt giống có thể là điều quan trọng nhất."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.md",
+    "sha256": "44d871a2425f8463370cb052db6292b1c8e99670fc6b74f7d2df221cd20fa072"
+  }
+}

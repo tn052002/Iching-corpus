@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lo việc chung vẫn cần tôn trọng lựa chọn riêng của người nhà",
+    "coreMeaning": "Khi có sức lo toan và được người nhà tin cậy, bạn có thể đứng ra thu xếp những việc lớn mà một người khó làm nổi. Quyết định của bạn càng ảnh hưởng đến nếp sống của nhiều người, bạn càng cần phân biệt phần mình nhận lo với phần người thân có quyền tự định đoạt.",
+    "shadow": "Bạn quen đứng ra giải quyết việc nhà nên dễ coi sự im lặng của mọi người là đồng ý. Nếu người thân phải theo nếp bạn đặt ra vì ngại phụ công bạn, ngay cả chuyện họ cần được giúp thế nào cũng khó nói thật.",
+    "distilledWisdom": "Công sức bạn bỏ ra cho gia đình không thay thế được ý muốn của người thân."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng nhận lo lâu dài chỉ vì đang rảnh tay",
+      "interpretation": "Khi vừa có thêm thời gian, bạn dễ nhận luôn một việc chăm nom cần người đều đặn. Nếu chưa biết mình có kham được vào những đợt bận rộn, người thân sẽ khó xoay xở khi đã quen trông cậy vào bạn."
+    },
+    {
+      "position": 2,
+      "title": "Giúp đúng phần người nhà đang thiếu sức",
+      "interpretation": "Khi người thân chỉ cần đỡ một phần việc, bạn làm thay tất cả có khi còn khiến họ ngại nhờ lần sau. Biết để họ tự lo phần còn đảm đương được cũng là cách giữ cho họ tiếng nói trong chuyện của mình."
+    },
+    {
+      "position": 3,
+      "title": "Càng kể công, việc nhà càng khó chia",
+      "interpretation": "Khi bàn chuyện ai sẽ lo việc chung, bạn dễ đem những năm tháng mình đã gánh vác ra để buộc người khác nhận phần. Nếu ai cũng phải thanh minh cho công sức của mình, việc đang cần người lo vẫn cứ bỏ ngỏ."
+    },
+    {
+      "position": 4,
+      "title": "Đủ người chung sức thì đổi được nếp nhà",
+      "interpretation": "Khi mọi người đã quen gánh phần mình và vướng mắc về thời gian đã được giải quyết, bạn có thể đứng ra thu xếp lại một việc lớn trong nhà. Nếp mới dễ bền khi từng người đều có sức và sẵn lòng duy trì nó."
+    },
+    {
+      "position": 5,
+      "title": "Có những việc nhà bạn không cần quyết thay người khác",
+      "interpretation": "Khi cách thu xếp của người thân đã bảo đảm mọi người được chăm sóc chu đáo, bạn còn phải tranh phần quyết định để làm gì? Nhường họ quyền sắp xếp giúp giữ lại sự tự nguyện mà gia đình cần về lâu dài."
+    },
+    {
+      "position": 6,
+      "title": "Ôm hết việc vào mình khiến cả nhà khó xoay xở",
+      "interpretation": "Bạn từng nhất quyết tự lo mọi việc nên người khác đã sắp xếp cuộc sống theo đó. Nay bạn đuối sức mà họ cũng khó thay ngay. Thay vì cố gánh cho trọn lời, bạn cần cùng người nhà xét lại phần mỗi người thực sự đảm đương được."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "1.1"
+  }
+}

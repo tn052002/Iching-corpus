@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn nhiều lần phải gác lại cùng một ước nguyện",
+    "coreMeaning": "Bạn muốn dành nhiều năm cho một điều có ý nghĩa, nhưng mỗi lần theo đuổi nó lại phải bỏ dở để lo cuộc sống trước mắt. Những lần gián đoạn ấy cho thấy điều kiện nào còn thiếu để bạn sống được với lựa chọn của mình. Quay về gây dựng một sinh kế phù hợp hoặc tìm người cùng chia trách nhiệm cũng là dành sức cho con đường ấy.",
+    "shadow": "Sau nhiều năm theo đuổi một dự định, bạn dễ coi mọi thay đổi là phủ nhận lựa chọn ban đầu. Càng cố giữ nguyên cách đi, bạn càng có ít thời gian để tạo ra những điều kiện mà chính mình biết còn thiếu.",
+    "distilledWisdom": "Chỗ bạn nhiều lần phải bỏ dở cho thấy điều cần gây dựng để đi được lâu dài."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đánh đổi tương lai chỉ để khỏi mang tiếng bỏ cuộc",
+      "interpretation": "Nếu đi tiếp đồng nghĩa với việc vĩnh viễn khép lại một hướng sống bạn còn thiết tha, bạn có lý do để dừng lại. Sợ người khác chê mình thiếu kiên định là lý do quá nhỏ cho một đánh đổi lớn đến thế."
+    },
+    {
+      "position": 2,
+      "title": "Có những lời hứa đáng để bạn đi chậm lại",
+      "interpretation": "Khi người khác đã sắp xếp cuộc đời họ dựa trên lời bạn hứa, một bước ngoặt của bạn cũng làm đổi hướng đời họ. Chấp nhận đi chậm để làm trọn cam kết là điều có ý nghĩa. Bạn vẫn có quyền chọn cách sống cho những năm sau đó."
+    },
+    {
+      "position": 3,
+      "title": "Quay về gây dựng lại chỗ dựa cho ước nguyện lâu dài",
+      "interpretation": "Nếu lần nào theo đuổi điều mình yêu quý bạn cũng phải bỏ ngang vì kế sinh nhai, thời gian dành để ổn định cuộc sống có giá trị riêng. Một sinh kế bền hơn cho bạn quyền dành nhiều năm cho điều ấy."
+    },
+    {
+      "position": 4,
+      "title": "Tìm người cùng muốn sống theo cách bạn đã chọn",
+      "interpretation": "Có nếp sống rất khó duy trì một mình vì bạn phải tự lo mọi điều kiện để nó tồn tại. Khi tìm được người cùng chí hướng, bạn và họ có thể chia nhau những trách nhiệm mà mỗi người riêng lẻ khó lòng gánh nổi."
+    },
+    {
+      "position": 5,
+      "title": "Cách bạn sống cho người khác lý do để cùng đi",
+      "interpretation": "Khi bạn khởi xướng một việc đòi hỏi nhiều năm theo đuổi, người có khả năng góp sức thường nhìn vào cách bạn sống với lý tưởng ấy. Nếu bạn từng giữ lời dù phải chịu thiệt, họ có thêm lý do để tự nguyện đồng hành cả khi gặp trở ngại lớn."
+    },
+    {
+      "position": 6,
+      "title": "Học từ người từng đổi hướng mà vẫn sống đúng điều họ quý",
+      "interpretation": "Khi con đường đã chọn không còn đưa bạn đến cuộc sống mình mong muốn, điều cần nhìn lại là lý do ban đầu bạn chọn nó. Người từng đứng trước một ngã rẽ tương tự có thể giúp bạn nhận ra một cách sống khác vẫn giữ được điều ấy."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "1.1"
+  }
+}

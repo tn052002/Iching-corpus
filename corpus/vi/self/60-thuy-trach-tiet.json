@@ -1,0 +1,51 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ niềm vui trong nếp sống có kỷ luật",
+    "coreMeaning": "Bạn hiểu sức mình đến đâu qua cách bạn sống trong những ngày bình thường. Một nếp rèn luyện chỉ theo được khi đầy hứng khởi dễ khiến bạn liên tục phải bắt đầu lại. Điều độ là biết dành sức cho việc mình muốn làm đều đặn và biết dừng khi cố thêm hôm nay sẽ khiến ngày mai bạn ngại quay lại.",
+    "shadow": "Khi coi mọi phút nghỉ ngơi là dấu hiệu của sự lười biếng, bạn dễ tự trách ngay cả lúc đã làm đủ. Càng siết chặt kỷ luật để dập tắt cảm giác có lỗi, bạn càng khó nhận ra lúc mình thực sự cần nghỉ.",
+    "distilledWisdom": "Một nếp sống vừa sức cho bạn cả niềm vui khi cố gắng lẫn sự thảnh thơi khi nghỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoan tự nhận mình kém cỏi sau một lần làm chưa tốt",
+      "interpretation": "Khi còn thất vọng, bạn dễ lấy một lần vấp váp để kết luận về khả năng của mình. Trước khi tin vào lời tự trách ấy, điều đáng xét là bạn đã có đủ sức, thời gian và cơ hội luyện tập hay chưa."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đợi hết ngượng mới bắt đầu luyện tập",
+      "interpretation": "Có những việc càng ít làm, bạn càng thấy mình vụng về. Khi đã đủ sức tập và sai sót nhỏ cũng không gây hại, né tránh chỉ vì còn ngượng khiến bạn mất dịp làm quen với chính cảm giác ấy."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dồn hết sức vào những ngày hào hứng",
+      "interpretation": "Nếu sau mỗi lần hăng hái tập luyện bạn lại phải nghỉ dài vì quá mệt, bạn đã gắng quá sức trong một buổi. Tiếc những ngày bỏ dở chỉ có ích khi bạn biết dừng sớm hơn ngay cả lúc còn hứng."
+    },
+    {
+      "position": 4,
+      "title": "Thói quen vừa với sinh hoạt ít đòi hỏi bạn phải ép mình",
+      "interpretation": "Khi thời gian và sức lực bạn thường có trong ngày vừa đủ cho việc rèn luyện, bạn ít phải tự thúc ép mình. Việc từng đòi hỏi nhiều quyết tâm dần trở thành một phần quen thuộc trong ngày."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lại niềm vui để còn muốn tiến bộ",
+      "interpretation": "Một thử thách vừa sức cho bạn niềm vui khi thấy mình tiến bộ và cả hứng thú muốn tập tiếp. Nếu mỗi lần đạt mục tiêu bạn vẫn còn tò mò muốn học thêm, mức rèn luyện ấy đáng để duy trì."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến một lần lỡ nhịp thành lý do tự phạt",
+      "interpretation": "Nếu mỗi lần không đạt mục tiêu bạn lại ép mình làm bù đến kiệt sức, kỷ luật dễ trở thành điều khiến bạn sợ hãi. Yêu cầu bạn đặt ra cần thay đổi theo khả năng hồi phục của mình."
+    }
+  ],
+  "source": {
+    "file": "60-thuy-trach-tiet.json",
+    "reflectionQuestionId": 60,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khoản thu bất ngờ có đủ để bạn chi lâu dài?",
+    "coreMeaning": "Một khoản thu ngoài dự tính có thể giúp bạn làm được điều trước đây vẫn phải gác lại. Điều cần phân biệt là khoản tiền đã có trong tay và số tiền bạn còn có thể trông cậy vào những lần sau. Một cam kết chi đều đặn chỉ vừa sức khi bạn vẫn trang trải được nó vào những kỳ không có khoản thu thêm ấy.",
+    "shadow": "Lần đầu kiếm được tiền từ một nguồn mới, bạn dễ tính trước cả những lần chưa tới. Nếu bạn hứa góp đều từ phần thu ấy, người nhận lời hứa cũng có thể dựa vào đó mà nhận thêm nghĩa vụ của họ.",
+    "distilledWisdom": "Khi hứa góp tiền, bạn cần tính cả phần người khác sẽ thiếu nếu khoản thu bạn mong đợi không về."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi khoản chi hộ trở thành nghĩa vụ thường xuyên",
+      "interpretation": "Khi bạn nhận chi hộ một lần mà để ngỏ chuyện những lần sau, người được giúp dễ thôi dành tiền cho khoản ấy. Càng để lâu, bạn càng khó ngừng chi mà không làm hụt phần tiền họ đã tính vào sinh hoạt."
+    },
+    {
+      "position": 2,
+      "title": "Hiểu rõ nguồn thu trước khi rủ người khác góp tiền",
+      "interpretation": "Một lần có lãi chưa cho bạn biết hết những chi phí còn phải chịu để duy trì nguồn thu mới. Khi chưa rõ phần nào thực sự còn lại, lời rủ góp tiền dễ khiến người khác đặt kỳ vọng vào con số ban đầu."
+    },
+    {
+      "position": 3,
+      "title": "Tiếc cơ hội kiếm thêm dù khó gánh nổi khoản lỗ",
+      "interpretation": "Có khoản lợi khiến bạn cứ muốn bỏ thêm tiền, dù biết nếu mất khoản ấy thì tiền cho những nhu cầu thiết yếu cũng thiếu. Sức chịu lỗ của bạn tùy vào số tiền còn dư sau khi lo đủ những khoản phải chi."
+    },
+    {
+      "position": 4,
+      "title": "Nguồn thu quen thuộc cũng cần được gìn giữ",
+      "interpretation": "Một nguồn thu từng rất đều vẫn có thể mất đi nếu bạn lơ là những nghĩa vụ đi kèm. Vì nóng lòng muốn có lại khoản tiền ấy, bạn dễ chấp nhận những điều kiện khiến chi phí còn lớn hơn phần thu về."
+    },
+    {
+      "position": 5,
+      "title": "Chữ tín có thể đem lại một dịp kiếm thêm",
+      "interpretation": "Việc bạn luôn thanh toán đúng hẹn và phân chia tiền bạc sòng phẳng giúp người khác yên tâm khi ngỏ lời cùng làm ăn. Một nguồn thu mới có thể đến từ niềm tin ấy, dù bạn không định được lúc nào lời mời sẽ tới."
+    },
+    {
+      "position": 6,
+      "title": "Khi chưa nghe được nhau, đừng vội ràng buộc tiền bạc",
+      "interpretation": "Nếu mỗi bên chỉ nói về phần lợi mình đáng hưởng mà bỏ ngoài tai giới hạn chịu lỗ của bên kia, thỏa thuận góp tiền rất dễ gây bất hòa. Hai bên có thể khép lại cuộc bàn bạc mà vẫn tôn trọng nhau, dù chưa góp chung một khoản nào."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "1.1"
+  }
+}

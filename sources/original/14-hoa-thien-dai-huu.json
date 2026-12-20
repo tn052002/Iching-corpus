@@ -1,0 +1,61 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi sở hữu nhiều trở thành một trách nhiệm lớn",
+    "artwork": "14.webp",
+    "naturalImage": "Lửa ở trên trời, tỏa ánh sáng rộng khắp.",
+    "symbolicInterpretation": "Ánh sáng tỏa rộng khắp bầu trời. Khi nguồn lực dồi dào, khả năng tạo ra ảnh hưởng và giá trị cũng trở nên lớn hơn.",
+    "coreMeaning": "Tài năng, của cải và vị thế đem đến cơ hội làm được nhiều điều. Giá trị của những gì ta sở hữu nằm cả ở cách sử dụng chúng cho mình và người khác.",
+    "shadow": "Nhưng có nhiều cũng là một thử thách. Thành quả có thể nuôi dưỡng kiêu ngạo, tạo khoảng cách hoặc gây tổn thất nếu người sở hữu thiếu trách nhiệm.",
+    "distilledWisdom": "Sự giàu có lớn nhất không chỉ nằm ở những gì ta có, mà còn ở những điều tốt đẹp ta có thể tạo nên từ những gì mình sở hữu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để thành quả làm nảy sinh kiêu ngạo",
+      "interpretation": "Có được lợi thế thường khiến con người muốn nhanh chóng tận dụng. Nhưng nếu quá nóng lòng, ta có thể tự tạo ra những ràng buộc và xung đột không cần thiết. Sở hữu một lợi thế là điều đáng mừng."
+    },
+    {
+      "position": 2,
+      "title": "Có nguồn lực phải biết gánh vác",
+      "interpretation": "Một người tài giỏi có thể đảm nhận trách nhiệm quan trọng. Một tổ chức có tiềm lực có thể thực hiện những dự án đem lại lợi ích chung. Nhưng muốn gánh vác lâu dài, nền tảng phải đủ vững. Nguồn lực chỉ trở thành sức mạnh thực sự khi con người có đủ năng lực và trách nhiệm để sử dụng nó."
+    },
+    {
+      "position": 3,
+      "title": "Của cải cần phục vụ việc chung",
+      "interpretation": "Người có nguồn lực có thể đóng góp cho những mục tiêu lớn hơn. Ngược lại, người chỉ quan tâm đến quyền lợi riêng dễ xem sự sở hữu như phương tiện củng cố địa vị. Cách sử dụng của cải cho thấy rõ phẩm chất hơn chính số lượng của cải ấy."
+    },
+    {
+      "position": 4,
+      "title": "Biết giới hạn của sự giàu có",
+      "interpretation": "Không cần tỏ ra lớn lao không có nghĩa là phủ nhận năng lực. Đó là khả năng sử dụng sức mạnh mà không bị nhu cầu thể hiện chi phối. Người thực sự có nhiều không cần biến mọi điều mình sở hữu thành bằng chứng về sự hơn người."
+    },
+    {
+      "position": 5,
+      "title": "Lòng thành cần đi cùng uy nghiêm",
+      "interpretation": "Nếu chỉ dựa vào quyền lực, họ dễ tạo ra sợ hãi. Nếu chỉ tìm sự yêu mến, họ có thể thiếu khả năng xử lý những điều sai trái. Lãnh đạo tốt cần sự chân thành để tạo lòng tin và sự nghiêm chính để gìn giữ lòng tin ấy."
+    },
+    {
+      "position": 6,
+      "title": "Thành công nhờ sống đúng đạo",
+      "interpretation": "Khi đã có thành tựu lớn, con người có thể xem mọi điều tốt đẹp là kết quả riêng của bản thân. Nhưng thành công thường được tạo nên bởi nhiều điều kiện: nỗ lực cá nhân, sự giúp đỡ của người khác và hoàn cảnh thuận lợi."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.md",
+    "sha256": "f04a6edb6bc6fcdbbec9ebe60831e3bd8ab8f5ba7c98caca5f5385db57b75aa1"
+  }
+}

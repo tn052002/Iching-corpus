@@ -1,0 +1,51 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dành thời gian cho lòng tin theo kịp tình cảm",
+    "coreMeaning": "Có khi hai người đã thấy gần nhau hơn mà một trong hai vẫn còn ngại nói thật điều mình mong muốn. Khoảng ngập ngừng ấy cho bạn biết sự tin cậy còn thiếu ở đâu. Cách bạn đón nhận một điều khó nghe hôm nay có thể mở ra cách gần gũi mà trước đây cả hai đều chưa nghĩ tới.",
+    "shadow": "Cảm giác được yêu dễ khiến bạn tin rằng người ấy đã yên lòng như mình. Nếu mỗi lần họ nhắc đến một nỗi lo, bạn lại tỏ ra thất vọng vì tưởng chuyện đã qua, họ sẽ có thêm lý do để giữ kín.",
+    "distilledWisdom": "Lòng tin còn cần thời gian khi hai người đã dám nói lời yêu mà vẫn ngại nói điều mình sợ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu cách người ấy muốn được gần gũi",
+      "interpretation": "Khi tình cảm vừa nảy nở hoặc hai người mới tìm lại sự thân mật, bạn dễ muốn dành cho nhau thật nhiều thời gian. Biết kiểu quan tâm nào khiến người ấy thấy dễ chịu là nền tảng cho những lần đến gần sau đó."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để nỗi sốt ruột quyết định nhịp yêu",
+      "interpretation": "Khi chưa biết người ấy hiểu mối quan hệ này ra sao, bạn dễ tìm một lời xác nhận cho yên lòng. Chậm lại đủ để nghe cả điều họ còn phân vân giúp bạn nhận ra hai người có đang cùng mong một điều hay không."
+    },
+    {
+      "position": 3,
+      "title": "Một lời hứa chung cần hai người tự nguyện",
+      "interpretation": "Nếu hai người chưa đồng ý về điều mỗi bên sẽ gánh vác, một lời hứa lớn hơn dễ khiến bất đồng trở nên nặng nề. Muốn đi xa cùng nhau, mỗi người cần được cân nhắc và tự chọn phần cam kết của mình."
+    },
+    {
+      "position": 4,
+      "title": "Kiên nhẫn sửa điều vẫn làm nhau đau",
+      "interpretation": "Một cách cư xử đã thành quen thường khó đổi dù cả hai đều muốn gần nhau. Nỗ lực vun đắp đáng tiếp tục khi mỗi người chịu sửa phần mình và những lần bất đồng dần bớt gây tổn thương cho cả hai."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lời ngay cả lúc bạn muốn được gần hơn",
+      "interpretation": "Nếu đã hứa dành cho người ấy khoảng riêng, cách bạn cư xử khi thấy nhớ họ có sức nặng hơn lời trấn an. Người ấy có lý do để tin bạn khi họ được giữ khoảng riêng ấy mà không phải dỗ dành bạn."
+    },
+    {
+      "position": 6,
+      "title": "Vui vì đã gần nhau mà vẫn nghe điều còn vướng",
+      "interpretation": "Một lần trò chuyện thật lòng có thể khiến cả hai nhẹ nhõm. Bạn cứ tận hưởng niềm vui ấy. Nếu người ấy vẫn muốn nói thêm về điều chưa yên, việc bạn sẵn lòng nghe giúp họ khỏi phải giấu nỗi lo để giữ hòa khí."
+    }
+  ],
+  "source": {
+    "file": "64-hoa-thuy-vi-te.json",
+    "reflectionQuestionId": 64,
+    "editorialVersion": "1.1"
+  }
+}

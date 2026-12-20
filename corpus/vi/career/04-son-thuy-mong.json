@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "career",
+  "locale": "vi",
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "1.1"
+  },
+  "editorial": {
+    "title": "Dám hỏi rõ công việc dù sợ mất uy tín",
+    "coreMeaning": "Có những việc bạn đủ sức đảm nhận nhưng chưa hiểu hết yêu cầu. Nếu ngại hỏi vì sợ người khác nghi ngờ năng lực, bạn dễ dành nhiều công sức làm ra một kết quả chẳng ai dùng được. Người có trách nhiệm với công việc biết nói rõ phần mình còn vướng và tìm đến người hiểu việc đó hơn mình.",
+    "shadow": "Khi đã quen làm tốt một việc, bạn dễ nghe lời góp ý như một lời chê năng lực. Nếu chỉ hỏi những người vốn tán thành cách làm của mình, bạn sẽ khó nhận ra vì sao cùng một sai sót cứ lặp lại.",
+    "distilledWisdom": "Một câu hỏi để lộ điều bạn chưa biết thường ít tốn kém hơn một lời hứa dựa trên phỏng đoán."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kỷ luật tốt giúp người làm tự nhận ra sai sót",
+      "interpretation": "Khi hiểu vì sao công việc cần đạt một tiêu chuẩn nhất định, bạn biết tự sửa cả khi không ai kiểm tra. Nếu mỗi lần làm sai đều bị bêu tên, người làm dễ học cách giấu lỗi trước khi học được cách làm đúng."
+    },
+    {
+      "position": 2,
+      "title": "Giao phần việc vừa sức để người chưa thạo tự sửa sai",
+      "interpretation": "Khi cùng làm việc với người chưa thạo, bạn cần nói rõ kết quả nào họ phải tự đảm bảo. Làm thay mỗi lần họ lúng túng khiến việc trước mắt xong nhanh hơn nhưng tước đi cơ hội để họ tự phát hiện và sửa sai."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận việc chỉ vì muốn được nể trọng",
+      "interpretation": "Cơ hội được người khác nể trọng dễ khiến bạn nhận cả những trách nhiệm mình chưa hiểu. Khi còn mải nghĩ đến vị thế mà công việc mang lại, bạn dễ bỏ qua khoảng cách giữa năng lực hiện có và kết quả phải giao."
+    },
+    {
+      "position": 4,
+      "title": "Kinh nghiệm cũ cũng có thể che khuất sai sót mới",
+      "interpretation": "Nếu kết quả liên tục không đạt yêu cầu mới, số năm bạn đã làm theo cách cũ khó giải thích được nguyên nhân. Gạt đi mọi góp ý chỉ vì người góp ý ít kinh nghiệm hơn sẽ khiến bạn bỏ lỡ điều họ thấy ngay trong công việc."
+    },
+    {
+      "position": 5,
+      "title": "Đừng ngại hỏi điều căn bản khi cùng làm việc",
+      "interpretation": "Vì muốn được tin cậy, bạn dễ ngại nhờ người khác giải thích một điều căn bản. Thừa nhận mình chưa hiểu cho người cùng làm biết chính xác chỗ cần trao đổi, trước khi mỗi bên làm theo một cách hiểu riêng."
+    },
+    {
+      "position": 6,
+      "title": "Ngăn việc gây thiệt hại, đừng dập tắt ý kiến khác",
+      "interpretation": "Khi một sai sót có thể làm hỏng kết quả chung, bạn cần lên tiếng kịp thời. Còn khi ai đó đề xuất một cách làm khác, điều cần xem xét là cách ấy ảnh hưởng ra sao đến công việc. Quy lỗi cho họ chỉ vì bất đồng khiến cả nhóm ngại báo những rủi ro thật sự."
+    }
+  ]
+}

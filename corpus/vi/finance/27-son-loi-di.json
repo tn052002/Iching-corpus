@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Những khoản chi lặp lại định hình sức tự chủ của bạn",
+    "coreMeaning": "Khi quyết định duy trì một khoản chi thường xuyên, bạn đã dành trước một phần thu nhập của những tháng tới. Có khoản giúp bạn giữ sức làm việc và tiếp tục kiếm sống. Có khoản khiến bạn ngày càng khó xoay xở khi thu nhập giảm. Giá trị của một khoản chi còn nằm ở khả năng tự lo mà nó để lại cho bạn.",
+    "shadow": "Bạn dễ chú ý đến những lần phải bỏ ra nhiều tiền mà bỏ qua những khoản nhỏ đã thành lệ. Cả tiền giúp người khác cũng có thể thành gánh nặng nếu họ dựa vào đó để chi tiêu lâu dài trong khi bạn chỉ đủ sức giúp một lần.",
+    "distilledWisdom": "Khoản chi đáng duy trì giúp bạn lo được nhu cầu hiện tại mà vẫn còn sức xoay xở về sau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng xem nhẹ khoản dư vì thấy người khác tiêu nhiều",
+      "interpretation": "Nhìn mức chi tiêu của người khác, bạn dễ nghĩ mình cũng phải chi đến thế mới là sống đủ đầy. Dù ít, phần tiền bạn đã dành được vẫn giúp bạn tự lo khi có việc bất ngờ mà chưa cần cậy nhờ ai."
+    },
+    {
+      "position": 2,
+      "title": "Khoản thu một lần khó nuôi khoản chi lâu dài",
+      "interpretation": "Khi vừa có thêm tiền, bạn dễ thấy một khoản chi mới nằm trong khả năng của mình. Nếu khoản chi ấy lặp lại, điều quyết định là nguồn tiền nào còn đủ trang trải khi số tiền vừa nhận đã hết."
+    },
+    {
+      "position": 3,
+      "title": "Tiêu tiền để khuây khỏa dễ làm nỗi lo tăng thêm",
+      "interpretation": "Nếu mỗi lần bực bội bạn lại mua một thứ để thấy dễ chịu hơn, cảm giác nhẹ nhõm có khi chỉ kéo dài một buổi. Phần tiền hụt đi cho những nhu cầu thiết yếu lại khiến bạn lo lắng suốt nhiều ngày."
+    },
+    {
+      "position": 4,
+      "title": "Tìm người cùng góp để khoản hỗ trợ được lâu bền",
+      "interpretation": "Khi người bạn muốn giúp cần tiền trong thời gian dài, số tiền bạn tự xoay được có khi chỉ đủ cho lúc ngặt. Tìm thêm người sẵn lòng góp đều giúp người nhận biết họ thực sự có thể trông cậy vào bao nhiêu."
+    },
+    {
+      "position": 5,
+      "title": "Đừng hứa thêm khi khoản phải trả đã sát thu nhập",
+      "interpretation": "Khi tiền về chỉ vừa đủ cho các nghĩa vụ hiện có, một lời hứa giúp thêm dễ khiến bạn lỡ hạn ở khoản khác. Giữ đủ tiền cho những việc thiết yếu và nhờ người có khả năng cùng chia phần vượt sức là lựa chọn có trách nhiệm."
+    },
+    {
+      "position": 6,
+      "title": "Tính đến người sống dựa vào nguồn tiền bạn quản lý",
+      "interpretation": "Khi nhiều người cùng trông vào một nguồn tiền, mức tổn thất bạn sẵn lòng chịu có thể vượt xa sức chịu đựng của họ. Quyết định của bạn cần tính đến việc họ sẽ phải cắt giảm những khoản thiết yếu nào nếu hụt tiền."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "1.1"
+  }
+}

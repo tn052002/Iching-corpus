@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi việc nhà đã nhẹ mà một người vẫn phải lo hết",
+    "coreMeaning": "Trong lúc nhà gặp khó, một người thường đứng ra thu xếp thay cho nhiều người. Khi ai nấy đã có thể góp sức trở lại, bạn cần phân biệt việc người thân vẫn cần giúp với việc họ đã tự lo được. Cả người từng gánh vác nhiều nhất cũng cần có lại thời gian cho cuộc sống riêng.",
+    "shadow": "Vì mọi việc trong nhà đã đâu vào đấy, bạn dễ tưởng cả nhà đều đã được nghỉ. Có khi người đứng ra chăm lo vẫn phải nhớ thay, nhắc thay và chờ xem từng việc có ai làm hay chưa.",
+    "distilledWisdom": "Cả nhà đã qua lúc khó khi người từng tất bật nhất cũng có ngày được nghỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ nếp chăm nom vừa ổn định trong nhà",
+      "interpretation": "Nếu người cần chăm nom đã quen với cách cả nhà thay nhau đỡ đần, đổi lại chỉ để ai cũng có phần bằng nhau dễ làm họ xáo trộn thêm. Bạn cần tính đến sự bình yên họ vừa tìm lại được."
+    },
+    {
+      "position": 2,
+      "title": "Tính cả phần lo toan ít ai nhìn thấy",
+      "interpretation": "Khi người nhà ấm ức vì chia việc không đều, chỉ đếm những lần có mặt dễ khiến bạn đánh giá sai công sức của nhau. Người nhớ từng việc cần lo và thu xếp để mọi người góp sức cũng đang gánh một phần việc chung."
+    },
+    {
+      "position": 3,
+      "title": "Người đứng ra thu xếp cần biết sức từng người",
+      "interpretation": "Nếu cả nhà để bạn phân công, lời bạn nói ảnh hưởng trực tiếp đến thời gian và sức lực của người thân. Nhận quyền sắp đặt mà chưa biết mỗi người gánh được bao nhiêu dễ khiến người ít than phiền phải chịu phần nặng nhất."
+    },
+    {
+      "position": 4,
+      "title": "Thôi nhờ người nhà nói hộ điều bạn muốn",
+      "interpretation": "Khi bạn quen nhờ một người thân chuyển lời, người nhận khó biết đâu là ý bạn, đâu là lời người đứng giữa thêm vào cho êm chuyện. Trực tiếp nói với nhau về việc chung giúp người thân tin rằng bạn cũng sẵn lòng nghe họ."
+    },
+    {
+      "position": 5,
+      "title": "Nhận lại phần việc bạn vẫn để người thân làm thay",
+      "interpretation": "Nếu bạn hay để người nhà làm nốt phần mình đã nhận, dù bạn xin lỗi họ vẫn phải dành sẵn thời gian đề phòng. Bạn thực sự nhận lại trách nhiệm khi tự thu xếp để làm tròn phần mình cả vào những hôm bận."
+    },
+    {
+      "position": 6,
+      "title": "Khi người vẫn lo việc nhà có lúc phải vắng mặt",
+      "interpretation": "Cả nhà đã chia nhau việc chăm nom nhưng chỉ một người biết người thân cần gì hằng ngày. Để việc chăm sóc không gián đoạn khi người ấy vắng mặt, bạn cần chia sẻ cả những điều phải để ý với người nhận chăm thay."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "1.1"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một phút gần gũi cho bạn biết gì về nhau?",
+    "coreMeaning": "Đôi khi chỉ một lần trò chuyện bất ngờ cũng đủ để bạn thấy gần một người hơn hẳn. Cảm giác được thấu hiểu ấy đáng quý. Còn để biết hai người có hợp nhau lâu dài, điều đáng nhìn là cách mỗi người đón nhận mong muốn của người kia cả khi mong muốn ấy khác với điều mình trông đợi.",
+    "shadow": "Khi đang say mê, bạn dễ nghe một lời âu yếm thành lời hứa gắn bó. Chính bạn cũng dễ nói về tương lai bằng tất cả cảm xúc của hôm nay, để người kia tin rằng hai người đã cùng chọn một điều.",
+    "distilledWisdom": "Bạn có quyền rung động và có trách nhiệm với niềm hy vọng mình gieo vào lòng người kia."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần đồng ý không thay cho những lần sau",
+      "interpretation": "Có điều bạn nhận lời chỉ vì muốn người kia vui trong một khoảnh khắc thân mật. Nếu cả hai cứ ngầm hiểu rằng lần sau cũng vậy, bạn sẽ ngày càng khó nói ra điều mình thực sự muốn khi gần nhau."
+    },
+    {
+      "position": 2,
+      "title": "Hiểu lòng nhau trước khi kể chuyện tình cảm với người khác",
+      "interpretation": "Một thay đổi trong tình cảm cần thời gian để cả hai hiểu nó có ý nghĩa gì với mình. Kể rộng ra khi hai người còn chưa rõ lòng nhau dễ khiến cả hai thấy mình phải gắn bó vì mọi người đã mong như vậy."
+    },
+    {
+      "position": 3,
+      "title": "Lòng vẫn muốn gần khi bạn chưa sẵn sàng hứa",
+      "interpretation": "Bạn biết mình chưa thể đáp lại điều người kia mong ở mối quan hệ này, nhưng cứ xa nhau lại nhớ. Điều khiến bạn khó lùi là tình cảm có thật. Nỗi nhớ ấy chưa giải quyết được chỗ hai người còn khác nhau về cam kết."
+    },
+    {
+      "position": 4,
+      "title": "Sự thân mật từng có cũng cần được vun đắp",
+      "interpretation": "Nếu những lần người kia tìm đến đều gặp sự hờ hững, họ có thể thôi chia sẻ những điều riêng tư. Khi thấy họ xa dần, bạn càng gặng hỏi vì cho rằng mình có quyền được biết, họ càng khó mở lòng."
+    },
+    {
+      "position": 5,
+      "title": "Lòng chân thành còn cần gặp lúc cả hai sẵn lòng",
+      "interpretation": "Khi bạn nói thật về tình cảm của mình và tôn trọng câu trả lời của người kia, một sự gần gũi ngoài mong đợi có thể nảy sinh. Bạn chọn được cách mình yêu, còn lúc người kia muốn bước lại gần là điều bạn không thể định thay."
+    },
+    {
+      "position": 6,
+      "title": "Có lúc nên để cuộc gặp dừng ở một lời từ biệt",
+      "interpretation": "Khi cả hai chỉ còn nghe nhau để tìm cách đáp trả, cố kéo dài cuộc gặp dễ làm tổn thương thêm người mình quý. Dù không ai có ý xấu, hai người vẫn có thể ra về mà chưa tìm được tiếng nói chung."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "1.1"
+  }
+}

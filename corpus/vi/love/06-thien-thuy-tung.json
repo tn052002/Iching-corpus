@@ -1,0 +1,51 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hai người còn điều gì chưa hiểu sau lời xin lỗi?",
+    "coreMeaning": "Một người muốn gần gũi hơn, người kia lại cần thêm khoảng riêng. Dù phân định được ai đã nặng lời, hai người vẫn cần hiểu mỗi bên mong đợi điều gì ở nhau. Bạn có quyền nói rõ điều khiến mình tổn thương và người kia cũng có quyền nói thật về mức độ gần gũi họ sẵn lòng đón nhận.",
+    "shadow": "Khi bạn chỉ chịu kết thúc cuộc cãi vã sau khi người kia nhận hết lỗi, lời xin lỗi dễ trở thành cách để được yên. Lâu dần, cả hai khó tin rằng những lời làm lành còn nói đúng lòng nhau.",
+    "distilledWisdom": "Bạn có thể giữ ranh giới của mình mà không cần buộc người kia nhận sai vì có nhu cầu khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Gỡ sớm một lời khiến bạn chạnh lòng",
+      "interpretation": "Một câu nói vụng về dễ khiến bạn nghĩ tình cảm của người kia đã thay đổi. Nếu bạn nói sớm điều khiến mình tủi thân, người kia còn có dịp giải thích trước khi cả hai quay sang trách móc nhau."
+    },
+    {
+      "position": 2,
+      "title": "Đừng kéo người thân vào cuộc cãi vã của hai người",
+      "interpretation": "Khi biết tranh luận thêm cũng không khiến người kia đổi ý, bạn dễ muốn tìm người đứng về phía mình. Dừng việc phân phe giúp người thân khỏi bị cuốn vào chuyện riêng. Bạn vẫn có quyền tìm sự nâng đỡ khi cần."
+    },
+    {
+      "position": 3,
+      "title": "Tình cảm cần sự đáp lại, dù chẳng ai kể công",
+      "interpretation": "Những lần bạn nhường nhịn dễ trở thành món nợ trong mỗi cuộc cãi vã nếu bạn luôn đòi người kia phải bù lại cho đủ. Nhưng nếu chỉ một người phải hy sinh để giữ sự gần gũi, sự chênh lệch ấy đáng được nói thẳng."
+    },
+    {
+      "position": 4,
+      "title": "Khi điều bạn đòi hỏi đã vượt quá lời hẹn",
+      "interpretation": "Có lúc bạn trách người kia thất hứa vì họ chưa làm điều bạn vẫn mong. Nếu lắng nghe rồi nhận ra hai người chưa từng hẹn với nhau như thế, bạn có thể rút lại lời trách mà vẫn thành thật về mong muốn của mình."
+    },
+    {
+      "position": 5,
+      "title": "Quyền từ chối thuộc về cả hai người",
+      "interpretation": "Khi hai người bất đồng về mức độ gần gũi, điều công bằng là ai cũng có quyền nói rõ mình sẵn lòng đến đâu. Việc bạn hay người kia từng đồng ý một lần không có nghĩa là lần này cũng phải đồng ý."
+    },
+    {
+      "position": 6,
+      "title": "Được chiều theo ý chưa chắc đã được gần nhau hơn",
+      "interpretation": "Người kia có thể nhượng bộ vì biết rằng cứ nói thật lòng là lại phải tự bào chữa. Nếu từ đó họ chỉ còn nói điều bạn muốn nghe, phần bạn mất sau lần thắng lý ấy là cơ hội hiểu người mình yêu."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "1.1"
+  }
+}

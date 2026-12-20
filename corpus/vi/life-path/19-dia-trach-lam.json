@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi người khác nhìn vào đời bạn để chọn đường",
+    "coreMeaning": "Khi một người đứng trước bước ngoặt và tin vào kinh nghiệm của bạn, câu chuyện đời bạn có sức nặng với lựa chọn của họ. Họ cần hiểu vì sao bạn đã chọn con đường ấy và cái giá bạn đã trả. Hiểu được sự đánh đổi ấy, họ có thêm căn cứ để tự tìm hướng đi khi hoàn cảnh của họ khác bạn.",
+    "shadow": "Thấy một lối đi đã đem lại cho mình cuộc sống như ý, bạn dễ coi việc dẫn ai đó đi cùng đường là cách giúp họ đỡ mất thời gian. Nhưng cái giá bạn vui lòng trả có khi lại là điều họ muốn gìn giữ nhất.",
+    "distilledWisdom": "Kinh nghiệm của bạn hữu ích lâu dài khi người nghe biết tự chọn đường cả ở nơi bạn chưa từng đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu cuộc sống người kia muốn hướng tới",
+      "interpretation": "Khi được hỏi ý về một ngã rẽ, bạn dễ nghĩ ngay đến lối đi đã giúp mình toại nguyện. Chỉ khi nghe người kia nói họ muốn dành những năm tháng tới cho điều gì, bạn mới biết phần nào trong trải nghiệm ấy đáng chia sẻ."
+    },
+    {
+      "position": 2,
+      "title": "Một lựa chọn khác khiến bạn nhìn lại đích đến",
+      "interpretation": "Khi đủ tin nhau, người đang tìm hướng đi dám nói vì sao điều bạn mất nhiều năm theo đuổi lại ít ý nghĩa với họ. Nói ra giúp họ hiểu rõ điều mình coi trọng, còn bạn có dịp xét lại thước đo thành công của chính mình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tô hồng con đường bạn muốn có người đi cùng",
+      "interpretation": "Vì muốn có bạn đồng hành, bạn dễ chỉ kể những điều đáng mong đợi và lướt qua những gì cả hai sẽ phải từ bỏ. Người kia cần được biết cái giá ấy trước khi dành một phần đời cho dự định chung."
+    },
+    {
+      "position": 4,
+      "title": "Biết dừng ở chỗ người ta cần hỏi",
+      "interpretation": "Có người tìm đến bạn chỉ để hiểu sống với một lựa chọn lâu năm sẽ ra sao. Nếu bạn coi lời hỏi ấy là lời mời định đoạt tương lai của họ, kinh nghiệm vốn hữu ích lại thành sức ép phải đi theo ý bạn."
+    },
+    {
+      "position": 5,
+      "title": "Giúp người khác tự cân nhắc điều đáng đánh đổi",
+      "interpretation": "Một lời khuyên chọn lối nào chỉ có ích cho một ngã rẽ. Khi bạn giúp người đang phân vân thấy mỗi hướng đi cho phép họ giữ lại điều gì và buộc họ từ bỏ điều gì, họ học được cách tự cân nhắc những bước ngoặt về sau."
+    },
+    {
+      "position": 6,
+      "title": "Trao kinh nghiệm mà không đòi người sau nối bước",
+      "interpretation": "Khi đã dành nhiều năm cho một con đường, bạn dễ mong người mình dìu dắt sẽ đi tiếp phần còn lại. Rộng lòng là chia sẻ cả những điều bạn phải trả giá mới học được và tôn trọng cả khi họ dùng những điều ấy để đi theo một hướng khác."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "1.1"
+  }
+}

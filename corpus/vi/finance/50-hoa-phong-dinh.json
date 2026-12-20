@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tiền bạn có giúp bạn chủ động đến đâu?",
+    "coreMeaning": "Ngay cả khi thu nhập tăng, bạn vẫn có thể phải xoay xở mỗi lần có khoản chi bất ngờ. Mức chủ động của bạn tùy vào số tiền còn dùng được sau khi đã tính đủ các khoản phải trả. Khi ngày tiền về ăn khớp với ngày cần chi, phần để dành mới thực sự giúp bạn ứng phó với chuyện ngoài dự tính.",
+    "shadow": "Bạn dễ nhìn vào tổng số tiền mình có mà quên một phần đã dành cho những nghĩa vụ sắp đến hạn. Nếu tính cả phần ấy vào số tiền mình được tự do sử dụng, bạn đang trông vào cùng một khoản tiền cho hai việc.",
+    "distilledWisdom": "Bạn chủ động về tiền bạc khi lo được việc bất ngờ mà vẫn trả đủ các khoản đến hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoản chi quen thuộc còn đem lại lợi ích gì?",
+      "interpretation": "Bạn có thể vẫn đều đặn trả tiền cho một nhu cầu đã thay đổi từ lâu. Điều đáng xét là nếu ngừng chi, bạn thực sự mất đi lợi ích nào. Số tiền nhỏ cũng thành đáng kể khi cứ lặp lại mà chẳng còn công dụng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng tiêu mất phần dư để chứng tỏ mình khá giả",
+      "interpretation": "Khi bạn đã có khoản dư đều đặn sau các chi phí thiết yếu, khoản ấy giúp bạn chịu được những lúc thu nhập giảm. Nếu bạn tăng chi chỉ để người khác thấy mình làm ăn khá hơn, lợi thế vừa gây dựng dễ mất đi."
+    },
+    {
+      "position": 3,
+      "title": "Có tiền nhưng chưa dùng được khi đến hạn",
+      "interpretation": "Tiền bạn chắc chắn sẽ nhận vào cuối kỳ vẫn chưa trả được khoản phải thanh toán hôm nay. Khi ngày thu và ngày chi lệch nhau, bạn có thể thiếu tiền trước mắt dù tính cả kỳ vẫn còn dư."
+    },
+    {
+      "position": 4,
+      "title": "Một cam kết quá sức có thể làm lỡ nhiều khoản khác",
+      "interpretation": "Nếu chỉ vào những kỳ thu nhập cao bạn mới trả đủ khoản định nhận thêm, những kỳ thấp hơn sẽ buộc bạn lấy tiền đã dành cho việc khác để bù. Người đang trông vào những khoản ấy cũng phải chịu phần thiếu hụt."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nguyên tắc khi đứng ra quản lý tiền chung",
+      "interpretation": "Khi bạn giữ tiền chung, người trực tiếp chi thường hiểu rõ nhu cầu nào đã thay đổi. Nghe họ giúp bạn phân bổ tiền sát thực tế, còn giới hạn đã thống nhất giữ cho nhu cầu của một người khỏi lấn hết phần của người khác."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để tiền giúp đỡ thành cái giá của sự lệ thuộc",
+      "interpretation": "Khi bạn đủ sức hỗ trợ ai đó về tiền bạc, họ dễ ngại làm trái ý bạn ngay cả trong chuyện riêng. Sự hỗ trợ có ích lâu dài khi người nhận dần tự lo được chi phí và vẫn giữ quyền quyết định cách sống."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "1.1"
+  }
+}

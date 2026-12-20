@@ -1,0 +1,61 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người không cần tỏ ra lớn lao",
+    "artwork": "15.webp",
+    "naturalImage": "Núi cao nằm trong lòng đất, không phô bày độ cao của mình.",
+    "symbolicInterpretation": "Núi cao nằm trong lòng đất, không phô bày độ cao của mình. Giá trị thực chất không nhất thiết phải được thể hiện ra ngoài.",
+    "coreMeaning": "Khiêm nhường là hiểu rõ khả năng và giới hạn của bản thân mà không cần dùng sự hơn thua để chứng minh giá trị. Thành công vẫn có thể đi cùng sự đúng mực.",
+    "shadow": "Nhưng khiêm nhường không phải tự hạ thấp mình. Không cần khoe khoang cũng không có nghĩa là phủ nhận năng lực thực sự của bản thân.",
+    "distilledWisdom": "Khiêm nhường không làm sức mạnh nhỏ đi, mà giúp sức mạnh được sử dụng đúng mức và đem lại lợi ích rộng hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khiêm nhường để vượt qua khó khăn",
+      "interpretation": "Khi chưa có đủ kinh nghiệm, sự khiêm nhường giúp con người học hỏi, tiếp nhận hỗ trợ và tránh những sai lầm do chủ quan. Người biết mình chưa biết điều gì thường chuẩn bị tốt hơn người vội tin vào năng lực của bản thân. Khiêm nhường giúp ta đủ sáng suốt để đối diện những thử thách lớn hơn kinh nghiệm hiện có."
+    },
+    {
+      "position": 2,
+      "title": "Phẩm chất tốt tự nhiên được nhận ra",
+      "interpretation": "Một người làm việc tận tâm có thể được đánh giá cao. Một người có năng lực có thể được trao trách nhiệm lớn. Điều quan trọng là không để lời khen khiến mình đánh mất sự chân thực. Đức khiêm nhường không nằm ở việc tránh được công nhận, mà ở chỗ không lệ thuộc vào sự công nhận ấy."
+    },
+    {
+      "position": 3,
+      "title": "Có công mà không kiêu ngạo",
+      "interpretation": "Sau thành công, con người dễ tin rằng kinh nghiệm và năng lực của mình luôn đúng. Nhưng những gì từng đạt được không bảo đảm ta sẽ không mắc sai lầm trong tương lai. Thành tựu chứng minh những gì ta đã làm được."
+    },
+    {
+      "position": 4,
+      "title": "Khiêm nhường phải thể hiện qua hành động",
+      "interpretation": "Một người có thể tự nhận mình khiêm tốn nhưng không chịu lắng nghe. Có thể nói rằng mình còn thiếu sót nhưng không bao giờ sửa sai. Biết nhường công khi thích hợp, lắng nghe ý kiến khác biệt và tôn trọng người có vị trí thấp hơn là những biểu hiện cụ thể."
+    },
+    {
+      "position": 5,
+      "title": "Khiêm nhường không loại trừ sự cứng rắn",
+      "interpretation": "Một người lãnh đạo có thể giản dị và gần gũi, nhưng vẫn cần nghiêm khắc trước những hành vi gây hại. Nếu luôn tránh xung đột vì muốn được yêu mến, sự mềm mỏng có thể trở thành thiếu trách nhiệm. Khiêm nhường không phải từ bỏ sức mạnh, mà là không dùng sức mạnh để thỏa mãn lòng kiêu ngạo."
+    },
+    {
+      "position": 6,
+      "title": "Biết điều chỉnh từ chính mình",
+      "interpretation": "Một người lãnh đạo nên bắt đầu bằng việc chỉnh đốn tổ chức của mình. Một người muốn cải thiện quan hệ cần nhìn lại cách ứng xử của bản thân. Muốn tạo nên sự thay đổi tốt đẹp, trước hết cần làm đúng những điều thuộc trách nhiệm của mình."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.md",
+    "sha256": "557ac3bd33ab04a6b77ac42d3f326e4b58930f396f5c9f4615c6234b60be17e1"
+  }
+}

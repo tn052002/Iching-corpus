@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một sự giúp đỡ mới có thể đổi cả nếp nhà",
+    "coreMeaning": "Một người bất ngờ ngỏ ý đỡ đần có thể mở ra cách chăm lo cho nhau mà gia đình bạn chưa từng nghĩ tới. Sự nhẹ nhõm ban đầu rất đáng quý. Để cách thu xếp ấy thành nếp lâu dài, cả người được chăm sóc lẫn người bỏ công đều cần có tiếng nói về phần mình.",
+    "shadow": "Thấy việc nhà đã có người lo, bạn dễ coi thời gian họ dành cho gia đình là thời gian họ luôn có sẵn. Đến khi họ cần lo việc riêng, cả nhà mới thấy mình đã dựa vào một sự tự nguyện nhiều đến đâu.",
+    "distilledWisdom": "Dù nhờ hay nhận lời đỡ đần, bạn cần biết nếp nhà mới sẽ đòi hỏi gì ở mỗi người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần đỡ việc chưa thành bổn phận lâu dài",
+      "interpretation": "Khi bạn thu xếp được một lần để gánh thay việc nhà, người thân dễ nghĩ lần sau vẫn nhờ bạn được. Nói rõ mình đỡ được đến đâu ngay từ đầu giúp cả nhà khỏi mặc nhiên dành hẳn phần ấy cho bạn."
+    },
+    {
+      "position": 2,
+      "title": "Chuyện riêng của người thân cần được giữ đúng chỗ",
+      "interpretation": "Được người thân kể cho nghe một khó khăn là dịp để bạn hiểu họ cần được đỡ đần ra sao. Vội kể cho cả nhà cùng lo khi họ chưa đồng ý dễ khiến họ phải giải thích chuyện riêng với nhiều người trước khi nhận được sự giúp đỡ."
+    },
+    {
+      "position": 3,
+      "title": "Đã quá sức mà vẫn muốn người nhà cần mình",
+      "interpretation": "Bạn biết nhận thêm việc chăm lo cho gia đình sẽ khiến những việc đang gánh khó chu toàn. Nhưng nhường cho người khác lại thấy hụt hẫng. Cảm giác mình có ích đôi khi khiến bạn khó thừa nhận sức mình đã đến hạn."
+    },
+    {
+      "position": 4,
+      "title": "Muốn được người thân tâm sự cũng cần biết lắng nghe",
+      "interpretation": "Sau nhiều lần bạn gạt đi những chuyện người nhà muốn kể, họ có thể tìm đến người khác để giãi bày. Trách họ giấu mình chỉ vì bạn là người thân càng khiến họ ngại kể những chuyện khó nói."
+    },
+    {
+      "position": 5,
+      "title": "Người thân chọn lúc họ sẵn lòng nhờ bạn giúp",
+      "interpretation": "Khi bạn giữ kín chuyện riêng và biết giúp vừa mức người thân mong muốn, họ có thêm lý do để tin bạn. Một ngày nào đó, người ít khi nhờ vả cũng có thể tìm đến. Họ cần được tự chọn lúc mở lời."
+    },
+    {
+      "position": 6,
+      "title": "Dừng cuộc tranh cãi về cách chăm lo cho nhau",
+      "interpretation": "Dù cùng muốn điều tốt cho người thân, mỗi người vẫn có thể chỉ chăm chăm bảo vệ cách chăm sóc của mình. Khi chẳng ai còn nghe ai, khép lại cuộc tranh luận giúp cả nhà tránh làm đau nhau chỉ để giành phần đúng."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "1.1"
+  }
+}

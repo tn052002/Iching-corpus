@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi hai người đã làm lành mà vẫn giữ ý",
+    "coreMeaning": "Sau một thời gian căng thẳng, hai người có thể đã nói rõ điều làm mình tổn thương mà vẫn dè dặt với nhau. Khi điều cần sửa đã được sửa, bạn cũng cần cho phép mình đón nhận sự gần gũi trở lại. Một lời quan tâm hôm nay đáng được nghe với đúng ý người ấy muốn gửi gắm.",
+    "shadow": "Bạn mong người ấy thôi nhắc chuyện cũ nhưng vẫn lấy chuyện ấy làm thước đo từng lời họ nói. Nếu một lần lỡ lời cũng đủ để mọi cố gắng mất hết ý nghĩa, cả hai dễ chọn im lặng cho yên.",
+    "distilledWisdom": "Hai người thực sự làm lành khi lại dám nói thật mà không sợ chuyện cũ bị đem ra phân xử."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội đòi một lời hứa khi vừa gần lại",
+      "interpretation": "Khi hai người vừa thấy thoải mái bên nhau, bạn dễ muốn nghe một lời hứa để yên lòng hơn. Nếu cả hai đã hiểu điều từng khiến mình xa cách, cứ để những lần ở bên nhau được bình yên."
+    },
+    {
+      "position": 2,
+      "title": "Nói thật điều bạn từng mong người ấy tự hiểu",
+      "interpretation": "Nếu bạn buồn vì thiếu sự quan tâm mà trước đó vẫn nói mình thích được ở riêng, người ấy khó biết bạn mong gì. Công bằng với nhau là nói rõ nhu cầu đã đổi thay, đừng lấy điều chưa nói làm bằng chứng họ vô tâm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng điều người ấy từng tâm sự để ép họ nhượng bộ",
+      "interpretation": "Người ấy càng tin bạn, bạn càng biết rõ điều gì khiến họ đau lòng nhất. Nếu lúc bất đồng bạn đem chính nỗi sợ họ từng thổ lộ ra để buộc họ nhượng bộ, bạn đã phụ lòng tin ấy."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ thói quen im lặng để thử lòng nhau",
+      "interpretation": "Nếu bạn thường rút lui để xem người ấy có tìm đến hay không, cả lúc bạn thực sự cần ở riêng họ cũng khó tin lời bạn. Nói đúng mong muốn được gần gũi giúp cả hai tin vào lời nhau hơn."
+    },
+    {
+      "position": 5,
+      "title": "Cách bạn đón nhận lời từ chối cho thấy điều đã đổi",
+      "interpretation": "Bạn từng nói sẽ tôn trọng lựa chọn của người ấy. Nếu mỗi lần họ từ chối một đề nghị gần gũi, bạn lại lạnh nhạt cho đến khi họ đổi ý, lời hứa ấy vẫn còn chờ bạn thực hiện."
+    },
+    {
+      "position": 6,
+      "title": "Điều cả hai tưởng đã đồng ý có thể vẫn khác nhau",
+      "interpretation": "Hai người đã thôi tranh cãi về mức độ gắn bó vì ai cũng nghĩ người kia đã hiểu ý mình. Nếu bạn vẫn chờ một cam kết mà người ấy chưa từng nhận lời, sự chờ đợi âm thầm ấy cần được nói rõ trước khi thành oán trách."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "1.1"
+  }
+}

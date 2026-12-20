@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi việc nhà vượt quá sức một người",
+    "coreMeaning": "Nếu chỉ cần bạn bận thêm một chút là việc chăm lo cho người thân bị gián đoạn, cách thu xếp trong nhà đã phụ thuộc quá nhiều vào sức một người. Điều đáng xem lại là việc nào cần có người lo đều đặn và ai đủ sức cùng bạn giữ cho việc ấy được tiếp nối ngay cả vào những ngày khó khăn.",
+    "shadow": "Mỗi lần trong nhà có việc gấp, tự tay làm hết thường nhanh hơn bàn với người thân. Lâu dần, chỉ mình bạn biết người nhà đang cần gì. Đến khi bạn đuối sức, ngay cả người muốn đỡ đần cũng khó biết nên nhận phần nào.",
+    "distilledWisdom": "Cách thu xếp việc nhà có bền hay không lộ rõ vào những ngày bạn cần nghỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vì sợ mang tiếng mà hứa chăm lo quá sức",
+      "interpretation": "Khi biết mình không thể có mặt đều đặn như người thân cần, nhận lời vì sợ bị chê là vô tâm dễ khiến cả nhà lỡ tính chuyện khác. Nói rõ giới hạn sớm giúp người cần chăm nom tránh cảnh chờ đợi."
+    },
+    {
+      "position": 2,
+      "title": "Có việc khó đáng gánh vì người thân đang cần",
+      "interpretation": "Khi người trong nhà chưa thể tự lo một nhu cầu thiết yếu, bạn có lý do để chịu bất tiện mà đỡ đần. Giới hạn cần giữ là bạn vẫn còn thời gian nghỉ ngơi và chăm sóc sức khỏe của mình."
+    },
+    {
+      "position": 3,
+      "title": "Trở lại với việc chăm nom dễ bị bỏ quên",
+      "interpretation": "Mải lo chuyện lớn trong nhà, bạn dễ bỏ dở những việc nhỏ người thân vẫn trông vào mỗi ngày. Khôi phục được nếp chăm nom quen thuộc giúp người cần được lo bớt xáo trộn và cả nhà có sức giải quyết chuyện lớn."
+    },
+    {
+      "position": 4,
+      "title": "Góp sức theo điều mỗi người làm được",
+      "interpretation": "Có người thân khó có mặt thường xuyên nhưng lại thu xếp được những việc bạn không còn thời gian để lo. Khi sức bạn đã tới hạn, bàn với họ về phần họ làm được sẽ mở ra nhiều cách san sẻ hơn là đòi ai cũng có mặt như nhau."
+    },
+    {
+      "position": 5,
+      "title": "Sự công bằng của người đứng ra lo việc nhà",
+      "interpretation": "Khi nhà gặp việc lớn, người có khả năng đỡ đần thường nhớ bạn từng chia phần vất vả ra sao. Nếu bạn biết tính cả công sức âm thầm của từng người, họ dễ tin vào sự công tâm của bạn và tự nguyện đứng ra cùng lo."
+    },
+    {
+      "position": 6,
+      "title": "Đổi cách chăm lo khi người thân vẫn thiếu điều cần nhất",
+      "interpretation": "Nếu cả nhà đã tốn nhiều công mà người được chăm lo vẫn thấy bất tiện, bạn cần trở lại với điều họ thực sự cần. Người hiểu nếp sống và nguyện vọng của họ có thể giúp bạn nhận ra cách đỡ đần phù hợp hơn."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "1.1"
+  }
+}

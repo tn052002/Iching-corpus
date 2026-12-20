@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi bạn có một chỗ quan trọng trong lòng người ấy",
+    "coreMeaning": "Khi nhận ra sự chân thành trong cách bạn quan tâm, người ấy có thể bắt đầu chia sẻ cả những điều họ thường giữ kín. Bạn có dịp hiểu rõ hơn họ mong được yêu thương như thế nào. Sự gần gũi ấy đáng quý nhất khi ở bên bạn, họ được nói thật cả những điều có thể khiến bạn buồn.",
+    "shadow": "Biết mình được yêu dễ khiến bạn tin rằng người ấy sẽ hiểu và bỏ qua những lời vô tâm. Nhưng cũng vì coi trọng bạn, họ có thể day dứt rất lâu về một câu nói mà bạn đã quên ngay sau đó.",
+    "distilledWisdom": "Càng có ý nghĩa với một người, bạn càng cần biết giữ gìn lòng tin họ dành cho mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi người ấy chưa tin vào tình cảm của bạn",
+      "interpretation": "Người ấy còn dè dặt dù bạn đã dành nhiều sự quan tâm. Đừng để nỗi tự ái khiến bạn trách họ chậm mở lòng. Biết lắng nghe và tôn trọng giới hạn họ nói rõ cũng là cách bạn học yêu một người."
+    },
+    {
+      "position": 2,
+      "title": "Nói thật nỗi lo khi hai người gần nhau hơn",
+      "interpretation": "Càng gắn bó, bạn càng dễ lo mình sẽ bị tổn thương. Khi bạn nói được điều khiến mình bất an mà không quy lỗi cho người ấy, họ có cơ hội hiểu và cùng bạn vun đắp sự tin cậy."
+    },
+    {
+      "position": 3,
+      "title": "Lòng tin lớn lên từ những lời hứa được giữ",
+      "interpretation": "Hai người có thể gọi tên mối quan hệ rất rõ mà vẫn ngại trông cậy vào nhau. Điều khiến cả hai yên tâm tiến xa hơn là mỗi người đều đã thấy người kia giữ lời ngay cả khi việc ấy trở nên bất tiện."
+    },
+    {
+      "position": 4,
+      "title": "Càng đòi được ưu tiên, bạn càng sợ mất chỗ",
+      "interpretation": "Khi biết người ấy chiều mình, bạn dễ đòi họ dành mọi khoảng rảnh cho bạn. Một khi bạn coi việc được ưu tiên là quyền đương nhiên, cả những niềm vui riêng của họ cũng dễ khiến bạn thấy bị bỏ rơi."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để việc tính hơn thiệt lấn át tình cảm",
+      "interpretation": "Khi cả hai cùng muốn gần gũi và đều có lòng vun đắp, việc đếm xem ai chủ động nhiều hơn dễ làm bạn ngần ngại bày tỏ. Có những lúc bạn muốn đến gần mà lại lùi xa chỉ vì lần trước mình đã ngỏ lời."
+    },
+    {
+      "position": 6,
+      "title": "Thắng một cuộc tranh cãi vẫn có thể làm mất lòng tin",
+      "interpretation": "Càng được yêu, bạn càng dễ khiến người ấy nhường lời. Nếu chính bạn đã làm họ tổn thương, dùng tình cảm ấy để buộc họ nhận phần sai chỉ khiến điều bạn cần sửa trong cách yêu của mình bị bỏ qua."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "1.1"
+  }
+}

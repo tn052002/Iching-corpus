@@ -1,0 +1,61 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết nhìn sâu",
+    "artwork": "20.webp",
+    "naturalImage": "Gió thổi trên mặt đất.",
+    "symbolicInterpretation": "Gió đi qua những vùng đất rộng lớn, chạm tới nhiều nơi khác nhau. Một góc nhìn rộng giúp ta nhận ra những điều khó thấy khi chỉ đứng ở một chỗ.",
+    "coreMeaning": "Quan sát không chỉ là nhìn những gì đang diễn ra, mà còn là nhận ra ý nghĩa phía sau chúng và xem xét lại chính mình.",
+    "shadow": "Nhưng nhìn thấy không đồng nghĩa với hiểu biết. Những giới hạn trong cách nhìn của mình có thể khiến ta vội vàng đánh giá người khác hoặc sự việc.",
+    "distilledWisdom": "Trí tuệ không nằm ở việc nhìn thấy thật nhiều, mà ở khả năng quan sát đủ sâu để nhận ra điều mình chưa hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng dừng ở cái nhìn non nớt",
+      "interpretation": "Một đứa trẻ có thể chỉ nhận ra điều trước mắt. Nhưng người giữ trách nhiệm lớn không nên đưa ra quyết định bằng những nhận định hời hợt. Cái nhìn đơn giản có thể phù hợp khi mới bắt đầu, nhưng không đủ cho những quyết định ảnh hưởng đến nhiều người."
+    },
+    {
+      "position": 2,
+      "title": "Nhận ra giới hạn góc nhìn",
+      "interpretation": "Khi chỉ tiếp cận một phần sự việc, con người dễ tưởng mình đã thấy toàn bộ. Một người có thể đánh giá vấn đề từ kinh nghiệm riêng mà bỏ qua hoàn cảnh của người khác. Biết mình đang nhìn qua một khung cửa hẹp là bước đầu để tìm kiếm góc nhìn rộng hơn."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn lại cuộc đời mình",
+      "interpretation": "Có những lúc, trước khi quyết định, ta cần nhìn lại kết quả đã tạo ra và những điều đang chi phối mình. Muốn biết nên tiến hay lui, đôi khi điều cần quan sát trước tiên chính là cách mình đã sống và hành động."
+    },
+    {
+      "position": 4,
+      "title": "Nhìn rõ bức tranh lớn",
+      "interpretation": "Một người muốn tham gia công việc lớn phải biết quan sát, học hỏi và nhận ra những điều đáng phát huy. Nhưng nhìn thấy sự rực rỡ bên ngoài chưa đủ; cần hiểu cả nền tảng tạo nên nó. Tầm nhìn rộng giúp con người nhận ra mình có thể đóng góp ở đâu và vì điều gì."
+    },
+    {
+      "position": 5,
+      "title": "Nhìn vào ảnh hưởng của chính mình",
+      "interpretation": "Một quyết định có thể xuất phát từ thiện chí mà vẫn gây tổn hại nếu thiếu hiểu biết. Trách nhiệm không chỉ là có ý định đúng, mà còn là dám nhìn vào ảnh hưởng thực tế của hành động mình đã làm."
+    },
+    {
+      "position": 6,
+      "title": "Giữ khả năng tự xét ở vị trí cao",
+      "interpretation": "Càng đứng ở vị trí cao, con người càng dễ nhìn cuộc đời từ xa và ít tiếp xúc trực tiếp với thực tế. Tầm nhìn sâu sắc không khiến ta tin rằng mình đã hiểu hết, mà giúp ta ý thức rõ hơn về trách nhiệm của mỗi nhận định."
+    }
+  ],
+  "source": {
+    "file": "20-phong-dia-quan.md",
+    "sha256": "8a6d02d96dfa5c829199d331529895f18887e2ccba0a9df462c59e03f605bdd7"
+  }
+}

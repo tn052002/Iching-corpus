@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi nếp nhà vẫn vậy mà sức người đã khác",
+    "coreMeaning": "Người vẫn đứng ra lo việc nhà thường là người cả gia đình nghĩ đến đầu tiên mỗi khi có việc. Sức họ đã khác, nhưng mọi người vẫn mặc nhiên trông vào họ như trước. Khi một người phải bỏ bê việc riêng mới lo xuể cho cả nhà, đã đến lúc chia lại phần chăm sóc theo sức từng người và để người vốn gánh vác có thể yên tâm giao việc.",
+    "shadow": "Thấy người thân mệt một hôm, bạn dễ muốn nhận hết việc về mình. Có việc họ chỉ cần người đỡ một tay. Nếu bạn không thể lo đều đặn, họ vừa phải trông chừng phần đã giao vừa ngại nhờ thêm.",
+    "distilledWisdom": "Nếp nhà cần đổi khi sự yên ổn của cả nhà phải đánh đổi bằng sức một người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trước khi bỏ một nếp nhà, cần biết ai đang trông vào đó",
+      "interpretation": "Có việc bạn thấy cả nhà làm vì quen, nhưng với một người thân, đó lại là dịp duy nhất họ được hỏi han đều đặn. Khi chưa rõ ai sẽ thay mình giữ liên lạc, đừng vội coi việc ấy là thừa."
+    },
+    {
+      "position": 2,
+      "title": "Đã có người gánh được thì nên thực lòng giao việc",
+      "interpretation": "Khi người thân hiểu việc cần lo, sẵn lòng nhận và đã cho bạn đủ lý do để tin họ làm được, cứ giữ việc vì mình làm nhanh hơn chỉ kéo dài cảnh một người tất bật còn người khác đứng ngoài."
+    },
+    {
+      "position": 3,
+      "title": "Khi nhiều người cùng thấy việc nhà cứ dồn về một phía",
+      "interpretation": "Một lần bất bình vì phải lo nhiều hơn chưa nói hết chuyện phân công. Nếu qua nhiều dịp, cả người thường được nhờ lẫn người muốn giúp đều thấy việc cứ dồn về một phía, gia đình cần thay cách chia việc."
+    },
+    {
+      "position": 4,
+      "title": "Người nhận việc nhà cần có tiếng nói trong cách chia",
+      "interpretation": "Bạn càng có tiếng nói trong nhà, người thân càng dễ nhận lời vì nể. Khi họ hiểu vì sao gia đình cần chia lại việc và tin bạn tôn trọng giới hạn họ nói ra, lời nhận lo một việc mới thực sự tự nguyện."
+    },
+    {
+      "position": 5,
+      "title": "Việc bạn tự nhận cho thấy thế nào là san sẻ",
+      "interpretation": "Nếu bạn muốn cả nhà chia nhau những việc ít ai thích làm, người thân sẽ nhìn xem đến lượt mình bạn xử sự ra sao. Khi bạn đều đặn thu xếp việc riêng để nhận phần khó, lời kêu gọi công bằng mới có sức nặng."
+    },
+    {
+      "position": 6,
+      "title": "Người còn cần nhắc cũng cần thời gian để quen việc",
+      "interpretation": "Bạn đã biết tự thu xếp để chăm lo cho người thân, có người vẫn chỉ làm đúng phần được nhắc. Liên tục đổi lượt và giao thêm việc dễ làm đứt quãng sự chăm sóc. Khi phần cũ đã được lo đều, cả nhà mới dễ san sẻ thêm."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "1.1"
+  }
+}

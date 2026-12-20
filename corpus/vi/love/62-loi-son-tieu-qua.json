@@ -1,0 +1,51 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để tình cảm lớn dần qua những lời hứa nhỏ",
+    "coreMeaning": "Khi hai người chưa đủ hiểu nhau để hứa chuyện lâu dài, bạn vẫn có thể cho người kia biết họ trông cậy được vào mình ở điều gì. Một lời hẹn bạn nhớ và giữ, kể cả khi ngày hôm ấy trở nên bận rộn, cho họ thấy bạn dành chỗ cho họ ra sao trong cuộc sống thường ngày.",
+    "shadow": "Sợ người kia nghĩ mình chưa đủ yêu, bạn dễ hứa xa hơn điều mình sẵn lòng làm. Nhưng nếu cả hai đã muốn gắn bó sâu hơn, những cử chỉ ân cần hằng ngày cũng không thay được lời nói rõ về mong muốn của bạn.",
+    "distilledWisdom": "Chỉ hứa điều bạn còn muốn giữ khi phút xúc động đã qua."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội cam kết chỉ vì hai người đang rất hợp ý",
+      "interpretation": "Những lúc rất hợp ý dễ khiến bạn tin rằng hai người đã sẵn sàng cho một cam kết lớn. Nếu còn chưa biết mỗi người đối xử với nhau ra sao khi bất đồng, lời hứa ấy đang đi trước sự hiểu biết của cả hai."
+    },
+    {
+      "position": 2,
+      "title": "Chọn mức gần gũi cả hai đều tự nguyện",
+      "interpretation": "Bạn muốn được biết mọi điều về người mình yêu, nhưng có những chuyện họ chỉ muốn kể khi đã đủ tin cậy. Mức thân mật phù hợp là mức mỗi người đều thấy mình có quyền nói ra hoặc giữ lại."
+    },
+    {
+      "position": 3,
+      "title": "Khi người kia bắt đầu ngại nói thật với bạn",
+      "interpretation": "Nếu mỗi lần bày tỏ điều không vừa ý, người kia đều phải dò xem bạn có giận không, đừng coi đó là chuyện nhỏ. Dần dần họ có thể chọn cách nói cho bạn vui và giữ riêng điều khiến họ buồn."
+    },
+    {
+      "position": 4,
+      "title": "Biết lúc nào người mình yêu cần được yên tĩnh",
+      "interpretation": "Có lúc bạn hỏi han thật nhiều và người kia thấy mình được yêu. Khi họ đã nói cần yên tĩnh, cứ gặng hỏi lại khiến họ phải lo làm bạn an lòng ngay lúc chính họ đang cần được nghỉ."
+    },
+    {
+      "position": 5,
+      "title": "Gây dựng lòng tin từ những cuộc hẹn bình thường",
+      "interpretation": "Nếu hoàn cảnh chưa cho phép hai người tính chuyện xa hơn, bạn vẫn có thể dành trọn sự chú ý cho người kia mỗi khi gặp nhau. Việc bạn nhớ điều người kia từng kể và hỏi thăm đúng lúc cho họ biết bạn vẫn để tâm đến họ cả khi xa nhau."
+    },
+    {
+      "position": 6,
+      "title": "Đừng hứa đến mức bạn không còn được là mình",
+      "interpretation": "Một cam kết đòi bạn luôn gác nhu cầu riêng để làm người kia yên tâm rất khó giữ lâu. Khi phải giấu cả mong muốn của mình để giữ lời, bạn đang đánh đổi sự chân thành mà tình yêu lâu dài cần đến."
+    }
+  ],
+  "source": {
+    "file": "62-loi-son-tieu-qua.json",
+    "reflectionQuestionId": 62,
+    "editorialVersion": "1.1"
+  }
+}

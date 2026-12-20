@@ -1,0 +1,61 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Niềm vui chân thực không cần được tìm kiếm bằng mọi giá",
+    "artwork": "58.webp",
+    "naturalImage": "Đầm nối tiếp đầm, hai mặt nước cùng phản chiếu và trao đổi hơi ẩm.",
+    "symbolicInterpretation": "Hai mặt đầm cùng phản chiếu và trao đổi hơi ẩm. Niềm vui cũng có thể được nuôi dưỡng qua sự giao cảm và chia sẻ.",
+    "coreMeaning": "Những cuộc trò chuyện và mối quan hệ tốt đẹp giúp con người sống cởi mở, học hỏi và tìm được động lực. Niềm vui không chỉ đến từ giải trí hay lời tán thưởng.",
+    "shadow": "Khi quá muốn được yêu mến hoặc tránh cảm giác khó chịu, ta dễ nói điều không chân thực hay nhượng bộ đến mức làm tổn hại lòng tin lâu dài.",
+    "distilledWisdom": "Niềm vui chân thực không đòi ta từ bỏ điều đúng đắn để được yêu mến, mà giúp con người gần nhau hơn trong sự chân thành."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Niềm vui của sự hòa nhã",
+      "interpretation": "Niềm vui ấy không nhất thiết đến từ thành tựu lớn. Nó xuất hiện khi con người có khả năng sống hòa thuận với bản thân và người khác. Niềm vui bền vững thường bắt đầu từ sự hòa nhã và những mối quan hệ không cần phải liên tục hơn thua."
+    },
+    {
+      "position": 2,
+      "title": "Niềm vui cần lòng tin",
+      "interpretation": "Con người có thể tạo không khí vui vẻ bằng lời khen, sự chiều chuộng hoặc cách ứng xử khéo léo. Nhưng nếu thiếu lòng tin, sự dễ chịu ấy khó bền. Một tình bạn sâu sắc cho phép các bên nói điều chân thực, kể cả khi điều ấy không dễ nghe."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tìm niềm vui hoàn toàn từ bên ngoài",
+      "interpretation": "Niềm vui khi ấy không còn là nguồn sức mạnh, mà trở thành điều ta phải liên tục tìm kiếm để tránh cảm giác trống trải. Khi mọi niềm vui đều phải đến từ bên ngoài, con người dễ đánh mất khả năng sống bình an với chính mình."
+    },
+    {
+      "position": 4,
+      "title": "Biết chọn niềm vui đáng theo đuổi",
+      "interpretation": "Từ chối một niềm vui thiếu lành mạnh không phải lúc nào cũng dễ dàng. Nhưng khi biết rời khỏi những điều gây hại, con người có thể tìm thấy sự bình an bền vững hơn và mở đường cho niềm vui sâu sắc hơn."
+    },
+    {
+      "position": 5,
+      "title": "Đừng đặt lòng tin vào điều đang làm mình suy yếu",
+      "interpretation": "Một người lãnh đạo chỉ nghe lời tán thưởng sẽ khó nhận ra sai lầm. Một người trong quan hệ thiếu lành mạnh có thể nhầm sự chiều chuộng với lòng chân thành. Điều khiến ta vui chưa chắc là điều đáng tin."
+    },
+    {
+      "position": 6,
+      "title": "Khi niềm vui trở thành sự lôi kéo",
+      "interpretation": "Trong quan hệ, việc khiến người khác cảm thấy dễ chịu không nên nhằm tước đi khả năng tự quyết của họ. Niềm vui chân thực mời gọi sự tự nguyện, không cần dùng sức hấp dẫn để ràng buộc hay kiểm soát người khác."
+    }
+  ],
+  "source": {
+    "file": "58-thuan-doai.md",
+    "sha256": "63d60258e343594921da194f406466a63f7e468573f7f281a756cd1ec664ff26"
+  }
+}

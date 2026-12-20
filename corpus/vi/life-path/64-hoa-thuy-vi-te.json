@@ -1,0 +1,51 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gần đến đích, bạn vẫn có quyền chọn cách sống",
+    "coreMeaning": "Có những điều chỉ khi sắp đạt được, bạn mới hiểu chúng sẽ đòi hỏi mình sống ra sao. Nếu cái giá ấy khác xa điều từng hình dung, quãng đường còn lại là dịp để bạn sửa lựa chọn cho sát với điều mình quý. Bạn đã đi đủ xa để hiểu rõ hơn cuộc đời mình muốn sống.",
+    "shadow": "Bạn dễ thấy tiếc những năm đã bỏ ra đến mức sẵn sàng dành thêm nhiều năm cho một cách sống mình không còn muốn. Nỗi ngại phải giải thích vì sao đổi ý khiến bạn vội nhận cả những ràng buộc vẫn còn quyền thương lượng.",
+    "distilledWisdom": "Điều bạn hiểu ra gần cuối đường vẫn đáng được tính vào quyết định sẽ sống thế nào về sau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đặt nền cho lối sống mới từ những ngày bình thường",
+      "interpretation": "Khi vừa chọn một hướng đi, bạn dễ hình dung rõ khoảnh khắc đời mình đổi khác hơn những ngày bình thường sau đó. Sống được một phần điều mình mong muốn trong hiện tại cho bạn cơ sở để quyết định có nên đi xa hơn."
+    },
+    {
+      "position": 2,
+      "title": "Chậm lại khi con đường dần xa mục đích",
+      "interpretation": "Một cơ hội đưa bạn nhanh tới cột mốc đã định đôi khi lại lấy mất sự tự do bạn từng tìm kiếm. Khi chưa rõ mình đang tiến gần điều gì, bạn có lý do để cân nhắc lại hướng đi trước khi nhận lời."
+    },
+    {
+      "position": 3,
+      "title": "Rời lối cũ đòi hỏi khả năng sống theo lối mới",
+      "interpretation": "Nếu hướng đi mới đòi hỏi bạn tự quyết những việc lâu nay vẫn trông vào người khác, cắt đứt mọi chỗ dựa dễ khiến bạn lệ thuộc vào người kế tiếp. Học cách tự gánh những quyết định ấy là phần chuẩn bị cho tự do."
+    },
+    {
+      "position": 4,
+      "title": "Biết những gì bạn đánh đổi trên đường dài",
+      "interpretation": "Có con đường phải đi nhiều năm mới đem lại điều bạn coi trọng. Lòng bền bỉ cần đi cùng sự tỉnh táo về những gì bạn đang bỏ lỡ, nhất là khi người thân cũng phải hy sinh cho lựa chọn của bạn."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều mình tin khi cơ hội đã ở rất gần",
+      "interpretation": "Khi chỉ cần làm trái một nguyên tắc là có được chỗ đứng mong muốn, lựa chọn của bạn nói rõ điều gì sẽ dẫn dắt đời mình. Người đồng hành có căn cứ để tin bạn khi điều bạn coi trọng vẫn đứng vững trước lợi ích ấy."
+    },
+    {
+      "position": 6,
+      "title": "Vui trước cơ hội mới mà vẫn giữ quyền lựa chọn",
+      "interpretation": "Bạn có quyền vui khi cách sống mình ao ước đã ở trong tầm tay. Nếu cơ hội ấy còn phụ thuộc vào một điều ngoài quyền quyết định của bạn, vội khép mọi lối khác dễ khiến bạn mất cả quyền chọn hướng đi tiếp."
+    }
+  ],
+  "source": {
+    "file": "64-hoa-thuy-vi-te.json",
+    "reflectionQuestionId": 64,
+    "editorialVersion": "1.1"
+  }
+}

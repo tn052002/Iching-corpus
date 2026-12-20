@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để dành đủ cho điều bạn muốn làm",
+    "coreMeaning": "Một khoản tiền tích lũy cho bạn quyền chọn lúc chi và cả quyền từ chối những ràng buộc bất lợi. Muốn biết mình đã dành dụm đủ chưa, bạn cần nhìn xa hơn số tiền đang có. Sau khi dùng tiền cho việc quan trọng ấy, bạn còn đủ sức trang trải những khoản đến hạn và xoay xở nếu thu nhập sụt giảm hay không?",
+    "shadow": "Nhìn số tiền để dành tăng lên dễ khiến bạn tiếc mỗi lần phải dùng đến nó. Nếu cứ hoãn một việc cần thiết dù đã dành đủ tiền, bạn có thể phải trả thêm cho chính sự chậm trễ ấy.",
+    "distilledWisdom": "Khoản tích lũy có ích khi giúp bạn lo được việc lớn mà vẫn giữ vững sinh hoạt thường ngày."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa rõ mức thiệt hại, đừng vội bỏ tiền",
+      "interpretation": "Một khoản lợi hấp dẫn dễ khiến bạn chỉ tính đến số tiền cần bỏ ra ban đầu. Nếu chưa rõ mình còn phải trả thêm bao nhiêu khi việc không như ý, bạn chưa biết những khoản chi thiết yếu nào đang bị đe dọa."
+    },
+    {
+      "position": 2,
+      "title": "Chưa đủ sức chi trả thì dành thêm phần dự phòng",
+      "interpretation": "Nếu một khoản chi lớn sẽ lấy hết số tiền bạn có, chờ thêm là có lý do. Thời gian chờ có ích khi bạn dành thêm được một khoản đủ để lo sinh hoạt ngay cả sau khi đã chi cho việc lớn ấy."
+    },
+    {
+      "position": 3,
+      "title": "Rèn khả năng xoay xở khi tiền về ít hơn dự tính",
+      "interpretation": "Ngay cả khi thu nhập đang khá, việc quen sống dưới mức mình kiếm được giúp bạn biết khoản nào thực sự cần giữ. Nếu tiền về ít đi, bạn đã có kinh nghiệm thu xếp chi tiêu mà vẫn đáp ứng những nhu cầu căn bản."
+    },
+    {
+      "position": 4,
+      "title": "Đừng vội biến thu nhập mới thành chi phí cố định",
+      "interpretation": "Khi vừa kiếm được nhiều hơn, bạn dễ nhận thêm những khoản phải trả đều đặn. Phần thu nhập tăng thêm chưa chắc kéo dài như nghĩa vụ bạn nhận. Giới hạn sớm những khoản chi ấy giúp bạn giữ được tiền để dành."
+    },
+    {
+      "position": 5,
+      "title": "Vì sao bạn cứ thiếu tiền trước kỳ thanh toán?",
+      "interpretation": "Nếu bạn tính cả khoản sắp thu vào số tiền được phép chi hôm nay, chỉ một lần tiền về chậm cũng đủ làm lỡ hạn thanh toán. Khoản thiếu hụt ấy dễ lặp lại chừng nào bạn vẫn tiêu trước phần thu nhập chưa cầm trong tay."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếc tiền để dành khi đã đến lúc cần dùng",
+      "interpretation": "Khi việc bạn dành tiền bấy lâu đã đến lúc cần chi, các nghĩa vụ khác vẫn được bảo đảm và bạn đủ sức chịu phần phát sinh, hãy dùng tiền đúng mục đích đã định. Giữ nguyên số dư lúc này dễ làm lỡ việc."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "1.1"
+  }
+}

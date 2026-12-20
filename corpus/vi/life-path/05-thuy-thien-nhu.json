@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ hướng đi khi chưa thể thay đổi cuộc sống",
+    "coreMeaning": "Bạn có thể biết rõ mình muốn sống thế nào mà vẫn chưa đủ điều kiện để rời nếp sống hiện tại. Thời gian chờ có ý nghĩa khi bạn dần gây dựng được điều sẽ giúp mình theo đuổi lựa chọn ấy lâu dài. Dù chưa thể bắt đầu, bạn đã bớt phụ thuộc vào việc mọi chuyện phải diễn ra đúng như dự tính.",
+    "shadow": "Nỗi sợ phải từ bỏ một điều quen thuộc dễ khiến bạn cứ dời ngày lựa chọn. Mỗi khi một trở ngại qua đi, bạn lại đặt thêm một điều kiện để khỏi phải thừa nhận cái giá mà mình chưa sẵn lòng trả.",
+    "distilledWisdom": "Bạn đang tiến gần cuộc sống mình muốn khi ngày càng đủ sức chấp nhận những đánh đổi đi kèm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ đường lui khi chưa cần dứt bỏ",
+      "interpretation": "Một hướng đi đáng theo đuổi vẫn cần những điều kiện để bạn sống được với nó lâu dài. Khi chưa biết mình có thể duy trì nếp sống mới đến đâu, bạn chưa cần từ bỏ mọi chỗ dựa hiện có để chứng tỏ quyết tâm."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để người khác định lúc bạn đổi hướng",
+      "interpretation": "Lời chê bạn chậm chân thường xuất phát từ hình dung của người khác về một cuộc đời đúng tuổi, đúng lúc. Lời đáng nghe là lời giúp bạn thấy việc chờ lâu sẽ thu hẹp những lựa chọn nào thực sự quan trọng với mình."
+    },
+    {
+      "position": 3,
+      "title": "Tự buộc mình phải thành công ngay",
+      "interpretation": "Có những hướng đi cần nhiều năm mới cho bạn biết mình có thể đi xa đến đâu. Khi tự hẹn chỉ sau một thời gian ngắn phải có thành tựu để chứng tỏ mình chọn đúng, bạn dễ bỏ dở một con đường còn đáng đi."
+    },
+    {
+      "position": 4,
+      "title": "Rời một lối đi để giữ điều mình quý",
+      "interpretation": "Khi việc theo đuổi một con đường đang buộc bạn liên tục làm trái điều mình coi trọng nhất, cố đi tiếp vì tiếc những năm đã bỏ ra chỉ làm mất mát lớn hơn. Bạn có quyền lùi lại để giữ điều từng khiến con đường ấy đáng đi."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để cuộc đời chỉ bắt đầu sau bước ngoặt",
+      "interpretation": "Nếu bạn mong một ngày được tự do hơn, những giờ phút hôm nay bạn được tự quyết cách dùng thời gian của mình cũng đáng quý. Bạn vẫn có thể tận hưởng phần tự do ấy trong khi chu toàn trách nhiệm hiện tại."
+    },
+    {
+      "position": 6,
+      "title": "Một lối rẽ vẫn có thể cùng hướng",
+      "interpretation": "Đôi khi một cơ hội bất ngờ chẳng giống chút nào với con đường bạn đã chuẩn bị từ lâu. Càng hiểu mình muốn dành những năm tháng tới cho điều gì, bạn càng dễ nhận ra một lối khác cũng đưa mình đến gần điều ấy."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "1.1"
+  }
+}

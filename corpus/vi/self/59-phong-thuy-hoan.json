@@ -1,0 +1,51 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi thói quen tự vệ khiến bạn khó nghe người khác",
+    "coreMeaning": "Nếu từng bị chê cười khi nói thật lòng, bạn dễ gạt đi cả lời hỏi han chân thành. Phản ứng từng giúp bạn tránh tổn thương lại khiến người muốn hiểu bạn khó đến gần. Điều đáng nhận ra là lúc bạn bắt đầu chống đỡ vì nhớ cảm giác cũ, dù người trước mặt vẫn đang lắng nghe.",
+    "shadow": "Bạn dễ tưởng mình đã cởi mở hơn khi kể được mọi chuyện riêng tư. Nhưng nếu lần nào kể xong bạn cũng thấy mình đã nói quá điều muốn nói, nỗi e ngại lần sau còn lớn hơn. Bạn vẫn cần được chọn điều mình sẵn lòng chia sẻ.",
+    "distilledWisdom": "Bạn bớt khép mình khi biết phân biệt nỗi sợ bị chê với thái độ thực sự của người đang nghe."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra lúc bạn vừa muốn thu mình lại",
+      "interpretation": "Khi chạnh lòng vì một câu nói, bạn dễ đáp rằng mình vẫn ổn rồi lặng lẽ tránh mặt người kia. Thừa nhận mình vừa thấy buồn ngay lúc còn muốn trò chuyện giúp họ có cơ hội hiểu điều gì đã chạm đến bạn."
+    },
+    {
+      "position": 2,
+      "title": "Tìm người giúp bạn hiểu rõ cảm xúc của mình",
+      "interpretation": "Khi lòng rối bời, bạn dễ tìm đến người luôn khẳng định bạn đúng. Người đáng tin là người mà sau khi trò chuyện, bạn hiểu rõ hơn mình đang giận vì điều gì và đủ bình tâm để tự chọn cách đáp lại."
+    },
+    {
+      "position": 3,
+      "title": "Nghe điều đúng trong lời góp ý mà vẫn giữ lòng tự trọng",
+      "interpretation": "Khi thấy xấu hổ, bạn dễ bác bỏ cả nhận xét đúng về cách mình cư xử. Nhận ra một lần mình đã nóng nảy khác hẳn với chấp nhận lời miệt thị rằng con người mình chẳng có gì đáng quý."
+    },
+    {
+      "position": 4,
+      "title": "Bước ra khỏi vòng những người luôn bênh bạn",
+      "interpretation": "Nếu chỉ tìm người cùng bất bình với mình, bạn dễ nuôi mãi cơn giận và gạt bỏ bất cứ ai nhìn khác đi. Khi chịu nghe cả người không đứng về phía mình, bạn có thêm cơ hội nhận ra cảm xúc của người mình từng trách."
+    },
+    {
+      "position": 5,
+      "title": "Muốn làm lành, bạn cần sửa phản ứng khiến người khác e ngại",
+      "interpretation": "Nếu bạn chủ động mời người khác nói thật rồi nổi nóng mỗi khi nghe điều trái ý, họ khó tin lời mời ấy. Lời xin lỗi vì đã ngắt lời họ chỉ đáng tin khi lần sau bạn để họ nói hết dù đang khó chịu."
+    },
+    {
+      "position": 6,
+      "title": "Rời những cuộc trò chuyện khiến bạn quen tự hạ thấp mình",
+      "interpretation": "Nếu sau mỗi lần bị đem ra chế giễu, bạn lại lặp thầm những lời ấy để mắng chính mình, tiếp tục chịu đựng chỉ làm thói quen tự trách thêm sâu. Bạn có quyền tránh xa những người thường xuyên đối xử với bạn như vậy."
+    }
+  ],
+  "source": {
+    "file": "59-phong-thuy-hoan.json",
+    "reflectionQuestionId": 59,
+    "editorialVersion": "1.1"
+  }
+}

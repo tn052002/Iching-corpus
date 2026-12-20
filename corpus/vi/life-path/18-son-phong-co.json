@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi một điều quan trọng cứ phải chờ",
+    "coreMeaning": "Bạn từng gác một điều có ý nghĩa với mình để lo việc cấp thiết hơn. Nhiều năm trôi qua, lý do ban đầu có khi đã hết mà mỗi lựa chọn mới vẫn đẩy điều ấy về sau. Muốn tìm lại hướng đi của mình, bạn cần nhìn thẳng vào thói quen dành cả thời gian lẫn sức lực cho điều trước mắt.",
+    "shadow": "Khi tiếc những cơ hội đã qua, bạn dễ kết luận rằng mình đã đi sai suốt một quãng đời. Chính những lựa chọn ngày trước có thể đã bảo vệ điều bạn quý. Điều cần xét lại là cái giá bạn vẫn tiếp tục trả khi hoàn cảnh đã khác.",
+    "distilledWisdom": "Một hướng đi đáng chọn cần dành chỗ cho điều bạn coi trọng ngay trong cách bạn sống hôm nay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ điều người đi trước quý, chọn lối đi của bạn",
+      "interpretation": "Con đường người đi trước vạch ra có thể từng đem lại cho họ một đời sống vững vàng. Nếu đi theo lối ấy khiến bạn liên tục hy sinh điều mình quý, bạn có quyền tìm một cách khác để gây dựng sự vững vàng đó."
+    },
+    {
+      "position": 2,
+      "title": "Đổi hướng mà vẫn nghĩ đến người cùng đi",
+      "interpretation": "Khi dự định lâu dài không còn phù hợp, bạn cần nói rõ vì sao bạn muốn đổi hướng. Người từng dựa vào dự định chung để chọn đường riêng cũng cần thời gian cân nhắc lại tương lai của họ."
+    },
+    {
+      "position": 3,
+      "title": "Đổi đường không đòi bạn làm lại từ đầu",
+      "interpretation": "Nếu cách theo đuổi một mục tiêu đã nhiều lần buộc bạn sống trái với điều mình coi trọng, đã đến lúc đổi cách đi. Những năm tháng từng bỏ ra vẫn để lại kinh nghiệm và những mối gắn bó đáng mang theo."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để cả đời chờ một lúc thuận tiện",
+      "interpretation": "Mỗi lần hoãn một lựa chọn lớn, bạn có thể đều có lý do chính đáng. Nhưng khi lý do này vừa hết đã có lý do khác thay vào, những ràng buộc mới cứ dày thêm và quyền lựa chọn của bạn dần thu hẹp."
+    },
+    {
+      "position": 5,
+      "title": "Mở lại những lựa chọn từng bị khép kín",
+      "interpretation": "Một lựa chọn cũ có thể đã chiếm gần hết thời gian và sức lực bạn từng muốn dành cho một hướng đi khác. Khi dám xét lại những ràng buộc mình vẫn nhận thêm theo quán tính, bạn mở lại cơ hội theo đuổi điều từng phải gác lại."
+    },
+    {
+      "position": 6,
+      "title": "Khi danh vọng không còn đáng để theo đuổi",
+      "interpretation": "Bạn có thể thôi theo đuổi một địa vị từng là niềm tự hào mà vẫn biết ơn quãng đời đã đưa mình đến đó. Tự do chọn một lẽ sống khác đi cùng trách nhiệm với những người từng dựa vào cam kết của bạn."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "1.1"
+  }
+}

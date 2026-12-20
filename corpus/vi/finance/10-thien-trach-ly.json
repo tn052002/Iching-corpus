@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết mình còn gánh được bao nhiêu khi nhận lời",
+    "coreMeaning": "Một khoản tiền bạn đủ sức chi hôm nay có thể khiến bạn thiếu tiền cho một việc thiết yếu sắp tới. Khi cần nhận một nghĩa vụ mới, điều đáng cân nhắc là bạn còn xoay xở được đến đâu nếu tiền về chậm hơn dự tính. Chỉ phần tiền còn lại sau khi lo đủ chi phí sinh hoạt và các khoản đến hạn mới thực sự tùy bạn định đoạt.",
+    "shadow": "Bạn vẫn thanh toán đủ và đúng hẹn nên dễ tin rằng tiền bạc đang đâu vào đấy. Nếu lần nào bạn cũng phải trông vào một khoản thu chưa chắc có, chỉ một lần tiền về chậm cũng đủ làm bạn lỡ hẹn.",
+    "distilledWisdom": "Một cam kết vừa sức vẫn chừa cho bạn tiền lo những nhu cầu thiết yếu khi nguồn thu chậm lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khởi đầu với mức sống mình thực sự trang trải được",
+      "interpretation": "Khi thu nhập bắt đầu khá hơn, bạn dễ muốn người khác nhìn thấy ngay sự thay đổi ấy. Những khoản chi thường xuyên để giữ thể diện sẽ còn theo bạn cả khi niềm vui được người khác công nhận đã qua."
+    },
+    {
+      "position": 2,
+      "title": "Đừng lấy mức chi của người khác làm đích",
+      "interpretation": "Người khác chi nhiều hơn chưa hẳn đang có điều bạn muốn dành tiền để đạt được. Khi hiểu khoản tích lũy của mình phục vụ việc gì, bạn sẽ bớt nóng lòng chạy theo mức sống của họ."
+    },
+    {
+      "position": 3,
+      "title": "Dám mất tiền khác với chịu được tổn thất",
+      "interpretation": "Bạn có thể rất bình tĩnh trước nguy cơ mất một khoản tiền. Nhưng nếu mất khoản ấy đồng nghĩa với việc bạn không còn trả nổi những khoản đã đến hạn, sự tự tin đã vượt quá sức chịu đựng tài chính của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Biết mức thiệt hại mình chịu được để dám quyết",
+      "interpretation": "Có những việc đáng bỏ tiền dù kết quả còn chưa chắc chắn. Khi đã biết phần thiệt hại có thể xảy ra nằm trong sức mình và những khoản bắt buộc vẫn được bảo đảm, bạn có cơ sở để quyết định dù còn lo."
+    },
+    {
+      "position": 5,
+      "title": "Người cùng gánh chi phí cần được lên tiếng",
+      "interpretation": "Dù bạn quản lý tiền chung và nắm rõ các khoản thu chi, người cùng góp tiền có thể còn những nghĩa vụ bạn chưa tính đến. Một khoản chi hợp lý trong mắt bạn vẫn cần được cân nhắc từ phía người cùng trả."
+    },
+    {
+      "position": 6,
+      "title": "Phân biệt tiền tiết kiệm được với tiền chưa đến hạn chi",
+      "interpretation": "Số tiền còn lại nhiều hơn vì bạn đã giảm được chi phí thường xuyên hay vì một khoản phải trả vừa được dời hạn? Phân biệt hai nguyên nhân ấy giúp bạn biết mình có thực sự đủ sức nhận thêm nghĩa vụ hay chưa."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "1.1"
+  }
+}

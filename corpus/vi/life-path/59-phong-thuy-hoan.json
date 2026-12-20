@@ -1,0 +1,51 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khác đường đi vẫn có thể chung điều muốn gìn giữ",
+    "coreMeaning": "Có những người từng cùng bạn theo đuổi một ước nguyện nhưng nay muốn sống theo cách khác. Nếu bạn coi việc đổi hướng là quay lưng với nhau, cả hai khó còn nói thật về tương lai. Điều đáng nhìn lại là phần nào trong ước nguyện ban đầu vẫn có ý nghĩa với mỗi người, dù cách thực hiện đã thay đổi.",
+    "shadow": "Bạn dễ thấy nhẹ nhõm khi không còn phải theo đuổi một dự định cũ. Nhưng nếu vội gạt bỏ luôn những lời hứa mà người khác đã dựa vào để định hướng tương lai, bạn sẽ để họ một mình gánh lấy cái giá của lựa chọn chung.",
+    "distilledWisdom": "Một hướng đi mới vẫn giữ được tình nghĩa khi bạn còn coi trọng điều cả hai từng nguyện cùng làm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói sớm khi hướng bạn muốn đi bắt đầu thay đổi",
+      "interpretation": "Khi bạn bắt đầu muốn rẽ hướng, người cùng đường có thể vẫn đang từ bỏ những cơ hội khác vì tin vào dự định chung. Chia sẻ cả điều bạn còn phân vân giúp họ cân nhắc tương lai trước khi phải đánh đổi thêm."
+    },
+    {
+      "position": 2,
+      "title": "Dựa vào giá trị từng giúp bạn chọn giữa những điều khó bỏ",
+      "interpretation": "Lúc một dự định dài lâu tan vỡ, bạn dễ nhận ngay lời rủ rê đầu tiên để khỏi thấy mình lạc hướng. Điều bạn từng tự nguyện chịu thiệt để gìn giữ là căn cứ đáng tin hơn cho lựa chọn sắp tới."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để nỗi ngại nhận sai giữ bạn trên con đường cũ",
+      "interpretation": "Càng từng quả quyết mình chọn đúng, bạn càng khó nghe người khác nói về cái giá của hướng đi ấy. Thừa nhận mình từng xem nhẹ cái giá phải trả giúp bạn cân nhắc lại mà vẫn tự quyết cuộc đời mình."
+    },
+    {
+      "position": 4,
+      "title": "Đừng giới hạn người đồng hành trong một lối sống",
+      "interpretation": "Nếu chỉ coi những người sống giống mình là bạn đồng hành, bạn dễ bỏ qua người dành cả đời cho điều bạn cũng quý. Chính điều cả hai sẵn lòng bền bỉ theo đuổi cho biết hai người có thể chung sức lâu dài đến đâu."
+    },
+    {
+      "position": 5,
+      "title": "Rủ người khác đi cùng thì cần nói rõ khi đổi hướng",
+      "interpretation": "Nếu bạn là người khởi xướng một dự định lâu dài, sự im lặng của bạn khi đổi ý khiến người khác khó định đoạt tương lai. Bạn cần nói rõ điều gì đã thay đổi và giữ lời về phần hỗ trợ họ trông cậy ở bạn trong thời gian chuyển hướng."
+    },
+    {
+      "position": 6,
+      "title": "Rời con đường buộc bạn liên tục phản bội điều mình quý",
+      "interpretation": "Khi cái giá để tiếp tục đi cùng một nhóm người là hết lần này đến lần khác làm trái lương tâm, càng đi lâu bạn càng rời xa cuộc sống mình mong muốn. Bạn có quyền rẽ lối dù từng gắn bó sâu đậm với họ."
+    }
+  ],
+  "source": {
+    "file": "59-phong-thuy-hoan.json",
+    "reflectionQuestionId": 59,
+    "editorialVersion": "1.1"
+  }
+}

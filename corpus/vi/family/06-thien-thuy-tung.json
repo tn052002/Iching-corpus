@@ -1,0 +1,51 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "family",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi ai cũng có lý, việc nhà còn ai lo?",
+    "coreMeaning": "Mỗi người trong gia đình đều có lý do để thấy mình đã gánh đủ. Nhưng dù kể hết những việc từng làm cho nhau, cả nhà vẫn có thể bỏ sót điều người thân đang cần hôm nay. Khi bất đồng về trách nhiệm, điều đáng bàn là ai còn đủ sức lo phần nào và phần nào đang dồn mãi lên một người.",
+    "shadow": "Nếu cứ nói mình mệt là phải nghe người khác kể họ còn vất vả hơn, người nhà dần ngại nhờ nhau. Đến lúc một người thực sự quá sức, cả nhà vẫn tưởng mọi việc đã có người lo liệu.",
+    "distilledWisdom": "Bạn có quyền đòi chia lại việc nhà mà không cần chứng minh mình là người vất vả nhất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lời nhờ của bạn đã có người nhà nhận chưa?",
+      "interpretation": "Trong nhà, một người nhắc đến việc cần lo cho người thân, người khác nghe rồi cứ tưởng đã có người lo. Nếu bạn thấy ai cũng đang trông vào nhau, một lời hỏi lại sớm có thể tránh được bao nhiêu trách móc về sau."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để cả nhà phải chọn bên",
+      "interpretation": "Khi bạn biết mình khó thuyết phục được một người thân, lôi thêm họ hàng vào phân xử dễ khiến những người vẫn qua lại với cả hai bên trở nên khó xử. Biết dừng đôi co là cách giữ cho chuyện bất hòa khỏi lan rộng."
+    },
+    {
+      "position": 3,
+      "title": "Có những phần việc chỉ hiện ra khi người làm vắng mặt",
+      "interpretation": "Người thường xuyên để ý xem trong nhà ai cần gì dễ bị quên công vì ít ai phải nhắc họ. Bạn không cần so từng lần chăm sóc để đòi phần hơn, nhưng cũng đừng để sự tận tâm ấy thành nghĩa vụ mặc nhiên của một người."
+    },
+    {
+      "position": 4,
+      "title": "Cách chia việc từng hợp lý cũng cần được xét lại",
+      "interpretation": "Bạn từng cho rằng người có nhiều thời gian hơn nên gánh thêm việc gia đình. Nếu nghe kỹ mới biết khoảng thời gian ấy đã dành cho những việc cả nhà ít thấy, bạn có lý do để đổi ý và nhận lại phần mình."
+    },
+    {
+      "position": 5,
+      "title": "Người phân xử chuyện nhà cần nghe cả người ít tiếng nói",
+      "interpretation": "Khi người thân không tự dàn xếp được chuyện chăm sóc, người đứng ra phân xử cần nghe cả người chăm lẫn người được chăm. Công sức thực tế và nguyện vọng của mỗi người đều đáng xét, dù họ giữ vai vế nào trong nhà."
+    },
+    {
+      "position": 6,
+      "title": "Khi người nhà làm theo chỉ để khỏi bị trách",
+      "interpretation": "Bạn có thể giành được quyền quyết định việc chung sau một trận cãi vã. Nhưng nếu từ đó ai cũng chỉ làm đúng phần bạn giao vì sợ bị bắt lỗi, gia đình đã mất đi một điều quý là sự tự nguyện đỡ đần nhau."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "1.1"
+  }
+}

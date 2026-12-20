@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Ai đang bù cho phần tiền bị thiếu?",
+    "coreMeaning": "Khi một khoản chi vượt quá mức đã thỏa thuận, cách nhanh nhất để mọi việc êm xuôi thường là để người đang có sẵn tiền bù vào. Nhưng người sẵn tiền chưa chắc đã có trách nhiệm trả phần chênh lệch. Nếu đã rõ ai quyết định chi thêm và ai đồng ý cùng trả, bạn cần phân định dứt khoát phần mỗi người phải chịu.",
+    "shadow": "Bạn dễ cho rằng ai được hưởng lợi cũng phải chia đều chi phí. Nếu một người chưa từng được biết mình sẽ phải trả bao nhiêu, việc buộc họ gánh một khoản ngoài dự tính có thể làm hụt cả tiền dành cho những nghĩa vụ đã đến hạn.",
+    "distilledWisdom": "Khoản tiền bạn sẵn lòng ứng trước và khoản bạn có trách nhiệm chi trả là hai chuyện khác nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ khoản thiếu khi hai bên còn nhớ",
+      "interpretation": "Khi số tiền thực nhận ít hơn phần đã thống nhất, bạn nên nói rõ chỗ chênh lệch ngay khi cả hai bên còn nhớ. Khoản thiếu nhỏ còn dễ bù, và một lần tính nhầm chưa đủ để kết luận người kia thiếu sòng phẳng."
+    },
+    {
+      "position": 2,
+      "title": "Đòi bù đúng phần thiệt hại mình đã chịu",
+      "interpretation": "Nếu một sai sót nhỏ khiến bạn mất tiền và bạn được quyền định mức bồi hoàn, căn cứ là phần thiệt hại thực sự do sai sót ấy gây ra. Sự bực bội vì phải đi đòi tiền dễ khiến bạn tính thêm cả những khoản vốn do mình chịu."
+    },
+    {
+      "position": 3,
+      "title": "Tiền ứng hay tiền góp, càng để lâu càng khó phân định",
+      "interpretation": "Khi bạn muốn thu lại khoản tiền đã nhiều lần bỏ ra lo việc chung, điều bất ngờ có thể là người khác vẫn tưởng bạn tự nguyện góp thêm. Càng để lâu, số tiền cộng dồn càng lớn trong khi căn cứ để phân biệt tiền góp với tiền ứng càng ít."
+    },
+    {
+      "position": 4,
+      "title": "Giữ đủ căn cứ khi phân chia tổn thất",
+      "interpretation": "Khi phải phân định một khoản lỗ, bạn cần theo đến cùng những gì mỗi bên đã nhận chịu từ đầu và số tiền thực tế đã mất. Dù khó đòi lại phần của mình, giấu đi khoản đã được hoàn để người khác bù thêm cũng là thiếu sòng phẳng."
+    },
+    {
+      "position": 5,
+      "title": "Công tâm khi chính bạn là người chia tiền",
+      "interpretation": "Nếu bạn giữ khoản tiền chung và cũng có phần trong đó, bạn có lợi thế biết chính xác còn bao nhiêu để chia. Những người cùng hưởng cần được biết cả số tiền ban đầu lẫn căn cứ của các khoản bạn trừ đi trước khi chia."
+    },
+    {
+      "position": 6,
+      "title": "Khi tiền kỳ sau cứ phải bù cho kỳ trước",
+      "interpretation": "Nếu bạn liên tục phải dùng khoản vừa nhận để trả những khoản đã đến hạn từ trước, đó là lời cảnh báo về khả năng chi trả. Cứ nhận thêm nghĩa vụ vì lần nào cũng xoay được, bạn dễ đi tới chỗ tiền chưa về đã chẳng còn phần nào để trang trải."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "1.1"
+  }
+}

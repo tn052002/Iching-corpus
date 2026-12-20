@@ -1,0 +1,51 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi tự ái khiến bạn quên điều mình muốn nói",
+    "coreMeaning": "Có lúc bạn lên tiếng vì một nhận xét khiến mình bị hiểu sai. Nhưng khi người kia phản bác, điều thôi thúc bạn nói tiếp lại là nỗi khó chịu vì bị xem thường. Nhận ra sự đổi khác ấy giúp bạn biết phần nào còn cần đính chính và khi nào chính lòng tự ái đang kéo dài cuộc tranh luận.",
+    "shadow": "Mỗi lần tìm ra một chỗ sơ hở trong lời người khác, bạn thấy mình vững tin hơn đôi chút. Nếu niềm tin vào bản thân cứ phụ thuộc vào việc bắt bẻ được ai đó, ngay một lời góp ý chân thành cũng dễ khiến bạn đề phòng.",
+    "distilledWisdom": "Bạn vẫn có thể tin vào điều mình biết rõ dù người khác chưa chịu công nhận bạn đúng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra lúc một lời góp ý vừa chạm tự ái",
+      "interpretation": "Khi chạm tự ái, bạn dễ nghe một lời chê về cách cư xử thành lời phủ nhận cả con người mình. Hỏi lại điều người kia muốn nói ngay lúc ấy giúp bạn tránh một cuộc cãi vã vì hiểu lầm."
+    },
+    {
+      "position": 2,
+      "title": "Dừng trước khi cơn giận lan sang người vô can",
+      "interpretation": "Khi biết mình chẳng còn đủ bình tĩnh để thuyết phục ai, bạn càng cố cãi càng dễ mang bực tức trút lên người khác. Rời cuộc tranh luận trong lúc ấy là cách bạn chịu trách nhiệm về cơn giận của mình."
+    },
+    {
+      "position": 3,
+      "title": "Lòng tự trọng không cần bạn kể hết công lao",
+      "interpretation": "Bạn biết rõ mình đã bỏ ra bao nhiêu công sức, dù chẳng ai nhắc đến. Giữ lòng tự trọng đôi khi là thôi so xem ai đáng được khen hơn, đôi khi lại là lên tiếng khi người khác phủ nhận điều bạn thực sự đã làm."
+    },
+    {
+      "position": 4,
+      "title": "Bạn có thể nhận mình quá lời dù vẫn còn buồn",
+      "interpretation": "Sau khi nghe người kia kể lại, bạn nhận ra mình đã nói một câu làm họ tổn thương. Bạn có thể nhận lỗi về câu nói ấy ngay cả khi điều khiến bạn buồn vẫn còn nguyên. Hai điều đó cùng đúng."
+    },
+    {
+      "position": 5,
+      "title": "Dành cho người khác sự công bằng bạn muốn nhận",
+      "interpretation": "Khi cố phân định ai đáng trách, bạn dễ xét mình theo ý định và xét người kia theo hậu quả. Một cách nhìn công bằng cần tính đến điều mỗi bên muốn làm, việc thực sự đã xảy ra và lời giải thích của cả hai."
+    },
+    {
+      "position": 6,
+      "title": "Cái giá của thói quen luôn giành lời cuối",
+      "interpretation": "Mỗi lần khiến người khác im tiếng, bạn thấy nhẹ nhõm vì không còn ai chất vấn mình. Nhưng khi người hiểu bạn nhất cũng ngại nói thật, bạn mất đi một cơ hội nhận ra những thói quen mình khó tự thấy."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "1.1"
+  }
+}

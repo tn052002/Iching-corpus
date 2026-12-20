@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "love",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi hiểu nhau làm thay đổi cách yêu",
+    "coreMeaning": "Biết điều gì khiến một người tổn thương là một chuyện. Đến lúc bất đồng, bạn còn nhớ điều ấy để nói thẳng mà vẫn giữ gìn lòng tự trọng của họ mới là điều khó. Tình yêu sâu thêm khi hai người biết dùng những gì đã hiểu về nhau để đối xử với nhau tử tế hơn cả trong lúc giận.",
+    "shadow": "Nghe người kia kể nhiều chuyện riêng dễ khiến bạn tin rằng hai người đã rất gần gũi. Nếu những điều họ từng thổ lộ lại thành lý lẽ để bạn thắng một cuộc tranh cãi, càng biết nhiều về nhau, hai người càng ngại nói thật.",
+    "distilledWisdom": "Sự thấu hiểu có sức nuôi dưỡng tình yêu khi cả hai dùng nó để gìn giữ lòng tin."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Có những cách thể hiện tình yêu đã thành lệ",
+      "interpretation": "Một cử chỉ từng khiến hai người thấy gần nhau có thể dần trở thành nghĩa vụ. Nếu bạn chỉ còn để ý xem người kia có làm đủ như mọi lần, điều từng đem lại niềm vui đã thành phép thử tình cảm."
+    },
+    {
+      "position": 2,
+      "title": "Giữ lòng tin đã có giữa hai người",
+      "interpretation": "Khi người kia đã nhiều lần giữ lời, việc liên tục đòi họ chứng minh tình cảm dễ khiến sự chân thành trở thành gánh nặng. Lòng tin bạn đã cùng họ gây dựng cần cả những khoảng riêng được tôn trọng."
+    },
+    {
+      "position": 3,
+      "title": "Sự quan tâm đôi khi khó đón nhận",
+      "interpretation": "Bạn muốn biết người mình thương đang trải qua chuyện gì để cùng chia sẻ. Nhưng những câu hỏi dồn dập dễ khiến họ thấy mình phải giải trình. Có khi điều khiến họ khép lòng là cách bạn hỏi, dù họ vẫn muốn được lắng nghe."
+    },
+    {
+      "position": 4,
+      "title": "Đừng hứa một mức gắn bó bạn chưa sẵn lòng gìn giữ",
+      "interpretation": "Một lời hứa có thể làm người kia an tâm đến mức thay đổi cả dự định riêng. Khi bạn hứa nhiều hơn điều mình sẵn sàng thực hiện, cái giá của sự yên lòng trước mắt có thể rơi vào người đã tin bạn."
+    },
+    {
+      "position": 5,
+      "title": "Người chủ động cũng cần nghe lời từ chối",
+      "interpretation": "Nếu bạn thường là người đề nghị hai người tiến gần nhau hơn, mong muốn của bạn mới là một phần của quyết định. Khi người kia được nói rõ giới hạn mà không sợ bạn lạnh nhạt, cả hai mới chọn được mức gần gũi mình thực lòng muốn."
+    },
+    {
+      "position": 6,
+      "title": "Được yêu sâu sắc vẫn có quyền sống theo ý mình",
+      "interpretation": "Càng có ảnh hưởng với người mình yêu, bạn càng dễ khiến một lời góp ý trở thành điều họ thấy buộc phải nghe theo. Sự nâng đỡ quý nhất là khi họ hiểu lòng bạn mà vẫn đủ tự tin chọn khác ý bạn."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "1.1"
+  }
+}

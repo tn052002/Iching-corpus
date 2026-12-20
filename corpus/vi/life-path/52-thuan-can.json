@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một quãng dừng chưa nói lên bạn đã đi sai đường",
+    "coreMeaning": "Nhìn người khác tiến xa, bạn dễ nghĩ mình cũng phải sớm chọn một hướng để khỏi tụt lại. Nhưng một lựa chọn kéo dài nhiều năm đáng được cân nhắc cả khi chẳng ai quanh bạn còn do dự. Dừng lại cho nỗi sợ chậm chân lắng xuống giúp bạn thấy rõ cuộc sống nào mình thực sự muốn theo đuổi.",
+    "shadow": "Khi đã hiểu điều mình muốn giữ và chấp nhận cái giá phải trả, bạn vẫn có thể ngần ngại vì tiếc những hướng khác. Chờ đến lúc không còn tiếc gì dễ khiến bạn bỏ lỡ chính cuộc sống mình đã chọn.",
+    "distilledWisdom": "Bạn có quyền dừng để nhìn lại hướng đi, dù những người cùng xuất phát vẫn đang tiến bước."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra sớm cái giá bạn không muốn trả",
+      "interpretation": "Nếu ngay từ đầu một hướng đi đã đòi bạn từ bỏ điều mình muốn gìn giữ lâu dài, dừng lại sớm thường dễ hơn đợi đến khi đã có quá nhiều ràng buộc. Một đánh đổi trái với giá trị của bạn khác với nỗi ngại trước điều mới."
+    },
+    {
+      "position": 2,
+      "title": "Người cùng đường vẫn có quyền chọn một lối riêng",
+      "interpretation": "Khi thấy người từng chung chí hướng sắp rẽ sang một con đường nhiều đánh đổi, bạn có lý do để nói điều mình lo. Dù họ vẫn đi, bạn không có bổn phận giữ họ lại với tương lai hai người từng hình dung."
+    },
+    {
+      "position": 3,
+      "title": "Đừng ép mình thôi mong một cách sống khác",
+      "interpretation": "Vì sợ mất sự ổn định đã gây dựng, bạn dễ gạt đi cả những ước muốn cứ trở lại suốt nhiều năm. Thừa nhận điều mình còn thiết tha giúp bạn hiểu hướng đi hiện tại thiếu gì trước khi quyết định có đổi hướng hay không."
+    },
+    {
+      "position": 4,
+      "title": "Không cần đổi hướng để hơn người cùng xuất phát",
+      "interpretation": "Khi những người quanh bạn liên tục so xem ai đã đi xa hơn, bạn dễ chọn một đích đến chỉ vì nó được coi trọng. Bạn vẫn có thể rời cuộc đua ấy bằng cách giữ lấy mục tiêu mình thấy đáng dành nhiều năm theo đuổi."
+    },
+    {
+      "position": 5,
+      "title": "Đừng vội nói chắc về một hướng đời còn đang cân nhắc",
+      "interpretation": "Một dự định được kể như chuyện đã quyết dễ khiến người khác sắp đặt tương lai theo bạn. Khi lựa chọn còn bỏ ngỏ, nói rõ điều bạn đang cân nhắc trước lúc họ quyết định giúp cả hai giữ được quyền đổi hướng."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn thấy cả những ngày bình thường sau bước ngoặt",
+      "interpretation": "Một cơ hội đổi đời dễ cuốn bạn vào niềm vui khi hình dung ngày mình đạt được điều ao ước. Bạn vẫn có thể vui mà bình tâm xét xem mình có muốn sống những ngày bình thường đi kèm lựa chọn ấy suốt nhiều năm hay không."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "1.1"
+  }
+}

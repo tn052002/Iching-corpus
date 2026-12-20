@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "finance",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ đúng giới hạn tiền bạc khi bị thúc ép",
+    "coreMeaning": "Khi người khác coi sự dè dặt của bạn là keo kiệt, bạn dễ muốn công khai mọi khoản thu chi để tự phân trần. Bạn có quyền giữ riêng những con số ấy. Điều bạn cần nắm chắc là sau khi lo đủ những khoản đã đến hạn và phần thiết yếu sắp tới, mình còn thực sự được quyền dùng bao nhiêu.",
+    "shadow": "Để chứng tỏ mình rộng rãi, bạn dễ nhận lời góp bằng cả phần tiền đã hứa trả cho người khác. Tránh được một lời chê trước mắt, bạn lại đặt người đang trông vào khoản mình phải trả vào thế khó.",
+    "distilledWisdom": "Bạn có quyền giữ kín số dư và từ chối những khoản góp vượt quá khả năng của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bỏ một nguồn lợi dù bị chê là dại",
+      "interpretation": "Khi một cơ hội kiếm thêm đòi bạn đem cả phần tiền đã cam kết trả đúng hạn ra mạo hiểm, từ chối có thể khiến bạn mất phần và bị chê là nhát. Giữ chữ tín với người đang trông vào khoản ấy cũng có giá trị lâu dài."
+    },
+    {
+      "position": 2,
+      "title": "Sau hao hụt, đừng một mình gánh cả khoản chi chung",
+      "interpretation": "Khi một khoản mất mát khiến bạn khó trang trải phần thiết yếu, việc cố lo trọn các khoản chi chung dễ làm bạn hụt thêm. Sự san sẻ của những người cùng có trách nhiệm giúp bạn giữ được tiền cho những nhu cầu không thể hoãn."
+    },
+    {
+      "position": 3,
+      "title": "Tiền đã thôi thất thoát, quỹ dự phòng vẫn cần thời gian để đầy lại",
+      "interpretation": "Chấm dứt khoản chi từng khiến bạn phải rút dần tiền dành dụm giúp thu chi bớt căng. Nhưng khả năng chịu thêm một lần hụt thu còn tùy vào số tiền bạn thực sự tích lại được sau mỗi kỳ chi trả."
+    },
+    {
+      "position": 4,
+      "title": "Phân biệt khoản chi chưa rõ với nghĩa vụ bị cố tình giấu",
+      "interpretation": "Một khoản chênh lệch còn có thể làm rõ khi những người góp tiền cùng muốn biết tiền đi đâu. Nếu người giữ tiền liên tục giấu các khoản mà bạn sẽ phải cùng gánh, bạn có căn cứ để rút khỏi việc góp chung ấy."
+    },
+    {
+      "position": 5,
+      "title": "Giữ đúng mục đích của khoản tiền được giao",
+      "interpretation": "Khi chưa thể dùng tiền vào việc đã định, bạn dễ bị giục lấy tạm khoản ấy lo chuyện khác. Dù chẳng ai ghi nhận sự cẩn trọng của bạn, người giao tiền vẫn có quyền trông đợi khoản ấy còn nguyên khi cần đến."
+    },
+    {
+      "position": 6,
+      "title": "Có quyền chi tiền dễ khiến bạn xem nhẹ tổn thất",
+      "interpretation": "Khi từng mang về phần lớn thu nhập, bạn dễ cho rằng mình biết rõ nhất nên dùng tiền chung ra sao. Nếu gạt lời người đang phải co kéo từng khoản để bù vào quyết định của bạn, chính thành tích kiếm tiền lại che khuất thiệt hại mà những người góp chung phải chịu."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "1.1"
+  }
+}

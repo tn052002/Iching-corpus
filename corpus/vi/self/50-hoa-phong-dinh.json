@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "self",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi hiểu mình giúp bạn sống khác đi",
+    "coreMeaning": "Bạn biết mình dễ bị cuốn theo cách người khác nhìn nhận mình. Nhưng nếu một lời khen vẫn đủ khiến bạn nhận việc quá sức và một lời chê vẫn khiến bạn bỏ điều đang theo đuổi, hiểu biết ấy chưa giúp bạn được bao nhiêu. Điều thay đổi cách bạn sống là biết đem cảm nhận về mình đối chiếu với những gì bạn thực sự làm được.",
+    "shadow": "Bạn dễ nhầm việc giải thích được một phản ứng với việc đã làm chủ nó. Nếu lần nào nhìn lại bạn cũng tìm ra lý do để bênh mình, càng hiểu rõ bản thân bạn càng khéo biện hộ cho thói quen cũ.",
+    "distilledWisdom": "Hiểu mình có ích khi bạn biết dựa vào cả cảm xúc lẫn kinh nghiệm để chọn cách cư xử."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Phản ứng từng bảo vệ bạn còn cần thiết không?",
+      "interpretation": "Có lúc im lặng giúp bạn tránh nói điều mình sẽ hối tiếc. Nếu cứ hễ khó chịu là bạn im lặng ngay cả khi cần lên tiếng bảo vệ mình, phản ứng quen thuộc ấy đã bắt đầu gây thiệt cho bạn."
+    },
+    {
+      "position": 2,
+      "title": "Giữ thói quen tốt ngay cả khi chẳng ai thấy",
+      "interpretation": "Khi một nếp sinh hoạt đã giúp bạn giữ được sự tỉnh táo và bình tĩnh, bạn biết nó có ích qua cách mình sống mỗi ngày. Đừng vì muốn thấy mình tiến bộ nhanh hơn mà bỏ một nhịp sống đang vừa sức."
+    },
+    {
+      "position": 3,
+      "title": "Bạn nhận ra cảm xúc khi chuyện đã qua",
+      "interpretation": "Có những lúc bạn hiểu rất rõ vì sao mình phản ứng gay gắt, nhưng chỉ sau khi đã bình tâm. Điều còn thiếu có thể nằm ở khả năng nhận ra cơn giận ngay khi giọng mình bắt đầu cao lên."
+    },
+    {
+      "position": 4,
+      "title": "Khi bạn đòi hỏi ở mình nhiều hơn sức đang có",
+      "interpretation": "Nếu cùng lúc bạn ép mình sửa nhiều thói quen, chỉ một ngày mệt mỏi cũng đủ khiến những điều vốn làm được trở nên quá sức. Khi ấy, ngay cả những lời hứa bạn đã giữ đều đặn với người khác cũng dễ bị bỏ quên."
+    },
+    {
+      "position": 5,
+      "title": "Biết nghe cảm xúc mà vẫn giữ nguyên tắc",
+      "interpretation": "Cơn giận giúp bạn nhận ra một giới hạn vừa bị xâm phạm. Khả năng suy xét giúp bạn chọn cách bảo vệ giới hạn ấy mà vẫn đối xử công bằng với người kia. Bạn cần cả hai để lên tiếng đúng mức."
+    },
+    {
+      "position": 6,
+      "title": "Sự bình tĩnh của bạn có thể giúp người khác lên tiếng",
+      "interpretation": "Bạn đủ sức giữ giọng điềm đạm ngay cả khi bất đồng. Nếu dùng sự điềm đạm ấy để chê người khác quá xúc động, bạn vẫn làm họ tổn thương. Tự chủ sâu hơn là nghe trọn điều khó nghe mà không khiến người nói phải thu mình."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "1.1"
+  }
+}

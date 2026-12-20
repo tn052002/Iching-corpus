@@ -1,0 +1,51 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "career",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi người làm cùng nhau ngại nói thật về công việc",
+    "coreMeaning": "Một lần bị quy lỗi oan đủ khiến người ta ngại báo tin xấu. Khi ai cũng đợi đến lúc chắc mình vô can mới chịu nói, cả nhóm mất cơ hội sửa sai từ sớm. Muốn người khác cùng bạn lo cho kết quả chung, cần gỡ nỗi lo rằng ai lên tiếng trước sẽ phải gánh hết trách nhiệm.",
+    "shadow": "Bạn dễ thấy yên tâm khi mỗi người chỉ chịu trách nhiệm đến hết phần mình. Nhưng có những trục trặc nằm ngay chỗ người này giao việc cho người kia. Nếu ai cũng lo chứng minh mình đã làm đủ, phần việc ấy dễ bị bỏ mặc.",
+    "distilledWisdom": "Người ta dám báo việc khó khi họ tin bạn sẽ cùng tìm cách giải quyết và xét trách nhiệm công bằng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp người cùng làm ngay khi họ bắt đầu trễ hẹn",
+      "interpretation": "Một người vừa lỡ hẹn dễ ngại báo cho những người đang chờ kết quả. Nếu bạn biết chỗ họ vướng và giúp kịp lúc, những người phải chờ cũng bớt có lý do để nghi ngờ thiện chí của nhau."
+    },
+    {
+      "position": 2,
+      "title": "Chọn người từng cùng bạn gánh trách nhiệm khi gặp khó",
+      "interpretation": "Khi cách phối hợp quen thuộc không còn hiệu quả, lời hứa nhận hết việc nghe rất dễ chịu. Chỗ dựa đáng tin hơn là người từng nói rõ mình làm được đến đâu và có mặt khi cả hai phải sửa sai."
+    },
+    {
+      "position": 3,
+      "title": "Nhận phần sai của mình mà vẫn giữ chuẩn nghề nghiệp",
+      "interpretation": "Vì tiếc công sức đã bỏ ra, bạn dễ gạt đi lời góp ý đúng về kết quả công việc. Thừa nhận chỗ mình làm chưa đạt giúp đôi bên cùng sửa. Bạn vẫn có quyền bác bỏ yêu cầu làm ẩu cho kịp hạn."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để phần việc của bên mình che khuất kết quả chung",
+      "interpretation": "Nếu chỉ người thân quen với bạn mới được biết một thay đổi quan trọng, những người làm tiếp dễ phải làm lại từ đầu. Ai cần thông tin để hoàn thành việc chung đều đáng được biết, dù họ thường làm cùng bên nào."
+    },
+    {
+      "position": 5,
+      "title": "Người điều phối cần giải quyết điều khiến mọi người phải chờ",
+      "interpretation": "Khi công việc đình lại vì mọi người chưa biết ai có quyền quyết định, lời giục làm nhanh chỉ khiến họ thêm sốt ruột. Nếu bạn phụ trách điều phối, hãy nói rõ ai được quyền quyết và tôn trọng quyết định của người ấy khi họ làm đúng phần được giao."
+    },
+    {
+      "position": 6,
+      "title": "Chấm dứt sự hợp tác liên tục làm tổn hại uy tín của bạn",
+      "interpretation": "Nếu người cùng làm nhiều lần tự ý hứa thay bạn rồi để bạn chịu tiếng thất hứa, tiếp tục đứng tên chung càng khiến người khác hiểu sai trách nhiệm của bạn. Bạn có lý do để chấm dứt sự hợp tác ấy."
+    }
+  ],
+  "source": {
+    "file": "59-phong-thuy-hoan.json",
+    "reflectionQuestionId": 59,
+    "editorialVersion": "1.1"
+  }
+}

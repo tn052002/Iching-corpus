@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "life-path",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chọn đường sống mà không cần hơn ai",
+    "coreMeaning": "Khi một hướng đi cho bạn cơ hội dùng sở trường vào việc mình coi trọng, nó đáng để bạn cân nhắc dù ít người ngưỡng mộ. Câu hỏi đáng đặt ra là bạn muốn dành những năm tháng của mình cho điều gì và đủ sức chịu những đánh đổi nào. Vị thế của người cùng tuổi không trả lời thay bạn được.",
+    "shadow": "Sợ bị cho là tự cao, bạn dễ gạt bỏ một nguyện vọng lớn dù đã có đủ khả năng theo đuổi. Chọn một cuộc sống nhỏ hơn điều mình thật sự mong muốn cũng là để người khác định hướng đời mình.",
+    "distilledWisdom": "Một hướng đi xứng với sức bạn khi nó cho phép bạn làm điều có ích mà bạn muốn gắn bó lâu dài."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Học ở người đã sống với lựa chọn ấy",
+      "interpretation": "Trước một ngã rẽ xa lạ, bạn dễ hình dung niềm vui lúc được đổi đời hơn cái giá phải chịu nhiều năm. Người đã đi con đường ấy có thể giúp bạn thấy những điều phải thường xuyên từ bỏ để duy trì cuộc sống đó."
+    },
+    {
+      "position": 2,
+      "title": "Chọn cả những ngày bình thường khi chẳng ai ngưỡng mộ",
+      "interpretation": "Được người khác khâm phục vì con đường mình chọn là một niềm vui. Nhưng phần lớn đời bạn trôi qua trong những ngày chẳng ai nhắc đến lựa chọn ấy. Điều bạn muốn tiếp tục làm trong những ngày đó mới đáng để gắn bó lâu dài."
+    },
+    {
+      "position": 3,
+      "title": "Một lựa chọn sáng suốt vẫn có thể đến lúc cần đổi",
+      "interpretation": "Con đường từng giúp bạn có được điều mình khao khát xứng đáng được trân trọng. Nếu điều bạn muốn gìn giữ trong những năm tới đã khác, lấy thành tựu cũ làm lý do duy nhất để đi tiếp dễ khiến bạn bỏ lỡ hướng phù hợp hơn."
+    },
+    {
+      "position": 4,
+      "title": "Người ít được ngưỡng mộ vẫn có điều đáng để bạn học",
+      "interpretation": "Một người đã từ bỏ cơ hội mà bạn hằng mong có thể hiểu rõ cái giá của nó hơn bạn. Nếu nhờ nghe họ mà bạn nhận ra điều mình muốn giữ, sự trân trọng thiết thực nhất là dành chỗ cho điều ấy trong hướng đi bạn chọn."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều cốt yếu dù phải làm người khác thất vọng",
+      "interpretation": "Khi người khác muốn bạn đi theo một hướng trái với nguyên tắc sống của mình, một lần gật đầu cho họ vui có thể buộc bạn sống trái lòng nhiều năm. Bạn có quyền từ chối mà vẫn tôn trọng cách sống họ đã chọn."
+    },
+    {
+      "position": 6,
+      "title": "Muốn tự quyết đường dài, nhìn lại những ràng buộc mình chọn",
+      "interpretation": "Khi thấy cuộc đời bị định đoạt bởi mong đợi của người khác, bạn dễ quên những lần chính mình đã hứa đi theo ý họ. Nhận trách nhiệm về những lời hứa ấy giúp bạn phân biệt điều cần giữ với điều cần bàn lại để đổi hướng."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "1.1"
+  }
+}
