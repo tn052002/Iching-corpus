@@ -1,0 +1,23 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nuôi niềm vui trong nhà bằng sự cởi mở thật lòng",
+    "coreMeaning": "Một gia đình không chỉ gắn với nhau bằng trách nhiệm mà còn bằng những cuộc trò chuyện, tiếng cười và cảm giác được đón nhận. Niềm vui chung giúp khoảng cách thế hệ bớt nặng và tạo động lực để mọi người cùng chăm lo nếp nhà. Sự ấm áp bền khi ai cũng được nói thật, không phải giữ vẻ yên vui bằng cách giấu bất mãn.",
+    "shadow": "Muốn cả nhà luôn vui vẻ dễ khiến một người nhận phần dỗ dành, bỏ qua trách nhiệm chưa công bằng hoặc tránh những chuyện cần nói. Vẻ hòa thuận được giữ bằng sự im lặng sẽ tích mệt mỏi và làm lòng tin mỏng đi, dù bên ngoài không có tranh cãi.",
+    "distilledWisdom": "Tiếng cười làm nhà gần nhau; lời thật giữ sự gần gũi không thành giả vờ."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Hòa khí không cần ai cũng phải thắng", "interpretation": "Những niềm vui nhỏ trong nhà có thể đến từ việc cùng ăn, cùng trò chuyện và để mỗi người được là mình mà không bị so sánh. Nếu mọi đóng góp đều phải tính hơn thua, sự ấm áp sẽ trở thành cuộc ghi công. Hòa nhã giúp khác biệt cùng tồn tại trong một nếp chung."},
+    {"position": 2, "title": "Nhà đáng tin cho phép nói chuyện khó", "interpretation": "Lời động viên và sự chiều chuộng không thay thế được cuộc trao đổi về trách nhiệm, khoảng riêng hay điều đã làm nhau buồn. Khi mọi người có thể nói thật mà không sợ bị chế giễu hoặc gạt bỏ, lòng tin mới đủ sức giữ hòa khí qua cả những lúc không vui."},
+    {"position": 3, "title": "Đừng giao niềm vui của cả nhà cho một người", "interpretation": "Nếu một người luôn phải làm không khí nhẹ đi, đáp ứng mọi mong muốn hoặc chịu trách nhiệm cho tâm trạng của cả nhà, sự vui vẻ đã thành gánh nặng. Mỗi thành viên cần có phần trong việc chăm sóc quan hệ và tự điều hòa đời sống của mình. Không ai nên phải biểu diễn sự ổn thỏa."},
+    {"position": 4, "title": "Bỏ thói vui đang làm nếp nhà rạn đi", "interpretation": "Một cuộc vui, cách đùa hay thói quen dễ chịu có thể khiến người khác bị xem nhẹ hoặc việc chung bị bỏ quên. Từ chối nó không có nghĩa làm gia đình khô cứng. Đó là mở chỗ cho niềm vui không để lại bất mãn, nghĩa vụ dồn lại hay cảm giác bị loại ra ngoài."},
+    {"position": 5, "title": "Chiều lòng chưa chắc đã là chăm sóc", "interpretation": "Làm thay mọi việc, luôn đồng ý hoặc dùng quà để dỗ dành có thể giữ yên trước mắt nhưng làm trách nhiệm và giới hạn trở nên mờ. Sự quan tâm đáng tin giúp người thân được tôn trọng và trưởng thành, kể cả khi phải nghe điều không vừa ý. Dễ chịu không phải thước đo duy nhất của yêu thương."},
+    {"position": 6, "title": "Đừng dùng tình thân để ép một lựa chọn", "interpretation": "Sự thân thiết biến thành lôi kéo khi lời yêu thương, công lao hoặc nỗi buồn được dùng để khiến người khác thấy có lỗi nếu nói không. Gia đình có thể góp ý và cùng bàn, nhưng quyết định liên quan đến đời một người cần còn sự tự nguyện. Gắn bó không trao quyền kiểm soát lẫn nhau."}
+  ],
+  "source": {"file": "58-thuan-doai.json", "reflectionQuestionId": 58, "editorialVersion": "2.0"}
+}

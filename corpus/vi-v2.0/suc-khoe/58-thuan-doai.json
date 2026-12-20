@@ -1,0 +1,23 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dành chỗ cho niềm vui nuôi lại nhịp sống",
+    "coreMeaning": "Trò chuyện, nghỉ ngơi và những hoạt động bạn thật sự yêu thích có thể làm một nhịp sống nhiều trách nhiệm trở nên dễ thở hơn. Niềm vui không chỉ là phần thưởng sau khi kiệt sức; nó cũng là cách giữ kết nối với bản thân và người khác. Giá trị của nó nằm ở khả năng cùng tồn tại với ngủ, nghỉ, vận động và giới hạn gắng sức.",
+    "shadow": "Quá cần cảm giác vui hoặc sợ khoảng lặng dễ khiến bạn lấp kín thời gian bằng kích thích, cuộc hẹn hay thói quen làm giờ nghỉ bị thu hẹp. Sự dễ chịu tức thời không thay thế được hồi sức, và thái độ luôn tỏ ra ổn có thể khiến giới hạn thật không được nói ra.",
+    "distilledWisdom": "Niềm vui đáng giữ làm nhịp sống rộng ra, không lấy mất phần hồi sức cần thiết."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Chọn niềm vui hòa được với nhịp sống", "interpretation": "Một hoạt động dễ chịu không cần lớn hay gây ấn tượng mới có giá trị. Khi nó vừa với thời gian, mức gắng sức và khoảng nghỉ đang có, bạn không phải trả giá bằng phần còn lại của ngày. Sự hài hòa giúp niềm vui trở thành nguồn nâng đỡ thay vì một cuộc chạy theo cảm giác mạnh."},
+    {"position": 2, "title": "Sự nâng đỡ thật cho phép bạn nói mình đang mệt", "interpretation": "Một mối quan hệ hỗ trợ không bắt bạn luôn vui, luôn theo kịp hoặc che nhu cầu nghỉ để giữ không khí. Khi có thể nói rõ giới hạn mà vẫn được tôn trọng, sự dễ chịu mới có nền tin cậy. Lời động viên đáng giá không phủ nhận điều bạn đang thật sự trải qua."},
+    {"position": 3, "title": "Đừng lấp mọi khoảng trống bằng kích thích bên ngoài", "interpretation": "Nếu mỗi phút nghỉ đều phải có màn hình, cuộc vui hoặc phản hồi từ người khác, khoảng lặng dễ trở thành điều phải trốn tránh. Niềm vui bên ngoài không có lỗi, nhưng nó không nên lấy hết cơ hội ở yên và hồi sức. Một nhịp sống bền cần cả kết nối lẫn khoảng riêng."},
+    {"position": 4, "title": "Rời thói vui đang làm phần nghỉ bị thu hẹp", "interpretation": "Có những thói quen đem lại cảm giác nhẹ ngay lúc đó nhưng kéo dài giờ thức, cắt vụn thời gian yên hoặc khiến ngày sau phải gắng thêm. Nhìn được cái giá này giúp bạn chọn niềm vui phù hợp hơn với khả năng hồi sức. Từ bỏ một thói quen không phải từ bỏ mọi sự vui vẻ."},
+    {"position": 5, "title": "Điều dễ chịu chưa chắc đang nâng đỡ nhịp sống", "interpretation": "Một lời khuyên, trào lưu hay thói quen được trình bày hấp dẫn vẫn có thể làm bạn bỏ qua giới hạn gắng sức và khoảng nghỉ thật. Đừng đặt lòng tin chỉ vì điều đó tạo hứng khởi. Hãy nhìn xem nó có còn chỗ cho ngủ, nghỉ và khả năng duy trì hay không."},
+    {"position": 6, "title": "Đừng để niềm vui tập thể lôi bạn quá giới hạn", "interpretation": "Lời rủ rê và không khí hào hứng dễ khiến bạn ngại dừng, ngại rời đi hoặc ngại nói mình cần nghỉ. Một cuộc vui chỉ đáng tham gia khi sự tự nguyện còn nguyên. Bạn không cần dùng sức chịu đựng để chứng minh mình hòa đồng với người khác."}
+  ],
+  "source": {"file": "58-thuan-doai.json", "reflectionQuestionId": 58, "editorialVersion": "2.0"}
+}

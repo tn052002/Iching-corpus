@@ -1,0 +1,23 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng uy tín bằng những cuộc trao đổi chân thành",
+    "coreMeaning": "Công việc tiến lên khi mọi người đủ cởi mở để chia sẻ hiểu biết, nói rõ vướng mắc và cùng tìm niềm vui trong kết quả chung. Một bầu không khí dễ chịu có thể nuôi động lực, nhưng giá trị thật nằm ở chỗ sự tin cậy giúp cả lời khích lệ lẫn phản biện được lắng nghe. Uy tín bền đến từ cách bạn kết nối mà không che giấu điều cần nói.",
+    "shadow": "Muốn được đồng nghiệp yêu mến dễ khiến bạn né phản hồi khó, đồng ý với điều mình không tin hoặc dùng lời vui để che một tiêu chuẩn đang bị hạ thấp. Sự hòa nhã mất giá trị khi nó giữ không khí yên ổn trước mắt nhưng làm lòng tin và chất lượng công việc suy yếu.",
+    "distilledWisdom": "Không khí tốt giúp người ta hợp tác; sự chân thành giúp công việc còn đáng tin."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Hợp tác tốt không cần hơn thua mọi lúc", "interpretation": "Niềm vui trong công việc thường đến từ việc được tôn trọng, đóng góp rõ ràng và cùng người khác hoàn thành điều có ích. Nếu mỗi cuộc trao đổi đều trở thành dịp tranh công hoặc chứng minh mình đúng, sự cởi mở sẽ biến mất. Hòa nhã tạo nền để năng lực khác nhau cùng phát huy."},
+    {"position": 2, "title": "Lòng tin cho phép đồng nghiệp nói điều khó nghe", "interpretation": "Lời khen giữ không khí dễ chịu, nhưng phản hồi thật mới giúp bạn nhìn ra sai sót và giới hạn. Một quan hệ nghề nghiệp đáng tin không đòi mọi người luôn đồng ý. Nó cho phép bất đồng được nói rõ mà không biến thành công kích hay đe dọa vị thế của nhau."},
+    {"position": 3, "title": "Đừng giao giá trị nghề nghiệp cho lời tán thưởng", "interpretation": "Nếu chỉ thấy mình có giá trị khi được khen, chú ý hoặc trao danh hiệu, bạn dễ chọn việc tạo hình ảnh hơn việc tạo kết quả. Sự công nhận có ý nghĩa, nhưng không nên là nguồn động lực duy nhất. Tay nghề, trách nhiệm và điều bạn thật sự đóng góp phải còn là điểm tựa."},
+    {"position": 4, "title": "Chọn niềm vui không làm nghề nghiệp lệch hướng", "interpretation": "Một môi trường náo nhiệt, vai trò được chú ý hoặc công việc dễ được khen chưa chắc giúp bạn trưởng thành. Khi sự dễ chịu đòi đổi lấy tiêu chuẩn, phẩm giá hay hướng nghề quan trọng, cái giá đã quá cao. Sự hài lòng sâu hơn đến từ công việc bạn có thể tôn trọng."},
+    {"position": 5, "title": "Lời dễ nghe chưa chắc là lời đáng tin", "interpretation": "Người luôn tán thành có thể khiến bạn thoải mái nhưng không giúp nhìn thấy quyết định yếu. Một cơ hội được trình bày hấp dẫn cũng có thể làm bạn bỏ qua trách nhiệm thật. Hãy xét sự nhất quán giữa lời nói, năng lực và hành động trước khi đặt uy tín của mình vào đó."},
+    {"position": 6, "title": "Đừng dùng sức hút để lấy sự đồng thuận", "interpretation": "Khả năng truyền cảm hứng có thể quy tụ người khác, nhưng nó trở thành thao túng khi lời vui, sự thân tình hoặc vị thế được dùng để làm họ ngại phản đối. Đồng thuận nghề nghiệp phải còn quyền đặt câu hỏi và nói không. Sự tự nguyện giữ cho ảnh hưởng không biến thành kiểm soát."}
+  ],
+  "source": {"file": "58-thuan-doai.json", "reflectionQuestionId": 58, "editorialVersion": "2.0"}
+}

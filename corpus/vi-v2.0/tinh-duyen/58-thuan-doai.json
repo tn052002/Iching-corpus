@@ -1,0 +1,23 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để niềm vui đưa hai người đến gần trong chân thành",
+    "coreMeaning": "Tình cảm có sức sống khi hai người vui được cùng nhau, chia sẻ điều thật và thấy mình được lắng nghe mà không phải diễn một phiên bản dễ yêu hơn. Sự hài hước, dịu dàng và những trải nghiệm vui có thể mở lòng, nhưng niềm vui sâu hơn đến từ lòng tin đủ vững để cả mong muốn lẫn bất đồng đều được nói ra.",
+    "shadow": "Quá cần được yêu mến dễ khiến bạn giấu nhu cầu, đồng ý cho xong hoặc giữ không khí vui bằng cách né điều đang làm mình bất an. Khi sự dễ chịu chỉ tồn tại nhờ một người liên tục chiều theo, tình cảm đang đánh đổi lòng tin lấy vẻ hòa hợp.",
+    "distilledWisdom": "Niềm vui làm tình yêu ấm lên; sự thật cho hai người biết mình đang yêu ai."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Sự dễ chịu không cần được nuôi bằng hơn thua", "interpretation": "Hai người không cần liên tục chứng minh ai được yêu hơn, ai hy sinh nhiều hơn hay mối quan hệ nào đáng ngưỡng mộ hơn. Niềm vui bền thường nằm trong cách đối xử hòa nhã và không biến khác biệt thành cuộc thắng thua. Bình yên bên nhau cũng là một dạng gắn kết sâu."},
+    {"position": 2, "title": "Lòng tin chịu được cả điều không dễ nghe", "interpretation": "Lời ngọt ngào tạo gần gũi, nhưng lòng tin lớn lên khi hai người nói được điều mình lo, không đồng ý hoặc chưa sẵn sàng. Một mối quan hệ chỉ cho phép lời dễ nghe sẽ khiến phần thật phải ẩn đi. Chân thành có thể khó chịu mà vẫn không thiếu tôn trọng."},
+    {"position": 3, "title": "Đừng giao toàn bộ niềm vui cho một người", "interpretation": "Khi mọi cảm giác có giá trị đều phụ thuộc vào sự chú ý và phản hồi của đối phương, tình yêu dễ trở thành nơi phải liên tục xin bảo đảm. Giữ khả năng ở yên với mình, với bạn bè và đời sống riêng giúp sự gắn bó là lựa chọn. Một người không nên gánh toàn bộ khoảng trống của người kia."},
+    {"position": 4, "title": "Rời niềm vui làm sự tôn trọng hao mòn", "interpretation": "Một sức hút mạnh, những lần làm lành đầy cảm xúc hay thói quen luôn tạo hứng khởi có thể che việc ranh giới đang bị xem nhẹ. Từ bỏ điều dễ chịu nhưng gây tổn hại mở chỗ cho sự bình an sâu hơn. Tình yêu đáng giữ không đòi bạn quen dần với điều mình không chấp nhận."},
+    {"position": 5, "title": "Sự chiều chuộng chưa chắc là lòng chân thành", "interpretation": "Một người có thể rất biết làm bạn vui mà vẫn không nhất quán khi cần giữ lời, tôn trọng giới hạn hoặc cùng chịu trách nhiệm. Cảm giác được nâng niu là đáng quý, nhưng không đủ để trao lòng tin. Hãy nhìn cách tình cảm đứng vững khi niềm vui tạm lắng."},
+    {"position": 6, "title": "Sức hút không được biến thành cách ràng buộc", "interpretation": "Tình cảm, lời hứa và sự thân mật không nên được dùng để làm người kia khó từ chối hoặc rời đi. Khi một người phải chiều theo để còn được yêu, niềm vui đã thành công cụ kiểm soát. Sự gần gũi chỉ chân thật khi cả hai còn quyền tự nguyện lựa chọn."}
+  ],
+  "source": {"file": "58-thuan-doai.json", "reflectionQuestionId": 58, "editorialVersion": "2.0"}
+}

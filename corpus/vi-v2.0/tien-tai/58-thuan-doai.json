@@ -1,0 +1,23 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói chuyện tiền bạc thẳng thắn mà không làm mất hòa khí",
+    "coreMeaning": "Tiền bạc trở nên dễ quản lý hơn khi người liên quan có thể nói rõ nhu cầu, giới hạn và nghĩa vụ mà không phải che giấu để giữ thể diện. Sự cởi mở giúp các bên tìm cách tạo thu nhập, phân chia giá trị và cùng giữ cam kết. Niềm vui từ tiền có chiều sâu khi nó hỗ trợ đời sống và lòng tin, không chỉ mua cảm giác được công nhận.",
+    "shadow": "Muốn được yêu mến hoặc tránh một cuộc nói chuyện khó dễ khiến bạn chi để làm vui lòng người khác, nhận điều khoản bất lợi hoặc im lặng trước nghĩa vụ không công bằng. Cảm giác dễ chịu trước mắt có thể che phần nguồn lực và quyền quyết định đang bị bào mòn.",
+    "distilledWisdom": "Tiền có thể tạo niềm vui; sự minh bạch giữ niềm vui ấy không thành gánh nặng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Biết đủ giúp tiền bạc bớt thành cuộc so sánh", "interpretation": "Sự hài lòng với những gì đang đáp ứng đúng nhu cầu giúp bạn bớt dùng thu nhập, vật sở hữu hay mức chi để hơn thua. Điều đó không cản trở mong muốn cải thiện tài chính. Nó giúp mục tiêu tiền bạc xuất phát từ đời sống thật thay vì áp lực phải chứng minh mình với người khác."},
+    {"position": 2, "title": "Thỏa thuận đáng tin chịu được câu hỏi khó", "interpretation": "Lời mời hấp dẫn và cách cư xử thân tình không thay thế được sự rõ ràng về số tiền, nghĩa vụ và quyền quyết định. Một thỏa thuận đáng tin cho phép các bên hỏi điều bất tiện mà không bị thúc ép hay làm cho xấu hổ. Minh bạch bảo vệ cả tiền lẫn quan hệ."},
+    {"position": 3, "title": "Đừng dùng chi tiêu để mua cảm giác được công nhận", "interpretation": "Khi niềm vui luôn phải đến từ một món mới, một cuộc vui hoặc phản ứng hài lòng của người khác, tiền dễ bị giao nhiệm vụ lấp khoảng trống mà nó không giải quyết được. Nhận ra nhu cầu được công nhận giúp bạn phân biệt khoản dùng có ý nghĩa với khoản chỉ kéo dài cảm giác dễ chịu."},
+    {"position": 4, "title": "Từ chối niềm vui đang làm nghĩa vụ nặng thêm", "interpretation": "Một khoản chi, nguồn thu hay lời đề nghị có thể tạo hứng khởi nhưng đồng thời làm những nghĩa vụ thiết yếu khó gánh hơn. Rời một lựa chọn như vậy không phải phủ nhận niềm vui. Đó là chọn sự nhẹ nhõm bền hơn thay vì để một phút dễ chịu kéo dài áp lực tiền bạc."},
+    {"position": 5, "title": "Điều hấp dẫn vẫn cần được xét bằng nghĩa vụ thật", "interpretation": "Một lời hứa thuận lợi, phần thưởng hoặc cách trình bày dễ nghe có thể làm cái giá phía sau trở nên mờ nhạt. Điều khiến bạn vui chưa chắc bảo vệ khả năng xoay xở. Hãy nhìn vào nghĩa vụ, quyền rút lui và nguồn lực phải đặt vào trước khi trao lòng tin."},
+    {"position": 6, "title": "Ưu đãi không được tước mất quyền lựa chọn", "interpretation": "Quà tặng, giảm giá hoặc sự thân tình có thể được dùng để khiến bạn thấy mình phải đồng ý với một khoản chi hay nghĩa vụ mới. Khi cảm giác mắc nợ thay thế quyết định tự nguyện, sự dễ chịu đã thành sức ép. Quyền nói không phải còn nguyên dù lời mời hấp dẫn đến đâu."}
+  ],
+  "source": {"file": "58-thuan-doai.json", "reflectionQuestionId": 58, "editorialVersion": "2.0"}
+}

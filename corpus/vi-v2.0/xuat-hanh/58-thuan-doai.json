@@ -1,0 +1,23 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Mở lòng với nơi mới mà vẫn giữ quyền lựa chọn",
+    "coreMeaning": "Một hành trình hoặc nơi ở mới trở nên có chiều sâu qua những cuộc trò chuyện, quan hệ chân thành và niềm vui được khám phá cách sống khác mình. Sự cởi mở giúp bạn học nhanh hơn và bớt cô độc, nhưng hòa nhập không chỉ là tìm cuộc vui hay được đón nhận. Kết nối đáng tin cho phép bạn hỏi điều khó và giữ giới hạn của mình.",
+    "shadow": "Quá muốn được chào đón dễ khiến bạn đồng ý với điều chưa hiểu, chi nguồn lực để theo mọi cuộc vui hoặc che cảm giác không phù hợp. Khi sự dễ chịu ở nơi mới đòi bạn bỏ mục đích chuyến đi, quyền nói không hay lựa chọn rời đi, kết nối đã thành ràng buộc.",
+    "distilledWisdom": "Niềm vui giúp nơi lạ mở ra; quyền tự quyết giúp bạn biết mình nên ở lại đâu."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Tận hưởng nơi mới mà không cần chạy theo so sánh", "interpretation": "Một hành trình không cần nhiều điểm đến, cuộc vui hay hình ảnh hơn người khác mới có ý nghĩa. Niềm vui có thể đến từ nhịp đi vừa sức và cách bạn hòa nhã với người gặp trên đường. Khi thôi biến chuyến đi thành cuộc chứng minh, bạn có nhiều chỗ hơn để thật sự cảm nhận nơi đến."},
+    {"position": 2, "title": "Người đáng tin nói cả điều bất tiện về nơi đến", "interpretation": "Một lời giới thiệu toàn điều dễ nghe có thể làm chi phí, quy tắc hoặc khó khăn thích nghi bị che khuất. Người hiểu nơi đến và tôn trọng bạn sẽ cho biết cả phần không hấp dẫn. Thông tin chân thật giúp bạn chuẩn bị và lựa chọn, thay vì chỉ tạo cảm giác yên tâm trước khi lên đường."},
+    {"position": 3, "title": "Đừng lấp cảm giác lạc lõng bằng mọi cuộc vui", "interpretation": "Ở nơi lạ, hoạt động liên tục và sự chú ý từ người mới quen có thể tạm che cảm giác trống trải. Nếu mọi khoảng yên đều phải được lấp, bạn khó nhận ra nơi này có thật sự hợp với mục đích và nhịp sống của mình hay không. Kết nối cần đi cùng khả năng ở riêng."},
+    {"position": 4, "title": "Rời cuộc vui đang lấy mất mục đích hành trình", "interpretation": "Một lời rủ hấp dẫn có thể tiêu hao thời gian, nguồn lực hoặc kéo bạn xa điều cần thực hiện ở nơi đến. Từ chối không làm chuyến đi mất ý nghĩa. Nó giữ chỗ cho trải nghiệm phù hợp hơn với mục đích, khả năng và điều bạn muốn mang theo sau khi rời nơi ấy."},
+    {"position": 5, "title": "Sự đón tiếp nồng nhiệt vẫn cần được kiểm chứng", "interpretation": "Một người thân thiện, chỗ ở hấp dẫn hay lời hứa thuận lợi có thể tạo lòng tin rất nhanh. Cảm giác được chào đón là quý, nhưng chưa nói rõ nghĩa vụ và quyền của bạn. Hãy nhìn sự nhất quán giữa lời nói, điều kiện thực tế và cách họ tôn trọng giới hạn."},
+    {"position": 6, "title": "Lòng hiếu khách không được trở thành sự ràng buộc", "interpretation": "Quà tặng, sự giúp đỡ hay niềm vui chung có thể khiến bạn thấy mình phải ở lại, đồng ý hoặc giao quyền quyết định cho người khác. Khi quyền từ chối và rời đi bị làm cho khó khăn, sự đón tiếp đã thành lôi kéo. Kết nối chân thành luôn để lại lựa chọn tự nguyện."}
+  ],
+  "source": {"file": "58-thuan-doai.json", "reflectionQuestionId": 58, "editorialVersion": "2.0"}
+}
