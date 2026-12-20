@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nuôi sức bằng một nhịp sống giữ được lâu",
+    "coreMeaning": "Một nếp sống tốt thường lớn lên từ thay đổi nhỏ có thể lặp lại trong ngày thường. Giờ nghỉ được bảo vệ, cường độ biết điều chỉnh và khoảng thư thái xuất hiện đều đặn đều là tiến bộ đáng kể. Khi chưa thấy chuyển biến lớn, đừng vội phủ nhận giá trị của nhịp sống đang ổn định hơn. Cơ thể và tinh thần cần thời gian để thích nghi.",
+    "shadow": "Nóng lòng muốn thấy mình khỏe hơn dễ biến chăm sóc bản thân thành một cuộc ép sức mới. Bạn cũng có thể gọi sự trì hoãn là kiên nhẫn trong khi nếp sinh hoạt vẫn liên tục làm mình quá tải. Điều nhỏ chỉ có tác dụng khi được thực hiện đều và phù hợp với sức thực tế.",
+    "distilledWisdom": "Nhịp sống bền được tạo bởi điều vừa sức mà bạn thật sự duy trì được."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở lại nhịp sống phù hợp với sức mình",
+      "interpretation": "Áp lực phải năng suất, tràn đầy năng lượng hoặc theo kịp một chuẩn bên ngoài có thể kéo bạn khỏi nhịp mình duy trì được. Khi nhận ra sự mệt mỏi liên tục tăng, giảm bớt cường độ và trở lại nền nếp căn bản là một điều chỉnh có trách nhiệm, không phải yếu đuối."
+    },
+    {
+      "position": 2,
+      "title": "Chọn nguồn hỗ trợ giúp bạn hiểu rõ hơn",
+      "interpretation": "Một người đáng tin có thể giúp bạn nhận ra thói quen hoặc sức ép mình đã coi là bình thường. Hỗ trợ tốt làm quan sát rõ hơn và tôn trọng quyền lựa chọn của bạn. Đừng chạy theo một cách chăm sóc chỉ vì nhiều người ca ngợi nếu nó không phù hợp với nhu cầu thực tế."
+    },
+    {
+      "position": 3,
+      "title": "Các nếp sống xung đột, đừng tăng thêm mục tiêu",
+      "interpretation": "Khi công việc, giờ nghỉ và những trách nhiệm khác đang tranh nhau cùng một khoảng thời gian, thêm một yêu cầu mới chỉ làm nhịp sống dễ vỡ hơn. Điều cần nhìn không phải ý chí có đủ mạnh hay không, mà là các lựa chọn hiện tại có thể cùng tồn tại một cách thực tế hay không."
+    },
+    {
+      "position": 4,
+      "title": "Thừa nhận quá tải để kịp điều chỉnh giới hạn",
+      "interpretation": "Nói thật rằng mình đang cần nghỉ, cần bớt việc hoặc cần thêm hỗ trợ giúp giảm nguy cơ tiếp tục dùng sức quá mức. Giấu tình trạng vì sợ làm người khác thất vọng thường khiến giới hạn bị vượt xa hơn. Thành thật với điều quan sát được là bước đầu để sắp xếp lại nhịp sống."
+    },
+    {
+      "position": 5,
+      "title": "Nâng đỡ nhau mà vẫn tôn trọng nhu cầu riêng",
+      "interpretation": "Người thân, bạn bè hoặc một cộng đồng có thể giúp duy trì nếp sinh hoạt lành mạnh bằng sự đồng hành và chia sẻ trách nhiệm. Sự hỗ trợ chỉ bền khi không ép mọi người theo cùng một nhịp. Mỗi người cần được lắng nghe về giới hạn, khoảng nghỉ và cách chăm sóc phù hợp với mình."
+    },
+    {
+      "position": 6,
+      "title": "Nhịp đã ổn, đừng vội tăng thêm cường độ",
+      "interpretation": "Sau một thời gian giữ được nền nếp tốt hơn, ham muốn tiến nhanh dễ khiến bạn chất thêm mục tiêu và làm mất sự ổn định vừa có. Đây là lúc quan sát khả năng duy trì, dành chỗ cho nghỉ ngơi và để nhịp mới đứng vững. Cố thêm không phải lúc nào cũng là chăm sóc tốt hơn."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "2.0"
+  }
+}

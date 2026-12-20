@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà bằng những việc nhỏ được làm thật",
+    "coreMeaning": "Sự yên ổn trong nhà được gây dựng từ những điều lặp lại: phần việc có người nhận, lời hẹn được giữ và bất đồng được nói trước khi tích thành giận dữ. Một thay đổi lớn chưa thành không có nghĩa gia đình đứng yên. Mỗi lần người thân cư xử có trách nhiệm đang tạo nền để cả nhà cùng đi qua việc khó hơn.",
+    "shadow": "Muốn mọi chuyện ổn ngay dễ khiến một người ôm hết, thúc ép người khác hoặc dùng hòa khí bề mặt để che điều chưa giải quyết. Chờ đợi mà không phân lại trách nhiệm cũng chỉ kéo dài sự lệch nhịp. Nếp nhà không vững nhờ một người nhẫn nhịn vô hạn.",
+    "distilledWisdom": "Gia đình đổi khác khi những cam kết nhỏ trở thành nếp chung, không còn là lời nhắc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở lại điều gia đình thật sự cần giữ",
+      "interpretation": "Áp lực phải giống một gia đình lý tưởng có thể khiến mọi người chạy theo hình thức mà bỏ quên nhu cầu thật trong nhà. Khi thấy lịch sống, cách chăm lo hoặc kỳ vọng đang làm người thân xa nhau, quay lại với giá trị chung là điều chỉnh cần thiết, không phải thừa nhận thất bại."
+    },
+    {
+      "position": 2,
+      "title": "Nghe người thân nhắc điều mình chưa thấy",
+      "interpretation": "Người sống cùng thường nhận ra sớm một phần việc bị bỏ quên hoặc một cách cư xử đang làm không khí nặng nề. Lời nhắc đáng quý khi nó hướng về trách nhiệm chung. Tuy nhiên, vai vế và số đông không tự biến một ý kiến thành đúng; mỗi người vẫn cần được lắng nghe công bằng."
+    },
+    {
+      "position": 3,
+      "title": "Chưa thuận cách làm, khoan đẩy việc nhà đi tiếp",
+      "interpretation": "Một dự định chung khó bền khi phần việc, quyền quyết định và mức sẵn sàng giữa người thân còn lệch nhau. Cố hoàn tất cho kịp chỉ khiến người gánh nhiều thêm bực bội, người ít tiếng nói thêm xa cách. Làm rõ cách cùng chịu trách nhiệm quan trọng hơn vẻ êm xuôi trước mắt."
+    },
+    {
+      "position": 4,
+      "title": "Nói thật khó khăn trước khi nó thành oán giận",
+      "interpretation": "Khi một người đã quá sức, một khoản chung gây áp lực hoặc một ranh giới liên tục bị vượt qua, nói rõ từ sớm giúp cả nhà còn cơ hội điều chỉnh. Thành thật không phải trút giận. Nó cần đi cùng giới hạn cụ thể và sự sẵn lòng nghe phần khó của người khác."
+    },
+    {
+      "position": 5,
+      "title": "Chia nguồn lực để cả nhà cùng đứng vững",
+      "interpretation": "Người có nhiều thời gian, tiền bạc hoặc kinh nghiệm hơn có thể nâng đỡ việc chung, nhưng sự giúp đỡ cần làm trách nhiệm rõ hơn chứ không xóa trách nhiệm của người khác. Chia sẻ đúng mức giúp từng người trưởng thành; gánh thay kéo dài chỉ khiến nếp nhà phụ thuộc vào một người."
+    },
+    {
+      "position": 6,
+      "title": "Nhà vừa yên, đừng vội đặt thêm yêu cầu",
+      "interpretation": "Sau khi một việc khó vừa được thu xếp, mọi người cần thời gian để nếp mới trở nên tự nhiên. Liên tục nâng tiêu chuẩn hoặc mở thêm chuyện phải giải quyết dễ làm sự ổn định vừa có tan đi. Biết dừng giúp gia đình nhận ra điều nào thật sự đã tốt lên và điều nào còn cần thời gian."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "2.0"
+  }
+}

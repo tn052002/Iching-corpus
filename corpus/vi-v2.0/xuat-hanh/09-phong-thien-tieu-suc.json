@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chuẩn bị từng phần trước khi rời nơi quen",
+    "coreMeaning": "Một hành trình lớn được tạo nên từ nhiều điều nhỏ đã thu xếp: hiểu nơi đến, giữ giấy tờ cần thiết, dự liệu chi phí và biết ai có thể hỗ trợ. Khi chưa thể khởi hành, mỗi phần chuẩn bị đúng vẫn đưa bạn gần hơn tới khả năng tự chủ ở nơi mới. Đừng nhầm việc chưa lên đường với việc chưa tiến bộ.",
+    "shadow": "Nôn nóng muốn rời đi dễ khiến bạn xem nhẹ khác biệt ở nơi đến hoặc buộc lịch trình chạy trước mức sẵn sàng. Trì hoãn cũng không phải chuẩn bị nếu thông tin và nguồn lực vẫn không rõ hơn. Chuyến đi cần một nền thực tế, không chỉ cần khát vọng thay đổi chỗ đứng.",
+    "distilledWisdom": "Mỗi chuẩn bị nhỏ đều có ích khi nó giúp bạn tự xoay xở tốt hơn ở nơi đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở lại lộ trình phù hợp với mục đích chuyến đi",
+      "interpretation": "Một điểm đến hấp dẫn hoặc mong muốn đi giống người khác có thể kéo bạn xa khỏi lý do ban đầu. Khi chi phí, nghĩa vụ hoặc điều kiện thực tế không còn khớp, đổi về lộ trình phù hợp hơn là quyết định sáng suốt. Quay lại kế hoạch cũ không phải lùi bước nếu nó đưa hành trình về đúng mục đích."
+    },
+    {
+      "position": 2,
+      "title": "Nghe người hiểu nơi đến để sửa chuẩn bị",
+      "interpretation": "Người từng sống, làm việc hoặc đi qua nơi ấy có thể chỉ ra điều bạn chưa lường trước. Thông tin tốt giúp lịch trình, chi phí và cách hòa nhập thực tế hơn. Tuy vậy, kinh nghiệm của người khác chỉ là căn cứ tham khảo; bạn vẫn phải đối chiếu với nghĩa vụ và giới hạn của chính mình."
+    },
+    {
+      "position": 3,
+      "title": "Người đi cùng chưa thuận, khoan kéo dài hành trình",
+      "interpretation": "Khi lịch trình, cách chia chi phí hoặc trách nhiệm dọc đường còn gây xung đột, đi xa thêm chỉ làm bất đồng khó xử hơn. Cả nhóm cần thống nhất điều cốt lõi trước khi tiếp tục. Một điểm đến hấp dẫn không bù được việc người đi cùng không biết mình phải gánh phần nào."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ giới hạn để hành trình bớt rủi ro",
+      "interpretation": "Thành thật về mức chi trả, khả năng di chuyển, điều chưa biết và phần hỗ trợ cần có giúp người liên quan điều chỉnh kế hoạch. Giấu khó khăn vì sợ làm hỏng chuyến đi thường khiến tình thế khó xử hơn khi đã rời nơi quen. Lòng thành cần đi cùng thông tin và giới hạn cụ thể."
+    },
+    {
+      "position": 5,
+      "title": "Chia nguồn lực để người đi cùng đều vững",
+      "interpretation": "Người có nhiều kinh nghiệm, thời gian hoặc phương tiện hơn có thể giúp cả nhóm thu xếp hành trình. Sự hỗ trợ bền không làm một người cạn sức hay tước quyền tự lo của người khác. Chia sẻ tốt giúp mỗi người hiểu đường đi, trách nhiệm và cách tự xoay xở khi hoàn cảnh thay đổi."
+    },
+    {
+      "position": 6,
+      "title": "Đã đến nơi, đừng vội kéo hành trình xa thêm",
+      "interpretation": "Sau khi vừa tới nơi mới hoặc ổn định được bước đầu, ham muốn đi tiếp ngay dễ khiến bạn chưa kịp hiểu môi trường và thu xếp đời sống. Hãy để cơ thể, lịch sinh hoạt và các nghĩa vụ bắt kịp thay đổi. Một khoảng dừng đúng lúc giúp chặng đã đi tạo ra chỗ đứng thật."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "2.0"
+  }
+}
