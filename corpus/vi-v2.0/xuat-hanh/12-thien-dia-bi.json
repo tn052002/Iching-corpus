@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ phương hướng khi hành trình chưa thể thông",
+    "coreMeaning": "Có lúc mong muốn rời nơi quen không gặp được lộ trình, điều kiện nơi đến hoặc khả năng thích nghi thực tế. Cố đi chỉ để thoát cảm giác mắc kẹt có thể làm nguồn lực và sự chủ động hao mòn. Điều cần giữ là lý do thật của chuyến đi, giới hạn mình phải tôn trọng và sự chuẩn bị cần thiết, trong khi chấp nhận rằng một hành trình đúng vẫn có lúc chưa thể bắt đầu.",
+    "shadow": "Bế tắc nơi chốn dễ khiến bạn lý tưởng hóa bất kỳ điểm đến nào, hoặc xem việc ở lại là thất bại cá nhân. Ngược lại, sợ thay đổi có thể được ngụy trang thành thận trọng. Khi thông tin, nguồn lực và giới hạn chưa được nhìn rõ, cả lao đi lẫn đứng yên đều có thể chỉ là cách né quyết định thật.",
+    "distilledWisdom": "Chưa thể đi không có nghĩa mất hướng; điều quan trọng là đừng đi sai vì sốt ruột."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đi cùng người giúp bạn giữ đúng phương hướng",
+      "interpretation": "Khi hành trình gặp trở ngại, người đồng hành tốt cùng kiểm tra thông tin, chia trách nhiệm và giữ mục đích của chuyến đi. Một nhóm chỉ cùng bực tức với nơi cũ hoặc coi thường nơi đến dễ làm nhau mất phương hướng. Đồng lòng phải dựa trên sự chuẩn bị, không phải tâm lý chạy trốn chung."
+    },
+    {
+      "position": 2,
+      "title": "Đổi lộ trình mà không đánh mất lý do ra đi",
+      "interpretation": "Bạn có thể phải lùi thời điểm, chọn chặng khác hoặc thay cách ổn định ở nơi mới. Linh hoạt không có nghĩa chấp nhận điều trái với giới hạn và giá trị chỉ để được lên đường. Một lộ trình phù hợp vẫn phục vụ lý do chính đáng của hành trình, dù hình thức khác dự tính ban đầu."
+    },
+    {
+      "position": 3,
+      "title": "Thừa nhận phần chuẩn bị mình đã xem nhẹ",
+      "interpretation": "Trở ngại không phải lúc nào cũng do nơi đến hay người khác. Thông tin hời hợt, cam kết quá khả năng hoặc việc né tìm hiểu có thể góp phần làm hành trình tắc. Nhận phần sai giúp bạn sửa sự chuẩn bị mà không tự hạ thấp mình, đồng thời ngừng dùng hoàn cảnh để che một quyết định vội."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ lên đường khi đã có cơ sở thực tế",
+      "interpretation": "Một hành trình bắt đầu có nền khi lộ trình, nơi đến, nguồn lực và trách nhiệm liên quan đã đủ rõ. Cảm giác muốn thoát khỏi nơi cũ chưa phải điều kiện chính đáng để đi. Khi căn cứ thực tế hội đủ, quyết định di chuyển bớt phụ thuộc vào hy vọng và áp lực nhất thời."
+    },
+    {
+      "position": 5,
+      "title": "Khi hành trình thông lại, đừng bỏ quên điểm nghẽn",
+      "interpretation": "Một chặng thuận hoặc việc ổn định ban đầu chưa có nghĩa mọi khó khăn đã được giải quyết. Cách liên lạc, nguồn lực, nơi ở và khả năng hòa nhập từng tạo bế tắc vẫn cần được chăm. Nếu chỉ mừng vì đã di chuyển được, bạn dễ mang nguyên điểm yếu cũ sang hoàn cảnh mới."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra khi đường đi thực sự đã mở",
+      "interpretation": "Bế tắc của một hành trình có thể đổi khi lộ trình, điều kiện nơi đến hoặc khả năng thích nghi trở nên khác trước. Thời gian chờ tự nó không bảo đảm điều ấy. Sự chuẩn bị giúp bạn nhận ra cơ hội di chuyển có căn cứ mà không biến nó thành cam kết về an toàn hay kết quả nơi mới."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "2.0"
+  }
+}

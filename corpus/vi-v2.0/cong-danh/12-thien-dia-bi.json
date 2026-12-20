@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ chuẩn nghề nghiệp khi công việc không còn thông suốt",
+    "coreMeaning": "Có lúc năng lực không tạo được chuyển biến vì quyền hạn, thông tin và người thực hiện không còn gặp nhau. Cố chứng minh mình bằng cách ôm thêm việc hoặc đối đầu trực diện chỉ làm uy tín hao mòn. Điều cần giữ là chất lượng công việc, lời hứa có thể thực hiện và khả năng phân biệt giữa giới hạn của hoàn cảnh với phần trách nhiệm thật sự của mình.",
+    "shadow": "Bế tắc dễ khiến bạn hoặc tự phủ nhận năng lực, hoặc cho rằng mọi lỗi đều thuộc về hệ thống. Cả hai cách đều che mất điều cần nhìn: tiêu chuẩn nào đang bị đánh đổi, mối phối hợp nào đã đứt và phần việc nào bạn vẫn phải chịu trách nhiệm. Cố giữ vị thế bằng im lặng cũng là một dạng hao mòn.",
+    "distilledWisdom": "Khi đường tiến bị khóa, uy tín nằm ở điều bạn không chịu làm sai."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ đồng nghiệp cùng bảo vệ điều đúng",
+      "interpretation": "Trong môi trường thiếu thuận lợi, một vài người đáng tin giúp nhau giữ chuẩn nghề nghiệp và nói rõ sự thật. Sự liên kết ấy phải phục vụ công việc chung, không biến thành phe chống lại phần còn lại của tổ chức. Đồng hành có giá trị khi mỗi người giữ được phương hướng thay vì cùng nuôi bất mãn."
+    },
+    {
+      "position": 2,
+      "title": "Thích nghi với vai trò mà không hạ chuẩn nghề",
+      "interpretation": "Bạn có thể phải thu hẹp phạm vi, đổi cách phối hợp hoặc chấp nhận một giai đoạn ít được nhìn nhận. Đó không đồng nghĩa với làm sai để lấy lòng người có quyền. Sự linh hoạt bảo vệ khả năng làm việc; sự thỏa hiệp với điều thiếu chính đáng làm mất căn cứ của uy tín."
+    },
+    {
+      "position": 3,
+      "title": "Ngừng biện hộ cho phần việc mình đã làm sai",
+      "interpretation": "Một hệ thống tắc nghẽn không xóa trách nhiệm cá nhân. Nếu quyết định, cam kết hoặc cách ứng xử của bạn góp phần làm tình hình xấu đi, che giấu chỉ kéo dài vấn đề. Nhận lỗi đúng phần không làm bạn yếu thế; nó giữ lại khả năng sửa nghề và được người khác tin cậy."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ mở thay đổi khi đã có cơ sở chính đáng",
+      "interpretation": "Khi thẩm quyền, sự ủng hộ và mục tiêu chung bắt đầu hội đủ, thay đổi công việc mới có chỗ đứng. Hành động không nên dựa vào sự bức xúc riêng hoặc một lời hứa mơ hồ. Nền tảng chính đáng giúp người liên quan hiểu vì sao phải đổi và trách nhiệm của họ nằm ở đâu."
+    },
+    {
+      "position": 5,
+      "title": "Vừa ổn định lại càng phải sửa điểm nghẽn cũ",
+      "interpretation": "Một dự án chạy lại hoặc một đội ngũ tạm yên chưa có nghĩa bế tắc đã hết. Những đường thông tin từng đứt, vai trò từng mơ hồ và tiêu chuẩn từng bị bỏ qua cần được dựng lại. Nếu chỉ mừng vì áp lực giảm, công việc dễ quay về đúng cấu trúc đã tạo ra khủng hoảng."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra khi cục diện nghề nghiệp đã thực sự đổi",
+      "interpretation": "Bế tắc không kéo dài mãi, nhưng nó cũng không tự hết vì bạn đã chịu đựng đủ lâu. Cơ hội tiến lên chỉ đáng tin khi quyền hạn, nguồn lực hoặc cách phối hợp đã thay đổi thực tế. Sự chuẩn bị giúp bạn nhận ra lối mở mà không vội lặp lại cách làm từng thất bại."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "2.0"
+  }
+}

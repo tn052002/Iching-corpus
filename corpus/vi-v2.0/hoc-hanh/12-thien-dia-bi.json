@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ sự trung thực khi việc học không tiến",
+    "coreMeaning": "Có lúc nỗ lực không thành hiểu biết vì tài liệu, phương pháp, phản hồi và nền tảng của người học không nối được với nhau. Học lâu hơn bằng đúng cách cũ chỉ làm mệt thêm. Điều cần giữ là sự trung thực về chỗ chưa hiểu, khả năng kiểm chứng và những kiến thức nền còn chắc, thay vì dùng điểm số hay vẻ chăm chỉ để che một quá trình đang tắc.",
+    "shadow": "Bế tắc trong học tập dễ bị quy thành thiếu thông minh, hoặc được đổ hết cho người dạy và tài liệu. Hai cách đều làm người học mất cơ hội nhìn đúng điểm nghẽn. Khi xấu hổ khiến bạn giả vờ hiểu, kiến thức mới tiếp tục chồng lên phần nền rỗng và cảm giác cố gắng ngày càng xa năng lực thật.",
+    "distilledWisdom": "Khi chưa hiểu, giữ câu hỏi thật có ích hơn giữ vẻ ngoài tiến bộ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Học cùng người giữ tinh thần kiểm chứng",
+      "interpretation": "Khi việc học tắc, bạn học phù hợp giúp nhau đặt câu hỏi và giữ sự nghiêm túc. Một nhóm chỉ cùng than phiền hoặc cùng bảo vệ đáp án quen không tạo ra hiểu biết. Đồng hành đúng nghĩa khiến mỗi người bớt cô lập nhưng vẫn tự chịu trách nhiệm với điều mình hiểu và chưa hiểu."
+    },
+    {
+      "position": 2,
+      "title": "Đổi cách học mà không hạ chuẩn hiểu biết",
+      "interpretation": "Bạn có thể giảm tốc độ, thay nguồn hoặc quay lại phần căn bản khi phương pháp hiện tại không còn phù hợp. Linh hoạt không có nghĩa chấp nhận một lời giải chỉ vì nó dễ nhớ hay được nhiều người lặp lại. Cách học mới vẫn phải giúp kiến thức được giải thích, thực hành và kiểm chứng."
+    },
+    {
+      "position": 3,
+      "title": "Thừa nhận chỗ mình đã giả vờ hiểu",
+      "interpretation": "Xấu hổ vì không biết dễ dẫn đến việc chép lại kết luận, né phản hồi hoặc đổ lỗi cho đề bài. Che đậy không làm lỗ hổng biến mất. Nhận ra thói quen ấy giúp bạn quay về câu hỏi thật và sửa nền kiến thức, thay vì tiếp tục xây sự tự tin trên điều chưa nắm được."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ tiến tiếp khi đã có căn cứ học tập",
+      "interpretation": "Một bước mới có nền khi khái niệm chính đã được hiểu, nguồn dùng đủ đáng tin và cách luyện phù hợp với mục tiêu. Hứng thú hoặc áp lực hoàn thành chưa thay thế được những điều kiện ấy. Khi cơ sở đã rõ, việc tăng độ khó mới nối được kiến thức thay vì chồng thêm phần mơ hồ."
+    },
+    {
+      "position": 5,
+      "title": "Vừa hiểu lại phải sửa cách từng làm mình tắc",
+      "interpretation": "Một lần làm đúng hoặc một buổi học thông chưa chứng minh phương pháp đã vững. Lỗ hổng nền, cách ôn chỉ dựa vào trí nhớ và thói quen né câu khó vẫn cần được xử lý. Nếu chỉ tận hưởng cảm giác tiến bộ, bạn dễ quay lại đúng kiểu học đã tạo ra bế tắc."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra khi điểm nghẽn học tập đã đổi",
+      "interpretation": "Việc học có thể thông lại khi nền kiến thức, cách luyện hoặc nguồn phản hồi thực sự thay đổi. Nó không tự tiến chỉ vì bạn đã ngồi đủ lâu. Sự chuẩn bị và kiểm chứng giúp bạn nhận ra tiến bộ có thật, không biến một kết quả nhất thời thành lời bảo đảm về thi cử hay năng lực."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nhịp căn bản khi sinh hoạt mất cân bằng",
+    "coreMeaning": "Có giai đoạn công việc, nghỉ ngơi và nhu cầu tinh thần kéo theo những hướng không còn nâng đỡ nhau. Tăng kỷ luật hoặc cố chịu thêm chưa chắc làm nhịp sống thông lại nếu điều kiện gây quá tải vẫn giữ nguyên. Điều đáng giữ là khả năng nhận biết giới hạn, những khoảng nghỉ căn bản và sự trung thực về mức sức mình đang có, không suy diễn đó thành bệnh trạng.",
+    "shadow": "Khi sinh hoạt rối, bạn dễ trách mình thiếu ý chí rồi siết lịch mạnh hơn, hoặc đổ mọi khó chịu cho hoàn cảnh mà bỏ qua thói quen đang làm quá tải tăng lên. Cả hai đều tách bạn khỏi dấu hiệu quan sát được. Cố tỏ ra vẫn ổn có thể giữ hình ảnh, nhưng làm nhu cầu nghỉ ngơi khó được thừa nhận.",
+    "distilledWisdom": "Khi nhịp sống bị nghẽn, biết sức là nền tảng cần giữ trước mọi cố gắng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ở gần người tôn trọng giới hạn của bạn",
+      "interpretation": "Trong giai đoạn nhiều sức ép, người đồng hành tốt giúp bạn giữ nhịp căn bản và không xấu hổ vì cần nghỉ. Một nhóm cùng khoe chịu đựng hoặc phủ nhận giới hạn chỉ làm quá tải trở thành chuẩn chung. Sự nâng đỡ có ích giữ mỗi người có trách nhiệm với nhịp sống của chính mình."
+    },
+    {
+      "position": 2,
+      "title": "Điều chỉnh nhịp sống mà không bỏ qua giới hạn",
+      "interpretation": "Lịch sinh hoạt có thể cần co giãn theo hoàn cảnh, và một ngày lệch nhịp không phải thất bại. Nhưng thích nghi không đồng nghĩa ép mình vận hành mãi trong thiếu nghỉ ngơi hoặc sức ép kéo dài. Sự linh hoạt tốt giúp các nhu cầu còn chỗ gặp nhau; chịu đựng chỉ che điều đang mất cân bằng."
+    },
+    {
+      "position": 3,
+      "title": "Nhận phần mình trong nhịp sống đang rối",
+      "interpretation": "Hoàn cảnh gây sức ép là thật, nhưng một số lựa chọn của bạn vẫn có thể làm tình trạng nặng thêm: nhận quá nhiều, bỏ qua nghỉ ngơi hoặc không nói rõ giới hạn. Nhìn nhận điều ấy không phải trách cơ thể. Nó trả lại khả năng sửa phần thuộc về mình mà không phủ nhận điều kiện bên ngoài."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ tăng nhịp khi nền sinh hoạt đã đủ vững",
+      "interpretation": "Một giai đoạn nhẹ hơn có ý nghĩa khi thời gian nghỉ, mức gắng sức và các nhu cầu căn bản đã được sắp xếp thực tế. Cảm giác hứng khởi nhất thời chưa phải bằng chứng rằng bạn có thể nhận lại toàn bộ lịch cũ. Nền tảng rõ giúp hoạt động tăng lên mà không dựa vào việc phủ nhận giới hạn."
+    },
+    {
+      "position": 5,
+      "title": "Vừa lấy lại nhịp càng cần giữ nền nghỉ ngơi",
+      "interpretation": "Cảm giác cân bằng trở lại dễ khiến bạn lấp đầy lịch ngay lập tức. Những thói quen từng đẩy gắng sức và nghỉ ngơi xa nhau vẫn cần được nhận diện, còn khoảng hồi phục cần được bảo vệ. Nếu chỉ xem vài ngày thuận là trạng thái đã bền, nhịp cũ có thể sớm chiếm lại đời sống."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra khi điều kiện sinh hoạt đã đổi thật",
+      "interpretation": "Một nhịp sống bế tắc có thể chuyển khi lịch trình, sức ép hoặc khả năng tự điều chỉnh thực sự khác trước. Thời gian trôi qua không tự bảo đảm sự cân bằng. Quan sát những điều cụ thể giúp bạn nhận một lối mở mà không dự báo tình trạng sức khỏe hay vội quay lại mức gắng sức cũ."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "2.0"
+  }
+}
