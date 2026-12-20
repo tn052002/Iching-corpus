@@ -1,0 +1,23 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đưa dự định vào thực tế bằng ảnh hưởng bền bỉ",
+    "coreMeaning": "Một dự định không nhất thiết phải tiến bằng sức ép lớn. Lắng nghe người liên quan, đưa ý tưởng vào từng bước nhỏ và điều chỉnh theo phản hồi giúp kế hoạch thấm vào điều kiện thực tế. Sự mềm dẻo tạo đường cho việc khó được chấp nhận, nhưng chỉ có giá trị khi mục tiêu, quyền quyết định và giới hạn nguồn lực vẫn đủ rõ.",
+    "shadow": "Muốn mọi người ủng hộ dễ khiến bạn liên tục đổi phạm vi, thêm yêu cầu và trì hoãn lựa chọn khó. Khi kế hoạch trở thành tổng hợp của mọi mong muốn, không ai còn biết điều gì phải được bảo vệ. Đồng thuận bề mặt có thể che việc dự định đã mất hướng.",
+    "distilledWisdom": "Đi đường vòng vẫn cần biết mình đang đưa dự định đến đâu."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nghe đủ ý kiến rồi phải chọn hướng triển khai", "interpretation": "Phản hồi giúp kế hoạch nhìn thấy điểm mù, nhưng đổi mục tiêu sau mỗi cuộc trao đổi sẽ làm nguồn lực bị chia nhỏ. Khi điều kiện quyết định đã đủ rõ, hãy chọn một hướng có người chịu trách nhiệm và tiêu chí để xem xét. Do dự kéo dài cũng là một cách tiêu hao dự định."},
+    {"position": 2, "title": "Tìm nguyên nhân trì trệ trước khi đổi kế hoạch", "interpretation": "Một dự định chậm có thể do quyền quyết định mơ hồ, nguồn lực thiếu hoặc người liên quan chưa hiểu lợi ích. Đừng thay phân tích bằng suy đoán ai đang cản trở. Lần theo những điểm bàn giao, cam kết và dữ kiện thực tế sẽ cho thấy nút thắt nào cần được tháo."},
+    {"position": 3, "title": "Đừng nhượng bộ đến mức dự định mất lõi", "interpretation": "Thay phạm vi để phù hợp điều kiện là cần thiết, nhưng thêm mọi yêu cầu chỉ để tránh phản đối sẽ biến kế hoạch thành thứ không còn mục tiêu rõ. Mỗi nhượng bộ cần biết nó bảo vệ điều gì và lấy đi điều gì. Phần cốt lõi phải còn đủ để dự định đáng thực hiện."},
+    {"position": 4, "title": "Kết nối đúng người để tạo kết quả cụ thể", "interpretation": "Lắng nghe giúp bạn nhận ra ai có chuyên môn, nguồn lực và quyền quyết định cần thiết cho từng phần việc. Khi những năng lực ấy được nối bằng trách nhiệm rõ, kế hoạch có thể tạo kết quả mà một người không làm được. Hợp tác tốt được nhìn thấy trong đầu ra, không chỉ trong số người đồng ý."},
+    {"position": 5, "title": "Mọi thay đổi cần được chuẩn bị và theo dõi", "interpretation": "Đổi phạm vi, cách phối hợp hoặc điều kiện triển khai cần có lý do, người thực hiện và cách nhận biết tác động. Sau khi đổi, hãy nhìn vào kết quả và phản hồi để sửa phần chưa đúng. Một quyết định tốt chỉ thành thay đổi thật khi được theo đến lúc nó vận hành trong thực tế."},
+    {"position": 6, "title": "Áp lực bên ngoài không được lấy mất quyền chủ trì", "interpretation": "Nếu mỗi yêu cầu mới đều buộc kế hoạch nhường mục tiêu, nguồn lực và nguyên tắc ban đầu, bạn đang thực hiện dự định của người khác bằng phần mình phải gánh. Thích nghi đã mất ý nghĩa khi không còn quyền quyết định điều gì đáng tiếp tục, thu hẹp hoặc dừng lại."}
+  ],
+  "source": {"file": "57-thuan-ton.json", "reflectionQuestionId": 57, "editorialVersion": "2.0"}
+}

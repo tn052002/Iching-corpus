@@ -1,0 +1,23 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu sâu bằng cách học mềm dẻo nhưng có hướng",
+    "coreMeaning": "Kiến thức đi vào năng lực qua nhiều lần tiếp xúc, thực hành và sửa từng sai lệch nhỏ. Biết lắng nghe phản hồi và đổi cách tiếp cận giúp bạn chạm tới phần mình chưa hiểu mà không cần ép mọi thứ thành kết quả tức thì. Sự mềm dẻo có giá trị khi phục vụ một mục tiêu học rõ, không phải khi mỗi ý kiến mới đều kéo bạn sang một phương pháp khác.",
+    "shadow": "Sợ học sai hoặc bị đánh giá dễ khiến bạn liên tục đổi tài liệu, làm theo mọi lời khuyên và đồng ý với đáp án trước khi tự hiểu. Khi khả năng tự kiểm chứng bị thay bằng nhu cầu làm vừa lòng người hướng dẫn, việc học mất cả phương hướng lẫn tiếng nói riêng.",
+    "distilledWisdom": "Cách học có thể đổi; điều cần hiểu phải đủ rõ để dẫn đường."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Chọn một cách học và theo đủ lâu", "interpretation": "Thử nhiều phương pháp giúp bạn nhận ra điều phù hợp, nhưng đổi cách sau mỗi bài khó sẽ ngăn việc học tạo nền. Khi mục tiêu và mức hiện tại đã rõ, hãy giữ một cách luyện tập đủ lâu để thấy lỗi nào đang giảm và phần nào vẫn chưa hiểu."},
+    {"position": 2, "title": "Tìm nguyên nhân của lỗi bằng bằng chứng", "interpretation": "Một lỗi lặp lại có thể đến từ khái niệm chưa vững, cách luyện không phù hợp hoặc việc đọc đề thiếu chính xác. Đừng đoán mình thiếu năng khiếu hay đổ hết cho tài liệu. Đối chiếu quá trình làm và phản hồi giúp bạn tìm đúng mắt xích cần học lại."},
+    {"position": 3, "title": "Đừng đồng ý khi mình vẫn chưa hiểu", "interpretation": "Gật đầu trước lời giải hoặc làm đúng theo mẫu có thể giúp buổi học trôi qua êm, nhưng không tạo ra khả năng tự suy luận. Hãy giữ quyền hỏi lại, nêu chỗ chưa thuyết phục và thử giải theo cách của mình. Tôn trọng người dạy không đòi bạn từ bỏ phán đoán."},
+    {"position": 4, "title": "Kết nối điều đã học để giải quyết vấn đề", "interpretation": "Lắng nghe nhiều góc nhìn chỉ có giá trị khi bạn biết đưa chúng vào cùng một bài toán và phân định phần nào thực sự hữu ích. Khả năng phối hợp khái niệm, kỹ năng và phản hồi tạo ra kết quả sâu hơn việc thuộc từng mảnh riêng lẻ. Vận dụng là phép thử của sự hiểu."},
+    {"position": 5, "title": "Đổi phương pháp phải đi cùng việc theo dõi", "interpretation": "Một cách học mới cần trả lời rõ bạn muốn sửa lỗi nào, sẽ luyện ra sao và dấu hiệu nào cho thấy đã tiến bộ. Sau một thời gian đủ để quan sát, hãy giữ phần hiệu quả và sửa phần gây thêm rối. Thay phương pháp có mục đích khác với chạy theo cảm giác mới mẻ."},
+    {"position": 6, "title": "Đừng để kỳ vọng bên ngoài lấy mất hướng học", "interpretation": "Nếu điểm số, lời khen hoặc mong muốn của người khác liên tục quyết định bạn học gì và học thế nào, năng lực tự chọn hướng sẽ yếu dần. Thích nghi với yêu cầu là cần thiết, nhưng không nên đánh mất câu hỏi mình cần hiểu và nền tảng giúp mình tiếp tục học độc lập."}
+  ],
+  "source": {"file": "57-thuan-ton.json", "reflectionQuestionId": 57, "editorialVersion": "2.0"}
+}
