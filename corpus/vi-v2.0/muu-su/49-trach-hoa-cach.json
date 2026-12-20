@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi nền kế hoạch khi cách cũ không còn giải được việc",
+    "coreMeaning": "Có lúc một dự định không cần thêm nỗ lực mà cần đổi giả định, cách phối hợp hoặc mô hình thực hiện. Sự chuyển hướng sâu chỉ nên diễn ra khi vấn đề cũ đã được kiểm chứng, phương án thay thế đủ điều kiện và người cùng làm hiểu lý do. Đổi đúng thời cứu mục đích khỏi một cách làm đã hết hiệu lực.",
+    "shadow": "Một trở ngại dễ bị dùng làm cớ thay toàn bộ kế hoạch, còn công sức đã bỏ ra dễ khiến người ta bảo vệ cách làm dù bằng chứng liên tục chống lại nó. Đổi theo sốt ruột làm nguồn lực phân tán; giữ vì thể diện biến kiên định thành quán tính tốn kém.",
+    "distilledWisdom": "Giữ mục đích nếu còn đúng, nhưng đổi cách làm khi căn cứ đã thay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhìn thấy điểm nghẽn chưa đủ để xoay toàn bộ kế hoạch",
+      "interpretation": "Một bước triển khai không chạy cho thấy giả định cần được xem lại, nhưng chưa chắc cả dự định phải thay. Cần hiểu phần nào đang tạo giá trị, ai bị ảnh hưởng và phương án mới đòi hỏi điều kiện gì. Kiềm lại lúc này bảo vệ nguồn lực cho một thay đổi có căn cứ hơn."
+    },
+    {
+      "position": 2,
+      "title": "Đủ điều kiện rồi thì phải chuyển sang cách mới",
+      "interpretation": "Khi cách cũ nhiều lần không giải được việc, lựa chọn thay thế đã được thử và người thực hiện có đủ nguồn lực, trì hoãn chỉ làm dự định mất thêm thời gian. Quyết định chuyển hướng cần nêu rõ phần nào dừng, phần nào tiếp tục và tiêu chí nào sẽ kiểm chứng cách mới."
+    },
+    {
+      "position": 3,
+      "title": "Đừng xoay kế hoạch vì một lần gặp trở ngại",
+      "interpretation": "Một phản hồi xấu, một bước trễ hoặc một lần thử thất bại chưa đủ để kết luận mô hình sai. Nhưng khi nhiều bằng chứng độc lập cùng chỉ vào một giả định không còn đúng, giải thích tất cả là sự cố cũng là cố chấp. Chuyển hướng cần mẫu hình, không cần cơn hoảng."
+    },
+    {
+      "position": 4,
+      "title": "Lòng tin giúp người cùng làm chấp nhận chuyển hướng",
+      "interpretation": "Người khởi xướng có thể ra quyết định, nhưng không thể buộc người khác tin vào một kế hoạch mới bằng chức danh. Khi căn cứ, tác động và trách nhiệm được nói rõ, sự thay đổi có tính chính danh. Người cùng làm sẵn lòng góp sức vì hiểu việc, không chỉ vì phải tuân theo."
+    },
+    {
+      "position": 5,
+      "title": "Chuyển hướng thật phải hiện ra trong quyết định và nguồn lực",
+      "interpretation": "Một kế hoạch không đổi chỉ vì tài liệu dùng từ mới. Ưu tiên, ngân sách thời gian, quyền quyết và tiêu chí đánh giá phải cùng phản ánh hướng mới. Khi người dẫn dắt tự bỏ cách cũ và hành động nhất quán, đội ngũ có căn cứ để tin rằng chuyển đổi sẽ được theo đến cùng."
+    },
+    {
+      "position": 6,
+      "title": "Củng cố cách mới trước khi mở thêm vòng thay đổi",
+      "interpretation": "Sau khi chuyển hướng, người nắm ý tưởng có thể đã đổi sâu trong khi người thực hiện mới học thao tác mới. Tiếp tục thay mục tiêu và quy trình khiến bằng chứng không kịp hình thành. Cần ổn định trách nhiệm, nhịp làm và tiêu chí trước khi kết luận kế hoạch còn phải xoay lần nữa."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "2.0"
+  }
+}

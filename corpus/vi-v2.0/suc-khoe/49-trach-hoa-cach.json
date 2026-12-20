@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi nhịp sống khi nếp cũ không còn giúp bạn hồi sức",
+    "coreMeaning": "Giờ ngủ, mức gắng sức, cách nghỉ và những phần việc bạn nhận có lúc cần được sắp lại sâu hơn một điều chỉnh nhỏ. Sự thay đổi đáng làm khi nhịp cũ liên tục bào mòn năng lượng, cách mới phù hợp với đời sống thật và bạn có điều kiện duy trì. Mục tiêu là một nền nếp bền hơn, không phải một cuộc thử ý chí mới.",
+    "shadow": "Một ngày mệt chưa đủ để kết luận toàn bộ nếp sống sai, nhưng tình trạng quá tải lặp lại cũng không nên bị xem là chuyện phải quen. Đổi tất cả theo cảm hứng dễ tạo thêm sức ép; giữ nguyên vì sợ xáo trộn khiến thời gian nghỉ tiếp tục bị lấy mất.",
+    "distilledWisdom": "Thay nhịp sống khi nếp cũ liên tục lấy nhiều sức hơn nó bù lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một ngày mệt chưa đủ để đổi toàn bộ nếp sống",
+      "interpretation": "Cảm giác hụt sức đáng được lắng nghe, nhưng phản ứng tức thời thường chưa cho thấy phần nào của nhịp sống cần thay. Hãy nhìn vào lịch nghỉ, mức gắng sức và những nghĩa vụ đang chồng lên nhau qua thời gian. Chuẩn bị một cách mới khả thi quan trọng hơn khởi đầu thật quyết liệt."
+    },
+    {
+      "position": 2,
+      "title": "Khi nhịp cũ không còn bền, hãy bắt đầu đổi",
+      "interpretation": "Nếu quá tải lặp lại, khoảng nghỉ liên tục mất chỗ và một cách sắp xếp thực tế đã sẵn sàng, trì hoãn chỉ kéo dài sự hao mòn. Thay đổi nên đủ rõ để thời gian ngủ, nghỉ và giới hạn nhận việc được bảo vệ trong ngày thường, không chỉ trong vài hôm đầu."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đảo nếp sinh hoạt vì một lần xuống sức",
+      "interpretation": "Một hôm thiếu năng lượng có thể đến từ nhiều điều kiện nhất thời. Nhưng khi cùng một nhịp độ nhiều lần khiến bạn không kịp hồi sức, đó không còn là cảm giác thoáng qua. Cần dựa vào mẫu hình của đời sống để phân định phần phải đổi, thay vì chạy theo từng biến động."
+    },
+    {
+      "position": 4,
+      "title": "Tin vào giới hạn giúp bạn giữ được thay đổi",
+      "interpretation": "Một nếp sống mới khó bền nếu bạn vẫn xem nhu cầu nghỉ là điều phải xin phép hoặc chứng minh. Khi chính bạn tôn trọng giới hạn và người liên quan hiểu cách phân việc mới, thay đổi có chỗ đứng thực tế. Sự hỗ trợ đúng làm giảm sức ép, không giành quyền quyết thay bạn."
+    },
+    {
+      "position": 5,
+      "title": "Nếp mới phải hiện ra trong lịch sống thật",
+      "interpretation": "Nói sẽ sống cân bằng hơn không tạo ra thay đổi nếu giờ nghỉ vẫn bị lấp và mọi yêu cầu mới vẫn được nhận. Khi lịch sinh hoạt, cách phân sức và phản ứng trước quá tải cùng đổi nhất quán, bạn không cần dùng lời hứa để chứng minh mình đang chăm sóc bản thân."
+    },
+    {
+      "position": 6,
+      "title": "Giữ nhịp mới đủ lâu trước khi lại điều chỉnh",
+      "interpretation": "Sau một thay đổi lớn, vài thói quen đã thành nếp còn phần khác mới chỉ được làm theo lịch. Liên tục thay phương pháp khiến bạn không biết điều gì thực sự giúp hồi sức. Cần để một nhịp vừa sức vận hành ổn định trước khi quyết định có cần đổi thêm hay không."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi nếp nhà khi cách cũ không còn nâng đỡ mọi người",
+    "coreMeaning": "Nếp phân việc, quyền quyết và cách chăm nom trong nhà cần đổi khi hoàn cảnh mới khiến trật tự cũ không còn công bằng hoặc hữu dụng. Một thay đổi sâu phải tính đến người chịu tác động, khả năng thực hiện và lòng tin giữa các thế hệ. Vai vế có thể mở cuộc bàn bạc, nhưng không thay thế được sự đồng thuận cần thiết.",
+    "shadow": "Một lần bất hòa không đủ để xóa sạch nếp nhà; ngược lại, danh nghĩa truyền thống không thể biện minh cho cách sống đã nhiều lần làm một số người kiệt sức hoặc mất tiếng nói. Đổi vì giận gây chia rẽ, còn giữ chỉ để tránh khó nói khiến vấn đề cũ bám sâu hơn.",
+    "distilledWisdom": "Nếp nhà nên đổi khi hoàn cảnh đã khác và trách nhiệm được chia lại rõ ràng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhìn thấy bất ổn chưa đủ để đảo nếp nhà",
+      "interpretation": "Một việc bị bỏ sót hoặc một người than mệt cho thấy cần xem lại cách sống chung, nhưng chưa nói hết điều gì nên thay. Cần hiểu ai đang gánh việc, ai sẽ chịu tác động và phần nào của nếp cũ vẫn bảo vệ gia đình. Chuẩn bị kỹ giúp thay đổi không tạo thêm gánh nặng."
+    },
+    {
+      "position": 2,
+      "title": "Khi mọi người đã sẵn sàng, phải đổi cách sống chung",
+      "interpretation": "Nếu trách nhiệm cũ liên tục không còn phù hợp, người liên quan đã hiểu phần việc mới và điều kiện thực hiện đã có, trì hoãn chỉ giữ sự bất công lâu hơn. Một mốc chuyển rõ ràng giúp cả nhà biết từ đây quyền quyết, nghĩa vụ và cách hỗ trợ nhau thay đổi ra sao."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi luật nhà vì một cuộc cãi vã",
+      "interpretation": "Xung đột nhất thời thường làm ai cũng muốn đặt ra quy tắc mới có lợi cho mình. Cần nhìn xem cùng một bất cập có lặp lại qua nhiều tình huống và được nhiều người nhận thấy hay không. Khi bằng chứng đã đủ, tiếp tục gọi đó là chuyện nhỏ chỉ làm oán trách tích thêm."
+    },
+    {
+      "position": 4,
+      "title": "Được tin cậy mới có thể dẫn một thay đổi chung",
+      "interpretation": "Tuổi tác, thu nhập hoặc vai vế cho một người nhiều ảnh hưởng, nhưng không bảo đảm cách họ sắp xếp lại gia đình là công bằng. Lòng tin hình thành khi lý do được nói rõ, người ít tiếng nói được lắng nghe và người đề xuất cũng nhận phần trách nhiệm của mình."
+    },
+    {
+      "position": 5,
+      "title": "Nếp mới phải hiện ra trong việc làm hằng ngày",
+      "interpretation": "Nói rằng cả nhà sẽ công bằng hơn không đủ nếu việc chăm nom, quyền quyết và thời gian nghỉ vẫn dồn như cũ. Khi người có ảnh hưởng tự đổi thói quen, giữ thỏa thuận và chấp nhận được góp ý, mọi người mới có căn cứ tin rằng sự thay đổi là thật."
+    },
+    {
+      "position": 6,
+      "title": "Cho nếp mới thời gian ổn định trong gia đình",
+      "interpretation": "Sau khi phân lại trách nhiệm, có người đã hiểu tinh thần mới trong khi người khác chỉ mới làm theo lịch. Liên tục đổi quy tắc khiến cả nhà mệt vì thích nghi và không ai biết điều gì còn hiệu lực. Cần củng cố phần đã thống nhất trước khi mở thêm một thay đổi lớn."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "2.0"
+  }
+}

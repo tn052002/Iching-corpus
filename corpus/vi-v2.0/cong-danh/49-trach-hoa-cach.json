@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi cách làm khi cấu trúc cũ đã hết tác dụng",
+    "coreMeaning": "Một vai trò, quy trình hoặc cách tổ chức từng hữu ích có thể không còn đáp ứng công việc hiện tại. Thay đổi sâu chỉ chính đáng khi vấn đề đã rõ, phương án mới đủ sức vận hành và người chịu ảnh hưởng hiểu vì sao phải đổi. Uy tín nghề nghiệp không nằm ở việc luôn giữ nguyên, mà ở khả năng đổi đúng lúc và chịu trách nhiệm cho trật tự mới.",
+    "shadow": "Bất mãn với một quyết định dễ bị phóng thành nhu cầu thay cả hệ thống. Ngược lại, sự quen thuộc và quyền lợi cũ cũng có thể kéo dài một cách làm đã liên tục thất bại. Đổi quá sớm làm tập thể mất phương hướng; đổi quá muộn biến thận trọng thành né tránh trách nhiệm.",
+    "distilledWisdom": "Cải đổi công việc cần căn cứ, năng lực thực hiện và lòng tin."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thấy vấn đề chưa có nghĩa đã biết cách thay",
+      "interpretation": "Một quy trình chậm hoặc vai trò bất hợp lý đáng được xem xét, nhưng phản ứng đầu tiên thường chưa cho thấy cấu trúc thay thế. Cần hiểu công việc đang phụ thuộc vào ai, điều gì vẫn còn giá trị và hệ quả nếu tháo bỏ. Giữ lại lúc này là để chuẩn bị, không phải bảo vệ sự trì trệ."
+    },
+    {
+      "position": 2,
+      "title": "Điều kiện đã chín thì phải bắt đầu chuyển đổi",
+      "interpretation": "Khi vấn đề đã lặp lại, phương án mới có người làm, nguồn lực và sự đồng thuận cần thiết, trì hoãn chỉ làm chi phí tổ chức tăng thêm. Thận trọng đã hoàn thành vai trò của nó. Công việc cần một quyết định rõ để người liên quan biết điều gì kết thúc và điều gì bắt đầu."
+    },
+    {
+      "position": 3,
+      "title": "Đừng cải tổ chỉ vì một lần bất mãn",
+      "interpretation": "Một kỳ đánh giá không thuận, một dự án thất bại hoặc một xung đột chưa đủ để kết luận cả cách vận hành sai. Nhưng khi cùng một điểm nghẽn được nhiều người nhận thấy qua thời gian, phủ nhận nó cũng thiếu trách nhiệm. Quyết định đổi cần dựa trên mẫu hình, không dựa trên cơn giận."
+    },
+    {
+      "position": 4,
+      "title": "Uy tín khiến người khác cùng đi qua thay đổi",
+      "interpretation": "Quyền hạn có thể buộc mọi người tuân theo một sơ đồ mới, nhưng không tạo ra cam kết thật. Người dẫn dắt cần giải thích điều gì không còn phù hợp, lắng nghe tác động và phân trách nhiệm công bằng. Lòng tin biến cải tổ từ mệnh lệnh thành công việc chung có thể thực hiện."
+    },
+    {
+      "position": 5,
+      "title": "Thay đổi thật phải hiện ra trong cách lãnh đạo",
+      "interpretation": "Tuyên bố một nguyên tắc mới không có giá trị nếu cách giao việc, ghi nhận đóng góp và xử lý sai sót vẫn như cũ. Khi người có vị thế tự đổi quyết định và hành vi một cách nhất quán, tập thể có căn cứ để tin rằng cải tổ không chỉ là khẩu hiệu tạm thời."
+    },
+    {
+      "position": 6,
+      "title": "Trật tự mới cần thời gian trở thành nếp làm việc",
+      "interpretation": "Sau một cuộc cải tổ, người dẫn dắt có thể đã đổi sâu trong khi phần còn lại mới làm theo hình thức. Tiếp tục đảo cấu trúc liên tục khiến mọi người không kịp học cách vận hành mới. Lúc này cần củng cố trách nhiệm, tiêu chuẩn và phản hồi trước khi mở thêm một vòng thay đổi."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "2.0"
+  }
+}

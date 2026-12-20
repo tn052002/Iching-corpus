@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi cách tạo và dùng tiền khi nền cũ không còn hợp",
+    "coreMeaning": "Một nguồn thu, cách định giá hoặc nếp phân bổ tiền từng phù hợp có thể không còn đáp ứng nghĩa vụ hiện tại. Thay đổi sâu cần dựa trên dòng tiền thật, điều kiện chuyển đổi và khả năng duy trì cách mới. Đổi đúng lúc giúp công sức tiếp tục tạo giá trị; đổi theo hứng chỉ chuyển áp lực từ chỗ này sang chỗ khác.",
+    "shadow": "Một tháng khó khăn chưa đủ để phá bỏ toàn bộ cách kiếm và dùng tiền. Ngược lại, nhiều kỳ thiếu hụt, chi phí không còn được bù hoặc điều khoản liên tục gây thiệt hại không nên bị xem là biến động tạm thời. Cố giữ hay vội đổi đều nguy hiểm khi thiếu căn cứ.",
+    "distilledWisdom": "Đổi cách vận hành tiền khi bằng chứng và khả năng chuyển đổi cùng đủ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra bất ổn chưa đủ để đổi toàn bộ",
+      "interpretation": "Thu nhập giảm, chi phí tăng hoặc một thỏa thuận không thuận cần được làm rõ trước khi thay cấu trúc tài chính. Hãy phân biệt vấn đề nhất thời với phần đã mất khả năng tạo giá trị. Nếu chưa hiểu tiền đang vào, ra và mắc ở đâu, cách mới dễ lặp lại lỗi cũ."
+    },
+    {
+      "position": 2,
+      "title": "Khi phương án mới đã vững, đừng trì hoãn",
+      "interpretation": "Một cách tạo thu nhập hoặc phân bổ tiền đã nhiều lần không đáp ứng nghĩa vụ, trong khi lựa chọn thay thế đã được kiểm chứng và đủ nguồn lực thực hiện. Giữ nguyên lúc này không còn là an toàn. Chuyển đổi rõ ràng giúp các bên biết điều khoản và trách nhiệm mới của mình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi hướng tiền bạc vì một lần hụt",
+      "interpretation": "Một khoản thu chậm, một kỳ chi vượt dự tính hoặc một lần thương lượng thất bại chưa đủ để phủ nhận cả cách làm. Nhưng khi cùng một thiếu hụt lặp lại và nhiều dữ liệu cùng chỉ về một nguyên nhân, gọi đó là ngẫu nhiên chỉ kéo dài phần thiệt hại."
+    },
+    {
+      "position": 4,
+      "title": "Minh bạch tạo lòng tin cho thay đổi tài chính",
+      "interpretation": "Bạn có thể tự quyết một phần tiền của mình, nhưng nghĩa vụ chung, thỏa thuận làm ăn và phần quyền lợi của người khác không thể đổi chỉ bằng thông báo. Nêu rõ căn cứ, tác động và cách phân chia mới giúp thay đổi được chấp nhận vì hợp lý, không vì một bên đang nắm tiền."
+    },
+    {
+      "position": 5,
+      "title": "Cách dùng tiền mới phải thấy được trong hành vi",
+      "interpretation": "Nói sẽ kiểm soát chi phí, định giá công bằng hoặc bảo vệ dòng tiền không đủ tạo niềm tin. Hóa đơn, thỏa thuận, thời điểm thanh toán và cách thực hiện nghĩa vụ phải cùng phản ánh nguyên tắc mới. Sự nhất quán thực tế thuyết phục hơn mọi lời hứa cải thiện tài chính."
+    },
+    {
+      "position": 6,
+      "title": "Giữ ổn định cách mới trước khi lại thay đổi",
+      "interpretation": "Sau khi đổi nguồn thu, điều khoản hoặc cách phân bổ, một số người có thể mới chỉ làm theo bề ngoài. Thay tiếp quá nhanh làm mất khả năng so sánh và khiến nghĩa vụ liên tục xáo trộn. Cần để cách mới đi qua đủ chu kỳ thực tế rồi mới kết luận phần nào còn phải sửa."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "2.0"
+  }
+}
