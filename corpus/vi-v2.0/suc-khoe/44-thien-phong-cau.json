@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để thay đổi hấp dẫn chiếm cả nhịp sống",
+    "coreMeaning": "Một cách vận động, nghỉ ngơi hay sắp xếp ngày sống mới có thể đem lại cảm giác tươi mới ngoài dự tính. Trước khi để nó chi phối lịch sinh hoạt, cần xem mình có đủ thời gian, năng lượng và khả năng duy trì hay không. Điều hợp với bạn phải để lại chỗ cho hồi sức và trách nhiệm thường ngày, không chỉ tạo hứng khởi lúc bắt đầu.",
+    "shadow": "Một trải nghiệm dễ chịu ban đầu có thể khiến bạn tăng cường độ, thêm quy tắc hoặc bỏ qua giới hạn thực tế. Ngược lại, một lần lệch nhịp dễ thành lý do buông toàn bộ nền nếp. Khi sức hút hoặc thất vọng quyết định thay mình, chăm sóc bản thân biến thành một vòng cực đoan mới.",
+    "distilledWisdom": "Nếp sống mới chỉ đáng giữ khi nó còn chỗ cho nghỉ ngơi và duy trì được."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chặn một lần quá sức trước khi thành nếp",
+      "interpretation": "Một lần lấn giờ nghỉ, nhận thêm cam kết hoặc cố theo cường độ không phù hợp dễ được lặp lại như điều bình thường. Điều chỉnh ngay từ lần đầu giúp lịch sống không bị một ngoại lệ nhỏ chiếm dần. Giới hạn sớm thường nhẹ hơn việc phải tháo cả một chuỗi quá tải về sau."
+    },
+    {
+      "position": 2,
+      "title": "Thử nếp mới ở phạm vi đủ để quan sát",
+      "interpretation": "Một thay đổi sinh hoạt cần được đặt vào ngày thường trước khi biến thành mục tiêu lớn hoặc cam kết với nhiều người. Giữ quy mô nhỏ giúp bạn thấy nó ảnh hưởng thế nào đến giấc nghỉ, công việc và khả năng hồi sức. Sự chú ý quá sớm dễ khiến việc chăm mình thành màn phải chứng minh."
+    },
+    {
+      "position": 3,
+      "title": "Khoan ép tiếp khi nhịp sống đang giằng co",
+      "interpretation": "Bạn có thể rất thích một nếp mới nhưng lịch thực tế lại không còn chỗ để duy trì nó. Bỏ thì tiếc mà cố theo lại thêm sức ép là dấu hiệu cần xem lại mức độ và thời điểm. Không phải điều tốt nào cũng phải được đưa thật sâu vào đời sống ngay lúc này."
+    },
+    {
+      "position": 4,
+      "title": "Khoảng nghỉ bị bỏ quên không thể giành lại vội",
+      "interpretation": "Khi thời gian nghỉ và chăm sóc bản thân liên tục bị xem là phần có thể cắt, đến lúc quá tải bạn dễ muốn bù bằng một đợt thay đổi cực mạnh. Sự nóng vội ấy thường tạo thêm một yêu cầu phải hoàn thành. Nhìn lại cách lịch sống đã chiếm mất khoảng hồi sức hữu ích hơn việc ép mình phục hồi thật nhanh."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nền sinh hoạt để đón khoảng thảnh thơi",
+      "interpretation": "Bạn không thể ra lệnh cho công việc lắng xuống hay một khoảng nghỉ xuất hiện đúng lúc. Điều có thể chuẩn bị là nếp ăn, nghỉ, vận động và phân việc đủ ổn để tận dụng những khoảng nhẹ đi khi chúng đến. Nền sinh hoạt vững giúp cơ hội hồi sức không bị nghĩa vụ mới lấp ngay."
+    },
+    {
+      "position": 6,
+      "title": "Dừng cách phối hợp chỉ còn gây thêm căng thẳng",
+      "interpretation": "Có những cách cùng nhau vận động, nghỉ ngơi hoặc giữ lịch đã tới lúc mọi trao đổi chỉ tạo thêm áp lực. Nếu hai bên không còn lắng nghe giới hạn của nhau, bạn có thể dừng việc phối hợp mà không quy kết hay tự trách. Không phải lời rủ nào cũng cần trở thành một cam kết lâu dài."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "2.0"
+  }
+}

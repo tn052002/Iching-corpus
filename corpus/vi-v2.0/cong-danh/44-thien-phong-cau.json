@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đón cơ hội mới mà không trao quyền quá sớm",
+    "coreMeaning": "Một lời mời, người cộng tác hay ảnh hưởng mới có thể mở ra hướng nghề nghiệp bạn chưa từng tính tới. Hãy nhìn rõ năng lực, trách nhiệm và cách nó tác động đến uy tín trước khi cho phép cơ hội ấy định hình vai trò của mình. Điều xuất hiện đúng lúc đáng được tìm hiểu, nhưng sức hút ban đầu chưa đủ làm căn cứ cho một cam kết lâu dài.",
+    "shadow": "Một cơ hội bất ngờ dễ được nhầm với sự công nhận mà bạn đã chờ đợi. Vì muốn nắm lấy nó, bạn có thể bỏ qua quyền hạn mơ hồ, trách nhiệm mất cân đối hoặc cách làm trái với tiêu chuẩn nghề nghiệp. Điều bước vào rất nhanh cũng có thể chi phối công việc lâu hơn dự tính.",
+    "distilledWisdom": "Cơ hội nghề nghiệp đáng nhận phải đứng vững sau khi trách nhiệm và giới hạn được làm rõ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chặn ngoại lệ nhỏ trước khi nó thành thông lệ",
+      "interpretation": "Một lần nhận việc ngoài vai trò, bỏ qua quy trình hay im lặng trước cách cư xử không phù hợp dễ trở thành điều mọi người mặc nhiên chờ đợi. Đặt giới hạn ngay từ đầu giúp bạn bảo vệ trách nhiệm chính và uy tín của mình trước khi sự nhượng bộ nhỏ biến thành nghĩa vụ khó rút."
+    },
+    {
+      "position": 2,
+      "title": "Giữ ý tưởng mới trong phạm vi đủ để kiểm chứng",
+      "interpretation": "Một đề xuất còn non cần được làm rõ với đúng người chịu trách nhiệm trước khi đưa ra cả tập thể. Công bố quá sớm dễ kéo theo kỳ vọng, tranh công hoặc phản đối khi cách làm chưa đứng vững. Giữ phạm vi hẹp lúc đầu là để thử chất lượng, không phải giấu đóng góp."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiến chỉ vì một vai trò đang hấp dẫn",
+      "interpretation": "Bạn có thể bị cuốn vào một vị trí hoặc mối hợp tác nhưng đồng thời nhận ra trách nhiệm của nó không thật sự phù hợp. Khi tiến cũng vướng mà lùi cũng tiếc, đừng để sức hút quyết định thay mình. Làm rõ điều không thể thỏa hiệp trước khi nhận thêm cam kết."
+    },
+    {
+      "position": 4,
+      "title": "Cơ hội bị bỏ quên không thể giành lại bằng áp lực",
+      "interpretation": "Một cộng sự, lời mời hay nguồn tín nhiệm có thể rời đi khi bạn xem sự hiện diện của họ là điều đương nhiên. Đến lúc nhận ra giá trị, thúc ép hoặc viện quyền hạn để kéo họ trở lại chỉ làm tình thế xấu hơn. Hãy nhìn thẳng phần mình đã không nuôi dưỡng và tôn trọng lựa chọn còn lại."
+    },
+    {
+      "position": 5,
+      "title": "Giữ thực lực để nhận ra cơ hội đúng thời",
+      "interpretation": "Bạn không thể ra lệnh cho một vị trí phù hợp hay người cộng tác giỏi xuất hiện đúng lúc. Điều có thể chuẩn bị là năng lực, chữ tín và cách làm việc khiến cơ hội ấy có chỗ để phát triển khi đến. Đừng đánh đổi phẩm chất nghề nghiệp chỉ để buộc cánh cửa mở sớm hơn."
+    },
+    {
+      "position": 6,
+      "title": "Khép lại cuộc phối hợp chỉ còn va chạm",
+      "interpretation": "Có những quan hệ công việc đã tới lúc mọi trao đổi đều thành phòng thủ và không bên nào còn nghe được điều cần làm. Nếu không còn nền để phối hợp, bạn có thể chốt trách nhiệm, bàn giao rõ và dừng lại mà không bêu xấu hay quy kết con người. Không phải cuộc gặp nào cũng phải thành đồng hành lâu dài."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "2.0"
+  }
+}

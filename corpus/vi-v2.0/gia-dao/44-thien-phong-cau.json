@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Xem điều mới sẽ thay đổi nếp nhà ra sao",
+    "coreMeaning": "Một người, nhu cầu hay cách sống mới có thể bước vào và làm gia đình phong phú hơn. Trước khi để nó thành một phần của nếp chung, cần nhìn rõ ai được nâng đỡ, ai phải gánh thêm và giới hạn nào phải được tôn trọng. Điều mới đáng đón nhận khi tạo được chỗ cho nhiều người cùng sống, không khi sức hút của nó lấn át tiếng nói trong nhà.",
+    "shadow": "Vì muốn giữ hòa khí hoặc chiều lòng một người, cả nhà dễ cho phép một ngoại lệ nhỏ trở thành quyền mặc định. Ngược lại, sợ xáo trộn cũng có thể khiến mọi ảnh hưởng mới bị từ chối trước khi được hiểu. Cả buông lỏng lẫn khép kín đều làm nếp nhà mất khả năng phân định.",
+    "distilledWisdom": "Điều bước vào gia đình phải tôn trọng trách nhiệm chung và khoảng riêng của từng người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đặt giới hạn khi ngoại lệ trong nhà còn nhỏ",
+      "interpretation": "Một lần làm thay phần việc, chấp nhận sự can dự quá sâu hoặc bỏ qua cách nói thiếu tôn trọng dễ trở thành lệ chung. Nói rõ trách nhiệm và khoảng riêng ngay từ đầu giúp mọi người biết điều gì có thể trông đợi ở nhau. Giới hạn muộn thường phải sửa cả một nếp đã hình thành."
+    },
+    {
+      "position": 2,
+      "title": "Giữ chuyện mới trong đúng vòng trách nhiệm",
+      "interpretation": "Một thay đổi hoặc bất đồng trong nhà cần được những người trực tiếp liên quan hiểu rõ trước khi kể rộng hay kéo thêm tiếng nói bên ngoài. Sự chú ý quá sớm dễ làm vấn đề thành chuyện thể diện. Giữ phạm vi phù hợp giúp gia đình tìm cách sống chung trước khi người khác định nghĩa câu chuyện thay mình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng ép cả nhà theo một thay đổi hấp dẫn",
+      "interpretation": "Một nếp sống hoặc đề nghị mới có thể khiến bạn rất muốn tiến lên trong khi người thân chưa nhìn thấy chỗ của mình trong đó. Khi bỏ thì tiếc mà làm ngay lại vướng, cần nghe phần trách nhiệm và giới hạn của từng người. Sức hút của ý tưởng không thay thế được mức sẵn sàng chung."
+    },
+    {
+      "position": 4,
+      "title": "Tình thân bị lãng quên không trở lại vì đòi hỏi",
+      "interpretation": "Một người thân có thể dần giữ khoảng cách khi sự hiện diện và đóng góp của họ bị xem là đương nhiên. Đến lúc nhận ra khoảng trống, viện vai vế hoặc gây áp lực để họ gần lại chỉ làm mất thêm lòng tin. Cần nhìn lại điều đã không được chăm sóc trước khi mong kết nối được phục hồi."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nếp công bằng để đón thay đổi đúng lúc",
+      "interpretation": "Bạn không thể sắp đặt lúc một người sẵn sàng trở về, mở lòng hay nhận trách nhiệm mới. Điều có thể gây dựng là cách sống công bằng, biết lắng nghe và giữ lời để cơ hội kết nối có nền khi xuất hiện. Một nếp nhà vững không ra lệnh cho tình thân, nhưng biết tạo chỗ cho nó."
+    },
+    {
+      "position": 6,
+      "title": "Dừng cuộc nói chuyện chỉ còn làm nhau tổn thương",
+      "interpretation": "Có lúc mọi cuộc tiếp xúc giữa người thân chỉ còn là phòng thủ và va chạm. Tạm khép một cuộc nói chuyện hoặc giữ khoảng cách rõ có thể ngăn tổn thương tăng thêm mà không phủ nhận toàn bộ tình thân. Dừng đúng lúc khác với trừng phạt; nó giữ lại khả năng cư xử có giới hạn và trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "2.0"
+  }
+}
