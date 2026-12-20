@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nguyên tắc tiền bạc khi nguồn xoay xở cạn dần",
+    "coreMeaning": "Có lúc thu nhập, tiền dự phòng hoặc khả năng xoay xở không còn đủ cho những nghĩa vụ đang có. Hoàn cảnh hạn hẹp đòi hỏi nhìn thẳng vào giá trị thật, chi phí thật và phần trách nhiệm còn gánh được. Khi lời hứa không tạo thêm nguồn lực, sự rõ ràng trong trao đổi và kỷ luật với giới hạn quan trọng hơn vẻ đầy đủ bên ngoài.",
+    "shadow": "Áp lực kéo dài dễ khiến bạn xem một lối kiếm tiền thiếu căn cứ là cứu cánh, nhận thêm nghĩa vụ để giữ thể diện hoặc tin rằng mình vĩnh viễn không còn lựa chọn. Sự khẩn cấp làm mờ phán đoán sẽ thu hẹp nguồn lực nhiều hơn.",
+    "distilledWisdom": "Khi tiền ít đường xoay, sự rõ ràng giữ bạn khỏi trả giá thêm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thiếu hụt kéo dài dễ khiến mọi lựa chọn trông như ngõ cụt",
+      "interpretation": "Một thời gian thu nhập giảm hoặc nghĩa vụ dồn lại có thể khiến bạn không còn nhìn thấy cách sắp xếp khác. Tầm nhìn bị thu hẹp là rủi ro riêng của áp lực tiền bạc: quyết định vội để thoát cảm giác bế tắc thường làm mất thêm khả năng xoay xở."
+    },
+    {
+      "position": 2,
+      "title": "Có tiền vào vẫn có thể không còn khoảng tự do",
+      "interpretation": "Thu nhập đều hoặc tài sản sẵn có không có nghĩa bạn đang rộng đường lựa chọn. Nghĩa vụ, kỳ vọng và chi phí duy trì vẻ ổn định có thể chiếm hết phần linh hoạt. Một nguồn tiền mới chỉ hữu ích khi điều kiện đi kèm không làm gánh nặng sâu hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận một thỏa thuận mờ chỉ vì đang cần lối ra",
+      "interpretation": "Khi sức ép tăng, một lời hứa trả tiền, hợp tác hoặc hỗ trợ thiếu căn cứ dễ được xem như chỗ dựa. Nhu cầu trước mắt không làm điều khoản mơ hồ trở nên đáng tin. Phần nghĩa vụ và khả năng thực hiện vẫn phải rõ trước khi trao nguồn lực."
+    },
+    {
+      "position": 4,
+      "title": "Tài sản và thể diện có thể làm việc điều chỉnh chậm lại",
+      "interpretation": "Một khoản đã bỏ ra, mức sống đang giữ hoặc cam kết tài chính cũ có thể níu bạn vào cách phân bổ không còn phù hợp. Việc thay đổi thường chậm vì còn người và nghĩa vụ liên quan. Chậm rút gọn vẫn tốt hơn tiếp tục chi chỉ để bảo vệ hình ảnh."
+    },
+    {
+      "position": 5,
+      "title": "Khả năng chi trả không sửa được lòng tin đã mất",
+      "interpretation": "Tiền trong tay không đủ giải quyết một quan hệ trao đổi khi cam kết, chất lượng hoặc cách phân chia trách nhiệm đã mất độ tin cậy. Chi thêm chỉ che vấn đề trong ngắn hạn. Nền tảng phải được dựng lại bằng giá trị thực, điều khoản rõ và nghĩa vụ được thực hiện."
+    },
+    {
+      "position": 6,
+      "title": "Sợ mất thêm dễ giữ bạn trong một gánh nặng quen thuộc",
+      "interpretation": "Sau một lần thiệt hại, bạn dễ xem mọi thay đổi về nguồn thu hoặc cách chi tiêu đều nguy hiểm. Nhưng giữ nguyên một sắp xếp không còn chịu nổi chỉ vì sợ quyết định mới cũng kéo dài bất ổn. Cần tách tổn thất đã qua khỏi điều kiện đang có."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "2.0"
+  }
+}

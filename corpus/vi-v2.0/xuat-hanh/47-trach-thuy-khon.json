@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ phương hướng khi việc rời đi bị thu hẹp",
+    "coreMeaning": "Có lúc tiền bạc, lịch trình, chỗ ở hoặc sự hỗ trợ tại nơi đến đều không đủ cho hành trình như dự tính. Hoàn cảnh ấy không tự quyết định bạn phải đi hay ở, nhưng buộc bạn nhìn rõ điều kiện thực và phần ràng buộc còn có. Khi lời trấn an không tạo thêm nền, phương hướng nằm ở sự chuẩn bị trung thực và khả năng không đánh đổi an toàn để thoát cảm giác mắc kẹt.",
+    "shadow": "Sốt ruột muốn rời chỗ cũ dễ khiến bạn tin một đầu mối thiếu tin cậy, xem mọi trì hoãn là thất bại hoặc ở lại nơi chông chênh chỉ vì sợ một lần xáo trộn khác. Cả vội đi lẫn sợ đi đều có thể làm lựa chọn hẹp hơn.",
+    "distilledWisdom": "Khi đường đi hẹp lại, phương hướng cần dựa vào điều kiện thật, không vào nôn nóng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trắc trở kéo dài dễ làm mọi nơi đến trông như ngõ cụt",
+      "interpretation": "Nhiều lần hoãn, đổi lịch hoặc không thu xếp được chỗ ở có thể khiến bạn tin rằng không còn hành trình nào khả thi. Một tuyến đường bị chặn không đại diện cho mọi lựa chọn. Cần tách khó khăn hiện tại khỏi kết luận về toàn bộ việc rời đi."
+    },
+    {
+      "position": 2,
+      "title": "Đủ tiền và chỗ ở vẫn có thể thiếu tự do di chuyển",
+      "interpretation": "Vé, nơi ở hoặc điều kiện vật chất có thể sẵn trong khi nghĩa vụ và quy định khiến bạn chưa thật sự chủ động. Một cơ hội đến nơi mới không giải phóng tình thế nếu nó thêm ràng buộc mà không làm rõ lịch trình, trách nhiệm và quyền lựa chọn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nương vào một đầu mối thiếu tin cậy vì muốn đi nhanh",
+      "interpretation": "Khi cần rời đi gấp, một lời hứa đón tiếp, chỗ ở hoặc sắp xếp chưa được kiểm chứng dễ trở thành cứu cánh. Sự thuận tiện không bảo đảm nơi dựa ấy phù hợp. Điều kiện, trách nhiệm và cách liên lạc cần rõ trước khi giao phần chủ động."
+    },
+    {
+      "position": 4,
+      "title": "Tài sản và cam kết cũ có thể làm ngày rời đi đến chậm",
+      "interpretation": "Chỗ ở đang giữ, vai trò phải bàn giao hoặc lời hứa với người khác có thể khiến hành trình không thể diễn ra theo nhịp mong muốn. Chậm để tháo ràng buộc không phải từ bỏ hướng đi. Nó giúp việc rời nơi quen không đẩy trách nhiệm sang người khác."
+    },
+    {
+      "position": 5,
+      "title": "Giấy tờ và vị thế không tự tạo ra chỗ đứng nơi mới",
+      "interpretation": "Bạn có thể đủ điều kiện để đến mà vẫn bất lực trước sự xa lạ, thiếu kết nối hoặc nếp sống chưa ổn định. Quyền được hiện diện không thay cho khả năng hòa nhập. Chỗ đứng được gây dựng qua quan hệ đáng tin, trách nhiệm rõ và hiểu biết về nơi đến."
+    },
+    {
+      "position": 6,
+      "title": "Sợ xáo trộn có thể giữ bạn ở nơi không còn vững",
+      "interpretation": "Sau một hành trình khó, mọi lần chuyển chỗ tiếp theo đều dễ mang dáng vẻ nguy hiểm. Nhưng ở lại chỉ vì sợ thay đổi không bảo đảm đời sống ổn định hơn. Cần phân biệt nguy cơ thực tế của nơi đến với nỗi sợ còn lại từ trải nghiệm cũ."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lòng tự trọng khi tình cảm trở nên chật hẹp",
+    "coreMeaning": "Có lúc sự lắng nghe, tin cậy và những cách gần nhau quen thuộc đều không còn nuôi được mối quan hệ. Khi ấy, nói nhiều hơn chưa chắc tạo ra kết nối; điều cần giữ là sự thành thật, tự nguyện và ranh giới của cả hai người. Tình cảm chỉ còn ý nghĩa khi hoàn cảnh khó không buộc một bên phản bội chính mình để được ở lại.",
+    "shadow": "Sợ cô độc dễ khiến bạn bám vào một người không đáng tin, xem im lặng là bằng chứng mình không xứng đáng được yêu hoặc chịu đựng điều làm tổn hại chỉ để giữ quan hệ. Nỗi sợ bên trong khi ấy trở thành phần vây hãm mạnh nhất.",
+    "distilledWisdom": "Tình cảm không đáng giữ bằng cái giá là lòng tự trọng và quyền lựa chọn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tổn thương kéo dài dễ làm bạn không còn thấy người đáng tin",
+      "interpretation": "Những lần bị từ chối hoặc không được lắng nghe có thể khiến bạn kết luận rằng mọi kết nối rồi cũng bế tắc. Kinh nghiệm cũ đáng được ghi nhận, nhưng nếu nó quyết định cách nhìn mọi người mới, nỗi đau đã thay hoàn cảnh lựa chọn thay bạn."
+    },
+    {
+      "position": 2,
+      "title": "Một mối quan hệ đủ đầy vẫn có thể thiếu tự do",
+      "interpretation": "Sự chăm sóc, cam kết hoặc hình thức ổn định có thể hiện diện trong khi kỳ vọng khiến một người không còn nói được điều mình thật sự muốn. Một cột mốc mới không giải quyết sự ngột ngạt nếu quyền lựa chọn và ranh giới vẫn không được tôn trọng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chọn một người thiếu tin cậy chỉ vì sợ một mình",
+      "interpretation": "Cảm giác trống vắng dễ biến sự chú ý nhất thời thành chỗ dựa tưởng tượng. Nếu lời nói và hành động không nhất quán, sự gần gũi không tạo thành an toàn. Nương vào một kết nối thiếu tin cậy chỉ làm nỗi cô độc khó gọi tên hơn."
+    },
+    {
+      "position": 4,
+      "title": "Lịch sử chung có thể làm cuộc nói thật đến chậm",
+      "interpretation": "Thời gian đã gắn bó, lời hứa cũ hoặc cách người khác nhìn hai bạn có thể khiến một cuộc trao đổi cần thiết bị trì hoãn. Trân trọng quá khứ không đòi hỏi phủ nhận điều đang sai. Mỗi ràng buộc cần được nhìn rõ trước khi hai người quyết định phần tiếp theo."
+    },
+    {
+      "position": 5,
+      "title": "Nỗ lực và vị thế không thể buộc lòng tin quay lại",
+      "interpretation": "Một người có thể cho nhiều hơn, quyết định nhiều hơn hoặc cố kiểm soát hoàn cảnh mà vẫn không khôi phục được sự gần gũi. Lòng tin không trở lại bằng quyền lực hay món nợ tình cảm. Nó chỉ có nền khi cả hai tự nguyện lắng nghe và chịu trách nhiệm."
+    },
+    {
+      "position": 6,
+      "title": "Sợ thất vọng có thể giữ bạn trong cô đơn quen thuộc",
+      "interpretation": "Sau nhiều hụt hẫng, mở lòng hay nói rõ nhu cầu đều dễ bị xem là nguy hiểm. Nhưng ở mãi trong một kết nối lưng chừng chỉ vì sợ thay đổi không làm sự bất an biến mất. Cần phân biệt dấu hiệu thiếu tôn trọng với nỗi sợ đang lặp lại quá khứ."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "2.0"
+  }
+}

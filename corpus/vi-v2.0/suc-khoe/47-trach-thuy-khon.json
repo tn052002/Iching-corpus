@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nhịp sống căn bản khi năng lượng trở nên hạn hẹp",
+    "coreMeaning": "Có lúc thời gian nghỉ, năng lượng và khoảng trống tinh thần đều ít hơn điều đời sống đang đòi hỏi. Khi ấy, cố thể hiện mình vẫn ổn không tạo thêm sức bền. Điều quan trọng là nhận đúng giới hạn, giữ những nếp căn bản còn làm được và không lấy kỳ vọng bên ngoài làm lý do để tiếp tục tiêu hao mình.",
+    "shadow": "Mệt mỏi kéo dài dễ khiến bạn tin rằng không còn nhịp nào khác, dựa vào một thói quen làm mình kiệt sức hoặc cố quá mức để không bị xem là yếu. Khi mọi lựa chọn bị nhìn qua sức ép, chính nỗi sợ dừng lại làm đời sống chật hơn.",
+    "distilledWisdom": "Khi năng lượng ít, biết giới hạn giúp phần còn lại được dùng đúng chỗ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Quá tải kéo dài dễ làm bạn không còn thấy nhịp vừa sức",
+      "interpretation": "Một thời gian thiếu nghỉ hoặc chịu nhiều sức ép có thể khiến bạn tin rằng ngày nào cũng chỉ còn cách cố qua. Cảm giác ấy thu hẹp tầm nhìn. Giới hạn của hiện tại không có nghĩa mọi cách sắp xếp thời gian và năng lượng đều đã hết."
+    },
+    {
+      "position": 2,
+      "title": "Đời sống đủ tiện nghi vẫn có thể thiếu khoảng nghỉ",
+      "interpretation": "Điều kiện vật chất đầy đủ không tự tạo ra một nhịp sống dễ chịu. Trách nhiệm, lịch hẹn và mong đợi có thể chiếm hết thời gian hồi sức. Thêm một hoạt động chăm sóc bản thân cũng không giúp nếu nó lại trở thành nghĩa vụ phải hoàn thành."
+    },
+    {
+      "position": 3,
+      "title": "Đừng bám vào một nếp quen đang làm mình kiệt sức",
+      "interpretation": "Khi đã mệt, bạn dễ chọn cách sinh hoạt gần tay hoặc quen thuộc chỉ vì không còn sức cân nhắc. Nhưng một lịch đều không có nghĩa đó là chỗ dựa tốt. Nếp phù hợp phải chừa chỗ cho nghỉ ngơi và giới hạn thật của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Hình ảnh mạnh mẽ có thể làm việc giảm tải đến chậm",
+      "interpretation": "Vai trò phải gánh, lời hứa đã nhận hoặc thói quen luôn tỏ ra ổn có thể khiến bạn chậm bớt việc dù biết nhịp hiện tại không bền. Giảm tải từng phần vẫn là thay đổi có giá trị. Trách nhiệm không đòi hỏi phủ nhận mức năng lượng thật."
+    },
+    {
+      "position": 5,
+      "title": "Kiểm soát lịch trình không bảo đảm bạn còn sức duy trì",
+      "interpretation": "Bạn có thể sắp xếp mọi việc rất chặt mà vẫn cảm thấy năng lượng không theo kịp. Thêm kỷ luật không giải quyết được một nhịp sống đã mất khoảng hồi sức. Nền tảng cần được dựng lại từ ưu tiên rõ, giới hạn được tôn trọng và hỗ trợ phù hợp."
+    },
+    {
+      "position": 6,
+      "title": "Sợ chậm lại có thể giữ bạn trong nhịp sống chông chênh",
+      "interpretation": "Sau khi đã quen với sức ép, nghỉ bớt hoặc đổi nhịp dễ tạo cảm giác mình sẽ tụt lại. Nhưng tiếp tục chỉ vì sợ mất đà không làm sự bất ổn biến mất. Cần phân biệt nhu cầu thật của đời sống với nỗi sợ không theo kịp."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "2.0"
+  }
+}

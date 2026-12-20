@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ sự trung thực khi việc học rơi vào bế tắc",
+    "coreMeaning": "Có lúc thời gian, sự tập trung và phương pháp từng hiệu quả đều không còn đủ để bạn hiểu điều đang học. Khi ấy, nói mình đã biết hoặc gom thêm tài liệu không thay được việc nhận rõ chỗ hổng. Sự trung thực với phần chưa hiểu và khả năng dùng nguồn lực còn lại quan trọng hơn vẻ thông thạo trước người khác.",
+    "shadow": "Những lần học không vào dễ khiến bạn tin rằng mình không có khả năng, bám vào lối tắt thiếu căn cứ hoặc tiếp tục một phương pháp chỉ để bảo vệ thành tích cũ. Cảm giác bế tắc khi ấy ngăn bạn nhìn thấy cách học khác.",
+    "distilledWisdom": "Khi chưa hiểu, thừa nhận chỗ hổng là cách giữ năng lực học tiếp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Vấp lâu ngày dễ khiến bạn tưởng mình không thể học được",
+      "interpretation": "Một khái niệm khó, chuỗi phản hồi kém hoặc nhiều lần luyện chưa tiến có thể làm mọi con đường học tập trông như ngõ cụt. Kết quả hiện tại phản ánh cách học và điều kiện đang có, không phải phán quyết cuối về khả năng hiểu của bạn."
+    },
+    {
+      "position": 2,
+      "title": "Có đủ tài liệu vẫn có thể thiếu tự do để hiểu sâu",
+      "interpretation": "Khóa học, người hướng dẫn và thời gian biểu đầy đủ không bảo đảm bạn thật sự học. Hạn chót, kỳ vọng và sức ép phải tỏ ra tiến bộ có thể chiếm mất sự tò mò. Thêm chứng nhận không giải quyết được phần kiến thức chưa được tiêu hóa."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nương vào một lối tắt chưa được kiểm chứng",
+      "interpretation": "Khi sợ tụt lại, bạn dễ dựa vào bản tóm tắt, mẹo nhớ hoặc nguồn giải thích không đáng tin chỉ vì chúng cho cảm giác nhanh. Sự tiện lợi không thay cho căn cứ. Một chỗ dựa học tập phải giúp bạn tự giải thích và vận dụng được."
+    },
+    {
+      "position": 4,
+      "title": "Thành tích cũ có thể làm việc đổi phương pháp đến chậm",
+      "interpretation": "Danh tiếng học tốt, lộ trình đã theo hoặc công sức từng bỏ ra có thể khiến bạn ngại thừa nhận cách hiện tại không còn hiệu quả. Thay đổi không phủ nhận những gì đã học. Nó cho phép bạn tháo từng ràng buộc để trở lại với mục tiêu hiểu thật."
+    },
+    {
+      "position": 5,
+      "title": "Uy tín và chứng nhận không thể thay nền tảng còn hổng",
+      "interpretation": "Người có kinh nghiệm hoặc thành tích vẫn có thể bất lực trước phần kiến thức chưa được xây chắc. Cố giữ hình ảnh chỉ làm phản hồi trở nên khó nhận. Năng lực được phục hồi bằng việc quay lại nguyên lý, luyện tập và cho phép người khác kiểm tra cách hiểu."
+    },
+    {
+      "position": 6,
+      "title": "Sợ sai lần nữa có thể giữ bạn trong cách học cũ",
+      "interpretation": "Sau nhiều lần không đạt điều mong muốn, một bài tập mới hoặc cách tiếp cận khác đều dễ mang dáng vẻ rủi ro. Nhưng lặp lại phương pháp không còn giúp hiểu chỉ vì nó quen thuộc cũng kéo dài bế tắc. Cần tách phản hồi thật khỏi nỗi sợ thất bại."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "2.0"
+  }
+}
