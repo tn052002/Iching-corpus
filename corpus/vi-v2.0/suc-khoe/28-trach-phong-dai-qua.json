@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhịp sống quá tải không thể đứng mãi bằng ý chí",
+    "coreMeaning": "Công việc, chăm sóc người khác và những đòi hỏi thường ngày có thể cùng vượt quá mức tải bạn duy trì được. Đây không phải lời phán về tình trạng cơ thể, mà là tín hiệu nhìn lại nhịp ngủ, nghỉ, vận động và làm việc đang đặt sức nặng ở đâu. Một giai đoạn đặc biệt cần giới hạn tương xứng, thêm hỗ trợ và bớt việc phải gánh cùng lúc.",
+    "shadow": "Một vài ngày nhiều năng lượng dễ khiến bạn tưởng nhịp sống đã ổn, dù phần nghỉ ngơi và khả năng duy trì chưa được khôi phục. Nếu tự hào vì luôn chịu được thêm, bạn sẽ coi quá tải là tiêu chuẩn của sự mạnh mẽ. Ý chí có thể kéo dài một nhịp không phù hợp, nhưng không biến nó thành nền sống bền.",
+    "distilledWisdom": "Biết sức là đặt mức tải trong một nhịp sống bạn thực sự duy trì được."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ những khoảng đệm trước một giai đoạn nặng",
+      "interpretation": "Khi biết sắp có nhiều đòi hỏi, những khoảng ngủ, nghỉ, ăn uống và chuyển nhịp tưởng nhỏ lại là phần bảo vệ nền sống. Lấp kín mọi khoảng trống khiến một phát sinh bình thường cũng thành quá tải. Chuẩn bị cẩn thận là để mức tải có chỗ dao động, không phải để kiểm soát cơ thể tuyệt đối."
+    },
+    {
+      "position": 2,
+      "title": "Một nếp cũ có thể được làm mới cho đời sống hiện tại",
+      "interpretation": "Thói quen từng giúp bạn nghỉ ngơi hoặc vận động có thể trở nên hữu ích trở lại khi được điều chỉnh cho thời gian và sức lực hiện có. Giá trị nằm ở việc nếp ấy hòa được vào đời sống thật. Lặp lại nguyên cách cũ dù hoàn cảnh đã đổi chỉ tạo thêm một nghĩa vụ phải hoàn thành."
+    },
+    {
+      "position": 3,
+      "title": "Tiếp tục tăng mức tải sẽ làm nhịp sống mất nền",
+      "interpretation": "Khi giấc ngủ, sự tập trung hoặc khả năng nghỉ giữa các việc đã thường xuyên bị lấn át, nhận thêm đòi hỏi không còn là rèn sức bền. Đó là lúc mức tải đang vượt phần nền bạn có. Cố chứng minh mình chịu được dễ khiến mọi nếp chăm sóc căn bản cùng bị bỏ lại."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố nhịp nghỉ trước khi tăng cường độ",
+      "interpretation": "Bớt một nguồn gây quá tải, nhận thêm hỗ trợ hoặc sắp lại lịch có thể tạo nền sống ổn định hơn. Nhưng phần vừa hồi lại sẽ nhanh chóng mất nếu bạn lập tức lấp đầy bằng mục tiêu mới. Khả năng duy trì qua nhiều ngày quan trọng hơn cảm giác mạnh lên trong một lúc."
+    },
+    {
+      "position": 5,
+      "title": "Một đợt nhiều năng lượng chưa nói rằng nhịp sống đã phù hợp",
+      "interpretation": "Cảm giác hứng khởi hoặc vài ngày làm được nhiều có thể che việc nghỉ ngơi vẫn bị thiếu và mức tải chưa đổi. Đừng dùng một khoảnh khắc thuận lợi để phủ nhận tín hiệu lặp lại của đời sống. Nền ổn định được nhận ra qua nhịp có thể duy trì, không qua một lần vượt sức."
+    },
+    {
+      "position": 6,
+      "title": "Chịu đựng đến cạn sức không phải thước đo mạnh mẽ",
+      "interpretation": "Có lúc bạn chọn cố thêm vì một trách nhiệm quan trọng, dù biết mình sẽ mệt. Sự tận tâm ấy vẫn có cái giá và không nên trở thành chuẩn sống lặp lại. Nếu mức tải liên tục buộc bạn bỏ qua nhu cầu nghỉ ngơi căn bản, điều cần nhìn lại là cách gánh, không phải phẩm chất của bạn."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "2.0"
+  }
+}

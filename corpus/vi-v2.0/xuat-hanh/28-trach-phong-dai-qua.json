@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để hành trình vượt quá nền chuẩn bị thực tế",
+    "coreMeaning": "Một chuyến đi, lần chuyển chỗ ở hoặc khởi đầu tại nơi mới có thể đặt nhiều sức nặng lên thời gian, tiền bạc và khả năng thích nghi cùng lúc. Tình thế đặc biệt cần phần chuẩn bị và hỗ trợ tương xứng, không chỉ thêm quyết tâm. Hãy phân biệt khó khăn tự nhiên của việc rời nơi quen với một hành trình đang vượt quá nền sống bạn có thể duy trì.",
+    "shadow": "Cảm giác mới mẻ khi đến nơi hoặc vài ngày đầu thuận lợi dễ che việc chỗ ở, nhịp sống và nguồn hỗ trợ chưa đứng vững. Nếu xem chịu khổ là bằng chứng cho lựa chọn đúng, bạn có thể tiếp tục gánh một hành trình đã vượt giới hạn. Đi đến cùng không luôn đồng nghĩa đi đúng.",
+    "distilledWisdom": "Lên đường vững khi phần chuẩn bị đủ sức đỡ đời sống thật ở nơi đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ khoảng đệm trước một hành trình quan trọng",
+      "interpretation": "Trước khi rời nơi quen, những chi tiết về thời gian, chỗ ở, việc di chuyển và người có thể hỗ trợ tạo thành lớp bảo vệ cần thiết. Một khoảng đệm nhỏ giúp bạn xử lý phát sinh mà không làm cả hành trình đảo lộn. Chuẩn bị kỹ không loại bỏ bất định; nó giữ cho bất định không thành quá tải."
+    },
+    {
+      "position": 2,
+      "title": "Một nơi cũ có thể mở ra đời sống mới",
+      "interpretation": "Nơi từng quen thuộc hoặc từng không còn phù hợp có thể trở nên đáng sống khi điều kiện, mục đích và cách bạn bước vào đã đổi. Khả năng mới không đến chỉ từ ký ức đẹp. Cần nhìn xem chỗ ở, nhịp sinh hoạt và sự kết nối hiện tại có thật sự nâng đỡ khởi đầu ấy hay không."
+    },
+    {
+      "position": 3,
+      "title": "Cố đi tiếp khi nền chuẩn bị đã gãy làm hành trình thêm nặng",
+      "interpretation": "Khi thời gian, tiền bạc, chỗ ở hoặc khả năng xoay xở đều đã căng, thêm điểm đến và nghĩa vụ chỉ dồn sức nặng lên phần yếu. Kiên trì với lịch trình không phải lúc nào cũng là can đảm. Đổi nhịp hoặc thu hẹp hành trình có thể giữ được mục đích thật của chuyến đi."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố đời sống ở nơi đến trước khi đi xa hơn",
+      "interpretation": "Một chỗ ở ổn, người hỗ trợ đáng tin hoặc nhịp sinh hoạt rõ có thể giúp bạn thích nghi tốt hơn tại nơi mới. Nhưng nền vừa dựng sẽ mất nếu bạn lập tức thêm quá nhiều điểm đến và thay đổi. Khả năng sống được ở một nơi quan trọng hơn việc đi qua thật nhiều nơi."
+    },
+    {
+      "position": 5,
+      "title": "Vài ngày thuận lợi chưa chứng minh nơi mới đã phù hợp",
+      "interpretation": "Cảnh đẹp, sự đón tiếp nồng hậu hoặc cảm giác tự do ban đầu có thể tạo vẻ khởi đầu rất tốt. Nếu đời sống thường ngày, nguồn lực và sự hòa nhập vẫn chưa có nền, cảm giác ấy chưa nói được điều gì bền. Hãy nhìn điều còn lại khi nơi mới trở thành một ngày bình thường."
+    },
+    {
+      "position": 6,
+      "title": "Đi đến cùng vẫn có thể phải trả giá quá lớn",
+      "interpretation": "Có hành trình đáng để bạn chấp nhận vất vả vì một mục đích quan trọng. Sự can đảm ấy đáng trọng nhưng không làm mất đi tổn thất thực tế. Nếu việc tiếp tục đòi bạn bỏ qua an toàn, khả năng xoay xở hoặc quyền quay lại, hoàn tất chuyến đi không còn là thước đo duy nhất."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "2.0"
+  }
+}

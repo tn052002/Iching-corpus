@@ -1,13 +1,13 @@
-# vi-v2.0 · Bàn giao sau quẻ 27
+# vi-v2.0 · Bàn giao sau quẻ 28
 
-Đã hoàn thành Sơn Lôi Di ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=27`; tiến độ 27/64. Hàng đợi vẫn bật, không có `pauseAfter`.
+Đã hoàn thành Trạch Phong Đại Quá ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=28`; tiến độ 28/64. Hàng đợi vẫn bật, không có `pauseAfter`.
 
-Rà G1–G10 đạt. Trục chung là những gì được tiếp nhận hoặc trao đi mỗi ngày sẽ định hình đối tượng được nuôi; phải phân biệt nguồn giúp trưởng thành với nguồn đem dễ chịu trước mắt nhưng làm suy yếu. Sáu hào giữ riêng so sánh làm bỏ quên nền sẵn có; lệ thuộc vào nguồn không phù hợp; tiếp sức cho điều làm suy yếu; tìm thêm nguồn lực để nâng đỡ người khác; biết giới hạn khả năng nuôi dưỡng; và trách nhiệm của người có ảnh hưởng lên nhiều người.
+Rà G1–G10 đạt. Trục chung là trách nhiệm hoặc sức ép đã vượt mức chịu đựng bình thường; cần nhận đúng phần đang chịu tải, đặt lớp bảo vệ, phân tải hoặc củng cố thay vì chỉ cố thêm. Sáu hào giữ riêng lớp bảo vệ trước việc lớn; sức sống mới từ kết hợp cũ–mới phù hợp; quá tin sức mình làm gãy nền; củng cố nhưng không mở thêm mọi mục tiêu; vẻ hồi sinh che nền chưa đổi; và hy sinh chính đáng vẫn có tổn thất thật.
 
-Các cặp dễ lẫn đã được tách theo tay nghề, uy tín và quyền hạn nghề/dòng tiền, nghĩa vụ và sức gánh; sự chú ý, tin cậy và tự nguyện đôi bên/nếp nhà, phân việc và tiếng nói chung; nguồn lực cùng giả định của dự định/đời sống thực, lộ trình và người đồng hành tại nơi đến. Sức khỏe chỉ nói nhịp ngủ, nghỉ, vận động, làm việc, mức tải và khả năng duy trì; không suy bệnh, trì hoãn chăm sóc hoặc hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
+Các cặp dễ lẫn đã được tách theo năng lực, quyền hạn và uy tín nghề/dòng tiền, nghĩa vụ và quyền xoay xở; cam kết và trách nhiệm đôi bên/nếp nhà, công sức vô hình và phân việc; phạm vi cùng cơ chế dự định/di chuyển, chỗ ở và đời sống tại nơi đến. Sức khỏe chỉ nói mức tải, nhịp ngủ, nghỉ, ăn uống, vận động, làm việc và khả năng duy trì; không suy bệnh, trì hoãn chăm sóc hoặc hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
 
-Di khác Tỉnh ở trọng tâm chọn đúng thứ để tiếp nhận hoặc trao đi thay vì gìn giữ và phân phối nguồn chung; khác Tụng ở thứ đang nuôi hành vi và quan hệ thay vì xung đột lợi ích; khác Đại Súc ở phân định nguồn nuôi lớn hay làm suy yếu thay vì tích lũy, kiềm giữ nguồn lực để đủ sức hành động. Không sửa quẻ 01–26.
+Đã so chéo nhóm quẻ 21–28, không sửa quẻ trước. Đại Quá khác Đại Súc ở tải hiện hữu đã vượt nền thay vì tích lũy và kiềm giữ sức mạnh trước hành động; khác Di ở sức nặng phần nền phải gánh thay vì nguồn đang nuôi hành vi và hệ thống; khác Bác ở tình thế còn có thể gánh nếu xử lý tương xứng thay vì cấu trúc đang bị bào mòn và phần cần giữ.
 
-Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, nội dung không trùng nguyên văn, 21 kiểm thử và toàn bộ kiểm tra của `round_v2.py`. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=28`.
+Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, nội dung không trùng nguyên văn, 21 kiểm thử và toàn bộ kiểm tra của `round_v2.py`. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=29`.
 
-Tiếp theo: quẻ 28 · Trạch Phong Đại Quá. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; không kéo trục chọn nguồn nuôi dưỡng của Di sang quẻ mới. Không tự đặt mốc dừng và không sửa `corpus/vi`.
+Tiếp theo: quẻ 29 · Thuần Khảm. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; không kéo trục quá tải và sức chịu đựng của Đại Quá sang quẻ mới. Không tự đặt mốc dừng và không sửa `corpus/vi`.

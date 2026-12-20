@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để nghĩa vụ vượt quá sức của dòng tiền",
+    "coreMeaning": "Một giai đoạn đặc biệt có thể dồn nhiều khoản phải lo lên nguồn tiền vốn chỉ đủ cho nhịp bình thường. Khi ấy, cố duy trì mọi cam kết như cũ dễ làm phần thiết yếu mất nền. Cần nhìn thẳng vào dòng tiền thực, phân biệt nghĩa vụ nào phải giữ và điều gì cần thu hẹp hoặc chia lại. Khả năng gánh không được đo bằng số tiền đang có trong một ngày.",
+    "shadow": "Một khoản thu mới hoặc vẻ ngoài vẫn ổn dễ khiến bạn tin rằng áp lực đã qua, trong khi các nghĩa vụ lặp lại tiếp tục lớn hơn nguồn tạo ra tiền. Sĩ diện, hy vọng và thói quen cứu mọi tình huống bằng tiền riêng có thể kéo dài sự mất cân đối cho đến khi quyền xoay xở gần như biến mất.",
+    "distilledWisdom": "Giữ tiền vững bằng cách đặt nghĩa vụ trong đúng sức chịu đựng của dòng tiền."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Rõ nghĩa vụ trước khi nhận một gánh nặng tiền bạc",
+      "interpretation": "Trước một cam kết lớn, những chi tiết về số tiền, thời hạn, trách nhiệm mỗi bên và phần dự phòng quyết định bạn có giữ được quyền xoay xở hay không. Làm rõ từ đầu không phải tính toán vụn vặt. Đó là lớp bảo vệ cho nguồn tiền thiết yếu khi tình hình không diễn ra như dự kiến."
+    },
+    {
+      "position": 2,
+      "title": "Nguồn thu cũ có thể hồi sinh bằng nhu cầu mới",
+      "interpretation": "Một kỹ năng, mối hàng hoặc cách tạo thu nhập từng chững lại có thể có giá trị trở lại khi gặp nhu cầu mới phù hợp. Điều cần xét là nguồn thu ấy có tạo dòng tiền thực và duy trì được hay không. Tên gọi mới không đủ biến một nền cũ yếu thành nguồn sống bền."
+    },
+    {
+      "position": 3,
+      "title": "Nhận thêm nghĩa vụ khi dòng tiền đã căng sẽ làm mất nền",
+      "interpretation": "Khi tiền về không theo kịp các khoản phải chi, nhận thêm cam kết để giữ hình ảnh chỉ tăng sức nặng lên phần đang yếu. Khả năng xoay xở ngắn hạn không chứng minh bạn chịu được nghĩa vụ dài hơn. Cần nhìn vào nhịp tiền lặp lại, không chỉ một lần vượt qua khó khăn."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố dòng tiền rồi mới mở thêm việc",
+      "interpretation": "Thu gọn chi phí, chia lại nghĩa vụ hoặc làm rõ nguồn tạo thu nhập có thể đưa tiền bạc về nền ổn định hơn. Nhưng hiệu quả ấy sẽ mất nếu bạn lập tức mở thêm quá nhiều việc phải nuôi. Phần được củng cố cần thời gian chứng minh nó chịu được nhịp chi thực tế."
+    },
+    {
+      "position": 5,
+      "title": "Một khoản tiền mới chưa chứng minh nền tài chính đã khỏe",
+      "interpretation": "Tiền về bất ngờ hoặc một giai đoạn bán được nhiều có thể che đi chi phí lặp lại và nghĩa vụ chưa giải quyết. Dấu hiệu quan trọng không phải cảm giác dư dả nhất thời, mà là nguồn tiền còn lại sau khi các trách nhiệm thật được tính đủ. Vẻ khởi sắc không thay thế được sự cân đối."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến tiền riêng thành nguồn cứu trợ vô hạn",
+      "interpretation": "Dùng phần mình có để giữ một lời hứa hoặc giúp người khác qua lúc khó có thể là lựa chọn có trách nhiệm. Nhưng sự hy sinh ấy vẫn làm giảm sức gánh của bạn. Nếu một nghĩa vụ chỉ tồn tại nhờ bạn liên tục bù vào, cái giá cần được gọi đúng trước khi lòng tốt thành mất nền."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "2.0"
+  }
+}

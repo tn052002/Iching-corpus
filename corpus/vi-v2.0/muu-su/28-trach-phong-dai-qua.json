@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thu hẹp sức nặng trước khi dự định làm gãy nền",
+    "coreMeaning": "Một dự định có thể đáng làm nhưng đang đòi hỏi nhiều hơn thời gian, nguồn lực hoặc cơ chế phối hợp hiện có. Trong tình thế ấy, quyết tâm thêm chưa chắc giúp kế hoạch tiến. Cần tìm đúng phần đang chịu tải, giảm phạm vi và củng cố cách vận hành trước khi mở tiếp. Việc khác thường cần cách xử lý khác thường, nhưng vẫn phải đứng trên năng lực thực tế.",
+    "shadow": "Sự hào hứng sau một tín hiệu tốt dễ khiến bạn mở thêm mục tiêu khi phần nền chưa kịp vững. Kế hoạch có thể trông như đang hồi sinh nhờ cách trình bày mới, người mới hoặc một lần tiến nhanh, trong khi điểm nghẽn cũ vẫn nguyên. Hy sinh thêm nguồn lực không biến một cơ chế quá tải thành cơ chế đúng.",
+    "distilledWisdom": "Dự định lớn đứng được khi phạm vi, nguồn lực và cách phối hợp cùng chịu nổi sức nặng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đặt lớp bảo vệ trước khi bắt đầu việc lớn",
+      "interpretation": "Một dự định quan trọng cần giả định rõ, giới hạn tổn thất và người chịu trách nhiệm cho từng phần. Những chi tiết này có vẻ chậm chạp khi bạn đang muốn làm ngay, nhưng chúng ngăn một sai lệch nhỏ lan khắp kế hoạch. Thận trọng ban đầu là bảo vệ khả năng tiếp tục khi thực tế thay đổi."
+    },
+    {
+      "position": 2,
+      "title": "Ý tưởng cũ có thể sống lại nhờ điều kiện mới",
+      "interpretation": "Một kế hoạch từng dừng có thể trở nên khả thi khi xuất hiện nhu cầu, công cụ hoặc người cùng làm phù hợp. Giá trị nằm ở sự kết hợp mới, không phải trong việc khôi phục nguyên bản cũ. Cần kiểm chứng điều kiện đã thực sự đổi trước khi dùng cảm giác quen thuộc làm căn cứ bắt đầu lại."
+    },
+    {
+      "position": 3,
+      "title": "Mở thêm phạm vi sẽ làm kế hoạch quá tải",
+      "interpretation": "Khi quyết định đều tắc, việc liên tục trễ và nguồn lực đã bị chia mỏng, thêm mục tiêu không còn là tiến lên. Nó dồn sức nặng lên đúng phần nền đang yếu. Cố giữ toàn bộ tham vọng ban đầu dễ khiến cả phần có giá trị cũng sụp theo phần chưa đủ sức làm."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố cơ chế trước khi mở rộng dự định",
+      "interpretation": "Thêm nguồn lực, đổi cách phối hợp hoặc giảm một điểm phụ thuộc có thể giúp kế hoạch đứng vững hơn. Nhưng phần nền mới cần được thử trong phạm vi rõ. Nếu vừa sửa cơ chế vừa mở thêm nhiều hướng, bạn sẽ không biết nó đã mạnh lên hay chỉ đang được chống đỡ tạm thời."
+    },
+    {
+      "position": 5,
+      "title": "Vẻ khởi sắc không chứng minh kế hoạch đã có nền",
+      "interpretation": "Một lần được chú ý, một bản trình bày tốt hoặc vài kết quả ban đầu có thể tạo cảm giác dự định đã hồi sinh. Nếu nhu cầu thật, cách thực hiện và trách nhiệm vẫn mơ hồ, đó chỉ là lớp ngoài mới. Hãy nhìn khả năng tạo kết quả lặp lại sau khi hiệu ứng ban đầu qua đi."
+    },
+    {
+      "position": 6,
+      "title": "Dũng cảm theo đuổi vẫn phải nhìn đúng cái giá",
+      "interpretation": "Có dự định xứng đáng để bạn chấp nhận khó khăn và phần tổn thất đã biết. Sự lựa chọn ấy có thể chính đáng mà không bảo đảm kết quả. Nếu kế hoạch chỉ tồn tại nhờ bạn liên tục hy sinh nhiều hơn giới hạn đã đặt, cần gọi đúng cái giá thay vì biến chịu đựng thành lý do tiếp tục."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "2.0"
+  }
+}
