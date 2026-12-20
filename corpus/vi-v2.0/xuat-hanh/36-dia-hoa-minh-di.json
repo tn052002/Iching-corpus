@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ mình khi nơi đến chưa cho phép sống như trước",
+    "coreMeaning": "Ở một nơi mới, khác biệt về nếp sống, quyền lực hoặc mức độ an toàn có thể khiến bạn chưa thể bộc lộ hết ý định và thói quen. Đừng lấy đối đầu tức thời làm bằng chứng cho bản lĩnh. Hãy quan sát, giữ giấy tờ và liên hệ cần thiết, tìm người am hiểu rồi bảo vệ quyền lựa chọn rời đi. Thích nghi có trí tuệ giúp bạn đi tiếp mà không đánh mất điều cốt lõi của mình.",
+    "shadow": "Muốn hòa nhập có thể khiến bạn bỏ qua dấu hiệu bất ổn, lệ thuộc vào một người dẫn đường hoặc im lặng trước điều ảnh hưởng trực tiếp đến mình. Ngược lại, phán xét nơi đến quá sớm và công khai mọi bất đồng có thể làm bạn mất hỗ trợ trước khi hiểu hoàn cảnh thật.",
+    "distilledWisdom": "Đi xa cần biết thích nghi kín đáo mà vẫn giữ đường lui, giấy tờ và quyền quyết định của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận bất tiện để rời nơi không còn phù hợp",
+      "interpretation": "Đổi chỗ ở, rút ngắn hành trình hoặc rời một nơi vừa đến có thể kéo theo chi phí và lời đánh giá rằng bạn đã chọn sai. Nếu ở lại tiếp tục làm mất quyền tự chủ hoặc đẩy bạn vào điều kiện không chấp nhận được, bất tiện trước mắt là cái giá để giữ lựa chọn. Đừng để sĩ diện biến quãng đường đã đi thành chiếc bẫy."
+    },
+    {
+      "position": 2,
+      "title": "Khi gặp khó nơi xa, hãy tìm người hỗ trợ đáng tin",
+      "interpretation": "Bị lạc nhịp, mất chỗ dựa hoặc gặp trở ngại ở nơi mới dễ khiến bạn giấu khó khăn vì sợ bị xem là không đủ sức đi xa. Người am hiểu địa phương và có trách nhiệm rõ có thể giúp bạn nhìn lại đường đi, chỗ ở và nghĩa vụ. Nhận hỗ trợ đúng giúp khôi phục khả năng tự quyết, không tạo thêm lệ thuộc."
+    },
+    {
+      "position": 3,
+      "title": "Xử lý điểm bất ổn rồi xây lại chỗ đứng",
+      "interpretation": "Khi đã tìm ra vấn đề nằm ở chỗ ở, giấy tờ, cách di chuyển hay quan hệ tại nơi đến, hãy xử lý đúng nguồn thay vì chịu từng bất tiện riêng lẻ. Nhưng tháo một vướng mắc chưa có nghĩa đã ổn định. Nếp sinh hoạt, liên hệ cần thiết và hiểu biết về nơi mới vẫn cần được gây dựng lại trước khi bạn mở rộng hành trình."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu rõ nơi đến rồi biết lúc cần rời đi",
+      "interpretation": "Ấn tượng ban đầu có thể che cách một nơi thực sự vận hành và những giới hạn người mới phải chịu. Khi đã quan sát đủ để thấy điều kiện cốt lõi không phù hợp, đừng ở lại chỉ để chứng minh mình thích nghi được. Rời đi có chuẩn bị khác với bỏ chạy; nó dựa trên thông tin thật, nghĩa vụ đã thu xếp và một điểm đến thay thế."
+    },
+    {
+      "position": 5,
+      "title": "Thích nghi kín đáo mà không đánh mất căn tính",
+      "interpretation": "Ở nơi chưa hiểu rõ bạn, không phải thói quen, quan điểm hay kế hoạch nào cũng cần bộc lộ ngay. Quan sát và chọn cách thể hiện phù hợp giúp bạn tránh xung đột không cần thiết. Nhưng hòa nhập không đòi bạn từ bỏ ranh giới, giấy tờ hay quyền liên hệ với người tin cậy. Kín đáo phải giữ đường sống, không làm bạn biến mất."
+    },
+    {
+      "position": 6,
+      "title": "Địa vị ở nơi mới không bảo đảm sự sáng suốt",
+      "interpretation": "Có chỗ đứng, quan hệ rộng hoặc điều kiện tốt hơn dễ khiến một người xem nhẹ nếp địa phương và lời cảnh báo. Khi lợi thế làm bạn tin mình không cần lắng nghe, chính vị thế mới có thể gây mất phương hướng. Hãy để thực tế, người chịu ảnh hưởng và quy tắc nơi đến sửa cách hành động; đừng nhầm khả năng đi xa với quyền áp đặt."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "2.0"
+  }
+}

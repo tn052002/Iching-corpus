@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ năng lực và nguyên tắc khi môi trường không đón nhận",
+    "coreMeaning": "Có lúc năng lực hoặc điều bạn thấy đúng không được môi trường làm việc nhìn nhận. Nói hết mọi điều hay đối đầu ngay chưa chắc bảo vệ được công việc đáng làm. Hãy giữ chuẩn nghề nghiệp, chọn điều cần nói và bảo toàn khả năng hành động cho thời điểm có ích hơn. Kín đáo là một cách giữ lực, không phải lời mời bạn tự xóa mình để đổi lấy vị trí.",
+    "shadow": "Sợ mất chỗ đứng có thể khiến bạn im lặng trước mọi sai lệch, che giấu năng lực quá lâu hoặc làm theo điều trái với chuẩn nghề nghiệp. Ngược lại, nhu cầu chứng minh mình đúng dễ đẩy một bất đồng thành cuộc đối đầu làm tiêu hao uy tín và khả năng sửa việc.",
+    "distilledWisdom": "Giữ mình trong công việc là bảo vệ cả năng lực lẫn chuẩn mực để còn hành động đúng lúc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận thiệt trước mắt để giữ uy tín nghề nghiệp",
+      "interpretation": "Rời một vai trò, từ chối một cách làm hoặc lùi khỏi cuộc tranh công có thể khiến bạn mất cơ hội và bị hiểu lầm. Nếu tiếp tục đòi hỏi phải đánh đổi chuẩn nghề nghiệp, cái giá ở lại còn lớn hơn. Một quyết định đúng không phải lúc nào cũng đem lại sự công nhận ngay, nhưng phải giữ được điều bạn còn có thể chịu trách nhiệm."
+    },
+    {
+      "position": 2,
+      "title": "Khi bị gạt ra ngoài, hãy tìm người hỗ trợ đúng",
+      "interpretation": "Một lần bị bác bỏ hoặc đối xử thiếu công bằng dễ khiến bạn muốn tự gánh mọi việc để chứng minh năng lực. Đừng để tổn thương nghề nghiệp cô lập mình. Người hiểu bối cảnh, đồng nghiệp đáng tin hoặc một kênh phản hồi phù hợp có thể giúp bạn giữ công việc tiếp tục mà không phải phơi bày mọi điểm yếu trước nơi không an toàn."
+    },
+    {
+      "position": 3,
+      "title": "Sửa nguồn bất ổn rồi xây lại cách làm",
+      "interpretation": "Khi đã nhận ra một quyết định, cơ chế hoặc người có quyền đang gây rối cho công việc, xử lý đúng nguồn quan trọng hơn chữa từng biểu hiện. Tuy vậy, loại bỏ một điểm nghẽn không tự khôi phục lòng tin hay chất lượng. Vai trò, tiêu chuẩn và cách phối hợp vẫn cần được gây dựng lại, thay vì vội tuyên bố vấn đề đã kết thúc."
+    },
+    {
+      "position": 4,
+      "title": "Nhìn rõ môi trường rồi quyết định có nên rời đi",
+      "interpretation": "Có nơi nói một đằng nhưng thưởng phạt theo một nẻo, khiến người giữ chuẩn liên tục phải tự bẻ cong. Khi đã thấy rõ quyền lực vận hành ra sao và điều gì sẽ không thay đổi, đừng tiếp tục ở lại chỉ để mong được công nhận. Rời đi có cơ sở khác với bỏ cuộc trong giận dữ; nó trả lại quyền chọn nơi bạn làm việc."
+    },
+    {
+      "position": 5,
+      "title": "Giữ chính trực mà không phô hết ý định",
+      "interpretation": "Trong một môi trường dễ trừng phạt tiếng nói khác biệt, bạn không cần bộc lộ mọi đánh giá hoặc kế hoạch trước khi có điều kiện hành động. Hãy giữ chất lượng công việc, bằng chứng và ranh giới không thể vượt qua. Sự kín đáo có giá trị khi nó bảo vệ khả năng làm điều đúng, không phải khi nó biến thành phục tùng vô thời hạn."
+    },
+    {
+      "position": 6,
+      "title": "Quyền lực không thay thế được khả năng tự xét",
+      "interpretation": "Chức vị cao và thành tích cũ dễ khiến một người tin rằng cách nhìn của mình đương nhiên đúng. Khi phản biện bị loại bỏ, quyền quyết định từng tạo thành công sẽ bắt đầu che mất sai lầm. Nếu đang có ảnh hưởng, hãy để dữ liệu và người dám nói thật đi vào quyết định; nếu đang chịu ảnh hưởng, đừng nhầm địa vị với sáng suốt."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "2.0"
+  }
+}

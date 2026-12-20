@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lòng mình sáng khi tình cảm không an toàn để bộc lộ",
+    "coreMeaning": "Có lúc tình cảm chân thành không được đón nhận, hoặc một mối quan hệ khiến bạn phải cân nhắc kỹ điều có thể nói. Không phải mọi sự thật đều cần được bộc lộ trong một lần đối đầu. Hãy giữ khả năng nhận ra điều đúng với mình, tìm nơi hỗ trợ và bảo vệ ranh giới cần thiết. Kín đáo chỉ có ý nghĩa khi giúp bạn giữ phẩm giá và quyền lựa chọn, không phải kéo dài sự tổn hại.",
+    "shadow": "Sợ mất một người có thể khiến bạn che giấu nhu cầu, tự nghi ngờ cảm nhận hoặc xem im lặng là bằng chứng của yêu thương. Ngược lại, muốn buộc người kia hiểu ngay dễ biến sự thật thành vũ khí. Cả cam chịu lẫn đối đầu nóng vội đều làm lòng tin khó phục hồi.",
+    "distilledWisdom": "Tình cảm đáng giữ không đòi bạn phản bội điều mình biết là đúng và an toàn cho mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận bị hiểu lầm để giữ ranh giới cần thiết",
+      "interpretation": "Rời một cuộc tìm hiểu, từ chối một cam kết hoặc lùi khỏi cuộc giằng co có thể khiến người kia cho rằng bạn thiếu tình cảm. Nếu tiếp tục đòi hỏi bạn bỏ qua ranh giới và phẩm giá, sự công nhận ấy không còn đáng đổi. Một lựa chọn đúng đôi khi đem lại cô đơn trước mắt nhưng ngăn bạn tự xóa mình để được yêu."
+    },
+    {
+      "position": 2,
+      "title": "Khi lòng tin bị tổn thương, hãy tìm chỗ nâng đỡ",
+      "interpretation": "Bị từ chối, xem nhẹ hoặc phản bội dễ khiến bạn đóng kín và tự giải thích mọi chuyện một mình. Một người đáng tin có thể giúp bạn gọi đúng điều đã xảy ra mà không quyết định thay bạn. Nhận hỗ trợ không làm tình cảm yếu đi; nó giúp bạn giữ khả năng phân định khi nỗi đau đang làm mọi lựa chọn trở nên cực đoan."
+    },
+    {
+      "position": 3,
+      "title": "Chạm đúng nguồn bất ổn rồi xây lại lòng tin",
+      "interpretation": "Khi mâu thuẫn lặp lại, vấn đề có thể nằm ở cách hai người giữ lời, tôn trọng ranh giới hoặc chia quyền quyết định, không phải ở từng cuộc cãi vã. Gọi đúng nguồn là bước đầu. Lòng tin chỉ trở lại nếu hành vi và trách nhiệm được thay đổi qua thời gian; một lời xin lỗi hoặc một lần dừng xung đột chưa đủ."
+    },
+    {
+      "position": 4,
+      "title": "Nhìn rõ cách quan hệ vận hành rồi biết rời đi",
+      "interpretation": "Có mối quan hệ chỉ giữ vẻ yên bằng việc một người luôn nhường tiếng nói, che giấu nhu cầu hoặc sợ hậu quả khi bất đồng. Khi đã nhìn rõ mô thức ấy và không còn cơ sở để sửa cùng nhau, rời đi có thể là cách bảo vệ phần lành mạnh còn lại. Đừng chờ thêm một tổn hại mới để tin điều đã thấy."
+    },
+    {
+      "position": 5,
+      "title": "Giữ sự thật trong lòng mà không từ bỏ chính mình",
+      "interpretation": "Có lúc nói hết ngay chỉ khiến bạn bị gây áp lực hoặc cuộc trò chuyện mất khả năng an toàn. Bạn được quyền chọn thời điểm, cách nói và người có mặt. Nhưng sự kín đáo không nên biến thành đời sống hai mặt hay chấp nhận tổn hại vô hạn. Hãy giữ liên hệ với điều mình cần, ranh giới của mình và lựa chọn rời đi."
+    },
+    {
+      "position": 6,
+      "title": "Quyền quyết định không chứng minh một người luôn đúng",
+      "interpretation": "Người được yêu nhiều hơn, có tiếng nói mạnh hơn hoặc từng giữ mối quan hệ qua khó khăn vẫn có thể đánh mất khả năng tự xét. Khi một người luôn định nghĩa sự thật và gạt cảm nhận của người kia, tình yêu đã bị vị thế che tối. Lòng tin chỉ còn cơ sở khi cả hai có quyền nói, sửa sai và từ chối điều không tự nguyện."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "2.0"
+  }
+}

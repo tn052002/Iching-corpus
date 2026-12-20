@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ khả năng cảm nhận mình giữa một nhịp sống lấn át",
+    "coreMeaning": "Có lúc công việc, kỳ vọng hoặc hoàn cảnh chung không chừa đủ chỗ cho nhu cầu nghỉ ngơi và hồi phục của bạn. Không phải mọi giới hạn đều cần công khai tranh đấu trong lúc sức đang mỏng. Hãy giữ khả năng nhận ra mình đang chịu bao nhiêu sức ép, bảo vệ phần sinh hoạt thiết yếu và tìm hỗ trợ phù hợp. Giữ mình là duy trì điều giúp bạn còn sáng suốt, không phải cố chịu đựng trong im lặng.",
+    "shadow": "Kín đáo về đời sống riêng dễ trượt thành che giấu mức quá tải, từ chối hỗ trợ hoặc giả vờ mình vẫn ổn để đáp ứng kỳ vọng. Chiều ngược lại, phản ứng bằng cách thay đổi mọi thứ một lần có thể làm nhịp sống thêm xáo trộn và khó duy trì.",
+    "distilledWisdom": "Biết giữ sức bắt đầu từ việc không để tiếng ồn bên ngoài phủ nhận cảm nhận thật của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận chậm lại để giữ phần sức còn lại",
+      "interpretation": "Giảm một cam kết, bỏ một mục tiêu hoặc từ chối nhịp sinh hoạt người khác mong đợi có thể khiến bạn bị xem là thiếu cố gắng. Nhưng tiếp tục chỉ để giữ hình ảnh sẽ làm thời gian nghỉ và khả năng hồi phục co lại. Chậm lại có ý nghĩa khi nó trả lại khoảng cần thiết để bạn nhận rõ mức sức mình thực sự duy trì được."
+    },
+    {
+      "position": 2,
+      "title": "Khi nhịp sống bị xáo trộn, hãy nhận hỗ trợ",
+      "interpretation": "Lúc mệt mỏi hoặc căng thẳng, tự xoay mọi việc thường làm bạn khó nhìn đâu là phần cần giảm trước. Sự hỗ trợ phù hợp có thể giúp san bớt trách nhiệm, nhìn lại nếp ăn nghỉ hoặc tìm chăm sóc chuyên môn khi cần. Nhờ giúp không có nghĩa giao toàn bộ quyền quyết định; đó là cách giữ khả năng tiếp tục mà không phải gồng một mình."
+    },
+    {
+      "position": 3,
+      "title": "Tìm nguồn gây quá tải rồi xây lại nhịp sống",
+      "interpretation": "Một giờ ngủ thiếu hay một ngày mệt chỉ là biểu hiện; nguồn sức ép có thể nằm ở lịch làm việc, trách nhiệm chồng chéo hoặc nếp sinh hoạt không còn phù hợp. Khi đã nhận ra, hãy xử lý đúng phần có thể thay đổi. Bỏ một tác nhân chưa tự tạo hồi phục; nhịp nghỉ, vận động và khoảng trống tinh thần vẫn cần thời gian để ổn định lại."
+    },
+    {
+      "position": 4,
+      "title": "Nhìn rõ môi trường đang bào mòn rồi tạo khoảng cách",
+      "interpretation": "Có môi trường liên tục lấn vào giờ nghỉ, xem quá tải là bình thường hoặc khiến bạn không còn nghe rõ nhu cầu của mình. Khi mô thức đã rõ và không có chỗ điều chỉnh, tạo khoảng cách có thể cần thiết hơn cố thích nghi thêm. Khoảng cách ấy phải hướng đến một nhịp sống bền hơn, không phải một quyết định bốc đồng để trốn cảm giác khó chịu."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nếp nâng đỡ mình dù chưa được thấu hiểu",
+      "interpretation": "Người khác không nhất thiết hiểu vì sao bạn cần một giờ nghỉ, một giới hạn hoặc cách sinh hoạt khác. Bạn không phải biện hộ cho mọi nhu cầu riêng, nhưng cần trung thực với khả năng duy trì của mình. Giữ nếp có ích trong hoàn cảnh bất lợi là một dạng chính trực với bản thân, miễn là bạn không dùng kín đáo để trì hoãn hỗ trợ cần thiết."
+    },
+    {
+      "position": 6,
+      "title": "Thành tích cao vẫn có thể che khuất sự quá tải",
+      "interpretation": "Khả năng làm nhiều việc hoặc duy trì kỷ luật lâu ngày dễ khiến bạn tin rằng mình luôn đánh giá đúng giới hạn. Khi mọi tín hiệu đều bị diễn giải là thiếu ý chí, thành tích đã làm mờ khả năng tự xét. Đừng lấy năng suất làm bằng chứng rằng nhịp hiện tại phù hợp; khả năng nghỉ, hồi phục và duy trì đời sống vẫn cần được nhìn riêng."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "2.0"
+  }
+}

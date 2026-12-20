@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ khả năng suy nghĩ khi môi trường không khuyến khích câu hỏi",
+    "coreMeaning": "Có lúc một cách học, người hướng dẫn hoặc tập thể chỉ đón nhận câu trả lời quen thuộc và khiến điều bạn thực sự chưa hiểu bị che đi. Tranh luận ngay chưa chắc giúp kiến thức sáng hơn. Hãy giữ thói quen kiểm chứng, chọn nơi có phản hồi thật và âm thầm củng cố phần mình biết. Kín đáo bảo vệ việc học khi cần, nhưng không nên biến thành học thuộc để được công nhận mà từ bỏ tư duy độc lập.",
+    "shadow": "Sợ bị đánh giá có thể khiến bạn không dám hỏi, giấu lỗ hổng hoặc lặp lại điều mình không tin là đúng. Ngược lại, muốn chứng minh người khác sai dễ làm việc học thành cuộc tranh thắng. Cả phục tùng lẫn hiếu thắng đều khiến hiểu biết ngừng phát triển.",
+    "distilledWisdom": "Học sáng suốt là giữ quyền kiểm chứng điều mình tiếp nhận, kể cả khi chưa thể nói hết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận kết quả thấp để không học theo điều sai",
+      "interpretation": "Từ chối chép lại một kết luận, rời cách học không phù hợp hoặc giữ câu hỏi chưa được đón nhận có thể khiến kết quả trước mắt kém đẹp. Nếu sự công nhận đòi bạn ngừng kiểm chứng, cái giá ấy sẽ làm nền hiểu biết rỗng dần. Một kết quả chưa cao vẫn có thể giữ đường học mở nếu bạn biết mình đang bảo vệ điều gì."
+    },
+    {
+      "position": 2,
+      "title": "Khi mất tự tin, hãy tìm người hướng dẫn đáng tin",
+      "interpretation": "Bị chê, bỏ qua hoặc liên tục không hiểu một phần kiến thức dễ khiến bạn giấu khó khăn và tự luyện trong mù mờ. Một người hướng dẫn biết lắng nghe có thể chỉ ra lỗ hổng mà không làm bạn phụ thuộc. Nhận hỗ trợ giúp việc học tiếp tục bằng phương pháp rõ hơn, thay vì để một lần tổn thương quyết định khả năng của mình."
+    },
+    {
+      "position": 3,
+      "title": "Sửa lỗ hổng gốc rồi xây lại khả năng vận dụng",
+      "interpretation": "Khi đã tìm ra khái niệm, phương pháp hoặc thói quen gây sai lặp lại, hãy xử lý đúng phần ấy thay vì chữa từng bài. Nhưng hiểu một lỗi không đồng nghĩa đã làm chủ kiến thức. Bạn vẫn cần luyện lại, nhận phản hồi và đưa phần vừa sửa vào tình huống mới. Nền học được khôi phục bằng khả năng vận dụng ổn định qua thời gian."
+    },
+    {
+      "position": 4,
+      "title": "Nhìn rõ cách dạy không còn phù hợp rồi đổi hướng",
+      "interpretation": "Có cách học khiến bạn chỉ nhớ đáp án, sợ sai hoặc không được phép đặt câu hỏi về điều cốt lõi. Khi đã hiểu giới hạn ấy và không còn cơ sở điều chỉnh, đổi người hướng dẫn, tài liệu hoặc môi trường có thể cần thiết. Đổi hướng không phủ nhận công sức đã bỏ ra; nó ngăn một phương pháp không phù hợp tiếp tục định hình cách bạn suy nghĩ."
+    },
+    {
+      "position": 5,
+      "title": "Giữ việc học sống dù chưa thể hiện hết hiểu biết",
+      "interpretation": "Không phải môi trường nào cũng sẵn sàng đón nhận một câu hỏi khác hoặc cách giải chưa quen. Bạn có thể tạm giữ suy nghĩ, tiếp tục tìm bằng chứng và học ở nơi an toàn hơn. Điều quan trọng là không tự thuyết phục rằng câu trả lời được chấp nhận đương nhiên là hiểu biết đúng. Kín đáo phải nuôi tư duy, không thay thế việc kiểm chứng."
+    },
+    {
+      "position": 6,
+      "title": "Thành tích và thẩm quyền vẫn cần chịu phản biện",
+      "interpretation": "Người dạy giỏi, người học điểm cao hay người có nhiều chứng nhận vẫn có thể bị vị thế làm mờ lỗ hổng. Khi câu hỏi bị xem là chống đối, thành tích đang che mất việc học. Đừng dùng danh tiếng làm bằng chứng cuối cùng cho một kiến thức; khả năng giải thích, kiểm chứng và sửa sai mới cho thấy hiểu biết còn giữ được ánh sáng."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "2.0"
+  }
+}

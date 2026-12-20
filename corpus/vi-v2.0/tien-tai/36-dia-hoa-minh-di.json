@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ quyền xoay xở khi điều kiện tiền bạc bất lợi",
+    "coreMeaning": "Có lúc công sức tạo thu nhập không được trả đúng giá trị hoặc một thỏa thuận đặt bạn ở thế khó nói hết điều mình biết. Phản ứng nóng vội có thể làm mất nguồn sống trước khi có phương án khác. Hãy giữ con số rõ, bảo vệ phần thiết yếu và kín đáo chuẩn bị lựa chọn thay thế. Thận trọng lúc này nhằm giữ quyền quyết định, không phải chấp nhận những điều khoản bất lợi mãi mãi.",
+    "shadow": "Nỗi sợ thiếu tiền dễ khiến bạn nhận mọi điều kiện, giấu vấn đề trong dòng tiền hoặc tiếp tục phụ thuộc vào một nguồn thu thiếu tin cậy. Chiều ngược lại, muốn thoát nhanh có thể khiến bạn cắt bỏ nguồn lực cần thiết trước khi hiểu nghĩa vụ và khả năng xoay xở thực tế.",
+    "distilledWisdom": "Trong thế tài chính bất lợi, giữ sự sáng suốt nghĩa là bảo vệ phần thiết yếu và quyền lựa chọn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận mất một khoản để giữ quyền tự chủ",
+      "interpretation": "Từ chối một nguồn tiền, kết thúc một thỏa thuận hoặc rời cách kiếm tiền không còn chính đáng có thể gây thiếu hụt trước mắt. Đừng tô nhẹ cái giá ấy, nhưng cũng đừng dùng số tiền đã nhận làm lý do chấp nhận mọi ràng buộc. Quyết định có cơ sở phải bảo vệ được phần thiết yếu và giới hạn bạn không muốn bán đi."
+    },
+    {
+      "position": 2,
+      "title": "Khi dòng tiền bị thương tổn, đừng tự xoay một mình",
+      "interpretation": "Một khoản chậm trả, chi phí bất ngờ hoặc nguồn thu suy giảm dễ làm bạn thu mình và quyết định trong hoảng hốt. Hãy tìm người hiểu số liệu và có lợi ích minh bạch để cùng nhìn nghĩa vụ, thời hạn và phần còn xoay xở được. Hỗ trợ đúng giúp bạn giữ khả năng tiếp tục, không trao quyền quyết định cho người khác."
+    },
+    {
+      "position": 3,
+      "title": "Xử lý chỗ làm tiền thất thoát rồi xây lại nền",
+      "interpretation": "Khi đã tìm ra nguồn gây thiếu hụt như cách định giá, điều khoản hoặc chi phí không được kiểm soát, hãy xử lý đúng điểm ấy. Nhưng dừng một khoản thất thoát chưa đủ tạo nền tài chính vững. Khả năng tạo thu nhập, nghĩa vụ tồn đọng và khoảng xoay xở vẫn cần được gây dựng lại từng phần, dựa trên số liệu chứ không dựa vào nhẹ nhõm nhất thời."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu cách tiền vận hành rồi rời thỏa thuận xấu",
+      "interpretation": "Một nguồn thu nhìn ngoài có vẻ ổn nhưng có thể đẩy rủi ro, nghĩa vụ hoặc quyền quyết định về phía bạn. Khi đã hiểu ai được lợi, ai gánh hậu quả và điều khoản nào không thể sửa, tiếp tục chỉ vì quen thuộc sẽ làm thế yếu sâu hơn. Rời đi cần dựa trên nghĩa vụ thật và phương án bảo vệ đời sống, không dựa vào giận dữ."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nguồn lực mà không phô hết kế hoạch tiền bạc",
+      "interpretation": "Không phải ai liên quan cũng cần biết toàn bộ khoản dự phòng, giới hạn hoặc phương án thay đổi nguồn thu của bạn. Trong thế thiếu tin cậy, kín đáo giúp bảo vệ quyền thương lượng và phần thiết yếu. Tuy vậy, bí mật không được dùng để né nghĩa vụ chính đáng hoặc che số liệu với người cùng chịu hậu quả. Giữ mình phải đi cùng sự minh bạch đúng chỗ."
+    },
+    {
+      "position": 6,
+      "title": "Có nhiều tiền không bảo đảm nhìn đúng rủi ro",
+      "interpretation": "Nguồn lực lớn hoặc một giai đoạn thuận lợi dễ làm người quyết định tin rằng mình không cần nghe cảnh báo. Khi con số chỉ được dùng để chứng minh thành công, sai lệch sẽ bị che cho đến lúc quyền xoay xở co lại. Đừng lấy quy mô tài chính làm bằng chứng cho sự sáng suốt; nghĩa vụ, dòng tiền và phản biện có căn cứ vẫn phải được nhìn thẳng."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "2.0"
+  }
+}
