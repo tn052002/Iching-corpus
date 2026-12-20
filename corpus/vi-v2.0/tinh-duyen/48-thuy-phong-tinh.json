@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ cho sự quan tâm luôn đến được với nhau",
+    "coreMeaning": "Tình cảm lâu dài được nuôi bằng sự tin cậy, lắng nghe và những cách quan tâm hai người thật sự nhận được. Có yêu thương trong lòng chưa đủ nếu lời nói, thời gian và hành động không đưa nó đến người kia. Một kết nối bền cần cả hai cùng chăm nguồn gần gũi và sửa cách tiếp cận khi thiện ý liên tục rơi vào khoảng trống.",
+    "shadow": "Một người có thể cho rằng mình đã yêu rất nhiều trong khi người kia vẫn cô độc vì cách quan tâm không phù hợp hoặc ranh giới không được tôn trọng. Đòi thêm cam kết không chữa được một mối quan hệ thiếu con đường để hai phía nghe và nhận nhau.",
+    "distilledWisdom": "Tình cảm chỉ nuôi được hai người khi nó được trao và nhận trong tự nguyện."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự gần gũi bị bỏ quên sẽ dần trở nên xa lạ",
+      "interpretation": "Một mối quan hệ không được hỏi han, lắng nghe hoặc dành thời gian sẽ mất dần chỗ đứng trong đời sống, dù tình cảm từng sâu. Kỷ niệm cũ không tự giữ được sự gần gũi hiện tại. Điều hai người không còn chăm sóc sẽ dần khó trở thành nơi nương tựa."
+    },
+    {
+      "position": 2,
+      "title": "Có tình cảm nhưng cách bày tỏ đang làm nó rơi mất",
+      "interpretation": "Bạn có thể thật lòng quan tâm nhưng nói bằng trách móc, giúp theo cách người kia không muốn hoặc chờ họ tự hiểu. Cho thêm cùng một kiểu không làm khoảng cách nhỏ lại. Điều cần xem là tình cảm đang được đưa qua một cách bày tỏ có tôn trọng và nhận được hay không."
+    },
+    {
+      "position": 3,
+      "title": "Tình cảm có giá trị cần được đặt vào một quan hệ đáp lại",
+      "interpretation": "Sự chân thành không được nhìn nhận hoặc không có cơ hội đi vào đời sống chung dễ biến thành buồn tủi. Điều đó không làm tình cảm của bạn vô giá trị, nhưng cho thấy một phía không thể tự tạo kết nối. Sự gần gũi cần một người trao và một người tự nguyện đón nhận."
+    },
+    {
+      "position": 4,
+      "title": "Sửa cách hai người đối thoại trước khi nói chuyện lâu dài",
+      "interpretation": "Khi bất đồng luôn thành im lặng, công kích hoặc né tránh, lời hứa tương lai khó bảo vệ quan hệ. Hai người cần một cách nói thật mà không tước quyền lựa chọn của nhau, cùng những ranh giới được giữ nhất quán. Sửa nền giao tiếp là giữ khả năng yêu thương lâu dài."
+    },
+    {
+      "position": 5,
+      "title": "Sự quan tâm rõ ràng tạo ra cảm giác có thể tin cậy",
+      "interpretation": "Một người giữ lời, lắng nghe và có mặt theo cách nhất quán không cần liên tục chứng minh tình yêu. Sự ấm áp trở nên có nghĩa vì người kia thật sự nhận được nó. Tình cảm trong sáng không phô trương, nhưng vẫn đủ rõ để cả hai biết mình đang được đối xử thế nào."
+    },
+    {
+      "position": 6,
+      "title": "Trao tình cảm rộng lòng mà không biến nó thành quyền sở hữu",
+      "interpretation": "Khi tin cậy đã chín, hai người có thể chia sẻ nhiều hơn mà không dùng sự thân mật để kiểm soát. Rộng mở vẫn cần riêng tư, đồng thuận và trách nhiệm với điều được trao. Một tình yêu nuôi dưỡng giúp cả hai lớn lên, không giữ một người lệ thuộc vào nguồn chăm sóc của người kia."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "2.0"
+  }
+}

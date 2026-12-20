@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ một chỗ dựa đáng tin khi rời nơi quen",
+    "coreMeaning": "Đi xa hoặc bắt đầu ở nơi mới bền hơn khi bạn có những nguồn nâng đỡ ổn định: thông tin địa phương, đầu mối đáng tin, chỗ ở phù hợp và khả năng giữ liên lạc. Có sẵn những điều ấy chưa đủ nếu lịch trình hay cách tiếp cận làm chúng không đến được lúc cần. Một hành trình vững cần vừa chăm chỗ dựa vừa biết cách sử dụng nó.",
+    "shadow": "Bạn có thể mang theo đủ thông tin, tiền và liên hệ mà vẫn chật vật vì tuyến đi, giấy tờ, lịch nhận chỗ hoặc cách phối hợp không khớp. Thêm một đầu mối mới không sửa được việc những nguồn hỗ trợ hiện có đang bị phân tán hoặc không thể tiếp cận.",
+    "distilledWisdom": "Đi xa vững hơn khi nguồn hỗ trợ đáng tin luôn có đường để tìm đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chỗ dựa bị bỏ quên sẽ không còn sẵn khi cần",
+      "interpretation": "Một đầu mối lâu không liên lạc, giấy tờ không cập nhật hoặc chỗ ở không được xác nhận có thể mất giá trị đúng lúc bạn cần lên đường. Ký ức về lần từng thuận lợi không thay cho điều kiện hiện tại. Nền hành trình phải được chăm trước khi dựa vào."
+    },
+    {
+      "position": 2,
+      "title": "Có đủ hỗ trợ nhưng cách tiếp cận đang làm hành trình rò rỉ",
+      "interpretation": "Thông tin, chỗ ở và người liên hệ có thể đều tồn tại mà bạn vẫn lỡ việc vì lịch không khớp, phương tiện sai hoặc cách xác nhận thiếu rõ. Thêm điểm dừng và đầu mối chỉ làm hành trình rối hơn. Cần nhìn đường nối giữa nơi đang đứng và nguồn hỗ trợ."
+    },
+    {
+      "position": 3,
+      "title": "Hiểu biết về nơi đến cần đến được với người đang đi",
+      "interpretation": "Một lời chỉ dẫn đúng hoặc một người am hiểu địa phương vẫn vô ích nếu người đi không biết đến, không hiểu hoặc không thể liên lạc. Đừng chỉ tiếc rằng sự hỗ trợ đã có mà không được dùng. Thông tin cần được đưa vào quyết định về tuyến, chỗ ở và cách hòa nhập."
+    },
+    {
+      "position": 4,
+      "title": "Sửa nền hành trình trước khi đi xa hơn",
+      "interpretation": "Lịch trình chồng chéo, giấy tờ thiếu thống nhất hoặc chỗ ở phụ thuộc vào lời hứa mơ hồ làm mỗi chặng sau thêm mong manh. Củng cố cách xác nhận, liên lạc và bàn giao giúp hành trình chịu được thay đổi. Đi tiếp trên một nền chưa sửa chỉ kéo điểm yếu sang nơi mới."
+    },
+    {
+      "position": 5,
+      "title": "Một nơi đón nhận rõ ràng tự tạo cảm giác có chỗ đứng",
+      "interpretation": "Chỗ ở phù hợp, đầu mối giữ lời và thông tin dễ hiểu tạo ra sự tin cậy mà lời mời nồng nhiệt chưa chắc có. Giá trị của nơi đến nằm ở khả năng giúp bạn sống và xoay xở thật, không ở hình ảnh đẹp trước lúc khởi hành."
+    },
+    {
+      "position": 6,
+      "title": "Chia sẻ hiểu biết nơi đến nhưng giữ trách nhiệm với cộng đồng",
+      "interpretation": "Khi đã ổn định, kinh nghiệm về chỗ ở, đường đi và nếp địa phương có thể giúp người đến sau bớt lạc lõng. Sự rộng mở vẫn cần thông tin đúng, tôn trọng quy định và không đẩy gánh nặng sang người bản địa. Chỗ dựa chung bền khi người nhận cũng biết gìn giữ."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "2.0"
+  }
+}

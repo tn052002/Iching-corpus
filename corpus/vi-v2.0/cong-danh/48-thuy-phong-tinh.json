@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ cho năng lực chung luôn đến được với công việc",
+    "coreMeaning": "Một tập thể đi đường dài nhờ tay nghề, kinh nghiệm, tiêu chuẩn và lòng tin được gìn giữ qua nhiều người. Những nguồn lực ấy chỉ thật sự có giá trị khi người đang làm việc có thể tiếp cận và dùng chúng. Uy tín nghề nghiệp vì thế không chỉ nằm ở điều bạn biết, mà còn ở cách bạn giữ tri thức khỏi thất truyền và đưa nó vào kết quả chung.",
+    "shadow": "Năng lực sâu vẫn có thể bị lãng phí khi trách nhiệm mơ hồ, quy trình làm rò rỉ công sức hoặc người cần hỗ trợ không biết tìm đến đâu. Đòi thêm người và thêm công cụ không chữa được một cách vận hành đang làm nguồn lực sẵn có trở nên vô dụng.",
+    "distilledWisdom": "Năng lực bền trở thành uy tín khi người cần có thể dùng được nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kinh nghiệm bị bỏ quên sẽ dần mất giá trị",
+      "interpretation": "Một kỹ năng không còn được dùng, một tiêu chuẩn không ai giữ hoặc một người giàu kinh nghiệm liên tục bị gạt ra ngoài đều làm nền nghề nghiệp suy yếu. Danh tiếng cũ không ngăn được sự mai một khi năng lực không còn hiện diện trong công việc thật."
+    },
+    {
+      "position": 2,
+      "title": "Có người giỏi nhưng cách phối hợp đang làm thất thoát năng lực",
+      "interpretation": "Một nhóm có thể đủ chuyên môn nhưng vẫn tạo kết quả kém vì quyền quyết định, bàn giao hoặc công cụ không phù hợp. Tuyển thêm người chỉ làm nguồn lực đi qua cùng một chỗ rò rỉ. Điểm nghẽn nằm ở cách năng lực được đưa vào công việc, không hẳn ở số người đang có."
+    },
+    {
+      "position": 3,
+      "title": "Giá trị nghề nghiệp cần một cơ hội phục vụ thật",
+      "interpretation": "Có năng lực mà liên tục làm việc không cần đến năng lực ấy dễ tạo cảm giác mình bị xem nhẹ. Điều đáng phân định là giá trị của bạn chưa đủ rõ, hay vai trò hiện tại không có đường sử dụng nó. Năng lực được nhìn nhận bền nhất khi giải quyết một nhu cầu có thật."
+    },
+    {
+      "position": 4,
+      "title": "Sửa cách vận hành trước khi đòi kết quả tốt hơn",
+      "interpretation": "Khi trách nhiệm chồng lấn, tiêu chuẩn thay đổi theo người hoặc kinh nghiệm không được lưu lại, nỗ lực cá nhân khó tạo thành nền chung. Làm rõ vai trò, cách bàn giao và nơi giữ tri thức là sửa thành giếng: bảo vệ khả năng làm việc lâu dài trước khi tăng áp lực tiến độ."
+    },
+    {
+      "position": 5,
+      "title": "Tay nghề vững tự tạo ra chỗ dựa đáng tin",
+      "interpretation": "Người hiểu việc, chia sẻ đúng lúc và giữ tiêu chuẩn nhất quán không cần liên tục tự quảng bá. Đồng nghiệp tìm đến vì lời góp ý của họ dùng được trong tình huống thật. Giá trị nghề nghiệp trở nên rõ khi năng lực vừa sâu vừa sẵn sàng phục vụ công việc chung."
+    },
+    {
+      "position": 6,
+      "title": "Mở tri thức cho nhiều người nhưng vẫn giữ chuẩn chung",
+      "interpretation": "Khi kinh nghiệm đã đủ chín, giữ nó như lợi thế riêng làm tập thể lệ thuộc vào một người. Tài liệu, hướng dẫn và quyền tiếp cận nên giúp nhiều người tự làm tốt hơn. Chia sẻ rộng vẫn cần người chịu trách nhiệm cập nhật và bảo vệ tiêu chuẩn khỏi bị dùng tùy tiện."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "2.0"
+  }
+}
