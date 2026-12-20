@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Mỗi cam kết tiền bạc đều cần một bước có căn cứ",
+    "coreMeaning": "Tiền bạc thường buộc bạn bước giữa nhu cầu trước mắt, nghĩa vụ với người khác và giới hạn mình thực sự gánh được. Trước khi nhận tiền, chi tiền hay cùng ai chia sẻ một khoản chung, hãy hiểu điều kiện, quyền quyết định và hậu quả đi kèm. Đúng mực trong tiền tài không phải giữ vẻ sòng phẳng bên ngoài, mà là minh bạch, tôn trọng thỏa thuận và không đẩy rủi ro của mình sang người khác.",
+    "shadow": "Giấy tờ đầy đủ hoặc lời nói lịch sự không tự làm một cam kết trở nên công bằng. Bạn có thể bám vào câu chữ để né trách nhiệm, giữ thể diện bằng mức chi vượt khả năng, hoặc quyết định tiền chung mà không nghe người cùng gánh. Hình thức đúng nhưng nghĩa vụ lệch vẫn làm mất cả tiền lẫn lòng tin.",
+    "distilledWisdom": "Trước mỗi nghĩa vụ tiền bạc, hãy hiểu rõ mình đang nhận gì và sẽ phải chịu điều gì."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ tiền bạc giản dị trước khi chạy theo hình ảnh",
+      "interpretation": "Khi nguồn lực chưa dày, việc cố chứng minh vị thế qua cách tiêu tiền chỉ làm nền tài chính mong manh hơn. Một nếp thu chi rõ ràng và những cam kết vừa sức đáng tin hơn vẻ ngoài dư dả. Giá trị của bạn không cần được bảo vệ bằng một mức sống khó duy trì."
+    },
+    {
+      "position": 2,
+      "title": "Đừng biến thu nhập thành cuộc so hơn thua",
+      "interpretation": "So mình với người kiếm nhiều hơn dễ khiến bạn nhận nghĩa vụ không phù hợp hoặc bỏ qua giá trị của nguồn thu ổn định. Khi biết tiền cần phục vụ điều gì, bạn sẽ bớt bị kéo bởi sự phô trương và áp lực phải theo kịp. Bình thản giúp lựa chọn nhất quán với khả năng thật."
+    },
+    {
+      "position": 3,
+      "title": "Đừng cam kết khoản tiền mình không đủ sức gánh",
+      "interpretation": "Sự lạc quan không thay thế được hiểu biết về dòng tiền, thời hạn và nghĩa vụ phát sinh. Nhận lời chỉ vì tin mình sẽ xoay xở được dễ khiến nhiều người cùng chịu hậu quả. Thừa nhận một khoản vượt khả năng là cách bảo vệ trách nhiệm tài chính, không phải dấu hiệu thiếu quyết tâm."
+    },
+    {
+      "position": 4,
+      "title": "Thấy rõ rủi ro rồi mới quyết định dùng tiền",
+      "interpretation": "Sợ mất tiền có thể khiến bạn giữ nguyên mọi thứ, còn quá tự tin khiến bạn xem nhẹ hậu quả. Một quyết định chín chắn cần biết số tiền phục vụ mục đích gì, nghĩa vụ nào sẽ phát sinh và giới hạn nào không nên vượt. Thận trọng đúng mức vẫn cho phép bạn hành động khi căn cứ đã đủ."
+    },
+    {
+      "position": 5,
+      "title": "Quyết đoán với tiền nhưng tôn trọng người cùng gánh",
+      "interpretation": "Người nắm tiền hoặc tạo ra nhiều thu nhập hơn không vì thế có quyền quyết định thay mọi người. Với khoản chung, cần nghe nhu cầu, làm rõ trách nhiệm và kiểm tra thông tin trước khi chốt. Quyết định nhanh mà bỏ qua người chịu ảnh hưởng sẽ biến ưu thế tài chính thành nguồn bất công."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại cách tiền bạc đã định hình lựa chọn",
+      "interpretation": "Con số còn lại không phản ánh hết chất lượng của một quyết định tiền bạc. Hãy nhìn cả nghĩa vụ đã tạo ra, lòng tin đã được giữ hay mất và những lần thể diện lấn át khả năng. Hiểu cách mình đã dùng tiền giúp bạn sửa nguyên tắc cho các cam kết về sau."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "2.0"
+  }
+}

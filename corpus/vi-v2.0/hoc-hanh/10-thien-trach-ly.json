@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tiến trong việc học bằng từng bước hiểu rõ",
+    "coreMeaning": "Học một điều khó thường đặt bạn trước kiến thức chưa quen, sự đánh giá và nguy cơ để lộ phần mình chưa hiểu. Muốn tiến vững, bạn cần biết yêu cầu của bài học, giới hạn hiện tại và cách kiểm chứng điều đã nắm. Đúng phương pháp không phải làm đủ hình thức hay lặp lại lời người dạy; nó là học có nguyên tắc, hiểu bối cảnh và chịu trách nhiệm với kết luận của mình.",
+    "shadow": "Hoàn thành đủ bài hoặc thuộc đúng câu chữ có thể tạo cảm giác mình đã hiểu. Bạn dễ giữ vẻ tự tin để tránh hỏi, tuân phương pháp máy móc hoặc dùng kết quả đánh giá làm thước đo duy nhất. Khi hình thức học tập che phần kiến thức còn rỗng, bước tiếp theo sẽ dựa trên một nền tảng sai.",
+    "distilledWisdom": "Học đúng không phải tỏ ra biết, mà là nhận rõ giới hạn và kiểm chứng từng bước hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nắm chắc điều căn bản trước khi tìm thành tích",
+      "interpretation": "Ở giai đoạn đầu, hiểu một khái niệm và tự làm được một phần bài quan trọng hơn việc chạy theo chứng nhận hoặc lời khen. Nền tảng giản dị nhưng chắc giúp bạn biết mình đang tiến từ đâu. Thành tích xuất hiện sớm không bù được lỗ hổng chưa được nhận ra."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nhịp học thay vì chạy theo người khác",
+      "interpretation": "So tốc độ hoặc điểm số dễ kéo bạn khỏi mục tiêu hiểu và vận dụng. Khi biết kỹ năng nào mình thực sự cần, bạn có thể học đều mà không biến mỗi bài kiểm tra thành cuộc chứng minh giá trị. Sự bình thản giữ cho phản hồi trở thành dữ liệu để tiến bộ, không phải phán xét con người."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhầm sự quen thuộc với khả năng làm được",
+      "interpretation": "Đọc nhiều lần hoặc nghe giải thích trôi chảy dễ tạo ảo giác đã nắm vững. Chỉ khi tự giải thích, thực hành và đối chiếu sai sót, bạn mới thấy phần hiểu biết còn thiếu. Thừa nhận mình chưa làm được bảo vệ quá trình học khỏi sự tự tin không có bằng chứng."
+    },
+    {
+      "position": 4,
+      "title": "Biết bài khó nhưng vẫn bước vào thực hành",
+      "interpretation": "Một thử thách vượt mức quen thuộc sẽ làm lộ sai sót, nhưng tránh nó mãi cũng giữ nguyên giới hạn. Hãy hiểu yêu cầu, chuẩn bị phần nền và chọn mức khó đủ để kiểm chứng khả năng. Thận trọng giúp bạn học từ lỗi mà không biến mỗi lỗi thành bằng chứng mình không có năng lực."
+    },
+    {
+      "position": 5,
+      "title": "Chọn cách học rõ ràng nhưng vẫn nghe phản hồi",
+      "interpretation": "Khi đã có phương pháp và mục tiêu, sự quyết đoán giúp bạn không đổi hướng theo mọi lời khuyên. Tuy vậy, một cách học chỉ đáng giữ khi kết quả thực hành cho thấy nó hiệu quả. Lắng nghe người có căn cứ và xem lại sai sót giúp sự kiên định không biến thành cố chấp."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại lỗi sai để hiểu cách mình đã học",
+      "interpretation": "Hoàn thành một chặng học chưa đủ để biết kiến thức đã trở thành năng lực. Hãy nhìn lại lỗi lặp lại, phần chỉ nhớ mà chưa hiểu và điều đã vận dụng được trong hoàn cảnh mới. Bài học từ quá trình giúp bạn điều chỉnh phương pháp trước khi bước sang nội dung khó hơn."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "2.0"
+  }
+}

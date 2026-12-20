@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết sức mình để điều chỉnh từng bước sống",
+    "coreMeaning": "Nhịp sống có lúc buộc bạn đi qua áp lực, thay đổi thói quen hoặc làm điều cơ thể chưa quen. Sáng suốt nằm ở việc quan sát phản ứng thực tế, tôn trọng giới hạn và điều chỉnh mức gắng sức theo hoàn cảnh. Kỷ luật không phải ép mình tuân một khuôn mẫu bằng mọi giá; nó là cách giữ nguyên tắc chăm sóc bản thân mà vẫn biết khi nào cần chậm lại hoặc tìm hỗ trợ phù hợp.",
+    "shadow": "Một nếp sinh hoạt nhìn có vẻ chuẩn vẫn có thể không phù hợp với khả năng hiện tại. Bạn dễ xem sự chịu đựng là ý chí, bắt mình theo nhịp của người khác hoặc làm đúng kế hoạch dù dấu hiệu quá tải đã rõ. Khi hình thức kỷ luật quan trọng hơn điều đang quan sát được, thói quen tốt cũng trở thành sức ép.",
+    "distilledWisdom": "Kỷ luật bền vững biết tôn trọng giới hạn, quan sát phản ứng và thay đổi theo hoàn cảnh thật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu bằng một nhịp sống đơn giản và vừa sức",
+      "interpretation": "Bạn không cần một lịch sinh hoạt cầu kỳ để chứng minh mình đang chăm sóc bản thân. Giờ nghỉ đủ rõ, mức vận động phù hợp và những việc có thể duy trì đáng giá hơn một kế hoạch gây ấn tượng nhưng sớm quá sức. Sự giản dị giúp bạn nhận ra điều nào thực sự hỗ trợ đời sống hằng ngày."
+    },
+    {
+      "position": 2,
+      "title": "Đừng lấy nhịp của người khác làm thước đo",
+      "interpretation": "Khả năng chịu áp lực, nhu cầu nghỉ và tốc độ thích nghi không giống nhau ở mọi người. So sánh dễ khiến bạn bỏ qua điều cơ thể và tinh thần đang thể hiện chỉ để theo kịp một chuẩn bên ngoài. Bình thản với nhịp riêng giúp lựa chọn thói quen dựa trên quan sát thật."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để quyết tâm che mất giới hạn hiện tại",
+      "interpretation": "Cảm giác mình phải làm được có thể khiến bạn tăng cường độ dù khả năng chưa theo kịp. Khi dấu hiệu mệt mỏi, mất tập trung hoặc thiếu nghỉ ngơi lặp lại, cố gắng thêm không chứng minh ý chí. Thừa nhận giới hạn giúp bạn điều chỉnh nhịp và tìm hỗ trợ khi cần thiết."
+    },
+    {
+      "position": 4,
+      "title": "Tôn trọng sức ép nhưng đừng để lo sợ giữ chân",
+      "interpretation": "Thận trọng trước một thay đổi trong nhịp sống là hợp lý, nhất là khi bạn chưa biết mình thích nghi ra sao. Quan sát từng phản ứng và giữ mức gắng sức trong khả năng giúp bạn tiến mà không coi nhẹ rủi ro. Lo sợ mơ hồ không nên thay thế cho thông tin thực tế."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nguyên tắc nhưng đừng áp đặt một khuôn cứng",
+      "interpretation": "Một kế hoạch rõ ràng giúp bảo vệ thời gian nghỉ và nhu cầu chăm sóc bản thân, nhưng nó không nên bất chấp phản ứng thực tế. Khi hoàn cảnh hoặc khả năng thay đổi, hãy kiểm tra lại điều đang phù hợp. Quyết tâm có quan sát giúp duy trì nhịp; cứng nhắc chỉ làm tăng áp lực."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại cách nhịp sống ảnh hưởng đến bạn",
+      "interpretation": "Đừng chỉ đánh giá một nếp sống bằng việc bạn đã theo được bao lâu. Hãy nhìn vào mức năng lượng, khả năng nghỉ, sự tập trung và cảm giác quá tải có thể quan sát trong đời sống. Nhận ra điều đang nâng đỡ hoặc bào mòn mình giúp bạn điều chỉnh bước tiếp theo có căn cứ hơn."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "2.0"
+  }
+}

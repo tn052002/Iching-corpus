@@ -1,10 +1,10 @@
-# vi-v2.0 · Bàn giao sau quẻ 09
+# vi-v2.0 · Bàn giao sau quẻ 10
 
-Đã hoàn thành Phong Thiên Tiểu Súc ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=09`; tiến độ 9/64. Hàng đợi vẫn bật, không có `pauseAfter`.
+Đã hoàn thành Thiên Trạch Lý ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=10`; tiến độ 10/64. Hàng đợi vẫn bật, không có `pauseAfter`.
 
-Rà G1–G10 đạt. Trục chung là thành quả lớn chưa đến nhưng điều kiện nhỏ vẫn có thể được vun đắp chủ động; sáu hào giữ riêng sửa hướng, nhận lời nhắc có phân định, sửa nền hợp tác, thành thật có giới hạn, chia tích lũy có trách nhiệm và biết dừng khi vừa đủ. Tiểu Súc khác Tỷ ở tích lũy điều kiện thay vì nhu cầu thuộc về, khác Nhu ở việc làm rõ giá trị của bước nhỏ thay vì trọng tâm chờ đúng thời.
+Rà G1–G10 đạt. Trục chung là bước đi có nguyên tắc khi đối diện rủi ro, quyền lực hoặc trách nhiệm; sáu hào giữ riêng thực chất trước danh, bình thản trước hơn thua, năng lực trước tự tin, thận trọng vẫn tiến, quyết đoán có lắng nghe và nhìn lại cách đã đi. Lý khác Tiểu Súc ở cách ứng xử đúng với hoàn cảnh và hệ quả thay vì tích lũy điều kiện nhỏ; khác Nhu ở việc vẫn hành động sau khi nhận diện rủi ro thay vì trọng tâm chờ đúng thời.
 
-Các cặp dễ lẫn đã được tách theo uy tín/tiền và nghĩa vụ, quan hệ đôi/nếp nhà, dự định/hành trình. Sức khỏe chỉ nói nhịp sống, nghỉ ngơi, sức ép, điều quan sát được và quyền chọn hỗ trợ; không suy bệnh hay hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
+Các cặp dễ lẫn đã được tách theo vai trò và uy tín/nghĩa vụ tiền, lựa chọn đôi bên/vai vế trong nhà, triển khai dự định/hành trình nơi lạ. Sức khỏe chỉ nói nhịp sống, mức gắng sức, nghỉ ngơi và điều quan sát được; không suy bệnh hay hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
 
-Tiếp theo: quẻ 10 · Thiên Trạch Lý. Đọc `workflow/vi-v2.0/review-log/09.md` để không biến từng bước thận trọng của Lý thành thông điệp tích lũy tiến bộ nhỏ của Tiểu Súc. Không tự đặt mốc dừng và không sửa `corpus/vi`.
+Tiếp theo: quẻ 11 · Địa Thiên Thái. Đọc `workflow/vi-v2.0/review-log/10.md` để không biến sự hanh thông của Thái thành lời khuyên tuân theo trật tự hoặc thận trọng từng bước của Lý. Không tự đặt mốc dừng và không sửa `corpus/vi`.
 

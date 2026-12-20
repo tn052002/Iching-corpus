@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi qua nơi lạ bằng sự tỉnh táo và đúng mực",
+    "coreMeaning": "Rời nơi quen khiến bạn phải đối diện quy định mới, điều kiện chưa biết và những người có cách sống khác mình. Muốn hành trình hoặc việc chuyển chỗ ở diễn ra có trách nhiệm, hãy tìm hiểu giới hạn, tôn trọng nơi đến và giữ khả năng tự quyết trước thay đổi. Đúng mực không phải làm theo mọi điều vì sợ khác biệt; đó là biết bước thế nào để không gây hại cho mình hoặc người khác.",
+    "shadow": "Chuẩn bị đủ giấy tờ hoặc giữ vẻ lịch sự chưa bảo đảm bạn đã hiểu nơi mình đến. Bạn dễ xem nhẹ cảnh báo vì quá tự tin, phụ thuộc hoàn toàn vào người dẫn đường hoặc buộc người đi cùng theo kế hoạch của mình. Khi hình thức an toàn che mất điều kiện thực tế, hành trình vẫn chứa những rủi ro chưa được nhìn nhận.",
+    "distilledWisdom": "Ở nơi lạ, mỗi bước cần tôn trọng hoàn cảnh mà không đánh mất khả năng tự quyết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khởi hành gọn gàng thay vì phô bày hành trình",
+      "interpretation": "Một chuyến đi hoặc lần chuyển chỗ ở không cần lịch trình cầu kỳ để trở nên có ý nghĩa. Mục đích rõ, giấy tờ cần thiết và khả năng tự lo những nhu cầu căn bản đáng giá hơn vẻ ngoài hào nhoáng. Sự giản dị giúp bạn giữ nguồn lực cho những điều thực sự phát sinh trên đường."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nhịp di chuyển phù hợp với mục đích của mình",
+      "interpretation": "Đi nhanh hơn người khác hoặc ghé nhiều nơi hơn không làm hành trình phù hợp hơn. Khi biết mình đi để làm gì và điều gì cần giữ, bạn ít bị kéo bởi lịch trình của người ngoài. Nhịp đi bình thản tạo khoảng trống để quan sát nơi đến và điều chỉnh khi hoàn cảnh đổi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đánh giá cao hiểu biết của mình ở nơi lạ",
+      "interpretation": "Kinh nghiệm ở nơi quen không tự áp dụng được vào một môi trường khác. Tự tin quá mức dễ khiến bạn bỏ qua quy định, điều kiện di chuyển hoặc khác biệt văn hóa chưa hiểu. Thừa nhận phần chưa biết và tìm thông tin đáng tin giúp hành trình bớt phụ thuộc vào phỏng đoán."
+    },
+    {
+      "position": 4,
+      "title": "Nhận diện nguy cơ rồi vẫn đi bằng sự chuẩn bị",
+      "interpretation": "Nơi chưa quen luôn có bất định, nhưng nỗi sợ chung chung không cho bạn biết phải làm gì. Hãy phân biệt điều kiện thực tế cần chuẩn bị với tưởng tượng khiến mình đứng yên. Khi lộ trình, khả năng xoay xở và giới hạn đã rõ, thận trọng giúp bạn tiến mà không xem nhẹ rủi ro."
+    },
+    {
+      "position": 5,
+      "title": "Chốt lộ trình nhưng đừng quyết thay người đồng hành",
+      "interpretation": "Một người cần đứng ra quyết định khi thời gian hoặc điều kiện thay đổi, nhưng quyền chốt không xóa nhu cầu của người cùng đi. Hãy nghe giới hạn di chuyển, chi phí và mức sẵn sàng của họ trước khi chọn. Quyết đoán có tham vấn giữ hành trình chung; áp đặt chỉ chuyển rủi ro sang người khác."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại hành trình qua cách bạn đã thích nghi",
+      "interpretation": "Đến được nơi dự định không phải thước đo duy nhất của một chuyến đi hay lần chuyển chỗ ở. Hãy nhìn điều mình đã hiểu thêm về nơi đến, cách đã xử lý thay đổi và tác động lên người đồng hành. Bài học ấy giúp lần di chuyển sau có căn cứ hơn, không chỉ nhiều kinh nghiệm hơn."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "2.0"
+  }
+}
