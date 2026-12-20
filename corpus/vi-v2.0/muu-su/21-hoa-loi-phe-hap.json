@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gỡ đúng điểm nghẽn trước khi dồn thêm nguồn lực",
+    "coreMeaning": "Một điều kiện chưa được đáp ứng, một trách nhiệm không có người nhận hay một bất đồng về mục tiêu có thể giữ dự định đứng yên dù mọi người vẫn bận rộn. Khi vật cản đã rõ, cần xác minh nguyên nhân, phân định quyền quyết định và xử lý dứt điểm theo nguyên tắc công bằng. Tiến lên chỉ có nghĩa khi nút thắt thật sự được tháo.",
+    "shadow": "Áp lực phải triển khai dễ khiến người khởi xướng tìm người chịu lỗi, ép các bên đồng ý hoặc dùng thủ thuật để vượt qua quy trình cần thiết. Nếu nhận sai điểm nghẽn, thêm quyền lực và nguồn lực chỉ làm một giả định sai gây tổn thất lớn hơn.",
+    "distilledWisdom": "Đừng dùng sức đẩy cả kế hoạch khi điều cần làm là gỡ đúng nút thắt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ vướng mắc nhỏ trước khi nó lan rộng",
+      "interpretation": "Một yêu cầu mơ hồ, một đầu việc không có người nhận hoặc một phụ thuộc bị xem nhẹ có thể làm cả kế hoạch trễ dần. Gọi tên điểm vướng và trách nhiệm từ sớm giúp sửa với chi phí thấp. Đừng để sự ngại va chạm biến một sai lệch nhỏ thành cách vận hành."
+    },
+    {
+      "position": 2,
+      "title": "Một sai sót không phải lý do phá bỏ cả dự định",
+      "interpretation": "Khi thử nghiệm cho kết quả kém, cần xác định mức ảnh hưởng và phần có thể sửa. Bỏ qua lỗi vì đã đầu tư công sức là thiếu trách nhiệm, nhưng kết luận toàn bộ ý tưởng vô giá trị cũng quá mức. Phản ứng đúng giúp giữ phần còn tốt và loại đúng nguyên nhân gây vướng."
+    },
+    {
+      "position": 3,
+      "title": "Điểm nghẽn lâu ngày thường che một giả định sai",
+      "interpretation": "Một việc liên tục đình trệ có thể không nằm ở người thực hiện mà ở nhu cầu chưa được kiểm chứng, quyền hạn mơ hồ hoặc nguồn lực được tính thiếu. Ép tiến độ sẽ làm phần ẩn này bật ra theo cách tốn kém hơn. Cần lần lại giả định trước khi chọn biện pháp mạnh."
+    },
+    {
+      "position": 4,
+      "title": "Việc khó cần dữ kiện và phương pháp chính đáng",
+      "interpretation": "Khi nhiều lợi ích xung đột, thiện chí không đủ để mở đường. Cần bằng chứng về nhu cầu, tiêu chí quyết định và sự kiên trì theo đúng quy trình. Đừng che thông tin, vận động ngầm hay tạo việc đã rồi; một kế hoạch đạt mục tiêu bằng cách sai sẽ mang điểm yếu ấy vào vận hành."
+    },
+    {
+      "position": 5,
+      "title": "Người chốt phương án phải tách mình khỏi thiên kiến",
+      "interpretation": "Người khởi xướng thường dễ ưu tiên phương án bảo vệ ý tưởng và vị thế của mình. Quyết định công bằng phải tính đến dữ kiện bất lợi, trách nhiệm của người tham gia và cái giá do người khác gánh. Có quyền chốt không có nghĩa lợi ích của bạn được đứng ngoài phép cân nhắc."
+    },
+    {
+      "position": 6,
+      "title": "Cảnh báo bị phớt lờ sẽ thu hẹp đường sửa sai",
+      "interpretation": "Khi giới hạn nguồn lực, phản hồi thực tế và rủi ro triển khai nhiều lần bị bỏ qua, kế hoạch không còn vướng một lỗi riêng lẻ. Cách quyết định của nó đã có vấn đề. Lúc này cần đánh giá lại toàn bộ cơ sở, kể cả khả năng thu hẹp hoặc dừng, thay vì tiếp tục bảo vệ quán tính."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Xử lý điều đang phá vỡ nhịp sống của bạn",
+    "coreMeaning": "Khi giờ nghỉ liên tục bị lấn, sức ép kéo dài hoặc một cam kết khiến nếp sinh hoạt rối loạn, chịu thêm không làm trở ngại tự biến mất. Cần nhận diện điều cụ thể đang chiếm mất khả năng nghỉ ngơi, vận động và hồi sức, rồi đặt lại giới hạn tương xứng. Sự dứt khoát ở đây là bảo vệ một nhịp sống có thể duy trì.",
+    "shadow": "Mong muốn lấy lại cân bằng dễ dẫn đến cách làm cực đoan: siết mọi thói quen, tự phạt sau một ngày lệch nhịp hoặc ép mình theo kỷ luật không phù hợp với đời sống thật. Nếu nhận sai điểm vướng, bạn chỉ đổi từ một dạng quá tải sang một dạng quá tải khác.",
+    "distilledWisdom": "Điều chỉnh đúng nguồn gây quá tải, đừng biến chăm sóc bản thân thành một hình phạt mới."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chặn việc lấn giờ nghỉ ngay từ sớm",
+      "interpretation": "Một vài lần thức muộn, bỏ giờ nghỉ hoặc nhận thêm việc chưa nói lên toàn bộ nhịp sống. Nhưng nếu điều ấy bắt đầu lặp lại, cần đặt giới hạn trước khi nó thành bình thường mới. Sửa một lệch nhịp nhỏ bằng thay đổi vừa sức dễ hơn chờ đến khi mọi khoảng nghỉ đều biến mất."
+    },
+    {
+      "position": 2,
+      "title": "Một ngày lệch nhịp không cần được sửa bằng cực đoan",
+      "interpretation": "Sau khi ăn, ngủ, vận động hoặc nghỉ ngơi không như dự định, bạn không cần bù lại bằng siết chặt quá mức. Nhìn mức ảnh hưởng thực tế rồi trở về nếp phù hợp với khả năng duy trì. Kỷ luật đúng mức giúp ổn định đời sống; tự trừng phạt chỉ tạo thêm sức ép."
+    },
+    {
+      "position": 3,
+      "title": "Sự quá tải kéo dài thường có nhiều lớp nguyên nhân",
+      "interpretation": "Mệt mỏi trong nhịp sống có thể đi cùng lịch làm việc, trách nhiệm với người khác và việc thiếu khoảng nghỉ, chứ không nhất thiết do một thói quen riêng lẻ. Đừng vội gán toàn bộ vấn đề cho ý chí. Nhìn lại các yếu tố đang cùng rút sức giúp bạn chọn đúng giới hạn cần thay đổi."
+    },
+    {
+      "position": 4,
+      "title": "Thay đổi khó cần quan sát đều và cách làm chính đáng",
+      "interpretation": "Một nếp sinh hoạt đã rối lâu ngày hiếm khi ổn lại nhờ một đợt cố sức. Cần dựa vào điều quan sát được trong đời sống, giữ những điều chỉnh vừa sức và đánh giá lại khi hoàn cảnh đổi. Đừng theo phương pháp cực đoan hoặc bỏ qua hỗ trợ chuyên môn khi có điều khiến bạn lo ngại."
+    },
+    {
+      "position": 5,
+      "title": "Khi sắp lịch, đừng luôn hy sinh phần hồi sức",
+      "interpretation": "Người quyết định nhiều việc thường ưu tiên lời hứa với người khác rồi để ngủ, nghỉ và thời gian riêng chịu phần thiếu hụt. Công bằng với chính mình là nhìn vào sức thực tế trước khi nhận thêm cam kết. Khả năng gánh vác không được đo bằng việc bạn chịu quá tải lâu đến đâu."
+    },
+    {
+      "position": 6,
+      "title": "Giới hạn bị bỏ qua nhiều lần cần được xem lại nghiêm túc",
+      "interpretation": "Khi những dấu hiệu quá tải trong đời sống liên tục bị gạt đi, khoảng trống để hồi sức ngày càng ít. Tiếp tục cố theo nhịp cũ chỉ vì đã quen chịu đựng không phải kiên trì. Cần giảm phần gây sức ép, nhìn lại các cam kết và tìm hỗ trợ phù hợp khi cần."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "2.0"
+  }
+}
