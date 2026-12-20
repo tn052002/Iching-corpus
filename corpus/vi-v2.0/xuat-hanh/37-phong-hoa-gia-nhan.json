@@ -1,0 +1,23 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi xa bền hơn khi trách nhiệm ở nơi mới được giữ rõ",
+    "coreMeaning": "Rời nơi quen thuộc không chỉ là thay đổi địa điểm. Người đi cần hiểu trách nhiệm với người cùng hành trình, nghĩa vụ còn để lại và nếp sống phải tôn trọng ở nơi đến. Điều bạn mong người khác hỗ trợ cũng cần hiện diện trong cách mình chuẩn bị, chia việc và giữ cam kết. Nguyên tắc rõ tạo sự an tâm; áp đặt mọi quyết định chỉ làm hành trình phụ thuộc vào một người.",
+    "shadow": "Tình thân hoặc sự tin cậy không thay thế được việc bàn rõ chi phí, chỗ ở, lịch trình và phần mỗi người phải lo. Quản quá chặt làm người đi cùng mất tiếng nói; tùy tiện khiến hậu quả dồn cho người có trách nhiệm. Cả hai đều làm nơi mới khó trở thành chỗ đứng.",
+    "distilledWisdom": "Hành trình vững khi mỗi người giữ phần mình và tôn trọng nếp chung ở nơi đến."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Thống nhất trách nhiệm trước khi rời nơi quen", "interpretation": "Trước một chuyến đi, chuyển chỗ ở hoặc bắt đầu nơi mới, cần nói rõ lịch trình, chi phí, nghĩa vụ và cách xử lý thay đổi. Những điều không bàn từ đầu thường biến thành trách móc trên đường. Thỏa thuận rõ giúp mỗi người tự chủ mà vẫn biết phần phải phối hợp."},
+    {"position": 2, "title": "Giữ đều việc thường ngày khi đã đến nơi", "interpretation": "Ổn định ở nơi mới đến từ những việc ít hào hứng như thu xếp chỗ ở, giữ liên lạc, thực hiện nghĩa vụ và học nếp địa phương. Bỏ hết phần nền cho một người làm khiến hành trình chung mất cân bằng. Chỗ đứng được gây dựng bằng trách nhiệm lặp lại, không chỉ bằng quyết định lên đường."},
+    {"position": 3, "title": "Giữ kỷ luật nhưng đừng cai quản người đi cùng", "interpretation": "Tùy tiện với giờ giấc và nghĩa vụ làm cả hành trình bất ổn, nhưng ép mọi người theo một cách duy nhất cũng tạo xung đột. Nguyên tắc cần bảo vệ an toàn, nguồn lực và sự tôn trọng, đồng thời chừa quyền lựa chọn phù hợp. Người tổ chức không vì thế được quyết thay mọi người."},
+    {"position": 4, "title": "Bồi đắp điều kiện để nơi mới thành chỗ sống", "interpretation": "Một nơi đến không trở thành chỗ đứng chỉ vì đã có địa chỉ. Chỗ ở ổn định, quan hệ tin cậy, khả năng tự lo và sự hiểu biết về nếp địa phương đều cần được gây dựng. Dồn mọi nguồn lực cho vẻ ngoài của việc đi xa dễ bỏ rỗng chính nền sống cần thiết."},
+    {"position": 5, "title": "Người dẫn đường cần biết lắng nghe", "interpretation": "Am hiểu nơi đến hoặc nắm lịch trình không cho một người quyền gạt bỏ nhu cầu của người đi cùng. Sự dẫn dắt đáng tin biết chia thông tin, giao phần tự lo và điều chỉnh công bằng khi hoàn cảnh đổi. Lòng tin giúp cả nhóm thích nghi, thay vì phụ thuộc vào một người quyết mọi việc."},
+    {"position": 6, "title": "Tôn trọng nếp nơi đến bằng hành vi nhất quán", "interpretation": "Nói muốn hòa nhập nhưng xem nhẹ quy ước, nghĩa vụ hoặc người địa phương sẽ làm lời thiện chí mất giá trị. Sự chân thành cần thể hiện trong cách bạn giữ cam kết và sửa mình khi chưa hiểu đúng. Thích nghi không đòi từ bỏ bản sắc, nhưng đòi lời nói và cách sống không chống lại nhau."}
+  ],
+  "source": {"file": "37-phong-hoa-gia-nhan.json", "reflectionQuestionId": 37, "editorialVersion": "2.0"}
+}

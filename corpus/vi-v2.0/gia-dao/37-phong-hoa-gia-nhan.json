@@ -1,0 +1,23 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà được tạo từ cách mỗi người sống trách nhiệm",
+    "coreMeaning": "Gia đình bền không chỉ nhờ thương nhau, mà nhờ phần việc, ranh giới và cách đối xử được giữ nhất quán. Điều bạn mong người thân làm cũng cần hiện diện trong chính cách bạn sống. Hãy để người có ảnh hưởng làm gương, người có trách nhiệm làm đến nơi và mỗi thành viên có tiếng nói phù hợp. Nguyên tắc tốt giữ sự tôn trọng, không dùng vai vế để buộc phục tùng.",
+    "shadow": "Danh nghĩa nề nếp có thể che sự kiểm soát, tiêu chuẩn kép và việc một người phải gánh phần của tất cả. Chiều ngược lại, sợ mất hòa khí khiến sai lệch không bao giờ được gọi tên. Một mái nhà không vững nếu tình thương bị dùng để miễn trách nhiệm hoặc kỷ luật bị dùng để giữ quyền lực.",
+    "distilledWisdom": "Nếp nhà đáng giữ là nếp mà người đặt chuẩn cũng tự sống theo chuẩn ấy."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đặt nếp chung trước khi mâu thuẫn lặp lại", "interpretation": "Khi cách chia việc, dùng không gian chung hoặc đưa ra quyết định chưa rõ, bất đồng nhỏ dễ thành sự ấm ức kéo dài. Thống nhất từ đầu giúp mỗi người biết phần mình và quyền của người khác. Nếp chung chỉ có ý nghĩa khi phù hợp khả năng và không dành ngoại lệ cho người nhiều vai vế."},
+    {"position": 2, "title": "Giữ nhà bằng những phần việc thường ngày", "interpretation": "Một gia đình không được nâng đỡ chỉ bằng lời nói về tình thân. Bữa ăn, việc chăm nom, liên lạc và những nghĩa vụ ít được nhắc tới vẫn cần người làm đều đặn. Khi công việc vô hình luôn rơi vào một người, sự gần gũi dần biến thành gánh nặng dù không ai công khai tranh cãi."},
+    {"position": 3, "title": "Nghiêm mà không làm người thân sợ hãi", "interpretation": "Quá dễ dãi khiến trách nhiệm bị bỏ qua, nhưng quát mắng, làm nhục hoặc dùng vai vế để áp đặt không tạo nên nề nếp tốt. Giới hạn cần giúp người trong nhà hiểu hậu quả và trưởng thành. Kỷ luật mất chính nghĩa khi mục đích thật là giữ quyền quyết định cho một người."},
+    {"position": 4, "title": "Chăm lo điều kiện để cả nhà cùng phát triển", "interpretation": "Sự sung túc của gia đình còn nằm ở lòng tin, thời gian chăm sóc, khả năng học hỏi và khoảng riêng của mỗi người. Dồn mọi nguồn lực cho vẻ ngoài hoặc cho một thành viên dễ làm nền chung mất cân bằng. Nếp nhà giàu có giúp nhiều người vững hơn, không làm tất cả phụ thuộc vào một người."},
+    {"position": 5, "title": "Có vai vế càng cần biết lắng nghe", "interpretation": "Người gánh nhiều trách nhiệm thường có tiếng nói lớn, nhưng công lao không cho quyền quyết thay mọi người. Uy tín trong nhà được xây bằng công bằng, lắng nghe và trao phần tự chủ phù hợp. Khi người thân được tin để chịu trách nhiệm, sự dẫn dắt mới tạo trưởng thành thay vì lệ thuộc."},
+    {"position": 6, "title": "Giữ lòng thành và sống đúng nếp mình đặt ra", "interpretation": "Kêu gọi người thân tôn trọng nhau sẽ vô nghĩa nếu chính người nói thường thất hứa, miệt thị hoặc tự miễn trách nhiệm. Tình thương thiếu nguyên tắc dễ thành bao che; nguyên tắc thiếu tình thương dễ thành lạnh lùng. Nếp nhà bền khi lời dạy, phần việc và cách cư xử không chống lại nhau."}
+  ],
+  "source": {"file": "37-phong-hoa-gia-nhan.json", "reflectionQuestionId": 37, "editorialVersion": "2.0"}
+}

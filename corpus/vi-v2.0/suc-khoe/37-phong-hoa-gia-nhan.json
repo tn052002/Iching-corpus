@@ -1,0 +1,23 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp sống có ích được giữ bằng sự nhất quán hằng ngày",
+    "coreMeaning": "Sức khỏe không chỉ được nâng đỡ bởi ý định tốt, mà còn bởi cách bạn dành chỗ đều đặn cho ăn, ngủ, vận động, nghỉ ngơi và giải tỏa sức ép. Điều bạn cho là quan trọng cần xuất hiện trong lịch sống thật. Nguyên tắc giúp giữ nhịp, nhưng phải biết nghe mức sức và điều kiện hiện tại; ép mình phục tùng một khuôn cứng không phải là chăm sóc có trách nhiệm.",
+    "shadow": "Bạn có thể nói mình coi trọng sức khỏe nhưng liên tục dành phần còn lại của ngày cho việc hồi phục. Chiều ngược lại, biến mỗi lựa chọn thành phép thử kỷ luật dễ tạo tự trách và bỏ qua giới hạn. Dễ dãi lẫn hà khắc đều làm nếp sống khó duy trì.",
+    "distilledWisdom": "Nếp sống tốt là nếp bạn thực sự giữ được mà không phải chống lại chính mình."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đặt ranh giới trước khi bận rộn chiếm hết giờ nghỉ", "interpretation": "Nếu giờ nghỉ luôn được nhường sau cùng, công việc và nghĩa vụ sẽ dần lấp kín nó. Một giới hạn được xác định sớm giúp nếp ăn, ngủ và khoảng hồi phục có chỗ trong ngày thường. Giới hạn ấy cần phù hợp đời sống thật, không phải một lịch hoàn hảo khiến bạn sớm bỏ cuộc."},
+    {"position": 2, "title": "Giữ đều những chăm sóc căn bản", "interpretation": "Những thay đổi lớn dễ được chú ý, nhưng nền sức khỏe thường nằm ở lựa chọn nhỏ lặp lại mỗi ngày. Ăn, ngủ, vận động, nghỉ và giảm sức ép cần một nhịp có thể duy trì. Khi phần căn bản bị bỏ liên tục, một đợt cố gắng mạnh khó bù lại sự thất thường ấy."},
+    {"position": 3, "title": "Kỷ luật mà không trừng phạt cơ thể và tinh thần", "interpretation": "Buông mọi nếp khiến ngày sống dễ trôi theo sức ép, nhưng ép bản thân bất chấp mệt mỏi cũng làm kỷ luật mất mục đích. Một nguyên tắc tốt cho phép điều chỉnh theo mức sức và khả năng hồi phục. Chăm sóc không phải cuộc tranh quyền giữa ý chí với nhu cầu thật của mình."},
+    {"position": 4, "title": "Tạo điều kiện để nếp sống lành mạnh tồn tại", "interpretation": "Ý chí khó giữ lâu nếu thời gian, không gian và trách nhiệm hằng ngày luôn chống lại việc nghỉ ngơi. Nền tảng vững hơn khi lịch sống có khoảng trống, việc chung được chia và lựa chọn có ích trở nên dễ thực hiện. Sự sung túc ở đây là còn đủ nguồn lực để sống mà không liên tục cạn sức."},
+    {"position": 5, "title": "Tin vào phản hồi của mình khi điều chỉnh nhịp sống", "interpretation": "Một khuôn mẫu được người khác ca ngợi chưa chắc phù hợp với mức sức và điều kiện của bạn. Quan sát khả năng duy trì, đón nhận phản hồi có căn cứ và điều chỉnh thay vì cố chứng minh mình kỷ luật. Tự chủ không có nghĩa tự biết hết; nó là không trao toàn bộ quyền phân định cho một tiêu chuẩn bên ngoài."},
+    {"position": 6, "title": "Đừng nói quý sức khỏe rồi sống ngược điều ấy", "interpretation": "Khi nghỉ ngơi luôn bị xem là phần có thể bỏ và quá tải luôn được gọi là cố gắng, lời cam kết chăm sóc mình đã tách khỏi đời sống thật. Sự chân thành bắt đầu từ việc nhìn đúng thói quen đang có. Nguyên tắc chỉ đáng giữ khi cách sống hằng ngày phản ánh điều bạn nói là quan trọng."}
+  ],
+  "source": {"file": "37-phong-hoa-gia-nhan.json", "reflectionQuestionId": 37, "editorialVersion": "2.0"}
+}
