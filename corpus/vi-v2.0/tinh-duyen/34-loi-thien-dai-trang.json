@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm mạnh vẫn phải dừng trước ranh giới của người kia",
+    "coreMeaning": "Sự tự tin, sức hút và quyết tâm có thể giúp bạn nói rõ tình cảm hoặc đưa một mối quan hệ đến cam kết sâu hơn. Nhưng cường độ cảm xúc không trao quyền quyết định thay cho người kia. Tình duyên chỉ tiến được khi cả hai tự nguyện, ranh giới được tôn trọng và sức mạnh của mỗi người không biến thành áp lực. Điều bạn đủ sức giành lấy chưa chắc là điều có thể xây cùng nhau.",
+    "shadow": "Khi tin mình yêu nhiều hoặc hiểu rõ điều tốt cho cả hai, bạn dễ thúc câu trả lời, dùng im lặng làm sức ép hoặc biến bất đồng thành cuộc phân thắng. Sự mãnh liệt thiếu tự chủ khiến người kia phải phòng vệ. Một mối quan hệ bị giữ bằng áp lực có thể còn hình thức mà mất đi sự tự nguyện vốn làm nó có ý nghĩa.",
+    "distilledWisdom": "Tình cảm trưởng thành dùng sức để bảo vệ tự nguyện, không để giành quyền quyết định."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cảm xúc mới mạnh chưa phải lúc đòi cam kết",
+      "interpretation": "Sự cuốn hút ban đầu dễ khiến bạn nghĩ mối quan hệ cần được xác định ngay. Khi hiểu biết về nhau còn mỏng, thúc một lời hứa chỉ làm tham vọng đi trước lòng tin. Hãy để cách hai người ứng xử qua thời gian kiểm chứng cảm xúc trước khi dùng cường độ hiện tại làm căn cứ cho một ràng buộc lớn."
+    },
+    {
+      "position": 2,
+      "title": "Bản lĩnh nằm ở khả năng tôn trọng lời từ chối",
+      "interpretation": "Bạn không yếu đi khi ngừng thuyết phục sau một ranh giới rõ ràng. Sự tự chủ cho thấy tình cảm không được dùng làm lý do để xâm lấn quyền lựa chọn của người khác. Khi cả hai có thể nói đồng ý, do dự hoặc không mà không bị trừng phạt, lòng tin mới có nền để lớn lên."
+    },
+    {
+      "position": 3,
+      "title": "Ép nói cho ra sẽ làm bất đồng sâu hơn",
+      "interpretation": "Một cuộc đối chất kéo dài không bảo đảm sự thật được nghe rõ hơn. Khi mục tiêu chuyển từ hiểu nhau sang buộc người kia thừa nhận, mỗi lời nói đều trở thành vũ khí tự vệ. Càng dồn, hai người càng mắc trong thế đúng sai. Dừng sức ép giúp phân biệt điều cần nói với nhu cầu phải thắng."
+    },
+    {
+      "position": 4,
+      "title": "Hai người cùng sẵn sàng thì cam kết mở đường",
+      "interpretation": "Khi tình cảm đã được kiểm chứng, mong muốn của hai bên rõ ràng và những ranh giới quan trọng được nói thẳng, một bước tiến lớn không cần cưỡng ép. Sự dứt khoát lúc này giải phóng mối quan hệ khỏi mập mờ. Nó có sức vì cả hai cùng chọn, không vì một người đủ mạnh để dẫn người kia đi theo."
+    },
+    {
+      "position": 5,
+      "title": "Bỏ phần thắng để giữ sự tôn trọng đôi bên",
+      "interpretation": "Có lúc không truy đến cùng ai sai, ai yêu nhiều hơn hoặc ai phải xuống nước trước giúp hai người giữ được điều quan trọng hơn cuộc cãi vã. Buông hiếu thắng không có nghĩa nuốt mọi tổn thương. Đó là ngừng dùng tình cảm như một bảng điểm và trở lại với điều mỗi người cần chịu trách nhiệm."
+    },
+    {
+      "position": 6,
+      "title": "Càng ép một quyết định, quan hệ càng bế tắc",
+      "interpretation": "Khi đã đặt ra tối hậu thư hoặc giữ một lập trường quá cứng, bạn dễ tiếp tục gây áp lực chỉ để không phải rút lời. Cách đó khóa cả hai trong thế chống đỡ. Dừng cưỡng ép, nhìn lại điều còn tự nguyện và chấp nhận thay đổi cách gắn bó là sáng suốt hơn việc cố giành một câu trả lời."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "2.0"
+  }
+}

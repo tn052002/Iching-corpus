@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có nguồn lực không có nghĩa mọi khoản mở rộng đều hợp lý",
+    "coreMeaning": "Thu nhập tốt hơn, khoản dự phòng lớn hơn hoặc khả năng tạo tiền mạnh hơn giúp bạn gánh việc lớn và có thêm lựa chọn. Nhưng năng lực tài chính cần đi cùng giới hạn nghĩa vụ và mục đích rõ ràng. Trước khi mở rộng chi tiêu, cam kết hay quy mô làm ăn, hãy phân biệt điều mình đủ sức trả với điều thực sự đáng dùng nguồn lực để theo đuổi. Sức tiền bền nằm ở quyền lựa chọn còn được giữ lại.",
+    "shadow": "Cảm giác đang có thế dễ khiến bạn nhận thêm nghĩa vụ, ép một thỏa thuận hoặc dùng tiền để chứng minh vị thế. Khả năng chi trả hôm nay không bảo đảm một cam kết dài hạn vẫn phù hợp khi điều kiện đổi. Nguồn lực bị dùng để thắng hơn thua sẽ nhanh chóng mất chức năng bảo vệ nhu cầu thiết yếu và khả năng xoay xở.",
+    "distilledWisdom": "Sức tiền nằm ở khả năng chọn giới hạn, không ở mức bạn dám gánh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một đợt thu tốt chưa đủ để tăng nghĩa vụ",
+      "interpretation": "Khoản thu mới, đơn hàng đầu tiên hoặc phần dư vừa xuất hiện dễ tạo cảm giác khả năng tài chính đã đổi hẳn. Nếu nguồn ấy chưa lặp lại đủ lâu, mở rộng chi tiêu và cam kết sẽ khiến tham vọng chạy trước dòng tiền thật. Hãy để sức tạo thu nhập được kiểm chứng trước khi biến nó thành gánh nặng cố định."
+    },
+    {
+      "position": 2,
+      "title": "Có tiền vẫn cần một giới hạn tự nguyện",
+      "interpretation": "Tự chủ tài chính không phải chi đến mức tối đa mình có thể chịu. Biết phần nào dành cho nhu cầu thiết yếu, nghĩa vụ và khoảng xoay xở giúp nguồn lực không bị một ham muốn nhất thời điều khiển. Bạn không cần phô khả năng trả tiền để chứng minh thành công hoặc giành phần hơn trong một cuộc so sánh."
+    },
+    {
+      "position": 3,
+      "title": "Ép lợi thế quá mức sẽ làm thỏa thuận mắc kẹt",
+      "interpretation": "Khi đang nắm tiền, hàng hoặc quyền lựa chọn, bạn dễ muốn buộc bên kia nhượng thêm. Càng đẩy một thỏa thuận đến giới hạn, chi phí tranh chấp và nguy cơ mất quan hệ tạo thu nhập càng tăng. Có lợi thế không đồng nghĩa phải dùng hết; phần đáng giữ là khả năng hợp tác và điều khoản còn thực hiện được."
+    },
+    {
+      "position": 4,
+      "title": "Nguồn lực đúng chỗ mới mở được quy mô lớn hơn",
+      "interpretation": "Khi nhu cầu đã được kiểm chứng, nghĩa vụ hiện tại còn trong khả năng và cách tạo thu nhập đủ vững, nguồn lực bổ sung có thể tháo một điểm nghẽn thật. Tiến lên lúc này không dựa vào hưng phấn mà vào căn cứ. Quy mô lớn hơn chỉ có ý nghĩa khi nền vận hành không bị bỏ lại phía sau."
+    },
+    {
+      "position": 5,
+      "title": "Bớt tranh phần hơn để giữ nguồn thu lâu dài",
+      "interpretation": "Bạn không cần lấy hết lợi ích có thể lấy trong mỗi lần thương lượng. Nhường một phần hợp lý hoặc thôi đòi thắng tuyệt đối có thể giữ chữ tín, quan hệ làm ăn và khả năng tiếp tục tạo thu nhập. Buông sự hiếu thắng về tiền không phải xem nhẹ quyền lợi; đó là biết quyền lợi nào đáng bảo vệ lâu hơn."
+    },
+    {
+      "position": 6,
+      "title": "Cam kết cứng sẽ thu hẹp đường xoay xở",
+      "interpretation": "Một mức chi, nghĩa vụ hoặc điều khoản từng được quyết rất mạnh có thể trở thành điểm kẹt khi điều kiện thay đổi. Cố bù thêm nguồn lực chỉ để giữ lựa chọn cũ thường làm khoảng linh hoạt nhỏ hơn. Dừng ép, xem lại phần bắt buộc và điều chỉnh cách thực hiện giúp tiền trở lại vai trò phục vụ đời sống."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "2.0"
+  }
+}
