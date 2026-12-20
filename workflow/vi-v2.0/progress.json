@@ -64,7 +64,7 @@
     },
     {
       "number": 13,
-      "status": "pending",
+      "status": "in_progress",
       "reworks": 0
     },
     {
@@ -258,69 +258,3 @@
       "reworks": 0
     },
     {
-      "number": 52,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 53,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 54,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 55,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 56,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 57,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 58,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 59,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 60,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 61,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 62,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 63,
-      "status": "pending",
-      "reworks": 0
-    },
-    {
-      "number": 64,
-      "status": "pending",
-      "reworks": 0
-    }
-  ]
-}
