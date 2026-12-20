@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thu gọn dự định để phần quan trọng có lực",
+    "coreMeaning": "Một dự định không mạnh hơn chỉ vì có nhiều mục tiêu, tính năng hay người cùng quyết. Khi nguồn lực bị chia mỏng, bớt một phần chưa cần, thu hẹp phạm vi hoặc bỏ giả định thiếu căn cứ có thể giúp điều cốt lõi được thử trong thực tế. Sự giảm bớt đúng tạo ra tập trung và khả năng chịu trách nhiệm, không phải một kế hoạch nghèo nàn.",
+    "shadow": "Tinh gọn dễ trở thành cái cớ để bỏ điều khó nhưng thiết yếu, dồn thiệt hại cho người khác hoặc làm một bản quá nhỏ không còn giá trị. Chiều ngược lại, giữ mọi ý tưởng vì tiếc công sẽ khiến dự định không có điểm bắt đầu rõ. Mỗi phần bị cắt cần gắn với mục đích và hệ quả cụ thể.",
+    "distilledWisdom": "Bớt phạm vi để nguồn lực đủ đưa phần cốt lõi vào thực tế."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Góp sức cho việc chung trong phần mình gánh được",
+      "interpretation": "Hỗ trợ một dự định của người khác không có nghĩa bỏ việc mình đã cam kết hoặc nhận một phần vượt quá khả năng. Hãy làm rõ thời gian, nguồn lực và trách nhiệm trước khi góp sức. Sự giúp đỡ đúng làm kế hoạch tiến lên mà không tạo một điểm yếu mới từ lời hứa bạn khó giữ."
+    },
+    {
+      "position": 2,
+      "title": "Đưa kinh nghiệm vào việc, đừng nhận làm thay",
+      "interpretation": "Bạn có thể giúp bằng cách chỉ ra giả định sai, chia sẻ cách thử hoặc làm rõ tiêu chí mà không cần gánh luôn kết quả cho người khởi xướng. Làm thay khiến quyền quyết và trách nhiệm tách khỏi nhau. Nâng đỡ đúng giúp dự định mạnh lên trong khi mỗi người vẫn chịu phần hệ quả thuộc về lựa chọn của mình."
+    },
+    {
+      "position": 3,
+      "title": "Bớt người quyết để kế hoạch có chủ rõ ràng",
+      "interpretation": "Quá nhiều người cùng giữ quyền phủ quyết dễ làm dự định đổi hướng liên tục và không ai chịu trách nhiệm cuối. Thu gọn đầu mối quyết định có thể giúp những người thực sự làm việc phối hợp sâu hơn. Ít người hơn không phải để độc đoán, mà để quyền hạn, nguồn lực và hệ quả được đặt cùng một chỗ."
+    },
+    {
+      "position": 4,
+      "title": "Loại bỏ giả định đang làm dự định yếu đi",
+      "interpretation": "Một giả định chưa kiểm chứng, cách làm quen tay hoặc nhu cầu giữ mọi thứ có thể khiến kế hoạch tiêu hao nguồn lực mà không tiến gần thực tế. Khi bằng chứng cho thấy nó gây hại, sửa sớm quan trọng hơn bảo vệ bản thiết kế ban đầu. Bỏ đúng điểm yếu tạo khoảng cho một cách thử rõ ràng hơn."
+    },
+    {
+      "position": 5,
+      "title": "Đón nhận nguồn lực phù hợp với mục tiêu",
+      "interpretation": "Khi phạm vi đã gọn, bạn dễ nhìn thấy người cộng tác, thông tin hoặc điều kiện hỗ trợ thực sự cần thiết. Đừng từ chối vì muốn giữ toàn bộ quyền kiểm soát, nhưng phải làm rõ phần đóng góp và quyền quyết định. Tiếp nhận đúng giúp kế hoạch có thêm lực mà không làm trách nhiệm trở nên mơ hồ."
+    },
+    {
+      "position": 6,
+      "title": "Ngừng cắt khi phần cốt lõi đã đủ vững",
+      "interpretation": "Một kế hoạch không thể mãi thu nhỏ để tránh mọi bất định. Khi phần chính đã được thử và nguồn lực có thể đáp ứng, đây là lúc tạo thêm giá trị cho người cùng làm hoặc người chịu ảnh hưởng. Mở rộng có chọn lọc khác với quay lại ôm đồm; nó dùng nền đã vững để nâng cả hệ thống lên."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "2.0"
+  }
+}

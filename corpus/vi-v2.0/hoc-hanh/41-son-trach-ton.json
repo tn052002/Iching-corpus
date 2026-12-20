@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học ít đầu mối hơn để hiểu điều cốt lõi",
+    "coreMeaning": "Việc học không tốt lên chỉ vì thêm tài liệu, lớp học hay mục tiêu. Khi sự chú ý bị chia nhỏ, bớt một nguồn trùng lặp, thu hẹp phạm vi hoặc bỏ cách luyện không còn hiệu quả có thể dành thời gian cho kiến thức nền và phản hồi thực. Giảm đúng phần giúp bạn hiểu sâu hơn, chứ không phải hạ thấp tiêu chuẩn mình cần đạt.",
+    "shadow": "Sự tinh gọn dễ bị dùng để né phần khó, bỏ luyện tập hoặc chỉ học điều mình đã quen. Ngược lại, giữ mọi nguồn vì sợ thiếu sẽ khiến bạn liên tục bắt đầu mà không kiểm chứng được hiểu biết. Điều cần giảm là phần gây phân tán; phần cốt lõi, phản hồi và công sức thực hành vẫn phải được giữ.",
+    "distilledWisdom": "Bớt điều phân tán để dành công sức cho hiểu biết có thể kiểm chứng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp bạn học nhưng đừng bỏ mục tiêu của mình",
+      "interpretation": "Giảng lại một phần bài hoặc cùng người khác sửa lỗi có thể củng cố hiểu biết, miễn là bạn vẫn giữ thời gian cho phần mình cần hoàn thành. Làm thay bài hoặc liên tục dừng việc học của mình không giúp ai tiến bộ thật. Hỗ trợ đúng mức giữ trách nhiệm học tập rõ ràng cho cả hai phía."
+    },
+    {
+      "position": 2,
+      "title": "Chỉ cách hiểu, đừng làm thay bài tập",
+      "interpretation": "Một lời giải thích, câu hỏi gợi mở hoặc phản hồi đúng chỗ thường có ích hơn đưa sẵn đáp án. Khi bạn gánh luôn quá trình suy nghĩ, người học không kiểm chứng được năng lực của họ và bạn cũng hao thời gian. Nâng đỡ đúng tạo điều kiện để người kia tự làm, tự sai và hiểu vì sao phải sửa."
+    },
+    {
+      "position": 3,
+      "title": "Bớt nguồn học để theo một mạch đến cùng",
+      "interpretation": "Quá nhiều tài liệu, người hướng dẫn hoặc cách giải cùng lúc dễ khiến khái niệm bị trộn lẫn và việc luyện tập đứt đoạn. Chọn ít nguồn đáng tin hơn giúp bạn theo dõi tiến bộ và nhận phản hồi nhất quán. Thu gọn không phải đóng cửa với góc nhìn khác, mà là tạo đủ tập trung để hiểu một nền trước."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ cách học đang che giấu chỗ chưa hiểu",
+      "interpretation": "Đọc đi đọc lại, chép nhiều hoặc chỉ luyện phần quen có thể tạo cảm giác chăm mà không làm hiểu biết vững hơn. Khi bài làm vẫn lộ cùng một lỗi, cần giảm cách luyện ấy và đối diện khái niệm còn hổng. Bỏ một thói quen không hiệu quả mở chỗ cho phản hồi và kiểm chứng thực tế."
+    },
+    {
+      "position": 5,
+      "title": "Biết nhận phản hồi giúp mình tiến bộ",
+      "interpretation": "Khi bớt nhu cầu bảo vệ cách hiểu ban đầu, bạn dễ nhận ra một lời sửa, tài liệu hoặc người hướng dẫn thực sự làm sáng vấn đề. Đừng từ chối phản hồi chỉ vì nó cho thấy mình sai, nhưng cũng cần đối chiếu bằng bài làm. Tiếp nhận đúng biến hỗ trợ bên ngoài thành hiểu biết của chính bạn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng thu hẹp mãi khi nền tảng đã vững",
+      "interpretation": "Sau khi đã bỏ phần rườm rà và nắm được kiến thức nền, tiếp tục chỉ học trong một phạm vi an toàn sẽ giới hạn khả năng vận dụng. Đây là lúc dùng điều đã hiểu để giải thích, trao đổi hoặc hỗ trợ người khác học. Việc chia sẻ có giá trị khi làm hiểu biết sâu thêm, không biến bạn thành người làm thay."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "2.0"
+  }
+}

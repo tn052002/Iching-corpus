@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt phần phô trương để giữ giá trị nghề nghiệp",
+    "coreMeaning": "Công việc không tiến lên chỉ bằng cách nhận thêm nhiệm vụ, quyền hạn hay sự chú ý. Có lúc bạn cần bỏ một mục tiêu phụ, thu hẹp phạm vi hoặc nhường bớt phần mình đang nắm để nguồn lực tập trung vào trách nhiệm quan trọng hơn. Sự cắt giảm đúng làm vai trò rõ hơn và giúp kết quả thật có chỗ được nhìn thấy.",
+    "shadow": "Giảm bớt dễ bị biến thành chịu thiệt vô điều kiện hoặc né việc khó dưới tên gọi ưu tiên. Nếu phần bị cắt luôn là tiếng nói, cơ hội phát triển hay nguồn lực thiết yếu của bạn, công việc sẽ yếu đi thay vì tinh gọn. Điều cần giảm là phần dư thừa, không phải nền tảng tạo ra năng lực và uy tín.",
+    "distilledWisdom": "Bớt đúng phần giúp trách nhiệm cốt lõi được làm đến nơi đến chốn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hỗ trợ đồng nghiệp nhưng đừng bỏ phần việc của mình",
+      "interpretation": "Giúp một người gỡ việc gấp có giá trị khi bạn vẫn giữ được cam kết chính của mình. Nếu nhận hết phần khó thay họ hoặc để công việc của mình liên tục trễ lại, sự hỗ trợ sẽ tạo thêm lệ thuộc và làm mờ trách nhiệm. Biết dừng đúng mức bảo vệ cả quan hệ hợp tác lẫn uy tín nghề nghiệp."
+    },
+    {
+      "position": 2,
+      "title": "Chia sẻ năng lực, đừng gánh thay trách nhiệm",
+      "interpretation": "Bạn không cần tự làm mình kiệt quệ để chứng minh tinh thần đồng đội. Làm rõ tiêu chuẩn, truyền kinh nghiệm hoặc chỉ ra điểm sai có thể hữu ích hơn nhận việc về mình. Sự nâng đỡ đúng giúp người khác làm được phần của họ, đồng thời giữ năng lực của bạn cho trách nhiệm mà chỉ bạn mới phải chịu."
+    },
+    {
+      "position": 3,
+      "title": "Thu gọn quan hệ để hợp tác đi vào chiều sâu",
+      "interpretation": "Quá nhiều đầu mối góp ý hoặc cùng quyết định dễ làm trách nhiệm bị chia nhỏ đến mức không ai chịu phần cuối. Bớt một tầng trung gian hay một mối phối hợp không cần thiết có thể giúp những người thực sự liên quan hiểu nhau và làm việc chắc hơn. Ít người hơn chỉ có ích khi vai trò trở nên rõ ràng hơn."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ thói quen đang làm suy yếu uy tín",
+      "interpretation": "Một cách làm như giữ thông tin, nhận lời quá mức hoặc né phản hồi có thể âm thầm bào mòn vị thế nghề nghiệp. Khi nhận ra, sửa sớm quan trọng hơn bảo vệ hình ảnh cũ. Bớt điều gây hại tạo khoảng cho cách phối hợp minh bạch hơn và cho người khác thấy bạn đủ trưởng thành để thay đổi."
+    },
+    {
+      "position": 5,
+      "title": "Đón nhận sự nâng đỡ xứng đáng với đóng góp",
+      "interpretation": "Khi đã bỏ bớt nhu cầu kiểm soát mọi việc, bạn dễ nhận ra nguồn hỗ trợ thực sự có giá trị: một lời phản biện, quyền hạn rõ hơn hoặc người cùng gánh trách nhiệm. Đừng từ chối chỉ để giữ hình ảnh tự lo được tất cả. Biết nhận đúng sự trợ giúp giúp năng lực được dùng vào nơi quan trọng hơn."
+    },
+    {
+      "position": 6,
+      "title": "Ngừng thu hẹp khi đã có thể nâng người khác lên",
+      "interpretation": "Tinh gọn không phải mục tiêu cuối cùng. Khi vai trò đã vững và nguồn lực đã đủ, tiếp tục cắt giảm sẽ làm công việc nghèo đi. Đây là lúc dùng kinh nghiệm, quyền hạn hoặc sự tín nhiệm để mở cơ hội cho người khác và làm kết quả chung tốt hơn, mà không biến việc nâng đỡ thành nắm quyền thay họ."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt gánh nặng để giữ điều cốt lõi trong nhà",
+    "coreMeaning": "Gia đình không yên hơn vì thêm quy tắc, phần việc hay sự can thiệp. Khi nếp nhà trở nên nặng nề, bớt một kỳ vọng, thu gọn việc chung hoặc trả trách nhiệm về đúng người có thể giữ lại thời gian và sự quan tâm cho điều quan trọng. Việc giảm bớt đúng giúp người thân gần nhau hơn mà không xóa đi vai vế và bổn phận.",
+    "shadow": "Một người dễ nhận hết phần thiệt rồi gọi đó là hy sinh vì nhà, trong khi những người khác không còn phải trưởng thành. Chiều ngược lại, cắt việc chung mà không bàn rõ sẽ đẩy gánh nặng sang người yếu thế hơn. Sự tiết giảm chỉ có giá trị khi trách nhiệm và ảnh hưởng được nhìn thấy công bằng.",
+    "distilledWisdom": "Nhà nhẹ đi khi bớt can thiệp, không phải khi bớt trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp người nhà nhưng đừng ôm hết phần họ",
+      "interpretation": "Khi người thân gặp khó, bạn có thể góp sức mà vẫn giữ những trách nhiệm đang thuộc về mình. Làm thay liên tục dễ khiến việc chung lệch hẳn về một người và người được giúp mất cơ hội tự đảm đương. Sự nâng đỡ bền vững biết dừng ở mức không làm nếp nhà thêm phụ thuộc."
+    },
+    {
+      "position": 2,
+      "title": "Chia sẻ kinh nghiệm thay vì chịu thay hậu quả",
+      "interpretation": "Có những việc người nhà cần tự quyết và tự chịu phần của họ. Bạn vẫn có thể giải thích, lắng nghe hoặc cùng nhìn lại lựa chọn mà không phải đứng ra giải quyết mọi hậu quả. Giữ giới hạn này không phải lạnh nhạt; nó ngăn tình thương biến thành nếp một người cứu, một người chờ."
+    },
+    {
+      "position": 3,
+      "title": "Bớt người can dự để việc nhà rõ hơn",
+      "interpretation": "Khi quá nhiều người cùng góp ý hoặc quyết thay, một chuyện giữa hai bên dễ thành mâu thuẫn của cả nhà. Thu hẹp người tham gia giúp những người có trách nhiệm trực tiếp nói rõ với nhau và tự tìm cách gánh phần của mình. Ít tiếng nói hơn chỉ tốt khi không dùng nó để cô lập ai."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ nếp ứng xử đang làm nhà thêm mệt",
+      "interpretation": "Một thói quen như nhắc lại lỗi cũ, thiên vị hoặc giấu chuyện để tránh va chạm có thể âm thầm làm hòa khí suy yếu. Sửa sớm giúp việc chung được bàn trên điều đang xảy ra, không trên phòng vệ tích tụ. Điều cần giảm là cách gây tổn hại, không phải sự quan tâm hay đối thoại cần thiết."
+    },
+    {
+      "position": 5,
+      "title": "Biết nhận sự san sẻ từ người thân",
+      "interpretation": "Khi đã bớt nhu cầu tự lo mọi việc, bạn dễ thấy người nhà cũng có khả năng góp sức, chăm nom hoặc đưa ra một cách làm tốt. Đừng từ chối chỉ vì quen làm chỗ dựa, nhưng cần nói rõ phần việc và giới hạn. Biết nhận giúp trách nhiệm chung được phân lại thực tế hơn."
+    },
+    {
+      "position": 6,
+      "title": "Từ giảm gánh nặng đến cùng nhau vun đắp",
+      "interpretation": "Sau khi đã bỏ bớt việc và nếp không cần thiết, gia đình không nên tiếp tục sống trong tâm thế thiếu thốn. Phần thời gian, công sức hoặc tiếng nói được trả lại có thể dùng để nâng đỡ nhau và dựng nếp mới. Mục tiêu là mọi người cùng vững hơn, không phải một người nắm hết quyền chăm lo."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "2.0"
+  }
+}
