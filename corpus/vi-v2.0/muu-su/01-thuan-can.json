@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Muốn làm việc lớn, hãy tạo đủ thế",
+    "coreMeaning": "Mưu sự cần ý chí mở đường, nhưng ý chí chỉ thành sức mạnh khi đi cùng chuẩn bị, kiểm chứng và trách nhiệm. Một dự định đáng làm không nên sống mãi trong suy nghĩ; nó cần được đưa ra thực tế bằng bước phù hợp với nguồn lực hiện có. Hãy phân biệt lúc phải tích lũy với lúc phải quyết. Tiến đúng thời không phải chờ mọi thứ hoàn hảo, mà là hiểu mình đang gánh điều gì.",
+    "shadow": "Khi quá tin vào dự định, bạn dễ xem mọi phản đối là thiếu quyết tâm và mọi trở ngại là thứ phải thắng bằng sức ép. Hành động liên tục có thể che đi việc giả định ban đầu đã sai. Một kế hoạch trở nên nguy hiểm khi danh dự của người khởi xướng quan trọng hơn bằng chứng thực tế.",
+    "distilledWisdom": "Tạo đủ điều kiện để tiến, và đủ tỉnh táo để đổi đường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ý lớn chưa đủ, hãy dựng nền trước",
+      "interpretation": "Khi mục tiêu, nguồn lực hoặc người cùng làm còn chưa rõ, khởi động rầm rộ chỉ tạo thêm cam kết khó rút. Giai đoạn này cần kiểm chứng nhu cầu, nhận diện điều kiện tối thiểu và chuẩn bị năng lực cốt lõi. Chưa triển khai không có nghĩa là đứng yên nếu nền móng đang được làm thật."
+    },
+    {
+      "position": 2,
+      "title": "Đưa dự định ra khỏi đầu mình",
+      "interpretation": "Một kế hoạch chỉ trưởng thành khi gặp phản hồi từ người liên quan và va vào điều kiện thực tế. Hãy trình bày đủ rõ để người có kinh nghiệm chỉ ra lỗ hổng, rồi thử một phần có thể quan sát. Sự tự tin tốt nhất đến từ bằng chứng, không đến từ việc giữ ý tưởng tránh khỏi phản biện."
+    },
+    {
+      "position": 3,
+      "title": "Đang chạy vẫn phải kiểm tra hướng",
+      "interpretation": "Khi công việc đã cuốn đi, tiến độ dễ trở thành lý do để tiếp tục cả phần không còn hợp lý. Hãy nhìn lại giả định, trách nhiệm và dấu hiệu cho thấy kế hoạch đang tạo giá trị thật. Tự xét đều đặn giúp nỗ lực không biến thành quán tính tốn kém."
+    },
+    {
+      "position": 4,
+      "title": "Bước ngoặt cần quyết định có căn cứ",
+      "interpretation": "Có lúc dự định phải tăng quy mô, đổi cách hoặc chuyển từ thử nghiệm sang cam kết thật. Can đảm nằm ở việc hiểu rủi ro, điều phải đánh đổi và người sẽ chịu tác động. Khi các điều kiện quyết định đã rõ, tiếp tục trì hoãn chỉ vì muốn chắc chắn tuyệt đối cũng là một lựa chọn có giá."
+    },
+    {
+      "position": 5,
+      "title": "Dẫn việc lớn bằng trách nhiệm chung",
+      "interpretation": "Khi dự định đã có đà và bạn giữ vai trò quyết định, hãy thu hút người đủ năng lực, trao quyền rõ và để phản biện đi vào kế hoạch. Thành công không nằm ở việc mọi dấu ấn đều mang tên người khởi xướng. Nó nằm ở khả năng biến ý định riêng thành giá trị nhiều người cùng xây."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cứu kế hoạch chỉ để giữ thể diện",
+      "interpretation": "Một dự định từng đúng có thể hết cơ sở khi hoàn cảnh đổi khác. Nếu bạn tiếp tục đổ nguồn lực chỉ vì đã đi quá xa hoặc sợ thừa nhận sai, ý chí đang chống lại thực tế. Thu hẹp, trao lại, đổi hướng hoặc kết thúc đúng lúc đều là phần của trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "2.0"
+  }
+}

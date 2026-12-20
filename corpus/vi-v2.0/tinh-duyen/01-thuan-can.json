@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chủ động yêu mà không chiếm quyền chọn",
+    "coreMeaning": "Tình duyên cần sự chủ động để một mối quan hệ có cơ hội hình thành và trưởng thành. Bạn cần đủ thành thật để bày tỏ, đủ kiên định để vun đắp và đủ trách nhiệm với cách mình tác động lên người kia. Nhưng tình yêu không phải dự án do một người điều khiển. Bước tiến đúng chỉ xuất hiện khi cả hai cùng hiểu điều mình muốn và tự nguyện đi về một hướng.",
+    "shadow": "Khi tin rằng mình biết điều tốt nhất cho mối quan hệ, bạn dễ biến quan tâm thành sắp đặt và kiên trì thành gây áp lực. Nhu cầu làm cho tình yêu thành công có thể khiến bạn bỏ qua sự do dự, ranh giới hoặc tiếng nói không thuận ý từ người kia.",
+    "distilledWisdom": "Chủ động mở lòng, nhưng để tình yêu giữ được hai quyền lựa chọn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tình chưa chín, đừng ép thành cam kết",
+      "interpretation": "Sự rung động ban đầu chưa đủ cho một lời hứa dài lâu. Hãy để hai người có thời gian nhìn thấy cách nhau ứng xử, giữ lời và đối diện khác biệt. Chờ sự tin cậy hình thành không làm tình cảm yếu đi; nó ngăn mong muốn tiến nhanh thay thế cho hiểu biết thật."
+    },
+    {
+      "position": 2,
+      "title": "Bày tỏ rõ, rồi lắng nghe thật",
+      "interpretation": "Giấu tình cảm quá lâu khiến cả hai chỉ còn đoán ý. Khi lòng mình đã rõ, hãy nói bằng cách không buộc người kia phải đáp lại như mong muốn. Sự chủ động trưởng thành gồm cả việc đưa tình cảm ra ánh sáng và đón nhận câu trả lời như nó vốn có."
+    },
+    {
+      "position": 3,
+      "title": "Yêu nhiều vẫn cần nhìn lại mình",
+      "interpretation": "Nỗ lực vun đắp không tự động khiến cách yêu của bạn trở nên đúng. Hãy nhận ra khi quan tâm đã thành kiểm soát, khi kỳ vọng đã thành áp lực hoặc khi tranh luận chỉ nhằm giành phần thắng. Tự xét giữ cho nhiệt tình không làm tổn thương sự bình đẳng giữa hai người."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ tiến xa khi cả hai sẵn sàng",
+      "interpretation": "Một lời cam kết, quyết định sống chung hay hôn nhân đều thay đổi trách nhiệm giữa hai người. Can đảm không phải thúc mối quan hệ qua một cột mốc, mà là nói rõ mong muốn, giới hạn và điều mỗi người sẽ gánh. Khi sự đồng thuận đã chín, đừng để nỗi sợ kéo dài mập mờ."
+    },
+    {
+      "position": 5,
+      "title": "Tin nhau để cùng trưởng thành",
+      "interpretation": "Khi đã có sự tin cậy, tình yêu mạnh nhất không nằm ở việc giữ người kia gần mình mọi lúc. Nó nằm ở khả năng nâng đỡ lựa chọn, góp ý thành thật và cùng chịu trách nhiệm cho tương lai chung. Một mối quan hệ tốt làm cả hai vững hơn, không làm một người nhỏ lại."
+    },
+    {
+      "position": 6,
+      "title": "Càng nắm chặt, khoảng cách càng lớn",
+      "interpretation": "Thành công trong tình cảm không cho bạn quyền quyết định thay người kia. Nếu mọi bất đồng đều phải kết thúc theo ý mình, lòng tự tin đã biến thành kiêu ngạo. Biết lùi khỏi một cuộc giằng co, thay đổi cách yêu hoặc chấp nhận giới hạn có thể giữ lại phần tôn trọng còn quan trọng hơn thắng thua."
+    }
+  ],
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "2.0"
+  }
+}

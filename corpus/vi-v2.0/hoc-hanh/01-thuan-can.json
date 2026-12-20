@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tự học mạnh mẽ, tự xét nghiêm túc",
+    "coreMeaning": "Học hành tiến xa khi bạn chủ động rèn kỹ năng, đưa hiểu biết vào thực hành và chịu trách nhiệm với lỗ hổng của mình. Năng khiếu giúp khởi đầu nhanh, nhưng phản hồi và kỷ luật mới biến khả năng thành trình độ. Đừng học chỉ để chứng minh mình giỏi. Hãy xây một nền đủ chắc, chọn thử thách vừa tầm rồi tiếp tục nâng chuẩn khi kết quả thực tế cho thấy bạn đã sẵn sàng.",
+    "shadow": "Khát vọng tiến bộ có thể biến việc học thành cuộc so sánh không dứt. Bạn dễ học quá nhiều thứ cùng lúc, né phản hồi làm mình mất mặt hoặc luyện mãi một cách sai vì tin rằng cố thêm sẽ bù được thiếu sót. Bận học không đồng nghĩa đang hiểu sâu hơn.",
+    "distilledWisdom": "Học bền là dám tiến, dám sửa và biết khi nào đổi cách."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa nắm gốc, khoan chạy theo độ khó",
+      "interpretation": "Khi kiến thức nền còn rời rạc, thử thách quá cao chỉ làm bạn quen với việc đoán và chữa cháy. Hãy củng cố khái niệm cốt lõi, luyện phần căn bản và xác định mình chưa hiểu ở đâu. Việc học âm thầm lúc này quyết định khả năng đi xa hơn về sau."
+    },
+    {
+      "position": 2,
+      "title": "Đem điều đã học ra kiểm chứng",
+      "interpretation": "Đọc và ghi nhớ chưa cho biết bạn thực sự làm được gì. Hãy giải bài, tạo sản phẩm, trình bày lại hoặc nhận một thử thách có phản hồi rõ ràng. Người hướng dẫn giỏi không làm giảm tính tự học; họ giúp bạn nhìn thấy lỗi mà sự tự tin thường bỏ qua."
+    },
+    {
+      "position": 3,
+      "title": "Càng luyện nhiều, càng phải sửa đúng",
+      "interpretation": "Nỗ lực lặp lại một phương pháp sai chỉ làm sai lầm bám sâu hơn. Hãy đối chiếu kết quả, tìm nguyên nhân của lỗi và xem cách học hiện tại có tạo hiểu biết hay chỉ tạo cảm giác bận rộn. Kỷ luật có giá trị khi mỗi vòng luyện tập giúp bạn chính xác hơn."
+    },
+    {
+      "position": 4,
+      "title": "Thử thách mới cần tiêu chuẩn rõ ràng",
+      "interpretation": "Chuyển sang một lĩnh vực khó hơn, kỳ thi quan trọng hoặc mục tiêu kỹ năng lớn đều cần sự chuẩn bị cụ thể. Hãy hiểu năng lực đầu vào, khối lượng phải học và điều phải đánh đổi. Khi nền tảng đã đủ, đừng để nỗi sợ bị đánh giá giữ bạn mãi ở bài tập quen."
+    },
+    {
+      "position": 5,
+      "title": "Biết nhiều, hãy nâng người học cùng",
+      "interpretation": "Khi đã có trình độ, việc giải thích cho người khác và trao đổi với người giỏi giúp hiểu biết của bạn sâu hơn. Đừng dùng kiến thức để giữ vị thế hay làm người khác nhỏ lại. Một người học trưởng thành vừa chia sẻ điều chắc chắn, vừa giữ chỗ cho phản biện và điều chưa biết."
+    },
+    {
+      "position": 6,
+      "title": "Thành tích cao vẫn có thể che điểm mù",
+      "interpretation": "Điểm số, chứng chỉ hoặc lời khen dễ khiến bạn đồng nhất thành tích với năng lực toàn diện. Nếu không còn chịu sửa sai, việc học đã dừng dù hồ sơ vẫn đẹp hơn. Biết bỏ một phương pháp từng hiệu quả hoặc học lại phần căn bản là cách giữ cho trình độ tiếp tục sống."
+    }
+  ],
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "2.0"
+  }
+}

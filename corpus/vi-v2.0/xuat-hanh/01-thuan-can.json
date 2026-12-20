@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Rời nơi quen bằng sự chuẩn bị chủ động",
+    "coreMeaning": "Xuất hành đòi hỏi sức chủ động để rời nơi quen, đi qua hành trình và tạo chỗ đứng ở nơi mới. Động lực mạnh giúp bạn bắt đầu, nhưng chuẩn bị mới giúp lựa chọn ấy chịu được thực tế. Hãy hiểu điểm đến, nguồn lực, nghĩa vụ và khả năng thích nghi của mình trước khi đi xa. Khi điều kiện đã đủ, bước ra dứt khoát; khi hoàn cảnh đổi, đừng để sĩ diện ngăn mình đổi lộ trình.",
+    "shadow": "Khao khát đi xa dễ khiến bạn đồng nhất chuyển động với tiến bộ. Bạn có thể xem nhẹ khác biệt ở nơi đến, kéo người khác theo một quyết định chưa được bàn rõ hoặc cố bám hành trình chỉ để chứng minh mình đã chọn đúng. Quãng đường dài không tự làm một lựa chọn trở nên sáng suốt.",
+    "distilledWisdom": "Đi xa bằng chuẩn bị, thích nghi và quyền đổi đường khi cần."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Điều kiện chưa đủ, khoan rời nơi quen",
+      "interpretation": "Khi chưa hiểu điểm đến, chưa thu xếp nghĩa vụ hoặc chưa có nguồn lực tối thiểu, khởi hành sớm chỉ chuyển sự mơ hồ sang một nơi khác. Hãy tìm hiểu hành trình và chuẩn bị khả năng tự xoay xở trước. Chờ trong lúc chuẩn bị thật khác hoàn toàn với trì hoãn vì sợ thay đổi."
+    },
+    {
+      "position": 2,
+      "title": "Bước ra và học cách của nơi mới",
+      "interpretation": "Khi đã đến lúc đi, đừng mang toàn bộ thói quen cũ làm thước đo cho nơi đến. Hãy quan sát, hỏi người có trải nghiệm và để thực tế sửa lại hình dung ban đầu. Khả năng hòa nhập bắt đầu khi bạn chủ động tiếp xúc mà không giả vờ mình đã hiểu mọi thứ."
+    },
+    {
+      "position": 3,
+      "title": "Đang đi vẫn phải xem lại hành trình",
+      "interpretation": "Một chuyến đi dài hoặc giai đoạn ổn định nơi ở mới dễ cuốn bạn vào việc cứ tiếp tục cho kịp kế hoạch. Hãy nhìn lại sức mình, nguồn lực và những nghĩa vụ đang phát sinh. Điều chỉnh nhịp hoặc lộ trình không làm mất ý nghĩa của việc xuất hành; nó giữ hành trình khỏi thành cố chấp."
+    },
+    {
+      "position": 4,
+      "title": "Chuyển nơi sống cần một quyết định rõ",
+      "interpretation": "Rời đi lâu dài không chỉ là mua vé hay thu xếp hành lý. Nó thay đổi quan hệ, chi phí, công việc và cách bạn sống ở nơi đến. Hãy nhìn thẳng điều phải gánh và mức sẵn sàng của người liên quan. Khi các điều kiện cốt lõi đã rõ, do dự kéo dài cũng làm tiêu hao cơ hội."
+    },
+    {
+      "position": 5,
+      "title": "Có chỗ đứng, hãy góp phần vào nơi đến",
+      "interpretation": "Khi đã hiểu môi trường mới và được tin cậy, đừng chỉ dùng nơi ấy như bệ phóng cho lợi ích riêng. Hãy tôn trọng nếp sống, xây quan hệ có qua có lại và giúp người đi cùng thích nghi. Một chỗ đứng bền được tạo bởi đóng góp, không chỉ bởi khả năng tự khẳng định."
+    },
+    {
+      "position": 6,
+      "title": "Đi xa rồi vẫn được quyền đổi hướng",
+      "interpretation": "Quãng đường đã đi và công sức đã bỏ ra dễ khiến bạn bám vào một điểm đến không còn phù hợp. Nếu thực tế liên tục bác bỏ hình dung ban đầu, hãy cân nhắc đổi lộ trình, quay về hoặc bắt đầu ở nơi khác. Thừa nhận giới hạn của hành trình không xóa bỏ giá trị của trải nghiệm."
+    }
+  ],
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "2.0"
+  }
+}
