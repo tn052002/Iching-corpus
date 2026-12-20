@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để nơi mới mở rộng khả năng sống",
+    "coreMeaning": "Một chuyến đi hay lần chuyển chỗ ở có ích khi mở thêm hiểu biết, khả năng thích nghi và mối liên hệ với nơi đến. Xa hơn, tiện nghi hơn hoặc nhiều cơ hội hơn chưa chắc làm đời sống tốt hơn. Hãy nhìn xem sự dịch chuyển có giúp bạn sống chủ động, tôn trọng môi trường mới và tạo quan hệ hai chiều hay chỉ tăng thêm tiêu hao và lệ thuộc.",
+    "shadow": "Nơi mới dễ được nhìn như nguồn lợi chỉ cần đến là có thể nhận. Nếu bạn chỉ tìm tiện ích, sự giúp đỡ và cơ hội mà không học quy tắc hay góp phần vào đời sống chung, thiện chí quanh mình sẽ giảm. Sự dịch chuyển có nhiều thuận lợi vẫn trở nên nghèo nàn khi người đi không biết đáp lại.",
+    "distilledWisdom": "Đi xa có ích khi bạn vừa nhận được vừa biết đóng góp vào nơi đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng hành trình cho một mục đích đáng công",
+      "interpretation": "Khi có dịp đi xa hoặc bắt đầu ở nơi mới, hãy làm rõ điều gì khiến sự dịch chuyển này có giá trị. Một mục đích thiết thực giúp bạn chọn hành lý, thời gian và mức cam kết phù hợp. Đi chỉ vì cơ hội vừa xuất hiện dễ khiến quãng đường tăng lên nhưng đời sống không thật sự tiến thêm."
+    },
+    {
+      "position": 2,
+      "title": "Nhận giúp đỡ nhưng vẫn tôn trọng nơi đến",
+      "interpretation": "Chỉ dẫn, chỗ ở tạm hay sự hỗ trợ từ người địa phương có thể giúp bạn bớt lúng túng. Hãy hiểu giới hạn, quy ước và phần trách nhiệm đi kèm thay vì xem thiện chí là điều đương nhiên. Tiếp nhận ngay thẳng giúp bạn hòa nhập mà không đánh mất khả năng tự xoay xở hoặc gây gánh nặng kéo dài."
+    },
+    {
+      "position": 3,
+      "title": "Dùng trục trặc để hiểu cách đi và ở",
+      "interpretation": "Một lần lỡ kế hoạch, khó thích nghi hay chọn sai cách chuẩn bị không tự biến thành kinh nghiệm. Giá trị nằm ở việc nhận ra thông tin nào đã thiếu, thói quen nào không còn phù hợp và điều gì cần đổi trước chặng tiếp theo. Nếu chỉ trách hoàn cảnh, bạn sẽ mang nguyên điểm mù sang nơi khác."
+    },
+    {
+      "position": 4,
+      "title": "Thay đổi nơi chốn cần phối hợp với người liên quan",
+      "interpretation": "Một quyết định đi xa hoặc chuyển chỗ ở thường tác động đến lịch trình, trách nhiệm và nguồn lực của nhiều người. Trình bày rõ mục đích, nghe điều họ phải gánh và phân phần chuẩn bị cụ thể. Quyết định có sức nặng khi tạo được phối hợp thật, không phải khi một người dùng sự thuận lợi để kéo mọi người theo."
+    },
+    {
+      "position": 5,
+      "title": "Góp vào nơi đến mà không cần được tán dương",
+      "interpretation": "Tôn trọng nếp sống, giữ phần việc chung hoặc chia sẻ điều mình làm được là cách xây quan hệ với nơi mới. Đóng góp ấy không cần biến thành màn chứng minh mình tử tế hay đòi người khác ưu ái. Sự chân thành thể hiện ở việc đời sống quanh bạn trở nên thuận hơn mà không bị ràng buộc phải trả ơn."
+    },
+    {
+      "position": 6,
+      "title": "Chỉ khai thác thuận lợi sẽ làm mình mất chỗ dựa",
+      "interpretation": "Nếu bạn liên tục nhận chỉ dẫn, dùng nguồn lực chung hoặc đòi người khác thích nghi với mình mà không đáp lại, sự hỗ trợ ở nơi mới sẽ dần thu hẹp. Khả năng hòa nhập phụ thuộc vào quan hệ hai chiều. Biết chia sẻ trách nhiệm và tôn trọng giới hạn giúp bạn không tự làm mất những kết nối đang nâng đỡ mình."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "2.0"
+  }
+}

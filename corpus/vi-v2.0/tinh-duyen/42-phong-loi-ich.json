@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để gần gũi làm cả hai người trưởng thành",
+    "coreMeaning": "Một mối quan hệ tốt không chỉ cho thêm cảm giác được yêu mà còn mở rộng khả năng tin cậy, nói thật và chịu trách nhiệm của cả hai người. Sự quan tâm có ích khi mỗi bên được nuôi dưỡng mà vẫn giữ quyền lựa chọn và tiếng nói riêng. Gần nhau hơn nhưng một người ngày càng nhỏ lại không phải là sự phát triển chung.",
+    "shadow": "Cảm giác nhận được nhiều dễ che khuất sự mất cân bằng. Một người có thể được chăm sóc, ưu tiên hay chiều theo nhưng dần quen với việc chỉ nhận; người kia cho đi để giữ tình cảm rồi âm thầm kiệt sức. Sự hào phóng thiếu tự nguyện và ranh giới sẽ biến thành món nợ cảm xúc.",
+    "distilledWisdom": "Tình cảm lớn lên khi sự quan tâm làm cả hai tự do và có trách nhiệm hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biến sự rung động thành hành động đáng tin",
+      "interpretation": "Một cơ hội đến gần nhau chỉ có ý nghĩa khi được chuyển thành sự hiện diện và trách nhiệm thật. Lời hứa lớn hay cảm xúc mạnh không thay thế được cách bạn giữ lời, tôn trọng giới hạn và đối diện điều chưa rõ. Điều làm quan hệ tiến lên là hành vi có giá trị, không phải cường độ của khoảnh khắc đầu tiên."
+    },
+    {
+      "position": 2,
+      "title": "Đón nhận yêu thương mà vẫn giữ lòng ngay thẳng",
+      "interpretation": "Được quan tâm không buộc bạn phải đáp lại bằng một cam kết mình chưa sẵn sàng hoặc im lặng trước điều làm mình không thoải mái. Tiếp nhận chân thành đi cùng sự rõ ràng về cảm xúc và giới hạn. Nhờ vậy, tình cảm được cho có nơi để đi vào mà không biến thành áp lực phải trả lại."
+    },
+    {
+      "position": 3,
+      "title": "Đừng lãng phí một lần bất đồng",
+      "interpretation": "Mâu thuẫn không tự làm hai người hiểu nhau hơn. Nó chỉ trở thành điều có ích khi cả hai nhìn được nhu cầu, nỗi sợ và cách phản ứng đã khiến khoảng cách tăng lên. Nếu chỉ làm hòa để tránh khó chịu, nguyên nhân vẫn còn. Sự trưởng thành nằm ở cách quan hệ thay đổi sau điều đã xảy ra."
+    },
+    {
+      "position": 4,
+      "title": "Việc chung cần tiếng nói của cả hai",
+      "interpretation": "Một quyết định ảnh hưởng đến thời gian, khoảng cách hay mức độ cam kết không nên được một người định sẵn rồi gọi đó là vì tình yêu. Nói rõ điều mỗi bên được và mất, lắng nghe phản đối và cùng chịu hệ quả. Sự dẫn dắt đúng giúp hai người phối hợp, không lấy thiện ý làm cớ để quyết thay."
+    },
+    {
+      "position": 5,
+      "title": "Quan tâm chân thành không cần người kia mắc nợ",
+      "interpretation": "Chăm sóc, nhường thời gian hay ở bên lúc khó khăn có giá trị khi xuất phát từ lựa chọn tự nguyện. Nếu mỗi điều tốt đều được ghi lại để đòi sự đáp trả, tình cảm sẽ trở thành cuộc tính toán. Hãy để sự tử tế nói lên phẩm chất của bạn, không biến nó thành bằng chứng buộc người kia phải ở lại."
+    },
+    {
+      "position": 6,
+      "title": "Chỉ muốn được chiều sẽ làm tình cảm cạn đi",
+      "interpretation": "Khi một người luôn đòi thêm sự chú ý, hy sinh hoặc bảo đảm nhưng ít quan tâm điều người kia đang gánh, sự gần gũi sẽ suy yếu. Không ai có thể nuôi một mối quan hệ chỉ bằng phần cho đi của mình. Khả năng trao lại sự lắng nghe và trách nhiệm giữ cho tình cảm không thành một chiều."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "2.0"
+  }
+}

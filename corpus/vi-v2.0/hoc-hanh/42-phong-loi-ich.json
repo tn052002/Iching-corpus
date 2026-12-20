@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến điều học được thành năng lực có ích",
+    "coreMeaning": "Thêm tài liệu, người hướng dẫn hay thời gian học chỉ là điều kiện. Lợi ích thật nằm ở chỗ bạn hiểu sâu hơn, làm được điều trước đây chưa làm được và biết dùng hiểu biết để nâng chất lượng công việc chung. Đừng đo sự tiến bộ bằng số nội dung đã xem; hãy nhìn khả năng giải thích, thực hành, nhận phản hồi và giúp người khác cùng hiểu.",
+    "shadow": "Tích lũy khóa học, ghi chú hay thành tích dễ tạo cảm giác đang tiến nhanh trong khi phần khó vẫn chưa được luyện. Kiến thức còn có thể trở thành cách chứng minh mình hơn người hoặc giữ lợi thế riêng. Học nhiều mà không kiểm chứng và chia sẻ đúng lúc khiến hiểu biết rộng ra nhưng năng lực không lớn lên.",
+    "distilledWisdom": "Kiến thức tăng giá trị khi trở thành năng lực và mở thêm hiểu biết cho người khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng cơ hội học vào một việc đủ khó",
+      "interpretation": "Khi có thêm thời gian, tài liệu hoặc quyền tiếp cận, chọn một bài tập buộc bạn vận dụng thay vì chỉ đọc tiếp. Một việc đủ khó sẽ cho thấy phần nào đã hiểu và phần nào còn trống. Cơ hội học có giá trị khi tạo ra khả năng mới, không chỉ thêm nội dung vào danh sách đã hoàn thành."
+    },
+    {
+      "position": 2,
+      "title": "Nhận chỉ dẫn nhưng đừng giao luôn phán đoán",
+      "interpretation": "Một người hướng dẫn tốt có thể giúp bạn thấy đường ngắn hơn, nhưng không thể hiểu thay bạn. Hãy tiếp nhận phương pháp và phản hồi rồi tự kiểm chứng bằng bài làm, lập luận hoặc thực hành. Sự kính trọng không đòi hỏi chấp nhận mọi điều; học đúng vẫn cần trung thực với chỗ mình chưa thấy thuyết phục."
+    },
+    {
+      "position": 3,
+      "title": "Dùng kết quả kém để tìm đúng lỗ hổng",
+      "interpretation": "Một lần làm sai hoặc không đạt mục tiêu chỉ trở thành lợi ích khi bạn xác định được mình thiếu khái niệm, kỹ năng hay cách luyện nào. Tự trách hoặc vội tìm mẹo mới đều né mất dữ liệu quan trọng. Sửa đúng lỗ hổng giúp lần khó khăn ấy trở thành nền cho năng lực chắc hơn."
+    },
+    {
+      "position": 4,
+      "title": "Dùng hiểu biết để nhóm học tốt hơn",
+      "interpretation": "Khi đã nắm một phần kiến thức, bạn có thể giúp người khác bằng cách làm rõ vấn đề, kết nối nguồn phù hợp hoặc tạo điều kiện để cùng thực hành. Đừng biến vai trò ấy thành quyền nói cuối cùng. Ảnh hưởng học thuật có ích khi người khác hiểu và tự làm được, không phải khi họ lệ thuộc vào câu trả lời của bạn."
+    },
+    {
+      "position": 5,
+      "title": "Chia sẻ điều biết mà không cần tỏ ra hơn",
+      "interpretation": "Giải thích một khái niệm hoặc góp ý cho bài làm có thể làm hiểu biết của cả hai bên sâu hơn. Nếu việc giúp đỡ nhằm lấy lời khen hay chứng minh người kia kém, họ sẽ khó tiếp nhận và bạn cũng khó thấy điểm mù của mình. Sự hào phóng trong học tập đi cùng thái độ tôn trọng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ kiến thức làm lợi thế sẽ chặn phản hồi",
+      "interpretation": "Khi bạn giấu cách làm, chỉ nhận thành quả hoặc né người có thể phản biện, lợi thế trước mắt sẽ làm quá trình học nghèo đi. Hiểu biết bền cần được thử trong trao đổi và thực hành thật. Mở phần thích hợp cho người khác góp ý giúp kiến thức tiếp tục phát triển thay vì đông cứng thành hình ảnh phải bảo vệ."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "2.0"
+  }
+}
