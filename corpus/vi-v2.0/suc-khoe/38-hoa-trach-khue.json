@@ -1,0 +1,23 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhu cầu của bạn không phải lúc nào cũng theo một khuôn",
+    "coreMeaning": "Nhịp sống tốt không đòi mọi ngày, mọi người hay mọi giai đoạn phải giống nhau. Sự khác biệt giữa điều lịch trình yêu cầu và mức sức bạn đang có là tín hiệu cần được nhìn thẳng, không phải cuộc chiến phải thắng. Hãy giữ những nền tảng nâng đỡ mình, đồng thời điều chỉnh nhịp ăn, ngủ, vận động và nghỉ theo khả năng duy trì thực tế.",
+    "shadow": "Khi lấy một khuôn bên ngoài làm chuẩn tuyệt đối, bạn dễ xem mọi lệch nhịp là yếu kém và ép mình bù bằng cố gắng. Chiều ngược lại, bỏ hết nề nếp vì thấy không thể hoàn hảo cũng làm đời sống thêm thất thường. Cả cưỡng ép lẫn buông xuôi đều che mất nhu cầu thật.",
+    "distilledWisdom": "Nếp sống có ích biết giữ nền tảng mà vẫn tôn trọng khác biệt của từng giai đoạn."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng ép mình trở lại nhịp cũ ngay lập tức", "interpretation": "Sau một giai đoạn gián đoạn, cố lấy lại toàn bộ cường độ cũ dễ biến chăm sóc thành cuộc đuổi bắt. Cho mình khoảng để quan sát mức sức, giờ nghỉ và điều còn duy trì được. Một nhịp phù hợp sẽ trở lại vững hơn khi không bị kéo bằng tự trách."},
+    {"position": 2, "title": "Một thay đổi nhỏ có thể nối lại nếp sống", "interpretation": "Bạn không cần một kế hoạch hoàn hảo để bắt đầu chăm sóc mình trở lại. Một giờ ngủ được giữ, một khoảng nghỉ thật hoặc cuộc trao đổi chân thành về cách chia việc có thể mở đường. Điều giản dị có giá trị khi nó giảm xung đột giữa nhu cầu hồi phục và lịch sống hiện tại."},
+    {"position": 3, "title": "Vài ngày khó giữ nhịp chưa nói hết khả năng", "interpretation": "Một khởi đầu mệt mỏi hoặc lần thay đổi nếp sống chưa thuận dễ khiến bạn kết luận mình thiếu kỷ luật. Hãy nhìn điều kiện, mức đòi hỏi và khả năng hồi phục trước khi phán xét cả quá trình. Nếu nhịp mới được điều chỉnh theo thực tế, sự ổn định vẫn có thể hình thành dần."},
+    {"position": 4, "title": "Chọn sự hỗ trợ có căn cứ, không chọn vì hoang mang", "interpretation": "Khi cảm thấy mình phải tự xoay xở, bất kỳ khuôn mẫu hoặc lời khuyên chắc chắn nào cũng dễ trở thành điểm bám. Sự hỗ trợ đáng tin tôn trọng giới hạn, nói rõ căn cứ và không làm bạn mất quyền phân định. Nhu cầu được nâng đỡ không buộc bạn trao quyền quyết định cho người khác."},
+    {"position": 5, "title": "Đừng đối đầu với nhu cầu thay đổi nhịp sống", "interpretation": "Nhu cầu nghỉ, đổi nhịp hoặc giảm sức ép đôi khi trái với kế hoạch bạn đã đặt ra. Thay vì xem đó là sự chống đối, hãy coi nó như thông tin về khả năng duy trì hiện tại. Lắng nghe không có nghĩa buông mọi nền nếp; nó giúp nền nếp bớt đối đầu với đời sống thật."},
+    {"position": 6, "title": "Đừng xem mọi lệch nhịp là dấu hiệu thất bại", "interpretation": "Khi đã lo mình không đủ bền, một ngày ngủ muộn hoặc bỏ dở thói quen dễ bị phóng thành bằng chứng rằng mọi cố gắng vô ích. Hãy tách sự kiện thực tế khỏi lời phán xét. Nhìn rõ điều gì làm nhịp sống chệch đi giúp bạn điều chỉnh mà không biến bản thân thành đối thủ."}
+  ],
+  "source": {"file": "38-hoa-trach-khue.json", "reflectionQuestionId": 38, "editorialVersion": "2.0"}
+}

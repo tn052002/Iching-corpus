@@ -1,0 +1,23 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khác thế hệ vẫn có thể giữ sự tôn trọng trong nhà",
+    "coreMeaning": "Người trong một nhà không nhất thiết có cùng lựa chọn, nhịp sống hay quan niệm. Sự khác biệt có thể giúp gia đình nhận ra nếp cũ nào còn nâng đỡ và điều gì đã trở thành áp đặt. Hòa khí không đến từ việc người ít tiếng nói phải thuận theo, mà từ trách nhiệm chung, ranh giới rõ và khả năng giữ quan hệ khi không đồng ý.",
+    "shadow": "Vai vế và tình thân dễ bị dùng để biến ý kiến khác thành bất hiếu hoặc vô trách nhiệm. Chiều ngược lại, chống mọi nếp chung chỉ để khẳng định cái tôi cũng làm mái nhà phân rã. Khi mỗi người chỉ bảo vệ vị trí của mình, việc nhỏ cũng thành bằng chứng rằng bên kia không còn thuộc về gia đình.",
+    "distilledWisdom": "Hòa khí thật cho phép người thân khác nhau mà không tước tiếng nói của nhau."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Cho nhau khoảng lùi khi bất đồng đang nóng", "interpretation": "Kéo một người trở lại bàn nói chuyện khi họ chưa bình tĩnh thường chỉ làm lời nặng thêm. Khoảng lùi không xóa trách nhiệm chung, nhưng giúp mọi người tách cơn giận khỏi điều cần giải quyết. Giữ cánh cửa đối thoại mở tốt hơn ép hòa thuận ngay trong lúc ai cũng muốn tự vệ."},
+    {"position": 2, "title": "Chuyện nhỏ trong nhà có thể mở lại đối thoại", "interpretation": "Một bữa ăn, việc cùng làm hoặc cuộc nói chuyện riêng đôi khi tạo được sự chân thành mà buổi họp gia đình không có. Bớt nghi thức giúp người ít tiếng nói dễ nói điều họ thật sự cần. Sự hòa giải có thể bắt đầu âm thầm trước khi trở thành một thỏa thuận chung."},
+    {"position": 3, "title": "Một thời kỳ căng thẳng chưa định nghĩa cả gia đình", "interpretation": "Những lần đầu đổi nếp, chia lại trách nhiệm hoặc sống gần nhau có thể đầy va chạm. Nếu mọi người còn chịu nghe, sửa cách cư xử và làm phần của mình, quan hệ vẫn có thể chuyển tốt. Đừng phủ nhận tổn thương, nhưng cũng đừng dùng một giai đoạn xấu để xóa sạch nền gắn bó."},
+    {"position": 4, "title": "Tìm người giữ được công bằng giữa hai phía", "interpretation": "Khi thấy cô độc trong nhà, bạn dễ chỉ tìm người đứng về phía mình. Người đáng tin là người hiểu hoàn cảnh, giữ kín điều cần giữ và dám nói điều bạn không muốn nghe. Một điểm tựa công bằng giúp mâu thuẫn được nhìn rõ; một liên minh phe phái làm người thân xa thêm."},
+    {"position": 5, "title": "Nhìn thiện chí đằng sau cách quan tâm khác mình", "interpretation": "Người thân có thể vụng về, ít nói hoặc giữ một nếp bạn không thích mà vẫn muốn bảo vệ điều chung. Nhận ra thiện chí giúp hai bên tháo định kiến và thương lượng lại cách hỗ trợ. Tôn trọng không đòi bạn chấp nhận mọi hành vi; nó đòi phân biệt ý tốt với cách làm chưa phù hợp."},
+    {"position": 6, "title": "Đừng để nghi kỵ biến người nhà thành đối thủ", "interpretation": "Khi bất mãn tích lâu, một lời hỏi thăm cũng có thể bị đọc thành dò xét và một đề nghị giúp đỡ thành muốn kiểm soát. Hãy dựa vào hành vi thật, không chỉ vào câu chuyện mình đã kể về động cơ của người kia. Hiểu lầm được làm rõ có thể trả lại chỗ cho quan hệ."}
+  ],
+  "source": {"file": "38-hoa-trach-khue.json", "reflectionQuestionId": 38, "editorialVersion": "2.0"}
+}

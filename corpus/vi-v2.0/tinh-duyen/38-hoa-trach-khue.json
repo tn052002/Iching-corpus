@@ -1,0 +1,23 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Yêu nhau không đòi hai người phải giống nhau",
+    "coreMeaning": "Hai người có thể gần gũi mà vẫn khác nhu cầu, nhịp sống và cách nhìn tương lai. Khác biệt không phải bằng chứng tình cảm đã sai; nó cho thấy điều gì cần được nói rõ và lựa chọn bằng sự tự nguyện. Sự hòa hợp trưởng thành giữ được cả kết nối lẫn phần riêng, thay vì buộc một người thu nhỏ để mối quan hệ trông yên ổn.",
+    "shadow": "Khi chỉ nhìn từ phía mình, bạn dễ xem khoảng cách là lạnh nhạt và bất đồng là thiếu yêu thương. Từ đó, quan tâm thành truy hỏi, thuyết phục thành gây áp lực hoặc im lặng thành trừng phạt. Một mối quan hệ không thể gần thật nếu khác biệt chỉ được phép tồn tại trong bí mật.",
+    "distilledWisdom": "Gần nhau bền hơn khi cả hai được khác mà vẫn thành thật và tôn trọng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Tôn trọng khoảng cách thay vì kéo người kia trở lại", "interpretation": "Khi một người lùi lại, đòi câu trả lời ngay hoặc tăng sức ép hiếm khi tạo ra sự gần gũi thật. Khoảng cách có thể giúp cả hai nhận rõ mong muốn và giới hạn. Giữ sự chân thành của mình, nhưng đừng biến tình cảm thành quyền buộc người khác phải quay về."},
+    {"position": 2, "title": "Một cuộc trò chuyện riêng có thể nối lại gần gũi", "interpretation": "Điều không thể nói giữa tranh luận lớn đôi khi lại xuất hiện trong khoảnh khắc bình thường và ít phòng thủ. Khi cả hai ngừng cố thắng, một câu nói thật có thể làm rõ hiểu lầm lâu ngày. Sự hòa giải bắt đầu từ việc nghe được điều người kia thực sự muốn bảo vệ."},
+    {"position": 3, "title": "Đừng để khởi đầu khó khăn đóng khung mối quan hệ", "interpretation": "Một lần hiểu sai, nhịp đến gần vụng về hoặc khác biệt ban đầu không tự quyết định hai người sẽ đi đến đâu. Nếu thiện chí còn được thể hiện bằng hành vi và cả hai biết sửa cách đối thoại, sự tin cậy vẫn có thể lớn lên. Đừng lãng mạn hóa khó khăn, cũng đừng tuyệt đối hóa nó."},
+    {"position": 4, "title": "Đừng chọn một người chỉ vì sợ cô đơn", "interpretation": "Khi thấy mình tách biệt, sự quan tâm nhỏ cũng dễ được nâng thành dấu hiệu của một gắn bó sâu. Hãy nhìn vào tính chân thành, khả năng tôn trọng ranh giới và cách người ấy giữ lời. Một người đáng tin giúp bạn sống thật hơn; họ không chỉ lấp chỗ trống nhất thời."},
+    {"position": 5, "title": "Nhận ra thiện chí sau những khác biệt bề ngoài", "interpretation": "Cách bày tỏ vụng về, thói quen khác hoặc hoàn cảnh không giống bạn có thể che đi một thiện chí thật. Khi nhận ra điều ấy, hai người có thể tháo dần định kiến và nói rõ nhu cầu. Đến gần không đòi bỏ ranh giới; nó đòi nhìn người kia ngoài khuôn mình đã gán."},
+    {"position": 6, "title": "Đừng để nỗi sợ biến thiện chí thành đe dọa", "interpretation": "Tổn thương cũ dễ khiến bạn đọc chậm trả lời là khước từ, câu hỏi là kiểm soát hoặc sự quan tâm là một cái bẫy. Cảm giác ấy cần được phân biệt với hành vi đang thật sự xảy ra. Khi suy đoán được nói rõ và kiểm chứng, người tưởng là đối thủ có thể lại là người muốn đến gần."}
+  ],
+  "source": {"file": "38-hoa-trach-khue.json", "reflectionQuestionId": 38, "editorialVersion": "2.0"}
+}

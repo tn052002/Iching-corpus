@@ -1,0 +1,23 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khác cách triển khai vẫn có thể giữ cùng mục tiêu",
+    "coreMeaning": "Một dự định có thể tập hợp những người không cùng cách nhìn, miễn là mục tiêu, giới hạn và quyền quyết định được nói rõ. Phản biện làm lộ giả định người khởi xướng chưa thấy và giúp kế hoạch bớt lệ thuộc vào một góc nhìn. Đừng ép đồng thuận về mọi chi tiết; hãy xác định khác biệt nào bổ sung cho nhau và khác biệt nào thật sự làm kế hoạch không thể đi chung.",
+    "shadow": "Khi đồng nhất kế hoạch với cái tôi, bạn dễ xem ý kiến trái chiều là thiếu cam kết và dựng phe quanh người đồng ý. Nhưng giữ mọi bất đồng trong im lặng cũng tạo một sự thống nhất giả. Dự định sẽ trả giá khi mâu thuẫn chỉ lộ ra sau lúc nguồn lực đã bị ràng buộc.",
+    "distilledWisdom": "Kế hoạch vững nhờ phản biện được phân định, không nhờ vẻ đồng thuận tuyệt đối."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng cưỡng kéo lại nguồn lực đã rời kế hoạch", "interpretation": "Một cộng sự, nguồn hỗ trợ hoặc điều kiện rút đi không phải lúc nào cũng cần được giữ bằng thêm nhượng bộ. Càng đuổi theo, dự định càng dễ lệch khỏi mục tiêu ban đầu. Giữ phần cốt lõi và xem điều gì còn tự đứng được; thứ đáng quay lại phải phù hợp với điều kiện chung."},
+    {"position": 2, "title": "Một cuộc trao đổi nhỏ có thể mở đường triển khai", "interpretation": "Bế tắc giữa nhiều bên đôi khi được tháo từ cuộc nói chuyện trực tiếp với người đang giữ nút quan trọng. Khi bớt nghi thức, nhu cầu và giới hạn thật dễ xuất hiện hơn. Một tiếng nói chung nhỏ nhưng cụ thể có giá trị hơn tuyên bố ủng hộ rộng mà không ai nhận trách nhiệm."},
+    {"position": 3, "title": "Khởi động khó khăn chưa kết luận dự định sẽ hỏng", "interpretation": "Phản hồi đầu lạnh nhạt, phối hợp vụng hoặc thử nghiệm chưa đạt dễ làm cả nhóm mất lòng tin. Nếu giả định được sửa và người liên quan còn chịu trách nhiệm, kết quả sau có thể khác. Hãy dùng khó khăn ban đầu làm dữ liệu, không dùng nó để phủ nhận mọi khả năng tiếp tục."},
+    {"position": 4, "title": "Chọn cộng sự đáng tin giữa lúc ít người ủng hộ", "interpretation": "Khi dự định bị cô lập, bạn dễ nhận bất kỳ người nào đứng về phía mình như một đồng minh. Người đáng tin phải giữ lời, nói được điều khó và không lợi dụng thế thiếu người. Một cộng sự có phẩm chất giúp kế hoạch rõ hơn; một liên minh vì chống đối chỉ đổi dạng của bế tắc."},
+    {"position": 5, "title": "Nhìn thiện chí phía sau đề xuất trái ý", "interpretation": "Một người có thể bác cách làm của bạn nhưng vẫn muốn mục tiêu chung thành công. Nhận ra thiện chí ấy giúp hai bên tháo rào cản về quyền sở hữu ý tưởng, ngôn ngữ hoặc vị thế. Đừng nhượng nguyên tắc cốt lõi; hãy mở đường cho đề xuất được kiểm chứng bằng việc thật."},
+    {"position": 6, "title": "Đừng biến câu hỏi khó thành dấu hiệu phá hoại", "interpretation": "Nghi kỵ khiến bạn đọc sự thận trọng là trì hoãn và phản biện là muốn làm dự định thất bại. Trước khi loại một người khỏi việc chung, cần nhìn bằng chứng, quyền lợi và hành vi thực tế. Khi giả định về động cơ được kiểm tra, đối thủ tưởng tượng có thể trở thành người ngăn kế hoạch phạm sai lầm."}
+  ],
+  "source": {"file": "38-hoa-trach-khue.json", "reflectionQuestionId": 38, "editorialVersion": "2.0"}
+}

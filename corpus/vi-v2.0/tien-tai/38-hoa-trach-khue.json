@@ -1,0 +1,23 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khác ưu tiên tiền bạc vẫn cần nghĩa vụ rõ ràng",
+    "coreMeaning": "Những người cùng liên quan đến tiền không nhất thiết coi trọng cùng một mục tiêu. Một người muốn an toàn, người khác muốn mở rộng; khác biệt ấy có thể làm lộ nghĩa vụ và giới hạn chưa được nói rõ. Hãy tách điều mỗi bên được quyền chọn khỏi phần phải minh bạch và cùng chịu trách nhiệm. Đồng thuận không có nghĩa là giao toàn bộ quyền quyết định cho một phía.",
+    "shadow": "Tiền bạc dễ biến khác biệt thành phán xét về giá trị con người. Bạn có thể xem người thận trọng là cản trở hoặc người muốn thay đổi là liều lĩnh, rồi chỉ nghe ý kiến thuận với mình. Khi nghi ngờ thay thế số liệu và thỏa thuận rõ, mỗi quyết định đều làm lòng tin mỏng thêm.",
+    "distilledWisdom": "Khác mục tiêu vẫn có thể cùng giữ sự minh bạch và nghĩa vụ đã nhận."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng đuổi theo nguồn thu đã rời đi", "interpretation": "Một khách hàng, khoản thu hoặc thỏa thuận không còn phù hợp dễ khiến bạn muốn giành lại bằng mọi giá. Sự cưỡng cầu có thể kéo theo điều khoản bất lợi hoặc thêm nghĩa vụ vượt sức. Giữ nền tài chính cần thiết rồi nhìn lại giá trị mình cung cấp; điều đáng trở lại phải có lý do rõ."},
+    {"position": 2, "title": "Nói thẳng chuyện tiền trong một cuộc trao đổi nhỏ", "interpretation": "Nhiều vướng mắc về tiền vào, tiền ra hoặc phần phải gánh không cần một cuộc thương lượng phô trương. Một cuộc nói chuyện trực tiếp, có số liệu và không làm mất mặt nhau có thể mở lại sự hợp tác. Hình thức ít quan trọng hơn việc nghĩa vụ được gọi đúng tên."},
+    {"position": 3, "title": "Một giai đoạn thiếu hụt chưa định nghĩa đường dài", "interpretation": "Thu nhập chậm, chi phí phát sinh hoặc lần phối hợp đầu không thuận dễ tạo cảm giác mọi tính toán đều sai. Nếu nguyên nhân được nhìn rõ và các bên còn giữ cam kết, tình hình vẫn có thể được điều chỉnh. Đừng che khó khăn, nhưng cũng đừng dùng một đoạn xấu để kết luận toàn bộ khả năng tạo thu nhập."},
+    {"position": 4, "title": "Chỉ chia sẻ nguồn lực với người thật sự đáng tin", "interpretation": "Khi thiếu chỗ dựa tài chính, lời hứa giúp đỡ dễ trở nên hấp dẫn hơn mức nó đáng có. Sự tin cậy phải được kiểm chứng qua minh bạch, cách giữ nghĩa vụ và quyền nói không của mỗi bên. Đừng nhận một sự phụ thuộc mới chỉ để thoát cảm giác phải xoay xở một mình."},
+    {"position": 5, "title": "Gỡ khác biệt để nhìn rõ lợi ích chung", "interpretation": "Hai bên có thể dùng ngôn ngữ và ưu tiên khác nhau nhưng vẫn cùng muốn bảo vệ dòng tiền, phần thiết yếu hoặc một cam kết chung. Nhận ra thiện chí đó giúp cuộc trao đổi đi vào quyền lợi và trách nhiệm thật. Rào cản nên được tháo bằng thông tin rõ, không bằng việc một bên nhượng quyền quyết định."},
+    {"position": 6, "title": "Đừng để nghi ngờ thay thế việc kiểm tra số liệu", "interpretation": "Khi lòng tin đã sứt, bạn dễ đọc mọi chậm trễ như ý định chiếm lợi và mọi câu hỏi như sự né tránh nghĩa vụ. Hãy đối chiếu chứng từ, thỏa thuận và hành vi thực tế trước khi quy kết. Minh bạch có thể xác nhận rủi ro hoặc hóa giải hiểu lầm; suy đoán thì không làm được cả hai."}
+  ],
+  "source": {"file": "38-hoa-trach-khue.json", "reflectionQuestionId": 38, "editorialVersion": "2.0"}
+}
