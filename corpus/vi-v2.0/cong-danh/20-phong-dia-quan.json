@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn rõ công việc trước khi đánh giá vị trí của mình",
+    "coreMeaning": "Một chức danh hay vài kết quả nổi bật chưa cho thấy toàn bộ giá trị nghề nghiệp. Hãy quan sát cách công việc thật sự vận hành, điều đồng nghiệp đang cần và ảnh hưởng từ những quyết định của bạn. Khi nhìn được cả kết quả lẫn phần mình góp vào đó, bạn mới có cơ sở để nhận thêm trách nhiệm, đổi hướng hoặc điều chỉnh cách làm.",
+    "shadow": "Góc nhìn bị giới hạn bởi vai trò hiện tại dễ khiến bạn quy mọi vướng mắc cho người khác hoặc cho môi trường. Bạn có thể đánh giá năng lực qua biểu hiện bề mặt, nhầm sự bận rộn với đóng góp và bỏ qua tác động từ chính cách mình phối hợp. Phán đoán vội làm uy tín suy giảm trước khi vấn đề được hiểu đúng.",
+    "distilledWisdom": "Tầm nhìn nghề nghiệp bắt đầu từ việc thấy đúng cả hệ thống lẫn phần trách nhiệm của mình."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng đánh giá năng lực từ vài biểu hiện ban đầu", "interpretation": "Một lần làm tốt hoặc một sai sót mới lộ ra đều chưa đủ để kết luận về năng lực của một người. Khi quyết định ảnh hưởng tới việc giao trách nhiệm, đề bạt hoặc hợp tác, cái nhìn hời hợt dễ tạo bất công. Hãy xem kết quả qua nhiều tình huống và hiểu điều kiện phía sau chúng."},
+    {"position": 2, "title": "Nhận ra phần công việc mình chưa nhìn thấy", "interpretation": "Đứng trong một vai trò, bạn thường chỉ thấy rõ áp lực và đóng góp ở phần việc của mình. Những bộ phận khác có thể chịu ràng buộc mà bạn chưa biết. Thừa nhận giới hạn ấy giúp bạn tìm thêm dữ kiện trước khi quy trách nhiệm hoặc đề xuất một cách làm ảnh hưởng đến cả nhóm."},
+    {"position": 3, "title": "Nhìn lại kết quả trước khi tiến hoặc lùi", "interpretation": "Trước khi nhận vai trò lớn hơn, đổi hướng nghề nghiệp hoặc rời một công việc, hãy xem lại kết quả mình tạo ra và cách mình phản ứng khi gặp khó. Điều cần xét không chỉ là nơi này có phù hợp hay không, mà còn là thói quen nào của chính bạn đang góp phần tạo nên tình thế hiện tại."},
+    {"position": 4, "title": "Hiểu bức tranh lớn trước khi nhận việc lớn", "interpretation": "Một vai trò có vẻ đáng giá từ bên ngoài có thể dựa trên những trách nhiệm và mâu thuẫn khó thấy. Trước khi bước vào, cần hiểu mục tiêu chung, cách quyền hạn vận hành và nền tảng tạo ra thành quả. Khi thấy rõ hệ thống, bạn mới biết mình có thể đóng góp ở đâu thay vì chỉ bị hấp dẫn bởi vị thế."},
+    {"position": 5, "title": "Đánh giá mình bằng ảnh hưởng thực tế lên người khác", "interpretation": "Thiện chí, chăm chỉ và kinh nghiệm không tự bảo đảm rằng cách bạn làm việc đang giúp tập thể tốt hơn. Hãy nhìn vào việc quyết định của mình làm trách nhiệm rõ hơn hay rối hơn, khiến người khác trưởng thành hay lệ thuộc. Uy tín nghề nghiệp nằm trong ảnh hưởng có thể nhận thấy, không chỉ trong ý định tốt."},
+    {"position": 6, "title": "Vị trí càng cao càng phải gần thực tế", "interpretation": "Khi có nhiều quyền hạn, thông tin đến với bạn thường đã được chọn lọc và người khác cũng dè dặt hơn khi nói thật. Nếu chỉ nhìn qua báo cáo hoặc lời thuận ý, phán đoán sẽ xa dần công việc hằng ngày. Giữ đường nghe phản biện và tự xét là trách nhiệm đi cùng vị thế."}
+  ],
+  "source": {"file": "20-phong-dia-quan.json", "reflectionQuestionId": 20, "editorialVersion": "2.0"}
+}
