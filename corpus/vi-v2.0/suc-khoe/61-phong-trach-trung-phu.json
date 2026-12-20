@@ -1,0 +1,23 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thành thật với sức mình để giữ một nhịp sống đáng tin",
+    "coreMeaning": "Trong sức khỏe, Trung Phu hướng vào sự nhất quán giữa điều bạn biết về giới hạn của mình và cách bạn thực sự sắp nhịp ăn, ngủ, nghỉ, vận động và làm việc. Một lời hứa chăm sóc bản thân chỉ có nghĩa khi nó đi vào những lựa chọn lặp lại, vừa sức và tôn trọng người cùng sống. Thành thật không phải chiều theo mọi cảm giác; đó là không dùng hình ảnh kỷ luật để phủ nhận nhu cầu thật.",
+    "shadow": "Bạn có thể nói nhiều về cân bằng, cố tỏ ra khỏe hoặc theo một nếp rất đẹp mắt trong khi lịch sống liên tục đi ngược điều mình nhận ra. Khi thành tích và sự công nhận quan trọng hơn sức chịu đựng thực tế, lời cam kết với bản thân trở nên rỗng. Cực đoan nhất thời cũng khó tạo được một nhịp có thể nương vào lâu dài.",
+    "distilledWisdom": "Một nhịp sống đáng tin phản ánh đúng sức thực, không phản ánh hình ảnh bạn muốn chứng minh."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Thừa nhận đúng điều bạn sẵn sàng thay đổi", "interpretation": "Tự hứa sẽ nghỉ đủ, giảm quá tải hay giữ một nếp mới trong khi vẫn âm thầm ưu tiên mọi cam kết cũ làm ý định bị chia đôi. Bắt đầu từ phần bạn thực sự có thể giữ và nói rõ giới hạn với người bị ảnh hưởng. Một cam kết khiêm tốn nhưng thật tạo nền vững hơn lịch sống lý tưởng chỉ tồn tại trong lời nói."},
+    {"position": 2, "title": "Nếp chăm sóc đều đặn tạo ảnh hưởng không cần ép", "interpretation": "Khi bạn giữ giờ nghỉ, vận động vừa sức và tôn trọng khoảng yên một cách tự nhiên, người xung quanh dễ hiểu và tự nguyện hỗ trợ nhịp ấy. Sự nhất quán thuyết phục hơn việc liên tục khuyên người khác sống giống mình. Một thói quen tốt lan bằng trải nghiệm dễ chịu và sự tôn trọng, không bằng mặc cảm hay áp lực."},
+    {"position": 3, "title": "Đừng để hứng thú quyết định toàn bộ nhịp sống", "interpretation": "Có hứng thì gắng quá mức rồi chán lại bỏ hết khiến cơ thể và lịch sinh hoạt không biết dựa vào nhịp nào. Cảm xúc thay đổi là bình thường, còn mức vận động, nghỉ và làm việc cần một nền vừa sức hơn. Điều chỉnh theo thực tế khác với dùng mỗi ngày vui buồn để viết lại toàn bộ cam kết."},
+    {"position": 4, "title": "Buông một nếp cũ khi nó không còn vừa sức", "interpretation": "Một lịch tập, giờ làm hay thói quen sinh hoạt từng phù hợp có thể không còn ăn khớp với hoàn cảnh hiện tại. Thay đổi nó không phải thiếu ý chí nếu bạn nhìn thẳng điều đã khác và thu xếp trách nhiệm liên quan. Giữ nếp cũ chỉ để bảo vệ hình ảnh kỷ luật dễ đẩy lời hứa chăm sóc bản thân xa khỏi đời sống thật."},
+    {"position": 5, "title": "Nhịp chung bền khi không ai bị ép quá sức", "interpretation": "Trong gia đình hoặc nhóm sống cùng, sự tin cậy hình thành khi giờ giấc, khoảng nghỉ và mức hoạt động được bàn công bằng, rồi người đề nghị cũng tôn trọng. Một nếp chung có thể gắn kết nếu mỗi người còn quyền nói về giới hạn của mình. Ép mọi người theo cùng một nhịp chỉ tạo tuân thủ bề ngoài."},
+    {"position": 6, "title": "Khẩu hiệu kỷ luật không thay được nếp sống thật", "interpretation": "Nói về ý chí, cân bằng hay sức bền trong khi ăn, ngủ, nghỉ và mức gắng sức liên tục mâu thuẫn sẽ làm bạn mất lòng tin vào chính kế hoạch của mình. Đừng nâng lời cam kết cao hơn khả năng thực hiện. Một thay đổi nhìn thấy được trong nhịp hằng ngày đáng giá hơn tuyên bố lớn về con người bạn sẽ trở thành."}
+  ],
+  "source": {"file": "61-phong-trach-trung-phu.json", "reflectionQuestionId": 61, "editorialVersion": "2.0"}
+}

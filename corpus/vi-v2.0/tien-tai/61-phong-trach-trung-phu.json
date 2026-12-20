@@ -1,0 +1,23 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lòng tin về tiền cần điều khoản và hành động nhất quán",
+    "coreMeaning": "Chuyện tiền bạc chỉ đáng tin khi số tiền, nghĩa vụ, thời hạn và cách chia trách nhiệm được nói đúng như chúng sẽ diễn ra. Trung Phu nhắc rằng thiện ý phải hiện thành thông tin rõ, cách ghi nhận công bằng và việc giữ cam kết khi hoàn cảnh không còn thuận lợi. Một thỏa thuận bền không dựa vào cảm tình; nó cho các bên biết mình đang trao gì và gánh gì.",
+    "shadow": "Hình ảnh hào phóng, lời hứa về thu nhập hoặc sự thân thiết có thể được dùng để né những điều khoản bất lợi cho người khác. Khi khả năng thực tế bị phóng đại và nghĩa vụ chỉ được nhắc sau lúc đã nhận tiền, lòng tin trở thành công cụ giành lợi thế. Thiệt hại không chỉ nằm ở số tiền mà còn ở mọi thỏa thuận về sau.",
+    "distilledWisdom": "Minh bạch về nghĩa vụ cho thấy lời hứa tiền bạc có thật sự đáng tin hay không."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Làm rõ nghĩa vụ trước khi trao hoặc nhận tiền", "interpretation": "Một lời đồng ý sẽ thiếu nền nếu số tiền, thời hạn, phần việc đổi lại hoặc trách nhiệm khi có thay đổi vẫn bị để mơ hồ. Nói rõ những điều ấy từ đầu không phải thiếu tin tưởng; đó là cách để thiện ý không che một mong đợi khác. Điều khoản thật cần khớp với lý do được dùng để thuyết phục nhau."},
+    {"position": 2, "title": "Sự sòng phẳng khiến hợp tác tự nhiên mở rộng", "interpretation": "Ghi nhận đúng phần đóng góp, cung cấp thông tin cần thiết và thực hiện nghĩa vụ đều đặn tạo ra sức thuyết phục mà quảng bá không thay được. Người khác muốn tiếp tục giao dịch vì đã thấy cách bạn xử lý tiền đáng tin, không vì bị thúc ép phải chứng minh lòng trung thành. Uy tín tài chính lan bằng trải nghiệm thực tế."},
+    {"position": 3, "title": "Đừng để hứng lo đổi thay cam kết tiền bạc", "interpretation": "Hứa góp nhiều khi hào hứng rồi rút lại đột ngột lúc lo lắng khiến người khác phải gánh phần chênh lệch. Cảm xúc trước tiền có thể đổi, nhưng nghĩa vụ đã nhận cần được trao đổi trước khi điều chỉnh. Sự nhất quán không buộc bạn giữ một thỏa thuận bất khả thi; nó buộc thay đổi phải được nói rõ và chịu trách nhiệm."},
+    {"position": 4, "title": "Kết thúc thỏa thuận cũ mà không để lại món nợ mơ hồ", "interpretation": "Một cách chia tiền, nguồn thu hoặc quan hệ làm ăn từng phù hợp có thể không còn đúng với hướng mới. Tách ra vẫn giữ được lòng tin khi các khoản đang dang dở được đối chiếu, nghĩa vụ được hoàn tất và bên liên quan có thời gian chuẩn bị. Rời đi chỉ để lấy phần thuận lợi trước mắt sẽ làm mất giá trị của lời giải thích sau đó."},
+    {"position": 5, "title": "Người giữ tiền chung phải công bằng và có thể kiểm chứng", "interpretation": "Khi một người nắm quyền phân bổ, lòng tin đến từ nguyên tắc rõ, thông tin nhất quán và khả năng để người có liên quan đặt câu hỏi. Sự gắn kết tài chính bền khi mọi bên hiểu quyền và nghĩa vụ của mình. Dùng tiền chung để buộc nghe lời hoặc ngăn người khác kiểm tra chỉ tạo sự phụ thuộc, không tạo tín nhiệm."},
+    {"position": 6, "title": "Đừng nói khả năng tài chính vượt quá bằng chứng", "interpretation": "Tuyên bố về thu nhập, nguồn lực hay lợi ích sắp có dễ tạo cam kết lớn hơn sức thực hiện. Khi lời nói bay xa khỏi số liệu và nghĩa vụ hiện tại, người khác sẽ ra quyết định trên một nền sai lệch. Nói đúng phần đã kiểm chứng giữ được nhiều lòng tin hơn một viễn cảnh hấp dẫn nhưng không có cơ sở."}
+  ],
+  "source": {"file": "61-phong-trach-trung-phu.json", "reflectionQuestionId": 61, "editorialVersion": "2.0"}
+}

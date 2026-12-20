@@ -1,0 +1,23 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu biết thật bắt đầu từ sự trung thực với chỗ chưa biết",
+    "coreMeaning": "Trong học hành, lòng tin vào năng lực không đến từ việc nói mình hiểu mà từ sự khớp nhau giữa điều đã học, cách giải thích và khả năng làm khi được kiểm chứng. Trung Phu khuyến khích bạn thừa nhận lỗ hổng, giữ cam kết luyện tập và trao đổi công bằng với người dạy lẫn người học cùng. Sự chân thành làm tri thức lan đi vì nó mở đường cho câu hỏi và phản hồi thật.",
+    "shadow": "Cách nói trôi chảy, thành tích bề ngoài hoặc hình ảnh chăm chỉ dễ che việc học để được công nhận hơn là để hiểu. Khi người học giấu chỗ yếu, người hướng dẫn đòi tin tuyệt đối hoặc phản hồi thay đổi theo cảm tình, việc học mất nền kiểm chứng. Tự tin khi ấy chỉ là một câu chuyện chưa gặp thực tế.",
+    "distilledWisdom": "Điều bạn thật sự hiểu phải đứng được trước câu hỏi, thực hành và phản hồi."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Xác định mình muốn hiểu hay chỉ muốn được công nhận", "interpretation": "Nếu mục đích thật là điểm số, chứng nhận hoặc lời khen nhưng bạn lại nói mình chỉ cần hiểu sâu, cách học sẽ liên tục mâu thuẫn. Không có mục tiêu nào tự động đáng xấu hổ; điều quan trọng là gọi đúng nó để chọn tiêu chí phù hợp. Sự rõ ràng ngăn một lời tuyên bố đẹp che động cơ đang lái nỗ lực."},
+    {"position": 2, "title": "Chia sẻ hiểu biết thật sẽ mời gọi người khác góp thêm", "interpretation": "Một cách giải thích rõ, một câu hỏi thành thật hoặc việc sẵn sàng chỉ ra nguồn mình dùng có thể khiến người khác tự nguyện trao lại kinh nghiệm. Tri thức lan khi người tham gia không phải phòng thủ hình ảnh của mình. Ép người khác đồng ý hoặc dùng vị thế để chặn câu hỏi chỉ tạo sự im lặng, không tạo hiểu biết chung."},
+    {"position": 3, "title": "Hứng thú đổi, cam kết học vẫn cần một nền", "interpretation": "Có ngày học rất sâu rồi bỏ hẳn khi chán khiến kiến thức phụ thuộc vào cảm xúc nhiều hơn quá trình. Bạn không cần giữ cùng một cường độ, nhưng cần biết phần luyện tập, ôn lại hoặc phản hồi nào vẫn phải tiếp tục. Điều chỉnh nhịp giúp việc học sống được; đổi mục tiêu mỗi khi khó chỉ làm năng lực khó tích lũy."},
+    {"position": 4, "title": "Rời một cách học cũ mà không phủ nhận công sức trước đây", "interpretation": "Một phương pháp, nhóm học hoặc người hướng dẫn từng hữu ích có thể không còn hợp với mục tiêu hiện tại. Chuyển hướng thành thật là nói rõ điều cần khác, hoàn tất phần đã cam kết và mang theo điều đã học được. Bỏ đi chỉ vì một lựa chọn mới hấp dẫn hơn dễ biến việc tìm phương pháp thành cách né giai đoạn luyện tập khó."},
+    {"position": 5, "title": "Người hướng dẫn tạo lòng tin bằng phản hồi công bằng", "interpretation": "Người dạy hoặc dẫn nhóm được tin khi tiêu chí rõ, lời góp ý nhất quán và người học có quyền hỏi lại. Sự tin cậy ấy khiến mọi người dám lộ chỗ chưa hiểu để cùng sửa. Đòi nghe lời vì vị thế, che sai sót của người giỏi hoặc trừng phạt câu hỏi sẽ biến quan hệ học tập thành lệ thuộc."},
+    {"position": 6, "title": "Nói hay về kiến thức không chứng minh được năng lực", "interpretation": "Thuật ngữ, câu trả lời trôi chảy hoặc tuyên bố đã nắm vững có thể bay xa hơn khả năng giải một vấn đề thật. Khi lời nói chưa qua thực hành và phản biện, cảm giác hiểu dễ sụp ngay lúc cần dùng. Thừa nhận phạm vi mình biết và đưa nó ra kiểm chứng giữ được lòng tin tốt hơn việc bảo vệ hình ảnh thông thạo."}
+  ],
+  "source": {"file": "61-phong-trach-trung-phu.json", "reflectionQuestionId": 61, "editorialVersion": "2.0"}
+}

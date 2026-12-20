@@ -1,0 +1,23 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một dự định đáng tin phải lộ rõ mục đích thật",
+    "coreMeaning": "Khi bắt tay vào một dự định, Trung Phu yêu cầu mục tiêu đã nói, lợi ích của các bên và cách triển khai phải cùng một hướng. Người khác chỉ có thể góp sức thật khi họ biết việc này nhằm điều gì, ai chịu trách nhiệm và bằng chứng nào sẽ được dùng để sửa quyết định. Sự chân thành không bảo đảm kế hoạch thành công; nó tạo nền để hợp tác, phản hồi và thay đổi không bị biến thành trò giữ lợi thế.",
+    "shadow": "Một kế hoạch dễ khoác lên mục đích cao đẹp trong khi điều khiển bởi lợi ích riêng, nhu cầu được công nhận hoặc nỗi sợ mất quyền. Lời kêu gọi lớn có thể thu hút người tham gia trước khi điều kiện thật được nói ra. Khi dữ kiện bất lợi bị giấu và cam kết thay đổi theo tiện lợi, dự định mất lòng tin ngay trong lúc vẫn còn người làm.",
+    "distilledWisdom": "Dự định đáng tin khi người tham gia nhìn thấy cùng một mục đích trong lời nói và quyết định."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Làm rõ mục đích thật trước khi rủ người cùng làm", "interpretation": "Nếu một dự định được giới thiệu là lợi ích chung nhưng thực chất nhằm thử ý tưởng riêng, tìm danh tiếng hoặc giữ quyền kiểm soát, người tham gia không có đủ dữ kiện để cam kết. Mục đích có thể còn đang hình thành, nhưng phần đã biết cần được nói đúng. Lòng tin bắt đầu trước kế hoạch, từ sự minh bạch về điều mỗi bên theo đuổi."},
+    {"position": 2, "title": "Một việc làm đáng tin sẽ tự gọi thêm hợp tác", "interpretation": "Hoàn thành phần đã hứa, chia sẻ kết quả thật và ghi nhận đúng người đóng góp tạo sức hút hơn một lời kêu gọi lớn. Người khác tự nguyện bước vào khi họ thấy dự định được đối xử nghiêm túc và công bằng. Ép phản hồi tích cực hoặc đòi chứng minh lòng tin chỉ làm sự đồng hành trở thành nghĩa vụ miễn cưỡng."},
+    {"position": 3, "title": "Đừng để hưng phấn và thất vọng viết lại kế hoạch mỗi ngày", "interpretation": "Phản hồi tốt có thể làm người khởi xướng hứa thêm, còn trở ngại dễ khiến họ lạnh nhạt hoặc bỏ mặc phần đã giao. Cảm xúc trước kết quả được quyền đổi, nhưng trách nhiệm và cách thông báo thay đổi cần ổn định. Một nhóm không thể tin vào dự định nếu mỗi biến động tâm trạng lại tạo ra một bộ ưu tiên mới."},
+    {"position": 4, "title": "Tách khỏi cách làm cũ mà vẫn giữ trách nhiệm", "interpretation": "Một đối tác, phương án hoặc hướng triển khai từng phù hợp có thể không còn phục vụ mục tiêu chính. Thay đổi giữ được lòng tin khi lý do, phần bàn giao và ảnh hưởng lên người liên quan được nói rõ. Cắt bỏ người cũ để lấy cơ hội nhất thời rồi gọi đó là đổi hướng sẽ làm mọi cam kết sau này bị nghi ngờ."},
+    {"position": 5, "title": "Người chủ trì gắn kết bằng công bằng, không bằng lệ thuộc", "interpretation": "Một dự định có thể giữ nhiều người cùng hướng khi người quyết định minh bạch dữ kiện, giữ nguyên tắc phân trách nhiệm và cho phép phản biện thật. Lòng tin sâu khiến thành viên ở lại vì hiểu giá trị chung và phần mình gánh. Giữ thông tin, thưởng phạt theo sự phục tùng hoặc biến đóng góp thành món nợ sẽ phá nền hợp tác."},
+    {"position": 6, "title": "Đừng nâng lời hứa cao hơn bằng chứng của dự định", "interpretation": "Tuyên bố về quy mô, ảnh hưởng hoặc kết quả tương lai trong khi việc nhỏ nhất còn chưa được kiểm chứng sẽ kéo kỳ vọng vượt xa năng lực thực hiện. Mỗi lời nói quá mức tạo thêm nghĩa vụ mà nhóm phải gánh. Tiến độ thật, giới hạn rõ và một kết quả quan sát được đáng tin hơn viễn cảnh lớn chỉ tồn tại trong cách kể."}
+  ],
+  "source": {"file": "61-phong-trach-trung-phu.json", "reflectionQuestionId": 61, "editorialVersion": "2.0"}
+}

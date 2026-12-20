@@ -1,0 +1,23 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi xa chân thành với mục đích và trách nhiệm của mình",
+    "coreMeaning": "Khi đi xa, chuyển chỗ ở hoặc bắt đầu tại nơi mới, lòng tin phụ thuộc vào việc lý do rời đi, điều đã hứa với người liên quan và cách bạn cư xử ở nơi đến có khớp nhau hay không. Trung Phu nhắc bạn nói đúng kỳ vọng, tôn trọng nếp địa phương và giữ trách nhiệm qua lúc háo hức lẫn hụt hẫng. Sự cởi mở giúp hòa nhập khi nó đi cùng ranh giới và hành động đáng tin.",
+    "shadow": "Một hành trình có thể được kể như cơ hội tốt đẹp trong khi che nghĩa vụ chưa thu xếp, điều kiện nơi đến hoặc ý định chỉ có lợi cho một người. Háo hức ban đầu cũng dễ tạo lời hứa vượt quá khả năng giữ. Khi hình ảnh về chuyến đi quan trọng hơn trải nghiệm thật, người đi cùng và người đón nhận sẽ phải gánh phần chênh lệch.",
+    "distilledWisdom": "Ở nơi mới, sự chân thành được nhận ra qua cách bạn giữ lời và tôn trọng thực tế tại đó."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nói rõ lý do và kỳ vọng trước khi rời đi", "interpretation": "Nếu một chuyến đi hay quyết định chuyển nơi được trình bày vì lợi ích chung nhưng thực chất phục vụ một mục đích khác, người liên quan không thể chuẩn bị đúng. Cần nói rõ thời gian, phần trách nhiệm để lại và điều bạn mong ở nơi đến. Ý định minh bạch giúp lời đồng hành hoặc chờ đợi không dựa trên một câu chuyện sai."},
+    {"position": 2, "title": "Cách cư xử đáng tin sẽ mở đường hòa nhập", "interpretation": "Giữ điều đã hẹn, hỏi khi chưa hiểu và tôn trọng nếp sống tại nơi đến có thể khiến người khác tự nguyện chỉ dẫn hoặc đón nhận bạn. Sự gần gũi ấy không đến từ việc phô bày thiện ý hay đòi được tin ngay. Ảnh hưởng chân thành lan khi người địa phương thấy bạn lắng nghe và có qua có lại."},
+    {"position": 3, "title": "Cảm xúc về nơi mới đổi, trách nhiệm vẫn còn", "interpretation": "Háo hức lúc mới đến rồi lạnh nhạt khi bất tiện xuất hiện dễ làm người đi cùng, chủ nhà hoặc cộng đồng không biết bạn còn giữ thỏa thuận nào. Thích hay thất vọng đều có thể được nói thật, nhưng nghĩa vụ về lịch trình, chỗ ở và cách sống chung cần được xử lý rõ. Tâm trạng không nên âm thầm thay lời đã hứa."},
+    {"position": 4, "title": "Rời một chặng cũ mà không lợi dụng người từng giúp", "interpretation": "Bạn có thể cần đổi điểm đến, chỗ ở hoặc người đồng hành khi hướng đi đã khác. Sự tách rời vẫn chân thành nếu báo trước, hoàn tất phần liên quan và không dùng mối gắn bó cũ chỉ đến khi tìm được lựa chọn thuận lợi hơn. Buông một chặng không sai; cách rời đi cho thấy lời cảm ơn trước đó có thật hay không."},
+    {"position": 5, "title": "Niềm tin trên đường cần công bằng và tự nguyện", "interpretation": "Người sắp xếp hành trình hoặc có nhiều hiểu biết hơn tạo được tín nhiệm khi chia sẻ thông tin, giữ cam kết và để người đi cùng nêu giới hạn. Gắn kết lúc ấy giúp cả nhóm phối hợp mà không ai bị buộc phụ thuộc. Dùng tiền, giấy tờ, ngôn ngữ hay sự am hiểu địa phương để ép nghe lời chỉ tạo ràng buộc nguy hiểm."},
+    {"position": 6, "title": "Đừng để câu chuyện về điểm đến bay khỏi thực tế", "interpretation": "Mô tả một nơi như hoàn hảo, dễ sống hoặc chắc chắn đáp ứng mong đợi khi chưa có trải nghiệm đủ sẽ tạo quyết định dựa trên lời nói quá mức. Điều kiện thực tế cần được kiểm chứng và giới hạn hiểu biết cần được thừa nhận. Một nhận xét vừa phải, có căn cứ đáng tin hơn bức tranh đẹp buộc hành trình phải chứng minh."}
+  ],
+  "source": {"file": "61-phong-trach-trung-phu.json", "reflectionQuestionId": 61, "editorialVersion": "2.0"}
+}
