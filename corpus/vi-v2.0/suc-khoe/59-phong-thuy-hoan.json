@@ -1,0 +1,23 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm tan sức ép để nhịp sống có chỗ thở",
+    "coreMeaning": "Nhịp sống dễ trở nên đông cứng khi trách nhiệm, căng thẳng và thói quen phải gắng liên tục dồn vào cùng một chỗ. Hoán nhắc bạn nhận ra điều đang chiếm hết khoảng nghỉ, rồi mở lại dòng lưu chuyển giữa làm việc, ngủ, vận động, kết nối và ở yên. Tháo sức ép không phải buông mọi nề nếp; đó là trả mỗi nhu cầu về đúng chỗ.",
+    "shadow": "Muốn nhẹ ngay có thể khiến bạn bỏ sạch cấu trúc hoặc tìm cách lấp cảm giác khó chịu mà không đổi nhịp gây quá tải. Sự phân tán ấy chỉ làm thời gian nghỉ vụn hơn. Một thay đổi có ích phải giảm sức ép mà vẫn giữ nền sinh hoạt bạn có thể duy trì.",
+    "distilledWisdom": "Nhịp sống nhẹ đi khi sức ép được tháo đúng chỗ, không khi mọi nền nếp tan hết."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nới sức ép trước khi phần nghỉ biến mất", "interpretation": "Khi giờ nghỉ liên tục bị lấn, mức gắng sức tăng hoặc một việc nhỏ khiến cả ngày căng lên, đó là lúc cần điều chỉnh nhịp sớm. Giảm bớt một yêu cầu hay làm rõ ưu tiên có thể ngăn áp lực lan sang phần còn lại. Chờ đến khi mọi khoảng trống đều mất sẽ làm việc hồi sức khó hơn."},
+    {"position": 2, "title": "Trở về nền sinh hoạt bạn thật sự giữ được", "interpretation": "Giữa những ngày xáo trộn, điểm tựa không cần cầu kỳ: giờ nghỉ được bảo vệ, bữa ăn có chỗ trong ngày, vận động vừa khả năng và người tôn trọng giới hạn của bạn. Nền đáng tin là nền có thể lặp lại. Bám vào một cách quá khắt khe chỉ vì sợ bất ổn sẽ tạo thêm sức ép."},
+    {"position": 3, "title": "Bỏ nhu cầu chứng minh mình luôn chịu được", "interpretation": "Cố tỏ ra không mệt hoặc luôn theo kịp có thể khiến bạn bỏ qua giới hạn gắng sức đang cần được nói ra. Thừa nhận mình cần nghỉ không làm giảm giá trị hay trách nhiệm. Buông cái tôi ở đây là ngừng lấy sức chịu đựng làm bằng chứng của bản lĩnh, không phải từ bỏ quyền tự quyết."},
+    {"position": 4, "title": "Rời nhịp tập thể đang kéo bạn quá sức", "interpretation": "Một nhóm có thể quen làm muộn, luôn bận hoặc xem nghỉ ngơi là thiếu cố gắng. Bước ra khỏi nhịp ấy mở chỗ cho cách sắp xếp phù hợp hơn với khả năng của bạn. Hòa nhập không đòi cơ thể phải chạy theo mọi người; nếp chung tốt vẫn cho từng người quyền giữ giới hạn."},
+    {"position": 5, "title": "Người giữ lịch cần chủ động dọn vật cản", "interpretation": "Nếu bạn quyết định nhịp của mình hoặc của người khác, sự mập mờ về ưu tiên dễ làm mọi khoảng nghỉ bị việc khẩn chiếm mất. Nói rõ điều cần làm, điều có thể chờ và giới hạn thời gian giúp giảm sức ép thực tế. Lời động viên không thay thế được một lịch sống còn chỗ cho hồi sức."},
+    {"position": 6, "title": "Tách khỏi điều đang liên tục gây tổn hại", "interpretation": "Một hoạt động, môi trường hoặc mối quan hệ không đáng được giữ chỉ vì đã quen nếu nó liên tục ép bạn vượt giới hạn và không tôn trọng nhu cầu nghỉ. Tạo khoảng cách có thể là cách ngăn tổn hại tiếp diễn. Quẻ không yêu cầu chịu đựng để giữ hòa khí, cũng không thay thế đánh giá chuyên môn khi cần."}
+  ],
+  "source": {"file": "59-phong-thuy-hoan.json", "reflectionQuestionId": 59, "editorialVersion": "2.0"}
+}

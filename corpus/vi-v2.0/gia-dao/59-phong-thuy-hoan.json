@@ -1,0 +1,23 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tháo những nút cũ để nếp nhà lại lưu thông",
+    "coreMeaning": "Trong một mái nhà, điều chia cách thường không chỉ là một cuộc cãi vã mà còn là vai trò đóng cứng, chuyện cũ chưa được nói và trách nhiệm luôn đẩy về cùng một người. Hoán hướng đến việc làm tan những nút ấy để các thành viên có thể trao đổi, chia việc và gặp nhau trên giá trị chung. Hòa khí bền không đồng nghĩa mọi người phải giống nhau.",
+    "shadow": "Kêu gọi người nhà bỏ qua cho nhau có thể biến hòa thuận thành áp lực im lặng. Nếu bất công, ranh giới và trách nhiệm không được gọi đúng tên, một bữa cơm yên vẫn có thể che khoảng cách sâu. Gắn kết không được xây bằng việc buộc người chịu tổn hại quay về vai cũ.",
+    "distilledWisdom": "Nhà gần lại khi vai trò bớt đóng cứng và trách nhiệm được chia rõ."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Gỡ chuyện nhỏ trước khi thành khoảng cách trong nhà", "interpretation": "Một việc bị quên, lời nói chạm tự ái hoặc phần trách nhiệm chưa thống nhất có thể âm thầm tạo phe trong nhà. Nói rõ sớm giúp mọi người sửa việc thay vì gắn nhãn nhau. Nếu chuyện nhỏ liên tục bị bỏ qua để giữ yên, nó sẽ trở thành bằng chứng cho cảm giác mình không được tôn trọng."},
+    {"position": 2, "title": "Trở về nếp chung đủ tin cậy cho mọi người", "interpretation": "Khi nhà có biến động, một điểm tựa đáng tin có thể là cách bàn việc rõ ràng, thời gian chung được giữ hoặc người biết lắng nghe mà không phán xét. Nếp ấy tạo cảm giác có chỗ quay về nhưng không bắt ai lệ thuộc. Sự ổn định thật cho phép từng thành viên vẫn có tiếng nói và khoảng riêng."},
+    {"position": 3, "title": "Bỏ thể diện để nhận phần trách nhiệm của mình", "interpretation": "Nhu cầu giữ vai người đúng, người hy sinh hoặc người có quyền dễ khiến một cuộc nói chuyện trong nhà không đi tới đâu. Nhìn nhận phần mình giúp nút thắt được tháo. Điều đó không yêu cầu bạn gánh lỗi thay người khác hay từ bỏ giới hạn; trách nhiệm chỉ có ý nghĩa khi được phân đúng người."},
+    {"position": 4, "title": "Vượt liên minh nhỏ để giữ nếp nhà chung", "interpretation": "Khi các thế hệ hoặc những người thân quen chỉ nói trong nhóm của mình, mỗi bên sẽ có một phiên bản riêng về chuyện đang xảy ra. Đưa vấn đề về giá trị chung giúp mọi người bàn trách nhiệm thay vì củng cố phe. Gắn kết rộng hơn vẫn phải tôn trọng khác biệt và quyền không tham gia vào sự ép buộc."},
+    {"position": 5, "title": "Người gánh việc nhà cần nói rõ và làm đều", "interpretation": "Khi thay đổi ảnh hưởng đến nhiều thành viên, thông báo mập mờ dễ tạo lo lắng và suy đoán. Người đang giữ trách nhiệm cần nói điều đã quyết, điều còn mở và phần mỗi người có quyền lựa chọn. Sự nhất quán trong phân việc và giữ lời thuyết phục hơn lời kêu gọi mọi người hiểu cho mình."},
+    {"position": 6, "title": "Khoảng cách cần thiết cũng bảo vệ một mái nhà", "interpretation": "Quan hệ ruột thịt không làm tổn hại trở thành điều phải chịu. Khi hạ thấp, kiểm soát hoặc xâm phạm ranh giới lặp lại, giữ khoảng cách có thể ngăn vết thương sâu thêm. Hoán coi trọng gắn kết có giá trị chung, không coi ở gần bằng mọi giá là thước đo của hiếu nghĩa hay tình thân."}
+  ],
+  "source": {"file": "59-phong-thuy-hoan.json", "reflectionQuestionId": 59, "editorialVersion": "2.0"}
+}
