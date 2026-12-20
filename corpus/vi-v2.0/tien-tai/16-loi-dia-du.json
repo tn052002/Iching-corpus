@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để sự lạc quan về tiền đi cùng những con số thật",
+    "coreMeaning": "Một nguồn thu mới hoặc sự đồng lòng quanh chuyện tiền bạc có thể tạo động lực mạnh. Năng lượng ấy hữu ích khi giúp bạn làm rõ giá trị mình tạo ra, khoản phải gánh và cách các bên cùng chịu trách nhiệm. Trước khi mở rộng cam kết, hãy đối chiếu sự hào hứng với số tiền thực nhận, chi phí thực trả và khả năng duy trì trong đời sống thường ngày.",
+    "shadow": "Lạc quan dễ biến doanh thu dự kiến thành tiền đang có, sự chú ý thành nhu cầu thật và lời hứa thành khả năng chi trả. Bạn cũng có thể tiêu hoặc nhận thêm nghĩa vụ để giữ hình ảnh thành công trước người khác. Cảm giác dư dả không sửa được một thỏa thuận mơ hồ hay một khoản thiếu hụt bị né tránh.",
+    "distilledWisdom": "Tiền bạc vững khi sự lạc quan vẫn chịu được phép thử của con số và nghĩa vụ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng khoe nguồn thu khi tiền còn chưa về",
+      "interpretation": "Một lời hứa trả tiền, một đợt bán tốt hoặc sự quan tâm ban đầu chưa phải nguồn thu đã chắc chắn. Nói và chi như thể kết quả đã có dễ tạo nghĩa vụ vượt quá phần bạn thực sự nắm giữ. Hãy phân biệt điều đang được kỳ vọng với khoản tiền đã có căn cứ và quyền sử dụng rõ ràng."
+    },
+    {
+      "position": 2,
+      "title": "Để con số giữ bạn khỏi cơn lạc quan chung",
+      "interpretation": "Khi mọi người đều tin tiền sẽ đến, câu hỏi về chi phí và nghĩa vụ dễ bị xem là làm mất khí thế. Sự vững vàng nằm ở việc đọc đúng số liệu và chốt quyết định khi căn cứ đã đủ. Không cần đợi đám đông đổi ý mới dừng một cam kết mà khả năng chi trả không ủng hộ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng tiền để mua sự tán thưởng",
+      "interpretation": "Mong được coi trọng có thể khiến bạn nhận mức chi không thuộc trách nhiệm, hạ thấp giá trị công sức hoặc phô bày khả năng tài chính. Khi tiền trở thành cách xin sự chấp thuận, quyền lợi và giới hạn của bạn sẽ bị đặt sau ánh nhìn của người khác. Sự ghi nhận không bù được một nghĩa vụ thiếu công bằng."
+    },
+    {
+      "position": 4,
+      "title": "Góp tiền quanh mục đích và trách nhiệm đã rõ",
+      "interpretation": "Sự hưởng ứng có thể quy tụ nhiều người và nguồn lực cho một mục đích đáng làm. Nhưng tiền chung cần được giữ bởi điều khoản, quyền quyết định và cách ghi nhận đóng góp, không bởi lòng tin vào một cá nhân. Khi mọi bên thấy tiền được dùng vào đâu, khí thế mới có thể chuyển thành năng lực cùng gánh."
+    },
+    {
+      "position": 5,
+      "title": "Dòng tiền còn chạy không xóa nghĩa vụ kéo dài",
+      "interpretation": "Bạn vẫn có thể xoay xở từng kỳ trong khi một khoản thiếu hụt, thỏa thuận lệch hoặc chi phí lặp lại chưa được giải quyết. Việc tiền còn vào ra không tự chứng minh nền tài chính đang ổn. Cần nhìn nguyên nhân khiến áp lực cứ trở lại, thay vì chỉ giữ vẻ bình thường bằng những lần bù tạm thời."
+    },
+    {
+      "position": 6,
+      "title": "Tỉnh khỏi cuộc vui trước khi tiền thành gánh nặng",
+      "interpretation": "Một quyết định tiền bạc từng đem lại hứng khởi có thể về sau không còn phù hợp. Công sức đã bỏ ra hay lời từng nói không buộc bạn tiếp tục chi, vay mượn hoặc gánh phần không còn có căn cứ. Nhận ra sự say mê và sửa cách dùng tiền vẫn tốt hơn bảo vệ một lựa chọn chỉ vì sĩ diện."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "2.0"
+  }
+}

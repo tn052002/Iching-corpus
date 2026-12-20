@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để niềm háo hức lên đường đi cùng sự chuẩn bị thật",
+    "coreMeaning": "Một chuyến đi hoặc nơi ở mới có thể đánh thức niềm vui và kéo người đồng hành cùng hướng về phía trước. Hứng khởi ấy hữu ích khi giúp bạn chuẩn bị lộ trình, chỗ ở, nghĩa vụ và cách thích nghi tại nơi đến. Đừng lấy cảm giác muốn rời đi làm bằng chứng rằng mọi điều kiện đã sẵn sàng. Hành trình vững bắt đầu từ những phần thực tế được thu xếp rõ.",
+    "shadow": "Sự háo hức dễ biến hình dung đẹp về nơi đến thành thực tế đã được bảo đảm. Bạn có thể công bố hành trình quá sớm, chạy theo lựa chọn được ngưỡng mộ hoặc kéo người khác vào quyết định họ chưa sẵn sàng. Quãng đường mới không tự giải quyết những nghĩa vụ, khác biệt và bất an bị bỏ lại phía sau.",
+    "distilledWisdom": "Niềm vui lên đường bền khi lộ trình, nghĩa vụ và khả năng thích nghi đều được nhìn rõ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng khoe hành trình trước khi thu xếp điều kiện",
+      "interpretation": "Một điểm đến hấp dẫn dễ khiến bạn nói như thể chuyến đi đã chắc chắn. Khi lịch trình, chỗ ở hoặc nghĩa vụ ở nơi cũ còn mơ hồ, lời công bố chỉ tạo thêm áp lực phải lên đường bằng mọi giá. Hãy để sự chuẩn bị xác nhận hành trình trước khi ánh nhìn của người khác giữ bạn trong lựa chọn."
+    },
+    {
+      "position": 2,
+      "title": "Giữ phán đoán giữa cơn háo hức muốn đi",
+      "interpretation": "Khi người xung quanh đều muốn lên đường, một lộ trình thiếu căn cứ vẫn dễ được chấp nhận. Người vững biết nhìn điều kiện di chuyển, khả năng tự xoay xở và thực tế nơi đến trước khi quyết định. Chọn đi hoặc không đi đúng lúc quan trọng hơn việc giữ cùng nhịp phấn khởi với số đông."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chọn điểm đến chỉ để được ngưỡng mộ",
+      "interpretation": "Một nơi nổi bật hoặc lời khen về quyết định đi xa có thể khiến bạn quên mình thực sự cần gì ở hành trình. Nếu lựa chọn chỉ sống nhờ ánh nhìn của người khác, khó khăn thực tế sẽ dễ bị giấu đi. Đi xa có ý nghĩa khi nơi đến phù hợp với mục đích và giới hạn của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Cùng đi vì một hành trình mọi người đều hiểu",
+      "interpretation": "Một người nhiệt thành có thể khiến cả nhóm sẵn sàng lên đường. Nhưng người dẫn dắt tốt không chỉ truyền hứng khởi; họ làm rõ lộ trình, phần chuẩn bị và quyền lên tiếng của người đồng hành. Khi mọi người hiểu vì sao mình đi và phải tự chịu phần nào, khí thế mới thành khả năng phối hợp."
+    },
+    {
+      "position": 5,
+      "title": "Đã đến nơi không có nghĩa bạn đã thật sự ổn định",
+      "interpretation": "Bạn có thể vẫn ở lại và duy trì sinh hoạt trong khi chỗ ở, nguồn lực hoặc sự hòa nhập còn nhiều vướng mắc kéo dài. Việc chưa rời đi không chứng minh lựa chọn hiện tại đã phù hợp. Hãy nhìn nguyên nhân khiến mình liên tục chật vật, thay vì dùng vẻ bận rộn để che việc chưa bén rễ."
+    },
+    {
+      "position": 6,
+      "title": "Khi mộng đi xa tan đi, bạn vẫn được đổi hướng",
+      "interpretation": "Một hành trình từng rất hấp dẫn có thể khác xa hình dung khi bạn thực sự sống trong nó. Nhận ra điều ấy sau khi đã đi xa không làm chuyến đi vô nghĩa. Điều chỉnh lịch trình, đổi nơi đến hoặc quay về là những lựa chọn có trách nhiệm khi thực tế không còn ủng hộ hướng ban đầu."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "2.0"
+  }
+}

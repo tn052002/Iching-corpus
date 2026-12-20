@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến khí thế thành kết quả mà tập thể cùng chịu trách nhiệm",
+    "coreMeaning": "Một hướng đi mới có thể làm bạn và những người cùng làm việc hào hứng trở lại. Năng lượng ấy đáng quý khi nó giúp mục tiêu rõ hơn, kéo đúng người vào cuộc và chuyển thành trách nhiệm cụ thể. Đừng chỉ hỏi ý tưởng có gây phấn khích hay không. Hãy nhìn xem công việc đã có người đảm nhận, tiêu chuẩn thực hiện và căn cứ để tiếp tục hay chưa.",
+    "shadow": "Không khí sôi nổi dễ khiến lời hứa được xem như kết quả, sự hưởng ứng được xem như năng lực và tiếng vỗ tay được xem như uy tín. Khi mọi người bận giữ khí thế, khối lượng thật, bất đồng và phần việc chưa có chủ thường bị che khuất. Hào hứng lúc đầu không miễn ai khỏi trách nhiệm về sau.",
+    "distilledWisdom": "Khí thế chỉ thành uy tín khi nó đi qua công việc thật và trách nhiệm rõ ràng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng tuyên bố bước tiến trước khi có kết quả",
+      "interpretation": "Một cơ hội, vai trò hoặc lời khen mới dễ khiến bạn nói như thể thành công đã chắc chắn. Phô bày khí thế quá sớm làm kỳ vọng chạy trước khả năng thực hiện. Hãy để cam kết được chứng minh qua chất lượng công việc; danh tiếng xây trên lời báo trước sẽ rất khó giữ khi việc thật bắt đầu."
+    },
+    {
+      "position": 2,
+      "title": "Giữ phán đoán riêng giữa khí thế tập thể",
+      "interpretation": "Khi cả nhóm đang phấn khởi, một kế hoạch thiếu căn cứ vẫn dễ được tán thành. Người vững nghề nhìn vào mục tiêu, nguồn lực và hệ quả trước khi nhập cuộc. Quyết định kịp thời không có nghĩa chạy theo số đông; nó là khả năng đồng ý hoặc từ chối ngay khi điều cốt lõi đã rõ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chọn hướng nghề chỉ để được cấp trên tán thưởng",
+      "interpretation": "Nếu mọi quyết định đều hướng lên người có quyền, bạn sẽ dần làm việc vì sự chấp thuận thay vì tiêu chuẩn nghề nghiệp. Chờ một lời khen rồi mới hành động cũng làm trách nhiệm bị trì hoãn. Sự ghi nhận có giá trị, nhưng không thể thay bạn xác định điều đúng và phần việc mình phải gánh."
+    },
+    {
+      "position": 4,
+      "title": "Dẫn khí thế chung về một mục tiêu có nguyên tắc",
+      "interpretation": "Người tạo được sự hưởng ứng có thể quy tụ nhiều năng lực quanh một việc đáng làm. Điều quan trọng là để mục tiêu và tiêu chuẩn chung dẫn đường, không để cả nhóm chỉ xoay quanh sức hút của một cá nhân. Khi vai trò và quyền phản biện rõ ràng, sự hào hứng mới trở thành sức làm việc tập thể."
+    },
+    {
+      "position": 5,
+      "title": "Công việc còn chạy không có nghĩa bất ổn đã hết",
+      "interpretation": "Một vai trò, dự án hoặc tổ chức vẫn có thể duy trì dù bên trong đã kéo dài sự quá tải, mơ hồ hoặc mất tin cậy. Giữ được vị trí chưa chứng minh cách vận hành đang tốt. Hãy nhìn thẳng vấn đề lặp lại và nguyên nhân khiến nó chưa được xử lý, thay vì dùng vẻ bận rộn để bảo vệ hiện trạng."
+    },
+    {
+      "position": 6,
+      "title": "Khi hào hứng lạc hướng, đổi cách làm vẫn còn giá trị",
+      "interpretation": "Bạn có thể đã theo một mục tiêu nghề nghiệp quá lâu vì từng tin mạnh vào nó. Khi thực tế cho thấy khí thế ban đầu đang làm sai lệch phán đoán, nhìn lại không phải phản bội tham vọng. Biết sửa cam kết, đổi vai trò hoặc dừng cách làm gây hại là dấu hiệu bạn đã tỉnh khỏi nhu cầu giữ hình ảnh."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "2.0"
+  }
+}

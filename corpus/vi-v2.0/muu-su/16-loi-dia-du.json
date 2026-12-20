@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dùng khí thế để khởi động mà không bỏ quên nền tảng",
+    "coreMeaning": "Một dự định có sức hút sẽ khiến người khác muốn góp sức và giúp bạn vượt qua sự chần chừ ban đầu. Lợi thế ấy chỉ bền khi mục tiêu, giả định, nguồn lực và người chịu trách nhiệm được làm rõ. Trước khi mở rộng việc sắp làm, hãy kiểm tra sự hưởng ứng đang tạo ra năng lực triển khai thật hay chỉ làm mọi người thấy mình đang tiến.",
+    "shadow": "Sự phấn khích dễ biến một ý tưởng sáng thành kế hoạch đúng, nhiều người quan tâm thành cam kết và khởi động nhanh thành tiến triển thật. Bạn có thể tăng phạm vi để giữ chú ý hoặc trì hoãn câu hỏi khó vì sợ làm nguội khí thế. Một dự định không có nền tảng sẽ tiêu hao chính những người từng hào hứng với nó.",
+    "distilledWisdom": "Khí thế mở đường; mục tiêu, căn cứ và trách nhiệm mới đưa dự định đi tiếp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng loan báo dự định khi điều kiện còn chưa rõ",
+      "interpretation": "Một ý tưởng mới dễ khiến bạn nói về quy mô và kết quả trước khi biết ai làm, dùng nguồn lực nào và kiểm chứng bằng gì. Lời tuyên bố sớm tạo áp lực phải giữ hình ảnh, kể cả khi giả định ban đầu sai. Hãy để bước chuẩn bị tạo căn cứ trước khi sự chú ý bên ngoài quyết định hướng đi."
+    },
+    {
+      "position": 2,
+      "title": "Chốt theo căn cứ, không theo cơn hưng phấn của nhóm",
+      "interpretation": "Khi người cùng làm đều muốn bắt đầu, một điều kiện thiếu vẫn dễ bị gọi là chuyện sẽ tính sau. Người vững kế hoạch nhận ra sớm giới hạn nào có thể xử lý và giới hạn nào làm dự định mất nền. Quyết định tiến hoặc dừng đúng lúc giúp khí thế phục vụ mục tiêu thay vì lôi cả nhóm đi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đợi người có ảnh hưởng xác nhận giá trị dự định",
+      "interpretation": "Nếu kế hoạch chỉ đáng làm khi một người có vị thế tán thưởng, bạn sẽ dễ uốn mục tiêu theo ánh nhìn của họ. Chờ được công nhận cũng có thể làm những việc thuộc trách nhiệm mình bị trì hoãn. Sự ủng hộ đáng quý, nhưng căn cứ của dự định phải nằm ở nhu cầu thật và khả năng triển khai."
+    },
+    {
+      "position": 4,
+      "title": "Quy tụ người làm quanh mục tiêu và nguyên tắc chung",
+      "interpretation": "Một người tin mạnh vào dự định có thể kéo đúng người và nguồn lực lại gần nhau. Sức quy tụ ấy trở nên bền khi mục tiêu, vai trò và quyền phản biện thuộc về cả việc chung, không thuộc riêng người khởi xướng. Khi người tham gia hiểu lý do của mình, sự hưởng ứng mới chuyển thành cam kết."
+    },
+    {
+      "position": 5,
+      "title": "Dự định còn chạy không có nghĩa nền tảng đang vững",
+      "interpretation": "Một kế hoạch có thể tiếp tục nhờ thói quen, sĩ diện hoặc những lần xoay xở tạm thời dù vấn đề cốt lõi chưa được giải quyết. Sự tồn tại của hoạt động không chứng minh mục tiêu và cách làm còn đúng. Hãy nhìn điều gì liên tục làm chậm việc và vì sao cả nhóm vẫn né nguyên nhân ấy."
+    },
+    {
+      "position": 6,
+      "title": "Tỉnh khỏi ý tưởng lớn để sửa dự định thật",
+      "interpretation": "Bạn có thể đã đi xa với một hình dung từng rất cuốn hút. Khi dữ kiện mới cho thấy nó không còn đứng vững, đổi phạm vi, thay cách làm hoặc dừng lại vẫn là quyết định có trách nhiệm. Sai lầm lớn hơn không nằm ở cơn say ban đầu, mà ở việc tiếp tục chỉ để bảo vệ nó."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "2.0"
+  }
+}
