@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gắn bó vì tin nhau, không vì sợ cô độc",
+    "coreMeaning": "Một mối quan hệ trưởng thành cho hai người nơi để gần nhau mà không phải thu nhỏ chính mình. Lòng tin hình thành khi lời nói được xác nhận qua cách đối xử, cam kết đến từ sự tự nguyện và khác biệt có thể được nói ra. Trước khi gắn bó sâu hơn, hãy nhìn xem hai người thật sự chia sẻ giá trị hay chỉ đang tìm cách lấp khoảng trống của riêng mình.",
+    "shadow": "Nỗi sợ bị bỏ lại dễ khiến bạn bỏ qua dấu hiệu thiếu tôn trọng, vội hứa điều chưa sẵn sàng hoặc giữ một người bằng kiểm soát. Khi ở bên nhau chỉ để không phải một mình, sự gần gũi có thể che giấu lệ thuộc, còn những bất đồng quan trọng ngày càng khó gọi tên.",
+    "distilledWisdom": "Tình cảm bền cho hai người lý do tự nguyện ở lại và tự do nói điều không đồng thuận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tin nhau qua cách đối xử được lặp lại",
+      "interpretation": "Sự chân thành mở đầu một mối quan hệ, nhưng thời gian mới cho thấy lời nói có đi cùng hành động hay không. Hãy nhìn cách một người giữ hẹn, tôn trọng ranh giới và phản ứng khi làm bạn thất vọng. Lòng tin cần bằng chứng sống động, không cần một lời bảo đảm tuyệt đối."
+    },
+    {
+      "position": 2,
+      "title": "Ở lại vì muốn, không vì sợ mất nhau",
+      "interpretation": "Cam kết có giá trị khi cả hai được quyền lựa chọn và vẫn thấy những giá trị chung đáng gìn giữ. Nếu một người phải liên tục chứng minh tình cảm, chịu áp lực hoặc im lặng để quan hệ không tan vỡ, sự gắn bó đã mất phần tự nguyện. Tình yêu không cần nỗi sợ làm dây buộc."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn cách người ấy chịu trách nhiệm trước khi gắn bó",
+      "interpretation": "Sự cuốn hút không cho biết một người sẽ xử lý lời hứa, bất đồng hay hậu quả do mình gây ra thế nào. Trước khi trao thêm niềm tin, hãy nhìn cách họ đối diện sai lầm và tôn trọng quyền lựa chọn của bạn. Đồng hành sai người có thể biến tình cảm thành việc liên tục tự bảo vệ mình."
+    },
+    {
+      "position": 4,
+      "title": "Mở lòng mà không đem ranh giới đổi lấy chấp nhận",
+      "interpretation": "Gặp một người khác mình có thể mở rộng cách bạn hiểu tình yêu. Nhưng cởi mở không có nghĩa dung thứ sự thiếu trung thực, ép buộc hoặc coi nhẹ cảm xúc. Mối quan hệ tốt cho hai người khám phá khác biệt mà vẫn giữ phẩm giá và những giới hạn cần thiết."
+    },
+    {
+      "position": 5,
+      "title": "Đừng giữ một người bằng áp lực tình cảm",
+      "interpretation": "Kiểm soát, dò xét hay làm người kia thấy có lỗi chỉ giữ được sự hiện diện, không giữ được tình yêu. Người có sức gắn kết tạo cảm giác an toàn để đối phương thành thật, kể cả khi câu trả lời không như mong muốn. Tình cảm tự nguyện bền hơn mọi cách buộc một người ở lại."
+    },
+    {
+      "position": 6,
+      "title": "Đừng gọi là cam kết khi nền tảng chưa có",
+      "interpretation": "Hai người ở gần nhau chưa có nghĩa họ cùng hiểu về lòng tin, trách nhiệm và cách giải quyết bất đồng. Nếu các giá trị cốt lõi chưa thể nói rõ, một lời hứa lớn chỉ che vấn đề tạm thời. Cam kết bền cần phương hướng chung, không chỉ cần mong muốn đừng mất nhau."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học cùng người khác mà vẫn tự mình hiểu bài",
+    "coreMeaning": "Người học tiến xa hơn khi có bạn cùng rèn luyện, người hướng dẫn đáng tin và môi trường cho phép hỏi thật. Sự gắn kết tốt tạo động lực, phản hồi và cơ hội kiểm chứng hiểu biết, nhưng không thay thế phần suy nghĩ của mỗi người. Hãy chọn cộng đồng học dựa trên cách họ tôn trọng sự thật, sửa sai và giúp thành viên trưởng thành, không chỉ vì cảm giác được đứng trong nhóm giỏi.",
+    "shadow": "Nỗi sợ tụt lại dễ khiến bạn chép cách làm của số đông, giấu phần chưa hiểu hoặc phụ thuộc vào người khác để hoàn thành bài. Khi thuộc về nhóm quan trọng hơn học thật, sự đồng thuận có thể che lỗ hổng kiến thức và làm suy yếu tính liêm chính.",
+    "distilledWisdom": "Nhóm học tốt giúp mỗi người hiểu sâu hơn, không khiến một người nghĩ thay cho tất cả."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tin người học cùng qua cách họ làm thật",
+      "interpretation": "Một người nói hay chưa chắc là bạn học đáng tin. Hãy nhìn cách họ chuẩn bị, trích nguồn, thừa nhận phần chưa biết và góp ý khi bài của bạn có lỗi. Lòng tin học thuật được xây qua hành vi nhất quán, không qua vẻ tự tin hay một vài câu trả lời đúng."
+    },
+    {
+      "position": 2,
+      "title": "Học cùng nhóm vì muốn hiểu, không vì sợ kém",
+      "interpretation": "Một nhóm tốt khiến bạn muốn chuẩn bị và đóng góp, không buộc bạn giả vờ hiểu để theo kịp. Khi động lực xuất phát từ nhu cầu học thật, phản hồi trở thành nguồn tiến bộ. Nếu bạn chỉ làm theo để khỏi bị đánh giá, việc học đã lệch sang bảo vệ hình ảnh."
+    },
+    {
+      "position": 3,
+      "title": "Chọn bạn học qua thái độ với sự thật",
+      "interpretation": "Thành tích cao không bù được thói quen chép bài, giấu nguồn hoặc chế giễu người hỏi. Người đồng hành phù hợp biết kiểm chứng lời giải, sửa mình khi sai và tôn trọng công sức của người khác. Gắn với nhóm thiếu liêm chính có thể làm kết quả trước mắt che mất năng lực thật."
+    },
+    {
+      "position": 4,
+      "title": "Mở rộng cách học nhưng giữ tiêu chuẩn kiểm chứng",
+      "interpretation": "Tiếp xúc với người khác nền tảng giúp bạn thấy thêm phương pháp và cách đặt câu hỏi. Tuy vậy, ý mới vẫn cần được đối chiếu với khái niệm, bằng chứng và tiêu chí của bài học. Cởi mở làm hiểu biết rộng hơn khi nó đi cùng khả năng phân biệt, không phải khi mọi ý kiến đều được coi như nhau."
+    },
+    {
+      "position": 5,
+      "title": "Dẫn nhóm học bằng tôn trọng, không bằng áp lực",
+      "interpretation": "Người hướng dẫn tốt không giữ vai trò bằng cách làm người khác sợ sai hoặc phụ thuộc vào mình. Họ đặt tiêu chuẩn rõ, tạo chỗ cho câu hỏi và giúp từng người tự giải được vấn đề. Sự tự nguyện khiến nhóm duy trì được tinh thần học ngay cả khi không còn ai giám sát."
+    },
+    {
+      "position": 6,
+      "title": "Đừng lập nhóm khi mục tiêu học còn mơ hồ",
+      "interpretation": "Tụ họp nhiều người không tạo thành một nhóm học nếu mục tiêu, cách chuẩn bị và nguyên tắc phản hồi chưa rõ. Mọi người có thể gặp đều mà kiến thức vẫn không tiến. Nền tảng chung giúp mỗi buổi học tạo ra hiểu biết, thay vì chỉ tạo cảm giác mình đang cố gắng."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "2.0"
+  }
+}

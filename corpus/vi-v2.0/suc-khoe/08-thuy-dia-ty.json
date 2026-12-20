@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chọn sự hỗ trợ giúp bạn giữ quyền tự quyết",
+    "coreMeaning": "Một nhịp sống bền thường cần người cùng chia sẻ, môi trường có nếp tốt và nguồn hỗ trợ đáng tin. Sự đồng hành hữu ích giúp bạn nhận ra giới hạn, duy trì chăm sóc đều đặn và vẫn được nói rõ nhu cầu của mình. Hãy đánh giá lời khuyên qua tính nhất quán, phạm vi trách nhiệm và điều bạn thực sự quan sát được, không theo chỉ vì sợ khác số đông.",
+    "shadow": "Nhu cầu được yên tâm hoặc được thuộc về một nhóm dễ khiến bạn làm theo nếp sống không hợp với mình, trao quyền quyết định cho người khác hoặc bỏ qua tín hiệu cần được chú ý. Sự hỗ trợ trở thành lệ thuộc khi bạn không còn được hỏi, hiểu và lựa chọn.",
+    "distilledWisdom": "Hỗ trợ tốt giúp bạn chăm sóc mình đều hơn và hiểu rõ hơn, không lấy mất quyền lựa chọn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tin sự hỗ trợ qua cách người khác hành xử",
+      "interpretation": "Một người đáng tin không hứa chắc điều họ không biết, không phủ nhận điều bạn quan sát và không vượt quá phạm vi của mình. Lòng tin hình thành qua cách họ lắng nghe, nói rõ giới hạn và nhất quán theo thời gian. Sự quả quyết đơn thuần không phải bằng chứng về chất lượng hỗ trợ."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nếp chăm sóc vì bạn hiểu giá trị của nó",
+      "interpretation": "Một thói quen bền hơn khi nó phù hợp với nhu cầu và khả năng thực tế của bạn, không chỉ vì mọi người quanh bạn đều làm. Áp lực từ nhóm có thể tạo kỷ luật nhất thời nhưng cũng khiến bạn bỏ qua giới hạn. Sự đồng hành tốt củng cố động lực bên trong thay vì thay bạn quyết định."
+    },
+    {
+      "position": 3,
+      "title": "Thận trọng với lời khuyên không chịu trách nhiệm",
+      "interpretation": "Sự nhiệt tình, trải nghiệm cá nhân hoặc số đông đồng tình không đủ để một lời khuyên phù hợp với bạn. Hãy chú ý người nói có thừa nhận giới hạn và tôn trọng quyền lựa chọn hay không. Đi theo nguồn thiếu trách nhiệm dễ làm bạn xa rời điều cơ thể và đời sống đang thực sự cho thấy."
+    },
+    {
+      "position": 4,
+      "title": "Mở rộng hỗ trợ nhưng giữ quyền hiểu và chọn",
+      "interpretation": "Đón nhận góc nhìn mới có thể giúp bạn chăm sóc mình đầy đủ hơn. Tuy vậy, hỗ trợ chỉ lành mạnh khi bạn được giải thích, được hỏi và được giữ ranh giới. Cởi mở không đòi hỏi giao toàn bộ quyền quyết định cho một người, một nhóm hay một phương pháp."
+    },
+    {
+      "position": 5,
+      "title": "Đồng hành tốt không dùng nỗi sợ để giữ bạn",
+      "interpretation": "Người hỗ trợ đáng tin không khiến bạn sợ hãi để buộc tuân theo hoặc coi sự phụ thuộc là bằng chứng của gắn bó. Họ giúp bạn hiểu điều đang diễn ra, tôn trọng quyết định và khuyến khích tìm hỗ trợ phù hợp khi cần. Sự tự nguyện là phần không thể thiếu của chăm sóc."
+    },
+    {
+      "position": 6,
+      "title": "Đừng theo một nếp sống thiếu nền tảng rõ",
+      "interpretation": "Một nhóm cùng thực hiện điều gì đó không tự chứng minh rằng cách ấy phù hợp với bạn. Nếu mục đích, giới hạn và cách xử lý khi có vấn đề còn mơ hồ, cảm giác thuộc về dễ che mất điều cần quan sát. Nếp chăm sóc bền phải dựa trên hiểu biết và trách nhiệm, không chỉ trên sự đồng thuận."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "2.0"
+  }
+}

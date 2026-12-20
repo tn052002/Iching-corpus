@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng chỗ đứng bằng những quan hệ đáng tin",
+    "coreMeaning": "Năng lực riêng giúp bạn làm việc; những quan hệ đáng tin giúp năng lực ấy tạo ảnh hưởng rộng hơn. Sự phối hợp bền bắt đầu khi lời nói khớp với hành động, trách nhiệm được thực hiện nhất quán và các bên còn giữ được tiếng nói của mình. Hãy chọn người cùng làm dựa trên giá trị và cách họ chịu trách nhiệm, không chỉ vì vị thế hay cảm giác được thuộc về một nhóm.",
+    "shadow": "Nhu cầu được công nhận dễ khiến bạn đứng về một phe, im lặng trước việc sai hoặc duy trì quan hệ chỉ vì sợ mất chỗ đứng. Khi lòng trung thành được đặt cao hơn năng lực và nguyên tắc, mạng lưới từng nâng đỡ sự nghiệp sẽ bắt đầu làm suy yếu uy tín của bạn.",
+    "distilledWisdom": "Quan hệ nghề nghiệp tốt làm uy tín rõ hơn, không buộc bạn đem nguyên tắc đổi lấy chỗ đứng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lòng tin nghề nghiệp lớn lên từ việc giữ lời",
+      "interpretation": "Một lời hứa hay cuộc gặp chưa tạo thành quan hệ đáng tin. Đồng nghiệp và đối tác nhìn vào cách bạn giao việc đúng hạn, nói rõ trở ngại và chịu trách nhiệm khi có sai sót. Sự nhất quán ấy cho người khác căn cứ để hợp tác lâu dài mà không phải tin bạn một cách mù quáng."
+    },
+    {
+      "position": 2,
+      "title": "Hợp tác vì cùng giá trị, không vì sợ lạc nhóm",
+      "interpretation": "Một tập thể đáng gắn bó không cần dùng áp lực để giữ người ở lại. Khi mục tiêu, tiêu chuẩn làm việc và cách đối xử phù hợp với điều bạn coi trọng, sự hợp tác có động lực từ bên trong. Nếu bạn chỉ đồng thuận để tránh bị gạt ra ngoài, chỗ đứng ấy đã lấy mất tiếng nói của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Chọn người cùng làm qua cách họ chịu trách nhiệm",
+      "interpretation": "Danh tiếng, sự thân thiện hoặc quan hệ rộng không nói hết một người sẽ hành xử ra sao khi công việc khó. Hãy nhìn cách họ giữ cam kết, nhận phần sai và đối xử với người ít quyền hơn. Chọn sai người đồng hành có thể kéo uy tín của bạn vào hậu quả do người khác tạo ra."
+    },
+    {
+      "position": 4,
+      "title": "Mở rộng quan hệ nhưng giữ rõ tiêu chuẩn làm việc",
+      "interpretation": "Làm việc với người khác nền tảng có thể mở thêm cơ hội và cách nhìn. Sự cởi mở chỉ có giá trị khi bạn không hạ tiêu chuẩn trung thực, chất lượng hoặc trách nhiệm để được đón nhận. Quan hệ mới nên mở rộng khả năng hợp tác, không biến sự linh hoạt thành thỏa hiệp với điều sai."
+    },
+    {
+      "position": 5,
+      "title": "Người giỏi ở lại khi họ được tôn trọng",
+      "interpretation": "Quyền hạn có thể giữ một người trong đội ngũ, nhưng không tạo ra sự gắn bó thật. Người có khả năng quy tụ làm rõ mục tiêu, trao quyền phù hợp và để người khác được rời đi khi hướng đi không còn chung. Sự tự nguyện khiến hợp tác bền hơn mọi cách kiểm soát."
+    },
+    {
+      "position": 6,
+      "title": "Đừng dựng liên minh khi mục tiêu chung còn mơ hồ",
+      "interpretation": "Một nhóm có thể đông người mà vẫn thiếu phương hướng nếu trách nhiệm, quyền quyết định và cách giải quyết bất đồng chưa rõ. Kết nối trước khi có nền tảng chỉ làm xung đột bị trì hoãn. Muốn hợp tác bền, các bên phải biết mình cùng bảo vệ điều gì và sẽ xử lý khác biệt ra sao."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chỉ gắn tiền bạc với người có thể tin cậy",
+    "coreMeaning": "Tiền bạc thường đi qua những mối quan hệ: người cùng tạo thu nhập, người chia sẻ chi phí hoặc người giữ một cam kết tài chính. Sự gắn kết chỉ bền khi số tiền, quyền quyết định và nghĩa vụ của từng bên được nói rõ, rồi được kiểm chứng bằng cách họ thực hiện. Đừng để sự thân quen hay nỗi sợ bỏ lỡ một nhóm thay thế cho căn cứ về trách nhiệm.",
+    "shadow": "Mong muốn giữ hòa khí dễ khiến bạn góp tiền, cho mượn, chia nghĩa vụ hoặc tiếp tục làm ăn dù điều kiện còn mập mờ. Khi tình cảm được dùng để né minh bạch, một bên có thể gánh phần rủi ro mà mình chưa từng đồng ý. Mất tiền khi ấy thường đi kèm mất cả lòng tin.",
+    "distilledWisdom": "Lòng tin về tiền phải đứng trên thỏa thuận rõ và hành động nhất quán, không chỉ trên quan hệ thân."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tin chuyện tiền qua hành động đã được kiểm chứng",
+      "interpretation": "Lời hứa trả, góp hoặc chia lợi ích chưa đủ để bạn trao quyền với tiền của mình. Hãy nhìn lịch sử giữ cam kết, cách người kia nói về thiếu sót và mức minh bạch khi có thay đổi. Lòng tin được xây từ những nghĩa vụ nhỏ đã làm đúng, không từ sự quả quyết lúc bắt đầu."
+    },
+    {
+      "position": 2,
+      "title": "Chỉ chia sẻ nghĩa vụ khi bạn thật sự đồng thuận",
+      "interpretation": "Một khoản đóng góp chỉ là tự nguyện khi bạn hiểu số tiền, mục đích và trách nhiệm đi kèm. Nếu bạn nhận lời vì sợ bị coi là ích kỷ hoặc bị tách khỏi nhóm, sự đồng thuận đã bị méo. Quan hệ tốt không cần dùng cảm giác tội lỗi để huy động tiền."
+    },
+    {
+      "position": 3,
+      "title": "Đừng trao tiền cho quan hệ thiếu trách nhiệm",
+      "interpretation": "Sự thân thiết không bù được thói quen thất hứa, né giải trình hoặc đẩy hậu quả cho người khác. Trước khi cùng tạo thu nhập hay gánh một khoản chung, hãy xem cách các bên từng xử lý tiền và sai lệch. Chọn sai người khiến bạn phải trả giá cho quyết định mình không kiểm soát."
+    },
+    {
+      "position": 4,
+      "title": "Mở thêm nguồn hợp tác mà không hạ nguyên tắc",
+      "interpretation": "Quan hệ mới có thể đem lại khách hàng, việc làm hoặc cách tạo thu nhập khác, nhưng không phải lý do để bỏ qua minh bạch. Điều kiện trả tiền, quyền sử dụng tiền và trách nhiệm khi thay đổi vẫn cần rõ. Sự cởi mở tốt làm lựa chọn rộng hơn, không làm tiêu chuẩn thấp hơn."
+    },
+    {
+      "position": 5,
+      "title": "Giữ người bằng sự công bằng, không bằng ràng buộc tiền",
+      "interpretation": "Khoản thưởng, món nợ hay quyền kiểm soát nguồn tiền có thể khiến một người chưa rời đi, nhưng không tạo ra lòng trung thành. Quan hệ tài chính bền cho các bên quyền hiểu, quyền thương lượng và quyền kết thúc theo thỏa thuận. Người phù hợp ở lại vì lợi ích và trách nhiệm được chia công bằng."
+    },
+    {
+      "position": 6,
+      "title": "Không góp tiền khi nền tảng chung chưa rõ",
+      "interpretation": "Một nhóm có thể cùng muốn kiếm tiền nhưng vẫn bất đồng về cách chia, quyền quyết định và trách nhiệm khi có thiếu hụt. Nếu những điều ấy chưa được làm rõ, thêm tiền chỉ làm mâu thuẫn lớn hơn. Ý định tốt không thay thế được một nền tảng mà các bên thực sự hiểu và chấp nhận."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "2.0"
+  }
+}

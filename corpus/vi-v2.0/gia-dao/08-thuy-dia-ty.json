@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ người thân gần nhau mà không buộc nhau giống nhau",
+    "coreMeaning": "Gia đình bền không chỉ vì sống gần hay có chung huyết thống, mà vì các thành viên còn tin lời nhau, chia trách nhiệm và được tôn trọng khi khác biệt. Nếp nhà tốt tạo ra cảm giác thuộc về mà không đòi một người phải im lặng hoặc hy sinh phần riêng để giữ yên mọi việc. Sự gắn kết cần được nuôi bằng hành động đều đặn trong đời sống chung.",
+    "shadow": "Danh nghĩa gia đình dễ bị dùng để đòi hỏi phục tùng, che đi trách nhiệm không công bằng hoặc buộc mọi người đứng cùng một phía. Khi hòa khí chỉ tồn tại nhờ một người nhịn mãi, căn nhà có vẻ yên nhưng lòng tin đang mòn dần.",
+    "distilledWisdom": "Nếp nhà bền cho mỗi người chỗ thuộc về mà không lấy đi quyền sống thật của họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lòng tin trong nhà được gây từ việc nhỏ",
+      "interpretation": "Người thân tin nhau qua cách giữ lời, hoàn thành phần việc và nói thật khi không thể làm như đã hứa. Quan hệ gần gũi không khiến lòng tin trở thành điều mặc nhiên. Những hành động nhất quán hằng ngày tạo nền chắc hơn mọi lời khẳng định rằng người một nhà phải tin nhau."
+    },
+    {
+      "position": 2,
+      "title": "Chăm lo tự nguyện khác với hy sinh bị ép buộc",
+      "interpretation": "Một người có thể muốn gánh thêm vì thương gia đình, nhưng sự tận tâm mất ý nghĩa khi nó bị coi là bổn phận không được từ chối. Nếp nhà lành mạnh cho phép mọi người nói rõ khả năng và cùng chia việc. Gắn bó không cần cảm giác tội lỗi để giữ trách nhiệm vận hành."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao việc chung cho người luôn né trách nhiệm",
+      "interpretation": "Vai vế hay tình thân không bảo đảm một người sẽ giữ cam kết với cả nhà. Hãy nhìn cách họ làm phần việc đã nhận, sửa sai và quan tâm đến ảnh hưởng lên người khác. Giao trách nhiệm theo thói quen thay vì năng lực dễ khiến một người khác phải âm thầm gánh hậu quả."
+    },
+    {
+      "position": 4,
+      "title": "Đón khác biệt vào nhà mà vẫn giữ nguyên tắc chung",
+      "interpretation": "Gia đình thay đổi khi có thêm người, thế hệ mới hoặc cách sống mới. Sự cởi mở giúp nếp nhà không trở thành khuôn ép mọi người giống nhau, nhưng tôn trọng, trung thực và chia trách nhiệm vẫn cần được giữ. Hòa nhập tốt làm gia đình rộng lòng hơn, không làm ranh giới biến mất."
+    },
+    {
+      "position": 5,
+      "title": "Tình thân không cần kiểm soát để giữ người ở lại",
+      "interpretation": "Ngăn cản, gây tội lỗi hay dùng công lao để buộc người thân nghe lời chỉ tạo ra sự gần gũi bề ngoài. Người có khả năng gắn kết biết lắng nghe, tôn trọng lựa chọn và để mỗi thành viên trưởng thành. Khi được đối xử đúng mực, người thân tìm về vì tin cậy chứ không vì sợ hãi."
+    },
+    {
+      "position": 6,
+      "title": "Cùng một mái nhà vẫn cần phương hướng chung",
+      "interpretation": "Sống gần nhau không tự tạo ra đồng thuận về cách chia việc, chăm lo hay giải quyết xung đột. Nếu các nguyên tắc chung chưa rõ, bất mãn sẽ tích lại dưới vẻ yên ổn. Nếp nhà bền cần trách nhiệm có tên và một cách đối thoại mà mọi người đều được nghe."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "2.0"
+  }
+}
