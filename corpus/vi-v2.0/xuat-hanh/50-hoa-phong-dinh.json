@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến việc chuyển nơi thành một đời sống có nền mới",
+    "coreMeaning": "Rời nơi quen chỉ là bước đầu; giá trị của hành trình nằm ở việc nguồn lực, kinh nghiệm và quan hệ của bạn được chuyển thành một đời sống hữu ích tại nơi đến. Hãy nhìn cả đường đi, chỗ ở, nghĩa vụ cũ và cách hòa nhập như những phần phải nâng đỡ nhau. Một nơi mới có ý nghĩa khi bạn sống được ở đó, không chỉ đặt chân tới.",
+    "shadow": "Đổi điểm đến hoặc chỗ ở không tự thay đổi cách sống. Bạn cũng có thể chuẩn bị nhiều nhưng thông tin không đến đúng người, giấy tờ và lịch trình không kết nối, hoặc gánh một cuộc chuyển đi vượt nền hỗ trợ. Khi chỉ chăm vào hình ảnh bắt đầu lại, những điều thiết yếu dễ bị bỏ quên.",
+    "distilledWisdom": "Một hành trình có giá trị khi sự chuẩn bị được chuyển thành khả năng sống và hòa nhập tại nơi đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dọn nghĩa vụ cũ trước khi bắt đầu ở nơi khác",
+      "interpretation": "Giấy tờ bỏ ngỏ, đồ đạc không còn cần, trách nhiệm chưa bàn giao hoặc kỳ vọng cũ có thể kéo dài sự xáo trộn sau khi rời đi. Xử lý phần cặn này giúp hành trình nhẹ và rõ hơn. Bắt đầu mới không đòi phủ nhận nơi cũ, nhưng cần kết thúc đúng phần đã hết công dụng."
+    },
+    {
+      "position": 2,
+      "title": "Chuẩn bị có thực chất không cần chạy theo chuyến đi đẹp",
+      "interpretation": "Khi lịch trình, chỗ ở, giấy tờ và nguồn lực thiết yếu đã rõ, bạn có một nền đi thật hơn mọi hình ảnh về hành trình. Đừng để sự so sánh hoặc lời rủ rê khiến mình đổi kế hoạch thiếu căn cứ. Giữ phần chuẩn bị tốt giúp bạn bảo toàn khả năng thích nghi tại nơi đến."
+    },
+    {
+      "position": 3,
+      "title": "Nơi đến phù hợp nhưng đường tiếp cận còn nghẽn",
+      "interpretation": "Bạn có thể đã chọn được nơi đáp ứng nhu cầu nhưng thông tin, thủ tục, phương tiện hoặc cách liên lạc chưa nối thành một lộ trình khả thi. Vấn đề lúc này không nhất thiết nằm ở điểm đến. Cần mở đúng đường để người, hành lý và trách nhiệm cùng đến nơi theo cách thực hiện được."
+    },
+    {
+      "position": 4,
+      "title": "Đừng nhận một cuộc chuyển đi vượt nền hỗ trợ",
+      "interpretation": "Một hành trình dài hoặc việc bắt đầu ở nơi mới cần thời gian, nguồn lực, chỗ ở và khả năng xử lý phát sinh. Nếu quy mô chuyến đi lớn hơn nền chuẩn bị, một mắt xích yếu có thể làm mọi phần cùng rối. Thu nhỏ, bổ sung hỗ trợ hoặc sắp lại thời điểm là trách nhiệm, không phải thất bại."
+    },
+    {
+      "position": 5,
+      "title": "Người dẫn hành trình phải kết nối được mọi phần",
+      "interpretation": "Khi nhiều người cùng đi hoặc nhiều đầu việc cùng chuyển, người điều phối cần nghe nhu cầu, phân rõ việc, giữ thông tin nhất quán và tôn trọng giới hạn từng người. Một kế hoạch trung tâm tốt không kiểm soát tất cả; nó giúp phương tiện, lịch, chỗ ở và người liên quan hỗ trợ lẫn nhau."
+    },
+    {
+      "position": 6,
+      "title": "Đến nơi rồi hãy biến kinh nghiệm thành sự hòa nhập",
+      "interpretation": "Hành trình đạt độ chín khi bạn không chỉ ổn định phần của mình mà còn hiểu nếp nơi đến, xây quan hệ và đóng góp điều hữu ích trong khả năng. Kinh nghiệm di chuyển lúc ấy trở thành năng lực sống ở một môi trường mới. Đi xa có giá trị khi nơi lạ dần thành đời sống thật."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "2.0"
+  }
+}

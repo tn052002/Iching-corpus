@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến kiến thức thành năng lực hiểu, làm và truyền đạt",
+    "coreMeaning": "Học sâu không phải tích thêm thật nhiều thông tin mà là chuyển điều đã tiếp nhận thành khả năng giải thích, vận dụng và tạo ích lợi. Việc ấy cần nền kiến thức, cách luyện, phản hồi và người hướng dẫn hỗ trợ nhau. Khi bạn biết mình đang tạo ra năng lực nào từ điều đã học, mỗi tài liệu mới có chỗ đứng thay vì chỉ làm kho ghi nhớ lớn thêm.",
+    "shadow": "Đổi khóa học, công cụ hay chứng chỉ không tạo tiến bộ nếu cách hiểu và luyện vẫn cũ. Bạn cũng có thể biết nhiều nhưng không trình bày hoặc vận dụng được, hay nhận thử thách vượt quá nền tảng. Tích lũy bên ngoài dễ che đi sự thật rằng kiến thức chưa được chuyển thành năng lực bên trong.",
+    "distilledWisdom": "Kiến thức chỉ chín khi bạn dùng được, giải thích được và tiếp tục sửa được."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bỏ cách học đang để lại quá nhiều phần hổng",
+      "interpretation": "Ghi nhớ mà không kiểm tra, làm theo mẫu mà không hiểu hoặc né phần thường sai khiến kiến thức cũ tích thành cặn. Cần nhận ra phương pháp nào không còn tạo hiểu biết rồi dọn lại nền trước khi học thêm. Bỏ một cách học quen thuộc có thể là bước đầu của tiến bộ thật."
+    },
+    {
+      "position": 2,
+      "title": "Hiểu chắc rồi thì đừng chạy theo mọi chứng nhận",
+      "interpretation": "Khi bạn giải thích được nguyên lý, làm được việc và nhận ra giới hạn của mình, kiến thức đã có thực chất. Đừng để sự so sánh hoặc danh mục thành tích kéo bạn khỏi việc đào sâu năng lực ấy. Bảo vệ thời gian luyện tập quan trọng hơn liên tục chứng minh mình đang học nhiều."
+    },
+    {
+      "position": 3,
+      "title": "Biết mà chưa diễn đạt được thì giá trị còn bị khóa",
+      "interpretation": "Bạn có thể nắm ý nhưng lúng túng khi giải thích, chọn sai ví dụ hoặc không vận dụng được vào bài mới. Điều đó chưa chắc phủ nhận hiểu biết bên trong; nó cho thấy đường đưa kiến thức ra ngoài còn nghẽn. Luyện trình bày và áp dụng giúp điều đã học đến được nơi cần dùng."
+    },
+    {
+      "position": 4,
+      "title": "Thử thách vượt nền sẽ làm lộ cả phần chưa vững",
+      "interpretation": "Một mục tiêu học tập lớn cần đủ kiến thức nền, thời gian, khả năng tập trung và cách nhận phản hồi. Nhảy lên mức quá cao khi các phần ấy chưa chịu nổi khiến việc luyện trở nên rối và sai khó được sửa. Chọn thử thách đúng sức là trách nhiệm với tiến trình, không phải thiếu tham vọng."
+    },
+    {
+      "position": 5,
+      "title": "Người học giỏi biết kết nối nhiều nguồn hiểu biết",
+      "interpretation": "Trình độ không đòi bạn tự mình tìm ra mọi câu trả lời. Biết nghe người có kinh nghiệm, chọn phản hồi có căn cứ, phối hợp lý thuyết với thực hành và giữ nguyên tắc kiểm chứng giúp hiểu biết sâu hơn. Vai trò trung tâm thuộc về câu hỏi cần giải, không thuộc về cái tôi người học."
+    },
+    {
+      "position": 6,
+      "title": "Hiểu biết chín sẽ giúp người khác cũng hiểu được",
+      "interpretation": "Khi đã làm chủ một điều, bạn có thể chọn lời rõ hơn, chỉ ra lỗi mà không làm người học nhỏ lại và xây cách luyện giúp họ tự tiến bộ. Dạy lại không chỉ trao kiến thức; nó tinh luyện phán đoán của chính bạn. Năng lực đạt độ sâu khi nó tiếp tục nuôi thêm năng lực khác."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "2.0"
+  }
+}

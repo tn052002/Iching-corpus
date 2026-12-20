@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến nguồn lực rời rạc thành một việc tạo giá trị thật",
+    "coreMeaning": "Một dự định không mạnh lên chỉ vì có thêm ý tưởng, người hay công cụ. Giá trị xuất hiện khi những gì đang có được kết hợp thành cách giải quyết hữu ích và có đường đi vào thực tế. Hãy xác định phần nào là nguyên liệu tốt, phần nào cần bỏ và cơ chế nào biến nỗ lực thành kết quả. Mưu sự chín ở năng lực chuyển hóa, không ở độ lớn của kế hoạch.",
+    "shadow": "Đổi tên, mở rộng phạm vi hoặc thêm tính năng không cứu được một dự định chưa tạo công dụng. Ngược lại, ý tưởng có giá trị vẫn mắc kẹt nếu không truyền đạt được, thiếu người thực hiện hoặc gánh quy mô vượt nền. Hình thức càng lớn, cái giá của sự thiếu phối hợp càng rõ.",
+    "distilledWisdom": "Kế hoạch có giá trị khi người, nguồn lực và cách làm cùng tạo ra một công dụng rõ ràng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Loại bỏ giả định cũ trước khi dựng cách làm mới",
+      "interpretation": "Một quy trình, mục tiêu hoặc niềm tin ban đầu có thể đã hết công dụng nhưng vẫn chi phối mọi quyết định sau đó. Nhìn thẳng phần cặn này giúp dự định lấy lại chỗ cho dữ liệu và nhu cầu thật. Giữ mọi thứ từng nghĩ ra không làm kế hoạch phong phú hơn; nó chỉ làm hướng đi nặng thêm."
+    },
+    {
+      "position": 2,
+      "title": "Có giá trị cốt lõi thì đừng để nhiễu kéo lệch",
+      "interpretation": "Khi dự định giải quyết một nhu cầu rõ, đã có bằng chứng thực tế và người làm hiểu phần cốt lõi, đừng thay hướng chỉ vì ý kiến ồn ào hoặc đối thủ làm khác. Cần bảo vệ giá trị thật khỏi sự phân tán. Sự vững vàng đến từ căn cứ, không từ cố chấp với mọi chi tiết."
+    },
+    {
+      "position": 3,
+      "title": "Giải pháp tốt chưa đến được người cần vẫn vô dụng",
+      "interpretation": "Dự định có thể đúng nhưng cách trình bày khó hiểu, kênh tiếp cận sai hoặc người có quyền quyết chưa thấy căn cứ. Điểm nghẽn nằm ở đường đưa giá trị vào sử dụng, không nhất thiết ở ý tưởng. Cần thiết kế cách truyền đạt, bàn giao và tiếp nhận như một phần của giải pháp."
+    },
+    {
+      "position": 4,
+      "title": "Đừng mở rộng vượt sức chịu của nền vận hành",
+      "interpretation": "Một dự định ảnh hưởng nhiều người cần đủ năng lực thực hiện, quyền hạn, thời gian và cách kiểm soát sai sót. Tăng phạm vi khi các phần này chưa chịu nổi có thể làm hỏng cả giá trị đã tạo. Trung thực về giới hạn giúp bạn thu nhỏ, bổ sung nền hoặc hoãn phần chưa thể gánh."
+    },
+    {
+      "position": 5,
+      "title": "Người điều phối giỏi làm các phần nâng đỡ nhau",
+      "interpretation": "Người giữ dự định không cần là người giỏi nhất mọi việc. Họ cần nghe phản biện có căn cứ, đặt đúng người vào đúng phần, giữ tiêu chuẩn và giải quyết chỗ các trách nhiệm va nhau. Khi nguồn lực được phối hợp quanh giá trị chung, kế hoạch mới thành một hệ thống có sức làm thật."
+    },
+    {
+      "position": 6,
+      "title": "Dự định trưởng thành sẽ tạo giá trị vượt người khởi xướng",
+      "interpretation": "Một việc đạt độ chín không còn phụ thuộc hoàn toàn vào người nghĩ ra nó. Cách làm đã rõ, người khác có thể tiếp nhận và kết quả tiếp tục nuôi thêm năng lực hoặc cơ hội mới. Khi bạn xây được nền để giá trị tự lan qua nhiều người, dự định đã vượt khỏi một thành tích cá nhân."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "2.0"
+  }
+}

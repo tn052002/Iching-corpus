@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến nguồn lực đang có thành giá trị tạo thu nhập thật",
+    "coreMeaning": "Tiền không tăng giá trị chỉ vì được gom thêm; điều quan trọng là công sức, kỹ năng và nguồn lực hiện có được chuyển thành ích lợi mà người khác sẵn lòng trao đổi. Hãy phân biệt phần thật sự tạo thu nhập với phần chỉ làm hình thức lớn hơn. Một cách vận hành tốt biết kết nối giá trị, chi phí, dòng tiền và nghĩa vụ thành vòng quay có thực chất.",
+    "shadow": "Đổi tên sản phẩm, tăng quy mô hoặc chạy theo doanh thu bề mặt không sửa được một cách làm thiếu giá trị. Ngược lại, thứ có ích vẫn có thể không tạo ra tiền nếu không đến đúng người, điều khoản không rõ hoặc dòng tiền không gánh nổi nghĩa vụ. Nguồn lực bị hao khi hình thức đi trước công dụng.",
+    "distilledWisdom": "Tiền bền hơn khi nó đi qua một giá trị có thật và vận hành được."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dọn phần hao phí trước khi tìm thêm tiền",
+      "interpretation": "Một khoản chi, cách định giá hoặc thói quen làm việc từng hợp lý có thể nay chỉ tiêu tốn nguồn lực mà không còn tạo ích lợi. Nhận rõ phần cặn này giúp bạn giữ tiền và công sức cho điều có công dụng thật. Thêm nguồn thu không bù được một cơ chế liên tục làm thất thoát giá trị."
+    },
+    {
+      "position": 2,
+      "title": "Giá trị thật không cần phô thành công quá mức",
+      "interpretation": "Khi công việc đáp ứng nhu cầu rõ, thu nhập có căn cứ và nghĩa vụ được thực hiện đều, nền tài chính đã có thực chất. Đừng để sự so sánh hoặc lời mời hào nhoáng khiến bạn bỏ cách tạo giá trị mình hiểu rõ. Bảo vệ phần vận hành tốt quan trọng hơn việc trông lớn hơn người khác."
+    },
+    {
+      "position": 3,
+      "title": "Có giá trị nhưng chưa thu được tiền vẫn là điểm nghẽn",
+      "interpretation": "Một sản phẩm, dịch vụ hoặc phần công sức có thể hữu ích nhưng người cần chưa hiểu, chưa tiếp cận được hoặc điều khoản trao đổi chưa thông. Vấn đề lúc này không nhất thiết nằm ở chất lượng cốt lõi. Cần mở đúng đường từ giá trị đến người nhận và từ thỏa thuận đến dòng tiền."
+    },
+    {
+      "position": 4,
+      "title": "Nghĩa vụ lớn hơn nền tiền sẽ làm vận hành gãy",
+      "interpretation": "Nhận thêm đơn việc, mở rộng chi phí hoặc cam kết thanh toán khi dòng tiền và khả năng thực hiện chưa đủ khiến một việc có giá trị cũng mất chỗ đứng. Quy mô chỉ tốt khi nền vận hành chịu được nó. Trung thực về sức gánh giúp bảo vệ cả thu nhập lẫn quyền lợi của người liên quan."
+    },
+    {
+      "position": 5,
+      "title": "Phối hợp đúng nguồn lực để giá trị được lưu chuyển",
+      "interpretation": "Người giữ quyền quyết về tiền cần biết phần nào phải chi, ai tạo giá trị, điều khoản nào giữ công bằng và giới hạn nào bảo vệ dòng tiền. Không một nguồn lực riêng lẻ thay thế được sự phối hợp ấy. Dùng tiền đúng vai trò giúp công sức của nhiều phía gặp nhau và tạo ích lợi chung."
+    },
+    {
+      "position": 6,
+      "title": "Biết tạo giá trị quan trọng hơn chỉ biết tích lũy",
+      "interpretation": "Năng lực tài chính trưởng thành không chỉ nằm ở số tiền đang giữ. Nó thể hiện ở khả năng biến nguồn lực thành công dụng, thực hiện nghĩa vụ đúng mức và duy trì một cách trao đổi không làm bên nào kiệt quệ. Khi tiền nuôi được giá trị thật, tăng trưởng không còn chỉ là con số bề mặt."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "2.0"
+  }
+}

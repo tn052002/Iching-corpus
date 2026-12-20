@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến hiểu biết chăm sóc mình thành một nhịp sống có ích",
+    "coreMeaning": "Kiến thức về nghỉ ngơi, vận động hay giới hạn chỉ tạo giá trị khi đi vào lịch sống và giúp bạn phân bổ sức hợp lý hơn. Hãy xem các yếu tố đang hỗ trợ hay cản nhau: giờ làm, khoảng nghỉ, nghĩa vụ và khả năng hồi sức. Một nếp sống tốt không cần hào nhoáng; nó cần đủ thực tế để cơ thể và tinh thần có chỗ được nâng đỡ.",
+    "shadow": "Đổi công cụ, mục tiêu hoặc hình thức sinh hoạt không giúp ích nếu nhịp cũ vẫn lấy hết thời gian nghỉ. Bạn cũng có thể biết điều phù hợp nhưng không đưa được vào ngày thường, hoặc nhận mức gắng sức vượt nền hồi phục. Khi chăm sóc bản thân thành cuộc chứng minh ý chí, hình thức đã lấn át công dụng.",
+    "distilledWisdom": "Một nếp chăm sóc có giá trị khi nhiều phần đời sống cùng nâng đỡ sức của bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bỏ thói quen đang chiếm mất chỗ hồi sức",
+      "interpretation": "Một nếp thức khuya, nhận việc không giới hạn hoặc nghỉ mà vẫn giữ đầu óc trong công việc có thể đã thành điều bình thường. Nhìn ra phần cặn ấy giúp bạn dọn chỗ cho giấc nghỉ và nhịp sinh hoạt thực sự có ích. Quen lâu không đồng nghĩa còn phù hợp."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nếp đang giúp bạn duy trì sức ổn định",
+      "interpretation": "Khi một lịch ngủ, mức vận động hoặc cách phân sức phù hợp với đời sống thật và có thể duy trì, bạn không cần liên tục đổi theo tiêu chuẩn của người khác. Hãy bảo vệ phần có thực chất khỏi sự so sánh và những mục tiêu quá mức. Tính đều đặn đáng giá hơn vẻ quyết liệt nhất thời."
+    },
+    {
+      "position": 3,
+      "title": "Biết điều có ích nhưng chưa xếp được vào đời sống",
+      "interpretation": "Bạn có thể hiểu mình cần nghỉ hoặc giảm sức ép nhưng lịch làm, nghĩa vụ và cách trao đổi với người liên quan vẫn không để lại chỗ. Điểm nghẽn nằm ở khả năng đưa hiểu biết vào ngày thường. Một lựa chọn tốt cần thời gian và giới hạn thực tế để được thực hiện."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để mức gắng sức vượt nền hồi phục",
+      "interpretation": "Khi trách nhiệm, cường độ và thời gian thức kéo dài vượt quá khoảng nghỉ bạn có, ý chí khó thay thế được nền hồi sức. Tiếp tục chồng thêm mục tiêu khiến toàn bộ nếp sống mất cân bằng. Trung thực về sức gánh giúp bạn sắp lại việc và giữ phần năng lượng cần cho đời sống."
+    },
+    {
+      "position": 5,
+      "title": "Kết hợp đúng các phần mới tạo thành nhịp bền",
+      "interpretation": "Sức khỏe trong đời thường không dựa vào một thói quen đơn lẻ. Công việc, nghỉ ngơi, vận động, quan hệ và khoảng lặng cần được sắp để không phần nào liên tục phá phần còn lại. Biết lắng nghe giới hạn và phân bổ sức khiến những lựa chọn tốt hỗ trợ nhau thay vì tranh chỗ."
+    },
+    {
+      "position": 6,
+      "title": "Sức bền đã chín không cần ép mình liên tục",
+      "interpretation": "Khả năng dùng sức trưởng thành thể hiện ở việc biết lúc nào nên tiến, lúc nào cần nghỉ và cách giữ nhịp mà không tự phán xét. Bạn không phải chứng minh sức mạnh bằng chịu đựng. Khi kỷ luật phục vụ sự hồi sức và đời sống rộng hơn, nó mới trở thành nguồn nuôi dưỡng."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,13 +1,13 @@
-# vi-v2.0 · Bàn giao sau quẻ 49
+# vi-v2.0 · Bàn giao sau quẻ 50
 
-Đã hoàn thành Trạch Hỏa Cách ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=49`; tiến độ 49/64. Hàng đợi vẫn bật, không có `pauseAfter`.
+Đã hoàn thành Hỏa Phong Đỉnh ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=50`; tiến độ 50/64. Hàng đợi vẫn bật, không có `pauseAfter`.
 
-Rà G1–G10 đạt. Trục chung là thay đổi sâu chỉ chính đáng khi cách cũ không còn đáp ứng hoàn cảnh, đồng thời phải có đúng thời, chuẩn bị và lòng tin. Sáu hào giữ riêng đã thấy vấn đề nhưng chưa đủ phương án; đủ điều kiện phải bắt đầu; phân biệt một lần bất mãn với mẫu hình lặp lại; uy tín tạo sự tự nguyện cùng đổi; thay đổi thật hiện trong hành vi; và trật tự mới cần được giữ ổn định.
+Rà G1–G10 đạt. Trục chung là biến nguồn lực, kinh nghiệm và khả năng hiện có thành giá trị hữu ích thay vì chỉ tích lũy hoặc đổi hình thức. Sáu hào giữ riêng bỏ phần cũ đã hết công dụng; bảo vệ thực chất; mở đường để giá trị đến nơi cần dùng; không nhận quy mô vượt nền; phối hợp đúng người và nguồn lực; và tinh luyện năng lực thành sự nuôi dưỡng rộng hơn.
 
-Các cặp dễ lẫn đã được tách theo cơ cấu, vai trò, quyền hạn, tiêu chuẩn và uy tín/vận hành nguồn thu, định giá, dòng tiền, điều khoản và nghĩa vụ; sự tự nguyện, cam kết, ranh giới và cách đối xử đôi bên/nếp chung, vai vế, quyền quyết, phân việc và chăm nom; giả định, phương án, người làm, nguồn lực, quyền quyết và tiêu chí/tuyến, lịch, giấy tờ, chỗ ở, nghĩa vụ rời đi và hòa nhập. Sức khỏe chỉ nói lịch nghỉ, mức gắng sức, năng lượng, giới hạn và nhịp sống; không suy bệnh, chẩn đoán, kê đơn, hướng dẫn điều trị, hứa hồi phục hoặc trì hoãn hỗ trợ phù hợp. Tiền tài không chỉ dẫn đầu tư.
+Các cặp dễ lẫn đã được tách theo năng lực, kết quả, quyền hạn, phối hợp và phát triển người/giá trị trao đổi, chi phí, thu nhập, dòng tiền, điều khoản và nghĩa vụ; tin cậy, cam kết, ranh giới, ngôn ngữ và sự nuôi dưỡng đôi bên/nếp chung, phân việc, vai vế, chăm nom và tự chủ; giả định, người làm, nguồn lực, quyền hạn, bàn giao và vận hành/giấy tờ, phương tiện, lịch, chỗ ở, nghĩa vụ rời đi và hòa nhập. Sức khỏe chỉ nói lịch sống, mức gắng sức, khoảng nghỉ, năng lượng, giới hạn và hồi sức; không suy bệnh, chẩn đoán, kê đơn, hướng dẫn điều trị, hứa hồi phục hoặc trì hoãn hỗ trợ phù hợp. Tiền tài không chỉ dẫn đầu tư.
 
-Cách được phân biệt với Quải 43 vì Quải nhấn nói rõ và xử lý điều không thể tiếp tục che giấu, còn Cách nhấn thay hình thức hoặc trật tự khi cách cũ hết phù hợp; khác Cổ 18 vì Cổ sửa phần đã hư để phục hồi vận hành; khác Phục 24 vì Phục trở về điều chân thực sau lệch hướng; và khác Đỉnh 50 vì Đỉnh nhấn chuyển hóa điều đang có thành giá trị sâu hơn, không lấy chính danh, thời điểm và độ ổn định của cuộc cải đổi làm trục.
+Đỉnh được phân biệt với Cách 49 vì Cách xét lúc trật tự cũ cần đổi và chính danh của cuộc đổi, còn Đỉnh xét điều được tạo ra sau đó; khác Tỉnh 48 vì Tỉnh giữ nguồn nuôi dưỡng và cơ chế tiếp cận nguồn, còn Đỉnh phối hợp nguyên liệu để chuyển hóa; khác Ích 42 vì Ích nhấn tăng và chia sẻ phần có lợi; khác Tiểu Súc 9 vì Tiểu Súc tích lũy và điều chỉnh nhỏ để tạo nền.
 
-Đã kiểm tra cấu trúc theo `editorial/vi-v2.0/output-schema.json`: `locale=vi`, `source.editorialVersion=2.0`, thứ tự hào 1–6, metadata nguồn và không có đoạn trùng nguyên văn đều đạt. Toàn bộ 21 unit test đạt. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=50`.
+Đã kiểm tra cấu trúc theo `editorial/vi-v2.0/output-schema.json`: `locale=vi`, `source.editorialVersion=2.0`, thứ tự hào 1–6, metadata nguồn và không có đoạn trùng nguyên văn đều đạt. Toàn bộ 21 unit test đạt. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=51`.
 
-Tiếp theo: quẻ 50 · Hỏa Phong Đỉnh. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; giữ trọng tâm chuyển hóa điều đang có thành giá trị sâu hơn thay vì chỉ tích lũy hoặc thay hình thức. Không tự đặt mốc dừng và không sửa `corpus/vi`.
+Tiếp theo: quẻ 51 · Thuần Chấn. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; giữ trọng tâm phản ứng trước biến động đột ngột mà không để nỗi sợ chiếm quyền phán đoán. Không tự đặt mốc dừng và không sửa `corpus/vi`.
