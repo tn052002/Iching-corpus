@@ -1,0 +1,23 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Ranh giới rõ giúp tình cảm còn chỗ để thở",
+    "coreMeaning": "Gần gũi không có nghĩa hai người phải chia sẻ mọi thời gian, suy nghĩ và lựa chọn. Tiết nhắc mỗi người nói rõ điều mình sẵn lòng trao, điều cần được tôn trọng và trách nhiệm đi cùng cam kết. Ranh giới đúng không làm tình yêu lạnh đi; nó ngăn quan tâm trượt thành kiểm soát và giúp sự gắn bó được nuôi bằng tự nguyện.",
+    "shadow": "Đặt quá nhiều luật lệ, phép thử hoặc điều kiện có thể biến tình yêu thành nơi luôn phải chứng minh mình xứng đáng. Nhưng né mọi cam kết dưới danh nghĩa tự do cũng khiến người kia phải sống trong mập mờ. Ranh giới lành mạnh bảo vệ cả hai, không phải công cụ để một người nắm quyền.",
+    "distilledWisdom": "Tình cảm bền khi gần gũi và tự do không phải triệt tiêu nhau."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Chưa rõ lòng nhau, khoan thúc một lời cam kết", "interpretation": "Sự gần gũi ban đầu chưa cho biết hai người muốn điều giống nhau hay có thể giữ trách nhiệm đến đâu. Tạm chưa bước tiếp khi ý định và giới hạn còn mơ hồ giúp tránh một lời hứa được nói vì áp lực. Sự dè dặt có ích phải mở đường cho hiểu biết, không biến thành trò giữ khoảng cách để người kia theo đuổi."},
+    {"position": 2, "title": "Đừng để phòng bị ngăn một cuộc nói thật", "interpretation": "Khi đã đủ tin cậy để nói rõ mong muốn, tiếp tục im lặng vì sợ bị từ chối chỉ kéo dài việc cả hai đoán ý. Bảo vệ mình không đồng nghĩa đóng mọi cánh cửa. Một cuộc trò chuyện đúng lúc cho phép hai người biết ranh giới có thể gặp nhau ở đâu và tôn trọng câu trả lời thực tế."},
+    {"position": 3, "title": "Thiếu ranh giới khiến yêu thương thành đòi hỏi", "interpretation": "Khi một người muốn được biết mọi chuyện, có mặt trong mọi lựa chọn hoặc nhận phản hồi ngay theo ý mình, sự gắn bó dễ trở thành áp lực. Đến lúc hụt hẫng, chỉ trách người kia vô tâm sẽ bỏ qua phần giới hạn đã bị xóa. Nhận ra điều ấy là cơ hội trả lại quyền tự quyết cho cả hai."},
+    {"position": 4, "title": "Ranh giới tự nhiên làm hai người bớt phòng thủ", "interpretation": "Khi thời gian riêng, cách giữ liên lạc và điều không được xâm phạm đã được tôn trọng đều đặn, hai người không phải liên tục thương lượng từ đầu. Giới hạn lúc này trở thành nền cho sự yên tâm, không phải bức tường. Nó vẫn cần thay đổi khi hoàn cảnh đổi, nhưng không bị bẻ cong chỉ để tránh một cuộc bất đồng."},
+    {"position": 5, "title": "Giới hạn tử tế bắt đầu từ sự tự nguyện", "interpretation": "Một thỏa thuận trong tình cảm dễ được giữ khi cả hai hiểu ích lợi, có quyền góp ý và thấy người đề nghị cũng sống theo điều đó. Sự chừng mực không nằm ở việc ai nhịn nhiều hơn. Nó nằm ở khả năng bảo vệ lòng tin, thời gian và phẩm giá của mỗi người mà không dùng tình yêu để ép buộc."},
+    {"position": 6, "title": "Luật lệ khắc nghiệt sẽ làm tình yêu nghẹt thở", "interpretation": "Những điều cấm đoán, kiểm tra hoặc trừng phạt kéo dài có thể tạo vẻ chung thủy nhưng làm mất sự tự nguyện bên trong. Nếu một người luôn phải sợ vi phạm tiêu chuẩn do người kia đặt ra, ranh giới đã biến thành quyền kiểm soát. Điều cần sửa không phải mức vâng lời, mà là cách hai người đối xử với tự do của nhau."}
+  ],
+  "source": {"file": "60-thuy-trach-tiet.json", "reflectionQuestionId": 60, "editorialVersion": "2.0"}
+}

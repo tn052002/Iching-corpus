@@ -1,0 +1,23 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giới hạn phạm vi để việc học đi vào chiều sâu",
+    "coreMeaning": "Thời gian học và khả năng tập trung đều có hạn, trong khi tài liệu và kỹ năng muốn theo đuổi luôn có thể nhiều thêm. Tiết nhắc bạn chọn một phạm vi đủ rõ, giữ nhịp luyện tập vừa sức và biết tiêu chuẩn nào cho thấy mình đã hiểu. Giới hạn đúng không cản sự tò mò; nó giúp kiến thức nối thành năng lực thay vì nằm rời rạc.",
+    "shadow": "Một lịch học kín và tiêu chuẩn hoàn hảo có thể biến kỷ luật thành nỗi sợ sai, khiến bạn chỉ làm phần chắc chắn. Ngược lại, học tùy hứng không có phạm vi dễ tạo cảm giác biết nhiều mà không kiểm chứng được gì. Cả hai đều đặt hình thức học lên trên sự hiểu.",
+    "distilledWisdom": "Học ít điều đến nơi còn mở rộng năng lực hơn theo quá nhiều hướng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Chưa rõ mục tiêu, khoan mở thêm tài liệu", "interpretation": "Một nguồn học mới chỉ hữu ích khi bạn biết câu hỏi mình cần giải, phần kiến thức đang thiếu và cách kiểm chứng sự hiểu. Tạm chưa mở rộng khi phạm vi còn mơ hồ giúp tránh tích lũy tài liệu thay cho học thật. Sự dè dặt phải dẫn đến mục tiêu rõ hơn, không phải trì hoãn việc bắt đầu mãi mãi."},
+    {"position": 2, "title": "Đừng chuẩn bị mãi để né một lần thử sức", "interpretation": "Khi đã học đủ phần căn bản và có tiêu chí đánh giá, tiếp tục đọc mà không làm bài, trình bày hay nhận phản hồi sẽ giữ hiểu biết trong vùng an toàn. Thận trọng chỉ có ích đến lúc nền tối thiểu đã đủ. Sau đó, một lần kiểm chứng thực tế cho biết giới hạn năng lực rõ hơn nhiều vòng chuẩn bị."},
+    {"position": 3, "title": "Học không giới hạn sẽ làm kiến thức rời rạc", "interpretation": "Chuyển liên tục giữa nhiều môn, phương pháp và nguồn giải thích dễ tạo cảm giác tiến nhanh nhưng không phần nào đủ sâu để sử dụng. Khi kết quả không tương xứng thời gian, than thiếu khả năng sẽ che mất vấn đề về phạm vi. Thu hẹp điều đang học giúp công sức tụ lại thành hiểu biết có thể kiểm chứng."},
+    {"position": 4, "title": "Nề nếp vừa sức giúp việc học tự chảy", "interpretation": "Khi thời gian học, phần luyện và lúc nghỉ đã thành nhịp phù hợp, bạn bớt phải thương lượng với bản thân mỗi ngày. Kỷ luật lúc này không chiếm hết đời sống mà bảo vệ một khoảng tập trung đều đặn. Nề nếp tốt vẫn linh hoạt trước thực tế, nhưng không tan đi chỉ vì hứng thú nhất thời thay đổi."},
+    {"position": 5, "title": "Giới hạn rõ làm phản hồi trở nên hữu ích", "interpretation": "Một mục tiêu học tập vừa tầm, tiêu chuẩn minh bạch và phạm vi có thể hoàn thành giúp người học lẫn người hướng dẫn nhìn đúng chỗ cần sửa. Kỷ luật dễ được tiếp nhận khi nó tạo tiến bộ thấy được chứ không chỉ tăng áp lực. Người đặt yêu cầu cũng phải tôn trọng thời gian, năng lực và quyền đặt câu hỏi của người học."},
+    {"position": 6, "title": "Tiêu chuẩn quá cứng sẽ giết mất tò mò", "interpretation": "Nếu mọi sai sót đều bị xem là thất bại và chỉ một cách giải được chấp nhận, người học sẽ tập né rủi ro thay vì tìm hiểu. Một khuôn học khắc nghiệt có thể tạo vẻ chăm chỉ nhưng làm năng lực tự hỏi và tự sửa co lại. Quy tắc cần đổi khi nó bảo vệ thành tích nhiều hơn sự hiểu."}
+  ],
+  "source": {"file": "60-thuy-trach-tiet.json", "reflectionQuestionId": 60, "editorialVersion": "2.0"}
+}

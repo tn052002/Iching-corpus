@@ -1,0 +1,23 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà rõ để không ai phải gánh quá phần",
+    "coreMeaning": "Một mái nhà cần ranh giới về trách nhiệm, thời gian và quyền riêng tư để tình thân không dựa vào sự chịu đựng của một người. Tiết hướng đến những thỏa thuận vừa đủ rõ để mọi người biết phần mình, đồng thời còn chỗ điều chỉnh theo tuổi tác và hoàn cảnh. Nề nếp tốt giữ sự tôn trọng; nó không biến gia đình thành nơi chỉ có phục tùng.",
+    "shadow": "Giữ hòa khí bằng cách cấm nói chuyện khó sẽ khiến bất mãn nằm im dưới nề nếp. Ở chiều khác, một người đặt quá nhiều quy tắc cho cả nhà dễ gọi sự kiểm soát là trách nhiệm. Giới hạn chỉ có giá trị khi bảo vệ người cùng sống, không củng cố quyền của người nói lớn nhất.",
+    "distilledWisdom": "Nếp nhà bền khi trách nhiệm rõ mà mỗi người vẫn có tiếng nói."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Chưa hiểu đủ, khoan đưa chuyện ra cả nhà", "interpretation": "Một bất đồng nhỏ có thể bị đẩy xa hơn nếu được kể khi thông tin còn thiếu hoặc cảm xúc chưa lắng. Giữ lại lời kết luận lúc này giúp tránh kéo thêm người vào một phía. Sự kín đáo đúng mức phải phục vụ việc hiểu rõ vấn đề, không trở thành cách che chuyện cần được bàn và chịu trách nhiệm."},
+    {"position": 2, "title": "Đừng lấy yên ổn làm cớ trì hoãn đối thoại", "interpretation": "Khi vấn đề về phân việc, quyền riêng tư hoặc cách đối xử đã đủ rõ, tiếp tục im lặng để giữ vẻ hòa thuận sẽ làm người đang gánh nhiều phần thêm cô độc. Thận trọng có lúc phải nhường chỗ cho lời nói đúng lúc. Một cuộc trao đổi tôn trọng có thể làm xáo trộn bề mặt nhưng bảo vệ nếp nhà lâu dài."},
+    {"position": 3, "title": "Không chia giới hạn, trách nhiệm sẽ dồn sai người", "interpretation": "Việc nhà, chăm sóc và những yêu cầu phát sinh dễ mặc nhiên rơi vào người thường nhận làm nếu không có thỏa thuận rõ. Khi họ mệt mỏi hoặc oán trách, đó không chỉ là vấn đề thái độ. Gia đình cần nhìn lại cách phân phần và khả năng từ chối, thay vì tiếp tục ca ngợi sự hy sinh không có điểm dừng."},
+    {"position": 4, "title": "Nếp vừa sức giúp cả nhà vận hành nhẹ hơn", "interpretation": "Khi giờ giấc, phần việc và khoảng riêng đã thành thói quen được mọi người hiểu, ít chuyện phải nhắc đi nhắc lại bằng căng thẳng. Giới hạn tự nhiên tạo sự ổn định mà không lấy mất quyền linh hoạt. Nếp tốt có thể đổi theo hoàn cảnh, nhưng không đổi tùy tiện theo tâm trạng của người có quyền hơn."},
+    {"position": 5, "title": "Người đặt nếp phải sống theo nếp ấy", "interpretation": "Lời nhắc về trách nhiệm chỉ thuyết phục khi người có tiếng nói cũng giữ phần mình, thừa nhận ngoại lệ hợp lý và nghe người chịu tác động. Một giới hạn công bằng giúp mọi thành viên biết mình được bảo vệ chứ không bị trị. Sự gương mẫu làm nề nếp dễ theo hơn nhiều so với uy quyền và phê phán."},
+    {"position": 6, "title": "Gia quy khắc nghiệt chỉ nuôi giấu giếm", "interpretation": "Khi sai sót nhỏ luôn bị phạt nặng, khác biệt bị xem là vô lễ và mọi lựa chọn riêng phải xin phép, người trong nhà sẽ học cách che giấu thay vì sống có trách nhiệm. Nề nếp ấy cần được xem lại dù từng được gọi là truyền thống. Tình thân không trao cho ai quyền kiểm soát đời sống của người khác."}
+  ],
+  "source": {"file": "60-thuy-trach-tiet.json", "reflectionQuestionId": 60, "editorialVersion": "2.0"}
+}

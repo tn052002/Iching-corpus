@@ -1,0 +1,23 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nhịp vừa sức để đời sống còn khoảng thở",
+    "coreMeaning": "Sức lực và sự chú ý không phải nguồn vô hạn. Tiết nhắc bạn đặt giới hạn cho mức gắng sức, thời gian bị công việc chiếm và những yêu cầu làm gián đoạn ngủ, nghỉ, vận động hay khoảng yên. Một nhịp vừa sức không làm đời sống nhỏ lại; nó giữ năng lượng cho nhiều phần cùng tồn tại mà không phần nào phải liên tục trả giá.",
+    "shadow": "Chăm sóc bản thân có thể trượt thành chế độ khắt khe, nơi mỗi lần lệch nhịp đều kéo theo mặc cảm hoặc tự phạt. Nhưng bỏ mọi nề nếp vì sợ bị gò bó cũng khiến thời gian hồi phục luôn bị phần khác lấn át. Giới hạn tốt phải duy trì được trong đời sống thật mà không biến cơ thể thành dự án kiểm soát.",
+    "distilledWisdom": "Điều độ bảo vệ sức lực; khắc nghiệt chỉ đổi một dạng quá tải lấy dạng khác."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nhịp hiện tại chưa vững, khoan tăng cường độ", "interpretation": "Khi giờ ngủ, thời gian nghỉ hoặc mức gắng sức còn thay đổi liên tục, thêm một yêu cầu mới dễ làm nền sinh hoạt rối hơn. Tạm chưa tăng cường độ là cách quan sát khả năng duy trì trong thực tế. Sự thận trọng này không phải sợ vận động hay đổi nếp; nó tạo cơ sở để chọn mức phù hợp hơn."},
+    {"position": 2, "title": "Đừng để giữ sức biến thành né mọi vận động", "interpretation": "Khi một nhịp đã đủ nhẹ, có khoảng nghỉ và phù hợp với điều kiện của mình, chần chừ mãi vì sợ mệt sẽ khiến bạn không biết điều gì thực sự duy trì được. Điều độ không đồng nghĩa bất động. Nó cho phép bạn tham gia đời sống ở mức có thể quan sát, rồi điều chỉnh theo phản hồi thực tế thay vì theo nỗi sợ."},
+    {"position": 3, "title": "Không có điểm dừng, thời gian nghỉ sẽ biến mất", "interpretation": "Công việc, màn hình, giao tiếp và nghĩa vụ dễ lần lượt chiếm phần nghỉ nếu không việc nào có ranh giới. Đến lúc luôn căng hoặc không còn khoảng yên, tiếc nuối một nhịp sống khác vẫn chưa đủ. Điều cần nhìn là yêu cầu nào đang được phép lấn mãi và giới hạn nào phải được lập lại."},
+    {"position": 4, "title": "Nhịp tự nhiên không cần ý chí ép buộc mỗi ngày", "interpretation": "Một nếp ăn, ngủ, nghỉ hay vận động phù hợp dần trở thành phần bình thường của ngày sống, không phải cuộc thử thách liên tục. Sự đều đặn ấy giải phóng sự chú ý cho việc khác và vẫn chừa chỗ cho thay đổi. Nếu mỗi lần giữ nếp đều phải tự trách hoặc cưỡng ép, giới hạn có lẽ chưa thật sự vừa sức."},
+    {"position": 5, "title": "Giới hạn dễ chịu mới có sức sống lâu dài", "interpretation": "Một cách dùng sức đáng giữ khi nó giúp bạn làm việc, kết nối và nghỉ ngơi mà không phần nào luôn bị hy sinh. Sự điều độ không được đo bằng mức chịu đựng cao nhất, mà bằng khả năng trở lại nhịp sau ngày xáo trộn. Nếp sống có chỗ cho niềm vui thường bền hơn chế độ chỉ dựa vào cấm đoán."},
+    {"position": 6, "title": "Kỷ luật khắc nghiệt sẽ tự bào mòn mục đích", "interpretation": "Khi một chế độ khiến bạn luôn thấy thất bại, phải bỏ quan hệ hoặc ép mình vượt giới hạn chỉ để giữ thành tích, kỷ luật đã không còn phục vụ đời sống. Việc sửa nhịp không phải buông xuôi. Đó là trả sự điều độ về đúng vai trò: bảo vệ khả năng sống lâu dài thay vì tạo thêm một nguồn sức ép."}
+  ],
+  "source": {"file": "60-thuy-trach-tiet.json", "reflectionQuestionId": 60, "editorialVersion": "2.0"}
+}
