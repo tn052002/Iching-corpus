@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Muốn làm việc lớn, hãy tổ chức lực lượng cho đúng",
+    "coreMeaning": "Một dự định cần nhiều người chỉ đi được xa khi mục tiêu chung, quyền quyết định và trách nhiệm của từng vai trò được xác lập. Người khởi xướng phải chọn người theo năng lực, giữ nguyên tắc nhất quán và đứng ra nhận phần hậu quả từ quyết định của mình. Tập hợp được đông người mới là khởi đầu; biến sức lực ấy thành kết quả chính đáng mới là năng lực dẫn dắt.",
+    "shadow": "Khí thế ban đầu dễ khiến một nhóm tưởng rằng quyết tâm có thể bù cho vai trò mơ hồ và năng lực còn thiếu. Người trung thành được giao việc vượt sức, phản biện bị xem là cản trở, còn tiến độ trở thành lý do để đi tiếp. Khi dự định thất bại, trách nhiệm vì thế cũng không còn ai nhận rõ.",
+    "distilledWisdom": "Sức mạnh chung chỉ hữu ích khi được tổ chức bởi người biết chịu trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đặt luật làm việc trước khi bắt đầu dự định",
+      "interpretation": "Trước khi huy động người và nguồn lực, cần làm rõ mục tiêu, quyền quyết định, cách phối hợp và điều kiện dừng. Quy tắc hợp lý giúp nhóm hành động cùng hướng; luật thay đổi theo ý người khởi xướng chỉ làm sự nhiệt tình biến thành đối phó. Nền tổ chức yếu sẽ làm cả ý tưởng tốt trở nên nguy hiểm."
+    },
+    {
+      "position": 2,
+      "title": "Người dẫn việc phải có mặt khi khó khăn",
+      "interpretation": "Người đứng đầu không chỉ chia phần rồi chờ người khác mang kết quả về. Họ cần nghe người trực tiếp làm, tháo vướng trong phạm vi của mình và nhận trách nhiệm cho lựa chọn đã chốt. Lòng tin của nhóm đến từ cách người dẫn việc cùng gánh áp lực, không từ lời kêu gọi quyết tâm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao điểm sống còn cho người chưa đủ sức",
+      "interpretation": "Một vai trò then chốt được giao vì thân quen, tiện tay hoặc thiếu người có thể kéo cả dự định xuống. Trao cơ hội cần đi cùng phạm vi và hỗ trợ phù hợp; giao trách nhiệm vượt năng lực là chuyển rủi ro sang người khác. Kế hoạch nghiêm túc phải nhìn thẳng vào chỗ đội ngũ còn thiếu."
+    },
+    {
+      "position": 4,
+      "title": "Rút đúng lúc để giữ lực lượng còn lại",
+      "interpretation": "Khi nguồn lực không đủ hoặc điều kiện cốt lõi đã thay đổi, tiếp tục chỉ để chứng minh kế hoạch đúng sẽ làm tổn thất lan rộng. Thu hẹp, tạm dừng hoặc đổi đường có thể giữ được người, tiền và khả năng làm lại. Rút lui có trách nhiệm khác với bỏ mặc hậu quả cho người cùng làm."
+    },
+    {
+      "position": 5,
+      "title": "Dùng đúng người cho đúng phần việc",
+      "interpretation": "Sự nhiệt tình không thay thế chuyên môn, còn lòng trung thành không bảo đảm khả năng phán đoán. Hãy giao từng phần theo năng lực và phẩm chất thật, nhất là việc có quyền ảnh hưởng đến nhiều người. Chọn đúng người giúp mục tiêu chung đi trước tình cảm riêng và vị thế của người khởi xướng."
+    },
+    {
+      "position": 6,
+      "title": "Người lập công chưa chắc nên nắm quyền lâu dài",
+      "interpretation": "Một người giỏi xử lý khủng hoảng hoặc đưa dự định qua chặng khó xứng đáng được ghi nhận. Nhưng khả năng giành kết quả không tự chứng minh họ biết xây hệ thống, dùng quyền công bằng hay nuôi năng lực người khác. Quyền lâu dài cần phẩm chất khác với công trạng của một trận đánh."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "2.0"
+  }
+}

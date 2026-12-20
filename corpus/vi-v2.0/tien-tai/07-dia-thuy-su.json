@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tiền chung cần người quản lý chịu trách nhiệm",
+    "coreMeaning": "Khi nhiều người cùng tạo ra thu nhập, góp tiền hoặc gánh nghĩa vụ, sức mạnh tài chính chỉ hình thành nếu quyền quyết định và trách nhiệm được phân định rõ. Người giữ tiền cần minh bạch, hiểu giới hạn nguồn lực và giải thích được cách sử dụng. Tin cậy không có nghĩa giao toàn quyền; nó cần nguyên tắc mà mọi người liên quan đều có thể kiểm chứng.",
+    "shadow": "Tiền của nhiều người dễ bị xem như nguồn lực không thuộc riêng ai, nên quyết định mạnh tay hơn mà trách nhiệm lại loãng đi. Sự trung thành hoặc nhiệt tình có thể được dùng thay cho năng lực quản lý. Khi kết quả xấu xuất hiện, người ít tiếng nói thường là người phải gánh hậu quả lâu nhất.",
+    "distilledWisdom": "Ai có quyền dùng tiền chung phải chịu trách nhiệm rõ về cách dùng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thống nhất nguyên tắc trước khi gom tiền chung",
+      "interpretation": "Trước khi cùng góp, cùng chi hoặc cùng chịu một nghĩa vụ, cần làm rõ ai được quyết định, khoản nào được dùng và trách nhiệm được chia ra sao. Quy tắc mơ hồ khiến sự tin tưởng ban đầu dễ thành tranh chấp. Kỷ luật tiền bạc phải nhất quán, không thay đổi theo người có tiếng nói lớn hơn."
+    },
+    {
+      "position": 2,
+      "title": "Người giữ tiền phải giữ được lòng tin",
+      "interpretation": "Quản lý nguồn tiền chung đòi hỏi ghi nhận rõ, trao đổi thẳng và nhận trách nhiệm cho quyết định đã đưa ra. Chỉ nói mình có thiện ý là chưa đủ. Người đáng tin biết lắng nghe nhu cầu liên quan, phân biệt khoản cần với khoản muốn và không giấu khó khăn cho đến khi người khác không còn lựa chọn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao dòng tiền cho người thiếu năng lực",
+      "interpretation": "Một người thân thiết hoặc đầy nhiệt tình vẫn có thể không đủ khả năng theo dõi thu chi và nghĩa vụ. Giao quyền vì cả nể làm sai sót của một người trở thành gánh nặng của nhiều người. Trách nhiệm tài chính cần đi cùng năng lực thực tế và giới hạn quyền rõ ràng."
+    },
+    {
+      "position": 4,
+      "title": "Nguồn lực chưa đủ thì dừng mở rộng nghĩa vụ",
+      "interpretation": "Khi tiền vào không theo kịp khoản phải gánh, tiếp tục chi chỉ để bảo vệ kế hoạch cũ sẽ làm mất khả năng xoay xở. Thu hẹp, hoãn hoặc rút khỏi một cam kết không nhất thiết là thất bại. Đó có thể là cách bảo vệ phần thiết yếu và những người cùng chịu trách nhiệm."
+    },
+    {
+      "position": 5,
+      "title": "Giao việc tiền bạc theo năng lực thực tế",
+      "interpretation": "Người kiếm tiền tốt chưa chắc quản lý chi tiêu tốt; người cẩn thận chưa chắc phù hợp với mọi quyết định. Hãy để từng trách nhiệm được giao theo khả năng và phẩm chất cần có. Dùng đúng người giúp nguồn lực phục vụ mục tiêu chung thay vì trở thành phần thưởng cho sự thân cận."
+    },
+    {
+      "position": 6,
+      "title": "Có công kiếm tiền chưa đủ để nắm toàn quyền",
+      "interpretation": "Người từng mang về một khoản lớn hoặc giúp vượt qua lúc thiếu thốn xứng đáng được ghi nhận. Nhưng thành quả ấy không tự trao quyền quyết định lâu dài với tiền của mọi người. Nếu thiếu minh bạch và công bằng, công trạng cũ có thể trở thành lý do để những giới hạn cần thiết bị gạt bỏ."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "2.0"
+  }
+}

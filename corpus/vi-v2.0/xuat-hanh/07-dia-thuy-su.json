@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi xa cần người điều phối biết chịu trách nhiệm",
+    "coreMeaning": "Một chuyến đi chung, cuộc chuyển chỗ ở hay giai đoạn bắt đầu nơi mới cần kế hoạch rõ và trách nhiệm được chia theo khả năng. Người thu xếp nhiều hơn phải lắng nghe những người chịu tác động, nói rõ giới hạn nguồn lực và nhận trách nhiệm cho quyết định của mình. Đến được nơi chưa phải thành công nếu cách đi làm người đồng hành mất tiếng nói hoặc mất lòng tin.",
+    "shadow": "Người quen đường hoặc nắm nhiều nguồn lực dễ tự xem mình có quyền quyết định cả hành trình. Khí thế lên đường cũng có thể che việc chuẩn bị thiếu, giao nhầm người hoặc cố đi tiếp khi điều kiện đã đổi. Một nhóm di chuyển cùng nhau chưa chắc cùng chung lựa chọn nếu chỉ một người được quyền nói.",
+    "distilledWisdom": "Hành trình chung vững khi quyền điều phối đi cùng năng lực và trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thống nhất cách đi trước khi rời nơi quen",
+      "interpretation": "Lộ trình, nguồn lực, phần việc và giới hạn của người đi cùng cần được nói rõ trước lúc khởi hành. Kỷ luật hợp lý giúp mọi người phối hợp khi có thay đổi; mệnh lệnh tùy hứng chỉ làm người khác phụ thuộc. Một hành trình an tâm bắt đầu từ điều mọi người hiểu và tự nguyện nhận phần trách nhiệm."
+    },
+    {
+      "position": 2,
+      "title": "Người dẫn đường phải nghe người đi cùng",
+      "interpretation": "Người hiểu nơi đến hoặc thu xếp nhiều việc có thể giữ vai trò điều phối. Lòng tin chỉ bền khi họ tiếp nhận phản hồi, phân việc hợp lý và chịu trách nhiệm cho lựa chọn đã đưa ra. Biết đường không cho quyền bỏ qua giới hạn, nhu cầu và tiếng nói của những người cùng đi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao chặng quan trọng cho người chưa sẵn sàng",
+      "interpretation": "Một người nhiệt tình nhưng thiếu kinh nghiệm có thể không đủ sức xử lý phần việc ảnh hưởng cả hành trình. Giao trách nhiệm chỉ vì tiện hoặc vì nể nang khiến mọi người phải gánh hậu quả. Vai trò then chốt cần năng lực phù hợp, giới hạn rõ và phương án để không ai bị bỏ mặc."
+    },
+    {
+      "position": 4,
+      "title": "Điều kiện không đủ thì biết đổi lộ trình",
+      "interpretation": "Khi nguồn lực, sức người hoặc hoàn cảnh nơi đến khác dự tính, cố đi tiếp chỉ để giữ kế hoạch cũ có thể làm rủi ro tăng lên. Tạm dừng, quay lại hoặc chọn đường khác là bảo vệ người cùng đi. Rút lui có trách nhiệm còn giữ được khả năng bắt đầu lại khi điều kiện phù hợp hơn."
+    },
+    {
+      "position": 5,
+      "title": "Để đúng người lo đúng phần của hành trình",
+      "interpretation": "Người giỏi thu xếp giấy tờ chưa chắc hiểu nơi đến; người quen địa bàn chưa chắc biết chăm lo nhu cầu chung. Hãy chia việc theo khả năng thật thay vì theo vai vế hay sự hăng hái. Đúng người đúng việc giúp hành trình linh hoạt mà không dồn mọi quyền quyết định vào một chỗ."
+    },
+    {
+      "position": 6,
+      "title": "Đưa mọi người tới nơi chưa đủ để nắm quyền",
+      "interpretation": "Người đã giúp cả nhóm vượt một chặng khó xứng đáng được ghi nhận, nhưng công lao đó không cho họ quyền quyết định cách mọi người phải sống ở nơi mới. Khả năng dẫn đường khác với khả năng xây nếp sống công bằng. Sau khi đến nơi, trách nhiệm và tiếng nói cần được sắp xếp lại."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "2.0"
+  }
+}

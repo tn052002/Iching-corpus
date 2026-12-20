@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học có tổ chức để nỗ lực tạo thành năng lực",
+    "coreMeaning": "Một mục tiêu học tập lớn cần phương pháp, nhịp luyện và người chịu trách nhiệm giữ hướng đi. Dù học một mình hay cùng nhóm, hãy làm rõ tiêu chí, phân phần việc theo năng lực và giữ chỗ cho phản hồi thật. Người hướng dẫn đáng tin không chỉ truyền đạt kiến thức; họ giúp người học hiểu vì sao phải làm, nhận ra sai ở đâu và dần tự học được.",
+    "shadow": "Kỷ luật học tập có thể biến thành tuân lệnh, còn thành tích chung có thể che việc chỉ vài người đang thật sự tiến bộ. Khi người học sợ hỏi, người dẫn dắt sợ nhận sai hoặc vai trò được giao theo sự thân quen, cả nhóm dễ luyện rất nhiều nhưng lặp lại cùng một thiếu sót.",
+    "distilledWisdom": "Kỷ luật học tập phải làm năng lực tăng lên, không chỉ làm mọi người bận rộn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thống nhất cách học trước khi chạy theo tiến độ",
+      "interpretation": "Mục tiêu, tiêu chí hoàn thành và cách nhận phản hồi cần rõ ngay từ đầu. Một lịch học nghiêm nhưng thay đổi tùy hứng chỉ tạo áp lực mà không tạo phương hướng. Kỷ luật có giá trị khi người học hiểu điều đang luyện, biết mình chịu trách nhiệm phần nào và được đánh giá theo tiêu chuẩn nhất quán."
+    },
+    {
+      "position": 2,
+      "title": "Người hướng dẫn phải giữ được lòng tin",
+      "interpretation": "Người dạy hoặc dẫn nhóm đáng tin biết phân việc, lắng nghe chỗ người học mắc và nhận trách nhiệm khi phương pháp không tạo tiến bộ. Kiến thức rộng chưa đủ nếu cách dùng quyền khiến người khác ngại hỏi. Lòng tin lớn lên khi phản hồi công bằng và sai sót được sửa ngay cả từ phía người hướng dẫn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao phần khó cho người chưa đủ nền",
+      "interpretation": "Trao một nhiệm vụ vượt quá kiến thức hiện tại mà không có hỗ trợ dễ tạo kết quả giả hoặc khiến cả nhóm phải sửa lại. Thử thách cần cao hơn mức quen thuộc, nhưng vẫn phải dựa trên nền tảng có thật. Giao đúng độ khó giúp người học trưởng thành thay vì chỉ cố sống sót qua bài."
+    },
+    {
+      "position": 4,
+      "title": "Lùi về phần căn bản khi cách học bế tắc",
+      "interpretation": "Khi luyện nhiều mà lỗi cũ vẫn lặp lại, tiếp tục tăng bài chỉ để giữ tiến độ không phải kiên trì. Dừng lại, thu hẹp phạm vi và học lại phần nền có thể bảo vệ thời gian lẫn niềm tin học tập. Rút khỏi một cách học không hiệu quả là điều chỉnh chiến lược, không phải đầu hàng."
+    },
+    {
+      "position": 5,
+      "title": "Giao đúng vai trò trong việc học chung",
+      "interpretation": "Người nói tự tin chưa chắc hiểu sâu; người làm tốt một phần chưa chắc phù hợp dẫn toàn bộ nhóm. Hãy phân vai theo năng lực đã được kiểm chứng và phẩm chất cần cho việc ấy. Đúng người giúp kiến thức được truyền đạt chính xác, còn sự thân quen không nên quyết định ai có quyền đánh giá người khác."
+    },
+    {
+      "position": 6,
+      "title": "Thành tích cao chưa đủ để dẫn dắt người học",
+      "interpretation": "Một người đạt kết quả tốt có thể giỏi thực hiện nhưng chưa chắc biết giải thích, lắng nghe và đánh giá công bằng. Đừng trao quyền hướng dẫn lâu dài chỉ vì một lần nổi bật. Người dẫn dắt việc học cần cả năng lực chuyên môn lẫn phẩm chất giúp người khác trưởng thành mà không bị làm nhỏ lại."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "2.0"
+  }
+}

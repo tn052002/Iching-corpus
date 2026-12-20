@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tổ chức nhịp sống để sức lực không bị dùng tùy tiện",
+    "coreMeaning": "Sức lực có giới hạn nên cần được phân bổ theo điều thực sự quan trọng. Một nếp sinh hoạt rõ, sự hỗ trợ đáng tin và khả năng điều chỉnh khi quá tải giúp bạn không phải chống đỡ mọi thứ bằng ý chí. Người đồng hành hoặc hướng dẫn chỉ có ích khi tôn trọng trải nghiệm của bạn, hiểu giới hạn vai trò và cùng chịu trách nhiệm về lời mình đưa ra.",
+    "shadow": "Kỷ luật dễ biến thành chế độ cứng nhắc, còn sự tin tưởng dễ thành giao phó toàn bộ quyền quyết định cho một người khác. Nhiệt tình và kết quả ngắn hạn có thể che khuất việc một cách chăm sóc không còn phù hợp với đời sống thật. Khi quyền lựa chọn bị thu hẹp, sức khỏe trở thành cuộc phục tùng thay vì sự tự chăm sóc.",
+    "distilledWisdom": "Nếp chăm sóc tốt phải giữ được cả sức lực lẫn quyền tự quyết của bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đặt nhịp sinh hoạt rõ trước khi tăng sức ép",
+      "interpretation": "Khi giờ nghỉ, mức dùng sức và khoảng hồi phục còn thất thường, thêm mục tiêu chỉ làm đời sống rối hơn. Một nền nếp hợp lý cần rõ, nhất quán và có thể duy trì trong ngày thường. Kỷ luật phục vụ sức khỏe; nó không phải lý do để trừng phạt bản thân mỗi khi lệch kế hoạch."
+    },
+    {
+      "position": 2,
+      "title": "Người hỗ trợ đáng tin biết lắng nghe bạn",
+      "interpretation": "Sự hỗ trợ tốt không chỉ đưa ra yêu cầu rồi để bạn tự gánh hậu quả. Người đáng tin hỏi về điều bạn quan sát được, nói rõ giới hạn hiểu biết và điều chỉnh hướng dẫn khi hoàn cảnh không phù hợp. Chức danh hoặc sự tự tin không thay thế được thái độ trách nhiệm và khả năng lắng nghe."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao sức khỏe cho lời khuyên thiếu căn cứ",
+      "interpretation": "Một người đầy nhiệt tình hoặc từng có trải nghiệm tốt chưa chắc đủ năng lực hướng dẫn người khác. Nếu lời khuyên bỏ qua khác biệt cá nhân, không nói giới hạn hoặc đòi bạn tin tuyệt đối, rủi ro đang bị chuyển sang bạn. Sự tin cậy cần căn cứ, không chỉ cần sức thuyết phục."
+    },
+    {
+      "position": 4,
+      "title": "Giảm nhịp khi sức lực không còn theo kịp",
+      "interpretation": "Khi nếp sống hiện tại liên tục khiến bạn quá tải, cố giữ chỉ vì sợ mất tiến bộ có thể làm khả năng hồi phục yếu thêm. Thu hẹp mục tiêu, đổi nhịp hoặc dừng một yêu cầu là cách bảo vệ nền tảng. Biết lùi trước khi kiệt sức là một phần của kỷ luật."
+    },
+    {
+      "position": 5,
+      "title": "Tìm đúng hỗ trợ cho đúng nhu cầu",
+      "interpretation": "Một cách hỗ trợ hữu ích trong việc này chưa chắc phù hợp với việc khác. Sự nhiệt tình, danh tiếng hay lời giới thiệu không thay thế được năng lực liên quan và giới hạn vai trò rõ ràng. Dùng đúng nguồn hỗ trợ giúp bạn có thêm hiểu biết mà không trao mất quyền quyết định về đời sống của mình."
+    },
+    {
+      "position": 6,
+      "title": "Kết quả ngắn hạn không cho ai quyền kiểm soát",
+      "interpretation": "Một người hoặc một chế độ từng giúp bạn đi qua giai đoạn khó vẫn có thể không phù hợp để chi phối nhịp sống lâu dài. Thành quả trước mắt đáng ghi nhận, nhưng không xóa nhu cầu tự quan sát và lựa chọn. Sự chăm sóc trưởng thành không biến lòng biết ơn thành quyền lực vĩnh viễn."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "2.0"
+  }
+}
