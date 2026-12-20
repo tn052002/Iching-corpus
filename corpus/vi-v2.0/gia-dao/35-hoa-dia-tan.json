@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có tiếng nói hơn thì phải làm nếp nhà công bằng hơn",
+    "coreMeaning": "Khi đóng góp của bạn được gia đình nhìn nhận, tiếng nói và khả năng thu xếp việc chung cũng lớn hơn. Ảnh hưởng ấy đáng quý nếu giúp trách nhiệm rõ, người ít tiếng nói được lắng nghe và cả nhà cùng trưởng thành. Tiến lên trong gia đạo không phải trở thành người quyết định mọi chuyện, mà là dùng sự tín nhiệm để làm nếp chung sáng rõ và bớt lệ thuộc vào một người.",
+    "shadow": "Người gánh nhiều việc dễ biến công lao thành quyền ưu tiên. Bạn có thể nhắc mãi phần mình đã làm, giữ thông tin hoặc khiến người thân phải nghe theo để được giúp đỡ. Gia đình có vẻ yên khi một người nắm hết quyền, nhưng sự yên ấy che nỗi sợ nói thật và làm người khác không học được cách chịu trách nhiệm.",
+    "distilledWisdom": "Uy tín trong nhà trưởng thành khi nó giúp trách nhiệm và tiếng nói được chia công bằng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đóng góp chưa được thấy, đừng biến tận tâm thành trách móc",
+      "interpretation": "Việc bạn âm thầm làm có thể bị xem là đương nhiên, nhưng giận dữ hoặc rút hết sự chăm lo chỉ khiến trách nhiệm chung thêm mơ hồ. Nói rõ phần việc, giới hạn và điều cần người khác cùng gánh sẽ hữu ích hơn kể công. Giữ cách cư xử đúng mực giúp bạn bảo vệ giá trị đóng góp mà không làm tình thân thành món nợ."
+    },
+    {
+      "position": 2,
+      "title": "Có nỗi lo vẫn nên đón nhận sự nâng đỡ",
+      "interpretation": "Một thay đổi trong nhà thường khiến người đang gánh việc lo mọi thứ sẽ lệch khỏi nếp quen. Đừng để nỗi lo biến thành kiểm soát hoặc từ chối mọi cách giúp khác với ý mình. Giữ trao đổi tôn trọng và nhận hỗ trợ từ người đáng tin cho phép trách nhiệm được chia ra mà nếp chung không mất đi điều cốt lõi."
+    },
+    {
+      "position": 3,
+      "title": "Lòng tin trong nhà không đến từ vai vế",
+      "interpretation": "Tuổi tác, thu nhập hay phần việc lớn hơn không tự khiến lời nói của bạn đúng hơn. Người thân tin khi bạn giữ lời, phân việc công bằng và sẵn sàng nghe điều không thuận ý. Khi mọi người dám trao đổi thật mà vẫn cùng gánh việc chung, uy tín đã có nền sâu hơn quyền quyết định dựa trên vai vế."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dùng công lao để giữ quyền trong nhà",
+      "interpretation": "Nếu mọi sự giúp đỡ đều đi kèm quyền can thiệp vào lựa chọn của người khác, sự chăm lo đã thành cách tích lũy ảnh hưởng. Càng sợ mất vị trí trung tâm, bạn càng khó trao lại việc và khiến người thân phụ thuộc. Đóng góp trưởng thành tạo điều kiện để người khác tự đứng vững, không buộc họ phải biết ơn bằng sự phục tùng."
+    },
+    {
+      "position": 5,
+      "title": "Đừng đếm từng phần hơn thiệt trong việc nhà",
+      "interpretation": "Công bằng không phải mọi ngày ai cũng làm đúng một lượng như nhau. Khi trách nhiệm chính đã rõ, có lúc người này cần gánh thêm và lúc khác người kia bù lại. Bớt chấp từng phần nhỏ giúp gia đình xử lý việc quan trọng rộng lượng hơn, nhưng không xóa nhu cầu nói thẳng khi một người liên tục né phần của mình."
+    },
+    {
+      "position": 6,
+      "title": "Dùng ảnh hưởng để tháo đúng việc đang mắc",
+      "interpretation": "Khi cả nhà đã tin tiếng nói của bạn, hãy dùng ảnh hưởng ấy để giải quyết vấn đề cụ thể thuộc trách nhiệm chung. Đừng nhân một việc chưa ổn thành lý do siết thêm mọi quy tắc hoặc quyết thay người khác. Uy tín phục vụ gia đình khi nó làm phần việc rõ hơn, trả lại quyền tự chịu trách nhiệm và khôi phục khả năng nói thật."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "2.0"
+  }
+}

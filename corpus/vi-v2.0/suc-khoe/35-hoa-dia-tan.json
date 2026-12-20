@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhịp sống tốt hơn phải tạo thêm khả năng sống trọn vẹn",
+    "coreMeaning": "Khi một nếp sinh hoạt bắt đầu giúp bạn có nhiều thời gian, sự tỉnh táo hoặc sức để sống hơn, hãy dùng phần rộng ra ấy cho những điều thật sự quan trọng. Tiến bộ không nằm ở việc liên tục nâng chỉ số hay khiến người khác thấy mình kỷ luật. Nó nằm ở khả năng duy trì ăn, ngủ, nghỉ, vận động và công việc trong một nhịp không đòi bạn phải hy sinh đời sống để chứng minh mình khỏe.",
+    "shadow": "Cảm giác đang tiến bộ dễ biến chăm sóc bản thân thành cuộc tích lũy thành tích. Bạn có thể tăng cường độ, khoe kỷ luật hoặc xem nhu cầu nghỉ là dấu hiệu đi lùi. Khi mọi lựa chọn đều phục vụ hình ảnh khỏe hơn, nếp sống tưởng tốt lại làm thế giới của bạn hẹp đi và tạo thêm bất an.",
+    "distilledWisdom": "Nếp sống tốt làm đời sống rộng ra, không biến sức khỏe thành một cuộc hơn thua."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa thấy thay đổi, đừng vội ép cơ thể thêm",
+      "interpretation": "Một nếp ngủ, nghỉ hay vận động mới chưa tạo cảm nhận rõ ngay không có nghĩa bạn phải tăng cường độ. Giữ nhịp phù hợp đủ lâu và quan sát khả năng duy trì trong đời sống thật sẽ cho nhiều thông tin hơn một lần cố sức. Đừng để sốt ruột khiến việc chăm sóc bản thân trở thành cuộc trừng phạt vì chưa đạt kỳ vọng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để lo lắng điều khiển toàn bộ nhịp sống",
+      "interpretation": "Nỗi lo về sức khỏe có thể tồn tại ngay cả khi bạn đang xây lại nếp sinh hoạt. Đừng để nó buộc bạn kiểm soát từng cảm giác, đổi cách liên tục hoặc tách mình khỏi người có thể nâng đỡ. Giữ giờ nghỉ, bữa ăn, vận động và quan hệ đáng tin trong một nhịp đều giúp đời sống không bị nỗi lo chiếm hết."
+    },
+    {
+      "position": 3,
+      "title": "Một nếp sống bền cần được người quanh bạn tôn trọng",
+      "interpretation": "Khả năng giữ giờ nghỉ, khoảng riêng hoặc nhịp vận động thường phụ thuộc một phần vào cách người sống và làm việc cùng phản hồi. Khi nhu cầu được nói rõ và cam kết đôi bên được giữ, bạn không phải liên tục chống lại môi trường để chăm sóc mình. Sự tin cậy ấy tạo nền bền hơn vẻ kỷ luật chỉ dựa vào gồng sức cá nhân."
+    },
+    {
+      "position": 4,
+      "title": "Đừng biến chăm sóc bản thân thành tích lũy thành tích",
+      "interpretation": "Thêm mục tiêu, dữ liệu và cường độ có thể cho cảm giác đang kiểm soát tốt hơn, nhưng cũng dễ khiến bạn sợ mọi ngày lệch kế hoạch. Khi thành tích trở thành thứ phải canh giữ, nghỉ ngơi và niềm vui bị xem là tổn thất. Một nếp sống có ích phải còn chỗ cho điều kiện thay đổi và nhu cầu bình thường của con người."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để từng ngày tốt xấu quyết định hướng chăm sóc",
+      "interpretation": "Cảm nhận và khả năng thực hiện nếp sinh hoạt không giống nhau mỗi ngày. Không cần xem một ngày thuận là bằng chứng đã hoàn hảo, hay một ngày lệch nhịp là thất bại. Khi những phần căn bản vẫn có thể quay lại và điều chỉnh theo điều kiện sống, bạn giữ được hướng dài hơn việc chạy theo từng lần được hay mất nhịp."
+    },
+    {
+      "position": 6,
+      "title": "Dùng phần sức có được cho điều đang cần sửa",
+      "interpretation": "Khi cảm thấy có nhiều sức hơn, đừng lập tức lấp phần rộng ra bằng thêm việc và thêm mục tiêu. Hãy dùng nó để củng cố giờ nghỉ, thu xếp áp lực hoặc sửa một nếp sống đang làm bạn khó duy trì cân bằng. Tiến bộ có ý nghĩa khi giúp đời sống ổn hơn, không khi nó tạo một chuẩn mới buộc bạn phải vượt tiếp."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "2.0"
+  }
+}

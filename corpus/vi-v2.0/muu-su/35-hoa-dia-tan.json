@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dự định có đà phải tạo thêm giá trị, không chỉ thêm quy mô",
+    "coreMeaning": "Khi một dự định bắt đầu được ủng hộ và kết quả đầu tiên trở nên rõ, bạn có cơ hội nhận thêm nguồn lực, trách nhiệm và phạm vi tác động. Đà tiến không tự chứng minh mọi phần mở rộng đều cần thiết. Giữ mục tiêu ban đầu, làm rõ giá trị tạo ra và dùng sự tin cậy mới có để tháo điểm nghẽn thật. Một kế hoạch trưởng thành nhờ phục vụ vấn đề tốt hơn, không nhờ trở nên lớn bằng mọi giá.",
+    "shadow": "Sự chú ý và ủng hộ dễ khiến người khởi xướng đồng nhất mở rộng với thành công. Bạn có thể giữ quyền quyết định, thêm phạm vi để nuôi hình ảnh hoặc xem người dè dặt là vật cản. Kế hoạch càng lớn, nỗi sợ mất vị thế càng dễ thay thế câu hỏi liệu dự định còn tạo ra giá trị như đã hứa.",
+    "distilledWisdom": "Đà tiến đáng dùng để làm giá trị sâu hơn trước khi làm phạm vi lớn hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa được ủng hộ, đừng làm lớn để gây chú ý",
+      "interpretation": "Một dự định chưa được nhìn nhận có thể khiến bạn muốn công bố lớn, tăng phạm vi hoặc tạo vẻ bận rộn để chứng minh nó quan trọng. Sự chú ý không thay thế được bằng chứng. Giữ mục tiêu rõ, hoàn thành một phần có thể kiểm chứng và ghi nhận phản hồi giúp kế hoạch được công nhận nhờ giá trị thật thay vì nhờ tiếng động quanh nó."
+    },
+    {
+      "position": 2,
+      "title": "Có bất an vẫn tiến được nếu giữ người đáng tin",
+      "interpretation": "Khi kế hoạch bắt đầu vượt khỏi phần quen thuộc, người khởi xướng dễ lo mình không kiểm soát hết. Đừng che nỗi lo bằng quyết định vội hoặc ôm mọi việc. Giữ nguyên tắc, trao đổi với cộng sự đáng tin và để bằng chứng sửa giả định giúp dự định nhận được sự nâng đỡ đúng chỗ mà không mất phương hướng."
+    },
+    {
+      "position": 3,
+      "title": "Sự đồng lòng tạo nền mạnh hơn quyền người khởi xướng",
+      "interpretation": "Một kế hoạch có người đứng tên vẫn cần lòng tin của những người làm và chịu tác động. Khi vai trò rõ, cam kết được giữ và phản biện không bị trừng phạt, sự đồng lòng giúp công việc đi xa hơn mệnh lệnh. Dự định bền không vì mọi người phục tùng người khởi xướng, mà vì họ hiểu giá trị và tin cách cùng làm."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dùng đà tiến để gom thêm quyền và nguồn lực",
+      "interpretation": "Kết quả tốt có thể mở cửa cho thêm người, tiền và quyền quyết định. Nếu mọi phần mới chỉ làm người khởi xướng khó bị thay thế, mở rộng đã phục vụ vị thế hơn mục tiêu. Nguồn lực nên đi vào điểm nghẽn có bằng chứng và trách nhiệm phải được phân rõ; tích lũy quyền mà không tăng giá trị chỉ nuôi bất an."
+    },
+    {
+      "position": 5,
+      "title": "Đừng đổi mục tiêu theo từng lời khen chê",
+      "interpretation": "Phản hồi về một dự định cần được xem xét, nhưng không phải sự chú ý nào cũng đáng biến thành hướng mới. Nếu liên tục thêm bớt chỉ để giữ hứng thú của người ngoài, kế hoạch sẽ mất vấn đề cốt lõi. Giữ tiêu chí giá trị rõ giúp bạn phân biệt dữ liệu cần học với được mất danh tiếng chỉ làm quyết định chao đảo."
+    },
+    {
+      "position": 6,
+      "title": "Dùng sức triển khai để giải quyết đúng phần việc",
+      "interpretation": "Khi đã có nguồn lực và ảnh hưởng, hãy tập trung tháo vấn đề thuộc phạm vi kế hoạch đã cam kết. Đừng lấy một thành công làm lý do mở thêm mặt trận chỉ để chứng minh đà tiến còn mạnh. Hoàn tất phần khó, sửa sai và giao trách nhiệm đúng người thường tạo giá trị hơn một vòng mở rộng chưa có nhu cầu rõ."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "2.0"
+  }
+}

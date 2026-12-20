@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Ổn định nơi mới để đóng góp, không chỉ để tiến xa",
+    "coreMeaning": "Khi bạn bắt đầu tìm được chỗ đứng ở nơi mới, những quan hệ, cơ hội và hiểu biết tích lũy sẽ làm đời sống rộng ra. Đừng chỉ dùng sự ổn định ấy làm bệ phóng cho chặng tiếp theo. Hãy học nếp nơi đến, thực hiện nghĩa vụ và góp phần vào môi trường đang đón mình. Xuất hành tiến triển khi bạn không chỉ hiện diện nhiều hơn, mà còn sống có trách nhiệm hơn ở nơi đã chọn.",
+    "shadow": "Được đón nhận ở nơi mới dễ tạo cảm giác mình có thể đi xa và lấy thêm mọi cơ hội. Bạn có thể xem điểm đến như chiến tích, giữ lợi ích cho mình hoặc vội chuyển tiếp để duy trì hình ảnh tiến lên. Hành trình như vậy mở rộng bản đồ nhưng không tạo được một nơi nào đủ lòng tin để thuộc về.",
+    "distilledWisdom": "Đi xa có ý nghĩa khi chỗ đứng mới làm bạn có thêm khả năng đóng góp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa được đón nhận, đừng vội phô bày mình ở nơi mới",
+      "interpretation": "Những ngày đầu tại một nơi khác, kinh nghiệm và thiện ý của bạn có thể chưa được nhìn thấy. Đừng phản ứng bằng cách khoe thành tựu cũ, chê nếp địa phương hoặc thu mình hoàn toàn. Quan sát, giữ lời và hoàn tất những nghĩa vụ nhỏ giúp người nơi đến hiểu bạn qua cách sống thật, không qua nỗ lực giành sự công nhận tức thì."
+    },
+    {
+      "position": 2,
+      "title": "Nỗi lo ở nơi lạ không ngăn bạn hòa nhập",
+      "interpretation": "Đi xa thường đi cùng bất an về đường đi, chỗ ở và cách ứng xử tại nơi đến. Không cần hết lo mới có thể bước vào đời sống mới. Giữ liên hệ với người đáng tin, hỏi người am hiểu địa phương và bám vào thông tin đã kiểm chứng giúp bạn nhận hỗ trợ mà vẫn tự chịu trách nhiệm cho lựa chọn của mình."
+    },
+    {
+      "position": 3,
+      "title": "Chỗ đứng mới được xây bằng lòng tin hằng ngày",
+      "interpretation": "Giấy tờ, vị thế cũ hay khả năng chi trả có thể mở một cánh cửa, nhưng không tự tạo sự thuộc về. Người nơi đến tin khi bạn tôn trọng nếp chung, giữ cam kết và tham gia quan hệ có qua có lại. Sự hòa nhập bền được nâng bởi cách bạn sống cùng người khác, không chỉ bởi quyền được hiện diện."
+    },
+    {
+      "position": 4,
+      "title": "Đừng biến nơi đến thành thứ để khai thác",
+      "interpretation": "Khi đã hiểu đường đi, quan hệ và cơ hội ở một nơi, bạn dễ muốn gom mọi lợi thế trước khi người khác kịp tiếp cận. Cách sống chỉ lấy về sẽ làm chỗ đứng ngày càng bất an dù điều kiện vật chất tốt hơn. Tôn trọng nguồn lực, quy định và người địa phương giúp hành trình không biến nơi đến thành một chiến lợi phẩm."
+    },
+    {
+      "position": 5,
+      "title": "Đừng đánh giá nơi mới qua từng được mất nhỏ",
+      "interpretation": "Một ngày thuận lợi hay một bất tiện không đủ để kết luận nơi đến hoàn toàn phù hợp hoặc sai lầm. Đừng bỏ qua vấn đề thật, nhưng cũng đừng để mỗi so sánh với nơi cũ kéo hướng đi đổi liên tục. Khi mục đích, nghĩa vụ và giới hạn còn rõ, bạn có thể thích nghi rộng lượng mà vẫn giữ quyền điều chỉnh hành trình."
+    },
+    {
+      "position": 6,
+      "title": "Dùng khả năng xoay xở để ổn định nơi đang sống",
+      "interpretation": "Khi đã quen đường và có thêm quan hệ, đừng lập tức biến năng lực di chuyển thành cuộc tìm điểm đến cao hơn. Hãy dùng hiểu biết hiện có để giải quyết chỗ ở, nghĩa vụ và những điểm chưa hòa nhập tại nơi mình đang sống. Đi tiếp chỉ để giữ cảm giác tiến lên có thể khiến bạn rời đi trước khi một chỗ đứng kịp thành hình."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "2.0"
+  }
+}
