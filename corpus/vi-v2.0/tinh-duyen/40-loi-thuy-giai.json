@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Qua căng thẳng, trả lại khoảng thở cho tình cảm",
+    "coreMeaning": "Khi một bất đồng đã dịu xuống, hai người cần nhiều hơn cảm giác nhẹ nhõm tạm thời. Hãy gọi đúng điều từng gây tổn thương, tháo những ràng buộc không còn chính đáng và khôi phục cách đối thoại tôn trọng. Tình cảm được giải tỏa khi cả hai có thể gần nhau mà không phải tiếp tục mang theo vai trò, món nợ hoặc nỗi phòng vệ của giai đoạn cũ.",
+    "shadow": "Sợ làm mất hòa khí dễ khiến bạn xem im lặng là tha thứ và hết cãi nhau là đã giải quyết. Điều chưa được nói rõ sẽ tiếp tục chi phối cách hai người phản ứng, còn lời hứa thay đổi không có hành động chỉ kéo dài vòng lặp cũ.",
+    "distilledWisdom": "Buông chuyện cũ không có nghĩa bỏ qua điều vẫn làm tổn thương nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Vừa làm hòa, đừng vội ép một bước mới",
+      "interpretation": "Sau một giai đoạn căng thẳng, yêu cầu cam kết lớn hoặc khơi lại mọi bất đồng có thể khiến khoảng thở vừa có lập tức biến mất. Giữ nhịp bình thường và quan sát cách hai người đối xử với nhau. Sự yên ổn cần thời gian để thành lòng tin, không cần một màn chứng minh."
+    },
+    {
+      "position": 2,
+      "title": "Gọi đúng nguồn bất ổn giữa hai người",
+      "interpretation": "Một lời hứa bị bỏ quên, ranh giới không được tôn trọng hoặc cách nói chuyện thiếu công bằng cần được nhìn thẳng. Đừng dùng im lặng, thử lòng hay kéo người khác vào để giành lợi thế. Sự ngay thẳng giúp hai người xử lý nguyên nhân thay vì chỉ tranh xem ai có lỗi hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đặc quyền tình cảm phải đi cùng trách nhiệm",
+      "interpretation": "Mong được ưu tiên, được tha thứ hoặc được quyết định thay người kia mà không đáp lại bằng sự quan tâm và giữ lời sẽ làm tình cảm mất cân bằng. Danh phận không tự trao quyền ấy. Muốn được tin cậy, bạn phải để cách cư xử của mình tương xứng với điều đang đòi hỏi."
+    },
+    {
+      "position": 4,
+      "title": "Buông ràng buộc cũ để lòng tin có chỗ trở lại",
+      "interpretation": "Một thói quen kiểm soát, mối dây chưa dứt hoặc cách phòng vệ từng giúp bạn tránh tổn thương có thể đang chặn sự gần gũi. Buông điều không còn phù hợp không bảo đảm tình yêu sẽ theo ý muốn. Nó chỉ tạo điều kiện để lòng tin mới được xây bằng sự tự nguyện."
+    },
+    {
+      "position": 5,
+      "title": "Muốn được tin lại, hãy đổi bằng hành động",
+      "interpretation": "Bạn không thể chỉ yêu cầu người kia bỏ nghi ngờ trong khi cách cư xử của mình vẫn gây bất an. Hãy sửa phần thiếu công bằng, thất hứa hoặc né tránh thuộc về mình. Sự thay đổi chân thành được nhận ra qua những lựa chọn lặp lại, không qua một lời khẳng định rằng chuyện cũ đã qua."
+    },
+    {
+      "position": 6,
+      "title": "Khép nốt điều khiến tổn thương dễ lặp lại",
+      "interpretation": "Một ranh giới chưa rõ hoặc một nguồn can thiệp vẫn còn có thể kéo hai người trở lại bất ổn. Hãy xử lý đúng điều còn khả năng gây hại, nhưng không dùng việc dứt điểm làm cớ kiểm soát hay trừng phạt. Mục tiêu là chấm dứt vòng lặp, không thắng người mình từng muốn gần."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "2.0"
+  }
+}

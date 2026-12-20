@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đường vừa thông, ổn định nơi đến trước khi đi tiếp",
+    "coreMeaning": "Khi một trục trặc trên đường hoặc khó khăn ở nơi mới vừa được tháo gỡ, hãy khôi phục những điều căn bản trước: chỗ ở, nghĩa vụ, liên lạc và nhịp sống. Xử lý phần nguyên nhân còn sót thay vì vội coi hành trình đã suôn sẻ. Việc xuất hành được giải tỏa khi bạn có thể tự xoay xở mà không tiếp tục mang rối ren cũ sang chặng kế tiếp.",
+    "shadow": "Cảm giác thoát khỏi một tình thế khó dễ khiến bạn đổi lộ trình liên tục, đi tiếp quá sớm hoặc bỏ qua điều còn dang dở ở nơi vừa rời. Nếu cách chuẩn bị và ứng xử không đổi, cùng một bất ổn sẽ xuất hiện ở điểm đến khác.",
+    "distilledWisdom": "Đường thông không thay thế việc thu xếp để nơi đến thật sự đứng vững."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Vừa qua trục trặc, đừng vội đi chặng mới",
+      "interpretation": "Sau khi lịch trình hoặc chỗ ở vừa ổn lại, lên đường ngay chỉ để bù tiến độ có thể kéo rối ren sang chặng tiếp theo. Hoàn tất việc đang dang dở và khôi phục khả năng tự xoay xở trước. Một quãng dừng bình thường đôi khi là phần cần thiết nhất của hành trình."
+    },
+    {
+      "position": 2,
+      "title": "Tìm đúng nguồn gây rối ở nơi đến",
+      "interpretation": "Thông tin sai, trách nhiệm chỗ ở không rõ hoặc khác biệt quy ước có thể là nguồn bất ổn thật sự. Kiểm chứng với người am hiểu và xử lý công bằng, không quy mọi khó khăn cho người lạ hay nơi mới. Hòa nhập bắt đầu khi nguyên nhân được nhìn đúng thay vì bị phóng thành định kiến."
+    },
+    {
+      "position": 3,
+      "title": "Thuận lợi nơi mới không cho phép xem nhẹ trách nhiệm",
+      "interpretation": "Có điều kiện, quan hệ hoặc vị thế tốt hơn không trao quyền bỏ qua nếp nơi đến hay đẩy bất tiện sang người khác. Đặc quyền thiếu trách nhiệm dễ làm bạn mất thiện chí xung quanh. Chỗ đứng mới chỉ bền khi cách cư xử tương xứng với sự thuận lợi mình đang nhận."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ thói quen cũ để gây lòng tin nơi mới",
+      "interpretation": "Một cách so sánh mọi thứ với nơi cũ, chỉ bám người quen hoặc tránh giao tiếp có thể ngăn bạn kết nối với người đáng tin ở nơi đến. Buông phần ràng buộc ấy không xóa gốc rễ của bạn. Nó mở chỗ để hiểu quy ước mới và xây quan hệ có qua có lại."
+    },
+    {
+      "position": 5,
+      "title": "Muốn được đón nhận, hãy sửa cách mình ứng xử",
+      "interpretation": "Bạn khó đòi nơi mới hiểu mình nếu vẫn giữ cách giao tiếp, hứa hẹn hoặc sử dụng không gian chung gây bất tiện. Hãy sửa phần thuộc trách nhiệm của mình và để hành động nhất quán lên tiếng. Sự hòa nhập được chứng minh bằng cách sống hằng ngày, không bằng tuyên bố rằng mình đã thích nghi."
+    },
+    {
+      "position": 6,
+      "title": "Khép nốt việc cũ còn kéo hành trình trở lại",
+      "interpretation": "Một nghĩa vụ nơi cũ, giấy tờ chưa hoàn tất hoặc chỗ ở còn thiếu rõ ràng có thể làm hành trình tiếp tục bất ổn. Hãy xử lý đúng phần còn khả năng gây rối và giữ phương án xoay xở thực tế. Dứt điểm là thu xếp trách nhiệm, không phải ép mình kiểm soát mọi điều trên đường."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "2.0"
+  }
+}

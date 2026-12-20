@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gỡ được chỗ khó, củng cố hiểu biết còn lại",
+    "coreMeaning": "Khi một phần khó vừa được hiểu hoặc áp lực học tập vừa giảm, hãy dùng khoảng sáng ấy để củng cố kiến thức và sửa cách học từng gây bế tắc. Đối chiếu điều mình thực sự nắm với điều chỉ vừa làm được một lần. Việc học được giải tỏa khi bạn không còn mang theo lỗ hổng cũ sang bài mới.",
+    "shadow": "Một kết quả tốt dễ khiến bạn tưởng phần khó đã hoàn toàn nằm trong tay. Nếu vội chuyển sang mức cao hơn, giữ cách học đối phó hoặc che chỗ chưa hiểu, sự nhẹ nhõm sẽ ngắn ngủi. Lỗ hổng cũ thường trở lại khi yêu cầu đổi khác.",
+    "distilledWisdom": "Hiểu ra một lần chưa đủ; hãy để hiểu biết trở thành năng lực dùng lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Vừa thông bài, đừng vội nhảy sang phần khó",
+      "interpretation": "Sau khi gỡ được một nút thắt, thêm ngay quá nhiều nội dung mới dễ làm hiểu biết vừa có trở nên mong manh. Hãy tự giải thích lại, luyện vừa đủ và giữ nhịp ổn định. Củng cố không phải học chậm; đó là giúp một lần hiểu đúng trở thành khả năng có thể dùng lại."
+    },
+    {
+      "position": 2,
+      "title": "Tìm đúng chỗ khiến việc học liên tục rối",
+      "interpretation": "Một khái niệm hiểu sai, cách kiểm tra thiếu trung thực hoặc phản hồi mơ hồ có thể là nguồn gây bế tắc. Dùng bằng chứng từ bài làm để sửa đúng phần, không đổ lỗi cho khả năng chung của mình. Việc học tiến lên khi nguyên nhân cụ thể được xử lý công bằng và thẳng thắn."
+    },
+    {
+      "position": 3,
+      "title": "Danh xưng không thay thế được năng lực thật",
+      "interpretation": "Điểm số, chứng nhận hoặc vị trí trong nhóm học sẽ trở thành gánh nặng nếu kiến thức và trách nhiệm không theo kịp. Giữ hình ảnh bằng cách né câu hỏi chỉ làm khoảng trống lộ rõ hơn. Hãy để mức thử thách và sự ghi nhận tương xứng với điều bạn có thể tự giải thích và vận dụng."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ thói quen nhỏ đang chặn phản hồi thật",
+      "interpretation": "Giấu bài chưa hiểu, chỉ học với người luôn đồng ý hoặc bám một phương pháp quen có thể ngăn bạn gặp người hướng dẫn đáng tin. Buông thói quen ấy mở đường cho phản hồi có giá trị. Lòng tin trong học tập hình thành khi bạn cho phép phần chưa biết được nhìn thấy."
+    },
+    {
+      "position": 5,
+      "title": "Nhận phần sai của mình rồi sửa bằng bài làm",
+      "interpretation": "Bạn không thể yêu cầu cách dạy, người học cùng hoặc đề bài thay đổi trong khi vẫn giữ nguyên lỗi thuộc về mình. Hãy sửa cách chuẩn bị, luyện tập hoặc kiểm chứng trước. Một bài làm tốt hơn chứng minh sự thay đổi rõ hơn lời hứa rằng lần sau bạn sẽ học nghiêm túc."
+    },
+    {
+      "position": 6,
+      "title": "Khép nốt lỗ hổng còn làm hiểu biết lung lay",
+      "interpretation": "Một khái niệm nền chưa chắc hoặc bước suy luận vẫn phải đoán có thể kéo khó khăn quay lại. Hãy xác định đúng phần còn yếu, kiểm chứng nó rồi mới xem chặng học đã hoàn tất. Dứt điểm không phải học mọi thứ; đó là xử lý điểm còn thật sự cản năng lực vận dụng."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "2.0"
+  }
+}

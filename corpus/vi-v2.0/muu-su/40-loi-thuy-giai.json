@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nút thắt đã gỡ, khép nguyên nhân trước khi mở rộng",
+    "coreMeaning": "Khi một dự định vừa thoát khỏi trở ngại, hãy đưa việc triển khai trở lại nhịp rõ ràng trước khi tăng phạm vi. Xác định phần nào đã được giải quyết, phần nào còn khả năng gây rối và điều kiện nào cần sửa tận gốc. Kế hoạch chỉ thật sự được giải phóng khi nguồn lực không còn phải liên tục bù cho cùng một vấn đề.",
+    "shadow": "Đà nhẹ nhõm dễ khiến người khởi xướng mở rộng ngay, tuyên bố chiến thắng hoặc giữ nguyên giả định từng gây kẹt. Nếu trách nhiệm, phụ thuộc và cách ra quyết định chưa đổi, kế hoạch sẽ mang nguyên nút thắt cũ vào một quy mô tốn kém hơn.",
+    "distilledWisdom": "Gỡ được trở ngại là lúc sửa cơ chế, không phải lúc quên nguyên nhân."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kế hoạch vừa thông, đừng vội mở rộng phạm vi",
+      "interpretation": "Khi một điểm nghẽn vừa được tháo, thêm ngay mục tiêu, người tham gia hoặc cam kết mới có thể làm dự định rối trở lại. Giữ phạm vi đủ nhỏ để hoàn tất phần dang dở và kiểm chứng nhịp vận hành. Sự bình ổn lúc này tạo dữ liệu đáng tin hơn một bước tiến ồn ào."
+    },
+    {
+      "position": 2,
+      "title": "Xử lý đúng nguyên nhân khiến dự định mắc kẹt",
+      "interpretation": "Một giả định sai, quyền quyết định mơ hồ hoặc lợi ích thiếu công bằng có thể là nguồn gây rối. Dùng bằng chứng để sửa đúng chỗ, không đẩy lỗi cho người yếu thế hay thay đổi bề mặt cho nhanh. Kế hoạch được tháo gỡ khi nguyên nhân thật mất khả năng chi phối."
+    },
+    {
+      "position": 3,
+      "title": "Quyền quyết định phải đi cùng năng lực gánh trách nhiệm",
+      "interpretation": "Nắm nguồn lực, vị trí hoặc tiếng nói lớn hơn mà không chịu trách nhiệm tương xứng sẽ tạo phản kháng và làm kế hoạch dễ bị lợi dụng. Đặc quyền của người khởi xướng không thay thế được năng lực triển khai. Hãy để phạm vi quyền hạn khớp với kết quả và hệ quả bạn thực sự đứng ra gánh."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ chấp nhỏ để đón người đồng hành đáng tin",
+      "interpretation": "Một tính năng yêu thích, cách làm quen hoặc nhu cầu giữ hết quyền có thể đang ngăn người giỏi cùng tham gia. Buông phần không còn thiết yếu giúp dự định nhận được hợp tác thật. Người đáng tin chỉ có chỗ đóng góp khi kế hoạch không còn bị khóa bởi sở thích riêng của người khởi xướng."
+    },
+    {
+      "position": 5,
+      "title": "Người khởi xướng phải tự sửa phần sai trước",
+      "interpretation": "Yêu cầu cộng sự đổi cách làm sẽ thiếu thuyết phục nếu giả định, quyết định hoặc cam kết sai từ phía bạn vẫn được giữ nguyên. Hãy sửa điều thuộc quyền mình và để tiến độ thực chứng minh. Một dự định đổi thật khi hành vi phân nguồn lực và chịu trách nhiệm đã khác, không khi lời giải thích hay hơn."
+    },
+    {
+      "position": 6,
+      "title": "Khép nốt phụ thuộc còn có thể kéo kế hoạch lùi lại",
+      "interpretation": "Một đầu mối chưa cam kết, tiêu chí chưa thống nhất hoặc rủi ro còn bị né tránh có thể khiến nút thắt tái xuất. Hãy xử lý đúng phần còn khả năng gây hại trước khi gọi giai đoạn đã xong. Dứt điểm là làm điều kiện triển khai rõ hơn, không phải loại bỏ mọi bất định."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "2.0"
+  }
+}
