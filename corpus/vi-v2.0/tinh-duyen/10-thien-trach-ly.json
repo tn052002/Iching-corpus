@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết bước đến gần mà không vượt qua ranh giới",
+    "coreMeaning": "Tình cảm cần can đảm để bày tỏ, nhưng mỗi bước đến gần đều phải tính đến sự sẵn sàng và quyền lựa chọn của cả hai. Hãy để cách bạn hỏi, lắng nghe và giữ lời cho thấy sự tôn trọng, nhất là khi vị thế hoặc mức độ gắn bó chưa cân bằng. Đúng mực không phải diễn tròn vai một người yêu lý tưởng, mà là chân thành, hiểu hoàn cảnh và chịu trách nhiệm cho tác động của mình.",
+    "shadow": "Bạn có thể nói lời dịu dàng nhưng phớt lờ một sự từ chối, giữ đủ nghi thức mà không thật sự lắng nghe, hoặc dùng danh nghĩa tình yêu để quyết định thay người kia. Khi hình thức quan tâm che giấu nhu cầu kiểm soát, mỗi bước tiến của mối quan hệ đều làm khoảng cách bên trong lớn hơn.",
+    "distilledWisdom": "Tình cảm chỉ tiến đúng khi sự chân thành đi cùng ranh giới và lựa chọn tự nguyện."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự chân thành không cần những cử chỉ phô trương",
+      "interpretation": "Khi mới tìm hiểu hoặc muốn nối lại gần gũi, một lời nói thật và cách cư xử nhất quán đáng tin hơn màn thể hiện lớn. Phô trương dễ tạo áp lực phải đáp lại trước khi cảm xúc đã rõ. Tình cảm có nền bắt đầu từ điều giản dị mà cả hai đều thoải mái đón nhận."
+    },
+    {
+      "position": 2,
+      "title": "Đừng biến tình yêu thành cuộc tranh giành giá trị",
+      "interpretation": "Nếu mỗi lần bất đồng đều thành cuộc thi xem ai được yêu nhiều hơn, mối quan hệ sẽ mất sự bình thản cần để hiểu nhau. Biết mình cần kiểu gắn kết nào giúp bạn không phải liên tục chứng minh hoặc đòi đối phương chứng minh. Tình cảm vững không cần thắng thua trong từng khoảnh khắc."
+    },
+    {
+      "position": 3,
+      "title": "Đừng hứa điều mình chưa đủ khả năng giữ",
+      "interpretation": "Cảm xúc mạnh có thể khiến bạn tin rằng thiện ý sẽ bù được mọi khác biệt và giới hạn. Nhưng một lời cam kết vượt quá mức sẵn sàng chỉ khiến người kia đặt niềm tin vào điều không có nền. Thành thật về khả năng hiện tại tôn trọng cả tình cảm lẫn tương lai của hai người."
+    },
+    {
+      "position": 4,
+      "title": "Biết sợ tổn thương nhưng vẫn nói điều cần nói",
+      "interpretation": "Mở lòng luôn có rủi ro bị từ chối, hiểu lầm hoặc phải nghe một sự thật khó chịu. Thận trọng giúp bạn chọn cách nói và thời điểm tôn trọng, nhưng không nên trở thành lý do để giữ mọi điều trong im lặng. Can đảm là nói rõ mà vẫn chấp nhận quyền trả lời của người kia."
+    },
+    {
+      "position": 5,
+      "title": "Rõ ràng trong lựa chọn nhưng không ép người đồng ý",
+      "interpretation": "Bạn có quyền xác định điều mình muốn và giới hạn mình không thể bỏ qua. Tuy vậy, sự chắc chắn của bạn không trao quyền buộc đối phương cam kết theo cùng một nhịp. Một quyết định tình cảm trưởng thành phải nghe được ý muốn khác biệt và chấp nhận kết quả không hoàn toàn theo ý mình."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại cách hai người đã đối xử với nhau",
+      "interpretation": "Thời gian bên nhau không tự chứng minh mối quan hệ đang đi đúng. Hãy nhìn vào cách cả hai giữ lời, xử lý bất đồng và tôn trọng lựa chọn riêng. Nhận ra điều đã nuôi dưỡng hoặc làm tổn thương lòng tin giúp bạn biết nên điều chỉnh cách gắn kết, không chỉ giữ nguyên một danh xưng."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp công bằng khi người nhà không còn nghe nhau",
+    "coreMeaning": "Có lúc tình thân vẫn còn nhưng vai vế, im lặng và trách nhiệm lệch khiến các thế hệ không thể gặp nhau. Cố ép hòa khí hoặc dùng quyền uy chỉ làm bế tắc kín hơn. Điều cần giữ là cách đối xử công bằng, tiếng nói của người ít quyền và những trách nhiệm thiết yếu, ngay cả khi cả nhà chưa thể đồng thuận hay gần gũi trở lại.",
+    "shadow": "Gia đình dễ gọi sự phục tùng là yên ấm, hoặc lấy tình thân để buộc một người tiếp tục gánh phần quá sức. Ở phía khác, thất vọng có thể biến thành liên minh chống một thành viên. Khi ai cũng bảo vệ vai của mình mà không nhìn điều đang gây tổn hại, mái nhà còn nguyên nhưng đường trao đổi đã đóng.",
+    "distilledWisdom": "Trong thời nhà không thuận, giữ công bằng quan trọng hơn giữ vẻ ngoài yên ổn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng người thân giữ điều đúng cho cả nhà",
+      "interpretation": "Khi nếp nhà rối, vài người có thể nâng đỡ nhau để giữ trách nhiệm và cách đối xử tử tế. Nhưng sự đồng lòng không được biến thành phe cô lập một thành viên. Người đồng hành đáng quý giúp gia đình nhìn lại việc chung, không dùng nỗi bức xúc để kéo thêm người vào đối đầu."
+    },
+    {
+      "position": 2,
+      "title": "Điều chỉnh cách sống chung mà không tự xóa mình",
+      "interpretation": "Sống cùng người thân đòi hỏi nhường nhịn về nhịp sinh hoạt, vai trò và kỳ vọng. Nhường nhịn không có nghĩa chấp nhận bất công hoặc im lặng trước điều làm mình tổn hại. Thích nghi là tìm cách cùng tồn tại có ranh giới; đánh mất mình là để tình thân thay quyền quyết định của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Ngừng lấy vai vế để che lỗi trong nhà",
+      "interpretation": "Người lớn tuổi, người gánh chính hay người từng hy sinh đều vẫn có thể làm sai. Nếu một lời nói hoặc cách phân chia trách nhiệm gây tổn thương, công lao cũ không xóa hậu quả. Nhận phần đáng hổ thẹn giúp nếp nhà còn khả năng sửa, thay vì buộc người yếu thế tiếp tục im lặng."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ đổi nếp nhà khi có mục tiêu chung rõ",
+      "interpretation": "Thay đổi bắt đầu có cơ sở khi người liên quan cùng thừa nhận vấn đề và hiểu điều gì cần được bảo vệ. Một người nổi giận hoặc một người ra lệnh chưa tạo thành nền tảng chung. Mục tiêu chính đáng giúp việc phân lại vai trò phục vụ cả nhà, không trở thành thắng lợi của một phía."
+    },
+    {
+      "position": 5,
+      "title": "Nhà vừa yên lại càng cần sửa cách sống chung",
+      "interpretation": "Một cuộc nói chuyện êm hoặc giai đoạn ít xung đột chưa đủ chứng minh gia đạo đã thông. Việc nhà, quyền riêng tư và tiếng nói từng bị phân chia lệch vẫn cần được điều chỉnh. Nếu mọi người chỉ mừng vì không còn cãi nhau, nguyên nhân cũ sẽ tiếp tục vận hành dưới lớp hòa khí tạm thời."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra khi người nhà thật sự sẵn sàng gặp lại",
+      "interpretation": "Khoảng cách gia đình có thể thu hẹp khi vai trò, hoàn cảnh hoặc thái độ của những người liên quan đã thay đổi thực tế. Thời gian trôi qua một mình không bảo đảm điều ấy. Giữ nguyên tắc và sự chuẩn bị giúp bạn đón một lối mở mà không vội gọi sự im tiếng là hòa thuận."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "2.0"
+  }
+}

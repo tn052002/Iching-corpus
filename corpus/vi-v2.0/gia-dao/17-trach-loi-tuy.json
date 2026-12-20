@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều chỉnh nếp nhà mà không để một người mất tiếng nói",
+    "coreMeaning": "Gia đình phải thay đổi khi hoàn cảnh, tuổi tác và trách nhiệm của các thành viên đổi khác. Một nếp nhà tốt biết phân lại phần việc, thay cách trò chuyện và dành chỗ cho người đang trưởng thành hoặc già đi. Thuận theo hoàn cảnh không có nghĩa ai yếu thế hơn phải nghe theo; điều cần giữ là sự tôn trọng, công bằng và trách nhiệm với nhau.",
+    "shadow": "Mong giữ hòa khí dễ khiến cả nhà chiều người có vai vế, bỏ qua tiếng nói khó nghe hoặc duy trì một nếp sống đã làm vài người ngột ngạt. Khi phục tùng được gọi là hiếu thuận và im lặng được gọi là đồng lòng, sự gắn bó trở thành áp lực. Một mái nhà yên bề mặt vẫn có thể chứa nhiều bất mãn.",
+    "distilledWisdom": "Nếp nhà được phép đổi để mỗi người còn trách nhiệm, tiếng nói và chỗ thuộc về."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi nếp sinh hoạt nhưng giữ sự công bằng",
+      "interpretation": "Khi việc làm, nơi ở hoặc nhu cầu chăm sóc thay đổi, cách phân công cũ có thể không còn hợp lý. Hãy điều chỉnh giờ giấc và phần việc theo khả năng hiện tại, nhưng đừng mặc nhiên dồn gánh nặng cho người vẫn thường nhường. Nếp mới chỉ tốt khi trách nhiệm rõ và mọi người đều được tôn trọng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chỉ nghe người luôn làm cả nhà vừa ý",
+      "interpretation": "Người ít phản đối thường tạo cảm giác dễ hòa thuận, trong khi người nói ra vấn đề lại bị xem là gây rối. Nhưng tiếng nói khó nghe có thể chỉ đúng phần việc đang lệch hoặc nhu cầu bị bỏ quên. Hãy xét nội dung và trách nhiệm thật, thay vì thưởng cho sự vâng lời rồi xa người dám nói thẳng."
+    },
+    {
+      "position": 3,
+      "title": "Nương tựa để mỗi người dần tự gánh phần mình",
+      "interpretation": "Người thân đáng tin giúp nhau hiểu việc, có thêm khả năng và tự chịu trách nhiệm, không giữ nhau trong vai người cứu với người lệ thuộc. Nếu một người luôn quyết định còn người kia ngày càng mất khả năng tự lo, sự chăm sóc đã lệch. Nâng đỡ đúng làm cả nhà vững hơn khi thiếu một người."
+    },
+    {
+      "position": 4,
+      "title": "Có tiếng nói lớn càng phải nghe người ít quyền",
+      "interpretation": "Người được cả nhà tin cậy dễ xem sự hưởng ứng là quyền quyết định thay mọi người. Ảnh hưởng chỉ đáng quý khi nó bảo vệ công bằng, cho phép phản biện và làm rõ ai chịu tác động. Nếu hòa khí phụ thuộc vào việc không ai dám trái ý một người, đó là phục tùng chứ không phải đồng thuận."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lòng trung thành với điều tốt cho cả nhà",
+      "interpretation": "Một truyền thống hay cách phân vai có thể từng hữu ích nhưng không còn phù hợp với gia đình hiện tại. Điều đáng giữ là sự chăm sóc, chữ tín và công bằng giữa các thế hệ, không phải mọi hình thức cũ. Thay nếp để bảo vệ những giá trị ấy là tiếp nối gia đình, không phải quay lưng với nguồn cội."
+    },
+    {
+      "position": 6,
+      "title": "Tình thân không cần được giữ bằng món nợ",
+      "interpretation": "Công nuôi dưỡng, sự hy sinh và nghĩa vụ có thể gắn người thân lại, nhưng không nên trở thành lý do kiểm soát lựa chọn của nhau. Một người ở gần vì sợ mang tiếng chưa chắc còn thật lòng tham gia vào gia đình. Tình thân bền khi trách nhiệm được nói rõ mà mỗi người vẫn có quyền trưởng thành."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "2.0"
+  }
+}

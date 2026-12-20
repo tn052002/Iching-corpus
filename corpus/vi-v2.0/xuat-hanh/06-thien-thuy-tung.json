@@ -1,0 +1,52 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ quyền lợi nơi xa mà không chống lại mọi khác biệt",
+    "coreMeaning": "Đi xa hoặc sống ở nơi mới dễ phát sinh bất đồng vì quy định, cách ứng xử và kỳ vọng khác nơi quen. Hãy tìm hiểu điều áp dụng thực sự, nói rõ quyền lợi của mình và phân biệt bất công với khác biệt văn hóa hay nếp sống. Mục tiêu là có thể tiếp tục hành trình trong phẩm giá, không phải thắng mọi va chạm.",
+    "shadow": "Khi thấy mình là người ngoài, bạn dễ xem mỗi trở ngại là sự nhắm vào mình hoặc dùng thói quen cũ làm chuẩn duy nhất. Theo đuổi từng cuộc hơn thua có thể làm nơi đến trở nên đối địch, khiến người đi cùng kiệt sức và lấy mất khả năng hòa nhập mà bạn cần.",
+    "distilledWisdom": "Ở nơi mới, biết điều nào phải giữ và điều nào cần học đều là bản lĩnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ hiểu lầm trước khi nơi đến thành đối địch",
+      "interpretation": "Một chỉ dẫn khó hiểu, khác biệt trong giao tiếp hoặc thỏa thuận chưa rõ nên được hỏi lại sớm. Khi chưa biết đó là sai sót, quy định hay cách ứng xử địa phương, vội quy thành ác ý chỉ làm khoảng cách lớn hơn. Sự rõ ràng ban đầu giữ hành trình khỏi một tranh chấp không cần thiết."
+    },
+    {
+      "position": 2,
+      "title": "Rời điểm xung đột khi không còn khả năng đối thoại",
+      "interpretation": "Khi thế lực quá chênh lệch và cuộc đối đầu bắt đầu kéo người đi cùng vào căng thẳng, tiếp tục tranh tại chỗ chưa chắc bảo vệ được điều gì. Tạm rời nơi đó, đổi đầu mối hoặc tìm kênh phù hợp hơn giúp bạn giữ nguồn lực và quyền lựa chọn cho chặng tiếp theo."
+    },
+    {
+      "position": 3,
+      "title": "Giữ phẩm giá nhưng đừng đòi đặc quyền nơi mới",
+      "interpretation": "Bạn có quyền bảo vệ điều đã được cam kết và cách đối xử đúng mực. Nhưng kinh nghiệm, địa vị hay thói quen từ nơi cũ không tự trao quyền đứng ngoài quy tắc chung. Tôn trọng nếp tại chỗ giúp lập trường chính đáng của bạn được nghe rõ hơn."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu nơi đến khác đi thì điều chỉnh cách sống",
+      "interpretation": "Hình dung ban đầu về một vùng đất hoặc chỗ ở mới có thể sai khi bạn trực tiếp trải nghiệm. Bám vào kế hoạch cũ chỉ để chứng minh quyết định rời đi đúng sẽ làm việc hòa nhập khó hơn. Thay đổi lộ trình, kỳ vọng hay cách giao tiếp là đáp lại thực tế đang rõ dần."
+    },
+    {
+      "position": 5,
+      "title": "Dựa vào quy định rõ và kênh phân xử công bằng",
+      "interpretation": "Khi bất đồng ảnh hưởng đến chỗ ở, hành trình hay quyền lợi đã thỏa thuận, cần quay về giấy tờ, quy định và thông tin có thể kiểm chứng. Kênh phân xử đáng tin phải nghe các bên và giải thích cơ sở quyết định. Điều đó giúp khác biệt quyền lực không tự trở thành lẽ phải."
+    },
+    {
+      "position": 6,
+      "title": "Thắng một va chạm có thể làm khó cả hành trình",
+      "interpretation": "Bạn có thể buộc một bên nhượng bộ nhưng đồng thời làm mất đầu mối, sự hợp tác hoặc khả năng sống yên tại nơi đến. Điều đó không có nghĩa phải chấp nhận đối xử sai. Nó đòi bạn cân nhắc phần đời còn lại sau cuộc tranh, không chỉ khoảnh khắc giành phần thắng."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "2.0"
+  }
+}
+

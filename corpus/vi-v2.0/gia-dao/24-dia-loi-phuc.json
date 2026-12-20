@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khôi phục nếp nhà từ một thay đổi chân thành",
+    "coreMeaning": "Khi người trong nhà đã xa nhau hoặc việc chung rơi khỏi nề nếp, đừng cố tái dựng nguyên trạng cũ. Hãy bắt đầu từ điều còn đáng giữ: sự tôn trọng, phần trách nhiệm công bằng và khả năng nói thật mà không làm nhục nhau. Một việc nhỏ được làm đều có thể mở lại đường gần gũi, miễn là cả nhà không lặp lại cách sống đã tạo ra khoảng cách.",
+    "shadow": "Hai chữ gia đình dễ bị dùng để ép mọi người trở lại vai cũ, im lặng trước tổn thương hoặc giữ một bề ngoài yên ổn. Nếu sự hòa thuận đòi một người tiếp tục chịu phần bất công, đó không phải trở về. Nếp nhà chỉ hồi sinh khi cách đối xử thực sự thay đổi.",
+    "distilledWisdom": "Giữ tình thân bằng cách sửa nếp sống, không bằng ép mọi người như trước."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa một việc nhỏ trước khi thành nếp xấu",
+      "interpretation": "Một phần việc chung liên tục bị quên, một lời nói khiến người thân bị xem nhẹ hoặc một bất công vừa xuất hiện nên được nói và sửa sớm. Để lâu, ngoại lệ dễ thành luật ngầm trong nhà. Quay lại ngay lúc sai lệch còn nhỏ giúp mọi người hiểu điều gì không nên lặp lại."
+    },
+    {
+      "position": 2,
+      "title": "Tìm lại điều tốt từng giữ gia đình gần nhau",
+      "interpretation": "Sự trở lại tốt đẹp không bắt đầu từ việc quy lỗi cho ai làm gia đình đổi khác. Nó bắt đầu khi mọi người nhận ra một nếp đáng quý như cùng lắng nghe, cùng gánh việc hoặc giữ lời với nhau. Khôi phục giá trị chung giúp tình thân có chỗ đứng mới, không chỉ gợi lại kỷ niệm cũ."
+    },
+    {
+      "position": 3,
+      "title": "Mâu thuẫn lặp lại cần đổi luật ngầm trong nhà",
+      "interpretation": "Làm hòa nhiều lần vẫn có ý nghĩa, nhưng không đủ nếu cùng một cách phân việc, thiên vị hoặc né tránh tiếp tục tạo xung đột. Mỗi lần trở lại cần giúp cả nhà hiểu rõ hơn điều gì phải đổi. Nếu chỉ yên chuyện trước mắt, vòng cũ sẽ lại bắt đầu."
+    },
+    {
+      "position": 4,
+      "title": "Không theo số đông khi nếp nhà đang sai",
+      "interpretation": "Có lúc bạn là người duy nhất không muốn tiếp tục một cách nói chuyện, phân vai hoặc giữ thể diện đã làm người thân tổn thương. Sự quen thuộc không biến điều ấy thành đúng. Tách mình khỏi nếp sai không có nghĩa từ bỏ gia đình; đó có thể là bước đầu để tình thân trở lại trên nền tôn trọng."
+    },
+    {
+      "position": 5,
+      "title": "Nhận trách nhiệm để người nhà thấy điều đã đổi",
+      "interpretation": "Một lời xin lỗi trong gia đình chỉ mở đầu cho sự sửa chữa. Phần quyết định nằm ở cách bạn chia việc, giữ lời và phản ứng khi bất đồng quay lại. Sự thay đổi chân thành không đòi người thân quên ngay chuyện cũ. Nó tạo bằng chứng mới để lòng tin có thể được xây lại."
+    },
+    {
+      "position": 6,
+      "title": "Đừng giữ vai cũ chỉ vì đã quen lâu năm",
+      "interpretation": "Khi một cách phân quyền, chăm nom hoặc quyết định thay người khác không còn phù hợp, bảo vệ nó bằng truyền thống chỉ làm khoảng cách sâu thêm. Thời gian đã duy trì một nếp không chứng minh nếp ấy đúng. Muốn trở về với tình thân, có lúc mỗi người phải rời khỏi vai trò từng khiến mình xa nhau."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "2.0"
+  }
+}

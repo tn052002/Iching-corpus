@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nơi mới hấp dẫn chưa chắc là nơi nên ở lâu",
+    "coreMeaning": "Một lời mời, điểm đến hay cơ hội chuyển chỗ bất ngờ có thể mở ra trải nghiệm ngoài dự tính. Trước khi để nó quyết định hành trình dài hơn, cần nhìn rõ chỗ ở, trách nhiệm tại nơi đi, khả năng hòa nhập và quyền thay đổi kế hoạch. Ấn tượng ban đầu đáng được khám phá, nhưng không thay thế được sự phù hợp với đời sống thực tế.",
+    "shadow": "Sự mới lạ dễ làm bạn coi nhẹ khác biệt ở nơi đến hoặc phụ thuộc quá nhanh vào một người vừa gặp. Ngược lại, một va chạm ban đầu có thể khiến bạn phủ nhận cả hành trình. Khi cảm xúc tức thời nắm tay lái, bạn dễ đi sâu hoặc quay về trước khi hiểu điều mình đang chọn.",
+    "distilledWisdom": "Hãy để trải nghiệm thật, không phải sức hút ban đầu, quyết định mức gắn bó với nơi mới."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ ranh giới từ thay đổi hành trình đầu tiên",
+      "interpretation": "Một lần bỏ qua lịch trình, để người khác quyết thay hoặc chấp nhận chỗ ở không đúng thỏa thuận dễ tạo thêm những nhượng bộ về sau. Nói rõ giới hạn khi thay đổi còn nhỏ giúp bạn giữ quyền xoay xở ở nơi lạ. Ngoại lệ đầu tiên thường định hình cách cả hành trình được đối xử."
+    },
+    {
+      "position": 2,
+      "title": "Giữ kế hoạch mới trong vòng người trực tiếp đi",
+      "interpretation": "Một chuyến đi hoặc lần chuyển chỗ còn đang hình thành cần được làm rõ với người cùng đi và nơi sẽ đón bạn trước khi công bố rộng. Quá nhiều lời khuyên và kỳ vọng sớm dễ làm mục đích bị kéo lệch. Phạm vi hẹp giúp kiểm tra lịch trình, chỗ ở và trách nhiệm thực tế."
+    },
+    {
+      "position": 3,
+      "title": "Đừng lên đường chỉ vì nơi mới quá cuốn hút",
+      "interpretation": "Bạn có thể rất muốn đi nhưng đồng thời nhận ra giấy tờ, chỗ ở hoặc nghĩa vụ ở nơi cũ chưa được thu xếp. Khi ở lại thì sốt ruột mà đi ngay lại vướng, cần làm rõ điều kiện tối thiểu trước. Mong muốn rời đi không tự biến một hành trình thành lựa chọn phù hợp."
+    },
+    {
+      "position": 4,
+      "title": "Cơ hội đến nơi mới không chờ sự thờ ơ",
+      "interpretation": "Một chỗ ở, lời đón tiếp hay mối liên hệ tại điểm đến có thể mất đi khi bạn không xác nhận và chăm sóc đúng mức. Đến lúc kế hoạch trống chỗ, thúc ép người khác giữ nguyên lời mời chỉ làm giảm thiện chí. Hãy nhận phần chậm trễ của mình và thu xếp lại theo điều kiện hiện có."
+    },
+    {
+      "position": 5,
+      "title": "Chuẩn bị tốt để nhận ra lối mở đúng lúc",
+      "interpretation": "Bạn không thể điều khiển lúc một nơi ở phù hợp, người chỉ đường hay lựa chọn di chuyển thuận tiện xuất hiện. Điều có thể chuẩn bị là giấy tờ, nguồn lực, thông tin và khả năng tự xoay xở. Nền ấy giúp đón một lối mở bất ngờ mà không phải giao toàn bộ hành trình cho may rủi."
+    },
+    {
+      "position": 6,
+      "title": "Rời cuộc gặp tại nơi mới chỉ còn va chạm",
+      "interpretation": "Có những tiếp xúc trên đường hoặc tại chỗ ở mới đi tới lúc hai bên không còn hiểu được nhau. Bạn có thể giới hạn liên hệ, đổi cách sắp xếp hoặc rời đi mà không gây thêm đối đầu. Không phải cuộc gặp nào trong hành trình cũng cần trở thành quan hệ lâu dài để chuyến đi có ý nghĩa."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "2.0"
+  }
+}

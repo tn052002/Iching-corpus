@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ điều cốt lõi khi dự định chưa có đường đi",
+    "coreMeaning": "Có lúc mục tiêu, người cùng làm, nguồn lực và thời điểm không gặp được nhau, nên ý chí riêng không đủ đưa dự định tiến lên. Cưỡng triển khai chỉ tiêu hao những gì còn dùng được. Điều cần giữ là mục đích chính đáng, các giả định đã kiểm chứng và năng lực chuẩn bị, đồng thời dám phân biệt giữa việc chưa đến lúc với một kế hoạch vốn không còn căn cứ.",
+    "shadow": "Bế tắc dễ khiến người khởi xướng hoặc bỏ sạch vì thất vọng, hoặc giữ nguyên kế hoạch chỉ để chứng minh mình đúng. Một nhóm cũng có thể liên kết quanh sự bất mãn thay vì mục tiêu. Khi không ai thừa nhận giả định sai và giới hạn thật, sự kiên trì chỉ kéo dài tuổi thọ của một cấu trúc không vận hành.",
+    "distilledWisdom": "Dự định chưa thể tiến vẫn có thể giữ đúng mục đích và bỏ sai cách làm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ cộng sự cùng hướng về mục tiêu đúng",
+      "interpretation": "Khi việc chưa thuận, người đồng hành đáng tin giúp nhau giữ mục đích và kiểm tra thực tế. Tập hợp chỉ để chống người phản đối hoặc bảo vệ ý tưởng ban đầu sẽ biến nhóm thành phe. Sự đồng lòng có giá trị khi mỗi người dám nói điều dự định cần nghe, không chỉ điều người khởi xướng muốn nghe."
+    },
+    {
+      "position": 2,
+      "title": "Đổi cách triển khai mà không phản bội mục đích",
+      "interpretation": "Phạm vi, thời điểm hoặc vai trò có thể phải thay đổi khi điều kiện chưa phù hợp. Sự thích nghi tốt giữ phần giá trị cốt lõi và bỏ hình thức không còn phục vụ nó. Nếu một lợi ích trước mắt buộc nhóm che thông tin hoặc làm điều trái nguyên tắc, đó không phải lối đi vòng mà là đổi hướng."
+    },
+    {
+      "position": 3,
+      "title": "Thừa nhận giả định sai trước khi nó thành cớ",
+      "interpretation": "Một quyết định thiếu căn cứ, cam kết quá tay hoặc cách phối hợp vụng đều có thể được biện hộ bằng hoàn cảnh. Che lỗi làm dự định mất khả năng học từ thực tế. Nhận phần đáng hổ thẹn không hủy giá trị của mục tiêu; nó giúp nhóm dừng bảo vệ điều sai và sửa cấu trúc triển khai."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ khởi động lại khi điều kiện đã hội đủ",
+      "interpretation": "Một lối mở đáng dùng xuất hiện khi mục tiêu chung, thẩm quyền, người chịu việc và nguồn lực đã có căn cứ rõ. Sự sốt ruột hoặc một lời hứa hỗ trợ chưa tạo thành thời cơ. Hành động dựa trên nền tảng chính đáng giúp thay đổi phục vụ việc chung thay vì trở thành canh bạc của một người."
+    },
+    {
+      "position": 5,
+      "title": "Vừa thoát nghẽn phải sửa cấu trúc từng gây nghẽn",
+      "interpretation": "Một mốc tiến triển hoặc sự ủng hộ mới chỉ giải tỏa áp lực ban đầu. Những giả định chưa kiểm chứng, trách nhiệm mơ hồ và nguồn lực phân bổ sai vẫn cần được xử lý. Nếu nhóm vội mở rộng vì thấy việc chạy lại, dự định dễ quay về đúng cơ chế đã khiến nó bế tắc."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra lối mở khi hoàn cảnh đã đổi thật",
+      "interpretation": "Bế tắc của một dự định có thể kết thúc khi con người, nguồn lực hoặc thời điểm thực sự chuyển biến. Nó không tự hết chỉ vì nhóm đã chờ lâu hay đầu tư nhiều. Chuẩn bị kỹ giúp bạn nhận đúng cơ hội, đồng thời không biến một tín hiệu thuận lợi thành lời hứa chắc chắn về kết quả."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "2.0"
+  }
+}

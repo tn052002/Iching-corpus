@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn rõ nghĩa vụ trước một nguồn tiền bất ngờ",
+    "coreMeaning": "Một khoản thu mới, lời đề nghị làm ăn hay cách kiếm tiền chưa từng nghĩ tới có thể mở rộng lựa chọn của bạn. Giá trị thật của nó chỉ hiện ra khi nguồn tạo tiền, chi phí, quyền lợi và nghĩa vụ đã rõ. Sự hấp dẫn ban đầu đáng để tìm hiểu, nhưng không đủ chứng minh rằng cam kết ấy phù hợp với khả năng tài chính lâu dài.",
+    "shadow": "Cảm giác được tiền tìm đến dễ làm bạn xem nhẹ điều kiện đi kèm. Bạn có thể nhận nghĩa vụ mơ hồ, để một khoản tạm thời nâng mức chi thường xuyên hoặc trao quyền quyết định cho người chưa được kiểm chứng. Nguồn tiền đến nhanh có thể để lại ràng buộc kéo dài.",
+    "distilledWisdom": "Tiền đến bất ngờ chỉ thành cơ hội khi nghĩa vụ của nó vẫn nằm trong sức gánh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chặn một ngoại lệ tiền bạc trước khi thành lệ",
+      "interpretation": "Một lần chi vượt giới hạn, ứng trước không rõ điều kiện hay gánh hộ nghĩa vụ dễ tạo kỳ vọng rằng bạn sẽ tiếp tục làm vậy. Nói rõ mức tiền, thời hạn và phần trách nhiệm ngay từ đầu thường dễ hơn sửa một thỏa thuận đã thành thói quen. Giới hạn nhỏ giữ quyền xoay xở lớn."
+    },
+    {
+      "position": 2,
+      "title": "Thử nguồn thu mới trước khi mở rộng cam kết",
+      "interpretation": "Một cách kiếm tiền mới cần thời gian để lộ chi phí, công sức và mức ổn định thật. Giữ nó ở quy mô đủ quan sát trước khi mời thêm người hoặc nhận nghĩa vụ dài hạn giúp bạn thấy rõ giá trị. Sự chú ý quá sớm dễ biến một thử nghiệm thành cam kết chưa có nền."
+    },
+    {
+      "position": 3,
+      "title": "Khoan nhận lời khi lợi ích và ràng buộc giằng co",
+      "interpretation": "Một đề nghị tiền bạc có thể rất hấp dẫn nhưng lại kéo theo điều kiện khiến bạn không yên tâm. Khi nhận thì vướng mà từ chối lại tiếc, đừng quyết định chỉ để thoát cảm giác lưỡng lự. Tách rõ khoản được hưởng, nghĩa vụ phải gánh và quyền rút lui trước khi đi sâu hơn."
+    },
+    {
+      "position": 4,
+      "title": "Nguồn thu bị bỏ quên không trở lại vì thúc ép",
+      "interpretation": "Một người cùng tạo thu nhập hay thỏa thuận tốt có thể mất đi khi đóng góp của họ bị xem là đương nhiên. Đến lúc khoảng tiền ấy không còn, gây áp lực hoặc tranh phần khó khôi phục được lòng tin. Cần nhìn lại cách lợi ích và trách nhiệm đã được chia trước khi tìm một cơ hội khác."
+    },
+    {
+      "position": 5,
+      "title": "Giữ năng lực tạo tiền để đón đúng dịp",
+      "interpretation": "Không ai điều khiển được lúc nhu cầu, khách hàng hay cơ hội tăng thu nhập xuất hiện. Bạn có thể giữ tay nghề, chữ tín và khả năng thực hiện nghĩa vụ ở trạng thái sẵn sàng. Nền tảng ấy giúp nhận ra dịp phù hợp mà không phải chạy theo mọi lời hứa kiếm tiền đến trước mắt."
+    },
+    {
+      "position": 6,
+      "title": "Dừng thỏa thuận chỉ còn tranh chấp và phòng thủ",
+      "interpretation": "Có những giao dịch hoặc cách góp sức đã tới lúc mỗi cuộc trao đổi chỉ làm bất đồng sâu hơn. Khi không còn nền để tiếp tục, hãy chốt số liệu, nghĩa vụ và phần còn phải bàn giao một cách rõ ràng. Khép lại mà không trả đũa giữ cho mâu thuẫn tiền bạc không kéo sang những phần khác của đời sống."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "2.0"
+  }
+}

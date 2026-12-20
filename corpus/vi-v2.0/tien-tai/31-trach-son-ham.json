@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để sức hút quyết định thay những con số thật",
+    "coreMeaning": "Quyết định về tiền thường chịu ảnh hưởng từ niềm tin, sự hào hứng và cách người khác phản ứng. Lắng nghe giúp bạn hiểu nhu cầu, nghĩa vụ và điều mỗi bên thực sự coi trọng, nhất là khi tiền liên quan đến nhiều người. Sự đồng thuận chỉ đáng tin khi các khoản, thời hạn, trách nhiệm và quyền lựa chọn được nói rõ rồi được tôn trọng trong thực tế.",
+    "shadow": "Một cơ hội tạo thu nhập, lời đề nghị hấp dẫn hoặc cảm giác được người khác tin tưởng có thể khiến bạn cam kết quá nhanh. Khi cảm xúc mạnh thay cho việc nhìn dòng tiền và nghĩa vụ, sự gần gũi dễ che điều khoản mơ hồ, còn mong muốn làm vừa lòng người khác dễ đẩy bạn gánh phần không phù hợp.",
+    "distilledWisdom": "Thiện cảm mở cuộc trao đổi; sự minh bạch và trách nhiệm mới giữ được niềm tin về tiền."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự hào hứng chưa đủ để cam kết tiền bạc",
+      "interpretation": "Một nguồn thu mới, lời hợp tác hoặc mong muốn mua sắm có thể tạo cảm giác phải nắm lấy ngay. Rung động ban đầu chỉ cho thấy điều ấy hấp dẫn, chưa cho biết mình sẽ nhận gì và phải gánh gì. Khi số tiền, thời hạn và nghĩa vụ chưa rõ, cam kết sớm dễ biến thiện cảm thành áp lực."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chi hay nhận lời theo nhịp thúc bên ngoài",
+      "interpretation": "Sự khẩn trương của người khác, không khí đám đông hoặc nỗi sợ bỏ lỡ dễ kéo quyết định tiền bạc đi trước hiểu biết. Phản ứng ấy thường phục vụ cảm xúc tức thời hơn là nhu cầu thật. Khoảng dừng để nhìn nguồn tiền, phần thiết yếu và trách nhiệm kèm theo giúp bạn giữ quyền lựa chọn."
+    },
+    {
+      "position": 3,
+      "title": "Cách kiếm tiền phổ biến chưa chắc phù hợp",
+      "interpretation": "Một mô hình tạo thu nhập đang được ca ngợi có thể khiến bạn chạy theo dù không hợp năng lực, giới hạn hoặc nghĩa vụ hiện tại. Số đông chỉ xác nhận sức hút, không xác nhận tính phù hợp. Điều đáng xét là cách ấy tạo giá trị gì, đòi bạn gánh phần nào và có buộc bạn bỏ nguyên tắc quan trọng hay không."
+    },
+    {
+      "position": 4,
+      "title": "Giữ lời đều đặn tạo nên tín nhiệm tài chính",
+      "interpretation": "Niềm tin về tiền được hình thành từ việc nói rõ, ghi nhận đúng và thực hiện nghĩa vụ như đã thống nhất. Nếu điều khoản đổi theo cảm xúc hoặc theo người đang gây áp lực mạnh nhất, quan hệ dù thân cũng trở nên bất an. Sự nhất quán giúp mỗi bên biết giới hạn, quyền lựa chọn và phần trách nhiệm của mình."
+    },
+    {
+      "position": 5,
+      "title": "Chia sẻ tiền bạc mà không giữ quyền quyết định thay",
+      "interpretation": "Bạn có thể quan tâm tới sự ổn định chung mà vẫn tôn trọng quyền tự chủ của người cùng liên quan. Kiểm soát mọi khoản, đòi giải trình vô hạn hoặc dùng hỗ trợ để đổi lấy quyền chi phối làm niềm tin suy yếu. Sự phối hợp trưởng thành nói rõ phần chung, phần riêng và trách nhiệm đi cùng mỗi lựa chọn."
+    },
+    {
+      "position": 6,
+      "title": "Lời hứa hấp dẫn phải khớp với nghĩa vụ thật",
+      "interpretation": "Cách trình bày khéo có thể khiến một khoản thu hay thỏa thuận nghe chắc chắn hơn thực tế. Tin vào giọng điệu mà bỏ qua điều kiện, lịch thực hiện và cách bên kia từng giữ lời dễ làm bạn đánh giá sai. Sự chân thành về tiền được nhận ra qua thông tin rõ và hành vi nhất quán, không qua sức hút của lời mời."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "2.0"
+  }
+}

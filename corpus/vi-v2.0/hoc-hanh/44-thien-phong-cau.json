@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hứng thú mới cần được kiểm chứng bằng việc học thật",
+    "coreMeaning": "Một môn học, người hướng dẫn hay cách tiếp cận bất ngờ có thể mở ra khả năng bạn chưa nhận thấy. Hãy để sự tò mò dẫn mình vào tìm hiểu, nhưng đừng vội bỏ nền cũ hoặc cam kết một con đường dài chỉ vì cảm giác mới mẻ. Điều đáng theo phải giúp bạn hiểu rõ hơn, luyện được và chịu được phản hồi thực tế.",
+    "shadow": "Sức hút của kiến thức mới dễ khiến bạn nhảy từ tài liệu này sang phương pháp khác, thu thập nhiều hơn mức mình có thể tiêu hóa. Bạn cũng có thể gắn uy tín của một người với sự đúng đắn của mọi điều họ nói. Hứng thú không đi qua thực hành sẽ sớm thành một lớp hiểu biết bề mặt.",
+    "distilledWisdom": "Đón ý tưởng mới, nhưng chỉ giữ điều giúp bạn hiểu và làm được rõ hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa lối tắt nhỏ trước khi nó thành thói quen",
+      "interpretation": "Một lần đoán đáp án, bỏ qua khái niệm chưa hiểu hoặc dựa vào lời giải sẵn dễ trở thành cách học mặc định. Chặn lối tắt ngay khi mới xuất hiện giúp bạn còn thấy rõ chỗ mình cần luyện. Sai lệch nhỏ được lặp lại lâu sẽ khó phân biệt với năng lực thật."
+    },
+    {
+      "position": 2,
+      "title": "Giữ ý tưởng mới trong một bài thử rõ ràng",
+      "interpretation": "Một phương pháp hay cách giải thích mới cần được thử trên bài làm cụ thể trước khi chia sẻ như kết luận chắc chắn. Phạm vi nhỏ cho phép bạn nhận ra nó đúng ở đâu và thiếu ở đâu. Công bố quá sớm dễ khiến việc bảo vệ ý tưởng quan trọng hơn việc sửa nó."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi hướng chỉ vì bài học đang cuốn hút",
+      "interpretation": "Bạn có thể bị một lĩnh vực mới hấp dẫn trong khi chưa biết nó bổ sung hay kéo mình rời mục tiêu đang học. Khi tiếp tục thì phân tán mà bỏ qua lại tiếc, hãy làm rõ kỹ năng mình muốn có và phần nền còn thiếu. Sự tò mò cần một hướng đi, không cần bị dập tắt."
+    },
+    {
+      "position": 4,
+      "title": "Cơ hội học bị lỡ không trở lại nhờ hấp tấp",
+      "interpretation": "Một người hướng dẫn, kỳ học hay dịp thực hành có thể qua đi khi bạn xem sự hỗ trợ là điều luôn sẵn có. Đến lúc nhận ra giá trị, học dồn hoặc đòi thêm ưu tiên không thay thế được phần đã bỏ lỡ. Nhìn đúng trách nhiệm của mình giúp bạn chuẩn bị tốt hơn cho cơ hội kế tiếp."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nền vững để nhận ra bài học đúng lúc",
+      "interpretation": "Bạn không thể điều khiển lúc một người thầy, tài liệu hay cách hiểu đột nhiên làm vấn đề sáng rõ. Điều có thể làm là giữ kiến thức nền, thói quen luyện tập và khả năng đặt câu hỏi trong trạng thái sẵn sàng. Sự chuẩn bị giúp khoảnh khắc bất ngờ trở thành hiểu biết có thể dùng được."
+    },
+    {
+      "position": 6,
+      "title": "Rời cách học chỉ còn tạo ra va chạm",
+      "interpretation": "Có lúc một lớp học, nhóm học hoặc cách hướng dẫn không còn tạo được đối thoại mà chỉ làm các bên phòng thủ. Bạn có thể khép lại cách học ấy, giữ phần đã hiểu và tìm môi trường khác mà không phủ nhận toàn bộ người liên quan. Không phải mọi cuộc gặp tri thức đều phải kéo dài."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "2.0"
+  }
+}

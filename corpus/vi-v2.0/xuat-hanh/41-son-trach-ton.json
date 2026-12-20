@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Mang ít gánh nặng hơn khi bước sang nơi mới",
+    "coreMeaning": "Đi xa, chuyển chỗ ở hay bắt đầu tại một nơi mới thường đòi hỏi bạn bỏ bớt đồ đạc, lịch trình và cả những kỳ vọng cũ. Giảm đúng phần giúp nguồn lực dành cho hành trình, chỗ ở và khả năng hòa nhập thực tế. Mục tiêu không phải rời đi với càng ít càng tốt, mà giữ những gì giúp mình tự xoay xở khi hoàn cảnh thay đổi.",
+    "shadow": "Tâm lý muốn nhẹ gánh có thể khiến bạn bỏ qua giấy tờ, nguồn lực, trách nhiệm nơi cũ hoặc nhu cầu của người đi cùng. Chiều ngược lại, mang mọi thói quen và mối ràng buộc cũ sang nơi mới sẽ làm thay đổi chỉ còn bề ngoài. Điều cần bớt phải được phân biệt với nền tảng cần giữ.",
+    "distilledWisdom": "Đi nhẹ hơn bằng cách bỏ phần dư, không bỏ khả năng tự chủ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp người đi cùng nhưng vẫn giữ phần tự lo",
+      "interpretation": "Bạn có thể hỗ trợ hành lý, lịch trình hoặc chỗ ở mà không nhận hết trách nhiệm cho hành trình của người khác. Nếu việc giúp khiến nguồn lực và nghĩa vụ của mình bị bỏ quên, cả hai sẽ khó xoay xở khi có thay đổi. Hỗ trợ đúng mức giữ cho mỗi người vẫn chủ động với phần phải tự quyết."
+    },
+    {
+      "position": 2,
+      "title": "Chia sẻ đường đi, đừng gánh thay cả hành trình",
+      "interpretation": "Kinh nghiệm về nơi đến, cách chuẩn bị hoặc người có thể hỏi thường hữu ích hơn lo thay mọi chi tiết. Khi một người quyết và thu xếp tất cả, người còn lại khó hình thành khả năng tự thích nghi. Nâng đỡ đúng giúp người đi cùng hiểu đường và tự xử lý phần của họ mà không làm nguồn lực của bạn suy yếu."
+    },
+    {
+      "position": 3,
+      "title": "Bớt đầu mối để việc chuyển nơi rõ ràng",
+      "interpretation": "Quá nhiều người cùng quyết điểm đến, lịch đi hoặc cách sống ở nơi mới dễ khiến trách nhiệm bị phân tán. Thu gọn người trực tiếp tham gia giúp những người thực sự chuyển đi bàn sâu và chịu phần lựa chọn của mình. Ít tiếng nói hơn chỉ có ích khi người bị ảnh hưởng vẫn được biết và được tôn trọng."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ thói quen đang cản mình hòa nhập",
+      "interpretation": "Liên tục so sánh nơi mới với nơi cũ, chỉ giao tiếp với người quen hoặc giữ lịch sống không còn phù hợp có thể làm bạn thêm mệt mỏi. Nhận ra và giảm sớm giúp trải nghiệm thực tế có chỗ sửa lại hình dung ban đầu. Thích nghi không phải xóa bản sắc, mà bỏ cách đang ngăn mình sống tại nơi đến."
+    },
+    {
+      "position": 5,
+      "title": "Biết nhận sự giúp đỡ ở nơi mới",
+      "interpretation": "Khi bớt định kiến và nhu cầu tự lo mọi thứ, bạn dễ nhận ra thông tin, sự chỉ dẫn hoặc lời mời kết nối thực sự hữu ích. Đừng từ chối chỉ vì sợ mang ơn, nhưng cần hiểu giới hạn và trách nhiệm đi kèm. Tiếp nhận sáng suốt giúp bạn hòa nhập mà không giao quyền tự chủ cho người khác."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục thu mình sau khi đã ổn định",
+      "interpretation": "Mục tiêu của đi nhẹ không phải sống mãi trong trạng thái tạm bợ hoặc tránh gắn bó với nơi đến. Khi chỗ ở, lịch trình và khả năng tự xoay xở đã vững, bạn có thể góp sức vào quan hệ và đời sống quanh mình. Tạo giá trị ở nơi mới là bước tiếp theo, không phải mang thêm mọi gánh nặng cũ trở lại."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "2.0"
+  }
+}

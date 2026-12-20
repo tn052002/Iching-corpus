@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng để hiểu sâu thay vì chỉ tiếp tục học",
+    "coreMeaning": "Tiếp nhận thêm tài liệu không luôn đồng nghĩa với tiến bộ. Một khoảng dừng giúp bạn phân biệt điều đã hiểu với điều chỉ nhận ra mặt chữ, xem phản hồi nào cần xử lý và chọn bước luyện tiếp theo có mục đích. Dừng học đúng lúc nhằm củng cố khả năng rồi đi tiếp, không phải trì hoãn thử thách vì sợ thấy mình chưa biết.",
+    "shadow": "Chạy theo mọi nguồn mới làm sự chú ý bị kéo đi trước khi kiến thức kịp thành năng lực. Nhưng giữ mãi một cách học quen thuộc hoặc tránh kiểm tra vì muốn ổn định cũng khiến lỗ hổng được bảo toàn. Cả chuyển động liên tục lẫn đứng yên tuyệt đối đều có thể che giấu việc chưa hiểu.",
+    "distilledWisdom": "Việc học cần khoảng dừng đủ để hiểu, sửa và chọn đúng điều đáng luyện tiếp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng sớm khi nền hiểu biết đang bị bỏ qua",
+      "interpretation": "Nếu một phương pháp khiến bạn làm theo được nhưng không giải thích được vì sao, học nhanh hơn chỉ kéo lỗ hổng đi xa hơn. Dừng ở bước đầu để làm rõ khái niệm và tiêu chuẩn đúng sai giúp phần luyện sau có nền. Điều này khác với sợ bài khó rồi không bắt đầu."
+    },
+    {
+      "position": 2,
+      "title": "Không ai có thể hiểu bài thay người khác",
+      "interpretation": "Trong học nhóm hoặc khi hướng dẫn, bạn có thể chỉ ra lỗi và gợi mở cách nghĩ nhưng không thể ép sự hiểu biết xảy ra. Làm hộ hoặc kiểm soát từng bước dễ tạo kết quả bề mặt mà không có năng lực thật. Trách nhiệm của bạn dừng ở hỗ trợ rõ ràng; phần luyện và tự kiểm chứng thuộc về người học."
+    },
+    {
+      "position": 3,
+      "title": "Kỷ luật cứng nhắc có thể bóp nghẹt sự hiểu",
+      "interpretation": "Buộc mình học đúng một nhịp, không được hỏi lại hoặc không được đổi cách tiếp cận có thể tạo nhiều giờ học nhưng ít hiểu sâu. Căng thẳng không chứng minh phương pháp đang hiệu quả. Tự chủ trong học tập là giữ mục tiêu mà vẫn điều chỉnh cách luyện theo phản hồi thực."
+    },
+    {
+      "position": 4,
+      "title": "Giữ sự chú ý trước khi đổi công cụ học",
+      "interpretation": "Khi gặp khó, tài liệu mới và phương pháp mới dễ tạo cảm giác đang tiến lên. Nhưng nếu điểm nghẽn là sự chú ý phân tán hoặc thiếu luyện tập, đổi công cụ chỉ thay hình thức. Thu lại sự tập trung vào một mục tiêu rõ giúp bạn biết vấn đề nằm ở nội dung hay ở cách mình đang học."
+    },
+    {
+      "position": 5,
+      "title": "Nói điều mình hiểu theo cách có thể kiểm tra",
+      "interpretation": "Một câu trả lời vội hoặc dùng từ mơ hồ có thể che chỗ kiến thức chưa chắc. Trình bày đúng khái niệm, điều kiện và giới hạn của kết luận buộc sự hiểu biết đi qua kiểm chứng. Cẩn trọng trong lời nói không phải im lặng; đó là để phản hồi chạm đúng phần cần sửa."
+    },
+    {
+      "position": 6,
+      "title": "Nghe phản biện mà không chạy theo mọi ý kiến",
+      "interpretation": "Người học trưởng thành có thể tiếp nhận một cách giải khác hoặc lời sửa khó nghe mà không lập tức phủ nhận nền cũ hay sao chép ý mới. Họ giữ câu hỏi đủ lâu để so với bằng chứng và mục tiêu học. Sự tĩnh ấy giúp kiến thức được chọn lọc thay vì tích lũy theo sức hút nhất thời."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "2.0"
+  }
+}

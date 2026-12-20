@@ -1,0 +1,23 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ phẩm giá khi mối quan hệ chưa có nền",
+    "coreMeaning": "Khi hai người mới tìm hiểu, đang thay đổi cách gắn bó hoặc chưa biết mình đứng ở đâu trong quan hệ, cảm giác chắc chắn không thể đến từ một lời hứa vội. Tôn trọng nhịp của nhau, giữ ranh giới và để lòng tin được chứng minh qua hành động sẽ tạo điểm tựa thật. Gần gũi không đòi bạn phải đánh mất phương hướng của mình.",
+    "shadow": "Sợ mình chỉ là người tạm thời dễ dẫn đến thử lòng, tranh cãi vì tín hiệu nhỏ hoặc buộc đối phương xác nhận trước khi họ sẵn sàng. Càng cố giữ quan hệ bằng kiểm soát và phô bày, bạn càng làm nơi vốn có thể an toàn trở nên bất ổn. Thiếu chắc chắn không phải giấy phép để làm tổn thương nhau.",
+    "distilledWisdom": "Chưa biết sẽ đi bao xa vẫn có thể đối xử với nhau đàng hoàng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng để một tín hiệu nhỏ thành cuộc thử lòng", "interpretation": "Một tin nhắn chậm, lời nói vụng hoặc khác biệt thói quen dễ bị phóng thành bằng chứng rằng người kia không coi trọng bạn. Nếu liên tục đòi giải thích để xoa dịu bất an, quan hệ sẽ bị kéo vào những phép thử không có điểm dừng. Hãy phân biệt điều xâm phạm ranh giới với điều chỉ cần được hiểu rõ hơn."},
+    {"position": 2, "title": "Lòng tin cần một khoảng an toàn để lớn lên", "interpretation": "Sự hiện diện đều đặn, lời nói đi cùng hành động và khả năng trao đổi mà không bị trừng phạt tạo ra chỗ nghỉ cho hai người. Điểm tựa ấy không cần hào nhoáng, nhưng phải được cả hai cùng giữ. Tin cậy không hình thành từ việc một người trao hết quyền quyết định cho người còn lại."},
+    {"position": 3, "title": "Đừng phá nơi nương tựa bằng sự coi thường", "interpretation": "Khi một người dùng ưu thế, lời cay nghiệt hoặc sự im lặng để buộc người kia phục tùng, cảm giác an toàn sẽ mất trước cả mối quan hệ. Mong muốn khẳng định vị trí không thể biện minh cho việc hạ thấp đối phương. Một kết nối chỉ còn tồn tại vì sợ hãi không còn là nơi hai người nương tựa."},
+    {"position": 4, "title": "Có nhau rồi vẫn cần hỏi điều gì còn thiếu", "interpretation": "Một mối quan hệ có tên gọi, kế hoạch hoặc sự gần gũi vẫn có thể thiếu cảm giác được hiểu. Sự chưa yên không tự chứng minh rằng hai người đã chọn sai; nó cho thấy hình thức gắn bó chưa đáp ứng một nhu cầu quan trọng. Nhìn thẳng khoảng trống ấy hữu ích hơn việc đòi thêm một lời cam kết tượng trưng."},
+    {"position": 5, "title": "Nhường một phần tiện nghi, đừng đánh mất chính mình", "interpretation": "Tạo chỗ cho một người khác thường cần đổi thói quen, dành thời gian và chấp nhận vài bất tiện. Những điều ấy có ý nghĩa khi hai bên cùng hướng tới sự tin cậy và đều còn quyền lựa chọn. Hy sinh vô hạn để chứng minh tình cảm chỉ biến sự đánh đổi thành món nợ khó gọi tên."},
+    {"position": 6, "title": "Đừng để cảm giác được yêu sinh ra tự mãn", "interpretation": "Khi được chú ý hoặc tha thứ nhiều lần, bạn dễ xem sự hiện diện của người kia là điều chắc chắn. Coi nhẹ ranh giới, trách nhiệm hoặc những người từng nâng đỡ quan hệ sẽ làm lòng tin mất chỗ bám. Niềm vui trong tình cảm không bền nếu một người dùng nó để đứng cao hơn người còn lại."}
+  ],
+  "source": {"file": "56-hoa-son-lu.json", "reflectionQuestionId": 56, "editorialVersion": "2.0"}
+}

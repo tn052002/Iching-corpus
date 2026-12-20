@@ -1,0 +1,23 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đặt giới hạn để công việc giữ được chất lượng",
+    "coreMeaning": "Trách nhiệm, quyền hạn và thời gian đều cần ranh giới rõ để công việc không dựa mãi vào sự gắng sức của một người. Tiết nhắc bạn xác định điều mình phải làm, tiêu chuẩn cần giữ và phần không nên nhận thêm. Giới hạn đúng bảo vệ chất lượng, giúp lời cam kết đáng tin và tạo chỗ cho năng lực được dùng vào việc thực sự quan trọng.",
+    "shadow": "Quy định quá chặt có thể biến kỷ luật thành kiểm soát, khiến người làm việc chỉ sợ sai mà không còn dám phán đoán. Ngược lại, nhận mọi việc để tỏ ra tận tâm sẽ làm trách nhiệm mất trọng tâm. Một giới hạn tốt phải giữ được chất lượng mà không bóp nghẹt sáng kiến hay phẩm giá.",
+    "distilledWisdom": "Uy tín bền khi bạn giữ rõ điều phải làm và điều không nên hứa."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Chưa rõ phạm vi, khoan nhận thêm trách nhiệm", "interpretation": "Một vai trò mới hoặc lời đề nghị hấp dẫn vẫn cần được hiểu về quyền hạn, tiêu chuẩn và phần việc thực tế. Tạm chưa nhận lời khi các điều kiện cốt lõi còn mờ là cách bảo vệ uy tín. Sự thận trọng này khác với né tránh; nó phải dẫn đến một đánh giá rõ để biết lúc nào nên bước ra."},
+    {"position": 2, "title": "Đừng để thận trọng khóa mất cơ hội nghề nghiệp", "interpretation": "Khi năng lực, trách nhiệm và giới hạn của vai trò đã đủ rõ, tiếp tục im lặng vì sợ bị đánh giá có thể làm bạn bỏ lỡ lúc cần lên tiếng. Cẩn trọng chỉ còn hữu ích nếu giúp quyết định tốt hơn. Nó trở thành cản trở khi bạn dùng việc chuẩn bị để né một bước mình đã đủ sức chịu trách nhiệm."},
+    {"position": 3, "title": "Nhận mọi việc sẽ làm chất lượng suy giảm", "interpretation": "Không từ chối, không phân ưu tiên và để ai cũng chen thêm yêu cầu dễ khiến cam kết quan trọng bị trễ hoặc làm qua loa. Cái giá không chỉ là mệt mỏi mà còn là sự tín nhiệm dành cho bạn. Nhận ra phần quá tải có ý nghĩa khi nó dẫn đến việc xác lập lại trách nhiệm và tiêu chuẩn."},
+    {"position": 4, "title": "Nề nếp tốt làm công việc bớt phải chữa cháy", "interpretation": "Khi đầu việc, quyền quyết định và cách phối hợp đã thành nếp rõ ràng, giới hạn không còn được cảm nhận như sự cản trở. Nó giúp mọi người biết điều cần làm và chỗ phải bàn lại. Kỷ luật vận hành tốt nằm trong công việc hằng ngày, không đòi người khác liên tục hy sinh để giữ hệ thống chạy."},
+    {"position": 5, "title": "Giới hạn công bằng làm tăng sức nặng lời nói", "interpretation": "Người có vị thế tạo được sự tin cậy khi đặt yêu cầu vừa sức, áp dụng tiêu chuẩn nhất quán và tự tuân thủ điều mình đòi hỏi ở người khác. Một giới hạn hợp lý giúp đội ngũ tập trung mà vẫn có quyền phản biện. Quyền hạn chỉ đáng trọng khi nó bảo vệ chất lượng chung thay vì tiện cho người ra lệnh."},
+    {"position": 6, "title": "Kiểm soát quá chặt sẽ làm năng lực co lại", "interpretation": "Một môi trường bắt mọi việc phải xin phép, trừng phạt sai sót và coi khác biệt là bất tuân sẽ khiến người có năng lực chỉ làm phần an toàn. Kỷ luật ấy có thể tạo vẻ trật tự nhưng làm suy yếu phán đoán và trách nhiệm thật. Quy tắc cần được sửa khi cái giá duy trì nó lớn hơn giá trị nó bảo vệ."}
+  ],
+  "source": {"file": "60-thuy-trach-tiet.json", "reflectionQuestionId": 60, "editorialVersion": "2.0"}
+}

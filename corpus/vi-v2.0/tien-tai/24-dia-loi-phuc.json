@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đưa tiền bạc trở lại phục vụ điều thiết yếu",
+    "coreMeaning": "Sau một thời gian thu chi chệch khỏi điều quan trọng, sự chủ động có thể bắt đầu từ một khoản nhỏ: nhìn rõ tiền đang đi đâu, thực hiện nghĩa vụ đến hạn hoặc nối lại công việc tạo thu nhập có giá trị. Mục tiêu không phải tái hiện một thời kỳ dư dả, mà là xây lại cách dùng tiền và tạo tiền phù hợp với sức gánh hiện tại.",
+    "shadow": "Mong muốn làm lại dễ biến thành một quyết định lớn nhằm bù nhanh phần đã mất hoặc chứng minh mình vẫn kiểm soát được tình hình. Nếu thói quen, nghĩa vụ và nguồn thu chưa được nhìn thẳng, khởi đầu ấy chỉ lặp lại vòng cũ. Sự trở lại bền thường nhỏ hơn lòng nôn nóng.",
+    "distilledWisdom": "Khôi phục quyền xoay xở từ những lựa chọn tiền bạc có thể duy trì."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chỉnh một khoản lệch trước khi thành gánh nặng",
+      "interpretation": "Khi vừa nhận ra một khoản chi lặp lại không còn cần thiết, một nghĩa vụ bị quên hoặc thu nhập đang bị dùng quá sức, sửa sớm sẽ giữ lại quyền xoay xở. Không cần chờ vấn đề lớn mới thay đổi. Một điều chỉnh nhỏ đúng lúc có thể ngăn nhiều khoản khác trượt theo."
+    },
+    {
+      "position": 2,
+      "title": "Trở lại nếp tiền bạc giúp bạn tự chủ",
+      "interpretation": "Một cách quản lý tốt không làm bạn xấu hổ vì những lựa chọn trước đây. Nó giúp phân biệt phần thiết yếu, nghĩa vụ thật và điều đang tiêu hao khả năng tạo tiền. Học từ người có nếp tài chính minh bạch đáng tin hơn chạy theo một lời hứa giúp tình hình đổi khác thật nhanh."
+    },
+    {
+      "position": 3,
+      "title": "Sai lệch lặp lại cần một cơ chế mới",
+      "interpretation": "Nhiều lần thu xếp lại rồi vẫn thiếu hụt không có nghĩa bạn không thể thay đổi. Nhưng chỉ siết mình vài ngày rồi trở về cách cũ sẽ không giải quyết nguyên nhân. Cần nhận ra khoản nào, nghĩa vụ nào hoặc cách kiếm tiền nào đang tạo vòng lặp và thay cách xử lý nó."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiêu theo nhịp của người khác",
+      "interpretation": "Khi môi trường xung quanh xem một mức chi, một hình thức làm ăn hoặc một kiểu gánh nghĩa vụ là bình thường, quay lại giới hạn của mình có thể khiến bạn lạc lõng. Khả năng tự chủ bắt đầu khi lựa chọn tiền bạc dựa trên nguồn lực thật, không dựa trên nỗi sợ bị xem là kém hơn."
+    },
+    {
+      "position": 5,
+      "title": "Sự thay đổi nằm trong cách dùng từng khoản tiền",
+      "interpretation": "Quyết tâm làm lại chỉ đáng tin khi những khoản tiền thường ngày bắt đầu phản ánh ưu tiên mới. Thực hiện nghĩa vụ, bảo vệ phần thiết yếu và giữ công sức cho nguồn thu bền là những bằng chứng rõ hơn mọi lời hứa. Sự chân thành với tiền bạc là không tiếp tục che giấu cái giá của lựa chọn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đổ thêm tiền để bênh quyết định cũ",
+      "interpretation": "Một nguồn thu, cách làm ăn hoặc cam kết đã mất cơ sở không trở nên hợp lý chỉ vì bạn đã dành nhiều tiền và công sức cho nó. Cố bù thêm để tránh thừa nhận sai lầm có thể thu hẹp khả năng xoay xở. Muốn trở lại, trước hết phải ngừng bảo vệ điều đang kéo mình đi xa hơn."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "2.0"
+  }
+}

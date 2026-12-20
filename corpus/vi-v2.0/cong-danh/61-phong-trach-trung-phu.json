@@ -1,0 +1,23 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Uy tín nghề nghiệp lớn lên từ sự nhất quán",
+    "coreMeaning": "Trong công việc, người khác tin bạn khi mục đích đã nói, quyết định đã đưa ra và phần việc thực sự làm không mâu thuẫn với nhau. Trung Phu đặt uy tín trên sự rõ ràng về trách nhiệm, cách đối xử công bằng và khả năng giữ cam kết cả khi không có ai quan sát. Chức vị có thể tạo quyền hạn, nhưng chỉ hành động nhất quán mới tạo được sự tín nhiệm.",
+    "shadow": "Lời hứa đẹp, hình ảnh chuyên nghiệp hoặc sự nhiệt tình nhất thời dễ che một ý định chỉ nhằm giữ lợi thế hay lấy công. Khi tiêu chuẩn thay đổi theo người và trách nhiệm bị đẩy đi lúc bất tiện, đồng nghiệp sẽ dè chừng dù bề ngoài vẫn hợp tác. Uy tín suy giảm trước khi chức danh thay đổi.",
+    "distilledWisdom": "Uy tín bền khi lời đã nói có thể được nhận ra trong cách bạn làm việc."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nói rõ ý định trước khi nhận trách nhiệm", "interpretation": "Nhận một vai trò trong khi che mục đích thật khiến người cùng làm không biết nên dựa vào cam kết nào. Nếu bạn muốn quyền quyết định, cơ hội học hỏi hay phần ghi nhận, điều đó cần được nói rõ cùng trách nhiệm sẽ gánh. Sự minh bạch ban đầu ngăn một lời đồng ý trở thành cách đổi lợi ích ngầm."},
+    {"position": 2, "title": "Làm việc đáng tin sẽ tự tạo người đồng hành", "interpretation": "Một người giữ lời, chia sẻ thông tin cần thiết và hoàn thành phần việc không cần phô trương vẫn khiến người khác muốn phối hợp. Ảnh hưởng ấy đến từ trải nghiệm lặp lại, không từ việc đòi đồng nghiệp phải tin hay trung thành. Sự tự nguyện là dấu hiệu uy tín đã lan ra ngoài lời giới thiệu."},
+    {"position": 3, "title": "Cảm xúc đổi, trách nhiệm vẫn cần ổn định", "interpretation": "Nhiệt tình khi được ủng hộ rồi lạnh nhạt lúc gặp phản đối làm cả nhóm phải đoán bạn còn giữ cam kết hay không. Công việc không đòi cảm xúc luôn phẳng, nhưng đòi tiêu chuẩn và cách phối hợp không đảo theo từng ngày. Báo rõ thay đổi tốt hơn để tâm trạng âm thầm quyết định chất lượng."},
+    {"position": 4, "title": "Rời vai trò cũ bằng một bàn giao thành thật", "interpretation": "Một vị trí hoặc quan hệ cộng tác từng phù hợp có thể không còn cùng hướng với trách nhiệm mới. Chuyển đi không làm mất chữ tín nếu bạn nói rõ lý do, hoàn tất phần cần bàn giao và không lợi dụng thông tin cũ. Điều làm uy tín tổn hại là tách khỏi người từng đồng hành chỉ vì lợi ích nhất thời."},
+    {"position": 5, "title": "Người có quyền phải giữ cam kết công bằng", "interpretation": "Sự tín nhiệm sâu hình thành khi người quyết định dùng cùng một tiêu chuẩn, giữ điều đã hứa và cho người khác quyền nói điều bất đồng. Lúc ấy mọi người hợp tác vì biết trách nhiệm được phân xử rõ, không vì sợ mất vị trí. Đòi trung thành trong khi tự tạo ngoại lệ chỉ biến gắn kết thành lệ thuộc."},
+    {"position": 6, "title": "Tuyên bố lớn không thay được kết quả kiểm chứng", "interpretation": "Nói nhiều về tầm nhìn, năng lực hay thành tích trong khi công việc không cho thấy điều tương ứng sẽ kéo lời nói ra xa thực chất. Khoảng cách ấy càng lớn, sự sụp đổ của uy tín càng khó sửa. Một cam kết vừa sức được hoàn thành có giá trị hơn lời khẳng định cao mà người khác không thể kiểm chứng."}
+  ],
+  "source": {"file": "61-phong-trach-trung-phu.json", "reflectionQuestionId": 61, "editorialVersion": "2.0"}
+}

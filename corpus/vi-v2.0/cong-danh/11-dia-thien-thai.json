@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Công việc hanh thông khi khác biệt biết nâng đỡ nhau",
+    "coreMeaning": "Một môi trường làm việc trở nên thông suốt khi người có thẩm quyền hiểu người trực tiếp làm, các vai trò trao đổi được với nhau và nguồn lực đến đúng chỗ. Sự thuận lợi không đòi mọi người giống nhau; nó cần mục tiêu chung đủ rõ để khác biệt về kinh nghiệm và vị trí cùng tạo ra kết quả. Khi đang được tín nhiệm, bạn càng cần giữ những điều đã làm sự phối hợp ấy vận hành.",
+    "shadow": "Thành công dễ tạo ảo tưởng rằng bộ máy sẽ tự chạy tốt. Quyền hạn có thể xa dần thực tế, đồng thuận bề ngoài che bất mãn, còn nhóm thân cận trở thành phe riêng. Khi thông tin không còn đi qua các tầng công việc, sự hanh thông vẫn có vẻ nguyên vẹn nhưng nền tín nhiệm đã bắt đầu rạn.",
+    "distilledWisdom": "Uy tín bền khi quyền hạn, năng lực và thông tin vẫn gặp nhau trong việc chung."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng người đáng tin mở một bước tiến chung",
+      "interpretation": "Một cơ hội nghề nghiệp có thể kéo theo nhiều người cùng tiến khi năng lực bổ sung cho nhau và mục tiêu chung chính đáng. Chọn cộng sự vì phẩm chất làm việc, không chỉ vì gần gũi hay cùng phe. Một liên kết tốt làm kết quả của từng người mạnh hơn mà không biến thành nhóm lợi ích."
+    },
+    {
+      "position": 2,
+      "title": "Dung nạp người khác mình nhưng giữ chuẩn công việc",
+      "interpretation": "Người chưa hoàn thiện vẫn có thể đóng góp nếu được đánh giá công bằng và giao trách nhiệm phù hợp. Bao dung không phải bỏ qua sai sót hay hạ tiêu chuẩn cho người thân cận. Khi bạn nghe được ý kiến ngoài vòng quen thuộc mà vẫn giữ nguyên tắc, quyết định nghề nghiệp bớt bị thiên vị."
+    },
+    {
+      "position": 3,
+      "title": "Giữ nền nghề nghiệp khi vị thế đang thuận lợi",
+      "interpretation": "Được công nhận không có nghĩa uy tín sẽ tồn tại mãi. Năng lực cần tiếp tục được rèn, lời hứa vẫn phải được giữ và quan hệ làm việc vẫn cần chăm sóc. Nhìn thấy giới hạn của thời thuận giúp bạn bảo toàn nền nghề nghiệp, thay vì chỉ tận hưởng chức vị đang có."
+    },
+    {
+      "position": 4,
+      "title": "Tạo lòng tin bằng sự gần gũi không phô quyền",
+      "interpretation": "Hợp tác tự nhiên hơn khi người có vị trí cao chịu nghe thực tế và người ít quyền được nói thẳng mà không phải lấy lòng. Lòng tin ấy không cần những màn thể hiện đoàn kết. Tuy vậy, gần gũi vẫn phải đi cùng vai trò rõ ràng để trách nhiệm không bị hòa tan."
+    },
+    {
+      "position": 5,
+      "title": "Dùng vị thế để nối người thay vì tạo khoảng cách",
+      "interpretation": "Quyền lực tạo ra sự phục tùng nhanh, nhưng khiêm nhường mới mở đường cho thông tin thật và sự hợp tác lâu dài. Người lãnh trách nhiệm cần hạ khoảng cách đủ để hiểu người làm, đồng thời vẫn giữ quyết định minh bạch. Vị thế có giá trị khi giúp các năng lực gặp nhau."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cưỡng giữ một trật tự nghề nghiệp đã suy yếu",
+      "interpretation": "Khi đội ngũ mất lòng tin hoặc cách vận hành không còn phù hợp, siết quyền và đòi mọi người cố thêm thường chỉ che khủng hoảng. Thu hẹp cam kết, nhận diện chỗ đứt gãy và thiết lập lại trách nhiệm thực tế hơn sẽ có ích hơn việc bảo vệ nguyên trạng bằng chức quyền."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "2.0"
+  }
+}

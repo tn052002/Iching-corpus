@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nâng đỡ chính mình bằng một nhịp sống bền",
+    "coreMeaning": "Chăm sóc sức khỏe không nhất thiết bắt đầu bằng một thay đổi lớn. Một nhịp ngủ nghỉ có chỗ, bữa ăn không liên tục bị công việc lấn và khoảng thời gian tinh thần được thả lỏng đều là nền để bạn dùng sức lâu dài. Hãy lắng nghe nhu cầu thực tế của mình và chọn nếp sinh hoạt có thể duy trì, thay vì chỉ cố đáp ứng mọi đòi hỏi bên ngoài.",
+    "shadow": "Người quen chăm lo cho người khác dễ xem nhu cầu của mình là phần có thể hoãn. Bạn có thể tiếp tục chịu đựng, nhận thêm việc và gọi đó là trách nhiệm trong khi thời gian nghỉ ngày càng biến mất. Sự dẻo dai thiếu giới hạn sẽ trở thành tự bào mòn.",
+    "distilledWisdom": "Chăm sóc người khác không nên lấy hết phần nghỉ ngơi của bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhìn sớm khi nhịp nghỉ đang bị lấn",
+      "interpretation": "Một vài tối ngủ muộn, bữa ăn bị bỏ qua hay khoảng nghỉ liên tục được dùng để làm nốt việc có vẻ chưa đáng kể. Điều cần nhìn là chúng có đang trở thành nếp hay không. Nhận ra chiều hướng sớm giúp bạn sắp xếp lại nhịp sống trước khi quá tải thành trạng thái quen thuộc."
+    },
+    {
+      "position": 2,
+      "title": "Chọn nếp chăm sóc phù hợp với đời sống thật",
+      "interpretation": "Một cách sinh hoạt chỉ có ích khi bạn hiểu và có thể duy trì nó trong ngày thường. Đừng đổi nguyên tắc theo từng lời khuyên mới hoặc ép mình theo nhịp của người khác. Sự đều đặn, khả năng thích nghi và thông tin có căn cứ quan trọng hơn vẻ hoàn hảo của một kế hoạch."
+    },
+    {
+      "position": 3,
+      "title": "Việc chăm người khác vẫn tiêu hao sức của bạn",
+      "interpretation": "Công việc chăm sóc thường ít được nhìn thấy nên người thực hiện dễ xem mệt mỏi của mình là điều không đáng kể. Tận tâm không làm nhu cầu nghỉ ngơi biến mất. Nhận đúng phần sức đã bỏ ra giúp bạn chia sẻ trách nhiệm và giữ lại khoảng cần thiết cho chính mình."
+    },
+    {
+      "position": 4,
+      "title": "Chưa hiểu rõ trạng thái của mình, đừng vội kết luận",
+      "interpretation": "Một thay đổi về thể chất, tinh thần hoặc nhịp sống không nên bị gán ngay cho ý chí yếu hay một nguyên nhân tự đoán. Hãy quan sát điều thực sự đang xảy ra, tránh chạy theo lời giải thiếu căn cứ và tìm hỗ trợ phù hợp khi cần. Thận trọng bảo vệ bạn khỏi cả xem nhẹ lẫn hoảng sợ."
+    },
+    {
+      "position": 5,
+      "title": "Nền nếp tốt không cần trở thành màn thể hiện",
+      "interpretation": "Khi đã tìm được nhịp sinh hoạt phù hợp, hãy để nó âm thầm nâng đỡ đời sống thay vì biến thành tiêu chuẩn so sánh. Sức khỏe không cần được chứng minh bằng khả năng chịu đựng hay thành tích. Sự chừng mực giúp bạn giữ điều có ích mà không gây thêm áp lực cho mình."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để chịu đựng kéo dài thành kiệt sức",
+      "interpretation": "Nếu bạn liên tục bỏ qua nhu cầu nghỉ và nhận thêm trách nhiệm chỉ để mọi việc không xáo trộn, cơ thể lẫn tinh thần đều phải trả giá. Đến lúc quá sức, phản ứng thường mạnh hơn điều bạn từng cố nén. Giới hạn rõ ràng là một phần của chăm sóc, không phải ích kỷ."
+    }
+  ],
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "2.0"
+  }
+}

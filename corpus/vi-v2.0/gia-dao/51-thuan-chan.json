@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà khi một biến cố làm mọi người chao đảo",
+    "coreMeaning": "Một thay đổi bất ngờ về người, việc hoặc trách nhiệm có thể làm cả nhà mất nhịp. Nỗi lo lúc đầu chỉ ra phần nào đang thiếu chuẩn bị và ai đang cần được lắng nghe, nhưng nó không nên trao toàn bộ quyền quyết cho người hoảng nhất hay mạnh tiếng nhất. Gia đạo vững khi mọi người trở lại với trách nhiệm chung, thông tin thật và giới hạn của từng người.",
+    "shadow": "Trong bất an, người thân dễ trách nhau, giấu tin, kiểm soát thay hoặc dồn mọi gánh nặng lên một người. Cũng có nhà giữ im lặng để tránh xáo trộn, khiến vấn đề tiếp tục lớn dưới vẻ yên ổn. Nỗi sợ không được gọi đúng tên sẽ lan thành một nếp ứng xử làm mọi người xa nhau.",
+    "distilledWisdom": "Nếp nhà được thử thách ở cách mọi người chia sự thật và trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bối rối ban đầu nên dẫn tới việc chia sẻ rõ ràng",
+      "interpretation": "Khi một việc bất ngờ xảy ra, mỗi người có thể nghe một phần thông tin rồi tự lo theo cách riêng. Bình tĩnh không đòi ai phải giấu sợ hãi để làm chỗ dựa. Nói rõ điều đã biết, điều chưa biết và phần trách nhiệm trước mắt giúp cả nhà chuyển từ hoang mang sang phối hợp."
+    },
+    {
+      "position": 2,
+      "title": "Đừng giành lại nếp cũ khi hoàn cảnh đã đổi",
+      "interpretation": "Một vai trò quen thuộc, cách phân việc hoặc cảm giác đủ đầy có thể tạm thời mất đi sau biến cố. Cố buộc mọi người trở lại như trước dễ làm người đang yếu sức phải gánh thêm. Hãy giữ sự tôn trọng và khả năng chăm nom cốt lõi; nếp mới cần được hình thành theo hoàn cảnh thực."
+    },
+    {
+      "position": 3,
+      "title": "Né quyết định chỉ kéo dài sự bất an trong nhà",
+      "interpretation": "Có gia đình trì hoãn nói về tiền, việc chăm nom hoặc ranh giới vì sợ bất đồng. Nhưng khi trách nhiệm vẫn cần người nhận, im lặng làm gánh nặng rơi vào chỗ thiếu công bằng nhất. Một cuộc trao đổi chưa hoàn hảo nhưng có dữ kiện và quyền lên tiếng vẫn tốt hơn để nỗi sợ quyết định ngầm."
+    },
+    {
+      "position": 4,
+      "title": "Cứ chữa từng cuộc căng thẳng sẽ không sửa được nếp nhà",
+      "interpretation": "Nếu mỗi biến cố lại dẫn tới la mắng, một người đứng ra dàn xếp rồi mọi việc trở về như cũ, gia đình đang xoay trong cùng một vòng. Cần nhìn vào cách phân trách nhiệm, truyền tin và tôn trọng giới hạn. Sự tận tụy của một người không thể thay cho một nếp chung biết tự điều chỉnh."
+    },
+    {
+      "position": 5,
+      "title": "Biến động càng lớn, nguyên tắc chung càng phải rõ",
+      "interpretation": "Khi nhiều việc thay đổi cùng lúc, người có ảnh hưởng không cần quyết thay mọi người. Họ cần giữ thông tin nhất quán, bảo vệ người ít tiếng nói và phân việc theo khả năng thực. Một vài nguyên tắc rõ ràng giúp gia đình không biến lo lắng thành kiểm soát, hy sinh bắt buộc hoặc đổ lỗi."
+    },
+    {
+      "position": 6,
+      "title": "Thấy nhà khác gặp biến cố thì nhìn lại nếp mình",
+      "interpretation": "Một câu chuyện về xung đột, chăm nom hoặc đứt gãy trong gia đình khác có thể làm lộ phần nhà mình vẫn tránh nói. Đừng dùng nó để dọa nhau hay áp kết cục của họ lên người thân. Giá trị của bài học nằm ở việc chuẩn bị cách trao đổi và chia trách nhiệm trước khi căng thẳng trực tiếp xuất hiện."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "2.0"
+  }
+}

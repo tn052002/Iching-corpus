@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà bằng trách nhiệm được chia sẻ",
+    "coreMeaning": "Gia đình trở thành nơi thuộc về khi mọi người không chỉ ở gần mà còn cùng chăm lo cho nếp sống, những người dễ bị bỏ quên và việc chung cần được gánh. Các buổi sum họp hay truyền thống có thể giữ kết nối, nhưng lòng tin nằm trong cách trách nhiệm được chia và tiếng nói khác nhau được nghe. Chuẩn bị cho lúc hoàn cảnh đổi giúp tình thân không phải gánh thay sự thiếu rõ ràng.",
+    "shadow": "Một mái nhà đông người hoặc sự phục tùng người có vai vế dễ bị nhầm với hòa thuận. Nếu việc chăm sóc dồn vào vài người, bất đồng bị giữ im và quyết định chỉ đi từ trên xuống, sự sum họp có thể che nỗi cô đơn ngay trong gia đình.",
+    "distilledWisdom": "Nếp nhà vững khi sự gắn bó đi cùng phân việc và lắng nghe."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để lời truyền qua nhiều người làm mất tin",
+      "interpretation": "Một chuyện chưa rõ trong nhà dễ khiến bạn vừa muốn gần lại vừa phòng thủ theo lời kể của người khác. Hãy trao đổi với người trực tiếp liên quan và nói phần mình thật sự biết. Sự chân thành có thể tháo hiểu lầm nhỏ trước khi nó chia người thân thành những phía đối lập."
+    },
+    {
+      "position": 2,
+      "title": "Tình thân được giữ bằng những việc đều đặn",
+      "interpretation": "Không phải dịp lễ lớn mới chứng minh một người quan tâm gia đình. Làm đúng phần việc, giữ lời hẹn, hỏi thăm khi cần và có mặt trong lúc khó tạo ra cảm giác có thể nương tựa. Những hành động nhỏ bền bỉ nuôi nếp nhà tốt hơn các biểu hiện long trọng nhưng hiếm hoi."
+    },
+    {
+      "position": 3,
+      "title": "Sum họp vẫn có thể để một người cô độc",
+      "interpretation": "Một người có thể luôn hiện diện trong việc nhà và các cuộc gặp nhưng không được hỏi ý hoặc được nhìn nhận phần đã gánh. Đừng dùng hình thức quây quần để phủ nhận cảm giác bị đứng ngoài. Gia đình cần nghe điều đang thiếu trước khi yêu cầu người ấy hòa vào như cũ."
+    },
+    {
+      "position": 4,
+      "title": "Vai vế quy tụ phải bảo vệ điều tốt chung",
+      "interpretation": "Người có ảnh hưởng trong nhà có thể khiến mọi người thuận theo vì tình cảm, tuổi tác hoặc quyền quyết. Điều đáng xét là lựa chọn ấy có công bằng với người ít tiếng nói và làm trách nhiệm chung rõ hơn hay không. Quy tụ gia đình không phải gom mọi người quanh ý muốn của một người."
+    },
+    {
+      "position": 5,
+      "title": "Được kính trọng chưa chắc đã được tin tưởng",
+      "interpretation": "Vai trò lớn trong gia đình có thể đem lại sự nghe lời nhưng không bảo đảm người khác dám nói thật. Lòng tin đến khi nguyên tắc được giữ nhất quán, kể cả lúc người có vai vế phải nhận sai hoặc bớt phần thuận lợi cho mình. Sự công bằng khiến tiếng nói có trọng lượng lâu dài."
+    },
+    {
+      "position": 6,
+      "title": "Cho nỗi buồn một chỗ khi gia đình đổi khác",
+      "interpretation": "Một người rời nhà, một nếp cũ kết thúc hoặc khoảng cách mới xuất hiện có thể đem lại mất mát thật. Gia đình không cần vội gạt nước mắt để trở lại bình thường. Bày tỏ nỗi buồn mà không quy tội giúp mọi người nhận ra điều quý giá và tìm cách kết nối phù hợp hơn."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "2.0"
+  }
+}

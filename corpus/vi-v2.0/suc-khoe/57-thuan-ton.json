@@ -1,0 +1,23 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều chỉnh nhịp sống bằng những thay đổi duy trì được",
+    "coreMeaning": "Nhịp sống thường được định hình bởi những lựa chọn nhỏ lặp lại: giờ nghỉ, mức gắng sức và cách bạn để áp lực đi vào một ngày. Lắng nghe sức mình rồi điều chỉnh từng phần giúp nền nếp mới có thời gian bén rễ. Sự linh hoạt có ích khi phục vụ khả năng hồi sức, không phải khi mọi nhu cầu của người khác đều được đặt lên trước giới hạn của bạn.",
+    "shadow": "Muốn thích nghi nhanh dễ khiến bạn liên tục đổi nếp sinh hoạt, bỏ khoảng nghỉ hoặc ép mình theo lịch của người khác. Khi không còn một mức gắng sức và hồi phục để làm mốc, sự linh hoạt chỉ che việc sức ép đang quyết định toàn bộ nhịp sống.",
+    "distilledWisdom": "Nhịp sống có thể đổi theo hoàn cảnh, nhưng khoảng hồi sức không nên biến mất."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng đổi nếp sinh hoạt trước mỗi ngày khó", "interpretation": "Một ngày lệch nhịp chưa đủ để kết luận cách sinh hoạt hiện tại không phù hợp. Nếu liên tục thay giờ nghỉ, mức vận động hoặc mục tiêu theo cảm giác nhất thời, bạn sẽ không biết điều gì thật sự duy trì được. Chọn một thay đổi vừa sức và giữ đủ lâu để quan sát tác động."},
+    {"position": 2, "title": "Tìm điều đang âm thầm lấy mất hồi sức", "interpretation": "Cảm giác quá tải có thể liên quan đến lịch dày, khoảng nghỉ bị cắt vụn hoặc đầu óc không rời được trách nhiệm. Đừng vội tự gán một nguyên nhân cho cơ thể hay tinh thần. Nhìn lại nhịp sống và hoàn cảnh lặp lại giúp bạn nhận ra sức ép nào cần được sắp xếp lại."},
+    {"position": 3, "title": "Đừng nhường hết thời gian hồi phục cho người khác", "interpretation": "Linh hoạt vì công việc và người thân là một phần của đời sống, nhưng liên tục bỏ ngủ, nghỉ hoặc khoảng yên của mình sẽ làm nền nếp mất cân bằng. Nói rõ giới hạn không phải ích kỷ. Đó là cách ngăn sự sẵn lòng trở thành một lịch sống mà bạn không còn sức duy trì."},
+    {"position": 4, "title": "Ghép những thói quen thành một nhịp sống thực tế", "interpretation": "Ăn, ngủ, vận động và nghỉ ngơi không tồn tại như những mục tiêu tách rời. Một thay đổi hữu ích phải có chỗ trong lịch thật và không đẩy sức ép sang phần khác của ngày. Biết phối hợp các nhu cầu giúp bạn tạo nền nếp bền hơn việc cố làm từng thứ thật hoàn hảo."},
+    {"position": 5, "title": "Thay nếp sống cần chuẩn bị và điều chỉnh", "interpretation": "Một lịch sinh hoạt mới cần phù hợp với trách nhiệm, mức gắng sức và khoảng hồi phục đang có. Sau khi bắt đầu, hãy nhìn khả năng duy trì thay vì chỉ nhìn vài ngày hứng khởi. Điều chỉnh không phủ nhận quyết định ban đầu; nó giúp nếp sống đi từ ý định vào điều kiện thực tế."},
+    {"position": 6, "title": "Thích nghi không có nghĩa sống mãi dưới sức ép", "interpretation": "Nếu mọi biến động đều được giải quyết bằng cách cắt nghỉ, tăng gắng sức và im lặng về giới hạn, bạn đang mất quyền chủ trì nhịp sống. Sự chịu đựng không tự trở thành sức bền. Một nền nếp đáng giữ phải còn chỗ cho hồi phục và khả năng nói không với đòi hỏi quá mức."}
+  ],
+  "source": {"file": "57-thuan-ton.json", "reflectionQuestionId": 57, "editorialVersion": "2.0"}
+}

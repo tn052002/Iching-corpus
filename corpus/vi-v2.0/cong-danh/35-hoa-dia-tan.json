@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Được nhìn nhận nhiều hơn thì trách nhiệm cũng phải lớn hơn",
+    "coreMeaning": "Khi công sức bắt đầu được ghi nhận, bạn có cơ hội nhận việc lớn hơn và để năng lực tạo ảnh hưởng rõ hơn. Sự tiến bộ nghề nghiệp không chỉ nằm ở chức danh hay mức độ xuất hiện, mà ở giá trị công việc bạn giúp tạo ra. Dùng sự tín nhiệm mới có để nhận đúng trách nhiệm, làm tiêu chuẩn minh bạch và mở đường cho người khác cùng đóng góp.",
+    "shadow": "Được trọng dụng dễ khiến bạn xem vị thế là bằng chứng mình luôn đúng. Từ đó, bạn có thể giữ công trạng, tranh phạm vi ảnh hưởng hoặc chỉ chọn việc làm hình ảnh nổi bật hơn. Một bước tiến mất ý nghĩa khi chức vị lớn lên nhưng năng lực phục vụ công việc chung lại nhỏ đi.",
+    "distilledWisdom": "Thăng tiến đáng giá khi vị thế mới giúp bạn tạo ra nhiều giá trị hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa được ghi nhận, đừng hạ thấp tiêu chuẩn làm việc",
+      "interpretation": "Một đóng góp chưa được thấy hoặc một lần bị nghi ngờ không xóa đi giá trị nghề nghiệp của bạn. Đừng vội phô trương, tranh công hay buông chất lượng để tìm sự chú ý. Tiếp tục tạo kết quả có thể kiểm chứng, nói rõ phần trách nhiệm mình đã gánh và giữ cách làm khiến uy tín còn đứng vững khi cơ hội xuất hiện."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để nỗi lo làm méo cách bạn tiến lên",
+      "interpretation": "Vai trò mới hoặc cơ hội được nhìn thấy nhiều hơn thường đi cùng nỗi sợ mình chưa đủ giỏi. Nỗi lo ấy không cần biến mất trước khi bạn hành động. Giữ chất lượng công việc, tìm phản hồi từ người đáng tin và duy trì quan hệ hợp tác sẽ giúp bạn tiến bằng năng lực thật thay vì bằng việc che giấu điểm yếu."
+    },
+    {
+      "position": 3,
+      "title": "Uy tín của đồng nghiệp vững hơn một chức danh đẹp",
+      "interpretation": "Người khác tin bạn khi lời hứa, quyết định và kết quả lặp lại đủ nhất quán. Một chức danh có thể trao quyền, nhưng không tự tạo sự tín nhiệm. Khi đồng nghiệp hiểu mục tiêu, dám phản biện và vẫn muốn cùng bạn gánh việc khó, bước tiến nghề nghiệp đã có nền vững hơn sự công nhận trên giấy."
+    },
+    {
+      "position": 4,
+      "title": "Đừng biến cơ hội thăng tiến thành cuộc giữ phần",
+      "interpretation": "Khi đã có tiếng nói, ôm công trạng, giữ thông tin hoặc chặn người có năng lực chỉ làm vị thế trở nên bất an. Càng sợ bị thay thế, bạn càng dùng quyền để bảo vệ hình ảnh thay vì nâng chất lượng công việc. Sự tiến bộ thật cho phép bạn chia công, trao quyền và để kết quả chung quan trọng hơn dấu ấn cá nhân."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để từng lời khen chê đổi hướng nghề nghiệp",
+      "interpretation": "Khi trách nhiệm đã rõ, một lần được khen hoặc bỏ sót ghi nhận không nên quyết định cách bạn làm việc. Đừng bỏ qua phản hồi có căn cứ, nhưng cũng đừng biến mọi đánh giá thành cuộc trưng cầu về giá trị bản thân. Tập trung vào việc đáng làm giúp bạn dùng vị thế rộng lượng và quyết định sáng hơn trước được mất ngắn hạn."
+    },
+    {
+      "position": 6,
+      "title": "Dùng quyền để giải quyết việc thuộc trách nhiệm mình",
+      "interpretation": "Vị thế cao hơn cho bạn sức tháo những điểm nghẽn mà trước đây khó chạm tới. Sức ấy nên dành cho tiêu chuẩn, quyết định và vấn đề thuộc phạm vi bạn phải chịu trách nhiệm, không phải để mở rộng ảnh hưởng vô hạn. Khi quyền lực phục vụ việc chung thay vì nhu cầu thắng thêm, sự thăng tiến mới hoàn tất ý nghĩa của nó."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "2.0"
+  }
+}

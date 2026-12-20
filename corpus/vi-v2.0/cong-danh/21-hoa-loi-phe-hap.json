@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Xử lý đúng điểm nghẽn trước khi nó làm mất lòng tin",
+    "coreMeaning": "Một trách nhiệm bị bỏ ngỏ, một tiêu chuẩn liên tục bị phá vỡ hay một xung đột không ai muốn gọi tên đều có thể làm công việc đình trệ. Khi điểm nghẽn đã rõ, nhẫn nhịn thêm chỉ kéo dài sự mập mờ. Cần phân định sự việc bằng dữ kiện, làm rõ trách nhiệm và xử lý đủ dứt khoát để cách làm chung trở lại công bằng.",
+    "shadow": "Sự quyết đoán dễ biến thành việc tìm một người để quy lỗi. Nếu dùng quyền hạn nhằm thị uy, bảo vệ phe mình hoặc xử lý nặng hơn mức cần thiết, bạn có thể dập yên phản ứng trước mắt nhưng làm tổn hại lòng tin lâu dài. Kỷ luật thiếu công bằng chỉ tạo thêm một điểm nghẽn khác.",
+    "distilledWisdom": "Giải quyết đúng hành vi và trách nhiệm, đừng biến kỷ luật thành cuộc phán xét con người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chỉnh sai lệch ngay khi nó mới lặp lại",
+      "interpretation": "Một lần trễ hẹn hoặc lệch chuẩn có thể sửa được trước khi trở thành nếp làm việc. Nêu rõ điều chưa đạt, tác động của nó và yêu cầu cho lần sau mà không làm nhục người mắc lỗi. Giới hạn đặt sớm giúp bảo vệ chất lượng chung và ngăn một sai lệch nhỏ lan rộng."
+    },
+    {
+      "position": 2,
+      "title": "Sửa lỗi công việc mà không hạ thấp con người",
+      "interpretation": "Khi một sai sót cần được xử lý, mức phản hồi phải tương xứng với hậu quả và khả năng sửa chữa. Đừng dùng một lỗi để phủ nhận toàn bộ năng lực, nhưng cũng đừng vì nể nang mà bỏ qua trách nhiệm. Công minh nằm ở chỗ sửa đúng việc và giữ rõ tiêu chuẩn."
+    },
+    {
+      "position": 3,
+      "title": "Mâu thuẫn kéo dài thường che một vấn đề sâu hơn",
+      "interpretation": "Một tranh chấp tưởng chỉ liên quan đến thái độ có thể bắt nguồn từ vai trò mơ hồ, khối lượng bất cân xứng hoặc lòng tin đã hao hụt. Ép các bên hòa thuận quá nhanh sẽ bỏ sót nguyên nhân. Cần nhìn lại lịch sử sự việc trước khi chọn cách phân xử."
+    },
+    {
+      "position": 4,
+      "title": "Việc khó cần chứng cứ và cách làm chính đáng",
+      "interpretation": "Điểm nghẽn liên quan nhiều người hiếm khi được gỡ bằng thiện chí đơn thuần. Cần dữ kiện đủ rõ, nguyên tắc nhất quán và sự kiên trì theo đến cùng. Đừng dùng tin đồn, sức ép ngầm hay thủ thuật nội bộ để đạt kết quả; phương pháp sai sẽ làm quyết định đúng mất uy tín."
+    },
+    {
+      "position": 5,
+      "title": "Có quyền quyết định càng phải tránh thiên vị",
+      "interpretation": "Khi bạn phân việc, đánh giá hoặc xử lý bất đồng, cảm tình cá nhân và lợi ích trước mắt dễ làm lệch tiêu chuẩn. Người làm tốt cũng phải chịu trách nhiệm cho phần sai; người ít tiếng nói vẫn cần được nghe. Quyền hạn chỉ củng cố uy tín khi cùng một nguyên tắc được áp dụng công bằng."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đợi cảnh báo biến thành khủng hoảng vận hành",
+      "interpretation": "Khi phản hồi liên tục bị gạt đi và giới hạn nhiều lần bị phá vỡ, sai lệch không còn là chuyện của một cá nhân. Nó đã ăn vào cách làm chung và thu hẹp khả năng sửa chữa nhẹ nhàng. Cần nhìn thẳng mức độ nghiêm trọng, khôi phục kênh phản hồi và chịu trách nhiệm cho phần đã bỏ qua."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "2.0"
+  }
+}

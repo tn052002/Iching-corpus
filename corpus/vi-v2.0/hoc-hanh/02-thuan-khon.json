@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết tiếp nhận để kiến thức bén rễ",
+    "coreMeaning": "Học sâu đòi hỏi khả năng lắng nghe, làm theo điều chưa quen và để phản hồi sửa lại cách hiểu của mình. Hãy tạo nền bằng việc học đều, thực hành đủ và tiếp nhận hướng dẫn từ người có kinh nghiệm. Nhưng tiếp nhận không phải tin theo mọi điều. Bạn vẫn cần đối chiếu, tự giải thích và giữ quyền đặt câu hỏi để kiến thức trở thành hiểu biết của chính mình.",
+    "shadow": "Khi quá sợ sai hoặc muốn làm hài lòng người dạy, bạn dễ lặp lại đáp án mà không hiểu, né câu hỏi trái chiều và để người khác quyết định mình nên học gì. Sự ngoan ngoãn có thể tạo kết quả trước mắt nhưng làm yếu khả năng tự học về lâu dài.",
+    "distilledWisdom": "Tiếp nhận tốt giúp bạn học nhanh; tự kiểm chứng giúp bạn học thật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lỗ hổng nhỏ lặp lại sẽ thành nền yếu",
+      "interpretation": "Một khái niệm thường xuyên bị nhầm, dạng bài chỉ làm được khi nhìn mẫu hay kỹ năng cứ né luyện đều là dấu hiệu cần xử lý sớm. Nếu tiếp tục chồng kiến thức mới lên phần chưa hiểu, bạn sẽ tốn nhiều công hơn để sửa về sau. Nhìn thẳng chỗ yếu là bước đầu của tiến bộ."
+    },
+    {
+      "position": 2,
+      "title": "Giữ mục tiêu, linh hoạt cách học",
+      "interpretation": "Phương pháp có thể thay đổi theo môn học, người hướng dẫn và giai đoạn, nhưng tiêu chuẩn hiểu bài không nên đổi: bạn cần tự giải thích, vận dụng và nhận ra lỗi. Sự nhất quán ấy giúp bạn không chạy theo mọi mẹo mới hoặc nhầm cảm giác quen mắt với năng lực thật."
+    },
+    {
+      "position": 3,
+      "title": "Học cùng người khác mà không cần tranh phần hơn",
+      "interpretation": "Bạn có thể giải thích cho bạn học, góp sức vào bài chung và để kết quả tập thể quan trọng hơn việc ai nổi bật. Nhưng khi phần việc của mình bị dùng mà không được nhìn nhận, im lặng không còn là khiêm nhường. Hợp tác tốt cần cả sự chia sẻ lẫn ghi nhận công bằng."
+    },
+    {
+      "position": 4,
+      "title": "Chưa chắc thì nói đúng phần mình biết",
+      "interpretation": "Khi chưa hiểu đủ, cố trả lời để tránh mất mặt dễ biến một lỗ hổng thành hiểu sai. Hãy phân biệt điều đã nắm với điều còn phải kiểm chứng và đặt câu hỏi rõ ràng. Thận trọng trong lời đáp không phải thụ động; đó là cách giữ việc học trung thực."
+    },
+    {
+      "position": 5,
+      "title": "Biết nhiều vẫn giữ chỗ cho điều chưa biết",
+      "interpretation": "Khi đã có trình độ, bạn không cần dùng kiến thức để làm người khác nhỏ lại. Hãy giải thích điều mình chắc, đón nhận câu hỏi khó và để người học cùng có cơ hội tự tìm ra câu trả lời. Sự khiêm nhường giữ hiểu biết tiếp tục mở, thay vì đóng lại quanh thành tích."
+    },
+    {
+      "position": 6,
+      "title": "Phục tùng quá lâu dễ biến thành chống đối",
+      "interpretation": "Nếu bạn luôn học theo một cách mình không hiểu, không được hỏi và không có quyền điều chỉnh, bất mãn sẽ tích dưới vẻ vâng lời. Đến lúc phản ứng, bạn dễ phủ nhận cả phần kiến thức có giá trị. Nêu khó khăn và yêu cầu giải thích sớm giúp giữ việc học khỏi thành cuộc giằng co."
+    }
+  ],
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "2.0"
+  }
+}

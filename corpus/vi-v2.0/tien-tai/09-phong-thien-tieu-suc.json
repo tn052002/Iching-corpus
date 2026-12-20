@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ từng khoản nhỏ để tạo khoảng xoay xở",
+    "coreMeaning": "Tài chính vững hiếm khi hình thành từ một lần bứt phá. Khoản thu đều, nghĩa vụ được thực hiện đúng hạn và phần tiền còn lại sau chi tiêu đều góp vào khả năng tự chủ. Khi kết quả lớn chưa xuất hiện, hãy nhìn vào mức ổn định đang tăng lên. Tích lũy có ý nghĩa khi nó mở rộng quyền lựa chọn, không chỉ làm con số đẹp hơn.",
+    "shadow": "Nôn nóng muốn tiền tăng nhanh dễ khiến bạn nhận nghĩa vụ quá sức hoặc đặt cược nền tảng vào một kết quả chưa chín. Ngược lại, giữ tiền mà không làm rõ mục đích cũng biến thận trọng thành co cụm. Điều nhỏ cần được tích lũy theo một hướng có ích cho đời sống.",
+    "distilledWisdom": "Mỗi khoản nhỏ có giá trị khi nó làm bạn bớt lệ thuộc vào một biến động lớn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Quay lại cách kiếm tiền mình hiểu rõ",
+      "interpretation": "Một lời mời hấp dẫn hoặc áp lực phải kiếm nhanh có thể kéo bạn khỏi nguồn thu dựa trên năng lực thật. Khi thấy nghĩa vụ tăng mà giá trị tạo ra không rõ, quay lại củng cố cách kiếm tiền bền hơn là một điều chỉnh cần thiết. Dừng thất thoát cũng là một dạng tiến bộ tài chính."
+    },
+    {
+      "position": 2,
+      "title": "Nghe người đáng tin, nhưng tự hiểu nghĩa vụ",
+      "interpretation": "Người có kinh nghiệm có thể giúp bạn nhận ra khoản chi, điều kiện hoặc trách nhiệm mình đã bỏ sót. Lời nhắc tốt làm con số và hậu quả rõ hơn. Đừng giao quyết định tiền bạc cho sự hào hứng của tập thể; cuối cùng bạn vẫn phải hiểu phần nghĩa vụ mang tên mình."
+    },
+    {
+      "position": 3,
+      "title": "Tiền chung chưa rõ, khoan thúc việc lớn",
+      "interpretation": "Khi người góp tiền, người quyết định và người chịu thiếu hụt chưa được phân định, thêm nguồn lực chỉ làm mâu thuẫn khó gỡ hơn. Một việc làm ăn hay khoản chi chung cần cách ghi nhận và giới hạn trách nhiệm rõ ràng. Sự đồng thuận bề mặt không thay thế được thỏa thuận có thể kiểm chứng."
+    },
+    {
+      "position": 4,
+      "title": "Minh bạch khả năng gánh tiền để giảm rủi ro",
+      "interpretation": "Nói rõ số tiền mình có thể dành, thời hạn phải đáp ứng và giới hạn không thể vượt giúp các bên điều chỉnh kỳ vọng. Giấu khó khăn vì ngại mất mặt thường đẩy nghĩa vụ sang lúc tốn kém hơn. Thành thật về khả năng tài chính là một cách bảo vệ cả mình lẫn người liên quan."
+    },
+    {
+      "position": 5,
+      "title": "Chia thành quả mà không làm yếu nền tảng",
+      "interpretation": "Khi có phần dư, bạn có thể hỗ trợ người cùng tạo ra giá trị hoặc góp vào trách nhiệm chung. Sự chia sẻ bền phải rõ mục đích, mức giới hạn và phần mỗi bên tiếp tục tự gánh. Cho đi để được khen hoặc để giữ quyền kiểm soát chỉ tạo một món nợ khác dưới tên hào phóng."
+    },
+    {
+      "position": 6,
+      "title": "Đã đủ cho mục tiêu này, đừng ép thêm",
+      "interpretation": "Khi một khoản cần thiết đã được gây dựng hoặc nghĩa vụ quan trọng đã được thu xếp, ham muốn tăng thêm ngay dễ làm bạn xem nhẹ phần nền vừa có. Hãy để thành quả phục vụ đúng mục đích và nhìn lại khả năng xoay xở. Biết đủ giữ tiền khỏi trở thành cuộc chạy không có điểm dừng."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "2.0"
+  }
+}

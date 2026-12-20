@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lòng tin khi cách yêu cần thay đổi",
+    "coreMeaning": "Một mối quan hệ bền không giữ nguyên cảm xúc hay cách gần gũi của ngày đầu. Nó được xây từ nhiều lần hai người nói thật, tôn trọng ranh giới và điều chỉnh cách đồng hành khi hoàn cảnh thay đổi. Điều cần nhất quán là sự tự nguyện và trách nhiệm với cam kết; hình thức thể hiện tình cảm phải có chỗ để lớn lên cùng con người thật của cả hai.",
+    "shadow": "Nhân danh bền lâu, một người có thể chịu đựng tổn hại, buộc người kia giữ lời hứa đã mất nền hoặc xem mọi thay đổi là phản bội. Ở phía khác, liên tục đòi cảm xúc mới và đổi quy ước theo tâm trạng khiến lòng tin không có thời gian bén rễ.",
+    "distilledWisdom": "Tình yêu bền không đứng yên; nó giữ sự tôn trọng khi hai người cùng thay đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lòng tin không thể được đòi ngay từ đầu",
+      "interpretation": "Sự gần gũi ban đầu chưa mang theo lịch sử của những lần giữ lời, bất đồng và sửa sai. Đòi cam kết sâu hoặc quyền bước qua ranh giới quá sớm làm mối quan hệ phải chứng minh điều chưa kịp hình thành. Lòng tin lớn dần khi mỗi bước gần hơn đều tự nguyện và nhất quán với cách hai người thực sự đối xử."
+    },
+    {
+      "position": 2,
+      "title": "Giữ sự tôn trọng, điều chỉnh cách ở bên nhau",
+      "interpretation": "Thời gian, khoảng riêng và cách biểu đạt tình cảm có thể cần đổi khi hoàn cảnh của một người thay đổi. Giữ cứng thói quen cũ dễ biến gần gũi thành sức ép; đổi mọi quy ước theo cảm xúc lại làm người kia mất chỗ dựa. Điều đáng giữ là sự trung thực, tự nguyện và quyền được lên tiếng của cả hai."
+    },
+    {
+      "position": 3,
+      "title": "Lời hứa thất thường làm tình cảm mất chỗ dựa",
+      "interpretation": "Khi lúc gần lúc xa, khi hứa rồi rút hoặc chỉ giữ cam kết lúc thuận lợi, người kia phải liên tục đoán vị trí của mình. Một thay đổi được nói rõ có thể là trưởng thành; sự thất thường không chịu trách nhiệm thì bào mòn lòng tin. Tình cảm cần một mức nhất quán đủ để cả hai dựa vào sự thật."
+    },
+    {
+      "position": 4,
+      "title": "Cố kéo dài không cứu được cách yêu gây tổn hại",
+      "interpretation": "Nỗ lực nhiều năm không làm một kiểu gắn bó thiếu tôn trọng tự trở nên đúng. Nếu cùng một cách kiểm soát, im lặng hoặc làm tổn thương cứ lặp lại, chịu đựng thêm chỉ kéo dài vấn đề. Bền bỉ phải hướng vào việc thay đổi hành vi và dựng lại ranh giới, không phải giữ hình thức quan hệ bằng mọi giá."
+    },
+    {
+      "position": 5,
+      "title": "Cam kết chung vẫn cần khoảng tự chủ riêng",
+      "interpretation": "Có lúc một người cần chủ động nâng đỡ, có lúc phải lùi lại để người kia tự quyết phần đời của họ. Dùng một vai cố định cho mọi tình huống dễ biến chăm sóc thành kiểm soát hoặc tự do thành bỏ mặc. Sự gắn bó trưởng thành giữ cam kết đôi bên nhưng cho cách hỗ trợ thay đổi theo nhu cầu thật."
+    },
+    {
+      "position": 6,
+      "title": "Đừng khuấy động tình cảm để biết mình còn được yêu",
+      "interpretation": "Liên tục thử lòng, đổi quy ước hoặc tạo ra những cuộc chia tay rồi quay lại có thể xuất phát từ bất an, nhưng chính nhịp ấy phá điều người trong cuộc muốn giữ. Cảm xúc mạnh không thay được sự ổn định. Lòng tin cần những khoảng đủ yên để lời nói, ranh giới và hành động nhất quán được nhìn thấy."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "2.0"
+  }
+}

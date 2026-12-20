@@ -1,0 +1,23 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà đáng tin bắt đầu từ người sống đúng lời mình nói",
+    "coreMeaning": "Trong gia đình, lòng tin không đến từ lời nhắc rằng mọi người phải thương nhau mà từ việc trách nhiệm, cách phân xử và lời hứa được giữ nhất quán. Trung Phu đòi người trong nhà nói rõ điều mình mong đợi, tôn trọng khác biệt và làm gương cho chuẩn mực mình đặt ra. Sự chân thành tạo hòa khí khi nó cho mỗi người một chỗ đứng thật, không ép ai đóng vai để giữ vẻ yên ấm.",
+    "shadow": "Danh nghĩa quan tâm hoặc truyền thống gia đình có thể che việc kiểm soát, thiên vị và né trách nhiệm. Khi người có tiếng nói lớn yêu cầu người khác thành thật nhưng không cho phép họ bất đồng, lời về hòa thuận chỉ giữ bề ngoài. Người thân sẽ học cách im lặng hoặc đối phó thay vì tin nhau.",
+    "distilledWisdom": "Gia đình tin nhau khi nguyên tắc được sống thật, không chỉ được nhắc cho người khác làm theo."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nói rõ mong đợi thay vì giấu một yêu cầu khác", "interpretation": "Nhờ người thân một việc nhưng dùng tình cảm, bổn phận hoặc lời hứa để che ý muốn kiểm soát khiến sự đồng thuận mất thật. Hãy gọi đúng điều bạn cần và phần trách nhiệm mình sẵn sàng nhận. Khi mục đích được nói rõ, người trong nhà mới có thể đồng ý, từ chối hoặc cùng tìm một cách công bằng."},
+    {"position": 2, "title": "Một người giữ lời có thể làm cả nhà đổi nhịp", "interpretation": "Việc đều đặn làm phần của mình, lắng nghe và tôn trọng điều đã thống nhất thường lan xa hơn những buổi nhắc nhở. Người khác dễ tự nguyện đáp lại khi họ thấy sự tử tế không kèm điều kiện ngầm. Nếp nhà bền được gây dựng bằng hành động có thể trông cậy, không bằng sức ép phải chứng minh tình thân."},
+    {"position": 3, "title": "Tâm trạng đổi không xóa phần việc đã nhận", "interpretation": "Có ngày gần gũi, có ngày ai cũng cần khoảng riêng, nhưng lúc vui thì hứa nhiều rồi lúc bực lại bỏ hết trách nhiệm khiến cả nhà bất an. Cảm xúc được quyền thay đổi; cách báo trước, giữ việc chung và không trút giận vẫn cần ổn định. Người thân tin nhau khi họ không phải dò tâm trạng để biết nếp nhà còn hiệu lực hay không."},
+    {"position": 4, "title": "Cho phép vai trò cũ thay đổi khi người nhà trưởng thành", "interpretation": "Một cách chăm sóc hoặc phân vai từng cần thiết có thể trở nên chật khi hoàn cảnh và khả năng của mỗi người đã khác. Buông bớt quyền can thiệp, trao lại trách nhiệm hoặc đổi nếp chung không phải quay lưng với gia đình. Sự chuyển đổi cần được nói thật và có thời gian thích nghi, không được dùng làm cớ phủi phần mình."},
+    {"position": 5, "title": "Người có tiếng nói phải giữ sự công bằng", "interpretation": "Lòng tin sâu xuất hiện khi người ảnh hưởng lớn trong nhà giữ lời, nghe người chịu tác động và không tạo ngoại lệ cho người mình thiên vị. Sự gắn bó lúc ấy giúp mọi người cùng gánh việc chung mà vẫn có tiếng nói riêng. Lấy công ơn hay huyết thống để buộc phục tùng chỉ làm tình thân thành dây trói."},
+    {"position": 6, "title": "Lời dạy cao không che được cách sống trái ngược", "interpretation": "Nói nhiều về hiếu thuận, hy sinh hoặc hòa khí mà bản thân thường xuyên thất hứa, thiên vị hay né việc sẽ làm những giá trị ấy mất sức nặng. Người nhà nhìn cách một nguyên tắc được thực hiện trước khi nghe cách nó được ca ngợi. Muốn khôi phục niềm tin, hành vi cụ thể phải trở lại gần điều đã nói."}
+  ],
+  "source": {"file": "61-phong-trach-trung-phu.json", "reflectionQuestionId": 61, "editorialVersion": "2.0"}
+}

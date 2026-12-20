@@ -1,0 +1,23 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm trưởng thành qua cách hai người giữ trách nhiệm",
+    "coreMeaning": "Sự gần gũi không tự tạo nên một mối quan hệ bền. Hai người cần biết mình mong gì, tôn trọng ranh giới nào và sẽ giữ phần trách nhiệm ra sao trong đời sống chung. Điều bạn chờ đợi ở người kia cũng phải hiện diện trong cách bạn lắng nghe, giữ lời và đối diện bất đồng. Tình yêu có nguyên tắc không lạnh lùng; nó làm sự tin cậy có chỗ đứng.",
+    "shadow": "Nhân danh tình yêu, một người có thể đặt quy tắc cho người kia nhưng xem nhu cầu của mình là ngoại lệ. Ngược lại, sợ mất sự ấm áp dễ khiến cả hai né mọi giới hạn và để thất vọng tích tụ. Kiểm soát và dễ dãi đều làm tình cảm xa khỏi sự tự nguyện.",
+    "distilledWisdom": "Tình yêu đáng tin khi cả hai sống đúng điều mình mong nhận từ người kia."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nói rõ kỳ vọng trước khi mập mờ thành tổn thương", "interpretation": "Khi hai người bắt đầu đến gần hoặc bước sang một cam kết mới, điều được mong đợi cần được nói thành lời. Để mỗi người tự đoán về sự chung thủy, khoảng riêng hay tương lai dễ tạo những lời trách không công bằng. Ranh giới rõ từ đầu bảo vệ sự tự nguyện của cả hai."},
+    {"position": 2, "title": "Tình cảm được giữ bằng sự quan tâm đều đặn", "interpretation": "Những lời lớn không bù được việc thường xuyên thất hẹn, né cuộc trò chuyện cần thiết hoặc để một người gánh hết phần vun đắp. Lòng tin lớn lên qua cách hai người có mặt trong ngày thường. Điều nhỏ được giữ đều cho thấy cam kết đang sống, không chỉ được nhắc đến."},
+    {"position": 3, "title": "Giữ ranh giới mà không trừng phạt người mình yêu", "interpretation": "Buông bỏ mọi giới hạn khiến tổn thương lặp lại, nhưng dùng im lặng, đe dọa hoặc áp lực để buộc người kia thay đổi cũng làm tình yêu mất bình đẳng. Một ranh giới đúng nêu rõ điều bạn chấp nhận và lựa chọn của mình. Nó không biến sự gần gũi thành công cụ cai quản."},
+    {"position": 4, "title": "Nuôi những điều giúp cả hai cùng vững", "interpretation": "Một mối quan hệ phong phú không chỉ có cảm xúc mạnh. Nó còn có thời gian, lòng tin, sự chăm sóc và khoảng riêng để mỗi người tiếp tục trưởng thành. Nếu sự gắn bó khiến một người nhỏ dần để người kia yên tâm, nền tảng chung đang nghèo đi dù vẻ ngoài vẫn gần gũi."},
+    {"position": 5, "title": "Tin nhau thay vì giữ nhau bằng quyền lực", "interpretation": "Người yêu nhiều hơn, kiếm nhiều hơn hoặc có tiếng nói mạnh hơn không vì thế được quyết thay người kia. Sự dẫn dắt trưởng thành nằm ở việc lắng nghe, công bằng và nâng đỡ lựa chọn có trách nhiệm của nhau. Lòng tin cho phép hai người cùng lớn lên mà không ai phải mất tiếng nói."},
+    {"position": 6, "title": "Giữ lời và sống thật với cam kết", "interpretation": "Tình cảm khó bền khi một người nói coi trọng chân thành nhưng che điều quan trọng, hoặc đòi sự thủy chung trong khi tự cho mình ngoại lệ. Nguyên tắc cần có lòng thương, còn yêu thương cần sự nghiêm túc. Sự nhất quán giữa lời hứa và cách cư xử tạo nên phẩm chất của cam kết."}
+  ],
+  "source": {"file": "37-phong-hoa-gia-nhan.json", "reflectionQuestionId": 37, "editorialVersion": "2.0"}
+}

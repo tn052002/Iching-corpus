@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu điều mình đang gánh trước khi quyết chuyện tiền",
+    "coreMeaning": "Tiền bạc trở nên rủi ro nhất khi bạn không hiểu cách thu nhập được tạo ra, chi phí phát sinh ở đâu hoặc nghĩa vụ kéo dài đến mức nào nhưng vẫn ngại hỏi. Chưa biết không phải thất bại; đó là điểm phải dừng để làm rõ. Sự khiêm nhường tài chính nằm ở việc phân biệt điều đã hiểu với điều chỉ đang tin vì người khác nói vậy.",
+    "shadow": "Mong tỏ ra sành sỏi dễ khiến bạn che lỗ hổng, chọn thông tin hợp với kỳ vọng hoặc nhận một khoản tiền mà chưa hiểu cái giá đi kèm. Sức hút của lợi ích nhanh càng mạnh, khả năng tự xét càng dễ yếu đi. Một quyết định tiền bạc không sáng lên chỉ vì bạn đã cam kết với nó.",
+    "distilledWisdom": "Không hiểu tiền sẽ vào, ra và ràng buộc ra sao thì chưa đến lúc nhận lời."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kỷ luật tiền bạc phải làm thói quen sáng rõ hơn",
+      "interpretation": "Một giới hạn chi tiêu hay nếp theo dõi chỉ có ích khi giúp bạn nhận ra tiền đang đi đâu và lựa chọn nào lặp lại. Nếu kỷ luật biến thành tự trách sau mỗi sai sót, bạn sẽ che tránh con số thay vì học từ nó. Sự đều đặn cần tạo hiểu biết, không tạo thêm sợ hãi."
+    },
+    {
+      "position": 2,
+      "title": "Cho người đang học quản tiền một trách nhiệm vừa sức",
+      "interpretation": "Người chưa có kinh nghiệm cần cơ hội tự quyết trong phạm vi mà sai sót còn có thể nhìn thấy và sửa được. Làm thay mọi việc khiến họ lệ thuộc; giao hết rồi bỏ mặc lại biến bài học thành tổn thất. Sự nâng đỡ tốt kết hợp quyền chủ động, giới hạn rõ và trách nhiệm phù hợp."
+    },
+    {
+      "position": 3,
+      "title": "Lợi ích hấp dẫn không thay thế quyền tự phán đoán",
+      "interpretation": "Một khoản tiền, lời hứa thu nhập hoặc người có vẻ thành công dễ khiến bạn chấp nhận điều kiện mình chưa hiểu. Nếu sức hút ấy làm bạn ngại hỏi về nghĩa vụ, chi phí và quyền kiểm soát, bạn đang nhường quyết định cho mong muốn được lợi. Điều đáng tin phải chịu được câu hỏi rõ ràng."
+    },
+    {
+      "position": 4,
+      "title": "Giữ chặt một niềm tin tiền bạc sẽ khóa lối sửa sai",
+      "interpretation": "Một cách kiếm, giữ hay sử dụng tiền từng phù hợp có thể không còn đúng khi hoàn cảnh thay đổi. Nếu bạn chỉ nhận thông tin xác nhận điều mình đã tin, con số mới cũng không thể giúp lựa chọn tốt hơn. Mắc kẹt không luôn do thiếu tiền; đôi khi do không chịu học lại."
+    },
+    {
+      "position": 5,
+      "title": "Thừa nhận chưa hiểu là bước bảo vệ nguồn lực",
+      "interpretation": "Bạn không cần tỏ ra thông thạo mọi điều kiện, khoản phí hay cơ chế tạo thu nhập. Hỏi lại, yêu cầu giải thích hoặc đổi nhận định khi có dữ kiện mới là dấu hiệu tỉnh táo. Khiêm nhường giúp bạn giữ quyền quyết định, vì lựa chọn được đặt trên điều đã hiểu thay vì trên nỗi sợ mất mặt."
+    },
+    {
+      "position": 6,
+      "title": "Chặn cách dùng tiền gây hại, đừng hành động để trả đũa",
+      "interpretation": "Khi một thói quen hay quyết định đang làm nghĩa vụ tăng và nguồn lực chung bị tổn hại, cần có giới hạn rõ. Nhưng cắt tiền để kiểm soát, làm nhục hoặc trừng phạt bất đồng chỉ tạo thêm xung đột. Mục tiêu là ngăn tổn thất và khôi phục trách nhiệm, không dùng tiền làm vũ khí."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "2.0"
+  }
+}

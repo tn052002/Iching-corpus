@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt áp lực tiền bạc, đừng vội tăng nghĩa vụ",
+    "coreMeaning": "Khi dòng tiền bớt căng hoặc một nghĩa vụ vừa được tháo gỡ, hãy dùng khoảng nhẹ ấy để khôi phục quyền xoay xở. Làm rõ khoản nào còn phải thực hiện, điều gì từng gây mất cân đối và mức chi nào có thể duy trì. Tài chính thật sự được giải tỏa khi phần tiền thiết yếu không còn liên tục bị kéo vào những cam kết cũ.",
+    "shadow": "Một khoản tiền về hoặc một gánh nặng vừa hết dễ tạo cảm giác đã an toàn. Bạn có thể lập tức tăng chi, nhận nghĩa vụ mới hoặc bỏ qua cách tiền từng thất thoát. Sự nhẹ nhõm ngắn hạn sẽ không thành ổn định nếu nền tài chính chưa đổi.",
+    "distilledWisdom": "Khoảng nhẹ tài chính nên trả lại quyền xoay xở, không mở thêm gánh nặng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tiền vừa bớt căng, khoan tăng mức chi",
+      "interpretation": "Khi một khoản vừa về hoặc nghĩa vụ vừa giảm, mở rộng chi tiêu ngay dễ đưa bạn trở lại thế thiếu hụt cũ. Giữ nhịp một thời gian để hoàn tất phần còn lại và nhìn rõ khả năng duy trì. Không dùng hết khoảng thở mới có cũng là một cách bảo vệ thành quả."
+    },
+    {
+      "position": 2,
+      "title": "Tìm đúng chỗ khiến tiền liên tục thất thoát",
+      "interpretation": "Một khoản chi lặp lại, trách nhiệm không rõ hoặc thỏa thuận thiếu minh bạch có thể là nguồn gây rối thật sự. Đối chiếu số liệu và phân định nghĩa vụ công bằng thay vì quy lỗi theo cảm tính. Dòng tiền chỉ được tháo khi nguyên nhân được gọi đúng tên và xử lý ngay thẳng."
+    },
+    {
+      "position": 3,
+      "title": "Mức sống phải tương xứng với khả năng gánh",
+      "interpretation": "Hình ảnh dư dả, quyền chi tiêu hoặc phần lợi được hưởng sẽ gây căng thẳng nếu không đi cùng đóng góp và trách nhiệm tương xứng. Duy trì đặc quyền bằng nguồn lực mong manh chỉ làm mâu thuẫn lớn thêm. Hãy nhìn thẳng điều mình tạo ra, điều mình dùng và nghĩa vụ mình để lại cho người khác."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ khoản ràng buộc nhỏ để lấy lại lòng tin",
+      "interpretation": "Một khoản chi vì sĩ diện, nguồn thu thiếu rõ ràng hoặc thỏa thuận cũ không còn công bằng có thể giữ bạn trong thế khó. Buông nó giúp những người cùng gánh tiền bạc nhìn thấy sự nghiêm túc của bạn. Lòng tin tài chính thường bắt đầu từ một ràng buộc nhỏ được xử lý minh bạch."
+    },
+    {
+      "position": 5,
+      "title": "Sửa cách dùng tiền trước khi yêu cầu người khác",
+      "interpretation": "Bạn khó đòi người khác tiết chế, minh bạch hoặc giữ cam kết nếu chính mình vẫn dành ngoại lệ cho bản thân. Hãy sửa phần chi, nghĩa vụ hoặc thỏa thuận thuộc quyền quyết định của mình trước. Sự thay đổi được chứng minh bằng cách tiền được dùng, không bằng lời hứa sẽ quản lý tốt hơn."
+    },
+    {
+      "position": 6,
+      "title": "Giải quyết nốt nghĩa vụ còn khả năng gây rối",
+      "interpretation": "Một khoản đến hạn, quyền lợi chưa phân rõ hoặc cam kết chưa khép có thể làm mất cân đối quay lại. Xử lý phần còn treo theo số liệu và phạm vi trách nhiệm thực tế, không để nỗi sợ khiến bạn trả giá quá mức. Hoàn tất đúng mức giúp nền tài chính trở lại rõ ràng."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "2.0"
+  }
+}

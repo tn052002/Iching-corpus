@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm tiến xa hơn cần làm hai người rộng lòng hơn",
+    "coreMeaning": "Khi tình cảm được đáp lại và sự tin cậy lớn dần, hai người có thể nói rõ hơn về mong muốn, giới hạn và trách nhiệm cùng gánh. Một bước tiến không chỉ là có thêm danh phận hoặc ở gần nhau hơn. Nó đáng giá khi mỗi người được nhìn thấy chân thực, có quyền lên tiếng và có thêm khả năng nâng đỡ cuộc sống của người kia mà không đánh mất mình.",
+    "shadow": "Được yêu dễ khiến bạn tưởng mình có quyền đòi hỏi nhiều hơn. Sự gần gũi có thể trượt thành giữ người, tính công hoặc dùng cam kết để làm đối phương khó rời đi. Một mối quan hệ nhìn bên ngoài có vẻ tiến xa vẫn đang thu hẹp nếu vị thế của một người lớn lên còn tiếng nói của người kia nhỏ lại.",
+    "distilledWisdom": "Tình yêu tiến bộ khi cam kết làm cả hai người tự do và có trách nhiệm hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa được đáp lại, đừng biến chân thành thành gây sức ép",
+      "interpretation": "Tình cảm không được nhận ra hoặc chưa có lời đáp như mong muốn có thể khiến bạn cố chứng minh thêm. Đừng dùng quà tặng, sự hy sinh hay kiên trì để buộc người kia công nhận giá trị của mình. Nói rõ lòng mình, tôn trọng khoảng cách và giữ phẩm giá giúp tình cảm không biến thành cuộc xin một câu trả lời bằng mọi giá."
+    },
+    {
+      "position": 2,
+      "title": "Bất an vẫn có thể đi cùng một bước gần nhau",
+      "interpretation": "Khi quan hệ trở nên quan trọng hơn, nỗi sợ mất, sợ không đủ tốt hoặc sợ lặp lại tổn thương cũ dễ xuất hiện. Không cần giả vờ hết lo mới có thể tiếp tục. Điều đáng giữ là cuộc trò chuyện thành thật, ranh giới rõ và những người đáng tin giúp bạn nhìn tình thế sáng hơn mà không quyết định thay hai người."
+    },
+    {
+      "position": 3,
+      "title": "Danh phận không thay thế được lòng tin giữa hai người",
+      "interpretation": "Một cột mốc được gọi tên không tự làm quan hệ trở nên vững. Lòng tin lớn lên khi cả hai giữ lời, thừa nhận sai và không dùng điểm yếu của nhau làm lợi thế trong bất đồng. Khi sự tín nhiệm có mặt từ hai phía, bước tiến của tình cảm được nâng đỡ bởi điều hai người đã sống, không chỉ bởi điều đã hứa."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dùng tình yêu để giữ người làm của riêng",
+      "interpretation": "Khi đã được yêu, bạn vẫn không sở hữu thời gian, quan hệ hay lựa chọn của người kia. Càng gom quyền quyết định về mình, bạn càng sống trong sợ hãi mất họ và khiến sự gần gũi thành ngột ngạt. Tình cảm trưởng thành cho phép hai người cam kết rõ mà vẫn giữ được phẩm giá, bạn bè và khoảng riêng cần thiết."
+    },
+    {
+      "position": 5,
+      "title": "Bớt tính phần hơn thiệt để giữ điều hai người chọn",
+      "interpretation": "Không phải mọi khác biệt về thời gian, lời nói hay cách quan tâm đều cần quy thành ai cho nhiều hơn. Việc đếm từng phần dễ biến tình yêu thành sổ nợ, nhưng bỏ qua ranh giới cũng không phải rộng lượng. Khi cam kết chung đã rõ, tập trung vào điều nuôi sự tôn trọng giúp hai người vượt khỏi những được mất vụn vặt."
+    },
+    {
+      "position": 6,
+      "title": "Dùng sự vững vàng để giải quyết đúng bất đồng",
+      "interpretation": "Khi đã có tiếng nói trong quan hệ, hãy dùng nó để gọi đúng vấn đề và chịu phần trách nhiệm của mình. Đừng biến một bất đồng cụ thể thành lý do kiểm soát thêm, đòi thêm cam kết hoặc thắng toàn bộ cuộc tranh. Sự mạnh mẽ có ích khi bảo vệ sự tự nguyện và giúp hai người giải quyết điều đang làm lòng tin suy giảm."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "2.0"
+  }
+}

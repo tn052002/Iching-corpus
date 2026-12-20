@@ -1,0 +1,23 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ vững thành quả khi công việc đã vào guồng",
+    "coreMeaning": "Một dự án hoàn tất, vai trò mới ổn định hoặc uy tín vừa được xác lập chưa phải lúc ngừng chú ý. Thành quả chỉ bền khi trách nhiệm được bàn giao rõ, tiêu chuẩn tiếp tục được giữ và cách làm thay đổi theo tình hình mới. Ký Tế nhắc bạn chuyển từ nỗ lực giành kết quả sang năng lực duy trì chất lượng mà không ngủ quên trên kinh nghiệm cũ.",
+    "shadow": "Thành công dễ tạo ảo tưởng rằng cách từng hiệu quả sẽ tiếp tục đúng. Bạn có thể nhận thêm việc quá sớm, xem nhẹ lỗi nhỏ hoặc bảo vệ vị thế bằng những tuyên bố lớn. Khi danh tiếng đi trước việc chăm sóc hệ thống, chính thành quả đã có trở thành nơi rủi ro tích tụ.",
+    "distilledWisdom": "Uy tín sau thành công được giữ bằng sự tỉnh táo, không bằng quán tính."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vừa thành công, đừng vội nhận thêm trọng trách", "interpretation": "Sau một kết quả tốt, hứng khởi dễ khiến bạn mở rộng phạm vi trước khi việc cũ được bàn giao và kiểm chứng. Chậm lại để nhìn chất lượng, trách nhiệm còn sót và sức của người cùng làm. Tự hãm đúng lúc bảo vệ uy tín tốt hơn một bước tiến chỉ dựa vào đà thắng."},
+    {"position": 2, "title": "Mất lợi thế tạm thời, đừng tranh lại bằng mọi giá", "interpretation": "Khi tiếng nói, cơ hội hoặc sự ghi nhận từng có bỗng giảm đi, phản ứng vội dễ làm bạn đánh đổi tiêu chuẩn để lấy lại vị thế. Giữ chất lượng công việc và nhịp hợp tác ổn định cho hoàn cảnh đủ thời gian sáng rõ. Giá trị nghề nghiệp không cần được cứu bằng một màn chứng minh hấp tấp."},
+    {"position": 3, "title": "Thành tích lớn vẫn có thể để lại nội lực mỏng", "interpretation": "Một chặng căng thẳng có thể đem lại kết quả đẹp nhưng khiến đội ngũ mệt, quy trình chắp vá hoặc quan hệ phối hợp suy yếu. Đừng dùng thành tích để phủ lên phần hao tổn ấy. Nhìn đúng cái giá đã trả giúp bạn khôi phục năng lực thực hiện trước khi đặt ra mục tiêu tiếp theo."},
+    {"position": 4, "title": "Sửa dấu hiệu lệch chuẩn trước khi thành sự cố", "interpretation": "Một lỗi bàn giao lặp lại, tiêu chuẩn bị nới hoặc trách nhiệm bắt đầu mơ hồ là vết rò của hệ thống đang vận hành tốt. Vì kết quả chung vẫn ổn, chúng rất dễ bị bỏ qua. Xử lý sớm giữ một sai lệch có thể sửa không biến thành tổn thất chất lượng và uy tín."},
+    {"position": 5, "title": "Một cam kết đúng lúc hơn nhiều lời phô trương", "interpretation": "Sau khi có vị thế, bạn không cần liên tục công bố kế hoạch lớn để chứng minh ảnh hưởng. Một lời hứa được giữ, một quyết định công bằng hoặc một điểm nghẽn được tháo đúng lúc tạo lòng tin thật hơn. Quy mô hành động không thay thế được độ phù hợp và trách nhiệm."},
+    {"position": 6, "title": "Cách từng đưa bạn đến thành công cũng có giới hạn", "interpretation": "Kiên trì với phương pháp cũ dễ biến thành cố chấp khi trách nhiệm, con người hoặc tiêu chuẩn đã thay đổi. Đừng kéo dài một vai trò hay cách điều hành chỉ vì nó từng làm nên tên tuổi. Biết chuyển giao, đổi cách hoặc khép lại một chặng là phần trưởng thành của nghề nghiệp."}
+  ],
+  "source": {"file": "63-thuy-hoa-ky-te.json", "reflectionQuestionId": 63, "editorialVersion": "2.0"}
+}

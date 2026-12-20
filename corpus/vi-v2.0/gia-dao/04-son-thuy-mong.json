@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một mái nhà trưởng thành khi mọi người còn được học",
+    "coreMeaning": "Sống cùng nhau không khiến các thành viên tự nhiên hiểu hết nhu cầu, trách nhiệm và cách ứng xử đúng. Gia đình bền hơn khi điều chưa biết được nói ra, người có kinh nghiệm biết hướng dẫn và người đang học có phần trách nhiệm phù hợp. Nề nếp tốt không đòi ai cũng hoàn hảo; nó giúp sai sót được sửa mà không làm mất phẩm giá.",
+    "shadow": "Người lớn tuổi, người kiếm nhiều tiền hoặc người gánh nhiều việc dễ tin rằng kinh nghiệm của mình là câu trả lời duy nhất. Ở chiều ngược lại, bao bọc quá mức khiến người khác không bao giờ phải trưởng thành. Khi gia đình chỉ còn mệnh lệnh hoặc làm thay, vẻ yên ổn bên ngoài che một nền lệ thuộc bên trong.",
+    "distilledWisdom": "Nếp nhà tốt vừa có giới hạn, vừa cho mỗi người cơ hội lớn lên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nề nếp phải dạy trách nhiệm chứ không gieo sợ hãi",
+      "interpretation": "Quy ước về việc chung, lời nói và giới hạn cần đủ rõ để người trong nhà biết sai ở đâu và sửa thế nào. Nếu hình phạt chỉ nhằm buộc phục tùng, mọi người sẽ học cách né tránh hoặc giấu lỗi. Kỷ luật có ích khi nó tạo hiểu biết và khả năng tự chịu trách nhiệm."
+    },
+    {
+      "position": 2,
+      "title": "Giao phần việc phù hợp để người thân tự lớn lên",
+      "interpretation": "Yêu thương không đồng nghĩa làm thay mọi quyết định và hậu quả. Người chưa quen cần được chỉ dẫn, nhưng cũng cần một phần việc thật để tự đảm đương. Kỳ vọng nên phù hợp với khả năng hiện tại rồi tăng dần; như vậy sự bao dung mới tạo năng lực thay vì kéo dài phụ thuộc."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để quyền thế trong nhà thay bạn phán đoán",
+      "interpretation": "Tiền bạc, tuổi tác hoặc uy tín của một thành viên có thể khiến cả nhà ngại đặt câu hỏi dù quyết định còn thiếu cơ sở. Thuận theo vì bị cuốn bởi lợi thế ấy khác với đồng thuận sau khi đã hiểu. Việc chung cần được xét bằng tác động lên mọi người, không chỉ bằng vị thế người đề xuất."
+    },
+    {
+      "position": 4,
+      "title": "Câu nói nhà mình vẫn thế có thể giữ mọi người mắc kẹt",
+      "interpretation": "Một nếp cũ từng giúp gia đình ổn định nhưng có thể không còn hợp khi hoàn cảnh và nhu cầu đã đổi. Nếu mọi góp ý đều bị bác vì trái truyền thống, kinh nghiệm không còn dẫn đường mà trở thành chiếc khóa. Không ai sửa được nếp nhà khi điều mới không được phép bước vào."
+    },
+    {
+      "position": 5,
+      "title": "Người gánh vác cũng cần được phép nói mình chưa biết",
+      "interpretation": "Vai trò cha mẹ, con cái trưởng thành hay người quán xuyến không khiến một người có sẵn mọi câu trả lời. Thừa nhận cần nghe thêm giúp quyết định chung bớt bị cái tôi chi phối. Sự khiêm nhường của người có trách nhiệm mở ra một nếp nhà nơi sự thật được nói mà không làm ai mất mặt."
+    },
+    {
+      "position": 6,
+      "title": "Chặn hành vi gây hại mà không đàn áp cả gia đình",
+      "interpretation": "Khi có xúc phạm, ép buộc hoặc bỏ mặc trách nhiệm, gia đình cần giới hạn rõ để bảo vệ người bị ảnh hưởng. Nhưng coi mọi khác biệt là bất hiếu hay chống đối chỉ biến sự nghiêm khắc thành kiểm soát. Hãy ngăn điều gây tổn hại, đồng thời giữ đường cho đối thoại và sửa sai."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "2.0"
+  }
+}

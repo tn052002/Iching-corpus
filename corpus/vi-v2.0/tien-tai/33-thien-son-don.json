@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng một cách kiếm tiền đang lấy mất quyền xoay xở",
+    "coreMeaning": "Một nguồn thu, thỏa thuận hoặc mức chi có thể từng phù hợp nhưng nay đòi hỏi nhiều hơn giá trị nó mang lại. Thu hẹp hoặc rời đúng lúc giúp bạn giữ phần thiết yếu, thực hiện các nghĩa vụ còn lại và lấy lại quyền lựa chọn. Độn không khuyên chạy khỏi khó khăn tài chính; quẻ nhắc bạn đừng tiếp tục đánh đổi chỉ để bảo vệ một quyết định cũ.",
+    "shadow": "Nỗi sợ mất tiền hoặc mất mặt dễ khiến bạn dồn thêm nguồn lực vào cách làm đã không còn cơ sở. Nhưng cắt bỏ mọi cam kết ngay khi gặp trở ngại cũng có thể đẩy nghĩa vụ sang người khác. Cần tách phần phải chịu trách nhiệm khỏi phần bạn chỉ đang níu giữ vì tiếc công, quen mức sống hoặc muốn chứng minh mình từng đúng.",
+    "distilledWisdom": "Giữ quyền xoay xở quan trọng hơn cố cứu một lựa chọn đã hết cơ sở."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoản mới không cứu được thế tiền đang hẹp",
+      "interpretation": "Khi dòng tiền đã căng hoặc khả năng xoay xở đang thu hẹp, một cam kết mới để cứu tình thế có thể làm bạn lún sâu hơn. Trước mắt cần giữ phần thiết yếu và tránh quyết định xuất phát từ hoảng hốt. Chưa thể rút khỏi thỏa thuận ngay thì càng phải ngừng mở rộng cái giá mình sẽ phải trả."
+    },
+    {
+      "position": 2,
+      "title": "Thu hẹp vẫn phải giữ những cam kết chính đáng",
+      "interpretation": "Rời một nguồn thu hoặc cách làm ăn không đồng nghĩa bỏ mặc nghĩa vụ đã tạo ra. Hãy giữ phần thỏa thuận còn hiệu lực, chữ tín với người liên quan và năng lực kiếm tiền thật sự có giá trị. Việc cần rời là cơ chế đang tiêu hao bạn, không phải trách nhiệm giúp các bên kết thúc rõ ràng và công bằng."
+    },
+    {
+      "position": 3,
+      "title": "Tiếc công dễ khóa chặt phần tiền còn lại",
+      "interpretation": "Tiền đã bỏ ra, mức sống đã quen hoặc danh dự gắn với một quyết định dễ trở thành sợi dây giữ bạn lại. Hãy phân biệt nghĩa vụ thật với mong muốn lấy lại tất cả những gì đã mất. Nếu chỉ vì không chịu thừa nhận thay đổi mà tiếp tục tiêu hao nguồn lực, sự quyến luyến đang lấy mất quyền lựa chọn tài chính."
+    },
+    {
+      "position": 4,
+      "title": "Kết thúc thỏa thuận mà không đẩy thiệt hại sang người khác",
+      "interpretation": "Một quyết định thu hẹp có thể được thực hiện minh bạch: nói rõ phần còn lại, hoàn tất nghĩa vụ và cho người liên quan đủ thông tin để thích nghi. Rút lui tử tế không bảo đảm ai cũng hài lòng, nhưng ngăn việc tự bảo vệ mình bằng cách để người khác gánh hậu quả bất ngờ. Chữ tín thể hiện rõ nhất ở lúc kết thúc."
+    },
+    {
+      "position": 5,
+      "title": "Dừng trước khi phần thiết yếu bị tiêu hao",
+      "interpretation": "Đừng chờ một lựa chọn lấy hết khoản dành cho sinh hoạt, nghĩa vụ hoặc khả năng tạo thu nhập khác mới chịu thay đổi. Rời khi vẫn còn nguồn lực giúp bạn thu xếp phần còn lại và chọn hướng mới trong thế chủ động. Biết dừng đúng thời là bảo vệ nền tài chính, không phải phủ nhận mọi công sức đã bỏ ra."
+    },
+    {
+      "position": 6,
+      "title": "Kiếm lại tất cả không làm quyết định cũ đúng hơn",
+      "interpretation": "Khi nhu cầu gỡ lại tiền, danh dự hoặc thành tích không còn điều khiển quyết định, bạn mới thực sự rời được lựa chọn cũ. Một khoản đã mất không cần buộc phần nguồn lực còn lại đi theo nó. Buông cuộc hơn thua với quá khứ giúp bạn đánh giá thu nhập, nghĩa vụ và khả năng xoay xở bằng điều kiện hiện tại."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "2.0"
+  }
+}

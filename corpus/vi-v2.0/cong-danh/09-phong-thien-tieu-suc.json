@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng uy tín từ những kết quả nhỏ nhưng chắc",
+    "coreMeaning": "Khi vị trí lớn hơn chưa đến, những việc nhỏ vẫn đang tạo căn cứ cho bước tiến sau này. Hoàn thành đúng hẹn, sửa một điểm yếu trong tay nghề và làm rõ trách nhiệm với đồng nghiệp đều là tiến bộ thật. Đừng coi thường phần việc chưa đem lại danh tiếng; uy tín nghề nghiệp được tích lũy trước khi nó được gọi tên bằng chức vị.",
+    "shadow": "Nóng lòng được công nhận dễ khiến bạn nhận vai trò vượt quá khả năng, thúc ép đồng nghiệp hoặc phô bày một kết quả còn non. Chờ đợi cũng thành vô ích nếu chỉ âm thầm chịu đựng mà không bồi đắp năng lực. Tham vọng đúng hướng cần được nuôi bằng bằng chứng đều đặn.",
+    "distilledWisdom": "Chức vị bền thường đến sau khi năng lực đã được chứng minh bằng nhiều việc nhỏ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở lại hướng nghề nghiệp đáng để theo đuổi",
+      "interpretation": "Một cơ hội hào nhoáng hoặc kỳ vọng của người khác có thể kéo bạn xa khỏi công việc mình muốn làm tốt. Khi nhận ra sự lệch hướng, quay lại để củng cố tay nghề và tiêu chuẩn nghề nghiệp không phải thụt lùi. Đó là cách ngừng tiêu hao uy tín vào một vai trò không phù hợp."
+    },
+    {
+      "position": 2,
+      "title": "Đón nhận lời nhắc giúp mình sửa hướng",
+      "interpretation": "Đồng nghiệp có nguyên tắc hoặc người đi trước đáng tin có thể nhìn thấy điểm lệch mà bạn đang bỏ qua. Lắng nghe giúp bạn điều chỉnh trước khi sai sót thành thói quen. Tuy vậy, lời khuyên chỉ đáng theo khi nó làm trách nhiệm và chất lượng công việc rõ hơn, không phải khi nó chỉ kéo bạn chạy theo số đông."
+    },
+    {
+      "position": 3,
+      "title": "Bất đồng chưa rõ, đừng ép công việc tiến nhanh",
+      "interpretation": "Khi quyền quyết định, tiêu chuẩn hoặc phần việc giữa các bên còn xung đột, thúc tiến độ chỉ che vết rạn trong hợp tác. Kết quả trước mắt có thể đạt, nhưng trách nhiệm sẽ vỡ ra ở lần phát sinh tiếp theo. Cần làm rõ cách phối hợp trước khi đòi cả nhóm tăng tốc."
+    },
+    {
+      "position": 4,
+      "title": "Nói thật giới hạn trước khi nhận thêm trách nhiệm",
+      "interpretation": "Một lời cam kết rõ về điều bạn làm được, điều còn thiếu và phần hỗ trợ cần có giúp ngăn rủi ro từ sớm. Che giấu khó khăn để giữ hình ảnh chỉ khiến sai lệch lớn hơn. Sự thẳng thắn đi cùng phương án có trách nhiệm thường đáng tin hơn vẻ tự tin không có căn cứ."
+    },
+    {
+      "position": 5,
+      "title": "Chia sẻ cơ hội để năng lực chung cùng lớn",
+      "interpretation": "Khi đã tích lũy kinh nghiệm và có tiếng nói, bạn có thể mở đường cho đồng nghiệp bằng cách chia sẻ thông tin, ghi nhận đóng góp và trao phần việc phù hợp. Đừng giúp chỉ để tạo sự lệ thuộc hay mua lòng trung thành. Uy tín mạnh lên khi năng lực quanh bạn cũng trưởng thành."
+    },
+    {
+      "position": 6,
+      "title": "Đạt một bước rồi, khoan giành thêm vị thế",
+      "interpretation": "Sau một giai đoạn nỗ lực được ghi nhận, tiếp tục nhận thêm quyền hạn chỉ vì đà đang tốt dễ làm nền tảng quá tải. Đây là lúc nhìn lại chất lượng, củng cố cách phối hợp và để kết quả đứng vững. Biết dừng đúng lúc giữ thành tựu khỏi bị tham vọng kế tiếp làm suy yếu."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có khả năng đi xa vẫn cần tôn trọng giới hạn nơi đến",
+    "coreMeaning": "Nguồn lực, sự tự tin và khả năng thích nghi tốt có thể giúp bạn thực hiện một chuyến đi lớn hoặc bắt đầu đời sống ở nơi mới. Nhưng tự do di chuyển không xóa nghĩa vụ, điều kiện địa phương và nhu cầu của người chịu tác động. Xuất hành thuận về mặt chuẩn bị khi lộ trình, chỗ ở và mục đích đủ rõ. Có sức vượt đường dài không đồng nghĩa mọi giới hạn trên đường đều nên bị vượt qua.",
+    "shadow": "Khi tin mình xoay xở được, bạn dễ giữ lịch trình quá chặt, xem cảnh báo là phiền phức hoặc áp lựa chọn di chuyển lên người khác. Nhu cầu chứng minh mình gan dạ và linh hoạt có thể biến hành trình thành cuộc đối đầu với thực tế. Đi xa mà không tự giới hạn khiến mục đích ban đầu bị thay bằng việc phải hoàn tất bằng mọi giá.",
+    "distilledWisdom": "Đi xa có bản lĩnh là biết giới hạn nào bảo vệ mục đích của chuyến đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tự tin mới có chưa đủ để khởi hành lớn",
+      "interpretation": "Một lần đi thuận lợi hoặc nguồn lực vừa đủ dễ khiến bạn nhận ngay hành trình dài, chuyển nơi ở hoặc lịch trình dày hơn. Khi chỗ ở, nghĩa vụ và điều kiện nơi đến chưa được kiểm chứng, tham vọng đi trước chuẩn bị sẽ thu hẹp đường xoay xở. Hãy để khả năng thích nghi được chứng minh trước khi tăng độ phức tạp."
+    },
+    {
+      "position": 2,
+      "title": "Tự do di chuyển vẫn đi cùng trách nhiệm",
+      "interpretation": "Có khả năng tự lo không có nghĩa bạn được bỏ qua người liên quan, quy định nơi đến hoặc phần việc cần thu xếp trước khi rời. Giữ giới hạn rõ giúp chuyến đi không lấy sự thuận tiện của bạn đổi bằng gánh nặng của người khác. Sự tự chủ làm hành trình đáng tin hơn vẻ liều lĩnh."
+    },
+    {
+      "position": 3,
+      "title": "Cố giữ lịch bằng mọi giá sẽ làm đường thêm bí",
+      "interpretation": "Khi một chặng bị cản, thúc nhanh hơn, tranh cãi hoặc dồn mọi nguồn lực để giữ lịch có thể tạo thêm ràng buộc ở cả nơi đi lẫn nơi đến. Càng ép, hành trình càng mất khoảng đổi đường. Hãy phân biệt trở ngại tạm thời với dấu hiệu rằng lộ trình hoặc thời điểm cần được xem lại."
+    },
+    {
+      "position": 4,
+      "title": "Chuẩn bị vững sẽ mở một chặng đi lớn",
+      "interpretation": "Khi mục đích rõ, chỗ ở và nghĩa vụ đã thu xếp, nguồn lực đủ và lộ trình có khoảng điều chỉnh, bạn có cơ sở để tiến dứt khoát sang nơi mới. Bước đi mạnh lúc này dựa trên chuẩn bị, không trên nhu cầu chứng minh. Con đường thông vì các điều kiện nâng đỡ đã gặp nhau, không vì bạn phớt lờ giới hạn."
+    },
+    {
+      "position": 5,
+      "title": "Bỏ ý định chinh phục để thật sự sống ở nơi mới",
+      "interpretation": "Bạn không cần đi đủ mọi điểm, chịu mọi bất tiện hoặc tỏ ra thích nghi nhanh hơn người khác để chuyến đi có giá trị. Bớt một chặng và nhường chỗ cho nhịp sống thật giúp bạn giữ mục đích quan trọng hơn. Buông hiếu thắng biến nơi đến từ bài kiểm tra bản lĩnh thành một nơi cần được hiểu."
+    },
+    {
+      "position": 6,
+      "title": "Lộ trình cứng sẽ giữ bạn trong thế mắc kẹt",
+      "interpretation": "Khi chỗ ở, lịch trình hoặc quyết định chuyển nơi không còn phù hợp, cố tiếp tục chỉ để chứng minh lựa chọn ban đầu đúng sẽ làm việc thu xếp khó hơn. Dừng cưỡng ép, nhìn lại điều kiện thực và đổi đường đi cho phép hành trình phục vụ đời sống hiện tại thay vì buộc đời sống phục vụ một kế hoạch cũ."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "2.0"
+  }
+}

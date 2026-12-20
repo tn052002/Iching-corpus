@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi cách học khi phương pháp cũ không còn tạo hiểu biết",
+    "coreMeaning": "Một phương pháp từng giúp bạn tiến bộ có thể không còn phù hợp với mức học, mục tiêu hoặc phản hồi hiện tại. Thay đổi sâu cần dựa trên lỗi lặp lại, hiểu rõ cách học mới và khả năng duy trì việc luyện tập. Đổi đúng lúc mở lại con đường tiến bộ; đổi liên tục chỉ làm bạn không theo phương pháp nào đủ lâu để thấy kết quả.",
+    "shadow": "Một bài làm kém chưa đủ để phủ nhận cả cách học. Ngược lại, nhiều lần nhớ mà không hiểu, luyện mà không sửa được lỗi hoặc học mà không vận dụng được là bằng chứng không nên né tránh. Sự mới lạ không tự làm một phương pháp tốt hơn.",
+    "distilledWisdom": "Đổi phương pháp khi lỗi đã rõ và cách mới có thể kiểm chứng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thấy chỗ yếu chưa đủ để bỏ cách học cũ",
+      "interpretation": "Một phần kiến thức khó hoặc một lần làm chưa tốt mới chỉ cho biết có vấn đề cần tìm hiểu. Trước khi đổi phương pháp, cần xác định lỗi nằm ở nền tảng, cách luyện, phản hồi hay thời gian thực hành. Nếu chưa biết mình đang học sai ở đâu, đổi công cụ chỉ chuyển sự lúng túng sang hình thức khác."
+    },
+    {
+      "position": 2,
+      "title": "Khi cách mới đã rõ, đừng tiếp tục học theo quán tính",
+      "interpretation": "Nếu phương pháp cũ nhiều lần không giúp bạn hiểu hoặc sửa lỗi, còn cách mới đã có mục tiêu, bài luyện và phản hồi phù hợp, trì hoãn chỉ củng cố thói quen không hiệu quả. Một mốc chuyển rõ giúp bạn dành đủ thời gian để học lại cách học."
+    },
+    {
+      "position": 3,
+      "title": "Đừng thay phương pháp vì một kết quả thấp",
+      "interpretation": "Một bài kiểm tra hoặc buổi luyện không thuận có thể phản ánh nhiều yếu tố nhất thời. Nhưng khi cùng một lỗ hổng xuất hiện qua nhiều dạng bài và phản hồi độc lập, gọi đó là rủi ro ngẫu nhiên không còn hợp lý. Phương pháp cần đổi vì mẫu lỗi, không vì xấu hổ."
+    },
+    {
+      "position": 4,
+      "title": "Phản hồi đáng tin giúp việc học chuyển hướng",
+      "interpretation": "Người hướng dẫn có thể yêu cầu bạn đổi cách học, nhưng sự tuân theo bề mặt không tạo hiểu biết. Khi họ giải thích được lỗi, căn cứ của phương pháp mới và cách tự kiểm chứng, bạn có thể chủ động cùng thực hiện. Uy tín trong học tập đến từ khả năng làm sáng vấn đề."
+    },
+    {
+      "position": 5,
+      "title": "Cách học mới phải hiện ra trong cách bạn luyện",
+      "interpretation": "Tuyên bố sẽ học chủ động hơn không có nghĩa nếu bạn vẫn chỉ ghi nhớ mà không giải thích, làm bài mà không xem lại lỗi hoặc né phản hồi khó. Khi cách đọc, luyện và tự kiểm tra cùng thay đổi nhất quán, tiến bộ có thể được nhận ra mà không cần lời hứa."
+    },
+    {
+      "position": 6,
+      "title": "Cho phương pháp mới đủ thời gian để thành kỹ năng",
+      "interpretation": "Sau khi đổi cách học, bạn có thể đã hiểu nguyên tắc nhưng thói quen thực hành mới chỉ đổi bề ngoài. Nhảy sang phương pháp khác quá sớm làm mất cơ hội hình thành kỹ năng. Cần giữ một chu kỳ luyện và phản hồi đủ rõ trước khi đánh giá điều gì còn phải sửa."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "2.0"
+  }
+}

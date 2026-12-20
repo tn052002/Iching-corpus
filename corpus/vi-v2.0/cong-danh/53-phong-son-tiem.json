@@ -1,0 +1,51 @@
+{
+  "number": 53,
+  "name": "Phong Sơn Tiệm",
+  "shortName": "Tiệm",
+  "chineseName": "漸",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Uy tín nghề nghiệp được gây dựng qua từng việc làm chắc chắn",
+    "coreMeaning": "Một chức vị lớn hơn chỉ bền khi năng lực và sự tín nhiệm đã theo kịp. Mỗi việc được hoàn thành đúng chuẩn, mỗi trách nhiệm được gánh đến cùng và mỗi lần sửa sai đều tạo thêm căn cứ để người khác tin bạn. Tiến chậm không đáng ngại nếu từng bước đang mở rộng khả năng đảm nhận công việc khó hơn.",
+    "shadow": "Thời gian làm việc lâu không tự biến thành trưởng thành nghề nghiệp. Nếu bạn chỉ lặp lại việc quen, né phản hồi hoặc chờ được công nhận mà không nâng tiêu chuẩn, sự chậm rãi đã thành trì trệ. Mỗi chặng cần để lại năng lực, kết quả hoặc mức tín nhiệm rõ hơn trước.",
+    "distilledWisdom": "Đừng đòi vị thế đi trước những bằng chứng khiến người khác có thể tin bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mới nhận việc, hãy để kết quả trả lời hoài nghi",
+      "interpretation": "Một trách nhiệm mới thường làm lộ phần kinh nghiệm còn mỏng và dễ kéo theo lời nghi ngờ. Điều đó chưa chứng minh bạn chọn sai hướng. Hãy hiểu tiêu chuẩn, quan sát cách việc vận hành và hoàn thành phần mình đang đủ sức gánh. Sự vững vàng ban đầu đến từ học nhanh và giữ đúng cam kết nhỏ."
+    },
+    {
+      "position": 2,
+      "title": "Ghi nhận một bước tiến rồi chuẩn bị bước kế tiếp",
+      "interpretation": "Sau một kết quả tốt hoặc lần được tín nhiệm, bạn được quyền nghỉ và nhận phần ghi nhận xứng đáng. Nhưng một cột mốc không thay thế cho hướng phát triển lâu dài. Hãy dùng khoảng nhẹ hơn để nhìn rõ năng lực nào đã vững và trách nhiệm nào cần chuẩn bị tiếp."
+    },
+    {
+      "position": 3,
+      "title": "Đừng săn vai trò mới khi việc cũ còn dang dở",
+      "interpretation": "Một cơ hội nổi bật dễ khiến bạn xem nhẹ trách nhiệm đang có. Nếu lời hứa cũ, chất lượng công việc hoặc quan hệ phối hợp còn bỏ ngỏ, bước tiến mới sẽ đứng trên nền uy tín bị rút ruột. Hoàn tất phần thiết yếu trước khi mở rộng vai trò là cách bảo vệ đường dài."
+    },
+    {
+      "position": 4,
+      "title": "Đổi vai trò nhưng đừng mang nguyên cách làm cũ",
+      "interpretation": "Khi sang nhóm, nghề hoặc cấp trách nhiệm khác, kinh nghiệm cũ vẫn có ích nhưng không còn đủ. Bạn cần hiểu tiêu chuẩn mới, điều chỉnh cách phối hợp và tìm chỗ đứng phù hợp với quyền hạn thực tế. Thích nghi không phải xóa bỏ bản sắc nghề nghiệp, mà là làm nó hữu dụng trong hoàn cảnh mới."
+    },
+    {
+      "position": 5,
+      "title": "Chưa được công nhận vẫn phải tiếp tục bồi đắp năng lực",
+      "interpretation": "Có những đóng góp cần nhiều thời gian mới tạo được mức tín nhiệm tương xứng. Sự chậm trễ không phải lời hứa rằng chức vị chắc chắn sẽ đến. Kiên nhẫn chỉ có giá trị khi bạn vẫn tạo kết quả, nhận phản hồi và chuẩn bị cho trách nhiệm lớn hơn, thay vì đứng yên chờ người khác nhìn thấy mình."
+    },
+    {
+      "position": 6,
+      "title": "Biến kinh nghiệm thành con đường rõ hơn cho người sau",
+      "interpretation": "Trưởng thành nghề nghiệp không kết thúc ở thành tích cá nhân. Khi đã đi qua đủ va vấp, bạn có thể làm rõ tiêu chuẩn, truyền lại cách phán đoán và giúp người ít kinh nghiệm tránh những sai lầm không cần thiết. Giá trị để lại nằm ở năng lực làm công việc chung trưởng thành hơn, không ở việc buộc người khác giống mình."
+    }
+  ],
+  "source": {
+    "file": "53-phong-son-tiem.json",
+    "reflectionQuestionId": 53,
+    "editorialVersion": "2.0"
+  }
+}

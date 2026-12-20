@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều chỉnh nhịp sống theo sức mình thay vì chạy theo người khác",
+    "coreMeaning": "Mức năng lượng và nhu cầu nghỉ ngơi thay đổi theo công việc, tuổi đời và hoàn cảnh mỗi ngày. Biết thích ứng là điều chỉnh nhịp vận động, làm việc và hồi phục theo điều bạn quan sát được ở chính mình. Bạn không cần giữ một lịch cũ bằng mọi giá, nhưng vẫn cần nền nếp đủ đều để nhận ra điều gì đang nâng đỡ hoặc làm mình hao sức.",
+    "shadow": "Bạn dễ chạy theo chế độ đang được tung hô, cố giữ cùng nhịp với người khác hoặc bỏ qua mệt mỏi để không bị xem là yếu. Khi sự hòa nhập quan trọng hơn tín hiệu thực tế, chăm sóc bản thân biến thành cuộc phục tùng tiêu chuẩn bên ngoài. Cơ thể và tinh thần không khỏe hơn chỉ vì bạn chịu đựng giống số đông.",
+    "distilledWisdom": "Nhịp sống tốt biết thay đổi theo sức thực tế mà không đánh mất nền nếp hồi phục."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi nhịp sinh hoạt nhưng giữ khoảng hồi phục",
+      "interpretation": "Lịch làm việc hoặc hoàn cảnh mới có thể khiến nếp ngủ, nghỉ và vận động cũ không còn phù hợp. Bạn được phép đổi thời điểm và cường độ, nhưng đừng coi khoảng hồi phục là phần có thể xóa. Sự linh hoạt đúng giúp đời sống tiếp tục vận hành mà mức năng lượng không bị tiêu hao âm thầm."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chạy theo nếp sống chỉ vì dễ hòa nhập",
+      "interpretation": "Một nhóm hoặc người thân có thể kéo bạn vào nhịp sinh hoạt khiến mình vui lúc đầu nhưng khó duy trì. Hãy nhìn chất lượng ngủ, mức căng thẳng và khả năng hồi phục của riêng bạn. Nếp sống phù hợp không phải nếp được nhiều người tán thành, mà là nếp còn nâng đỡ bạn trong ngày thường."
+    },
+    {
+      "position": 3,
+      "title": "Chọn người giúp bạn hiểu và tự giữ nhịp",
+      "interpretation": "Người đồng hành tốt giúp bạn quan sát mức sức, giữ lựa chọn vừa phải và dần tự duy trì nếp sinh hoạt. Họ không khiến bạn lệ thuộc vào sự thúc ép hoặc chạy theo cường độ của họ. Nếu thiếu người ấy là mọi nền nếp sụp đổ, điều cần xây tiếp là khả năng tự nhận biết và điều chỉnh."
+    },
+    {
+      "position": 4,
+      "title": "Được khen vẫn phải nhìn cái giá của gắng sức",
+      "interpretation": "Lời khen về kỷ luật, năng suất hoặc khả năng chịu đựng dễ che đi việc bạn đang thiếu ngủ, căng thẳng hay không còn khoảng nghỉ. Sự công nhận không thay thế được mức sức quan sát được. Khi hình ảnh mạnh mẽ buộc bạn tiếp tục quá nhịp, ảnh hưởng bên ngoài đã làm mờ khả năng tự chăm sóc."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều thực sự nâng đỡ năng lượng mỗi ngày",
+      "interpretation": "Phương pháp và lịch trình có thể đổi, nhưng điều giúp bạn ngủ đủ hơn, bớt căng thẳng và duy trì vận động vừa sức mới đáng giữ. Đừng trung thành với một nếp chỉ vì từng rất hào hứng hoặc được nhiều người công nhận. Hãy để khả năng hồi phục trong đời sống thật dẫn việc điều chỉnh."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến kỷ luật thành sợi dây trói mình",
+      "interpretation": "Một nếp sống từng hữu ích có thể trở thành áp lực khi hoàn cảnh và mức sức đã khác. Tiếp tục chỉ vì sợ phá chuỗi, phụ lòng người đồng hành hoặc mất hình ảnh sẽ làm kỷ luật lệch mục đích. Giảm nhịp, đổi cách hoặc nghỉ đúng lúc giúp nền nếp trở lại vai trò nâng đỡ."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "2.0"
+  }
+}

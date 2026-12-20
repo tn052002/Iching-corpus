@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Quy tụ người khác nhau quanh một dự định đáng làm",
+    "coreMeaning": "Một dự định lớn thường cần những người không giống nhau về năng lực, lợi ích và cách nhìn. Họ chỉ có thể cùng làm khi mục tiêu vượt lên trên lợi ích riêng, vai trò được nói rõ và khác biệt được dùng để kiểm tra kế hoạch. Đồng lòng không phải xóa mọi phản đối. Nó là khả năng hành động chung sau khi mỗi người hiểu điều mình đang góp phần tạo ra và giới hạn trách nhiệm của mình.",
+    "shadow": "Dự định dễ bị một nhóm thân chiếm làm của riêng, còn người phản biện bị xem là không cùng chí hướng. Phe nhóm tạo cảm giác tiến nhanh nhưng che lỗ hổng về năng lực và trách nhiệm. Ngược lại, nghi kỵ khiến mọi người giữ thông tin, tích lũy quyền kiểm soát và để kế hoạch đứng yên.",
+    "distilledWisdom": "Người khác nhau chỉ cùng làm lâu dài khi mục tiêu và trách nhiệm đều được công khai."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mở dự định cho người ngoài vòng quen thuộc",
+      "interpretation": "Một người không thuộc nhóm ban đầu có thể mang đúng năng lực hoặc góc nhìn kế hoạch còn thiếu. Mời họ tham gia không đồng nghĩa trao quyền mơ hồ. Sự khởi đầu tốt cần mục tiêu, phạm vi và tiêu chí hợp tác đủ rõ để cởi mở không biến thành tập hợp người thiếu chọn lọc."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để nhóm sáng lập thành một phe đặc quyền",
+      "interpretation": "Khi thông tin, quyền quyết định và cơ hội chỉ nằm trong vòng thân quen, người có khả năng đóng góp sẽ bị đẩy ra ngoài. Dự định khi ấy phục vụ quan hệ nội bộ hơn mục tiêu đã tuyên bố. Vai trò nên được trao theo trách nhiệm và năng lực, không theo mức độ gần gũi."
+    },
+    {
+      "position": 3,
+      "title": "Nghi kỵ khiến kế hoạch tích lực mà không tiến",
+      "interpretation": "Nếu người cùng làm giấu thông tin, giữ nguồn lực và chuẩn bị đối phó nhau, dự định sẽ có nhiều năng lực nhưng không tạo được hành động chung. Rủi ro thật cần cơ chế kiểm soát rõ; nghi ngờ không căn cứ chỉ nuôi thế phòng thủ. Điều đáng xét là cam kết có được thực hiện nhất quán hay không."
+    },
+    {
+      "position": 4,
+      "title": "Dừng tranh quyền trước khi dự định bị phá hỏng",
+      "interpretation": "Bạn có thể đủ ảnh hưởng để giành quyền quyết định, nhưng thắng thế không chắc cứu được mục tiêu chung. Khi đối đầu làm người thực hiện rời đi, nguồn lực bị chia nhỏ hoặc phạm vi lệch hướng, biết dừng là giữ phần việc còn đáng làm. Quyền lực không nên lớn hơn mục đích."
+    },
+    {
+      "position": 5,
+      "title": "Đưa những phía chia cách trở lại cùng mục tiêu",
+      "interpretation": "Một dự định từng mắc kẹt vì hiểu lầm hoặc lợi ích lệch nhau chỉ hồi phục khi các bên cùng xác nhận điều chung còn đáng theo đuổi. Cần làm rõ trách nhiệm, quyền quyết định và cái giá mỗi bên chấp nhận. Một lời hô hào đoàn kết không thay thế được cấu trúc hợp tác thực tế."
+    },
+    {
+      "position": 6,
+      "title": "Hợp tác đúng phạm vi mà không ép thành đồng minh",
+      "interpretation": "Có người chỉ phù hợp với một phần việc hoặc một giai đoạn của dự định. Một phạm vi rõ cho phép hai bên phối hợp mà không phải chia sẻ toàn bộ tầm nhìn hay quyền lợi. Giữ khoảng cách đúng giúp khác biệt không thành xung đột và ngăn kỳ vọng vượt quá cam kết thật."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "2.0"
+  }
+}

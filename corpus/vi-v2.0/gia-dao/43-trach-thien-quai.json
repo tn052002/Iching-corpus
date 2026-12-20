@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gọi đúng việc nhà cần thay đổi",
+    "coreMeaning": "Khi một nếp phân việc, cách can dự hay xung đột giữa các thế hệ đã làm đời sống chung căng kéo dài, im lặng không còn bảo vệ hòa khí. Gia đình cần gọi đúng điều phải đổi, xác định người chịu ảnh hưởng và phân lại trách nhiệm rõ ràng. Quyết đoán trong nhà nhằm khôi phục sự tôn trọng, không dựng một người thành kẻ có lỗi cho mọi chuyện.",
+    "shadow": "Người có tiếng nói lớn dễ biến thay đổi thành mệnh lệnh, lôi chuyện cũ ra xét xử hoặc ép cả nhà đứng về một phía. Cách xử lý ấy tạo sự phục tùng trước mắt nhưng làm khoảng cách sâu hơn. Hòa khí không được phục hồi bằng việc một người thắng và những người khác phải im.",
+    "distilledWisdom": "Việc nhà cần được sửa dứt khoát, nhưng không ai phải bị hi sinh để giữ nếp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đủ sức gánh, đừng tuyên bố thay cả nhà",
+      "interpretation": "Thấy một nếp sống bất công chưa có nghĩa bạn đã đủ điều kiện đổi mọi thứ ngay. Cần biết ai đang gánh việc, ai phụ thuộc vào cách cũ và phần trách nhiệm mình sẽ nhận. Một tuyên bố lớn không kèm khả năng thực hiện dễ làm người nhà phòng thủ mà việc chung vẫn nguyên."
+    },
+    {
+      "position": 2,
+      "title": "Chuẩn bị cuộc nói chuyện để không bị cuốn theo",
+      "interpretation": "Chuyện nhà tích tụ lâu dễ làm một góp ý nhỏ bật thành tranh cãi lớn. Xác định việc cụ thể, giới hạn và điều cần phối hợp giúp bạn giữ bình tĩnh khi cảm xúc dâng lên. Cảnh giác với nếp cũ là cần thiết; xem mọi phản ứng của người thân như đe dọa chỉ làm đối thoại đóng lại."
+    },
+    {
+      "position": 3,
+      "title": "Giữ việc đúng trong nhà mà không bêu tên",
+      "interpretation": "Có khi bạn phải từ chối một yêu cầu quen thuộc hoặc đổi cách phân việc dù chưa được đồng thuận ngay. Đừng biến quyết định ấy thành màn kể lỗi trước họ hàng hay kéo người khác vào gây áp lực. Trách nhiệm rõ và cách cư xử đúng mực cho thấy bạn muốn sửa nếp, không muốn thắng người."
+    },
+    {
+      "position": 4,
+      "title": "Nghe người chịu ảnh hưởng trước khi chốt cách đổi",
+      "interpretation": "Một thay đổi về phân việc, tiền chung hay khoảng riêng có thể hợp lý với người đề xuất nhưng tạo gánh mới cho người khác. Nếu không nghe phần họ phải chịu, giải pháp dễ lặp lại chính sự bất công đang muốn sửa. Điều chỉnh cách làm theo thông tin thật giúp quyết định trong nhà có chỗ đứng."
+    },
+    {
+      "position": 5,
+      "title": "Người có tiếng nói phải giữ cùng một tiêu chuẩn",
+      "interpretation": "Khi xử lý việc sai hoặc đặt lại nề nếp, tuổi tác và đóng góp không nên là lý do để người này được miễn còn người kia bị trách nặng. Nói rõ nguyên tắc, phần việc và giới hạn áp dụng cho mọi người. Sự công bằng giúp uy quyền trong nhà không biến thành áp đặt."
+    },
+    {
+      "position": 6,
+      "title": "Vấn đề bị giấu lâu làm nếp nhà cứng lại",
+      "interpretation": "Một trách nhiệm luôn bị né, sự can dự quá sâu hay mâu thuẫn thế hệ không tự tan vì cả nhà tránh nhắc tới. Mỗi lần im lặng lại khiến cách cũ được xem như bình thường. Nhận ra và gọi đúng vấn đề sớm giúp việc điều chỉnh ít phải kéo theo những tổn thương tích tụ hơn."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "2.0"
+  }
+}

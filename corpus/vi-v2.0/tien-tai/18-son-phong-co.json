@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dọn tận gốc những lệch lạc đã ăn vào tiền bạc",
+    "coreMeaning": "Một khoản thất thoát nhỏ, nghĩa vụ bị bỏ quên hoặc cách kiếm và dùng tiền thiếu rõ ràng có thể âm thầm làm nền tài chính yếu đi. Sửa chữa bắt đầu bằng việc nhìn đúng dòng tiền, nhận phần trách nhiệm của mình và đổi thói quen khiến sai lệch tiếp tục phát sinh. Giữ tình nghĩa hay nể công cũ không đồng nghĩa duy trì một cách quản tiền đã không còn đứng vững.",
+    "shadow": "Bạn dễ trì hoãn vì ngại đối chiếu con số, sợ làm mất lòng người liên quan hoặc không muốn thừa nhận một lựa chọn cũ đã sai. Chiều ngược lại, cắt bỏ mọi cam kết trong lúc nóng vội có thể làm hỏng chữ tín và phần nguồn lực vẫn còn giá trị.",
+    "distilledWisdom": "Sửa dòng tiền bằng số liệu thật, trách nhiệm rõ và điều kiện không cho lỗi lặp lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận cả nghĩa vụ đi cùng nguồn lực được trao",
+      "interpretation": "Một nguồn thu, tài sản hoặc việc làm ăn được tiếp quản có thể đi kèm khoản phải trả và cách quản lý thiếu rõ ràng. Đừng chỉ nhận phần lợi mà bỏ qua phần cần chỉnh. Tách giá trị còn dùng được khỏi sai lệch cũ, rồi chịu trách nhiệm với quyết định của mình từ đây."
+    },
+    {
+      "position": 2,
+      "title": "Nói rõ chuyện tiền mà vẫn giữ đường hợp tác",
+      "interpretation": "Sửa một khoản thu chi sai hoặc nghĩa vụ chưa rõ dễ chạm vào thể diện và sự tin cậy. Cần nêu con số, giới hạn và trách nhiệm đủ thẳng, nhưng không dùng chúng để hạ nhục người liên quan. Sự mềm mỏng có giá trị khi nó giúp vấn đề được giải quyết thật."
+    },
+    {
+      "position": 3,
+      "title": "Cắt sai lệch nhưng đừng phá nguồn thu còn tốt",
+      "interpretation": "Một cách kiếm tiền hoặc chi tiêu đã gây hao hụt cần được sửa quyết đoán. Tuy vậy, phản ứng bằng cách dừng hết mọi hoạt động hay phủ nhận toàn bộ công sức cũ có thể làm mất phần còn hữu ích. Nhắm vào nguyên nhân tạo thất thoát, không trút giận lên cả nền tài chính."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiếp tục nuôi một khoản hao hụt quen thuộc",
+      "interpretation": "Khoản chi không còn phục vụ mục đích, nghĩa vụ cứ bị dời lại hoặc tiền bạc không ai chịu đối chiếu sẽ nặng dần theo thời gian. Sự quen thuộc không làm chúng vô hại. Dừng dung túng bằng cách gọi đúng khoản nào đang bào mòn khả năng xoay xở và ai phải chịu trách nhiệm."
+    },
+    {
+      "position": 5,
+      "title": "Lập lại trật tự để khôi phục lòng tin tiền bạc",
+      "interpretation": "Một sai lệch được sửa tốt cần để lại cách ghi nhận, phân quyền và kiểm tra rõ hơn trước. Khi số liệu có thể đối chiếu và nghĩa vụ được thực hiện, niềm tin mới có nền. Mục tiêu không phải làm quá khứ biến mất, mà ngăn nó tiếp tục thành gánh nặng tài chính."
+    },
+    {
+      "position": 6,
+      "title": "Rời nguồn thu cũ nhưng đừng bỏ lại nghĩa vụ",
+      "interpretation": "Bạn không phải giữ mãi một cách kiếm tiền hay quan hệ tài chính chỉ vì nó từng đem lại vị thế. Nếu rời đi, phần cam kết còn hiệu lực vẫn cần được làm rõ và xử lý có trách nhiệm. Tự do tài chính không bắt đầu bằng việc chuyển hậu quả sang cho người khác."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "2.0"
+  }
+}

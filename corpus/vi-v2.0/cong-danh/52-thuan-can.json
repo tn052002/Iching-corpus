@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết dừng để giữ quyền phán đoán trong công việc",
+    "coreMeaning": "Không phải mọi yêu cầu, tranh luận hay cơ hội đều cần được đáp lại ngay. Một khoảng dừng đúng lúc giúp bạn nhìn rõ trách nhiệm, quyền hạn và cái giá của quyết định trước khi hành động. Giá trị của sự dừng lại nằm ở việc lấy lại quyền phán đoán, rồi tiếp tục khi điều kiện đã rõ, không phải rút khỏi công việc vì sợ sai.",
+    "shadow": "Đứng yên quá lâu có thể biến thận trọng thành né trách nhiệm, bỏ lỡ lúc cần lên tiếng hoặc để người khác quyết thay phần việc của bạn. Ở chiều ngược lại, phản ứng với mọi sức ép chỉ để chứng tỏ mình hữu ích khiến uy tín bị đặt vào tay hoàn cảnh.",
+    "distilledWisdom": "Uy tín vững khi bạn biết điều gì cần làm ngay và điều gì nên dừng lại để xét rõ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng sớm trước khi một cam kết sai thành trách nhiệm",
+      "interpretation": "Khi phạm vi, quyền quyết hoặc tiêu chuẩn thành công còn mơ hồ, nhận việc ngay dễ biến sự nhiệt tình thành nghĩa vụ khó gỡ. Dừng để hỏi rõ không phải thiếu năng lực. Nó ngăn một bước đầu thiếu căn cứ kéo theo lời hứa, tiến độ và uy tín mà bạn chưa thể bảo đảm."
+    },
+    {
+      "position": 2,
+      "title": "Góp ý không có nghĩa là quyết thay đồng sự",
+      "interpretation": "Bạn có thể nhìn thấy một lựa chọn nghề nghiệp hoặc cách làm đang gây rủi ro, nhưng không phải lúc nào người khác cũng tiếp nhận cảnh báo. Đừng biến trách nhiệm hỗ trợ thành cuộc kéo co quyền quyết. Nói rõ điều mình biết, giữ ranh giới phần việc và để họ chịu trách nhiệm với lựa chọn thuộc về họ."
+    },
+    {
+      "position": 3,
+      "title": "Nén bất mãn quá lâu sẽ làm phán đoán méo đi",
+      "interpretation": "Im lặng trước khối lượng vô lý, vai trò nhập nhằng hoặc cách đối xử thiếu công bằng có thể giữ bề mặt yên ổn trong chốc lát. Nhưng điều bị dồn nén thường trở lại thành phản ứng gay gắt hoặc sự rút lui âm thầm. Tự chủ đòi bạn gọi đúng vấn đề, không phải phủ nhận nó."
+    },
+    {
+      "position": 4,
+      "title": "Giữ mình trước khi cố xoay chuyển cả tổ chức",
+      "interpretation": "Một môi trường căng thẳng dễ kéo bạn vào tranh hơn thua, phe phái hoặc phản ứng theo từng thay đổi. Bạn chưa chắc sửa được toàn bộ cách vận hành, nhưng có thể giữ tiêu chuẩn, lời hứa và cách ra quyết định của mình. Sự ổn định ấy bảo vệ chất lượng công việc khỏi nhiễu động bên ngoài."
+    },
+    {
+      "position": 5,
+      "title": "Một lời đúng vẫn cần đúng lúc và đủ rõ",
+      "interpretation": "Phản hồi, cam kết hay bất đồng nghề nghiệp đều có hệ quả vượt khỏi cuộc nói chuyện trước mắt. Nói quá sớm dễ tạo hiểu lầm; im lặng quá lâu khiến trách nhiệm mờ đi. Lời nói có trọng lượng khi nội dung, thời điểm và người cần nghe được cân nhắc cùng nhau."
+    },
+    {
+      "position": 6,
+      "title": "Không phải cơ hội nào cũng xứng đáng kéo bạn đi",
+      "interpretation": "Kinh nghiệm giúp bạn nghe một đề nghị hấp dẫn hoặc ý kiến trái chiều mà không lập tức chạy theo hay chống lại. Bạn vẫn có tham vọng, nhưng tham vọng không thay quyền phán đoán. Sự điềm tĩnh trưởng thành cho phép lựa chọn vai trò phù hợp với trách nhiệm và hướng đi dài hơn."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "2.0"
+  }
+}

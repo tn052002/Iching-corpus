@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dứt khoát với nhịp sống đang bào mòn mình",
+    "coreMeaning": "Khi lịch làm việc, thiếu nghỉ ngơi hoặc một cam kết lặp lại liên tục vượt quá sức chứa, chỉ cố chịu thêm không còn là bền bỉ. Cần nói rõ điều phải giảm, dừng hoặc phân lại để nhịp sống có khoảng hồi sức. Sự quyết đoán ở đây là bảo vệ giới hạn thực tế, không ép cơ thể và tinh thần theo một cuộc cải tổ cực đoan.",
+    "shadow": "Mong muốn thoát khỏi quá tải dễ biến thành việc đổi toàn bộ lịch sống trong một ngày, tự đặt kỷ luật cứng hoặc trách mình vì không theo nổi. Phản ứng cực đoan tạo thêm sức ép lên chính phần đang cần được nhẹ đi. Một giới hạn tốt phải duy trì được, không chỉ tạo cảm giác mạnh mẽ lúc bắt đầu.",
+    "distilledWisdom": "Giới hạn có ích là giới hạn trả lại khoảng hồi sức và còn giữ được lâu dài."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đủ sức duy trì, đừng đổi mọi thứ cùng lúc",
+      "interpretation": "Ý muốn sống khác đi không làm thời gian và năng lượng lập tức tăng lên. Nếu cùng lúc cắt bỏ nhiều thói quen, thêm nhiều quy tắc và giữ nguyên mọi cam kết, bạn dễ tạo một lịch mới còn nặng hơn lịch cũ. Chọn thay đổi tương xứng với sức chứa thực tế giữ quyết định khỏi sớm đổ vỡ."
+    },
+    {
+      "position": 2,
+      "title": "Nhận ra sức ép mà không tự làm mình hoảng",
+      "interpretation": "Một giai đoạn mệt hoặc lịch sống xáo trộn cần được chú ý, nhưng hoảng sợ thường kéo theo những thay đổi thiếu cân nhắc. Khi biết khoảng nghỉ nào đang mất, cam kết nào dồn quá mức và ai có thể san sẻ, bạn sẽ phản ứng bình tĩnh hơn. Chuẩn bị rõ giúp giới hạn được đặt đúng chỗ."
+    },
+    {
+      "position": 3,
+      "title": "Giữ nếp mới mà không biến nó thành màn chứng minh",
+      "interpretation": "Bạn không cần khoe mức kỷ luật, chịu đựng hơn người hay bảo vệ mọi lựa chọn trước người khác. Một nhịp sống phù hợp được chứng minh bằng khả năng duy trì và mức độ nó làm ngày sống dễ thở hơn. Phô sức mạnh dễ khiến bạn bỏ qua giới hạn chỉ để giữ hình ảnh đã tạo ra."
+    },
+    {
+      "position": 4,
+      "title": "Điều chỉnh khi giới hạn cũ không còn phù hợp",
+      "interpretation": "Một lịch nghỉ, cách phân việc hay mục tiêu vận động ban đầu có thể không hợp với đời sống thực tế. Cố giữ chỉ vì đã tuyên bố khiến bạn khó nghe phản hồi từ chính nhịp sống và người liên quan. Sửa cách thực hiện là phần của chăm sóc có trách nhiệm, không phải dấu hiệu thất bại."
+    },
+    {
+      "position": 5,
+      "title": "Giữ giới hạn sinh hoạt bằng nguyên tắc đều đặn",
+      "interpretation": "Khi phải từ chối thêm việc hoặc bảo vệ thời gian nghỉ, đừng đợi đến lúc bức xúc rồi cắt đứt mọi cam kết. Áp dụng cùng một giới hạn rõ, giải thích phần mình đủ sức gánh và tôn trọng nhu cầu chính đáng của người khác. Sự nhất quán giúp quyết định không biến thành phản ứng trừng phạt."
+    },
+    {
+      "position": 6,
+      "title": "Bỏ qua quá tải làm khoảng hồi sức ngày càng hẹp",
+      "interpretation": "Nếu thiếu nghỉ ngơi, lịch đảo lộn hoặc sức ép kéo dài liên tục bị xem nhẹ, mọi khoảng trống mới sẽ nhanh chóng bị lấp bằng nghĩa vụ cũ. Khi đó khả năng điều chỉnh đời sống bị thu hẹp. Nhìn nhận sớm giới hạn của mình giúp giữ lại chỗ để nghỉ, phân việc và tìm hỗ trợ phù hợp."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tháo nút thắt để dự định quy tụ lại",
+    "coreMeaning": "Một dự định có thể đứng yên không vì thiếu ý tưởng mà vì mục tiêu bị hiểu khác, nguồn lực bị giữ riêng và chuyện cũ làm người cùng làm mất tin nhau. Hoán nhắc bạn tìm đúng vật cản, mở lại thông tin và quy tụ các bên quanh giá trị chung. Có lúc phải làm tan cách tổ chức cũ để phần cốt lõi của việc được tiếp tục.",
+    "shadow": "Thay người, tách việc hoặc mở thêm hướng mà chưa xác định điều cần giữ sẽ làm nguồn lực phân tán nhanh hơn. Kêu gọi mọi người cùng tiến cũng vô ích nếu quyền quyết định và trách nhiệm vẫn mơ hồ. Tháo gỡ chỉ có giá trị khi dự định tìm lại được một tâm rõ.",
+    "distilledWisdom": "Làm tan cách cũ khi nó cản việc, nhưng giữ một mục tiêu đủ rõ để quy tụ."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Gỡ lệch nhỏ trước khi kế hoạch chia thành nhiều hướng", "interpretation": "Một giả định chưa thống nhất, đầu việc bỏ trống hoặc cam kết hiểu khác nhau có thể sớm kéo người cùng làm ra xa mục tiêu. Làm rõ ngay giúp dự định không phải trả giá bằng nhiều vòng sửa và nghi ngờ. Sự hỗ trợ đúng lúc tập trung vào vật cản cụ thể, không chỉ làm tinh thần dễ chịu hơn."},
+    {"position": 2, "title": "Đưa dự định về điểm tựa có thể kiểm chứng", "interpretation": "Khi kế hoạch chao đảo, hãy trở lại điều đã được chứng minh: nhu cầu có thật, nguồn lực đang có, người giữ cam kết hoặc nguyên tắc quyết định rõ ràng. Bám vào lời hứa mới chỉ vì sợ dự định tan sẽ làm rủi ro lớn hơn. Điểm tựa tốt giúp bạn định hướng mà vẫn giữ quyền xem xét lại."},
+    {"position": 3, "title": "Bỏ quyền tác giả để nghe điều dự định cần", "interpretation": "Nhu cầu bảo vệ ý tưởng của mình có thể khiến bạn phản bác dữ kiện hoặc góp ý chỉ vì chúng làm kế hoạch phải đổi. Buông phần sở hữu mở đường cho phương án tốt hơn. Điều đó không có nghĩa giao dự định cho người nói mạnh nhất; mục tiêu, bằng chứng và trách nhiệm vẫn phải dẫn quyết định."},
+    {"position": 4, "title": "Vượt lợi ích nhóm để gom lực vào mục tiêu", "interpretation": "Khi mỗi bên giữ người, thông tin và nguồn lực cho phần mình, dự định lớn sẽ bị chia thành nhiều thành công nhỏ không nối với nhau. Một giá trị chung đủ rõ giúp các phần quy tụ và bỏ bớt ranh giới không còn hữu ích. Hợp lực không xóa quyền phản biện hay chuyên môn riêng của từng bên."},
+    {"position": 5, "title": "Người chủ trì phải làm tan sự mập mờ", "interpretation": "Trong lúc bất ổn, người cùng làm cần biết điều gì thay đổi, phần nào vẫn giữ và ai chịu trách nhiệm cho quyết định tiếp theo. Người chủ trì phải truyền đạt rõ rồi dọn vật cản bằng hành động nhất quán. Một thông báo mạnh không cứu được kế hoạch nếu nguồn lực và quyền quyết định vẫn đi ngược lời nói."},
+    {"position": 6, "title": "Rời phần việc đang gây hại cho toàn dự định", "interpretation": "Có lúc một cam kết, đối tác hoặc cách triển khai tạo tổn hại lặp lại đến mức giữ nó chỉ kéo mọi phần khác xuống. Tách khỏi phần ấy có thể bảo vệ giá trị cốt lõi và người đang gánh việc. Hoán không đòi giữ đội hình bằng mọi giá; mọi bên vẫn cần quyền rút lui khỏi ép buộc."}
+  ],
+  "source": {"file": "59-phong-thuy-hoan.json", "reflectionQuestionId": 59, "editorialVersion": "2.0"}
+}

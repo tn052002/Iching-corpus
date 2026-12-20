@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm rõ nghĩa vụ đang cản trở dòng tiền",
+    "coreMeaning": "Một khoản chi không được ghi nhận, một nghĩa vụ bị đẩy qua lại hay một thỏa thuận tiền bạc thiếu rõ ràng có thể làm mọi quyết định sau đó rối thêm. Khi điểm vướng đã thấy, cần đối chiếu số liệu, phân định ai chịu phần nào và xử lý dứt điểm theo nguyên tắc đã thống nhất. Sự rõ ràng phục hồi khả năng chủ động tốt hơn việc tiếp tục bù đắp trong im lặng.",
+    "shadow": "Áp lực tiền bạc dễ khiến bạn quy trách nhiệm vội vàng, giữ lại thông tin hoặc ép người khác gánh phần thiệt để giải quyết trước mắt. Nếu không xác định đúng nguồn gốc và mức nghĩa vụ, một biện pháp mạnh có thể chuyển khó khăn từ chỗ này sang chỗ khác mà không sửa được nền tảng.",
+    "distilledWisdom": "Muốn tháo nút tiền bạc, trước hết phải gọi đúng khoản và chia đúng trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ghi rõ khoản nhỏ trước khi nó thành lệ",
+      "interpretation": "Một khoản chi không ai nhận, một lần thanh toán trễ hoặc một cam kết miệng dễ bị xem là chuyện nhỏ. Nếu nó lặp lại, sự mơ hồ sẽ trở thành cách vận hành. Làm rõ số tiền, thời điểm và người chịu trách nhiệm từ sớm giúp ngăn tranh chấp lớn hơn."
+    },
+    {
+      "position": 2,
+      "title": "Xử lý thiếu sót theo đúng mức ảnh hưởng",
+      "interpretation": "Một sai lệch tiền bạc cần được sửa, nhưng phản ứng quá tay có thể làm hỏng cả quan hệ và khả năng hợp tác. Tách lỗi vô ý, sơ suất lặp lại và hành vi thiếu trung thực để có mức chịu trách nhiệm phù hợp. Công bằng không phải bỏ qua thiệt hại, cũng không phải tận dụng nó để áp đặt."
+    },
+    {
+      "position": 3,
+      "title": "Nghĩa vụ cũ có thể còn phần chưa lộ rõ",
+      "interpretation": "Một khoản tồn đọng lâu ngày thường kéo theo kỳ vọng, chi phí hoặc thỏa thuận mà các bên nhớ khác nhau. Chốt vội theo phần nổi dễ tạo thêm bất mãn. Cần đối chiếu lại lịch sử giao nhận, điều đã hứa và phần mỗi người đã thực hiện trước khi phân định trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Việc tiền khó càng cần số liệu đáng tin",
+      "interpretation": "Khi nhiều khoản và nhiều người liên quan, phỏng đoán hay gây sức ép không thể thay cho bằng chứng. Hãy dựa vào ghi chép, điều khoản và nguyên tắc có thể giải thích công khai. Kiên trì làm rõ từng phần chậm hơn một quyết định tùy tiện, nhưng giữ được nền công bằng cho những nghĩa vụ về sau."
+    },
+    {
+      "position": 5,
+      "title": "Phân bổ tiền chung phải tránh lợi ích riêng",
+      "interpretation": "Người giữ quyền quyết định dễ ưu tiên khoản có lợi cho mình, cho người thân cận hoặc cho hình ảnh trước mắt. Cần dùng cùng một tiêu chí cho các nhu cầu tương đương và công khai phần đánh đổi. Sự công tâm bảo vệ lòng tin ngay cả khi không thể đáp ứng tất cả mong muốn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục bỏ qua những nghĩa vụ đã tích lại",
+      "interpretation": "Nhiều lần quên hạn, vượt giới hạn hoặc né đối chiếu sẽ khiến một vấn đề nhỏ trở thành chuỗi nghĩa vụ khó tách. Khi đó, lời hứa chung chung không còn đủ. Cần nhìn toàn bộ số liệu, thừa nhận phần đã bỏ qua và sắp xếp lại cam kết trong khả năng thực tế."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "2.0"
+  }
+}

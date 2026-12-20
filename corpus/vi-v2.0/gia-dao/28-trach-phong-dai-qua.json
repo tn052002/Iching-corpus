@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để một người gánh cả sức nặng của gia đình",
+    "coreMeaning": "Có lúc việc chăm sóc, tiền bạc và giữ hòa khí cùng dồn lên một mái nhà. Gia đạo không vững nếu mọi người mặc nhiên để một người nhớ mọi việc, giải quyết mọi xung đột và bù mọi thiếu hụt. Tình thế đặc biệt cần sự phân chia lại trách nhiệm, thêm hỗ trợ và bớt kỳ vọng. Nâng đỡ gia đình không đồng nghĩa trở thành chiếc cột duy nhất.",
+    "shadow": "Một bữa sum họp yên ấm hoặc vài ngày mọi việc trôi chảy dễ tạo cảm giác nếp nhà đã ổn, trong khi người gánh chính vẫn cạn sức. Sự hy sinh được ca ngợi quá lâu có thể biến bất công thành bổn phận. Đến khi người ấy không còn gánh nổi, những phần chưa từng học cách tự đứng sẽ cùng chao đảo.",
+    "distilledWisdom": "Nhà bền khi trách nhiệm được chia theo sức, không dồn vào người chịu đựng giỏi nhất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thống nhất trách nhiệm trước một việc nhà lớn",
+      "interpretation": "Khi gia đình sắp đón một thay đổi lớn, những việc tưởng nhỏ như ai quyết, ai làm và ai có thể hỗ trợ cần được nói rõ. Chuẩn bị kỹ giúp tình thân không phải gánh hậu quả của kỳ vọng mơ hồ. Sự cẩn trọng ban đầu giữ cho trách nhiệm không âm thầm dồn vào một người."
+    },
+    {
+      "position": 2,
+      "title": "Nếp nhà cũ có thể sống lại nhờ tiếng nói mới",
+      "interpretation": "Một thói quen từng gắn kết gia đình có thể có ý nghĩa trở lại khi thế hệ khác được tham gia và sửa cách thực hiện. Giữ nếp không phải lặp nguyên điều cũ. Nếp ấy chỉ thật sự sống khi phù hợp với đời sống hiện tại và cho người trong nhà quyền góp phần tạo nên nó."
+    },
+    {
+      "position": 3,
+      "title": "Người lo được mọi việc cũng có thể bị quá tải",
+      "interpretation": "Khi một người luôn đứng ra chăm sóc, dàn xếp và bù phần người khác bỏ lại, cả nhà dễ coi khả năng ấy là vô hạn. Tiếp tục giao thêm vì họ làm tốt sẽ làm nền gia đình phụ thuộc vào sự kiệt sức. Trách nhiệm cần được chia trước khi người gánh chính buộc phải buông."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố nếp phối hợp trước khi nhận thêm việc chung",
+      "interpretation": "Thêm sự hỗ trợ và phân lại phần việc có thể giúp gia đình vượt qua một giai đoạn nặng. Nhưng cách chia mới sẽ không đứng vững nếu mọi người đồng thời nhận thêm quá nhiều nghĩa vụ. Nếp nhà cần một phạm vi thực tế để mỗi người học cách làm tròn phần của mình."
+    },
+    {
+      "position": 5,
+      "title": "Vẻ yên ấm không chứng minh gánh nặng đã được chia",
+      "interpretation": "Một dịp sum họp vui vẻ hoặc sự im lặng tạm thời có thể che đi việc trách nhiệm vẫn lệch về một phía. Hòa khí thật không chỉ nằm ở lúc không ai tranh cãi. Nó còn nằm ở việc người trong nhà có nhìn thấy công sức vô hình và cùng sửa cách sống chung hay không."
+    },
+    {
+      "position": 6,
+      "title": "Hy sinh cho gia đình vẫn cần một giới hạn",
+      "interpretation": "Có lúc bạn nhận phần khó để người thân được an ổn, dù biết mình chịu thiệt. Điều ấy có thể xuất phát từ tình thương thật mà vẫn để lại tổn thất. Nếu cả nhà xem sự hy sinh lặp lại là bổn phận tự nhiên của một người, tình thân đang được giữ bằng một cái giá không công bằng."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "2.0"
+  }
+}

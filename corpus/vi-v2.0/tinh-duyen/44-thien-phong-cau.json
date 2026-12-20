@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sức hút bất ngờ chưa phải là sự phù hợp",
+    "coreMeaning": "Một cuộc gặp hoặc rung động ngoài dự tính có thể mở ra phần cảm xúc bạn chưa từng nhận thấy. Đón nhận điều mới không có nghĩa phải trao ngay niềm tin hay lời cam kết. Hãy nhìn cách hai người tôn trọng ranh giới, lựa chọn và sự tự nguyện của nhau; chính điều đó phân biệt một kết nối đáng nuôi dưỡng với một sức hút không nên đi quá sâu.",
+    "shadow": "Cường độ ban đầu dễ bị nhầm với chiều sâu của tình cảm. Bạn có thể tự lấp khoảng trống bằng kỳ vọng, bỏ qua điều người kia chưa sẵn sàng hoặc để một quan hệ mơ hồ chi phối những lựa chọn khác. Càng sợ mất cuộc gặp đặc biệt, bạn càng dễ đánh mất khả năng phân định.",
+    "distilledWisdom": "Đón nhận rung động, nhưng chỉ trao cam kết khi sự tin cậy đã có căn cứ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ ranh giới từ lần mập mờ đầu tiên",
+      "interpretation": "Một lần né câu trả lời, chấp nhận cách đối xử khiến mình không yên hoặc đồng ý điều chưa thật sự muốn dễ thành khuôn cho những lần sau. Nói rõ giới hạn khi kết nối còn mới giúp hai người biết mình đang bước vào điều gì. Im lặng ban đầu có thể tạo ràng buộc khó tháo về sau."
+    },
+    {
+      "position": 2,
+      "title": "Giữ kết nối mới giữa hai người trước tiên",
+      "interpretation": "Một tình cảm đang hình thành cần thời gian để hai người hiểu mong muốn và mức sẵn sàng của nhau. Đưa quá nhiều lời khuyên, sự chú ý hoặc kỳ vọng bên ngoài vào sớm dễ làm kết nối biến dạng. Riêng tư lúc đầu là để làm rõ sự thật giữa hai người, không phải để che giấu một quan hệ gây tổn hại."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiến thêm khi lòng còn bị giằng kéo",
+      "interpretation": "Bạn có thể vừa bị một người thu hút vừa nhận ra điều gì đó không phù hợp với giá trị hoặc giới hạn của mình. Cảm giác tiến không đành, lùi không nỡ không phải bằng chứng rằng phải tiếp tục. Hãy để sự lưỡng lự chỉ ra điều cần được nói rõ trước khi gắn bó sâu hơn."
+    },
+    {
+      "position": 4,
+      "title": "Khoảng cách không thể lấp bằng việc giành lại",
+      "interpretation": "Một người có thể rời xa khi sự quan tâm của họ bị xem là điều đương nhiên hoặc mối quan hệ chỉ được nhớ tới lúc bạn sợ mất. Thúc ép, ghen giữ hay đòi họ trở lại không thay thế được phần đã không được nuôi dưỡng. Tôn trọng lựa chọn hiện tại là bước đầu để nhìn đúng trách nhiệm của mình."
+    },
+    {
+      "position": 5,
+      "title": "Giữ phẩm chất thay vì cố gọi tình yêu đến",
+      "interpretation": "Bạn không thể buộc một cuộc gặp phù hợp xuất hiện hay ra lệnh cho người khác đáp lại đúng lúc. Điều có thể vun bồi là sự chân thành, khả năng lắng nghe và một đời sống không cần tình yêu để che lấp mọi khoảng trống. Khi kết nối đúng đến, những phẩm chất ấy cho nó nền để trưởng thành."
+    },
+    {
+      "position": 6,
+      "title": "Khép lại khi gặp nhau chỉ còn làm đau",
+      "interpretation": "Có những kết nối đi tới lúc mọi lời nói đều thành va chạm và không ai còn khả năng lắng nghe. Nếu không còn sự tự nguyện và tôn trọng để tiếp tục, hai người có thể dừng lại mà không hạ nhục hay biến nhau thành kẻ có lỗi hoàn toàn. Một cuộc gặp không thành gắn bó vẫn có thể được khép lại tử tế."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "2.0"
+  }
+}

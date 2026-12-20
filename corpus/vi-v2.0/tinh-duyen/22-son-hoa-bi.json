@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cử chỉ đẹp cần đi cùng tình cảm thật",
+    "coreMeaning": "Cách nói dịu dàng, một cuộc gặp được chăm chút hay cử chỉ quan tâm có thể giúp tình cảm được biểu lộ rõ hơn. Những điều đẹp ấy có ý nghĩa khi chúng chuyên chở sự chân thành, tôn trọng và tự nguyện giữa hai người. Chúng không thay thế được việc hiểu nhau và giữ lời.",
+    "shadow": "Bạn dễ nhầm cảm giác lãng mạn với độ sâu của mối quan hệ, hoặc dùng cử chỉ đẹp để né một sự thật khó nói. Khi hình ảnh đôi lứa quan trọng hơn tiếng nói thật của mỗi người, vẻ đẹp bắt đầu che khuất khoảng cách.",
+    "distilledWisdom": "Tình cảm đẹp khi điều được thể hiện phù hợp với điều hai người thật sự dành cho nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự chân thành ban đầu không cần phô diễn",
+      "interpretation": "Khi hai người còn đang tìm hiểu, một lời hỏi han đúng lúc và cách cư xử nhất quán đáng tin hơn những cử chỉ quá lớn. Đừng dùng mức độ lãng mạn để thúc cảm giác gần gũi vượt trước hiểu biết thật. Sự giản dị cho mỗi người khoảng để nhìn rõ người kia."
+    },
+    {
+      "position": 2,
+      "title": "Lời yêu thương phải phản ánh cách bạn đối xử",
+      "interpretation": "Câu nói đẹp chỉ có chiều sâu khi đi cùng sự lắng nghe, giữ lời và tôn trọng ranh giới. Nếu lời thể hiện và hành vi kéo về hai hướng khác nhau, người kia buộc phải đoán đâu là thật. Hình thức tốt nên làm tình cảm rõ hơn, không làm nó khó kiểm chứng hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng sống theo hình ảnh một đôi hoàn hảo",
+      "interpretation": "Sự ngưỡng mộ từ bên ngoài dễ khiến hai người giữ vẻ êm đẹp thay vì nói về khác biệt thật. Một mối quan hệ không sâu hơn chỉ vì trông đáng mơ ước. Điều giữ nó bền là khả năng thành thật khi thực tế không giống câu chuyện muốn kể."
+    },
+    {
+      "position": 4,
+      "title": "Người chân thành chưa chắc giỏi bày tỏ",
+      "interpretation": "Một cách nói vụng hoặc cử chỉ không đúng điều bạn quen chờ đợi có thể khiến thiện ý bị hiểu sai. Đừng vội dùng phong cách biểu lộ làm thước đo toàn bộ con người. Hãy nhìn vào sự nhất quán, tôn trọng và mức sẵn sàng chịu trách nhiệm cho lời nói."
+    },
+    {
+      "position": 5,
+      "title": "Một cử chỉ nhỏ vẫn có thể chứa nhiều thành ý",
+      "interpretation": "Sự quan tâm không cần đắt đỏ hoặc gây bất ngờ lớn mới có giá trị. Điều nhỏ nhưng đúng nhu cầu và vừa với khả năng có thể nói nhiều hơn một màn thể hiện cầu kỳ. Đừng biến quà tặng hay nghi thức thành phép thử tình cảm của người kia."
+    },
+    {
+      "position": 6,
+      "title": "Khi tình cảm thật, lời nói có thể giản dị",
+      "interpretation": "Đến lúc hiểu rõ điều mình dành cho nhau, hai người không cần liên tục dựng cảnh để chứng minh tình yêu. Nói thẳng mong muốn, giới hạn và điều chưa chắc chắn giúp sự gần gũi trở về với thực chất. Chân thật không làm tình cảm bớt đẹp; nó bỏ đi phần phải diễn."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "2.0"
+  }
+}

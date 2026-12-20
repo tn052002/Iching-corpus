@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chặn điểm thất thoát bằng quyết định minh bạch",
+    "coreMeaning": "Khi một khoản chi, nghĩa vụ hay cách tạo thu nhập liên tục làm dòng tiền mất cân, trì hoãn chỉ kéo dài sự mơ hồ. Cần gọi đúng điểm gây thất thoát, đối chiếu số liệu, thỏa thuận và phần trách nhiệm của từng bên rồi xử lý dứt khoát. Quyết định tiền bạc đúng không phải cắt bằng mọi giá, mà là ngăn phần sai tiếp tục ăn vào khả năng gánh nghĩa vụ.",
+    "shadow": "Lo mất tiền dễ đẩy bạn sang cực đoan: dừng mọi khoản cần thiết, ép người khác chịu phần thiệt hoặc phá một thỏa thuận trong tức giận. Phản ứng mạnh nhưng thiếu căn cứ có thể làm nghĩa vụ rối thêm và phá quan hệ với người cùng tạo thu nhập. Sự dứt khoát không miễn trừ trách nhiệm đã có.",
+    "distilledWisdom": "Muốn ngăn thất thoát, phải xử lý đúng nguyên nhân và giữ rõ nghĩa vụ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa rõ dòng tiền, đừng cắt hay cam kết vội",
+      "interpretation": "Một con số đáng lo chưa đủ để quyết định bỏ nguồn thu, dừng khoản chi hay nhận thêm nghĩa vụ. Cần biết tiền đi đâu, điều gì đã cam kết và ai chịu ảnh hưởng. Hành động trước khi thấy toàn cảnh dễ chuyển thiếu hụt từ chỗ này sang chỗ khác mà không sửa được nguyên nhân."
+    },
+    {
+      "position": 2,
+      "title": "Có số liệu rồi thì không cần phản ứng hoảng",
+      "interpretation": "Khi đã theo dõi khoản vào ra, thời hạn và nghĩa vụ, một biến động không cần biến thành hoảng loạn. Sự chuẩn bị giúp bạn phân biệt điều phải xử lý ngay với điều chỉ cần theo dõi. Nỗi sợ thiếu tiền dễ tạo quyết định vội; dữ liệu rõ giữ cho phản ứng đúng mức."
+    },
+    {
+      "position": 3,
+      "title": "Giữ ranh giới tiền bạc mà không đe dọa",
+      "interpretation": "Bạn có thể từ chối một yêu cầu không hợp lý hoặc đòi thỏa thuận được thực hiện dù người khác chưa đồng tình. Ranh giới tài chính không cần đi kèm lời dọa, bêu xấu hay phô quyền chi trả. Nói rõ căn cứ và phần trách nhiệm của mình khiến quyết định đứng vững hơn áp lực cảm xúc."
+    },
+    {
+      "position": 4,
+      "title": "Số liệu mới phải được quyền sửa quyết định",
+      "interpretation": "Một kế hoạch thu chi hay thỏa thuận ban đầu cần thay đổi khi con số thực tế không còn ủng hộ nó. Bám vào lựa chọn cũ chỉ để khỏi thừa nhận sai làm khoản lệch tiếp tục lớn. Biết nghe người nắm thông tin và điều chỉnh đúng lúc bảo vệ nguồn lực tốt hơn sự cố chấp."
+    },
+    {
+      "position": 5,
+      "title": "Xử lý nghĩa vụ sai bằng nguyên tắc nhất quán",
+      "interpretation": "Khi có quyền quyết định về tiền chung, khoản thanh toán hoặc phần chia, đừng dùng bức xúc để ưu ái bên này hay trừng phạt bên kia. Đối chiếu cùng một tiêu chuẩn, nói rõ căn cứ và giữ phần nghĩa vụ của mình. Sự công bằng là giới hạn ngăn quyết đoán biến thành lạm quyền."
+    },
+    {
+      "position": 6,
+      "title": "Sai lệch kéo dài làm lựa chọn xử lý thu hẹp",
+      "interpretation": "Một khoản thiếu lặp lại, nghĩa vụ không rõ hoặc phần chia bị né tránh càng lâu càng kéo thêm cam kết mới vào vấn đề cũ. Khi ấy việc sửa đổi khó tách khỏi quan hệ và kế hoạch đang phụ thuộc vào nó. Gọi đúng sai lệch sớm giúp giữ lại nhiều cách xử lý có trách nhiệm hơn."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "2.0"
+  }
+}

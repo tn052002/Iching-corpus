@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhịp sống thông suốt khi gắng sức và nghỉ ngơi hòa hợp",
+    "coreMeaning": "Một nhịp sống dễ chịu hình thành khi công việc, vận động, nghỉ ngơi và đời sống tinh thần không kéo bạn về những hướng đối nghịch. Sự ổn định không phải ép mọi ngày giống nhau, mà là điều chỉnh các nhu cầu để chúng còn nâng đỡ lẫn nhau. Khi đang có năng lượng và sinh hoạt thuận, hãy gìn giữ những nền tảng thực tế đã làm trạng thái ấy có thể duy trì.",
+    "shadow": "Cảm giác khỏe khoắn dễ khiến bạn xem nhẹ giới hạn, lấp đầy lịch trình hoặc tin rằng nhịp tốt sẽ tự kéo dài. Bề ngoài vẫn vận hành trơn tru trong khi thời gian nghỉ bị rút dần và sức ép không còn chỗ giải tỏa. Khi ổn định bị đồng nhất với chịu đựng, sự mất cân bằng khó được nhận ra.",
+    "distilledWisdom": "Nhịp sống bền không cần hoàn hảo, nhưng cần các nhu cầu còn nâng đỡ được nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kết nối những thói quen cùng nâng đỡ một nhịp sống",
+      "interpretation": "Một thay đổi nhỏ dễ đứng vững hơn khi giờ nghỉ, mức hoạt động và các cam kết hằng ngày hỗ trợ cùng một hướng. Đừng gom nhiều thói quen chỉ vì chúng đang được ca ngợi. Sự phối hợp tốt giúp mỗi việc giảm gánh cho việc khác, thay vì tạo thêm một lịch trình phải chịu đựng."
+    },
+    {
+      "position": 2,
+      "title": "Linh hoạt với ngày chưa trọn mà vẫn giữ giới hạn",
+      "interpretation": "Một ngày lệch nhịp không xóa toàn bộ nếp sống, và điều chưa làm được không cần bị đáp lại bằng ép buộc. Bao dung với giới hạn hiện tại giúp bạn điều chỉnh thực tế hơn. Tuy vậy, linh hoạt không có nghĩa bỏ qua những dấu hiệu quá tải lặp lại hoặc để mọi nhu cầu nghỉ ngơi bị gạt sau cùng."
+    },
+    {
+      "position": 3,
+      "title": "Giữ nền nghỉ ngơi khi năng lượng đang dồi dào",
+      "interpretation": "Những ngày nhiều năng lượng dễ khiến bạn nhận thêm việc và rút bớt thời gian hồi phục. Trạng thái thuận lợi nào cũng có giới hạn; điều đã nâng đỡ bạn vẫn cần được duy trì. Biết dừng trước khi lịch sống kín đặc giúp sự ổn định không phụ thuộc vào việc luôn cố hơn."
+    },
+    {
+      "position": 4,
+      "title": "Tin vào nhịp riêng mà không cần phô kỷ luật",
+      "interpretation": "Một nếp sống phù hợp không cần được chứng minh bằng lịch trình cực đoan hay sự so sánh với người khác. Khi biết điều gì giúp mình tập trung, nghỉ và duy trì năng lượng, bạn bớt lệ thuộc vào khuôn mẫu bên ngoài. Lòng tin ấy vẫn cần quan sát thực tế, không phải tự tin mù quáng."
+    },
+    {
+      "position": 5,
+      "title": "Hạ bớt kiểm soát để các nhu cầu được lên tiếng",
+      "interpretation": "Kế hoạch có ích, nhưng đừng để một mục tiêu luôn lấn át nhu cầu nghỉ, ăn uống, vận động hoặc kết nối. Khi bạn chịu nghe phản ứng thực tế thay vì bắt đời sống phục tùng lịch định sẵn, các phần dễ tìm lại thế cân bằng. Kỷ luật tốt điều phối, không cai trị cơ thể và tinh thần."
+    },
+    {
+      "position": 6,
+      "title": "Thu lại nhịp sống khi sự cân bằng đã mất",
+      "interpretation": "Khi lịch trình liên tục gây mệt mỏi, phân tán hoặc thiếu thời gian nghỉ, cố duy trì mọi cam kết thường làm sức ép dày thêm. Thu hẹp việc đang ôm, nhìn lại điểm mất cân bằng và thiết lập một nhịp vừa khả năng là phản ứng có căn cứ. Đừng dùng ý chí để cưỡng giữ vẻ ổn định."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết giữ sức để đi được đường dài",
+    "coreMeaning": "Bạn có thể gắng sức trong một giai đoạn bận rộn. Điều đáng nhìn lại là sau đó bạn còn đủ thời gian để ngủ, nghỉ và lấy lại sự thư thái hay không. Khi hết việc này đến việc khác liên tục lấn vào giờ nghỉ, hãy chủ động sắp xếp lại những gì mình nhận làm.",
+    "shadow": "Kỷ luật dễ trượt thành cuộc chạy đua phải khỏe hơn, năng suất hơn hoặc chịu đựng giỏi hơn. Bạn có thể xem mệt mỏi là yếu đuối, bỏ qua nhu cầu nghỉ và tiếp tục tăng sức ép chỉ để chứng minh ý chí. Cách dùng sức ấy tự làm hao mòn chính nền tảng mình muốn củng cố.",
+    "distilledWisdom": "Sức bền còn thể hiện ở cách bạn dành thời gian để hồi phục."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp sinh hoạt chưa ổn định, đừng vội tăng cường độ",
+      "interpretation": "Khi nếp sinh hoạt còn thất thường, đặt mục tiêu quá cao thường tạo một vòng cố sức rồi bỏ dở. Hãy quan sát khả năng duy trì trong đời sống thật và củng cố phần căn bản trước. Chuẩn bị âm thầm có giá trị hơn một khởi đầu mạnh nhưng không giữ nổi nhịp."
+    },
+    {
+      "position": 2,
+      "title": "Chọn cách chăm sóc mình có thể duy trì hằng ngày",
+      "interpretation": "Một hiểu biết chỉ có ích khi nó trở thành lựa chọn lặp lại được trong ngày thường. Hãy để nếp ăn, nghỉ, vận động và giải tỏa sức ép đi qua kiểm chứng thực tế, đồng thời đón nhận phản hồi có căn cứ khi cần. Chủ động không có nghĩa tự mình biết hết."
+    },
+    {
+      "position": 3,
+      "title": "Đừng bỏ qua dấu hiệu quá tải",
+      "interpretation": "Một nhịp sống bận rộn dễ khiến bạn chỉ đếm việc đã hoàn thành mà không nhìn cái giá cơ thể và tinh thần đang trả. Hãy xem lại mức căng thẳng, khả năng hồi phục và điều gì liên tục làm mình kiệt sức. Tự xét giúp kỷ luật phục vụ sức khỏe thay vì chống lại nó."
+    },
+    {
+      "position": 4,
+      "title": "Cho mình thời gian thích nghi với nếp sống mới",
+      "interpretation": "Đổi toàn bộ nếp sống trong một lần nghe có vẻ quyết liệt nhưng thường đặt quá nhiều sức ép lên khả năng thích nghi. Can đảm ở đây là chọn thay đổi mình hiểu, theo dõi mức đáp ứng và điều chỉnh khi điều kiện thực tế khác dự tính. Không cần biến chăm sóc bản thân thành một cuộc thử sức."
+    },
+    {
+      "position": 5,
+      "title": "Giữ gìn nếp sinh hoạt đã giúp bạn khỏe hơn",
+      "interpretation": "Một nền nếp ổn định đáng được dùng để nâng đỡ đời sống, không phải làm tiêu chuẩn phán xét bản thân hay người khác. Hãy giữ khoảng cho công việc, quan hệ và hồi phục cùng tồn tại. Khả năng duy trì cân bằng có giá trị hơn việc liên tục đẩy thành tích thể chất hoặc năng suất lên cao."
+    },
+    {
+      "position": 6,
+      "title": "Biết dừng khi cố thêm chỉ khiến mình kiệt sức",
+      "interpretation": "Khi sự mệt mỏi kéo dài mà bạn vẫn tăng sức ép chỉ vì sợ mình đang lùi, ý chí đã mất khả năng phân định. Dừng lại để xem lại nhịp độ, cách phục hồi và mức đòi hỏi không phải thất bại. Sức mạnh trưởng thành biết đổi cách trước khi cố gắng trở thành tự bào mòn."
+    }
+  ],
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "2.0"
+  }
+}

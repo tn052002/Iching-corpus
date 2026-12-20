@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lắng nghe nhịp sống mà không chạy theo cảm giác",
+    "coreMeaning": "Nhịp ngủ, nghỉ, ăn uống, vận động và làm việc luôn tác động qua lại với tâm trạng và môi trường quanh bạn. Lắng nghe phản hồi từ đời sống giúp nhận ra nếp nào thực sự nâng đỡ mình. Nhưng sự phù hợp không được chứng minh bởi một ngày đầy hứng khởi; nó cần giới hạn hợp lý, khả năng duy trì và sự tôn trọng đối với điều kiện thực tế của bạn.",
+    "shadow": "Một phương pháp được ca ngợi hoặc cảm giác thay đổi mạnh lúc đầu dễ khiến bạn đẩy nếp sinh hoạt đi quá xa. Khi hứng thú thay cho quan sát, bạn có thể ép mình theo cường độ không bền hoặc coi mọi lần chệch nhịp là thất bại. Sự chú ý đến bản thân khi ấy biến thành kiểm soát.",
+    "distilledWisdom": "Nếp sống phù hợp lắng nghe phản hồi thực tế mà không bị mỗi cảm giác nhất thời dẫn dắt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hứng khởi ban đầu chưa chứng minh một nếp sống phù hợp",
+      "interpretation": "Một lịch sinh hoạt mới có thể khiến bạn thấy đầy động lực trong vài ngày đầu. Cảm giác ấy đáng ghi nhận nhưng chưa cho biết nhịp ngủ, nghỉ, ăn uống, vận động và làm việc có cùng nâng đỡ nhau hay không. Thay đổi vừa mức cho phép bạn nhận ra điều duy trì được trước khi tăng thêm yêu cầu."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để khí thế bên ngoài quyết định cường độ",
+      "interpretation": "Nhóm bạn, một thử thách hoặc lời cổ vũ mạnh có thể kéo bạn theo nhịp không thuộc về mình. Phản ứng theo khí thế dễ làm lịch sinh hoạt quá tải rồi đứt quãng. Điều cần phân định không phải ai quyết tâm hơn, mà là cường độ nào còn để bạn ngủ, nghỉ, làm việc và sinh hoạt đều đặn."
+    },
+    {
+      "position": 3,
+      "title": "Nếp sống thịnh hành chưa chắc hợp điều kiện của bạn",
+      "interpretation": "Một cách ăn, nghỉ hay vận động được nhiều người yêu thích có thể hấp dẫn vì cảm giác thuộc về và tiến bộ. Làm theo dù xung đột với thời gian, trách nhiệm hoặc khả năng duy trì khiến nếp mới trở thành sức ép. Điều phổ biến chỉ là gợi ý; sự phù hợp phải được nhìn trong đời sống thật của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Sự đều đặn đáng tin hơn những đợt quyết tâm",
+      "interpretation": "Một nếp sinh hoạt có ích được nhận ra qua cách nó tồn tại cả khi tâm trạng không còn hào hứng. Liên tục đổi lịch theo cảm xúc khiến cơ thể và công việc khó có nhịp ổn định. Sự chân thành với bản thân nằm ở việc giữ giới hạn vừa sức, thay vì dùng những đợt cố gắng mạnh để bù cho sự thất thường."
+    },
+    {
+      "position": 5,
+      "title": "Chăm sóc bản thân không cần kiểm soát từng sai lệch",
+      "interpretation": "Quan tâm đến nhịp sống không đồng nghĩa theo dõi mọi thay đổi rồi ép mình sửa ngay. Một ngày lệch kế hoạch chưa làm toàn bộ nếp sinh hoạt mất giá trị. Sự ổn định trưởng thành cho phép điều chỉnh mà không trừng phạt bản thân, đồng thời giữ những giới hạn bảo vệ thời gian ngủ, nghỉ và hồi sức thông thường."
+    },
+    {
+      "position": 6,
+      "title": "Lời hứa về sức khỏe không thay được sự phù hợp",
+      "interpretation": "Cách nói tự tin và câu chuyện truyền cảm hứng có thể khiến một nếp sinh hoạt nghe phù hợp với mọi người. Sức hút ấy không nói hết điều kiện, giới hạn hoặc khả năng duy trì của riêng bạn. Thông tin đáng tin cần rõ phạm vi và không buộc bạn bỏ qua phản hồi thực tế chỉ để giữ niềm tin vào lời hứa."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dự định vững không cần phô lớn hơn thực lực",
+    "coreMeaning": "Khiêm nhường trước một dự định là đánh giá đúng năng lực, nguồn lực và phần chưa biết mà không thu nhỏ mục tiêu chỉ vì sợ bị đánh giá. Bạn có thể tin vào giá trị của việc định làm, đồng thời để dữ kiện và người có kinh nghiệm sửa giả định ban đầu. Quy mô phù hợp giúp sức mạnh thật được dùng vào phần quan trọng nhất.",
+    "shadow": "Tự hạ thấp khiến một ý định có giá trị không bao giờ được trình bày đủ rõ hoặc nhận đủ nguồn lực. Trái lại, vài kết quả sớm dễ nuôi niềm tin rằng người khởi xướng luôn biết đúng hướng. Khi hình ảnh quan trọng hơn việc học, dự định sẽ phình ra hoặc mắc kẹt trong cái tôi.",
+    "distilledWisdom": "Đặt dự định đúng tầm để thực lực phục vụ mục tiêu, không phục vụ hình ảnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thiếu kinh nghiệm thì dựng nền trước phần khó nhất",
+      "interpretation": "Một dự định có thể đáng làm nhưng chứa công việc vượt quá điều bạn đã từng triển khai. Nhìn rõ chỗ thiếu giúp bạn tìm đúng hỗ trợ, thu hẹp bước đầu và chuẩn bị điều kiện thiết yếu. Giả vờ đã sẵn sàng chỉ đẩy sự thiếu chắc chắn vào giai đoạn tốn kém hơn."
+    },
+    {
+      "position": 2,
+      "title": "Được ủng hộ mà không để lời khen lái kế hoạch",
+      "interpretation": "Sự hưởng ứng cho thấy dự định có phần giá trị được người khác nhận ra. Hãy tiếp nhận nguồn động lực ấy, nhưng đừng thêm quy mô hoặc cam kết chỉ để duy trì sự chú ý. Một kế hoạch đáng tin tiếp tục dựa vào mục tiêu và bằng chứng, không dựa vào nhu cầu được xem là người có tầm nhìn."
+    },
+    {
+      "position": 3,
+      "title": "Thành công trước không miễn dự định mới khỏi kiểm chứng",
+      "interpretation": "Kinh nghiệm đã có giúp bạn nhận ra nhiều điểm khó, nhưng không làm giả định mới tự động đúng. Nếu thành tích cũ khiến phản biện bị xem là cản trở, dự định đang mất cơ chế học. Điều từng làm được là nền tham khảo, không phải bảo chứng cho mọi bước tiếp theo."
+    },
+    {
+      "position": 4,
+      "title": "Khiêm nhường phải hiện ra trong cách cùng làm",
+      "interpretation": "Một người khởi xướng có thể nói dự định thuộc về tập thể nhưng vẫn giữ hết quyền, nhận phần công lớn và bỏ qua ý kiến chuyên môn khác. Cách phân vai, sửa giả định và ghi nhận đóng góp mới cho thấy sự cởi mở có thật. Hợp tác chỉ có nghĩa khi nó làm thay đổi quyết định nơi cần thiết."
+    },
+    {
+      "position": 5,
+      "title": "Biết lắng nghe nhưng đừng để mục tiêu bị làm hỏng",
+      "interpretation": "Cởi mở với góp ý không buộc bạn chấp nhận một cách làm đi ngược mục đích, gây hại cho người liên quan hoặc xóa trách nhiệm đã thống nhất. Khi điều cốt lõi bị đe dọa, cần phân định rõ. Sự cứng rắn đúng mức bảo vệ dự định, không bảo vệ lòng tự ái của người dẫn dắt."
+    },
+    {
+      "position": 6,
+      "title": "Kế hoạch lệch hướng thì sửa từ quyết định của mình",
+      "interpretation": "Đối tác, thị trường hoặc hoàn cảnh có thể gây trở ngại, nhưng người khởi xướng vẫn phải nhìn lại phạm vi, cam kết và giả định do mình đặt ra. Bắt đầu ở phần ấy không có nghĩa nhận mọi lỗi. Nó tạo một điểm sửa cụ thể trước khi yêu cầu người khác thay đổi."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "2.0"
+  }
+}

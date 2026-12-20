@@ -1,0 +1,52 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ mục tiêu chung khi người cùng làm bất đồng",
+    "coreMeaning": "Một dự định dễ rạn khi người cùng làm khác nhau về mục tiêu, quyền quyết định hoặc cách chia trách nhiệm. Hãy gọi đúng điểm bất đồng và dùng tiêu chí đã thống nhất để phân định. Điều cần bảo vệ là khả năng thực hiện dự định, không phải vị thế của người đã đưa ra ý tưởng đầu tiên.",
+    "shadow": "Khi kế hoạch gắn với danh dự cá nhân, phản biện dễ bị xem là chống đối. Bạn có thể kéo cuộc tranh luận dài, gom phe hoặc dùng tiến độ đã bỏ ra để ép mọi người đi tiếp. Dự định khi ấy phục vụ nhu cầu chứng minh mình đúng hơn là mục tiêu ban đầu.",
+    "distilledWisdom": "Một kế hoạch tốt sống được qua bất đồng mà không cần một người thắng tất cả."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chốt phạm vi bất đồng trước khi dự định chia phe",
+      "interpretation": "Khác nhau về mục tiêu, cách làm hay quyền quyết định cần được tách rõ từ sớm. Nếu mọi vấn đề bị gom thành chuyện tin hay không tin nhau, nhóm sẽ tranh về con người thay vì kế hoạch. Xác định đúng điểm vướng giúp còn chỗ cho điều chỉnh và thỏa thuận."
+    },
+    {
+      "position": 2,
+      "title": "Rút khỏi cuộc đấu vượt quá nguồn lực dự định",
+      "interpretation": "Một đối đầu với bên mạnh hơn có thể kéo thời gian, người cùng làm và nguồn lực khỏi mục tiêu chính. Khi không còn khả năng tạo kết quả tương xứng, lùi khỏi cách đối đầu trực diện là bảo vệ dự định. Bạn vẫn có thể giữ nguyên tắc bằng một đường triển khai khác."
+    },
+    {
+      "position": 3,
+      "title": "Giữ mục tiêu cốt lõi, đừng tranh công khởi xướng",
+      "interpretation": "Khi dự định bắt đầu có kết quả, nhu cầu giữ quyền sở hữu ý tưởng dễ làm người cùng làm xa nhau. Hãy bảo vệ vai trò và thỏa thuận chính đáng nhưng đừng phủ nhận phần đóng góp đã làm kế hoạch trưởng thành. Giá trị chung bền hơn danh tiếng của một người."
+    },
+    {
+      "position": 4,
+      "title": "Giả định đã sai thì đổi phương án triển khai",
+      "interpretation": "Một phương án từng hợp lý có thể mất cơ sở khi dữ kiện, nguồn lực hoặc nhu cầu thay đổi. Bảo vệ nó chỉ vì đã thuyết phục người khác theo mình làm chi phí tiếp tục tăng. Đổi lập trường đúng lúc đưa dự định trở lại phục vụ mục tiêu thay vì thể diện."
+    },
+    {
+      "position": 5,
+      "title": "Dùng tiêu chí chung để quyết định phần còn tranh",
+      "interpretation": "Khi các bên không tự thống nhất, cần một cách phân xử dựa trên mục tiêu, bằng chứng và trách nhiệm đã xác lập. Người quyết định phải độc lập với lợi ích riêng và giải thích được cơ sở lựa chọn. Sự công minh giúp nhóm tiếp tục làm việc dù phương án của một bên không được chọn."
+    },
+    {
+      "position": 6,
+      "title": "Thắng quyền quyết định có thể làm mất người đồng hành",
+      "interpretation": "Bạn có thể ép kế hoạch đi theo ý mình nhờ nắm nguồn lực, thông tin hoặc quyền nói cuối. Nhưng nếu người cùng làm chỉ còn tuân theo, dự định sẽ mất phản biện và năng lực phối hợp. Một chiến thắng làm mục tiêu chung yếu đi là dấu hiệu cuộc tranh đã đi quá xa."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "2.0"
+  }
+}
+

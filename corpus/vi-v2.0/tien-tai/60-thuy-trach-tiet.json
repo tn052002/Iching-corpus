@@ -1,0 +1,23 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ giới hạn để tiền còn phục vụ cuộc sống",
+    "coreMeaning": "Thu nhập nào cũng có giới hạn, còn mỗi khoản chi và nghĩa vụ đều lấy đi một phần quyền xoay xở về sau. Tiết hướng bạn nhìn rõ số tiền mình có thể dùng, điều cần giữ và cam kết nào thực sự gánh nổi. Giới hạn tài chính lành mạnh không nhằm làm cuộc sống thiếu thốn; nó giữ cho nhu cầu hôm nay không chiếm hết lựa chọn ngày mai.",
+    "shadow": "Sợ thiếu có thể khiến bạn siết mọi khoản đến mức tiền trở thành nguồn kiểm soát bản thân hoặc người cùng gánh trách nhiệm. Chiều ngược lại, từ chối mọi giới hạn vì muốn sống thoải mái dễ làm nghĩa vụ tích tụ ngoài tầm nhìn. Cả khắc khổ lẫn buông thả đều làm tiền mất đúng vai trò.",
+    "distilledWisdom": "Biết mức mình gánh được giúp tiền mở lựa chọn thay vì khóa tương lai."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Chưa rõ nghĩa vụ, khoan nhận cam kết tiền bạc", "interpretation": "Một khoản tiền đi vào hay đi ra đều có thể kéo theo thời hạn, trách nhiệm và quyền quyết định không hiện rõ lúc đầu. Tạm dừng khi chưa hiểu điều mình sẽ phải gánh là sự thận trọng cần thiết. Giới hạn này chỉ có giá trị nếu bạn dùng thời gian để làm rõ cam kết, không phải để né mọi quyết định."},
+    {"position": 2, "title": "Đừng vì sợ biến động mà giữ thỏa thuận bất lợi", "interpretation": "Khi giá trị mình tạo ra, điều khoản và khả năng chịu trách nhiệm đã đủ rõ, trì hoãn một cuộc trao đổi về tiền chỉ vì sợ thay đổi có thể làm quyền xoay xở hẹp thêm. Cẩn trọng không đồng nghĩa chịu mãi một sắp xếp không còn phù hợp. Đúng lúc, sự rõ ràng về tiền cũng là một dạng tự chủ."},
+    {"position": 3, "title": "Không đặt mức sẽ khiến nghĩa vụ âm thầm phình ra", "interpretation": "Những khoản chi nhỏ, lời hứa hỗ trợ hoặc trách nhiệm trả dài hạn dễ cộng lại thành gánh nặng khi không có giới hạn chung. Đến lúc quyền lựa chọn bị thu hẹp, tiếc nuối không tự sửa được dòng tiền. Điều hữu ích là nhận đúng khoản đang vượt sức và ngừng để thói quen quyết định thay mình."},
+    {"position": 4, "title": "Nếp tiền rõ ràng giữ quyền xoay xở", "interpretation": "Khi phần thiết yếu, nghĩa vụ và khoản được tự quyết đã có ranh giới dễ hiểu, mỗi quyết định tiền bạc bớt phụ thuộc vào hứng thú hoặc tranh cãi. Một nếp phù hợp không cần liên tục làm bạn thấy bị tước đoạt. Nó tạo sự ổn định đủ để xử lý thay đổi mà không làm mọi nhu cầu đối đầu nhau."},
+    {"position": 5, "title": "Giới hạn hợp lý phải công bằng với người cùng gánh", "interpretation": "Một nguyên tắc tiền bạc đáng giữ khi người chịu ảnh hưởng hiểu lý do, có tiếng nói và không bị buộc hy sinh để người khác thoải mái. Người nắm nhiều quyền quyết định càng cần tuân thủ điều đã thống nhất. Sự điều độ dễ chấp nhận khi nó bảo vệ nhu cầu chung mà vẫn chừa khoảng tự chủ cho từng người."},
+    {"position": 6, "title": "Khắc khổ quá mức làm tiền thành xiềng xích", "interpretation": "Nếu mọi niềm vui đều bị xem là lãng phí và mỗi khoản dùng cho hiện tại đều tạo cảm giác có lỗi, giới hạn đã rời mục đích bảo vệ cuộc sống. Sự kiểm soát ấy dễ gây giấu giếm, phản kháng hoặc làm quan hệ quanh tiền căng thẳng. Một nguyên tắc cần được điều chỉnh khi nó chỉ duy trì thiếu thốn và sợ hãi."}
+  ],
+  "source": {"file": "60-thuy-trach-tiet.json", "reflectionQuestionId": 60, "editorialVersion": "2.0"}
+}

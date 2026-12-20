@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gìn giữ những nếp căn bản đang nuôi sức mỗi ngày",
+    "coreMeaning": "Giấc ngủ, bữa ăn, vận động, khoảng nghỉ và sự nâng đỡ quanh bạn là những nguồn nuôi nhịp sống lâu dài. Biết điều gì có ích chưa đủ nếu lịch sinh hoạt và trách nhiệm hằng ngày không cho bạn tiếp cận nó. Chăm sức mình còn là giữ cho những nếp căn bản có chỗ tồn tại, thay vì chỉ tìm thêm một giải pháp mới mỗi khi đã cạn năng lượng.",
+    "shadow": "Thời gian, hiểu biết hoặc điều kiện có thể vẫn hiện diện nhưng bị thất thoát qua lịch quá chật, kỳ vọng quá nhiều và cách nghỉ không thật sự giúp ngắt sức ép. Thêm một mục tiêu chăm sóc bản thân vào cùng nhịp quá tải chỉ biến nguồn hồi sức thành nghĩa vụ mới.",
+    "distilledWisdom": "Điều nuôi sức chỉ có ích khi đời sống thật sự chừa chỗ cho nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp căn bản bị bỏ lâu sẽ khó còn nâng đỡ bạn",
+      "interpretation": "Khi giờ ngủ, bữa ăn, vận động hoặc khoảng nghỉ liên tục bị đẩy xuống cuối danh sách, cơ thể và tinh thần mất dần một nền nhịp ổn định. Hiểu biết cũ về điều tốt cho mình không thay được việc nó đã rời khỏi đời sống hằng ngày."
+    },
+    {
+      "position": 2,
+      "title": "Có thời gian nghỉ nhưng cách sắp xếp đang làm nó thất thoát",
+      "interpretation": "Một khoảng trống trong lịch chưa chắc tạo được hồi sức nếu luôn bị ngắt quãng, lấp bằng việc khác hoặc đi kèm áp lực phải tận dụng thật tốt. Tìm thêm thời gian không đủ khi cách dùng thời gian hiện có vẫn giữ bạn trong cùng nhịp căng."
+    },
+    {
+      "position": 3,
+      "title": "Điều giúp bạn hồi sức cần một chỗ thật trong đời sống",
+      "interpretation": "Bạn có thể biết mình cần gì nhưng vẫn không thực hiện được vì trách nhiệm, môi trường hoặc người xung quanh không chừa khoảng. Sự hiểu biết ấy không vô ích; nó chỉ chưa có đường đi vào ngày thường. Điều đáng xem là điều kiện nào đang ngăn một nhu cầu chính đáng được đáp ứng."
+    },
+    {
+      "position": 4,
+      "title": "Sửa nhịp sinh hoạt trước khi đặt thêm mục tiêu",
+      "interpretation": "Một nếp sống phụ thuộc vào việc cố nhớ, tranh thủ hoặc chịu đựng thường khó bền. Làm rõ giờ nghỉ, phần việc và giới hạn có thể bảo vệ những điều căn bản khỏi bị lấn át. Thêm mục tiêu mới khi nền sinh hoạt còn rò rỉ chỉ tạo thêm sức ép."
+    },
+    {
+      "position": 5,
+      "title": "Một nhịp sống trong sáng không cần phô diễn",
+      "interpretation": "Những lựa chọn đơn giản nhưng phù hợp và duy trì được thường nâng đỡ đời sống hơn một chế độ gây ấn tượng. Giá trị nằm ở cảm giác có đủ khoảng cho hoạt động, nghỉ ngơi và các mối quan hệ, không ở việc biến chăm sóc bản thân thành thành tích để so sánh."
+    },
+    {
+      "position": 6,
+      "title": "Mở rộng sự nâng đỡ nhưng vẫn tôn trọng nhu cầu riêng",
+      "interpretation": "Người thân, bạn bè hoặc một nếp chung có thể giúp nhiều người chừa chỗ cho nghỉ ngơi và nhịp sống vừa sức. Sự hỗ trợ không nên biến thành giám sát hay ép mọi người theo cùng một cách. Nguồn chăm sóc chung bền khi mỗi người vẫn có quyền nhận biết giới hạn của mình."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "2.0"
+  }
+}

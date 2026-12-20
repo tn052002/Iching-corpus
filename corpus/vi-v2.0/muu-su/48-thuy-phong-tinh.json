@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nguồn lực cốt lõi đến được với dự định",
+    "coreMeaning": "Một dự định bền cần nguồn giá trị lâu dài: hiểu biết đúng, người có năng lực, dữ liệu đáng tin hoặc một điều kiện nền mà nhiều bước cùng dựa vào. Có nguồn lực ấy chưa đủ nếu quy trình không đưa nó đến chỗ quyết định và thực hiện. Trước khi tìm thêm, cần thấy rõ phần đang có được gìn giữ, tiếp cận và dùng vào mục đích chung ra sao.",
+    "shadow": "Kế hoạch có thể chứa đủ người, tiền và thông tin nhưng vẫn thất bại trong vận hành vì quyền quyết mơ hồ, công cụ không phù hợp hoặc nguồn lực đến sai chỗ. Bổ sung thêm vào một hệ thống đang rò chỉ làm chi phí và phụ thuộc cùng tăng.",
+    "distilledWisdom": "Nguồn lực chỉ nuôi được dự định khi có đường đi vào hành động."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nguồn lực cốt lõi bị bỏ quên sẽ dần không còn dùng được",
+      "interpretation": "Một dữ liệu không cập nhật, một năng lực không được gọi đến hoặc một điều kiện nền không ai chăm có thể làm dự định suy từ bên trong. Danh sách nguồn lực trên giấy không bảo đảm chúng còn sẵn sàng. Điều kế hoạch dựa vào phải được duy trì trong thực tế."
+    },
+    {
+      "position": 2,
+      "title": "Có đủ nguồn lực nhưng công cụ triển khai đang làm chúng thất thoát",
+      "interpretation": "Người, thời gian hoặc thông tin có thể hiện diện mà kết quả vẫn không đến vì bàn giao, quyền quyết hoặc cách phối hợp sai. Gọi thêm nguồn lực vào cùng một cơ chế chỉ tạo thêm chờ đợi. Điểm cần sửa là con đường từ điều đang có đến việc cần hoàn thành."
+    },
+    {
+      "position": 3,
+      "title": "Giá trị đã sẵn cần gặp đúng vấn đề để phục vụ",
+      "interpretation": "Một ý tưởng tốt, một người có năng lực hoặc một dữ liệu quan trọng có thể bị bỏ ngoài quyết định vì người cần không biết đến hoặc không có quyền dùng. Thay vì chỉ tiếc nguồn lực bị lãng phí, cần xác định nhu cầu thật và con đường hợp lệ để đưa nó vào việc."
+    },
+    {
+      "position": 4,
+      "title": "Sửa cấu trúc triển khai trước khi mở rộng dự định",
+      "interpretation": "Khi trách nhiệm không rõ, thông tin không có nơi giữ và quyết định không được theo đến cùng, dự định khó chịu được quy mô lớn hơn. Củng cố vai trò, tiêu chí và cách bàn giao bảo vệ khả năng tạo giá trị lâu dài. Mở thêm hạng mục lúc này chỉ làm nền yếu hơn."
+    },
+    {
+      "position": 5,
+      "title": "Nguồn lực đúng và rõ tự chứng minh qua kết quả",
+      "interpretation": "Một năng lực đáng tin, dữ liệu có căn cứ hoặc cách làm giải quyết đúng điểm nghẽn không cần phô thành tích quá mức. Giá trị của nó hiện ra khi người thực hiện dùng được và kết quả có thể kiểm chứng. Sự hữu ích rõ ràng tạo đồng thuận vững hơn lời hứa lớn."
+    },
+    {
+      "position": 6,
+      "title": "Mở nguồn lực cho nhiều người nhưng giữ trách nhiệm sử dụng",
+      "interpretation": "Khi nền đã vững, tài liệu, dữ liệu và quyền tiếp cận có thể được mở để nhiều người cùng góp sức. Rộng mở không có nghĩa ai cũng tùy ý đổi mục đích hoặc lấy mà không hoàn lại trách nhiệm. Một nguồn chung bền cần người giữ chuẩn và người dùng để lại giá trị."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "2.0"
+  }
+}

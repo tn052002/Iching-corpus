@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Triển khai dự định bằng những bước hiểu rõ hậu quả",
+    "coreMeaning": "Một dự định có thể đưa bạn vào địa hạt chưa quen, phụ thuộc vào người có quyền hoặc tạo ra hậu quả lớn hơn kinh nghiệm hiện tại. Trước khi tiến, hãy hiểu luật chơi, giới hạn nguồn lực và phần trách nhiệm của từng người. Làm đúng quy trình chưa đủ nếu quy trình không phục vụ mục đích thật. Mỗi bước cần có nguyên tắc, căn cứ và người chịu trách nhiệm rõ ràng.",
+    "shadow": "Kế hoạch đầy đủ và cuộc họp đúng thủ tục dễ tạo ảo giác mọi việc đang được kiểm soát. Bạn có thể dùng quy trình để né quyết định, dựa vào quyền hạn để gạt phản biện hoặc tiến tiếp chỉ vì đã công bố kế hoạch. Khi hình thức thay thế phán đoán, rủi ro vẫn lớn lên dưới vẻ ngoài ngăn nắp.",
+    "distilledWisdom": "Một dự định tiến đúng khi mỗi bước có căn cứ, giới hạn và trách nhiệm rõ ràng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu từ phần cốt lõi thay vì gây tiếng vang",
+      "interpretation": "Ở bước đầu, một kết quả nhỏ chứng minh được giả định quan trọng đáng giá hơn màn khởi động lớn. Tập trung vào mục đích, nguồn lực sẵn có và điều cần làm rõ trước tiên giúp dự định bám thực tế. Sự phô trương sớm chỉ làm tăng kỳ vọng trước khi năng lực thực hiện được kiểm chứng."
+    },
+    {
+      "position": 2,
+      "title": "Giữ hướng triển khai thay vì chạy đua quy mô",
+      "interpretation": "Thấy người khác đi nhanh hoặc làm lớn dễ khiến bạn thêm phạm vi không phục vụ mục tiêu. Khi tiêu chí thành công đã rõ, dự định có thể tiến đều mà không phải biến mỗi mốc thành cuộc chứng minh. Sự bình thản giúp nguồn lực được dùng cho việc quan trọng, không cho cuộc đua hình ảnh."
+    },
+    {
+      "position": 3,
+      "title": "Đừng triển khai vượt quá năng lực kiểm soát",
+      "interpretation": "Niềm tin vào ý tưởng không thay thế được kiến thức, nguồn lực và khả năng xử lý hậu quả. Nếu những giả định cốt lõi còn chưa được kiểm chứng, mở rộng chỉ nhân thêm điểm mù. Thừa nhận phần chưa đủ và bổ sung người có năng lực là trách nhiệm với dự định, không phải chùn bước."
+    },
+    {
+      "position": 4,
+      "title": "Tôn trọng rủi ro nhưng vẫn tiến bằng bước kiểm chứng",
+      "interpretation": "Một dự định mới luôn có phần chưa biết; chờ đến khi hết mọi bất định nghĩa là không bao giờ bắt đầu. Hãy nhận diện hậu quả đáng ngại nhất, giới hạn mức cam kết và chọn bước cho phép học thêm trước khi đi xa. Thận trọng có cấu trúc khác với trì hoãn vì sợ sai."
+    },
+    {
+      "position": 5,
+      "title": "Chốt hướng rõ ràng nhưng không gạt bỏ phản biện",
+      "interpretation": "Đến lúc cần quyết định, kéo dài tranh luận cũng làm dự định mất lực. Tuy vậy, người có quyền chốt vẫn phải nghe người nắm dữ liệu và người sẽ thực hiện. Quyết đoán dựa trên căn cứ giúp tập thể tiến; bác bỏ ý kiến trái chiều chỉ khiến rủi ro bị che giấu."
+    },
+    {
+      "position": 6,
+      "title": "Đánh giá dự định bằng cả con đường đã triển khai",
+      "interpretation": "Hoàn thành một mốc chưa nói hết dự định đã được thực hiện tốt hay không. Hãy nhìn lại giả định nào đúng, quyết định nào tạo hệ quả ngoài dự tính và trách nhiệm đã được giữ ra sao. Bài học từ quá trình giúp bước tiếp theo sửa được cách làm, không chỉ thay một mục tiêu mới."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "2.0"
+  }
+}

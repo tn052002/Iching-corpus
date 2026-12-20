@@ -1,0 +1,23 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tạo ảnh hưởng bằng sự lắng nghe có lập trường",
+    "coreMeaning": "Trong công việc, ảnh hưởng không chỉ đến từ chức vị hay một quyết định mạnh. Cách bạn lắng nghe, giữ tiêu chuẩn và kiên trì đưa một ý đúng vào từng cuộc trao đổi có thể làm tập thể thay đổi từ bên trong. Sự mềm mại có giá trị khi giúp người khác tiếp nhận điều cần làm mà bạn vẫn giữ rõ trách nhiệm và hướng đi.",
+    "shadow": "Muốn tránh va chạm dễ khiến bạn đổi ý theo người có tiếng nói gần nhất, nhận mọi phần việc hoặc đồng ý trước khi hiểu hệ quả. Khi sự linh hoạt làm tiêu chuẩn và trách nhiệm liên tục dịch chuyển, đồng nghiệp không còn biết điều gì ở bạn là đáng tin cậy.",
+    "distilledWisdom": "Cách nói có thể mềm, nhưng tiêu chuẩn nghề nghiệp phải đủ rõ để người khác tin cậy."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Lắng nghe đủ rồi, hãy chọn một hướng làm", "interpretation": "Tham khảo nhiều ý kiến giúp quyết định bớt chủ quan, nhưng đổi cách làm sau mỗi phản ứng sẽ khiến công việc không có người chịu trách nhiệm. Khi mục tiêu, tiêu chuẩn và giới hạn đã đủ rõ, bạn cần chọn hướng đi và đứng cùng hệ quả của lựa chọn ấy."},
+    {"position": 2, "title": "Tìm nguyên nhân trong cách việc đang vận hành", "interpretation": "Một kết quả yếu có thể bắt nguồn từ vai trò chồng chéo, thông tin đứt đoạn hoặc tiêu chuẩn không thống nhất. Đừng thay việc tìm hiểu bằng suy đoán về động cơ của đồng nghiệp. Lần theo dữ kiện và cách công việc đi qua từng người sẽ cho thấy chỗ cần sửa thực sự."},
+    {"position": 3, "title": "Đừng nhận mọi yêu cầu để giữ hòa khí", "interpretation": "Liên tục đồng ý khiến phạm vi trách nhiệm nở ra trong khi việc quan trọng mất chỗ. Sự hợp tác chỉ còn hình thức khi bạn không thể nói rõ điều gì vượt khả năng, tiêu chuẩn hoặc quyền hạn của mình. Một lời từ chối có căn cứ bảo vệ cả chất lượng công việc lẫn quan hệ đồng nghiệp."},
+    {"position": 4, "title": "Biến điều đã nghe thành kết quả chung", "interpretation": "Lắng nghe có giá trị khi giúp bạn nối đúng chuyên môn, quyền quyết định và phần việc đang rời rạc. Không cần mọi người đồng ý hoàn toàn mới hành động; cần một cách phối hợp mà trách nhiệm được hiểu và đóng góp được dùng đúng chỗ. Kết quả chung là phép thử của khả năng hợp tác."},
+    {"position": 5, "title": "Thay đổi cách làm phải được theo đến cùng", "interpretation": "Một cách làm mới không kết thúc ở thông báo hay sự đồng thuận ban đầu. Người thực hiện cần hiểu mục đích, có điều kiện làm và biết phản hồi được dùng ra sao. Theo dõi kết quả rồi điều chỉnh phần chưa phù hợp giúp thay đổi đi vào công việc thay vì chỉ tồn tại trên lời nói."},
+    {"position": 6, "title": "Thích nghi quá mức sẽ làm mất năng lực cốt lõi", "interpretation": "Nếu mọi áp lực từ cấp trên, đồng nghiệp hoặc khách hàng đều khiến bạn bỏ tiêu chuẩn và đổi ưu tiên, vị thế nghề nghiệp sẽ dần rỗng. Sự mềm dẻo không còn hữu ích khi bạn mất quyền phân định điều mình chịu trách nhiệm và năng lực nào cần được bảo vệ."}
+  ],
+  "source": {"file": "57-thuan-ton.json", "reflectionQuestionId": 57, "editorialVersion": "2.0"}
+}

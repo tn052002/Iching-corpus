@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hình dung đẹp về nơi đến cần gặp thực tế",
+    "coreMeaning": "Một hành trình được chuẩn bị gọn gàng, cách ăn mặc phù hợp và thái độ lịch thiệp giúp bạn bước vào nơi mới dễ dàng hơn. Hình thức có ích khi nó thể hiện sự tôn trọng và làm rõ điều cần thích nghi. Hình ảnh hấp dẫn về điểm đến không thay thế điều kiện sống, nghĩa vụ và trải nghiệm thực tại đó.",
+    "shadow": "Bạn dễ yêu vẻ ngoài của một nơi, biến chuyến đi thành cách gây ấn tượng hoặc giữ lịch trình đẹp dù thực tế đã khác. Khi hình ảnh quan trọng hơn khả năng thích nghi, bạn có thể xem nhẹ nhu cầu của mình và người đi cùng.",
+    "distilledWisdom": "Đi xa sáng suốt khi vẻ đẹp của hành trình không che điều kiện thật ở nơi đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mang theo điều cần thiết, bớt phần phô bày",
+      "interpretation": "Một hành trình mới không cần nhiều đồ đạc hoặc kế hoạch cầu kỳ để có ý nghĩa. Ưu tiên giấy tờ, nguồn lực, lịch trình và khả năng tự xoay xở tại nơi đến. Sự chuẩn bị giản dị giúp bạn nhẹ hơn và dành chú ý cho điều thực tế đang đòi hỏi."
+    },
+    {
+      "position": 2,
+      "title": "Lịch trình đẹp phải hợp với nơi đến",
+      "interpretation": "Một kế hoạch rõ giúp chuyến đi bớt rối, nhưng nó phải dựa trên điều kiện thật, nhịp sống địa phương và nhu cầu của người liên quan. Nếu chỉ sắp xếp để hành trình trông hoàn hảo, lịch trình sẽ cản khả năng thích nghi. Hình thức cần đi theo thực tế."
+    },
+    {
+      "position": 3,
+      "title": "Đừng biến chuyến đi thành màn chứng minh",
+      "interpretation": "Sự ngưỡng mộ dành cho một điểm đến hoặc cách sống mới có thể khiến bạn cố giữ hình ảnh mọi thứ đều tốt đẹp. Nhưng trải nghiệm thật còn gồm mệt mỏi, khác biệt và phần chưa quen. Thành thật về điều đó giúp bạn điều chỉnh thay vì diễn tiếp."
+    },
+    {
+      "position": 4,
+      "title": "Nơi bình dị chưa chắc thiếu điều đáng quý",
+      "interpretation": "Một điểm đến, chỗ ở hoặc lời đón tiếp không hào nhoáng có thể khiến bạn đánh giá thấp trước khi hiểu. Đừng để vẻ ngoài quen thuộc quyết định toàn bộ lựa chọn. Hãy nhìn vào sự an toàn thực tế, cách người ta đối đãi và khả năng sống phù hợp ở đó."
+    },
+    {
+      "position": 5,
+      "title": "Lời chào giản dị vẫn thể hiện sự tôn trọng",
+      "interpretation": "Khi đến nơi mới, một món quà vừa phải, cách hỏi đúng mực hoặc sự sẵn lòng tuân theo nếp chung đã đủ nói lên thành ý. Cố tạo ấn tượng lớn có thể khiến cả hai phía khó xử. Sự hòa nhập bắt đầu từ tôn trọng, không từ mức phô trương."
+    },
+    {
+      "position": 6,
+      "title": "Thấy nơi đến như nó vốn có",
+      "interpretation": "Khi bỏ bớt kỳ vọng được tô đẹp, bạn mới nhận ra điều gì ở nơi mới thực sự hợp và điều gì không. Không cần bảo vệ lựa chọn chỉ vì đã kể về nó quá hay. Nhìn thẳng trải nghiệm giúp bạn ở lại, điều chỉnh hoặc rời đi bằng căn cứ thật."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "2.0"
+  }
+}

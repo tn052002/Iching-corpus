@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tìm lại phương hướng khi hành trình đã lệch",
+    "coreMeaning": "Một chuyến đi, lần chuyển chỗ ở hoặc khởi đầu nơi mới có thể khác xa hình dung ban đầu. Khi đó, hãy quay về mục đích của việc rời đi và điều kiện thực của nơi đến. Một thay đổi nhỏ về lộ trình, chỗ ở hoặc cách hòa nhập có thể mở lại đường đi. Trở về đúng hướng không nhất thiết là quay lại nơi cũ.",
+    "shadow": "Nỗi nhớ nơi quen thuộc có thể khiến bạn muốn quay lại ngay, còn thể diện có thể buộc bạn tiếp tục một hành trình đã mất mục đích. Cả hai đều dùng cảm xúc thay cho phân định. Một lần bắt đầu lại chỉ có ý nghĩa khi bạn đã hiểu điều gì khiến hướng đi trước không còn phù hợp.",
+    "distilledWisdom": "Quay về mục đích của hành trình trước khi chọn nơi sẽ đến tiếp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chỉnh lộ trình ngay khi vừa nhận ra sai hướng",
+      "interpretation": "Khi lịch trình, chỗ ở hoặc điều kiện nơi đến vừa lộ ra không như dự tính, thay đổi sớm sẽ tránh kéo thêm nhiều sắp xếp đi theo hướng sai. Đừng tiếp tục chỉ vì đã khởi hành. Một bước quay lại để kiểm tra thông tin có thể giữ hành trình gần với mục đích ban đầu."
+    },
+    {
+      "position": 2,
+      "title": "Tìm lại phương hướng từ người hiểu nơi đến",
+      "interpretation": "Khi bỡ ngỡ ở nơi mới, người sống tại đó hoặc người từng trải qua hành trình tương tự có thể giúp bạn phân biệt khác biệt cần thích nghi với điều thật sự không phù hợp. Sự hướng dẫn tốt không làm bạn kém tự chủ. Nó giúp việc điều chỉnh dựa trên hiểu biết thay vì hoang mang."
+    },
+    {
+      "position": 3,
+      "title": "Trục trặc lặp lại cần đổi cách sắp xếp",
+      "interpretation": "Nhiều lần đổi lịch, đổi chỗ hoặc quay lại một chặng không nhất thiết làm hành trình thất bại. Nhưng nếu cùng một thiếu sót về thông tin, nguồn lực hoặc trách nhiệm cứ tái diễn, cần sửa nguyên nhân thay vì tiếp tục xoay xở từng lần. Mỗi lần điều chỉnh phải giúp bạn hiểu nơi đến rõ hơn."
+    },
+    {
+      "position": 4,
+      "title": "Chọn hướng phù hợp dù phải tách khỏi đoàn",
+      "interpretation": "Có lúc mọi người muốn tiếp tục theo lộ trình quen, còn điều kiện của bạn đòi một hướng khác. Số đông không quyết định thay nơi bạn sẽ sống hoặc phần bạn phải tự gánh. Tách khỏi lựa chọn chung cần được cân nhắc rõ, nhưng không nên bị xem là sai chỉ vì bạn đi một mình."
+    },
+    {
+      "position": 5,
+      "title": "Thích nghi thật sự nằm trong nếp sống mới",
+      "interpretation": "Nói rằng mình sẽ hòa nhập chưa đủ nếu cách sống vẫn phớt lờ điều kiện và con người ở nơi đến. Sự trở lại đúng hướng thể hiện qua cách bạn giữ thỏa thuận, học nếp địa phương và chịu trách nhiệm cho lựa chọn rời đi. Một nơi mới chỉ thành chỗ đứng khi hành động hằng ngày đã đổi."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục chỉ vì đã đi quá xa",
+      "interpretation": "Quãng đường, chi phí và công sức đã bỏ ra dễ khiến bạn bám vào một điểm đến không còn phù hợp. Nhưng đi thêm không sửa được mục đích đã mất hoặc điều kiện không còn đứng vững. Muốn tìm lại đường, bạn cần thừa nhận lúc nên đổi nơi, đổi lộ trình hoặc quay về."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "2.0"
+  }
+}

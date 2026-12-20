@@ -1,0 +1,23 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ mình đúng mực khi đến một nơi xa lạ",
+    "coreMeaning": "Đi xa, chuyển chỗ ở hoặc bắt đầu tại một nơi mới đặt bạn vào nếp sống chưa thuộc về mình. Quan sát quy tắc địa phương, giữ giấy tờ và nguồn lực cần thiết, đồng thời tôn trọng người đang giúp mình hòa nhập sẽ tạo phương hướng. Khi chỗ ở còn tạm, sự khiêm nhường và khả năng tự lo đáng tin hơn nhu cầu chứng tỏ mình thích nghi rất nhanh.",
+    "shadow": "Một bất tiện nhỏ, khác biệt văn hóa hoặc cảm giác được chào đón ban đầu dễ làm bạn phản ứng quá mức theo hai hướng: coi thường nơi đến hoặc quá tin rằng mình đã hiểu nó. Cả hai đều có thể phá quan hệ và điểm tựa đang cần. Đi xa không trao quyền cư xử như thể mọi nơi phải vận hành theo thói quen của mình.",
+    "distilledWisdom": "Ở nơi chưa thuộc về mình, tôn trọng là hành trang không thể mượn."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng để bất tiện nhỏ làm hỏng cả hành trình", "interpretation": "Chậm trễ, khác biệt thói quen hoặc một lời nói không như ý dễ khiến người đi xa tranh cãi để bảo vệ mình. Phản ứng với mọi va chạm sẽ tiêu hao khả năng quan sát và hòa nhập. Hãy phân biệt việc thật sự ảnh hưởng quyền lợi, nghĩa vụ với sự lạ lẫm tự nhiên của một nơi chưa quen."},
+    {"position": 2, "title": "Giữ chỗ nghỉ, nguồn lực và liên hệ đáng tin", "interpretation": "Một nơi ở phù hợp, giấy tờ và khoản dùng cần thiết cùng người hiểu địa phương tạo ra điểm tựa cho hành trình. Những điều ấy không bảo đảm mọi việc thuận lợi, nhưng giúp bạn tự lo khi hoàn cảnh thay đổi. Lòng tin với người mới cần được xây bằng thông tin rõ và hành động nhất quán."},
+    {"position": 3, "title": "Đừng xúc phạm nơi đang cho mình nương nhờ", "interpretation": "Xem nhẹ chủ nhà, người địa phương hoặc nếp sống nơi đến có thể làm mất sự hỗ trợ mà tiền bạc không thay thế được. Muốn tự do không có nghĩa được phá quy tắc chung hay đối xử thiếu tôn trọng. Người đi xa tự làm hành trình khó hơn khi đốt những cầu nối đang giúp mình đứng vững."},
+    {"position": 4, "title": "Có chỗ ở vẫn chưa chắc đã thấy thuộc về", "interpretation": "Bạn có thể đã thu xếp nơi ở và phương tiện cần thiết nhưng vẫn chưa tìm được nhịp sống phù hợp. Sự chưa yên không tự chứng minh chuyến đi hay quyết định chuyển nơi là sai. Nó nhắc rằng ổn định vật chất và cảm giác hòa nhập cần thời gian, quan hệ cùng sự hiểu biết khác nhau."},
+    {"position": 5, "title": "Đổi chút tiện nghi để hiểu nơi mình đến", "interpretation": "Hòa nhập thường cần thêm thời gian, vài lần lúng túng và việc từ bỏ một phần thói quen quen thuộc. Những đánh đổi ấy đáng giá khi giúp bạn hiểu nếp sống và tự chủ hơn, nhưng vẫn phải có giới hạn. Chịu mọi bất tiện không phải bằng chứng rằng bạn phù hợp với nơi mới."},
+    {"position": 6, "title": "Đừng để trải nghiệm tốt làm mình mất cảnh giác", "interpretation": "Được đón tiếp hoặc sớm xoay xở được dễ khiến bạn tin mình đã hiểu nơi đến và không còn cần chuẩn bị đường lui. Nếu thái độ tự mãn làm bạn xem nhẹ quy tắc, nghĩa vụ hoặc người từng giúp đỡ, điểm tựa sẽ mất rất nhanh. Một hành trình thuận lúc đầu vẫn cần sự đúng mực đến cuối."}
+  ],
+  "source": {"file": "56-hoa-son-lu.json", "reflectionQuestionId": 56, "editorialVersion": "2.0"}
+}

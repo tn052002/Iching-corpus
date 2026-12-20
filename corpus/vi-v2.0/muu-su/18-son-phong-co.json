@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sửa nền dự định trước khi đẩy nó đi xa hơn",
+    "coreMeaning": "Một dự định có thể mang theo giả định cũ, việc tồn đọng hoặc cách phối hợp đã cho thấy nhiều vết nứt. Nếu chỉ thêm nguồn lực và tốc độ, phần hỏng sẽ lớn theo quy mô. Cần nhìn lại nguyên nhân, sửa điều kiện khiến lỗi lặp và giữ phần mục đích vẫn còn giá trị. Tôn trọng công sức đã bỏ ra không đồng nghĩa tiếp tục một cách triển khai đã mất cơ sở.",
+    "shadow": "Sợ chậm tiến độ hoặc làm mất lòng người khởi xướng dễ khiến bạn vá từng sự cố mà không chạm vào gốc. Chiều ngược lại, hủy toàn bộ để làm lại từ đầu có thể chỉ là phản ứng nóng, bỏ phí hiểu biết và phần việc vẫn dùng được.",
+    "distilledWisdom": "Dự định chỉ đáng đi tiếp khi nền gây ra lỗi cũ đã thực sự được sửa."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận việc cũ cùng những thiếu sót chưa xử lý",
+      "interpretation": "Một dự định được bàn giao thường đi kèm quyết định, cam kết và khoảng trống từ giai đoạn trước. Đừng chỉ tiếp nhận mục tiêu đẹp rồi xem tồn đọng là chuyện của người cũ. Phân biệt phần còn giá trị với phần phải sửa, sau đó nhận trách nhiệm cho cách mình tiếp tục."
+    },
+    {
+      "position": 2,
+      "title": "Sửa kế hoạch mà vẫn giữ người cùng làm",
+      "interpretation": "Nêu ra giả định sai hoặc phần việc yếu có thể chạm vào công sức của người đã dựng kế hoạch. Cần thẳng về bằng chứng và hệ quả, nhưng đừng biến cuộc rà soát thành nơi quy tội. Cách sửa tốt khiến người liên quan còn có thể góp sức vào phương án mới."
+    },
+    {
+      "position": 3,
+      "title": "Đổi mạnh phần hỏng nhưng đừng phá cả kế hoạch",
+      "interpretation": "Khi một phương án đã nhiều lần tạo cùng vấn đề, chỉnh nhẹ tiếp không còn đủ. Hãy thay đúng cơ chế gây lỗi, đồng thời giữ mục tiêu, dữ kiện và năng lực vẫn hữu ích. Quyết đoán không nằm ở quy mô thay đổi; nó nằm ở việc chạm đúng nguyên nhân."
+    },
+    {
+      "position": 4,
+      "title": "Đừng dung túng điểm nghẽn chỉ vì đã quen",
+      "interpretation": "Một trách nhiệm không người nhận, điều kiện luôn thiếu hoặc quyết định cứ bị né sẽ tiếp tục kéo dự định xuống. Việc cả nhóm đã học cách sống chung với nó không biến nó thành bình thường. Trì hoãn sửa gốc chỉ làm chi phí và cam kết tích tụ khó rút hơn."
+    },
+    {
+      "position": 5,
+      "title": "Khôi phục nền tảng để dự định tạo giá trị thật",
+      "interpretation": "Một cuộc sửa chữa tốt làm rõ mục tiêu, vai trò, tiêu chí và cách phát hiện sai lệch sớm hơn. Khi nguyên nhân cũ được xử lý, phần công sức trước đây mới có cơ hội sinh giá trị thay vì tiếp tục thành món nợ. Kế hoạch lấy lại sức sống bằng cấu trúc đáng tin, không bằng khí thế."
+    },
+    {
+      "position": 6,
+      "title": "Dừng dự định không xóa nghĩa vụ bàn giao",
+      "interpretation": "Có kế hoạch không còn đáng tiếp tục dù từng mang nhiều kỳ vọng. Dừng hoặc rời vai có thể là lựa chọn có trách nhiệm, miễn là bạn không bỏ lại cam kết, thông tin và hậu quả cho người khác tự gánh. Khép việc rõ ràng cũng là một phần của sửa sai."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "2.0"
+  }
+}

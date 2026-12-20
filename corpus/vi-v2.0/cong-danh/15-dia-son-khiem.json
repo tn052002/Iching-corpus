@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Năng lực thật không cần đứng trên người khác",
+    "coreMeaning": "Khiêm nhường trong công việc là biết rõ mình làm được gì, còn thiếu gì và đang chịu trách nhiệm đến đâu. Bạn không cần hạ thấp đóng góp để tôn trọng đồng nghiệp, cũng không cần phô vị thế để bảo vệ giá trị của mình. Người đặt năng lực đúng chỗ thường học nhanh hơn, phối hợp tốt hơn và dùng ảnh hưởng cho chất lượng công việc chung.",
+    "shadow": "Tự nhận phần nhỏ hơn khả năng, né ghi nhận hoặc im lặng trước sai lệch không phải khiêm nhường. Ở chiều ngược lại, thành tích và chức vị dễ khiến bạn xem kinh nghiệm cũ như bằng chứng mình luôn đúng. Cả hai đều làm năng lực rời khỏi trách nhiệm thực tế.",
+    "distilledWisdom": "Đứng đúng chỗ nghĩa là không phô mình, cũng không xóa mình khỏi công việc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đủ kinh nghiệm thì hỏi trước khi nhận việc lớn",
+      "interpretation": "Một trách nhiệm mới có thể vượt phần bạn đã từng xử lý. Thừa nhận chỗ chưa biết giúp bạn tìm đúng người hỗ trợ, làm rõ tiêu chuẩn và chuẩn bị nền cần thiết. Giấu sự thiếu kinh nghiệm để giữ hình ảnh chỉ khiến sai sót xuất hiện khi cái giá đã lớn hơn."
+    },
+    {
+      "position": 2,
+      "title": "Được ghi nhận mà không sống lệ thuộc vào lời khen",
+      "interpretation": "Kết quả tốt khiến năng lực của bạn được chú ý và có thể mở thêm trách nhiệm. Hãy nhận sự ghi nhận đúng với đóng góp, nhưng đừng để nhu cầu được tán thưởng quyết định việc nào đáng làm. Uy tín bền đến từ chất lượng lặp lại, không từ việc liên tục chứng minh mình quan trọng."
+    },
+    {
+      "position": 3,
+      "title": "Thành tích cũ không bảo đảm quyết định mới luôn đúng",
+      "interpretation": "Một lần làm tốt chứng minh năng lực trong tình thế đã qua, không trao quyền miễn sai cho những việc về sau. Khi kinh nghiệm biến thành lý do gạt bỏ phản biện, thành tựu bắt đầu cản trở chính người tạo ra nó. Giữ tiêu chuẩn kiểm chứng ngay cả khi bạn đang có uy tín."
+    },
+    {
+      "position": 4,
+      "title": "Sự khiêm nhường phải thấy được trong cách phối hợp",
+      "interpretation": "Nói rằng mình tôn trọng tập thể chưa đủ nếu bạn vẫn cắt lời, giữ công hoặc chỉ nghe người có chức vị. Cách bạn chia phần ghi nhận, sửa sai và đón ý kiến từ người gần công việc nhất mới cho thấy phẩm chất thật. Khiêm nhường là hành vi có thể quan sát được."
+    },
+    {
+      "position": 5,
+      "title": "Giữ thái độ đúng mực nhưng đừng né quyết định khó",
+      "interpretation": "Gần gũi và ít phô quyền không có nghĩa bỏ qua việc làm kém chất lượng hay hành vi gây hại cho tập thể. Nếu bạn tránh phân định chỉ để được yêu mến, sự mềm mỏng đã thành thiếu trách nhiệm. Dùng thẩm quyền đúng mức để bảo vệ tiêu chuẩn, không để nuôi cái tôi."
+    },
+    {
+      "position": 6,
+      "title": "Muốn sửa tập thể, hãy bắt đầu từ phần mình quản",
+      "interpretation": "Khi công việc chung lệch hướng, đổ hết lỗi cho cấp trên, đồng nghiệp hoặc hoàn cảnh sẽ che khuất phần bạn có thể chỉnh. Hãy rà lại quyết định, cam kết và cách phối hợp thuộc trách nhiệm của mình trước. Sự thay đổi có sức nặng khi người đề nghị cũng chịu sửa phần do mình tạo ra."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng uy tín giữa một khởi đầu còn ngổn ngang",
+    "coreMeaning": "Một vai trò, dự án hay chặng nghề nghiệp mới thường bắt đầu khi kỳ vọng chưa rõ, cách phối hợp chưa thành nếp và năng lực cần thiết chưa đủ. Những vướng mắc đầu tiên chưa nói rằng bạn chọn sai. Chúng cho thấy phần nền nào phải được dựng trước: trách nhiệm, tiêu chuẩn làm việc, người hỗ trợ và một kết quả vừa sức để kiểm chứng hướng đi.",
+    "shadow": "Áp lực chứng minh mình dễ đẩy bạn sang hai cực: nhận mọi việc để tạo dấu ấn, hoặc chuẩn bị mãi vì sợ lộ phần chưa biết. Cả hai đều làm uy tín suy yếu. Điều đáng nhìn không phải công việc có khó hay không, mà khó khăn ấy có đang được chuyển thành năng lực và cách làm rõ ràng hơn hay không.",
+    "distilledWisdom": "Khó lúc bắt đầu là dữ liệu để dựng nghề, không phải lý do để lao mù quáng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ trách nhiệm trước khi chạy theo tiến độ",
+      "interpretation": "Khi phần việc, quyền quyết định và tiêu chuẩn hoàn thành còn mơ hồ, làm nhanh chỉ tạo thêm việc sửa. Chậm lại để xác định ai chịu trách nhiệm điều gì và kết quả nào được xem là đạt. Một nền vận hành rõ giúp bạn tạo uy tín bằng sự đáng tin, không bằng vẻ bận rộn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng nhận một vị trí chỉ vì nó đến đúng lúc",
+      "interpretation": "Một chức danh, dự án hay lời mời hợp tác có thể giải quyết sự sốt ruột trước mắt nhưng buộc bạn rời khỏi hướng phát triển quan trọng hơn. Hãy nhìn vào trách nhiệm thực, quyền hạn và điều phải từ bỏ. Cơ hội xuất hiện sớm chưa chắc là cơ hội phù hợp để cam kết."
+    },
+    {
+      "position": 3,
+      "title": "Thiếu hiểu biết, đừng cố tiến sâu bằng danh dự",
+      "interpretation": "Một lĩnh vực mới không trở nên dễ hơn chỉ vì bạn ngại thừa nhận mình chưa biết. Khi thiếu thông tin, kinh nghiệm và người chỉ dẫn, cố giữ hình ảnh dễ dẫn đến quyết định làm tổn hại cả công việc lẫn uy tín. Dừng để học đúng phần còn thiếu là bảo vệ đường dài."
+    },
+    {
+      "position": 4,
+      "title": "Tìm người bổ sung đúng phần bạn còn thiếu",
+      "interpretation": "Công việc đình trệ vì thiếu chuyên môn khác với đình trệ vì thiếu quyết tâm. Nếu điểm nghẽn nằm ngoài năng lực hiện tại, một cố vấn, cộng sự hay người hiểu hệ thống có thể giúp mở đường. Hợp tác tốt cần vai trò rõ và mục tiêu chung, không chỉ là tìm người gánh hộ khó khăn."
+    },
+    {
+      "position": 5,
+      "title": "Hoàn thành một kết quả nhỏ trước khi mở rộng vai trò",
+      "interpretation": "Khi nguồn lực và ảnh hưởng còn hạn chế, ôm một phạm vi lớn dễ tạo nhiều lời hứa hơn thành quả. Chọn một phần việc quan trọng, làm đến nơi đến chốn và dùng kết quả thật để điều chỉnh cách làm. Năng lực được tin cậy thường lớn lên từ những lần giao việc vừa sức nhưng hoàn tất chắc chắn."
+    },
+    {
+      "position": 6,
+      "title": "Nỗ lực kéo dài mà không tiến triển cần được xem lại",
+      "interpretation": "Nếu cùng một trở ngại lặp lại dù đã bỏ nhiều công sức, vấn đề có thể nằm ở mục tiêu, phương pháp hoặc chính vai trò đang đảm nhận. Đừng giữ một hướng nghề nghiệp chỉ để chứng minh lựa chọn trước đây là đúng. Thay cách đi đúng lúc bảo toàn năng lực cho công việc còn giá trị."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "2.0"
+  }
+}

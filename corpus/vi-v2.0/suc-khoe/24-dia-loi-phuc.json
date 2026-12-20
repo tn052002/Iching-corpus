@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trở lại nhịp sống phù hợp với sức mình",
+    "coreMeaning": "Khi ăn, ngủ, vận động hoặc nghỉ ngơi đã lệch khỏi nhu cầu thực, đừng chờ một cuộc thay đổi lớn mới bắt đầu. Một giờ nghỉ được giữ lại, một giới hạn công việc được nói rõ hoặc một nếp sinh hoạt có thể lặp lại là bước trở về. Mục tiêu không phải sống lại thời kỳ sung sức cũ, mà là tìm nhịp phù hợp với điều kiện hiện tại.",
+    "shadow": "Nôn nóng lấy lại phong độ dễ khiến bạn đặt một khuôn sinh hoạt quá nghiêm, rồi tự trách khi không duy trì được. Nếu mức tải và nhu cầu hồi sức không thay đổi, quyết tâm mới sẽ sớm quay về vòng cố sức cũ. Chăm sóc bản thân không phải cuộc chuộc lỗi.",
+    "distilledWisdom": "Một nhịp sống tốt là nhịp bạn có thể quay lại và duy trì."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra quá tải sớm thì chỉnh nhịp sớm",
+      "interpretation": "Khi giờ ngủ bắt đầu bị lấn, khoảng nghỉ liên tục biến mất hoặc mức căng thẳng khiến sinh hoạt xáo trộn, điều chỉnh sớm sẽ dễ hơn chờ đến lúc mọi thứ rối hẳn. Bớt một cam kết hoặc lấy lại một khoảng hồi sức là sửa hướng, không phải dấu hiệu yếu đi."
+    },
+    {
+      "position": 2,
+      "title": "Trở lại nếp chăm sóc khiến bạn vững hơn",
+      "interpretation": "Một nếp tốt không cần bắt đầu từ sự xấu hổ vì đã bỏ dở. Hãy nhớ điều từng giúp bạn ngủ, nghỉ, vận động và làm việc cân bằng hơn, rồi chọn phần còn phù hợp hiện tại. Phản hồi có căn cứ có thể giúp bạn phân biệt một nhu cầu thật với áp lực phải sống theo hình mẫu."
+    },
+    {
+      "position": 3,
+      "title": "Nhiều lần bỏ dở vẫn cần tìm nguyên nhân",
+      "interpretation": "Quay lại một nếp sinh hoạt sau nhiều lần gián đoạn vẫn có giá trị. Nhưng nếu mục tiêu luôn vượt quá thời gian, mức tải hoặc khả năng duy trì, ý chí đơn thuần không phá được vòng lặp. Mỗi lần bắt đầu lại nên giúp bạn hiểu rõ hơn giới hạn nào cần tôn trọng và điều kiện nào phải đổi."
+    },
+    {
+      "position": 4,
+      "title": "Đừng lấy sức chịu đựng của số đông làm chuẩn",
+      "interpretation": "Người xung quanh có thể quen với thiếu ngủ, làm việc liên tục hoặc xem nghỉ ngơi là lười biếng. Điều đó không cho biết nhịp ấy có phù hợp với bạn. Chọn trở lại giới hạn của mình đôi khi khiến bạn khác đám đông, nhưng giúp đời sống dựa trên dữ kiện thật thay vì áp lực so sánh."
+    },
+    {
+      "position": 5,
+      "title": "Sự thay đổi thể hiện trong nếp sống hằng ngày",
+      "interpretation": "Một quyết tâm chăm sóc bản thân chỉ thành thật khi lịch sống bắt đầu dành chỗ cho ăn, ngủ, vận động và hồi sức. Không cần chứng minh bằng cường độ cao hay một chuỗi hoàn hảo. Việc đều đặn tôn trọng sức mình đáng tin hơn lời hứa sẽ không bao giờ chệch nhịp nữa."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cố giữ nhịp sống đã không còn phù hợp",
+      "interpretation": "Một lịch sinh hoạt từng hiệu quả có thể trở thành gánh nặng khi điều kiện sống thay đổi. Bám vào nó để chứng minh mình vẫn như trước dễ khiến bạn bỏ qua nhu cầu hiện tại. Muốn tìm đường trở lại, trước hết phải thừa nhận nhịp cũ không còn là thước đo duy nhất."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "2.0"
+  }
+}

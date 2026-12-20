@@ -1,0 +1,51 @@
+{
+  "number": 44,
+  "name": "Thiên Phong Cấu",
+  "shortName": "Cấu",
+  "chineseName": "姤",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để cơ hội bất ngờ chiếm cả dự định",
+    "coreMeaning": "Một người, nguồn lực hay hướng đi mới có thể xuất hiện và làm dự định phong phú hơn. Trước khi đưa nó vào phần cốt lõi, cần biết nó giải quyết vấn đề gì, đòi hỏi quyền quyết nào và tạo thêm sự lệ thuộc ra sao. Điều mới đáng nhận khi phục vụ mục tiêu thật của kế hoạch, không khi sức hút ban đầu khiến mọi phần khác phải chạy theo.",
+    "shadow": "Một đề nghị đến đúng lúc bế tắc dễ được xem như lời giải cho toàn bộ dự định. Bạn có thể mở phạm vi, đổi người cùng làm hoặc cam kết nguồn lực trước khi kiểm chứng điều kiện. Khi yếu tố mới nắm quá nhiều vai trò quá sớm, kế hoạch sẽ khó rút lui nếu kỳ vọng không thành.",
+    "distilledWisdom": "Cơ hội chỉ nên đi sâu vào dự định sau khi vai trò và giới hạn của nó đã rõ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chặn thay đổi nhỏ trước khi nó khóa kế hoạch",
+      "interpretation": "Một lần nới phạm vi, bỏ qua quyền quyết hay nhận thêm phần việc ngoài mục tiêu dễ tạo chuỗi lệ thuộc khó tháo. Làm rõ giới hạn ngay khi thay đổi còn nhỏ giúp kế hoạch giữ được hướng và quyền lựa chọn. Ngoại lệ chưa được gọi tên thường trở thành cấu trúc mới mà không ai chủ động chọn."
+    },
+    {
+      "position": 2,
+      "title": "Thử yếu tố mới trong phạm vi được kiểm soát",
+      "interpretation": "Một cộng sự, cách làm hay nguồn lực mới cần được kiểm chứng ở phần việc rõ trước khi lan ra toàn bộ dự định. Giữ vòng thử hẹp giúp thấy năng lực, chi phí phối hợp và điều kiện thành công. Thu hút quá nhiều người quá sớm dễ làm kỳ vọng lớn nhanh hơn bằng chứng."
+    },
+    {
+      "position": 3,
+      "title": "Khoan tiến khi đề nghị mới tạo thế giằng co",
+      "interpretation": "Một hướng đi có thể rất hấp dẫn nhưng không hòa được với nguồn lực, mục tiêu hoặc cam kết đã có. Khi nhận thì vướng mà bỏ lại tiếc, đừng giải tỏa lưỡng lự bằng một bước khó quay lại. Xác định phần nào phải giữ và điều gì có thể thử trước khi đổi trục kế hoạch."
+    },
+    {
+      "position": 4,
+      "title": "Cộng sự bị bỏ quên không trở lại vì thúc ép",
+      "interpretation": "Một người cùng làm hoặc cơ hội hợp tác có thể rời đi khi đóng góp của họ không được chăm sóc và quyền lợi bị xem là đương nhiên. Đến lúc kế hoạch thiếu họ, gây áp lực để kéo lại chỉ làm lộ thêm sự lệch vai. Hãy nhìn đúng phần phối hợp đã hỏng trước khi tìm cách thay thế."
+    },
+    {
+      "position": 5,
+      "title": "Giữ chất lượng để đón điều kiện đúng thời",
+      "interpretation": "Bạn không thể ra lệnh cho đúng người, đúng nguồn lực hay đúng hoàn cảnh xuất hiện theo lịch kế hoạch. Điều có thể chuẩn bị là mục tiêu rõ, phần việc có chất lượng và cách phối hợp đáng tin. Khi điều kiện bất ngờ đến, nền ấy giúp nhận ra giá trị của nó mà không đánh mất quyền phân định."
+    },
+    {
+      "position": 6,
+      "title": "Khép hợp tác khi mọi tiếp xúc chỉ còn va chạm",
+      "interpretation": "Có những lần phối hợp đã tới lúc mỗi trao đổi đều thành tranh quyền và không bên nào còn nghe được mục tiêu chung. Nếu không còn nền để tiếp tục, hãy chốt phạm vi, bàn giao và nghĩa vụ còn lại mà không biến việc dừng thành cuộc kết tội. Một dự định không cần giữ mọi cuộc gặp để chứng minh mình đúng."
+    }
+  ],
+  "source": {
+    "file": "44-thien-phong-cau.json",
+    "reflectionQuestionId": 44,
+    "editorialVersion": "2.0"
+  }
+}

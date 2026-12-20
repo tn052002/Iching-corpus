@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học tiến lên để hiểu sâu hơn, không chỉ để được khen",
+    "coreMeaning": "Khi công sức học tập bắt đầu được nhìn thấy, bạn có cơ hội nhận bài khó hơn, trình bày điều đã hiểu và giúp người khác cùng tiến. Thành tích là một dấu hiệu, không phải toàn bộ năng lực. Hãy dùng sự tự tin mới có để kiểm chứng kiến thức, đón phản biện và đưa điều đã học vào thực hành. Tiến bộ đáng giá làm hiểu biết hữu dụng hơn thay vì chỉ làm hồ sơ đẹp hơn.",
+    "shadow": "Lời khen và kết quả tốt dễ khiến bạn học để giữ vị trí người giỏi. Bạn có thể giấu điều chưa biết, tích lũy chứng nhận hoặc tránh bài có nguy cơ làm mình lúng túng. Khi hình ảnh hiểu biết quan trọng hơn khả năng sửa sai, thành tích vẫn tăng nhưng việc học thực chất đã chậm lại.",
+    "distilledWisdom": "Thành tích tốt nhất mở đường cho thử thách và đóng góp lớn hơn, không đóng việc học lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa được ghi nhận, đừng học chỉ để gây ấn tượng",
+      "interpretation": "Một bài làm chưa được đánh giá đúng hoặc kết quả chưa phản ánh công sức dễ khiến bạn chạy theo cách thể hiện nổi bật hơn. Đừng bỏ phần căn bản, sao chép vẻ hiểu biết hay chọn bài chỉ để khoe điểm mạnh. Tiếp tục kiểm chứng điều mình biết và tìm phản hồi có căn cứ sẽ giữ hướng học không lệ thuộc vào sự chú ý nhất thời."
+    },
+    {
+      "position": 2,
+      "title": "Lo mình chưa đủ giỏi vẫn có thể tiếp tục học",
+      "interpretation": "Bước sang phần khó hơn thường làm lộ cảm giác bất an, kể cả khi bạn đã có tiến bộ. Không cần che nỗi lo bằng việc học quá mức hoặc né mọi lần kiểm tra. Giữ phương pháp, hỏi người hướng dẫn và học cùng người đáng tin giúp bạn biến bất an thành thông tin về phần cần củng cố thay vì để nó quyết định khả năng của mình."
+    },
+    {
+      "position": 3,
+      "title": "Năng lực được tin nhờ làm được, không nhờ danh xưng",
+      "interpretation": "Điểm số hay chứng chỉ cho biết một phần quá trình, nhưng lòng tin học thuật đến từ khả năng giải thích, vận dụng và thừa nhận giới hạn điều mình biết. Khi người cùng học dám hỏi, góp ý và dựa vào phần bạn làm thật, hiểu biết đã có nền chung. Danh xưng lúc ấy chỉ gọi tên một năng lực đã được kiểm chứng."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tích lũy chứng nhận để che nỗi sợ tụt lại",
+      "interpretation": "Học thêm liên tục có thể xuất phát từ tò mò, nhưng cũng có thể là cách giữ cảm giác hơn người. Nếu mỗi khóa mới chỉ làm hồ sơ dày lên mà không tăng khả năng hiểu và làm, thành tích đang nuôi bất an. Chọn phần kiến thức phục vụ một năng lực thật giúp bạn thoát cuộc sưu tập danh hiệu không có điểm dừng."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để điểm số kéo việc học khỏi mục tiêu thật",
+      "interpretation": "Một kết quả cao hay thấp đều có thông tin, nhưng không nên một mình quyết định bạn học gì và học vì sao. Đừng bỏ qua lỗi được chỉ ra, cũng đừng để một lần đánh giá xóa sạch hiểu biết đã gây dựng. Khi mục tiêu là làm chủ kiến thức, bạn có thể nhận cả khen lẫn chê mà vẫn giữ hướng đi sáng rõ."
+    },
+    {
+      "position": 6,
+      "title": "Dùng hiểu biết để giải quyết phần mình còn yếu",
+      "interpretation": "Khi đã học được nhiều, sức hiểu nên quay lại xử lý những lỗ hổng và việc khó thuộc mục tiêu hiện tại. Đừng dùng lợi thế để thắng mọi cuộc tranh luận hoặc mở thêm lĩnh vực chỉ nhằm giữ hình ảnh tiến nhanh. Trình độ trưởng thành khi giúp bạn làm rõ vấn đề, hoàn tất điều đang học và chia sẻ kiến thức đúng phạm vi."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "2.0"
+  }
+}

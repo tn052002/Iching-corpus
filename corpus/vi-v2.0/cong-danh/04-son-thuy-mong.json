@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dám nhận phần chưa biết để làm nghề vững hơn",
+    "coreMeaning": "Một vai trò mới hoặc phần việc chưa quen luôn có khoảng trống về kiến thức, kinh nghiệm và cách vận hành. Thừa nhận khoảng trống ấy không làm giảm uy tín; nó giúp bạn hỏi đúng, học đúng và tránh biến một lỗi có thể sửa thành hậu quả lớn. Năng lực nghề nghiệp trưởng thành khi bạn biết phần nào tự quyết được và phần nào cần thêm chỉ dẫn.",
+    "shadow": "Sợ bị xem là yếu dễ khiến bạn giấu điều chưa hiểu, chỉ nghe ý kiến củng cố cách làm cũ hoặc nhận trách nhiệm vượt quá khả năng hiện tại. Khi hình ảnh quan trọng hơn sự thật, sai sót không còn là cơ hội học mà trở thành điều phải che đậy. Uy tín suy nhanh nhất từ sự tự tin không có căn cứ.",
+    "distilledWisdom": "Người đáng tin không phải người biết hết, mà là người biết lúc nào cần học thêm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kỷ luật nghề nghiệp phải giúp người ta sửa được lỗi",
+      "interpretation": "Tiêu chuẩn, phản hồi và giới hạn trách nhiệm cần đủ rõ để một sai sót dẫn đến hiểu biết tốt hơn. Nếu mọi lỗi đều bị dùng để làm nhục hoặc đe dọa, người làm việc sẽ học cách che giấu thay vì trưởng thành. Sự nghiêm túc có giá trị khi nó làm năng lực và trách nhiệm cùng tăng lên."
+    },
+    {
+      "position": 2,
+      "title": "Trao cơ hội đi cùng kỳ vọng và trách nhiệm vừa sức",
+      "interpretation": "Người mới chưa thành thạo không cần bị loại bỏ, nhưng cũng không nên được giao việc rồi bỏ mặc. Sự nâng đỡ đúng đắn cho họ thời gian học, phản hồi cụ thể và một phạm vi đủ để tự chịu trách nhiệm. Bao dung trong công việc là giúp người khác lớn lên, không phải hạ chuẩn vô thời hạn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để chức vị hấp dẫn lấy mất quyền tự xét",
+      "interpretation": "Một chức danh, người có ảnh hưởng hoặc cơ hội được công nhận dễ khiến bạn nhận lời trước khi hiểu trách nhiệm thật. Khi lợi thế bên ngoài làm mình ngại đặt câu hỏi, bạn đang giao quyền định hướng nghề nghiệp cho sức hút ấy. Điều đáng nhận phải chịu được sự xem xét tỉnh táo."
+    },
+    {
+      "position": 4,
+      "title": "Kinh nghiệm cũ có thể trở thành nơi nghề nghiệp mắc kẹt",
+      "interpretation": "Từng làm tốt một cách không có nghĩa cách ấy còn đúng trong vai trò hoặc hoàn cảnh mới. Nếu bạn gạt mọi phản hồi chỉ vì nó trái với kinh nghiệm quen thuộc, chính vốn nghề đã có sẽ giới hạn bước tiếp theo. Không ai bổ sung được điều bạn quyết không tiếp nhận."
+    },
+    {
+      "position": 5,
+      "title": "Càng có vị thế càng cần giữ khả năng học hỏi",
+      "interpretation": "Thâm niên và chức trách không xóa những phần bạn chưa biết. Việc hỏi người hiểu hơn, nhận phản hồi hoặc sửa một nhận định sai cho thấy bạn đặt chất lượng công việc cao hơn nhu cầu giữ hình ảnh. Sự khiêm nhường như vậy làm uy tín có nền, vì người khác biết sự thật được phép đi trước cái tôi."
+    },
+    {
+      "position": 6,
+      "title": "Ngăn cách làm gây hại mà không trừng phạt bất đồng",
+      "interpretation": "Khi một hành vi làm tổn hại công việc hoặc người khác, trách nhiệm quản lý đòi hỏi giới hạn và hậu quả rõ ràng. Nhưng nếu mọi ý kiến trái chiều đều bị coi là chống đối, sự nghiêm khắc biến thành bảo vệ quyền lực. Hãy chặn điều gây hại, không chặn khả năng nói thật và sửa sai."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "2.0"
+  }
+}

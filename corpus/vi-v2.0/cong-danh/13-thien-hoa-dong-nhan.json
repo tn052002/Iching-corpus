@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng làm việc lớn mà không đòi mọi người giống nhau",
+    "coreMeaning": "Một tập thể mạnh không được tạo nên từ những người luôn đồng ý, mà từ những người khác năng lực và góc nhìn vẫn cùng giữ một mục tiêu chính đáng. Hợp tác có giá trị khi tiêu chuẩn công việc đứng cao hơn quan hệ riêng, tiếng nói khác biệt được xem xét và trách nhiệm được chia rõ. Bạn không cần hòa vào số đông để đóng góp, nhưng phải cho người khác thấy điều chung mình đang phục vụ.",
+    "shadow": "Tinh thần đồng đội dễ bị dùng để che cho phe nhóm, sự thiên vị hoặc yêu cầu phục tùng. Khi bất đồng bị xem là thiếu trung thành, người có năng lực sẽ im tiếng còn quyết định kém được bảo vệ bởi quan hệ. Một đội ngũ trông rất đoàn kết vẫn có thể đang cùng nhau tránh sự thật.",
+    "distilledWisdom": "Uy tín chung lớn lên khi khác biệt cùng phục vụ một tiêu chuẩn công việc rõ ràng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mở rộng hợp tác ra ngoài nhóm quen thuộc",
+      "interpretation": "Đừng chỉ giao việc cho người có cách nghĩ giống bạn. Một đồng nghiệp mới, một bộ phận khác hoặc người ít được chú ý có thể mang đến năng lực còn thiếu. Cởi mở không có nghĩa giao trách nhiệm thiếu căn cứ; sự hợp tác tốt bắt đầu bằng mục tiêu, năng lực và giới hạn được nhìn rõ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng biến đồng đội thành một phe khép kín",
+      "interpretation": "Khi cơ hội, thông tin và sự công nhận chỉ chạy trong nhóm thân quen, tinh thần đồng đội đã thành thiên vị. Người phù hợp bị gạt ra ngoài, còn sai sót của người cùng phe khó được nói thẳng. Mục tiêu nghề nghiệp chung phải lớn hơn lòng trung thành với một vòng quan hệ."
+    },
+    {
+      "position": 3,
+      "title": "Nghi kỵ khiến năng lực bị dùng để phòng thủ",
+      "interpretation": "Nếu mọi đề xuất đều bị đọc như một cuộc tranh quyền, bạn sẽ giữ thông tin, đề phòng đồng nghiệp và tích lũy ảnh hưởng thay vì giải quyết công việc. Một đội ngũ có nhiều người giỏi vẫn tê liệt khi ai cũng chuẩn bị chống nhau. Hợp tác chỉ trở lại khi ý định được kiểm chứng bằng hành vi, không bằng suy đoán."
+    },
+    {
+      "position": 4,
+      "title": "Dừng cuộc tranh vị thế không phục vụ công việc",
+      "interpretation": "Bạn có thể đủ quyền hoặc đủ lý lẽ để đẩy một cuộc đối đầu đến cùng, nhưng thắng không đồng nghĩa công việc tốt hơn. Khi cái giá là mất phối hợp, kéo dài chia rẽ hoặc làm mục tiêu chung lệch hướng, biết dừng là bản lĩnh nghề nghiệp chứ không phải yếu thế."
+    },
+    {
+      "position": 5,
+      "title": "Khôi phục phối hợp bằng mục tiêu có thể cùng giữ",
+      "interpretation": "Những người từng hiểu lầm hoặc bị chia cách vẫn có thể làm việc lại khi cùng nhận ra điều quan trọng hơn khác biệt cá nhân. Sự đoàn kết không đến từ một lời kêu gọi cảm tính; nó cần trách nhiệm rõ, hành vi đáng tin và một mục tiêu mà các bên thực sự chấp nhận."
+    },
+    {
+      "position": 6,
+      "title": "Giữ quan hệ nghề nghiệp mà không cưỡng cầu thân thiết",
+      "interpretation": "Không phải đồng nghiệp nào cũng cần trở thành người cùng chí hướng sâu sắc. Có những quan hệ chỉ cần tôn trọng vai trò, phối hợp đúng việc và không biến khác biệt thành thù địch. Khoảng cách phù hợp giúp công việc tiếp tục mà không buộc ai giả vờ đồng thuận hoặc gần gũi."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "2.0"
+  }
+}

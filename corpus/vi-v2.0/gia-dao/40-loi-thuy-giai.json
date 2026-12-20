@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhà bớt căng, cùng sửa nếp từng gây rối",
+    "coreMeaning": "Khi một chuyện trong nhà vừa được tháo gỡ, đừng chỉ mừng vì không khí đã yên. Đây là lúc phân lại trách nhiệm, sửa cách trao đổi và bỏ những vai trò khiến một người phải gánh quá lâu. Gia đạo thật sự nhẹ hơn khi nếp sống mới giúp mọi người cùng chịu phần của mình, thay vì chỉ chờ người hòa giải tiếp tục giữ mọi thứ ổn định.",
+    "shadow": "Hòa khí bề mặt dễ che việc cũ vẫn chưa được xử lý. Nếu cả nhà trở lại đúng cách phân việc, im lặng hoặc thiên vị từng tạo ra căng thẳng, sự yên ổn chỉ là quãng nghỉ trước một vòng bất mãn khác.",
+    "distilledWisdom": "Nhà yên bền khi nguyên nhân được sửa, không chỉ khi tiếng cãi ngừng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhà vừa yên, đừng vội xáo lại nếp sống",
+      "interpretation": "Sau một giai đoạn rối ren, thêm quy tắc lớn hoặc ép mọi người chốt ngay chuyện dài hạn có thể làm căng thẳng trở lại. Trước hết hãy giữ những sinh hoạt căn bản và hoàn tất phần còn dang dở. Một thời gian bình thường giúp cả nhà nhìn rõ điều gì thực sự cần thay đổi."
+    },
+    {
+      "position": 2,
+      "title": "Xử lý đúng nguồn gây bất hòa trong nhà",
+      "interpretation": "Việc chung bị bỏ, lời hứa lặp lại không giữ hoặc quyền quyết định lệch về một phía cần được gọi đúng tên. Đừng lôi chuyện cũ không liên quan hay chọn một người làm nơi trút lỗi. Sự công bằng giúp gia đình sửa nếp gây rối mà không tạo thêm vết chia phe."
+    },
+    {
+      "position": 3,
+      "title": "Vai vế cao phải gánh trách nhiệm tương xứng",
+      "interpretation": "Tuổi tác, thu nhập hoặc tiếng nói lớn hơn không cho phép một người hưởng phần thuận lợi rồi đẩy việc khó sang người khác. Khi đặc quyền không đi cùng trách nhiệm, sự kính trọng sẽ mòn dần. Ảnh hưởng trong nhà chỉ bền khi người có quyền cũng sống đúng phần mình đòi hỏi."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ thói quen nhỏ đang cản lòng tin lớn",
+      "interpretation": "Một cách giấu chuyện, bênh người quen hoặc can thiệp quá sâu có thể tưởng là nhỏ nhưng khiến người thân không dám tin nhau. Buông thói quen ấy mở đường cho trách nhiệm được trao đúng người. Lòng tin trong nhà lớn lên khi sự quan tâm không còn đồng nghĩa với kiểm soát."
+    },
+    {
+      "position": 5,
+      "title": "Người có tiếng nói cần sửa mình trước",
+      "interpretation": "Yêu cầu người thân thay đổi sẽ thiếu sức nặng nếu người có ảnh hưởng vẫn giữ cách nói, phân việc hoặc thiên vị từng gây tổn thương. Hãy sửa điều thuộc quyền mình và giữ cách mới đủ lâu để mọi người nhận ra. Nếp nhà đổi từ hành vi được sống, không từ lời răn."
+    },
+    {
+      "position": 6,
+      "title": "Khép lại nguyên nhân cuối khiến bất hòa quay lại",
+      "interpretation": "Một trách nhiệm chưa phân, một lời hứa chưa xử lý hoặc một cách can thiệp vẫn tiếp diễn có thể kéo cả nhà về vòng căng thẳng cũ. Hãy giải quyết phần còn khả năng gây rối đúng mức, không đào thêm chuyện để phán xét. Dứt điểm là làm nếp sống rõ hơn, không làm ai mất mặt."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "2.0"
+  }
+}

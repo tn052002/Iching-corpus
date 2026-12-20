@@ -1,0 +1,23 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hòa khí được giữ từ những trách nhiệm nhỏ trong nhà",
+    "coreMeaning": "Trong gia đình, thay đổi lớn hiếm khi bù được những việc nhỏ bị bỏ mặc mỗi ngày. Khi thời gian, sức lực hoặc sự đồng thuận còn hạn chế, làm rõ một phần việc, giữ một lời hẹn và sửa một nếp gây mệt thường thiết thực hơn đặt ra khuôn mới cho tất cả. Tiểu Quá nhắc người trong nhà hành động vừa sức, chú ý chi tiết và không dùng vai vế để đẩy thay đổi vượt sức chịu đựng chung.",
+    "shadow": "Chăm việc nhỏ không có nghĩa nhẫn nhịn mãi một vấn đề nghiêm trọng hoặc biến mình thành người gánh mọi thứ. Sai lệch xuất hiện khi ai đó muốn cải tổ cả nhà theo ý mình, hoặc viện cớ giữ yên để né trách nhiệm và tiếng nói cần thiết. Mức thay đổi phù hợp phải nhìn đến người chịu tác động, không chỉ ý tốt của người đề nghị.",
+    "distilledWisdom": "Nếp nhà bền khi trách nhiệm nhỏ được làm đúng và thay đổi không vượt sức chung."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng đổi cả nếp nhà khi đồng thuận chưa có", "interpretation": "Một quy tắc mới, cách phân vai mới hoặc quyết định ảnh hưởng nhiều người dễ thất bại nếu chỉ dựa trên sự sốt ruột của một người. Khi nhu cầu và khả năng của người trong nhà chưa được hiểu, thay đổi lớn tạo thêm chống đối. Bắt đầu từ phần trách nhiệm rõ và vừa sức giúp nếp mới có cơ hội được sống thật."},
+    {"position": 2, "title": "Trao đúng việc cho người đủ sức đảm đương", "interpretation": "Hòa khí không đòi một người làm thay tất cả, cũng không đòi ai nhận phần vượt khả năng chỉ vì vai vế. Phân việc theo khả năng, hỏi đúng người liên quan và giữ đúng trình tự giúp trách nhiệm trở nên công bằng. Một vị trí phù hợp cho mỗi người làm nếp chung vững hơn lời kêu gọi hy sinh."},
+    {"position": 3, "title": "Bất tiện nhỏ lặp lại báo một nếp nhà đang lệch", "interpretation": "Một phần việc luôn bị quên, một người thường phải nhắc hoặc một ranh giới liên tục bị xâm phạm có thể là dấu hiệu của mất cân bằng. Xem nhẹ vì chưa thành xung đột lớn chỉ làm mệt mỏi tích tụ. Phòng ngừa trong gia đình là sửa cách phân trách nhiệm trước khi bực dọc biến thành oán trách."},
+    {"position": 4, "title": "Hoàn cảnh gia đình đổi thì nếp cũ phải điều chỉnh", "interpretation": "Cách chăm sóc, giờ giấc hoặc phân vai từng hợp lý có thể trở nên bất công khi khả năng và nhu cầu của người trong nhà đã khác. Giữ nếp cũ chỉ vì quen thuộc không phải giữ nguyên tắc. Điều cần giữ là trách nhiệm và tôn trọng; cách tổ chức đời sống chung phải theo thực tế mới."},
+    {"position": 5, "title": "Nguồn lực hạn chế thì sửa một việc cho đến nơi", "interpretation": "Khi cả nhà thiếu thời gian, sức lực hoặc sự thống nhất, cố giải quyết mọi vấn đề cùng lúc dễ khiến ai cũng kiệt sức mà không việc nào xong. Chọn một điểm gây ảnh hưởng rõ, phân trách nhiệm và làm nó thành nếp tạo thay đổi có thể duy trì. Việc nhỏ hoàn tất tốt hơn một kế hoạch gia đình quá lớn."},
+    {"position": 6, "title": "Đừng dùng ý tốt để vượt giới hạn người nhà", "interpretation": "Quyết định thay người khác, buộc họ theo một nếp quá sức hoặc nhận hết trách nhiệm rồi đòi mọi người biết ơn đều đẩy quan hệ gia đình vào căng thẳng. Ý tốt không thay thế sự đồng thuận và khả năng thực hiện. Biết giới hạn vai trò của mình giữ tình thân khỏi bị biến thành quyền kiểm soát."}
+  ],
+  "source": {"file": "62-loi-son-tieu-qua.json", "reflectionQuestionId": 62, "editorialVersion": "2.0"}
+}

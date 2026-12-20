@@ -1,0 +1,23 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhiều năng lượng vẫn cần nhịp nghỉ và khoảng trống",
+    "coreMeaning": "Có giai đoạn bạn thấy mình làm được nhiều, giữ được nhịp sinh hoạt tốt và còn sức cho những mục tiêu lớn hơn. Hãy dùng sự thuận lợi ấy để nuôi những nền nếp có thể đi cùng ngày thường, gồm vận động, ngủ, nghỉ và giảm sức ép. Mức năng lượng hôm nay không phải lời bảo đảm rằng nhịp hiện tại luôn phù hợp.",
+    "shadow": "Cảm giác sung sức dễ khiến lịch ngày càng đầy và mỗi khoảng nghỉ bị xem là lãng phí. Bạn có thể chỉ nhìn thành tích hoặc biểu hiện bên ngoài mà bỏ qua khả năng hồi sức đang thay đổi. Khi sự kiểm soát trở thành mục tiêu, nếp chăm sóc bản thân có thể tạo thêm áp lực.",
+    "distilledWisdom": "Sức đang dồi dào càng cần được dùng theo nhịp có thể hồi phục."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Người đồng hành phù hợp giúp giữ nhịp vừa sức", "interpretation": "Một người có cùng mục đích và tôn trọng giới hạn của bạn có thể giúp nếp vận động hoặc nghỉ ngơi đều hơn. Đồng hành không phải thúc nhau vượt mọi mốc. Khi hai bên nói rõ khả năng và không biến so sánh thành áp lực, năng lượng chung nâng đỡ thay vì bào mòn."},
+    {"position": 2, "title": "Đừng để vẻ sung sức che mất nhu cầu nghỉ", "interpretation": "Một lịch trình vẫn chạy tốt chưa cho biết bạn có đủ khoảng phục hồi hay không. Cố chứng minh mình ổn thường làm việc nhận ra thay đổi trở nên khó hơn. Thành thật với mức gắng sức, giấc ngủ và khả năng thư giãn giúp bạn nhìn rõ nhịp sống mà không cần phán xét bản thân."},
+    {"position": 3, "title": "Nhận rõ khi lịch sống đã lấy mất khả năng hồi sức", "interpretation": "Có lúc công việc và trách nhiệm chồng lên nhau khiến thời gian ngủ, nghỉ hoặc vận động không còn như dự tính. Ép thêm một mục tiêu không khôi phục được phần đã thiếu. Thừa nhận giới hạn giúp bạn bảo vệ những khoảng căn bản và tránh biến ý chí thành một nguồn sức ép mới."},
+    {"position": 4, "title": "Một góc nhìn chân thành giúp bạn thấy nhịp lệch", "interpretation": "Khi quen với cường độ cao, bạn dễ xem mọi mệt mỏi là bình thường hoặc mọi góp ý là cản trở. Một người đáng tin có thể phản ánh điều bạn đã quen đến mức không còn nhận thấy. Lắng nghe không thay thế quyền tự cảm nhận, nhưng giúp bức tranh về nếp sống bớt một chiều."},
+    {"position": 5, "title": "Dùng lúc còn sức để nuôi nhiều phần đời sống", "interpretation": "Năng lượng dồi dào không nhất thiết phải dồn hết vào một mục tiêu. Dành chỗ cho ngủ, vận động, nghỉ ngơi, quan hệ và công việc giúp các phần nâng đỡ nhau. Một nếp sống phong phú không được đo bằng số việc hoàn thành, mà bằng khả năng duy trì mà không liên tục tự ép mình."},
+    {"position": 6, "title": "Kỷ luật khép kín có thể làm đời sống nghèo đi", "interpretation": "Khi mọi bữa ăn, giờ nghỉ hoặc hoạt động đều phải phục vụ một chuẩn duy nhất, việc chăm sóc bản thân dễ tách bạn khỏi quan hệ và hoàn cảnh thực tế. Nhiều quy tắc hơn chưa chắc tạo thêm cân bằng. Nếp sống mất sức sống khi chỉ còn việc bảo vệ hình ảnh mình luôn kiểm soát tốt."}
+  ],
+  "source": {"file": "55-loi-hoa-phong.json", "reflectionQuestionId": 55, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,23 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng đòi một mối quan hệ đi nhanh hơn lòng tin",
+    "coreMeaning": "Trong tình cảm, những việc nhỏ như giữ lời, lắng nghe và tôn trọng nhịp của nhau thường nói rõ khả năng gắn bó hơn một lời hứa lớn. Khi lòng tin, hiểu biết hoặc mức sẵn sàng chưa đủ, thúc quan hệ sang một cam kết cao hơn dễ tạo sức nặng mà hai người chưa gánh được. Tiểu Quá đề cao bước vừa sức, rõ ràng và có thể được kiểm chứng trong cách đối xử hằng ngày.",
+    "shadow": "Đi chậm không có nghĩa là duy trì mập mờ, né mọi cuộc nói chuyện khó hoặc chấp nhận quá ít chỉ vì sợ mất nhau. Điểm cần tránh là dùng cường độ cảm xúc để ép một bước lớn, rồi dùng danh nghĩa thận trọng để không chịu xác định điều mình muốn. Nhịp phù hợp phải giữ được cả tự nguyện lẫn trách nhiệm.",
+    "distilledWisdom": "Cam kết chỉ nên lớn khi lòng tin hằng ngày đã đủ sức nâng nó."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng hứa xa khi hai người còn chưa hiểu nhau", "interpretation": "Sự cuốn hút ban đầu dễ khiến lời nói đi trước trải nghiệm thật về cách hai người đối xử, bất đồng và giữ ranh giới. Một cam kết sớm không tự tạo ra nền tin cậy. Để thời gian cho những hành động nhỏ được nhìn thấy giúp tình cảm phát triển trên hiểu biết, không trên hình dung mà mỗi người đặt vào người kia."},
+    {"position": 2, "title": "Chọn mức gần gũi phù hợp với lòng tin hiện có", "interpretation": "Không phải tiến nhanh nhất mới chứng minh được tình cảm. Có lúc nói rõ ý định, giữ một ranh giới hoặc gặp nhau ở phạm vi cả hai đều thoải mái lại chân thành hơn lời hứa cao. Vị trí đúng trong quan hệ là nơi hai người có thể tự nguyện hiện diện và chịu trách nhiệm cho điều mình đang xây."},
+    {"position": 3, "title": "Dấu hiệu bất an nhỏ vẫn cần được nhìn thẳng", "interpretation": "Một lời hứa liên tục lệch, sự né tránh lặp lại hoặc ranh giới thường xuyên bị xem nhẹ không nên bị gạt đi chỉ vì tình cảm đang mạnh. Tin tưởng không loại bỏ việc đánh giá điều khiến bạn bất an. Nhìn rõ dấu hiệu sớm giúp hai người sửa cách đối xử hoặc nhận ra giới hạn trước khi tổn thương tích tụ."},
+    {"position": 4, "title": "Khi hoàn cảnh đổi, cách gắn bó cũng cần đổi", "interpretation": "Nhịp liên lạc, cách chia sẻ hoặc một thỏa thuận từng phù hợp có thể không còn đáp ứng được điều hai người đang sống. Giữ nguyên chỉ để chứng minh tình cảm dễ làm quan hệ trở nên gượng ép. Điều đáng giữ là sự tôn trọng và thành thật; hình thức gắn bó cần được điều chỉnh bằng đồng thuận thực tế."},
+    {"position": 5, "title": "Chưa đủ tin cậy thì chăm phần quan hệ đang có", "interpretation": "Khi hai người chưa đủ hiểu nhau cho một quyết định lớn, làm tốt những điều nhỏ đang được cam kết có ý nghĩa hơn việc đẩy nhanh danh phận. Giữ lời, nói rõ nhu cầu và xử lý bất đồng tử tế tạo nền cho lựa chọn sau. Đây là chuẩn bị có trách nhiệm, không phải kéo dài mập mờ vô hạn."},
+    {"position": 6, "title": "Đừng vượt ranh giới để giữ một tình cảm", "interpretation": "Ép một lời hứa, bỏ qua điều mình không thể chấp nhận hoặc gánh thay phần trách nhiệm của người kia đều khiến cam kết vượt quá sức lành mạnh của quan hệ. Tình cảm mạnh không xóa giới hạn. Một bước tiến chỉ có giá trị khi cả hai còn tự nguyện, có tiếng nói và đủ khả năng sống với điều đã chọn."}
+  ],
+  "source": {"file": "62-loi-son-tieu-qua.json", "reflectionQuestionId": 62, "editorialVersion": "2.0"}
+}

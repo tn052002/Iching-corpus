@@ -1,0 +1,23 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà khi vai trò của mỗi người đổi khác",
+    "coreMeaning": "Có lúc một người trở về, rời đi hoặc bước vào vai trò mới khiến những cách sống vốn quen không còn vừa nữa. Đừng mặc định quan hệ ruột thịt tự tạo ra cảm giác thuộc về. Hiểu giới hạn, tôn trọng nếp chung và giữ phần trách nhiệm của mình giúp gia đình có chỗ cho thay đổi mà không đánh mất phẩm giá của bất kỳ ai.",
+    "shadow": "Khi thấy mình không được hiểu hoặc chưa có tiếng nói như mong muốn, bạn dễ tranh vì việc vụn, viện vai vế hoặc đòi cả nhà đổi theo mình. Mái nhà vẫn đủ tiện nghi nhưng có thể mất sự an ổn nếu công sức chăm nom bị xem nhẹ. Quyền thuộc về gia đình không đồng nghĩa quyền làm tổn thương người thân.",
+    "distilledWisdom": "Cùng một mái nhà vẫn cần học lại cách sống cùng nhau."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng để việc vụn làm cả nhà mất hướng", "interpretation": "Một thói quen khác, phần việc chưa vừa ý hoặc lời nói thiếu khéo có thể châm ngòi cho mâu thuẫn lớn hơn bản thân sự việc. Nếu ai cũng dùng chuyện nhỏ để đòi công nhận, nếp chung sẽ chỉ còn những cuộc phân xử. Hãy nhìn xem điều gì thật sự ảnh hưởng trách nhiệm và sự tôn trọng trong nhà."},
+    {"position": 2, "title": "Nếp sống ổn định cần người giữ lời cùng nhau", "interpretation": "Bữa cơm, việc chăm nom, khoản dùng chung hoặc khoảng riêng chỉ thành điểm tựa khi trách nhiệm được hiểu và giữ đều. Một người thân đáng tin không phải người gánh thay tất cả, mà là người nói rõ phần mình làm được. Những nền nếp giản dị tạo cảm giác thuộc về mạnh hơn vẻ ngoài đủ đầy."},
+    {"position": 3, "title": "Đừng đốt mái nhà bằng quyền của người thân", "interpretation": "Vai vế hoặc công lao không cho ai quyền coi nhẹ người đang chăm sóc đời sống chung. Ép buộc, nhục mạ hay phá bỏ nếp nhà mà không lắng nghe sẽ làm mất chính nơi mình muốn được tôn trọng. Gia đình không còn là điểm tựa khi một người phải chịu tổn hại để giữ vẻ yên ổn."},
+    {"position": 4, "title": "Nhà đủ tiện nghi vẫn có thể thiếu hiện diện", "interpretation": "Chỗ ở, đồ dùng và trách nhiệm vật chất được chu toàn chưa chắc khiến người trong nhà cảm thấy được lắng nghe. Khoảng cách ấy không tự kết luận rằng gia đình đã tan vỡ; nó cho thấy nhu cầu kết nối không thể được thay bằng tiện nghi. Sự có mặt chỉ có ý nghĩa khi còn quan tâm tới đời sống thật của nhau."},
+    {"position": 5, "title": "Bớt một phần tiện riêng để giữ nếp chung", "interpretation": "Sống cùng nhau thường đòi mỗi người đổi lịch, chia việc hoặc nhường một phần thuận tiện. Sự nhường nhịn có giá trị khi trách nhiệm được chia công bằng và giúp cả nhà vững hơn. Nếu chỉ một người luôn phải hy sinh để tránh xung đột, cái giá ấy không còn là cách nuôi dưỡng hòa khí."},
+    {"position": 6, "title": "Đừng biến mái nhà thành lãnh địa riêng", "interpretation": "Người đóng góp nhiều hoặc có tiếng nói mạnh dễ tin rằng mình được quyền quyết định mọi nếp sống. Khi người khác chỉ còn biết làm theo hoặc rút khỏi đời sống chung, căn nhà vẫn còn mà cảm giác thuộc về đã mất. Quyền uy trong gia đình tự đốt điểm tựa khi nó không chừa chỗ cho phẩm giá của nhau."}
+  ],
+  "source": {"file": "56-hoa-son-lu.json", "reflectionQuestionId": 56, "editorialVersion": "2.0"}
+}

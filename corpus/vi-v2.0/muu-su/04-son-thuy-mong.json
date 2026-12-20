@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Kế hoạch sáng lên khi điều chưa biết được gọi tên",
+    "coreMeaning": "Một dự định thường chứa những giả định về người liên quan, nguồn lực và cách triển khai mà bạn chưa kiểm chứng. Chưa biết không phải lý do bỏ cuộc, nhưng là lý do phải hỏi và học trước khi cam kết sâu hơn. Kế hoạch trưởng thành khi mỗi vòng chuẩn bị làm điểm mù nhỏ lại và trách nhiệm của từng người rõ hơn.",
+    "shadow": "Nôn nóng khởi động dễ khiến bạn đi theo người có sức hút, chọn dữ kiện hợp mong muốn hoặc coi phản biện là cản trở. Ngược lại, giao hết quyết định cho người biết hơn làm dự định mất chủ thể. Nếu bạn không còn tự xét điều đang học được, hỗ trợ bên ngoài chỉ thay một dạng mơ hồ bằng sự lệ thuộc.",
+    "distilledWisdom": "Điều chưa biết cần trở thành câu hỏi của kế hoạch, không thành phần bị che giấu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nguyên tắc thực hiện phải giúp sai sót được sửa",
+      "interpretation": "Một dự định mới cần giới hạn, trách nhiệm và điểm kiểm tra đủ rõ để sai ở đâu thì học được ở đó. Nếu mọi lệch hướng đều bị phạt hoặc giấu đi, kế hoạch sẽ mất dữ kiện quan trọng. Kỷ luật vận hành có ích khi nó làm cách làm trưởng thành, không chỉ làm mọi người sợ phạm lỗi."
+    },
+    {
+      "position": 2,
+      "title": "Người chưa thạo cần phạm vi để tự chịu trách nhiệm",
+      "interpretation": "Một cộng sự mới có thể cần chỉ dẫn và thời gian, nhưng họ vẫn phải có phần việc thật để chứng minh khả năng học. Giao việc quá sức rồi trách thất bại là bỏ mặc; làm thay toàn bộ lại tạo lệ thuộc. Sự nâng đỡ đúng gắn cơ hội với kỳ vọng, phản hồi và quyền hạn vừa đủ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao hướng đi cho người chỉ có sức hút",
+      "interpretation": "Một đối tác, người bảo trợ hoặc lợi thế trước mắt có thể khiến bạn bỏ qua điều kiện còn mơ hồ. Nếu vì muốn được họ chọn mà bạn không dám hỏi về mục tiêu, quyền quyết định và cái giá phải trả, dự định đã mất tự chủ. Sự hấp dẫn không bảo đảm hai bên cùng hướng."
+    },
+    {
+      "position": 4,
+      "title": "Kế hoạch đóng kín sẽ mắc kẹt trong giả định cũ",
+      "interpretation": "Khi dữ kiện mới chỉ được chấp nhận nếu nó xác nhận phương án ban đầu, việc chuẩn bị đã ngừng học. Không ai có thể giúp một dự định mà mọi cảnh báo đều bị coi là thiếu niềm tin. Mở lại giả định cốt lõi không làm kế hoạch yếu đi; nó ngăn sai lầm được bảo vệ quá lâu."
+    },
+    {
+      "position": 5,
+      "title": "Thừa nhận lỗ hổng giúp người cùng làm nói thật",
+      "interpretation": "Người khởi xướng không cần có sẵn mọi câu trả lời. Khi bạn nói rõ điều chưa biết và sẵn sàng sửa nhận định, cộng sự có cơ hội đưa thông tin xấu lên sớm hơn. Sự khiêm nhường ấy tạo một kế hoạch có khả năng tự chỉnh, thay vì một nhóm chỉ cố bảo vệ ý tưởng của người đứng đầu."
+    },
+    {
+      "position": 6,
+      "title": "Chặn hướng gây hại nhưng đừng dập tắt mọi phản biện",
+      "interpretation": "Nếu một cách làm xâm phạm giới hạn, làm sai trách nhiệm hoặc đẩy tổn thất lên người khác, cần dừng nó rõ ràng. Nhưng dùng quyền lực để trừng phạt mọi tiếng nói trái chiều sẽ khiến sai lầm khó bị phát hiện hơn. Sự cứng rắn đúng bảo vệ nguyên tắc và vẫn giữ đường cho sự thật xuất hiện."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ việc chung của nhà mà không xóa tiếng nói riêng",
+    "coreMeaning": "Người trong một nhà có thể khác thế hệ, nếp sống và cách bày tỏ nhưng vẫn cùng gìn giữ sự tôn trọng và trách nhiệm chung. Hòa khí không đến từ việc một người nói thay tất cả. Nó hình thành khi việc chung được bàn công khai, vai trò không biến thành đặc quyền và mỗi người có chỗ nói điều mình thật sự cần. Gia đình vững nhờ cùng hướng, không phải nhờ mọi người giống nhau.",
+    "shadow": "Trong nhà, sự đồng lòng dễ trở thành yêu cầu đứng về một phe. Liên minh ngầm, vai vế hoặc lời kêu gọi hy sinh có thể đẩy một thành viên ra ngoài và giữ nguyên điều bất công. Bề ngoài yên ổn không phải hòa thuận nếu khác biệt chỉ được phép tồn tại trong im lặng.",
+    "distilledWisdom": "Hòa khí thật cho mỗi người một tiếng nói trong trách nhiệm chung của gia đình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mở việc nhà cho những tiếng nói ít được nghe",
+      "interpretation": "Một nếp nhà chỉ dựa vào người quen quyết định dễ bỏ sót nhu cầu của thành viên ít quyền hoặc sống khác nhịp. Mời họ tham gia không có nghĩa mọi ý kiến đều thành quyết định. Nó giúp việc chung được nhìn đủ hơn và trách nhiệm được nhận bằng sự hiểu biết thay vì bị áp xuống."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chia người nhà thành phe gần phe xa",
+      "interpretation": "Khi một vài người luôn được bênh còn người khác mặc định phải nhường, quan hệ ruột thịt đã bị dùng để hợp thức hóa thiên vị. Vấn đề cần được xét theo hành vi và trách nhiệm, không theo ai thân với ai hơn. Hòa khí dựa trên công bằng, không dựa trên sự im tiếng của bên yếu thế."
+    },
+    {
+      "position": 3,
+      "title": "Nghi kỵ khiến căn nhà luôn ở thế phòng thủ",
+      "interpretation": "Nếu lời nói nào cũng bị hiểu như chống đối, người trong nhà sẽ giấu nhu cầu, dò xét nhau và chuẩn bị cho cuộc cãi vã kế tiếp. Kiểm soát nhiều không tạo ra tin cậy. Chỉ những việc quan sát được mới nên là cơ sở đối thoại; suy đoán kéo dài làm trách nhiệm chung không ai muốn nhận."
+    },
+    {
+      "position": 4,
+      "title": "Có quyền trong nhà vẫn phải biết dừng",
+      "interpretation": "Vai vế hoặc công lao có thể cho bạn sức ép người khác nghe theo, nhưng thắng một cuộc đối đầu có thể làm khoảng cách thế hệ sâu hơn. Khi tranh luận không còn phục vụ việc chung, dừng áp đặt là giữ gia đình khỏi tổn hại thêm. Bản lĩnh không nằm ở việc luôn có lời cuối."
+    },
+    {
+      "position": 5,
+      "title": "Nối lại tình thân bằng trách nhiệm cùng chia sẻ",
+      "interpretation": "Khoảng cách lâu ngày không được xóa chỉ bằng một bữa gặp hay lời xin hòa. Người trong nhà cần cùng nhìn điều đã chia cách họ và nhận phần trách nhiệm có thể gánh. Khi việc chung được phân lại công bằng và lời nói trở nên đáng tin, sự gần gũi mới có nền để trở về."
+    },
+    {
+      "position": 6,
+      "title": "Giữ hòa thuận mà không ép mọi người phải gần",
+      "interpretation": "Có những người thân chỉ có thể ở với nhau tốt khi giữ một khoảng cách rõ. Điều đó không nhất thiết là lạnh nhạt. Tôn trọng giới hạn, làm đúng phần việc chung và không biến khác biệt thành thù địch có thể là dạng hòa hợp thực tế hơn một sự gần gũi bị cưỡng cầu."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "2.0"
+  }
+}

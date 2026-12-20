@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến niềm vui trong nhà thành sự tham gia của mọi người",
+    "coreMeaning": "Một tin vui hoặc dự định chung có thể làm không khí gia đình sáng lên và kéo các thành viên lại gần nhau. Năng lượng ấy bền khi mỗi người được hiểu điều đang thay đổi, có tiếng nói và nhận phần trách nhiệm phù hợp. Đừng chỉ giữ cảm giác cả nhà đang đồng lòng. Hãy nhìn xem việc chung đã được bàn rõ và gánh nặng có đang dồn vào một người hay không.",
+    "shadow": "Không khí vui vẻ dễ trở thành áp lực buộc mọi người phải hưởng ứng, kể cả khi họ còn lo lắng hoặc chưa đồng ý. Một người được cả nhà trông vào cũng có thể biến sức hút thành quyền quyết định thay người khác. Vẻ náo nhiệt không xóa được sự im lặng, phần việc lệch hay căng thẳng bị giữ kín.",
+    "distilledWisdom": "Niềm vui chung bền khi mỗi người còn tiếng nói và phần trách nhiệm được chia thật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng biến tin vui thành áp lực cả nhà phải vui",
+      "interpretation": "Một thay đổi tốt với bạn chưa chắc đã được mọi người hiểu và đón nhận cùng lúc. Công bố rầm rộ hoặc đòi hỏi sự hưởng ứng ngay dễ làm lo lắng thật bị đẩy xuống dưới. Hãy để từng thành viên có khoảng nói rõ điều họ thấy, trước khi sự phấn khởi trở thành quyết định chung của gia đình."
+    },
+    {
+      "position": 2,
+      "title": "Giữ cái nhìn riêng giữa không khí chung của nhà",
+      "interpretation": "Khi cả nhà đang đồng ý, người nêu khó khăn dễ bị xem là làm mất vui. Nhưng nền nếp vững cần người nhận ra sớm một nghĩa vụ chưa rõ hoặc gánh nặng chia chưa đều. Nói đúng lúc giúp gia đình điều chỉnh trước khi khí thế chung biến thành một cam kết mà vài người phải âm thầm gánh."
+    },
+    {
+      "position": 3,
+      "title": "Đừng sống chỉ để được người có vai vế hài lòng",
+      "interpretation": "Mong được người lớn tuổi hoặc người có tiếng nói trong nhà công nhận có thể khiến bạn bỏ qua nhu cầu và giới hạn của mình. Trì hoãn lời nói thật để giữ sự tán thưởng chỉ làm bất mãn tích lại. Tôn trọng vai vế không có nghĩa trao cho một người quyền quyết định giá trị của mọi thành viên."
+    },
+    {
+      "position": 4,
+      "title": "Khơi sự đồng lòng quanh trách nhiệm chung của gia đình",
+      "interpretation": "Một người nhiệt thành có thể kéo cả nhà cùng sửa sang nếp sống hoặc giải quyết việc tồn đọng. Sức quy tụ ấy tốt khi mục đích phục vụ mọi người và phần việc được chia công bằng. Nếu tất cả chỉ làm vì sợ phụ lòng một người, sự hưởng ứng sẽ tan khi người ấy mệt hoặc rút lui."
+    },
+    {
+      "position": 5,
+      "title": "Nếp nhà còn chạy không có nghĩa căng thẳng đã hết",
+      "interpretation": "Bữa ăn vẫn có, việc chung vẫn xong và mọi người vẫn gặp nhau, nhưng một bất hòa hoặc cách chia trách nhiệm lệch có thể kéo dài bên dưới. Duy trì sinh hoạt không phải bằng chứng mọi việc đã ổn. Gia đình cần nhìn vào điều lặp lại và người đang phải giữ vẻ yên ổn bằng sự im lặng."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra niềm vui lệch hướng vẫn còn kịp sửa",
+      "interpretation": "Một thói quen từng làm cả nhà vui có thể dần thành tiêu xài quá sức, né tránh vấn đề hoặc ép mọi người chiều theo một người. Khi nhận ra cái giá ấy, thay đổi không phủ nhận những lúc tốt đẹp trước đây. Nó giúp niềm vui trở lại đúng chỗ: nâng đỡ quan hệ thay vì che lấp trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "2.0"
+  }
+}

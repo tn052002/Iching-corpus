@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bước đúng trong nơi có quyền lực và trách nhiệm",
+    "coreMeaning": "Công việc có lúc đặt bạn trước người có quyền quyết định, một trách nhiệm chưa quen hoặc tình thế dễ ảnh hưởng đến uy tín. Muốn tiến mà không tự gây tổn hại, bạn cần hiểu tiêu chuẩn, giới hạn thẩm quyền và hậu quả của lựa chọn. Sự đúng mực không nằm ở việc cúi theo mọi yêu cầu, mà ở cách bạn giữ nguyên tắc, đọc hoàn cảnh và chịu trách nhiệm cho phần việc của mình.",
+    "shadow": "Tuân thủ quy trình có thể tạo vẻ chuyên nghiệp nhưng không thay thế được phán đoán. Bạn dễ nói điều cấp trên muốn nghe, làm đúng thủ tục mà bỏ quên mục đích, hoặc dùng chức vị để buộc người khác thuận theo. Khi hình thức che mất trách nhiệm thật, một bước tưởng an toàn vẫn làm suy giảm uy tín.",
+    "distilledWisdom": "Giữ đúng vai trò không phải phục tùng mù quáng, mà là hành động có căn cứ và chịu trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm chắc phần việc trước khi tìm kiếm danh vị",
+      "interpretation": "Khi mới bước vào một vai trò, kết quả giản dị nhưng đáng tin có giá trị hơn việc cố gây ấn tượng. Hiểu việc, giữ lời và hoàn thành đúng chuẩn sẽ cho người khác căn cứ đánh giá bạn. Danh vị chạy trước năng lực chỉ làm mỗi sai sót trở nên dễ thấy hơn."
+    },
+    {
+      "position": 2,
+      "title": "Giữ hướng nghề nghiệp thay vì chạy theo cuộc đua",
+      "interpretation": "Không phải mọi cơ hội nổi bật đều đáng theo đuổi. Khi biết loại trách nhiệm mình muốn gánh và tiêu chuẩn mình không muốn hạ thấp, bạn ít bị cuốn vào việc so chức danh hay tranh công. Sự bình thản giúp lựa chọn công việc theo giá trị lâu dài, không theo tiếng vỗ tay trước mắt."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận quyền hạn vượt quá năng lực thực tế",
+      "interpretation": "Sự tự tin dễ che khuất phần việc bạn chưa hiểu hoặc hậu quả bạn chưa đủ sức xử lý. Nhận một trọng trách lớn chỉ để chứng minh mình có thể sẽ đặt cả uy tín lẫn đồng nghiệp vào rủi ro. Thừa nhận giới hạn và tìm phần hỗ trợ cần thiết là trách nhiệm nghề nghiệp, không phải yếu thế."
+    },
+    {
+      "position": 4,
+      "title": "Nhìn rõ rủi ro rồi vẫn dám nhận trách nhiệm",
+      "interpretation": "Một nhiệm vụ khó không nhất thiết phải từ chối chỉ vì có nguy cơ thất bại. Điều cần phân định là phạm vi quyền hạn, nguồn lực hỗ trợ và hậu quả nếu quyết định sai. Khi những điều ấy đã rõ, sự thận trọng giúp bạn tiến có chuẩn bị thay vì đứng ngoài vì sợ hãi."
+    },
+    {
+      "position": 5,
+      "title": "Quyết việc rõ ràng nhưng đừng dùng quyền ép người",
+      "interpretation": "Khi có tiếng nói quyết định, bạn vẫn không thể nhìn thấy mọi hệ quả từ vị trí của mình. Lắng nghe người trực tiếp làm việc và kiểm tra căn cứ trước khi chốt giúp quyết định bớt mù quáng. Quyết đoán giữ cho công việc tiến lên; độc đoán khiến người khác im lặng trước rủi ro."
+    },
+    {
+      "position": 6,
+      "title": "Đánh giá sự nghiệp bằng cách bạn đã tiến lên",
+      "interpretation": "Chức vị và kết quả chưa cho biết con đường nghề nghiệp có thực sự vững hay không. Hãy nhìn lại những quyết định đã tạo lòng tin, những lần quyền hạn bị dùng quá mức và điều cần đổi trong cách phối hợp. Bài học từ đường đã đi giúp bước tiếp theo vừa hiệu quả vừa có nguyên tắc hơn."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "2.0"
+  }
+}

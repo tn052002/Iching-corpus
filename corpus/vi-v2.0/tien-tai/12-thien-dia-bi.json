@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nghĩa vụ rõ ràng khi dòng tiền bị nghẽn",
+    "coreMeaning": "Có giai đoạn công sức, khoản phải thu và nguồn tiền không gặp nhau đúng lúc. Nỗ lực nhiều hơn chưa chắc giải quyết được một cấu trúc đang tắc; nhận thêm nghĩa vụ còn làm khoảng thiếu hụt lớn hơn. Điều đáng giữ là sự trung thực về khả năng chi trả, ranh giới của cam kết và những nguồn lực thiết yếu để bạn không phải đổi nguyên tắc lấy một lợi ích ngắn hạn.",
+    "shadow": "Áp lực tiền bạc dễ biến sự xoay xở thành che giấu, trì hoãn trao đổi hoặc hứa điều chưa có căn cứ. Ngược lại, gọi mọi khó khăn là do hoàn cảnh khiến bạn né phần sai trong cách dùng tiền và thỏa thuận. Bế tắc nguy hiểm nhất khi con số thật không còn được nhìn thẳng bởi chính người phải chịu nghĩa vụ.",
+    "distilledWisdom": "Khi tiền chưa lưu thông, sự thật về nghĩa vụ là nguồn lực cần giữ trước tiên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Liên kết quanh thông tin tiền bạc trung thực",
+      "interpretation": "Khi nguồn tiền hạn hẹp, người cùng làm hoặc cùng gánh nghĩa vụ cần chia sẻ con số thật và giữ thỏa thuận rõ. Liên kết để che khoản thiếu, đẩy trách nhiệm cho người ngoài hoặc tạo nhóm ưu tiên riêng chỉ làm rủi ro lan rộng. Đồng lòng đúng nghĩa giúp mỗi bên biết mình đang gánh điều gì."
+    },
+    {
+      "position": 2,
+      "title": "Co giãn cam kết nhưng không đổi sự liêm chính",
+      "interpretation": "Bạn có thể phải giảm quy mô, đổi thời hạn hoặc từ bỏ một lợi ích trước mắt khi điều kiện tiền bạc không thuận. Sự thích nghi cần được các bên hiểu và chấp nhận, không dựa trên việc giấu thông tin hay lợi dụng thế yếu. Một thỏa thuận giữ được phẩm giá đáng giá hơn khoản lợi buộc bạn làm sai."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn thẳng sai lầm trong cách dùng tiền",
+      "interpretation": "Chi sai, hứa quá khả năng hoặc không theo dõi nghĩa vụ đều có thể bị che bằng những lý do hợp lý bề ngoài. Biện hộ không làm khoản thiếu biến mất. Nhận ra phần đáng trách giúp bạn sửa cách quyết định và trao đổi sớm, thay vì để sự xấu hổ biến thành im lặng nguy hiểm hơn."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ mở lại dòng tiền trên căn cứ thật",
+      "interpretation": "Khi nguồn thu, điều khoản hoặc sự đồng thuận đã trở nên rõ ràng, một cam kết mới mới có cơ sở để vận hành. Đừng lấy hy vọng hoặc áp lực làm bằng chứng rằng điều kiện đã đổi. Nền tảng chính đáng nằm ở con số có thể kiểm tra và trách nhiệm được những người liên quan thừa nhận."
+    },
+    {
+      "position": 5,
+      "title": "Khi vừa bớt căng, hãy sửa cấu trúc nghĩa vụ",
+      "interpretation": "Một khoản tiền về hoặc áp lực tạm giảm chưa chứng minh tình hình đã ổn định. Những cam kết chồng chéo, cách ghi nhận thiếu rõ và thói quen hứa trước nguồn lực vẫn cần được sửa. Nếu chỉ dùng khoảng dễ thở để quay lại nhịp cũ, điểm nghẽn tài chính sẽ vẫn nằm nguyên bên dưới."
+    },
+    {
+      "position": 6,
+      "title": "Phân biệt lối mở thật với cảm giác nhẹ nhõm",
+      "interpretation": "Dòng tiền có thể thông lại khi điều kiện tạo thu nhập, thỏa thuận hoặc gánh nặng thực tế thay đổi. Nó không tự cải thiện chỉ vì thời gian đã trôi. Khi đã chuẩn bị số liệu và giới hạn rõ, bạn nhận ra được một chuyển biến có căn cứ mà không vội biến nó thành lý do để nhận thêm nghĩa vụ."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "2.0"
+  }
+}

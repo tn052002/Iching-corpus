@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ mục tiêu học, linh hoạt cách luyện tập",
+    "coreMeaning": "Hiểu biết sâu được gây dựng qua thời gian bằng việc học đều, thực hành và sửa sai. Mục tiêu cùng tiêu chuẩn hiểu bài cần đủ ổn định để dẫn đường, còn tài liệu, nhịp học và cách nhận phản hồi phải được điều chỉnh theo phần bạn chưa nắm. Bền bỉ không phải lặp cùng một cách, mà là tiếp tục tiến về năng lực thật qua những phương pháp phù hợp hơn.",
+    "shadow": "Nôn nóng muốn giỏi nhanh dễ khiến người học đòi kết quả của nhiều năm ngay từ giai đoạn đầu. Ngược lại, đổi tài liệu, khóa học hoặc mục tiêu mỗi khi gặp phần khó tạo rất nhiều khởi đầu nhưng ít nền tảng. Lặp cách học không hiệu quả cũng chỉ kéo dài sự bận rộn.",
+    "distilledWisdom": "Việc học bền khi mục tiêu còn rõ và phương pháp được sửa theo điều chưa hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Năng lực cần được xây từng lớp hiểu biết",
+      "interpretation": "Một chủ đề mới chưa thể cho ngay sự thành thạo của người đã luyện nhiều năm. Đòi mình hiểu nhanh hoặc bước thẳng vào phần khó dễ che lỗ hổng nền và làm nản chí. Tiến bộ đáng tin hình thành khi từng khái niệm được giải thích, vận dụng và sửa sai trước khi trở thành nền cho bước tiếp theo."
+    },
+    {
+      "position": 2,
+      "title": "Giữ đích hiểu bài, thay cách tiếp cận",
+      "interpretation": "Khi đọc mãi vẫn chưa rõ hoặc luyện nhiều vẫn lặp lỗi, đổi cách giải thích, dạng bài hay nguồn phản hồi là cần thiết. Đổi phương pháp không đồng nghĩa đổi mục tiêu theo mỗi khó khăn. Trung đạo trong học tập là giữ tiêu chuẩn hiểu và làm được, đồng thời bỏ cách học không còn giúp tiến gần tiêu chuẩn ấy."
+    },
+    {
+      "position": 3,
+      "title": "Học lúc có hứng không tạo nền vững",
+      "interpretation": "Nếu lịch học thay theo tâm trạng, phần căn bản liên tục bị bỏ dở và mỗi lần quay lại phải bắt đầu từ chỗ cũ. Một giai đoạn gián đoạn có lý do khác với thói quen chỉ học khi dễ chịu. Năng lực được tạo bởi nhịp thực hành đủ đều để kiến thức được dùng lại và lỗi có cơ hội được sửa."
+    },
+    {
+      "position": 4,
+      "title": "Luyện lâu theo cách sai vẫn không tiến bộ",
+      "interpretation": "Lặp cùng một bài, ghi chép nhiều hoặc dành thêm giờ chưa chắc tạo hiểu biết nếu lỗi cốt lõi không được nhận ra. Kiên trì trong một phương pháp sai chỉ làm cách sai quen hơn. Khi kết quả không đổi, cần xác định thiếu khái niệm, phản hồi hay cơ hội vận dụng nào trước khi tiếp tục tăng thời gian."
+    },
+    {
+      "position": 5,
+      "title": "Mức tự chủ thay đổi theo giai đoạn học",
+      "interpretation": "Lúc chưa có nền, theo một cấu trúc và nhận hướng dẫn giúp tránh bỏ sót phần căn bản. Khi đã hiểu đủ, bạn cần tự đặt câu hỏi, chọn cách luyện và chịu trách nhiệm với lỗ hổng của mình. Giữ mãi một mức phụ thuộc hoặc tự quyết đều không phù hợp; trách nhiệm học tập lớn dần cùng năng lực."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đổi mục tiêu mỗi khi gặp phần khó",
+      "interpretation": "Nhảy liên tục giữa chủ đề, tài liệu và phương pháp tạo cảm giác luôn khám phá nhưng không cho phần khó đủ thời gian được hiểu. Nếu mỗi vướng mắc đều dẫn tới một khởi đầu mới, sự sốt ruột đang quyết định chương trình học. Một nhịp ổn định giúp phân biệt chỗ cần đổi cách với chỗ chỉ cần luyện thêm."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến cố không phá kế hoạch bằng nỗi sợ của bạn",
+    "coreMeaning": "Một trở ngại bất ngờ có thể làm mọi giả định ban đầu rung chuyển. Phản ứng lo lắng giúp bạn nhận ra chỗ kế hoạch đang phụ thuộc vào điều chưa được kiểm chứng, nhưng không nên tự động dẫn tới bỏ cuộc hay lao nhanh hơn. Mưu sự sáng suốt là giữ mục đích cốt lõi, đọc lại điều kiện và điều chỉnh cách làm theo dữ kiện mới.",
+    "shadow": "Trong hoảng hốt, bạn dễ mở thêm hướng, đổi toàn bộ kế hoạch hoặc cố giành lại tiến độ đã mất. Sợ chịu trách nhiệm cũng có thể làm quyết định bị treo dù người và nguồn lực vẫn chờ. Khi biến động chỉ tạo thêm chuyển động mà không làm hiểu biết rõ hơn, dự định đang sa lầy trong phản ứng.",
+    "distilledWisdom": "Sau cú sốc, giữ mục đích nhưng kiểm tra lại con đường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cú bất ngờ đầu tiên nên làm giả định hiện rõ",
+      "interpretation": "Một phản hồi khó, nguồn lực rút đi hoặc điều kiện đổi có thể khiến dự định bỗng kém chắc chắn. Đừng vội chứng minh kế hoạch vẫn đúng. Hãy dùng sự bất an để gọi tên giả định nào vừa bị phá vỡ, phần nào còn căn cứ và điều gì cần kiểm chứng trước khi tiếp tục."
+    },
+    {
+      "position": 2,
+      "title": "Đừng cứu tiến độ đã mất bằng cam kết liều lĩnh",
+      "interpretation": "Khi một cơ hội, người cùng làm hoặc mốc triển khai tuột khỏi tay, bạn dễ nhận thêm phạm vi hay hứa một thời hạn thiếu căn cứ để bù lại. Cách ấy biến mất mát tạm thời thành nghĩa vụ dài hơn. Giữ nguồn lực cốt lõi và tìm lại điều kiện thực hiện quan trọng hơn khôi phục hình ảnh kế hoạch."
+    },
+    {
+      "position": 3,
+      "title": "Chờ hết sợ mới quyết thì dự định sẽ đứng yên",
+      "interpretation": "Không có phương án nào hoàn toàn chắc chắn sau một biến động, nhưng một số việc vẫn cần được chọn để người và nguồn lực không mắc kẹt. Tách quyết định có thể đảo ngược khỏi cam kết khó đổi, rồi xử lý phần rõ nhất. Hành động có giới hạn tốt hơn trì hoãn vô hạn vì muốn chắc mọi thứ."
+    },
+    {
+      "position": 4,
+      "title": "Dập từng sự cố sẽ giữ cả kế hoạch sa lầy",
+      "interpretation": "Nếu việc triển khai liên tục vướng cùng dạng chậm trễ, hiểu nhầm hoặc thiếu người, mỗi lần cứu nguy chỉ làm triệu chứng tạm lắng. Điểm nghẽn nằm ở thiết kế trách nhiệm, quyền quyết hoặc cách kiểm chứng. Kế hoạch cần đổi cơ chế vận hành, không chỉ tăng cường độ phản ứng mỗi khi có lỗi."
+    },
+    {
+      "position": 5,
+      "title": "Qua nhiều biến động, giữ mục tiêu và tiêu chuẩn cốt lõi",
+      "interpretation": "Dự định có thể phải đổi người, mốc hoặc cách tiếp cận nhiều lần mà không đánh mất lý do tồn tại. Người giữ việc cần ngăn lo lắng lan thành ưu tiên mâu thuẫn và quyết định tùy hứng. Giữ tiêu chuẩn giá trị, giới hạn nguồn lực và cách xác nhận tiến triển giúp kế hoạch còn phương hướng."
+    },
+    {
+      "position": 6,
+      "title": "Thất bại nơi khác là dữ liệu, không phải lời tiên đoán",
+      "interpretation": "Một dự án tương tự gặp khủng hoảng có thể làm lộ phụ thuộc, rủi ro bàn giao hoặc giả định mà kế hoạch của bạn cũng có. Đừng hoảng hốt sao chép cách họ phản ứng. Kiểm tra điểm tương đồng bằng dữ kiện của mình rồi chuẩn bị phương án phù hợp trước khi vấn đề trực tiếp xuất hiện."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "2.0"
+  }
+}

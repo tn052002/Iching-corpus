@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trở lại con đường nghề nghiệp bạn muốn gây dựng",
+    "coreMeaning": "Một giai đoạn chệch hướng không xóa đi năng lực và uy tín bạn đã tích lũy. Hãy nhìn lại loại trách nhiệm mình muốn gánh, tiêu chuẩn nghề nghiệp cần giữ và bước nhỏ có thể làm ngay để nối lại phương hướng. Trở về đúng đường không nhất thiết là lấy lại chức vị cũ; đôi khi đó là sửa cách làm để tiếp tục trưởng thành.",
+    "shadow": "Nỗi tiếc nuối dễ khiến bạn muốn phục hồi nguyên trạng một vai trò hoặc thời kỳ từng tốt đẹp. Nếu nguyên nhân của sai lệch vẫn còn, quay lại cách làm cũ chỉ tạo thêm một vòng thất vọng. Một khởi đầu mới cần thay đổi thật, không chỉ một tuyên bố lấy lại phong độ.",
+    "distilledWisdom": "Trở lại đúng hướng nghề nghiệp bằng một cách làm trưởng thành hơn trước."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa lệch hướng trước khi uy tín bị ảnh hưởng",
+      "interpretation": "Khi nhận ra một cam kết bị bỏ sót, một tiêu chuẩn bị hạ thấp hoặc vai trò đang đi xa khỏi điều bạn muốn gây dựng, hãy chỉnh lại sớm. Một sai lệch nhỏ được nhận trách nhiệm và sửa đến nơi thường củng cố uy tín hơn việc cố che giấu để giữ hình ảnh."
+    },
+    {
+      "position": 2,
+      "title": "Tìm lại chuẩn nghề nghiệp từ người đáng tin",
+      "interpretation": "Sự trở lại vững vàng thường bắt đầu khi bạn nhớ mình từng muốn làm công việc này theo cách nào. Một đồng nghiệp chính trực, người hướng dẫn có kinh nghiệm hoặc tập thể giữ chuẩn tốt có thể giúp bạn nhìn lại. Học từ điều đáng trọng khác hẳn tự trách vì đã chệch đường."
+    },
+    {
+      "position": 3,
+      "title": "Lặp lại sai sót thì phải đổi cách làm",
+      "interpretation": "Bạn vẫn có thể sửa sau nhiều lần trễ hẹn, quá tải hoặc chọn sai ưu tiên. Nhưng lời hứa làm lại mất giá trị nếu điều kiện tạo ra sai sót vẫn nguyên vẹn. Mỗi lần quay lại cần làm rõ một nguyên nhân và thay đổi cách nhận việc, phối hợp hoặc chịu trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Giữ tiêu chuẩn dù tập thể đang dễ dãi",
+      "interpretation": "Có lúc quay lại cách làm đúng khiến bạn thành người khác số đông, nhất là khi việc bỏ qua lỗi hoặc hạ chuẩn đã thành thói quen. Đừng lấy sự đồng thuận làm bằng chứng rằng cách làm ấy ổn. Giữ nguyên tắc nghề nghiệp không đòi hỏi lên án mọi người, nhưng đòi hỏi bạn không góp phần kéo chuẩn xuống."
+    },
+    {
+      "position": 5,
+      "title": "Chứng minh sự trở lại bằng trách nhiệm hằng ngày",
+      "interpretation": "Một lời nhận lỗi hoặc cam kết thay đổi chỉ có trọng lượng khi kết quả công việc bắt đầu khác đi. Sự chân thành thể hiện ở việc giữ lời, báo rõ trở ngại và sửa phần mình làm chưa đạt. Uy tín trở lại từ những hành động đều đặn, không từ một màn thể hiện quyết tâm."
+    },
+    {
+      "position": 6,
+      "title": "Đừng bảo vệ hướng nghề đã mất cơ sở",
+      "interpretation": "Khi bằng chứng cho thấy một vai trò, cách làm hoặc mục tiêu nghề nghiệp không còn phù hợp, cố theo tiếp để giữ thể diện chỉ đưa bạn xa hơn. Công sức đã bỏ ra không biến một hướng sai thành đúng. Thừa nhận sai lệch là điều kiện đầu tiên để còn đường quay lại."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "2.0"
+  }
+}

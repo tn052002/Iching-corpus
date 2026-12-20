@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để sự hưởng ứng làm rõ, không làm mờ dự định",
+    "coreMeaning": "Một dự định thường thành hình qua phản hồi, sự hưởng ứng và ảnh hưởng giữa những người liên quan. Biết lắng nghe giúp bạn nhận ra nhu cầu thật và điều người cùng làm sẵn sàng cam kết. Nhưng nhiệt tình chung chỉ có giá trị khi mục tiêu, nguyên tắc và trách nhiệm vẫn rõ. Kế hoạch đáng theo đuổi cho phép các bên tác động lẫn nhau mà không ai bị cuốn đi.",
+    "shadow": "Sự tán thành ban đầu hoặc sức hút của một người đồng hành dễ làm ý tưởng trông vững hơn thực tế. Nếu xem cảm xúc chung là bằng chứng, bạn có thể bỏ qua mâu thuẫn lợi ích, năng lực chưa đủ hoặc giới hạn đạo đức. Khi hứng khởi giảm, phần cam kết không được làm rõ sẽ lộ ra.",
+    "distilledWisdom": "Sự hưởng ứng mở đường cho kế hoạch; mục tiêu và trách nhiệm rõ mới giữ nó đi đúng hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ý tưởng vừa gây hứng thú chưa cần triển khai ngay",
+      "interpretation": "Một phản hồi tích cực hoặc khoảnh khắc thấy mọi thứ khớp nhau có thể khiến bạn muốn bắt tay làm ngay. Cảm giác ấy cho biết dự định có sức hút, chưa xác nhận nhu cầu, điều kiện và người chịu tác động. Giữ ý tưởng ở mức khám phá cho đến khi phần cốt lõi rõ giúp hành động không chạy trước hiểu biết."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để nhiệt tình của người khác kéo kế hoạch đi",
+      "interpretation": "Một cộng sự hào hứng hoặc áp lực phải quyết nhanh dễ khiến bạn mở rộng phạm vi trước khi hiểu điều đang được cam kết. Phản ứng theo khí thế thường làm trách nhiệm trở nên mơ hồ. Khoảng dừng để xác định nhu cầu, nguồn lực và quyền quyết định giúp sự hợp tác dựa trên lựa chọn thay vì bị cuốn theo."
+    },
+    {
+      "position": 3,
+      "title": "Xu hướng hấp dẫn không thay được mục tiêu thật",
+      "interpretation": "Một cách làm đang được nhiều người hưởng ứng có thể khiến bạn đưa nó vào dự định dù không giải quyết vấn đề chính. Chạy theo để được công nhận dễ làm kế hoạch phình ra và xa nguyên tắc ban đầu. Sự quan tâm của thị trường hay cộng đồng là dữ kiện, không phải quyền thay mục tiêu và giới hạn của dự định."
+    },
+    {
+      "position": 4,
+      "title": "Nhất quán về nguyên tắc khiến người cùng làm tin cậy",
+      "interpretation": "Người khác dám cam kết khi họ biết mục tiêu, tiêu chí và giới hạn không đổi theo người nói thuyết phục nhất trong phòng. Lắng nghe phản hồi không có nghĩa thay hướng sau mỗi dao động. Sự chân thành nằm ở việc nói rõ điều được phép điều chỉnh và điều phải được giữ để kế hoạch không mất bản chất."
+    },
+    {
+      "position": 5,
+      "title": "Hợp tác chặt chẽ mà không giữ mọi quyền quyết định",
+      "interpretation": "Bạn có thể quan tâm sâu đến kết quả mà vẫn để người cùng làm tự chủ trong phần họ chịu trách nhiệm. Can thiệp liên tục hoặc đòi mọi lựa chọn quay về một người làm năng lực chung bị bó hẹp. Sự phối hợp trưởng thành giữ mục tiêu chung rõ, đồng thời tôn trọng quyền phản biện và cách thực hiện đã được giao."
+    },
+    {
+      "position": 6,
+      "title": "Bài trình bày hay chưa chứng minh kế hoạch vững",
+      "interpretation": "Ngôn từ thuyết phục có thể làm một dự định nghe hoàn chỉnh trước khi nhu cầu, nguồn lực và cách chịu trách nhiệm được kiểm chứng. Nếu chỉ dựa vào sức hút của người trình bày, điểm yếu dễ bị gọi thành chi tiết sẽ giải quyết sau. Điều đáng tin là sự khớp nhau giữa lời hứa, bằng chứng và khả năng thực hiện."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "2.0"
+  }
+}

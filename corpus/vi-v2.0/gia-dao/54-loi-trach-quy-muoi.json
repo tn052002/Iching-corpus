@@ -1,0 +1,23 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng nhận một vai trong nhà mà giới hạn chưa rõ",
+    "coreMeaning": "Một thay đổi trong gia đình có thể đặt bạn vào vai người chăm nom, hòa giải hoặc gánh việc chung trước khi mọi người nói rõ phần trách nhiệm. Thiện ý là khởi đầu, nhưng nếp nhà chỉ bền khi tiếng nói, giới hạn và việc phải làm được hiểu chung. Nhận phần vừa sức vẫn tốt hơn ôm cả vai trò chỉ để giữ hòa khí bề mặt.",
+    "shadow": "Mong được công nhận là người có trách nhiệm dễ khiến bạn nhận hết việc, quyết thay người khác hoặc chịu một sắp đặt mình không thực sự đồng thuận. Khi vai vế quan trọng hơn tiếng nói thật, sự yên ổn bên ngoài có thể được đổi bằng bất mãn âm thầm.",
+    "distilledWisdom": "Hòa khí bền khi vai trò trong nhà đi cùng tiếng nói và trách nhiệm tương xứng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Gánh phần vừa sức vẫn là đóng góp thật", "interpretation": "Bạn không cần đứng ra lo mọi việc mới chứng minh mình có trách nhiệm với gia đình. Nhận một phần rõ ràng, làm đều và tôn trọng người đang giữ phần khác giúp việc chung vận hành chắc hơn. Vai trò còn giới hạn vẫn có giá trị nếu nó phù hợp với khả năng và được mọi người hiểu đúng."},
+    {"position": 2, "title": "Chưa hiểu hết chuyện nhà, đừng vội đứng về một phía", "interpretation": "Một mâu thuẫn hoặc sắp xếp trong nhà thường có những điều bạn chưa được biết đầy đủ. Giữ nguyên tắc công bằng, nghe các phía và không hứa điều vượt quá quyền của mình giúp tránh làm tình thế rối thêm. Sự sáng suốt bắt đầu từ việc thừa nhận phần mình chưa thấy."},
+    {"position": 3, "title": "Đừng nhận hết việc để đổi lấy sự thuộc về", "interpretation": "Nhu cầu được xem là người tốt dễ khiến bạn nhận phần chăm nom, chi phối hoặc dàn xếp vượt quá giới hạn. Khi sự chấp nhận phải đổi bằng việc một người gánh hết, nếp nhà đã mất cân bằng. Đóng góp có trách nhiệm khác với tự đặt mình vào vị trí không ai cùng chia sẻ."},
+    {"position": 4, "title": "Việc nhà dài hạn không cần quyết vì sức ép", "interpretation": "Một sắp xếp về chỗ ở, chăm nom hoặc phân việc có thể bị thúc nhanh vì mọi người muốn sớm yên chuyện. Chậm lại để nói rõ nhu cầu, khả năng và phần mỗi người sẽ gánh giúp quyết định có nền hơn. Trì hoãn vô hạn không tốt, nhưng vội vàng vì áp lực cũng không tạo hòa khí."},
+    {"position": 5, "title": "Sự chăm nom thật quý hơn vẻ ngoài chu toàn", "interpretation": "Một gia đình không cần lúc nào cũng trông hoàn hảo trước người ngoài. Giá trị nằm ở việc người thân được lắng nghe, trách nhiệm được chia công bằng và sự quan tâm xuất hiện trong việc nhỏ hằng ngày. Nếp nhà có thực chất không cần dùng hình ảnh hào nhoáng để che khoảng cách."},
+    {"position": 6, "title": "Vai vế không thay thế được trách nhiệm thật", "interpretation": "Tên gọi thân thuộc, nghi thức hoặc lời tuyên bố vì gia đình không đủ nếu phần chăm nom và đối thoại liên tục bị bỏ trống. Khi mọi người giữ hình thức mà né việc thật, bất mãn sẽ tích tụ sau vẻ yên ổn. Gia đạo được giữ bằng cách hiện diện và chia phần, không chỉ bằng vai vế."}
+  ],
+  "source": {"file": "54-loi-trach-quy-muoi.json", "reflectionQuestionId": 54, "editorialVersion": "2.0"}
+}

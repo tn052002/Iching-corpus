@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giảm phần không cần để giữ nền tài chính",
+    "coreMeaning": "Nhiều khoản thu, mức chi hay cơ hội làm ăn hơn chưa chắc tạo ra sự vững vàng. Khi nguồn lực có hạn, bớt một khoản không còn đáng giữ hoặc thu hẹp cam kết phụ có thể bảo vệ nghĩa vụ quan trọng hơn. Cắt giảm đúng không nằm ở việc chi ít bằng mọi giá, mà ở khả năng dành tiền và công sức cho điều thực sự nuôi sống mình.",
+    "shadow": "Tâm lý phải tiết kiệm dễ khiến bạn cắt cả nhu cầu thiết yếu, từ chối một nguồn thu phù hợp hoặc nhận phần thiệt để giữ hòa khí. Ngược lại, gọi mọi ham muốn là cần thiết sẽ làm việc giảm bớt chỉ còn hình thức. Một quyết định tốt phải cho thấy phần nào được giữ, nghĩa vụ nào được bảo vệ và ai chịu ảnh hưởng.",
+    "distilledWisdom": "Giảm đúng khoản để nguồn lực còn phục vụ điều quan trọng lâu dài."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giúp tiền bạc trong giới hạn mình chịu được",
+      "interpretation": "Hỗ trợ một người hoặc góp vào việc chung không nên làm bạn bỏ quên nghĩa vụ đã có. Trước khi đưa tiền, giảm giá hay nhận thêm phần chi, cần nhìn rõ mức mình thực sự gánh được. Sự hào phóng có giới hạn giữ cho giúp đỡ không biến thành món nợ ngầm hoặc sự thiếu hụt kéo dài."
+    },
+    {
+      "position": 2,
+      "title": "Đừng dùng tiền để gánh thay trách nhiệm",
+      "interpretation": "Không phải mọi khó khăn đều cần giải quyết bằng cách bạn trả thêm hoặc nhận phần thiệt. Chia sẻ thông tin, kinh nghiệm tính toán hay làm rõ thỏa thuận có thể hữu ích hơn bù tiền liên tục. Sự hỗ trợ đúng không làm nền tài chính của bạn yếu đi và cũng không khiến người khác quen dựa vào một nguồn bù đắp."
+    },
+    {
+      "position": 3,
+      "title": "Bớt đầu mối để dòng tiền dễ kiểm soát",
+      "interpretation": "Quá nhiều khoản nhỏ, người cùng quyết hoặc thỏa thuận chồng chéo dễ che khuất tiền đang đi đâu và nghĩa vụ thuộc về ai. Thu gọn một phần không còn cần thiết giúp các bên chính nhìn rõ trách nhiệm hơn. Ít đầu mối chỉ thực sự tốt khi số liệu, quyền quyết định và phần chia trở nên minh bạch."
+    },
+    {
+      "position": 4,
+      "title": "Cắt thói quen đang âm thầm làm hao hụt",
+      "interpretation": "Một khoản chi theo sĩ diện, cam kết mua bán thiếu rõ ràng hoặc nếp trì hoãn đối chiếu tiền có thể gây hao hụt đều đặn. Nhận ra sớm cho phép bạn dừng phần gây hại trước khi nó thành bình thường. Việc cần bớt là nguyên nhân làm nguồn lực thất thoát, không phải mọi niềm vui hay nhu cầu chính đáng."
+    },
+    {
+      "position": 5,
+      "title": "Biết nhận nguồn lực đến đúng lúc",
+      "interpretation": "Khi đã bỏ bớt những khoản và cam kết làm mình phân tán, bạn dễ nhận ra một nguồn thu, sự chia sẻ chi phí hoặc đề nghị hỗ trợ thực sự phù hợp. Đừng từ chối chỉ vì tự ái, cũng đừng nhận mà bỏ qua nghĩa vụ đi kèm. Giá trị nằm ở khả năng tiếp nhận minh bạch và dùng đúng mục đích."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cắt thêm khi nguồn lực đã đủ dùng",
+      "interpretation": "Tiết giảm kéo dài quá mức có thể làm mất khả năng tạo thu nhập, giữ cam kết hoặc hỗ trợ việc chung. Khi nền tài chính đã cân lại, mục tiêu chuyển từ bớt đi sang dùng nguồn lực có ích hơn. Bạn có thể phân bổ cho trách nhiệm cần thiết và người cùng gánh, nhưng không nhận thay phần nghĩa vụ thuộc về họ."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "2.0"
+  }
+}

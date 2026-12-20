@@ -1,0 +1,23 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết nhiều hơn càng cần thấy phần hiểu biết đang đổi",
+    "coreMeaning": "Khi kiến thức, tài liệu và khả năng thực hành cùng mở rộng, bạn có điều kiện giải quyết vấn đề khó hơn và giúp người khác cùng học. Đây cũng là lúc cần giữ phản hồi, đối chiếu và khả năng sửa hiểu biết cũ. Một giai đoạn học thuận lợi có giá trị nhất khi nó tạo ra năng lực tiếp tục học trước điều chưa biết.",
+    "shadow": "Thành tích và vốn hiểu biết dễ làm bạn chỉ tìm người xác nhận điều mình đã tin. Nếu né câu hỏi khó, giữ kiến thức để bảo vệ vị thế hoặc xem một phương pháp thành công là đáp án lâu dài, sự đầy đặn bên ngoài sẽ che quá trình hiểu biết đang ngừng sống.",
+    "distilledWisdom": "Hiểu biết lớn cần đủ sáng để nhận ra giới hạn của chính nó."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Bạn học phù hợp giúp cả hai hiểu sâu hơn", "interpretation": "Hai người có nền tảng tương xứng và thế mạnh bổ sung có thể cùng giải những phần mà mỗi người khó thấy một mình. Học chung chỉ vì muốn hơn điểm hoặc lấy đáp án sẽ làm quan hệ sớm cạn. Mục tiêu rõ và sự trung thực về phần chưa hiểu giúp hợp tác tạo ra năng lực thật."},
+    {"position": 2, "title": "Giữ cách học trung thực khi lỗi chưa được thấy", "interpretation": "Một lời khen, kết quả tốt hoặc cách giải quen có thể che phần kiến thức còn mơ hồ. Cố bảo vệ đáp án chưa làm nó đúng hơn. Trình bày được căn cứ, chấp nhận kiểm tra và giữ thái độ thành thật với điều chưa biết giúp sai sót dần lộ ra mà không cần tranh thắng."},
+    {"position": 3, "title": "Thừa nhận lúc quá tải làm khả năng học bị thu hẹp", "interpretation": "Khi tài liệu, bài tập hoặc mục tiêu cùng dồn đến, bạn có thể không còn đủ tập trung để hiểu và vận dụng. Cố nhồi thêm chỉ tạo cảm giác vẫn tiến lên. Nhận rõ giới hạn giúp giữ phần kiến thức cốt lõi, giảm phân tán và khôi phục khả năng học có phản hồi."},
+    {"position": 4, "title": "Người chỉ ra điểm mù đáng quý hơn lời khen", "interpretation": "Khi đã có thành tích, bạn càng cần người đủ hiểu biết để hỏi tới căn cứ và phát hiện cách nghĩ một chiều. Một người thầy hoặc bạn học thẳng thắn không làm giảm năng lực của bạn. Góc nhìn khác giúp điều đã biết được kiểm chứng thay vì trở thành niềm tin không còn chịu sửa."},
+    {"position": 5, "title": "Chia cơ hội để nhiều người cùng phát huy năng lực", "interpretation": "Hiểu biết trở nên phong phú hơn khi người có khả năng được mời đóng góp, giải thích và phản biện. Giữ hết phần khó để bảo vệ danh tiếng khiến cả nhóm phụ thuộc vào một người. Trao không gian học và ghi nhận đúng đóng góp giúp tri thức tiếp tục sinh sôi qua nhiều cách nhìn."},
+    {"position": 6, "title": "Giữ kiến thức làm đặc quyền sẽ khiến hiểu biết khép lại", "interpretation": "Khi bạn chỉ giao tiếp với người cùng quan điểm và dùng trình độ để tạo khoảng cách, vốn biết có thể tăng mà khả năng học lại giảm. Kiến thức không còn tiếp xúc với câu hỏi thật sẽ dần thành vật trang trí cho vị thế. Hiểu sâu không cần tự nhốt mình khỏi phản biện."}
+  ],
+  "source": {"file": "55-loi-hoa-phong.json", "reflectionQuestionId": 55, "editorialVersion": "2.0"}
+}

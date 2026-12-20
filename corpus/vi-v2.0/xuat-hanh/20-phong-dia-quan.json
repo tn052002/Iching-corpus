@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn đời sống thật ở nơi đến trước khi rời đi",
+    "coreMeaning": "Một nơi mới dễ được nhìn qua cảnh đẹp, lời kể hoặc cảm giác trong chuyến ghé qua. Trước khi đi xa hay chuyển chỗ ở, hãy quan sát đời sống hằng ngày, cách mình sẽ hòa nhập và những nghĩa vụ còn nối với nơi cũ. Khi hình dung được kiểm chứng bằng nhiều góc nhìn, quyết định rời đi mới bớt phụ thuộc vào mong muốn thoát khỏi hiện tại.",
+    "shadow": "Khao khát thay đổi dễ khiến bạn chỉ thấy điều hấp dẫn ở nơi đến và chỉ thấy bất mãn ở nơi đang sống. Một trải nghiệm ngắn hoặc lời kể hợp ý có thể bị xem như toàn bộ sự thật. Góc nhìn ấy bỏ qua khác biệt văn hóa, nhịp sống và ảnh hưởng của quyết định lên người liên quan.",
+    "distilledWisdom": "Muốn hiểu nơi đến, hãy nhìn đời sống thường ngày chứ không chỉ khoảnh khắc gây ấn tượng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng chọn nơi đến từ một ấn tượng", "interpretation": "Một bức ảnh đẹp, chuyến ghé ngắn hoặc câu chuyện không vui chưa đủ để kết luận về nơi bạn sẽ sống hay đi qua. Quyết định dựa trên bề mặt dễ biến điều bất ngờ thành gánh nặng. Hãy tìm hiểu nhịp sống, điều kiện thực tế và phần mình phải tự xoay xở."},
+    {"position": 2, "title": "Một lời kể không đại diện cả nơi", "interpretation": "Kinh nghiệm của người khác phản ánh hoàn cảnh, nhu cầu và thời điểm riêng của họ. Nếu chỉ nhìn điểm đến qua một câu chuyện, bạn dễ mang theo kỳ vọng không thuộc về mình. Đối chiếu nhiều góc nhìn và nhận rõ điều còn chưa biết giúp hình dung bớt méo lệch."},
+    {"position": 3, "title": "Nhìn lại mình trước khi đi hoặc ở", "interpretation": "Trước khi lên đường, quay về hoặc kéo dài thời gian ở nơi mới, hãy xem điều gì thật sự thúc đẩy lựa chọn. Bạn đang đi về phía một đời sống đã hiểu hay chỉ muốn rời khỏi bất mãn hiện tại? Nhìn lại khả năng thích nghi và nghĩa vụ đang có giúp phân biệt hướng đi với phản ứng nhất thời."},
+    {"position": 4, "title": "Hiểu đời sống thường ngày trước khi chuyển đến", "interpretation": "Một nơi có thể rực rỡ với người ghé qua nhưng việc sống lâu dài còn dựa vào nhịp sinh hoạt, chi phí, quan hệ và cách cộng đồng vận hành. Nhìn bức tranh lớn giúp bạn biết mình có thể hòa nhập, đóng góp và gánh những thay đổi nào, thay vì chỉ bị hấp dẫn bởi hình ảnh bên ngoài."},
+    {"position": 5, "title": "Nhìn ảnh hưởng của hành trình lên người liên quan", "interpretation": "Ý định khám phá hoặc tìm một nơi phù hợp hơn vẫn có thể làm người đi cùng chịu thêm việc, hoặc khiến người ở lại gánh phần chưa được bàn rõ. Điều cần xét là tác động thật của lịch trình và quyết định nơi ở. Thiện chí không thay thế cuộc trao đổi về trách nhiệm chung."},
+    {"position": 6, "title": "Đi nhiều vẫn phải giữ cái nhìn khiêm nhường", "interpretation": "Kinh nghiệm qua nhiều nơi dễ khiến bạn tin mình hiểu một cộng đồng chỉ sau thời gian ngắn. Vị thế của người ghé qua hoặc người có nhiều lựa chọn có thể che khuất khó khăn của người sống tại đó. Giữ khả năng hỏi, nghe và sửa nhận định là phần trách nhiệm của người đi xa."}
+  ],
+  "source": {"file": "20-phong-dia-quan.json", "reflectionQuestionId": 20, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,51 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ lòng chân thật khi hai người không còn gặp nhau",
+    "coreMeaning": "Có lúc thiện ý vẫn không tạo được gần gũi vì nhu cầu, thời điểm và khả năng cam kết của hai người không gặp nhau. Ép một câu trả lời hoặc cố chứng minh tình cảm chỉ làm khoảng cách sâu hơn. Điều cần giữ là sự chân thật về mong muốn, quyền lựa chọn của mỗi bên và lòng tự trọng không phụ thuộc vào việc mối gắn kết có tiến triển ngay hay không.",
+    "shadow": "Bế tắc tình cảm dễ khiến một người tự hạ thấp mình để được giữ lại, hoặc biến thất vọng thành lời buộc tội phía kia. Cũng có người gọi sự im lặng là kiên nhẫn để né một sự thật khó chịu. Khi nhu cầu và giới hạn không còn được nói rõ, chịu đựng lâu chỉ làm sự gắn kết kém chân thật hơn.",
+    "distilledWisdom": "Không thể ép hai người gặp nhau bằng cách đánh mất sự thật của một người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ người giúp bạn tôn trọng tình cảm đúng đắn",
+      "interpretation": "Khi một mối gắn kết không thuận, bạn cần người đồng hành giúp mình giữ sự tỉnh táo và tự trọng. Những người chỉ cùng chỉ trích đối phương hoặc nuôi hy vọng thiếu căn cứ không thật sự bảo vệ bạn. Sự nâng đỡ đúng giúp bạn nhớ điều một quan hệ tự nguyện phải có, không tạo thêm phe đối đầu."
+    },
+    {
+      "position": 2,
+      "title": "Thích nghi với khoảng cách mà không đánh mất mình",
+      "interpretation": "Bạn có thể điều chỉnh kỳ vọng, nhịp gặp gỡ hoặc dạng cam kết khi hoàn cảnh chưa thuận. Nhưng chiều theo điều khiến mình tổn thương để đổi lấy sự hiện diện không phải linh hoạt. Một sự gắn kết đáng giữ cho phép hai bên thay đổi cách đến gần mà không buộc ai từ bỏ phẩm giá và ranh giới."
+    },
+    {
+      "position": 3,
+      "title": "Thừa nhận cách mình đã làm tổn thương kết nối",
+      "interpretation": "Nỗi thất vọng không miễn trách nhiệm cho lời nói, sự kiểm soát hoặc hành vi né tránh của bạn. Biện hộ bằng tình yêu hay hoàn cảnh chỉ khiến vết rạn khó được nhìn thẳng. Biết hổ thẹn trước điều sai giúp bạn dừng lặp lại nó, dù mối quan hệ có tiếp tục hay không."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ nối lại khi hai bên có nền tảng chung",
+      "interpretation": "Một lối mở xuất hiện khi cả hai cùng hiểu điều cần thay đổi và tự nguyện chịu phần trách nhiệm của mình. Cảm xúc mạnh hoặc nỗi sợ mất nhau chưa đủ tạo thành cơ sở chính đáng. Sự kết nối mới chỉ bền khi lời nói, giới hạn và dạng cam kết được hai người thật sự thừa nhận."
+    },
+    {
+      "position": 5,
+      "title": "Sau hòa giải, phải đổi điều từng gây đổ vỡ",
+      "interpretation": "Việc nói chuyện lại hoặc bớt căng thẳng mới chỉ là dấu hiệu ban đầu. Cách giao tiếp, ranh giới hay lời hứa từng làm hai người xa nhau vẫn cần được thay đổi trong đời sống thật. Nếu chỉ vui vì gần lại mà không sửa nền cũ, mối quan hệ sẽ trở về đúng điểm nghẽn trước đó."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra khi khoảng cách đã có điều kiện khép lại",
+      "interpretation": "Bế tắc giữa hai người có thể đổi khi sự sẵn sàng, hoàn cảnh hoặc cách liên hệ thực sự khác trước. Nó không tự hết chỉ vì một người đã chờ đủ lâu. Giữ lòng sáng giúp bạn nhận ra lối mở có thật, đồng thời không gán một khoảnh khắc xúc động thành lời bảo đảm cho tương lai."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.json",
+    "reflectionQuestionId": 12,
+    "editorialVersion": "2.0"
+  }
+}

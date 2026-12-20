@@ -1,0 +1,23 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gỡ điều ngăn cách để hai người nhìn thấy nhau",
+    "coreMeaning": "Tổn thương cũ, lời chưa nói và nhu cầu phải đúng có thể đặt một bức tường giữa hai người ngay cả khi tình cảm còn đó. Hoán không bảo níu giữ bằng mọi giá; quẻ nhắc tháo điều đang làm sự tin cậy ngưng chảy. Gắn kết được khôi phục qua sự thật, hành động nhất quán và một nền chung mà cả hai tự nguyện lựa chọn.",
+    "shadow": "Mong làm lành nhanh dễ khiến một người bỏ qua ranh giới, thu nhỏ nhu cầu hoặc gọi sự chịu đựng là bao dung. Xóa khoảng cách mà không chạm đến điều gây tổn thương chỉ đưa hai người trở lại cùng một vòng lặp. Có những chia cách cần được tháo; cũng có khoảng cách cần được giữ.",
+    "distilledWisdom": "Tình cảm trở lại khi ngăn cách được hiểu, không khi một người bị buộc quên đau."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nói sớm trước khi hiểu lầm thành câu chuyện cố định", "interpretation": "Một phản hồi chậm, lời nói vụng hoặc kỳ vọng chưa được nêu có thể khiến mỗi người tự diễn giải theo nỗi sợ của mình. Làm rõ khi khoảng cách còn nhỏ ngăn nghi ngờ bám rễ. Cuộc trò chuyện có ích không nhằm ép người kia đồng ý, mà để cả hai biết điều gì thật sự đã xảy ra."},
+    {"position": 2, "title": "Tìm lại điểm tựa trong điều hai người làm được", "interpretation": "Giữa bất an, lời hứa lớn ít đáng tin hơn những hành động nhỏ được giữ đều: nói thật, tôn trọng giới hạn và có mặt khi đã cam kết. Điểm tựa ấy giúp hai người nhìn lại mối quan hệ mà không phải bám vào hình ảnh cũ. Lòng tin trở lại từ điều được chứng minh, không từ nỗi sợ mất nhau."},
+    {"position": 3, "title": "Bỏ nhu cầu thắng mà không bỏ lòng tự trọng", "interpretation": "Khi mọi cuộc nói chuyện đều phải xác định ai đúng, điều cần được hiểu sẽ bị đẩy ra sau lòng tự ái. Buông phần hơn thua mở chỗ để nghe nỗi lo và trách nhiệm của mình. Nhưng hòa giải không đòi bạn nhận lỗi thay, từ bỏ ranh giới hay chấp nhận cách đối xử làm mình tổn thương."},
+    {"position": 4, "title": "Rời thế đối đầu để tìm nền chung thật sự", "interpretation": "Hai người dễ kéo bạn bè, quá khứ hoặc những chuẩn mực bên ngoài vào để củng cố phe của mình. Mối quan hệ chỉ tiến được khi cả hai trở lại điều mình thực sự muốn xây và phần trách nhiệm sẵn sàng nhận. Nền chung không xóa khác biệt; nó cho biết khác biệt nào còn có thể cùng sống."},
+    {"position": 5, "title": "Người tạo bất an cần chủ động làm rõ", "interpretation": "Khi lời nói hoặc hành động của một người làm lòng tin dao động, im lặng sẽ khiến khoảng trống lớn thêm. Người có phần trách nhiệm cần nói rõ, nhận đúng phần mình và cho thấy thay đổi bằng hành động nhất quán. Một lời xin lỗi chỉ mở đường; cách đối xử về sau mới cho biết ngăn cách có thực sự được tháo."},
+    {"position": 6, "title": "Giữ khoảng cách với tình cảm đang gây hại", "interpretation": "Không phải mọi mối quan hệ đều nên được đưa trở lại như cũ. Khi kiểm soát, hạ thấp hoặc tổn thương lặp lại, rời đi hay giữ khoảng cách là một giới hạn chính đáng. Hoán không biến đoàn tụ thành nghĩa vụ. Sự gắn kết chân thật không yêu cầu bạn đánh đổi sự bình an và quyền tự quyết."}
+  ],
+  "source": {"file": "59-phong-thuy-hoan.json", "reflectionQuestionId": 59, "editorialVersion": "2.0"}
+}

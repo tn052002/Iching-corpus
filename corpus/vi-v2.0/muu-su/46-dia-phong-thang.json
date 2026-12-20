@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đưa dự định đi lên bằng nền móng có thật",
+    "coreMeaning": "Một dự định lớn dần khi mục đích rõ, phần việc nhỏ được hoàn thành và năng lực thực hiện tăng theo từng chặng. Sự ủng hộ có thể mở đường, nhưng không thay cho bằng chứng rằng kế hoạch vận hành được. Mỗi bước mở rộng cần làm rõ thêm người chịu trách nhiệm, nguồn lực phải có và điều kiện để dừng hoặc điều chỉnh.",
+    "shadow": "Sự hưởng ứng, một phê duyệt hoặc cơ hội mở rộng dễ bị nhầm với việc dự định đã trưởng thành. Nếu quy trình, người làm và khả năng chịu hệ quả chưa theo kịp, quy mô lớn hơn chỉ đưa điểm yếu lên một tầng khó sửa hơn.",
+    "distilledWisdom": "Mở rộng sau khi bước nhỏ đã chạy được, không sau một làn sóng hào hứng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự ủng hộ mở đường nhưng kế hoạch phải tự đứng",
+      "interpretation": "Một người có uy tín hoặc nhóm cộng sự có thể tin vào dự định khi nó còn non trẻ. Niềm tin ấy giúp bạn bắt đầu, nhưng không chứng minh cách làm đã đúng. Cần dùng cơ hội đầu tiên để kiểm chứng giả định, học từ phản hồi và tạo kết quả đủ rõ."
+    },
+    {
+      "position": 2,
+      "title": "Một cam kết nhỏ được giữ hơn lời hứa lớn",
+      "interpretation": "Đề xuất vừa sức, nói thật giới hạn và hoàn thành phần đã nhận tạo lòng tin cho dự định tốt hơn một màn giới thiệu đầy tham vọng. Sự chân thành chỉ thuyết phục khi đi cùng kết quả. Làm chắc một mắt xích giúp người khác biết kế hoạch có nền để hợp tác."
+    },
+    {
+      "position": 3,
+      "title": "Đường mở rộng càng thoáng, trách nhiệm càng phải rõ",
+      "interpretation": "Khi được chấp thuận, có thêm nguồn lực hoặc gặp ít phản đối, kế hoạch dễ tiến rất nhanh. Sự thuận lợi không làm biến mất phụ thuộc và hệ quả. Trước bước lớn hơn, cần biết ai quyết, ai làm, ai chịu ảnh hưởng và điều gì chứng minh chặng này đã hoàn tất."
+    },
+    {
+      "position": 4,
+      "title": "Đặt dự định vào trật tự lớn hơn lợi ích riêng",
+      "interpretation": "Một kế hoạch được nâng bởi cộng sự, nguồn lực chung và những người sẽ chịu tác động từ kết quả. Nhìn đủ các phần ấy giúp mục tiêu cá nhân không lấn át điều đã cam kết. Sự biết ơn có giá trị khi chuyển thành cách phân quyền, ghi nhận và chịu trách nhiệm công bằng."
+    },
+    {
+      "position": 5,
+      "title": "Chia kế hoạch thành những bậc có thể kiểm chứng",
+      "interpretation": "Mỗi giai đoạn nên tạo ra một kết quả đủ thật để quyết định có đi tiếp hay không. Bỏ qua thử nghiệm, phản hồi hoặc năng lực vận hành khiến quy mô chạy trước hiểu biết. Từng bậc rõ ràng không làm kế hoạch chậm; nó ngăn một sai lầm nhỏ được nhân lên."
+    },
+    {
+      "position": 6,
+      "title": "Đừng mở rộng một dự định đã mất mục đích",
+      "interpretation": "Bạn có thể tiếp tục thêm người, thêm việc và thêm nguồn lực chỉ vì kế hoạch từng được kỳ vọng. Khi không còn biết sự tăng trưởng phục vụ ai hoặc giải quyết vấn đề gì, nỗ lực nhiều hơn sẽ đẩy dự định xa khỏi lý do bắt đầu. Cần xét lại hướng trước quy mô."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "2.0"
+  }
+}

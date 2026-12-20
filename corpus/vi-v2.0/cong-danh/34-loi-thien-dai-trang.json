@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có quyền tiến lên càng phải biết điều gì không nên làm",
+    "coreMeaning": "Năng lực, uy tín hoặc quyền quyết định lớn hơn cho phép bạn đảm nhận việc khó và tạo thay đổi rõ rệt. Nhưng sức nghề nghiệp chỉ đáng tin khi đi cùng trách nhiệm, giới hạn thẩm quyền và mục tiêu phục vụ công việc chung. Trước một bước tiến lớn, điều cần xét không chỉ là bạn có làm được hay không, mà còn là vai trò ấy có chính đáng và cách dùng ảnh hưởng có khiến người khác cùng làm tốt hơn không.",
+    "shadow": "Khi đang được trọng dụng, bạn dễ xem phản biện là cản trở và dùng chức vị để ép một quyết định đi nhanh hơn. Khả năng thắng một cuộc tranh không chứng minh cuộc tranh ấy đáng có. Quyền lực thiếu tự chủ làm đồng nghiệp im tiếng, che khuất sai lầm và biến thành tích trước mắt thành tổn thất uy tín lâu dài.",
+    "distilledWisdom": "Bản lĩnh nghề nghiệp thể hiện ở cách bạn tự giới hạn quyền lực của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng nhận quyền lớn hơn kết quả đã chứng minh",
+      "interpretation": "Một thành công mới hoặc lời khen ban đầu dễ khiến bạn muốn nhận ngay phạm vi lớn hơn. Khi năng lực chưa được kiểm chứng qua trách nhiệm thật, tham vọng đi trước nền nghề sẽ làm lộ điểm yếu đúng lúc rủi ro tăng cao. Hãy để kết quả lặp lại đủ rõ trước khi biến sự tự tin thành yêu cầu về chức vị."
+    },
+    {
+      "position": 2,
+      "title": "Ảnh hưởng mạnh không cần biến thành áp đảo",
+      "interpretation": "Người có tiếng nói không phải lúc nào cũng cần nói lời cuối cùng. Giữ tiêu chuẩn rõ, nghe người ở gần công việc và để phản biện đi đến nơi giúp quyền hạn trở nên đáng tin. Tự chủ ở đây không làm bạn yếu đi; nó ngăn vị thế cá nhân thay thế căn cứ chuyên môn."
+    },
+    {
+      "position": 3,
+      "title": "Không phải mọi cản trở đều cần một cuộc đối đầu",
+      "interpretation": "Dùng ảnh hưởng để thắng người bất đồng có thể khiến bạn mắc kẹt trong cuộc tranh vị thế thay vì giải quyết công việc. Càng ép, người khác càng phòng thủ hoặc chỉ tuân theo bề mặt. Hãy phân biệt sự chống đối cần xử lý với phản biện đang chỉ ra giới hạn thật trong quyết định của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Đủ năng lực và thẩm quyền thì tiến dứt khoát",
+      "interpretation": "Khi mục tiêu đã rõ, năng lực đã được chứng minh và quyền quyết định tương xứng với trách nhiệm, bạn không cần tạo thêm kịch tính để mở đường. Một bước tiến lớn lúc này dựa trên nền nghề vững và sự phối hợp đã thông. Sự dứt khoát có giá trị vì nó giải phóng công việc, không vì nó phô bày quyền lực."
+    },
+    {
+      "position": 5,
+      "title": "Bỏ nhu cầu thắng để giữ người dám nói thật",
+      "interpretation": "Có lúc nhượng một cách làm hoặc thôi truy phần hơn thua giúp bạn giữ được điều quý hơn: đồng nghiệp còn dám phản biện và hợp tác. Không tiếp tục áp đảo không phải mất quyền. Đó là lựa chọn dùng ảnh hưởng để bảo vệ chất lượng quyết định thay vì bảo vệ hình ảnh luôn đúng của mình."
+    },
+    {
+      "position": 6,
+      "title": "Vị thế cứng nhắc sẽ khóa chính người nắm quyền",
+      "interpretation": "Khi đã công khai một quyết định quá cứng, bạn có thể tiếp tục ép chỉ vì sợ đổi ý làm mất uy. Càng dùng quyền để cứu lựa chọn cũ, khoảng sửa sai càng hẹp. Dừng cưỡng ép, nhìn lại căn cứ và đổi cách triển khai là trách nhiệm lãnh đạo, không phải thừa nhận mình không đủ mạnh."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "2.0"
+  }
+}

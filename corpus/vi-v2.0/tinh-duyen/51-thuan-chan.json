@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi một sự thật làm mối quan hệ rung chuyển",
+    "coreMeaning": "Một lời nói, thay đổi hoặc phát hiện bất ngờ có thể làm cảm giác tin cậy chao đảo. Phản ứng sợ hãi ban đầu cho thấy điều gì đang quan trọng với bạn, nhưng nó chưa phải toàn bộ sự thật về mối quan hệ. Cần lấy lại bình tĩnh để phân biệt điều đã xảy ra, điều mình đang suy diễn và cam kết mà hai người thực sự có thể chịu trách nhiệm.",
+    "shadow": "Sợ mất nhau dễ biến thành truy hỏi, níu kéo, rút lui hoặc đòi một lời bảo đảm ngay lập tức. Những phản ứng ấy có thể làm nỗi sợ của bạn trở thành sức ép đối với người kia. Im lặng kéo dài cũng không tạo an toàn; nó chỉ để sự suy diễn tiếp tục nói thay sự thật.",
+    "distilledWisdom": "Biến cố bộc lộ chất lượng gắn bó qua cách hai người đối diện sự thật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cảm giác bất an cần được gọi đúng tên",
+      "interpretation": "Một thay đổi nhỏ trong cách liên lạc hoặc một câu nói bất ngờ có thể làm bạn sợ mình không còn được coi trọng. Đừng vội biến cảm giác ấy thành kết luận về người kia. Gọi rõ điều khiến mình bất an và nghe câu trả lời thực giúp nỗi sợ mở đường cho đối thoại thay vì kiểm soát."
+    },
+    {
+      "position": 2,
+      "title": "Đừng níu lại sự gần gũi vừa mất bằng sức ép",
+      "interpretation": "Khi khoảng cách xuất hiện, bạn có thể muốn nhắn liên tục, đòi xác nhận hoặc đưa ra cam kết lớn để kéo người kia trở lại. Sự gần gũi cưỡng ép không phục hồi niềm tin. Tôn trọng khoảng lùi cần thiết và giữ cách đối xử tử tế giúp hai người nhìn rõ điều còn có thể xây lại."
+    },
+    {
+      "position": 3,
+      "title": "Sợ nói thật sẽ để suy diễn điều khiển quan hệ",
+      "interpretation": "Bạn có thể im lặng vì lo một cuộc trao đổi sẽ làm mọi thứ tệ hơn. Nhưng khi vấn đề cần được gọi tên, sự né tránh khiến mỗi người tự viết một câu chuyện riêng. Nói phần mình biết, thừa nhận phần chưa hiểu và nghe phản hồi là hành động cần thiết để quan hệ không bị đóng băng."
+    },
+    {
+      "position": 4,
+      "title": "Cãi rồi làm hòa mãi vẫn có thể là mắc kẹt",
+      "interpretation": "Nếu cùng một bất an liên tục dẫn tới trách móc, rút lui rồi tạm yên, cường độ cảm xúc không còn giúp hai người hiểu nhau hơn. Điều cần đổi là cách nêu nhu cầu, giữ ranh giới và xử lý bất đồng. Phản ứng mạnh hơn chỉ làm vòng lặp sâu thêm khi nguyên nhân vẫn nguyên."
+    },
+    {
+      "position": 5,
+      "title": "Giữa nhiều xáo trộn, giữ nguyên tắc tôn trọng nhau",
+      "interpretation": "Khi hoàn cảnh quanh hai người liên tục thay đổi, không phải mọi câu hỏi đều có thể trả lời ngay. Tuy vậy, sự trung thực, quyền được nói không và trách nhiệm với lời đã hứa vẫn phải rõ. Giữ những nguyên tắc ấy ngăn biến động bên ngoài biến thành lý do để làm tổn thương hoặc thao túng nhau."
+    },
+    {
+      "position": 6,
+      "title": "Học từ đổ vỡ quanh mình nhưng đừng sống thay họ",
+      "interpretation": "Câu chuyện của một cặp đôi khác có thể làm bạn nhận ra dấu hiệu né tránh, phụ thuộc hoặc thiếu cam kết trong chính mối quan hệ của mình. Bài học ấy đáng xem xét, nhưng không phải lời tiên đoán. Dùng nó để đối thoại sớm và hiểu nhau rõ hơn, thay vì nghi ngờ người kia vì kết cục của người khác."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "2.0"
+  }
+}

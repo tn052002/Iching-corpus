@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi cách gắn bó khi khuôn cũ không còn chứa được hai người",
+    "coreMeaning": "Một cách tìm hiểu, cam kết hoặc sống cùng từng phù hợp có thể trở nên chật hẹp khi hai người và hoàn cảnh đã đổi. Thay đổi sâu chỉ có nền khi vấn đề được nhìn nhận qua thời gian, cả hai hiểu điều sẽ khác đi và tự nguyện bước vào cách gắn bó mới. Tình yêu không bền nhờ giữ nguyên hình thức bằng mọi giá.",
+    "shadow": "Một cuộc cãi vã dễ khiến người ta muốn xóa bỏ mọi điều đã xây, còn nỗi sợ mất nhau dễ khiến một khuôn quan hệ hết sức sống vẫn được kéo dài. Cả đổi theo cảm xúc lẫn giữ vì quen thuộc đều né câu hỏi khó: điều gì thật sự không còn phù hợp giữa hai người.",
+    "distilledWisdom": "Mối quan hệ chỉ đổi bền khi hai người cùng hiểu và cùng chọn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thấy khoảng cách chưa đủ để đổi lời cam kết",
+      "interpretation": "Một lần hụt hẫng cho thấy điều cần được nói, nhưng chưa chắc đã chỉ ra hình thức quan hệ nên thay thế. Trước quyết định lớn, hai người cần hiểu kỳ vọng, ranh giới và phần trách nhiệm đang gây căng thẳng. Chậm lại để hiểu không đồng nghĩa phủ nhận vấn đề."
+    },
+    {
+      "position": 2,
+      "title": "Khi cả hai đã rõ, đừng kéo dài mập mờ",
+      "interpretation": "Nếu cách gắn bó cũ liên tục không đáp ứng điều hai người cần, và cả hai đã đủ tin cậy để nói rõ lựa chọn mới, trì hoãn chỉ kéo dài bất an. Đó có thể là xác lập cam kết, đổi ranh giới hoặc kết thúc một trạng thái không còn trung thực."
+    },
+    {
+      "position": 3,
+      "title": "Đừng phá bỏ vì một lần tổn thương",
+      "interpretation": "Một lời nói vụng hoặc một cuộc xung đột chưa đủ để định nghĩa toàn bộ mối quan hệ. Nhưng khi cùng một cách đối xử gây tổn thương qua nhiều lần và đã được nói rõ, gọi nó là chuyện nhỏ cũng là từ chối thực tế. Điều cần đổi phải được nhận ra như một mẫu hình."
+    },
+    {
+      "position": 4,
+      "title": "Lòng tin cho phép hai người viết lại thỏa thuận",
+      "interpretation": "Không ai có quyền đơn phương đặt ra hình thức yêu, mức cam kết hay ranh giới mới rồi yêu cầu người kia thích nghi. Khi hai người còn tin vào sự thành thật và tự do của nhau, họ có thể nói rõ lý do cần đổi và cùng chịu trách nhiệm cho lựa chọn mới."
+    },
+    {
+      "position": 5,
+      "title": "Tình cảm đổi thật sẽ hiện ra trong cách đối xử",
+      "interpretation": "Lời hứa bắt đầu lại chỉ có nghĩa khi cách lắng nghe, giữ lời và tôn trọng ranh giới cùng thay đổi. Một người không cần liên tục tuyên bố mình khác trước nếu hành vi đã rõ và nhất quán. Niềm tin trở lại từ điều được sống, không từ lời thuyết phục."
+    },
+    {
+      "position": 6,
+      "title": "Cách gắn bó mới cần thời gian để thành nếp",
+      "interpretation": "Sau khi hai người đổi cách liên hệ, một bên có thể đã chuyển sâu còn bên kia mới theo được phần hình thức. Liên tục thử thêm luật mới hoặc kiểm tra tình cảm khiến sự ổn định không kịp hình thành. Cần nhìn cách mới vận hành trong đời thường trước khi lại đòi một cuộc đổi khác."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "2.0"
+  }
+}

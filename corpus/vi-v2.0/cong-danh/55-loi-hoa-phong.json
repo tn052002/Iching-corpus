@@ -1,0 +1,23 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dùng lúc đang thuận để mở rộng năng lực chung",
+    "coreMeaning": "Khi cơ hội, quyền hạn và sự tín nhiệm cùng tăng, bạn có điều kiện gánh việc lớn hơn và tạo ảnh hưởng rộng hơn. Đây cũng là lúc cần làm cho tiêu chuẩn rõ, thông tin đi được đến người quyết định và năng lực không chỉ tập trung vào một người. Thành quả hiện tại có giá trị nhất khi nó giúp tập thể ứng phó được với thay đổi.",
+    "shadow": "Thành công dễ khiến lời khen lấn át phản biện và vị thế trở thành bằng chứng rằng mọi quyết định đều đúng. Nếu bạn giữ hết quyền, chỉ nghe người thuận ý hoặc xem dấu hiệu bất thường là chuyện nhỏ, chính sự đầy đủ hiện tại sẽ che mất giới hạn đang hình thành.",
+    "distilledWisdom": "Vị thế lớn cần tầm nhìn đủ sáng để thấy cả điều đang đổi khác."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đúng người cùng gánh, việc lớn mới đi xa", "interpretation": "Một giai đoạn nhiều cơ hội cần người cộng tác đủ năng lực và đáng tin, không chỉ người sẵn lòng tán thành. Khi mục tiêu, tiêu chuẩn và phần trách nhiệm được hiểu chung, sự phối hợp làm năng lực của mỗi bên phát huy tốt hơn. Quan hệ nghề nghiệp bền không chỉ dựa vào lợi ích đang có."},
+    {"position": 2, "title": "Khi sự thật khó lọt tới nơi quyết định", "interpretation": "Vị thế cao hoặc thành tích tốt có thể khiến thông tin bất lợi bị làm nhẹ trước khi đến bạn. Nói lớn hơn chưa chắc làm người khác tin hơn. Giữ dữ kiện rõ, tiêu chuẩn nhất quán và cách trao đổi không vụ lợi giúp vấn đề được nhìn nhận mà không biến thành cuộc giành uy tín."},
+    {"position": 3, "title": "Thừa nhận lúc quyền hạn không còn đủ để xoay chuyển", "interpretation": "Có tình thế mà phạm vi trách nhiệm đã rộng hơn khả năng quan sát hoặc nguồn lực bạn thực sự điều động được. Cố tỏ ra vẫn kiểm soát chỉ làm phần việc thiết yếu dễ bị bỏ sót. Nhìn rõ giới hạn giúp bảo toàn uy tín và khôi phục điều kiện để hành động có trách nhiệm."},
+    {"position": 4, "title": "Giữ bên mình người dám nói điều trái ý", "interpretation": "Khi bạn đang được tin cậy, người đáng quý là người có thể chỉ ra sai lệch mà không tìm cách hạ thấp bạn. Một đồng nghiệp thẳng thắn hoặc góc nhìn độc lập giúp phân biệt thành tựu thật với cảm giác mọi việc đều ổn. Quyền hạn sáng hơn khi còn chỗ cho phản biện."},
+    {"position": 5, "title": "Trao cơ hội để người có năng lực cùng tỏa sáng", "interpretation": "Một vị thế đang thuận không cần được bảo vệ bằng cách giữ mọi phần quan trọng cho riêng mình. Làm rõ quyền quyết định, trao việc xứng năng lực và ghi nhận đúng đóng góp giúp tập thể tiếp tục lớn lên. Thành công được giữ bằng nhiều người có thể làm tốt, không bằng một người luôn đứng giữa."},
+    {"position": 6, "title": "Đừng để chức vị tách bạn khỏi công việc thật", "interpretation": "Khi mọi thông tin đều qua nhiều lớp và người chung quanh chỉ nói điều an toàn, vị thế dễ trở thành căn phòng khép kín. Bạn có thể sở hữu nhiều quyền hơn nhưng hiểu thực tế ít hơn. Danh tiếng trở nên rỗng nếu nó được bảo vệ bằng khoảng cách với người làm và kết quả thật."}
+  ],
+  "source": {"file": "55-loi-hoa-phong.json", "reflectionQuestionId": 55, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đưa hứng thú học tập vào việc hiểu và luyện thật",
+    "coreMeaning": "Một chủ đề mới, người dạy giỏi hoặc nhóm học sôi nổi có thể đánh thức ham muốn tìm hiểu. Hứng thú ấy trở thành năng lực khi bạn dùng nó để đặt câu hỏi, luyện phần chưa vững và kiểm chứng điều mình tưởng đã hiểu. Đừng đo việc học bằng cảm giác bận rộn hay phấn khởi. Hãy nhìn xem kiến thức có được nối lại và dùng đúng trong bài mới hay chưa.",
+    "shadow": "Cảm giác khám phá dễ khiến việc đăng ký, ghi chép hoặc nói về một chủ đề được nhầm với hiểu biết. Bạn có thể chạy theo phương pháp được tung hô, học để được khen hoặc né phần khó làm mất hứng. Sự say mê không qua luyện tập thường để lại nhiều khái niệm quen tai nhưng ít năng lực sử dụng.",
+    "distilledWisdom": "Hứng thú mở cửa cho việc học; luyện tập và kiểm chứng mới giúp hiểu biết ở lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng xem kế hoạch học như một kết quả",
+      "interpretation": "Mua tài liệu, đăng ký một khóa hoặc công bố mục tiêu có thể tạo cảm giác mình đã tiến. Nhưng khí thế chuẩn bị chưa cho thấy bạn hiểu hay làm được gì. Hãy để niềm vui ban đầu dẫn vào thời gian học thật, bài tập thật và phần chưa biết thật, thay vì dùng lời tuyên bố thay cho tiến bộ."
+    },
+    {
+      "position": 2,
+      "title": "Giữ căn cứ giữa một chủ đề đang được tung hô",
+      "interpretation": "Khi ai cũng hào hứng với một kiến thức hoặc phương pháp, điểm yếu của nó dễ bị bỏ qua. Người học vững biết kiểm tra nguồn, điều kiện áp dụng và phần mình chưa hiểu trước khi theo. Chọn sớm điều đáng học hoặc bỏ sớm điều thiếu căn cứ đều tốt hơn bị sức nóng của đám đông dẫn dắt."
+    },
+    {
+      "position": 3,
+      "title": "Đừng học chỉ để được người khác công nhận",
+      "interpretation": "Mong được thầy cô, người hướng dẫn hoặc bạn học tán thưởng có thể khiến bạn chọn câu trả lời an toàn và giấu phần chưa hiểu. Khi lời khen trở thành mục tiêu, phản hồi cũng khó chạm tới chỗ cần sửa. Giá trị của việc học nằm ở mức hiểu thật, không ở hình ảnh người học giỏi."
+    },
+    {
+      "position": 4,
+      "title": "Biến khí thế học chung thành hiểu biết chung",
+      "interpretation": "Một người ham học có thể kéo cả nhóm đặt câu hỏi và cùng vượt qua phần khó. Sức dẫn dắt ấy hữu ích khi mọi ý kiến đều được kiểm chứng, không khi cả nhóm chỉ lặp lại người nói cuốn hút nhất. Chia việc tìm hiểu, phản biện và giải thích cho nhau sẽ biến sự hào hứng thành năng lực thật."
+    },
+    {
+      "position": 5,
+      "title": "Vẫn theo học không có nghĩa chỗ hổng đã biến mất",
+      "interpretation": "Bạn có thể tiếp tục đến lớp, hoàn thành bài hoặc giữ lịch học trong khi một phần nền tảng chưa bao giờ được hiểu rõ. Sự đều đặn đáng quý nhưng không tự sửa được chỗ hổng kéo dài. Cần nhận ra lỗi lặp lại bắt đầu từ đâu và quay lại đúng phần đó, thay vì chỉ giữ nhịp bề ngoài."
+    },
+    {
+      "position": 6,
+      "title": "Tỉnh khỏi say mê một phương pháp để học lại cho đúng",
+      "interpretation": "Một cách học từng khiến bạn phấn khởi có thể về sau chỉ tạo cảm giác tiến bộ. Nhận ra điều ấy không làm thời gian đã bỏ ra vô nghĩa. Đổi nguồn, sửa cách luyện hoặc quay lại nền tảng là cách dùng trải nghiệm cũ để học tốt hơn, thay vì tiếp tục chỉ để bảo vệ lựa chọn ban đầu."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "2.0"
+  }
+}

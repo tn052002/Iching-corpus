@@ -1,0 +1,23 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khác cách làm vẫn có thể cùng giữ chuẩn nghề nghiệp",
+    "coreMeaning": "Trong công việc, bất đồng về cách làm không tự động biến đồng nghiệp thành đối thủ. Một góc nhìn trái chiều có thể chỉ ra rủi ro hoặc cơ hội mà bạn chưa thấy. Điều cần giữ là mục tiêu, trách nhiệm và tiêu chuẩn chung; phần khác biệt có thể được nói thẳng mà không buộc mọi người phải giống nhau. Hợp tác trưởng thành chịu được phản biện.",
+    "shadow": "Khi đồng nhất uy tín với việc mình phải đúng, bạn dễ xem phản biện là chống đối và kéo tập thể thành các phe. Chiều ngược lại, né bất đồng để giữ vẻ hòa thuận khiến quyết định yếu vẫn được thông qua. Cả đối đầu lẫn đồng thuận giả đều làm chất lượng công việc suy giảm.",
+    "distilledWisdom": "Giữ chuẩn chung, nhưng để những cách nhìn khác nhau cùng kiểm chứng quyết định."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng vội kéo lại điều đang rời khỏi mình", "interpretation": "Một vai trò, cơ hội hoặc mối hợp tác lùi xa không phải lúc nào cũng cần giành lại ngay. Càng gây sức ép, bạn càng dễ đánh đổi phẩm giá hoặc chuẩn nghề nghiệp. Giữ phần việc của mình rõ ràng và để khoảng cách làm lộ ra điều còn đáng tiếp tục."},
+    {"position": 2, "title": "Cuộc nói chuyện riêng có thể mở lại hợp tác", "interpretation": "Một bất đồng khó tháo trong cuộc họp đông người đôi khi được nhìn rõ qua cuộc trao đổi chân thành giữa những người trực tiếp chịu trách nhiệm. Bớt hình thức giúp mỗi bên nói điều thật sự vướng. Tiếng nói chung thường bắt đầu từ việc hiểu đúng vấn đề, không phải từ một tuyên bố lớn."},
+    {"position": 3, "title": "Khởi đầu trục trặc chưa quyết định cả quá trình", "interpretation": "Một lần phối hợp vụng, phản hồi gay gắt hoặc kết quả đầu chưa đạt dễ khiến bạn kết luận người khác không thể làm cùng. Nếu hai phía còn sửa cách trao đổi và giữ trách nhiệm, quan hệ nghề nghiệp vẫn có thể đổi hướng. Hãy đánh giá bằng diễn biến tiếp theo, không chỉ bằng ấn tượng đầu."},
+    {"position": 4, "title": "Chọn người đáng tin, không chỉ người đứng cùng phe", "interpretation": "Khi thấy mình lạc lõng trong tập thể, bạn dễ bám vào bất kỳ ai tỏ ra đồng tình. Sự tin cậy cần dựa trên cách họ giữ lời, chịu trách nhiệm và nói thật khi bất đồng. Một đồng minh có phẩm chất giúp bạn đứng vững; một phe tạm thời chỉ làm sự chia rẽ sâu thêm."},
+    {"position": 5, "title": "Nhìn vào thiện chí phía sau cách làm khác", "interpretation": "Người khác có thể trình bày vụng hoặc dùng phương pháp trái thói quen của bạn mà vẫn muốn công việc thành công. Khi nhận ra thiện chí ấy, hãy tháo những rào cản về vai trò, ngôn ngữ hoặc thể diện đang ngăn hợp tác. Không cần bỏ tiêu chuẩn để đến gần một cách làm mới."},
+    {"position": 6, "title": "Đừng biến phản biện thành bằng chứng của thù địch", "interpretation": "Định kiến khiến một câu hỏi trở thành sự công kích và một đề nghị hỗ trợ thành ý muốn giành quyền. Trước khi đáp trả, cần phân biệt dữ kiện với suy đoán về động cơ. Khi nghi kỵ được kiểm chứng, người bạn từng đề phòng có thể chính là người giúp quyết định bớt sai."}
+  ],
+  "source": {"file": "38-hoa-trach-khue.json", "reflectionQuestionId": 38, "editorialVersion": "2.0"}
+}

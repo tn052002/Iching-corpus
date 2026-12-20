@@ -1,0 +1,23 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đến gần nhau bằng lắng nghe, không bằng chiều theo",
+    "coreMeaning": "Tình cảm sâu lên qua những lần hai người chịu nghe điều khó nói và để sự tin cậy hình thành từ hành động nhỏ. Bạn không cần áp đặt để tạo ảnh hưởng lên một mối quan hệ; sự hiện diện bền bỉ và cách nói không làm người kia phòng thủ thường đi xa hơn. Mềm mại chỉ là sức mạnh khi cả hai vẫn có quyền lựa chọn và giữ ranh giới riêng.",
+    "shadow": "Sợ mất kết nối dễ khiến bạn đổi mong muốn theo phản ứng của người kia, im lặng trước điều làm mình tổn thương hoặc gọi sự nhượng bộ một chiều là thấu hiểu. Khi một người phải liên tục nhỏ lại để giữ tình cảm, sự gần gũi đang được đổi bằng quyền tự chủ.",
+    "distilledWisdom": "Lắng nghe giúp hai người đến gần; ranh giới giữ cho sự gần gũi không thành lệ thuộc."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng gửi tín hiệu đổi thay theo từng phản ứng", "interpretation": "Muốn giữ cửa kết nối mở có thể khiến bạn lúc tiến, lúc lùi theo thái độ của người kia. Những tín hiệu trái ngược làm cả hai khó biết điều gì là thật. Khi lòng mình đã đủ rõ, hãy nói điều bạn muốn và tôn trọng câu trả lời thay vì liên tục đổi cách để được đón nhận."},
+    {"position": 2, "title": "Tìm sự thật thay vì đoán điều người kia giấu", "interpretation": "Một khoảng cách hay thay đổi trong cách cư xử có thể có nhiều nguyên nhân. Suy đoán kéo dài chỉ khiến nỗi sợ tự tạo thêm bằng chứng cho nó. Một cuộc trao đổi rõ ràng, dựa trên điều thực sự đã xảy ra, giúp hai người hiểu phần chìm mà không biến tình yêu thành cuộc điều tra."},
+    {"position": 3, "title": "Nhượng bộ liên tục không tạo ra đồng thuận", "interpretation": "Đồng ý với mọi mong muốn có thể giữ yên một cuộc trò chuyện nhưng không giải quyết khác biệt. Nếu bạn không còn nói được điều mình không chấp nhận, người kia cũng không có cơ hội hiểu con người thật của bạn. Đồng thuận chỉ có giá trị khi hai tiếng nói đều còn hiện diện."},
+    {"position": 4, "title": "Lắng nghe để tìm cách cả hai cùng bước", "interpretation": "Một cuộc trò chuyện tốt không chỉ giúp hai người bớt căng thẳng mà còn làm rõ điều mỗi bên sẵn lòng thực hiện. Khi nhu cầu, giới hạn và trách nhiệm được nối thành một lựa chọn chung, sự mềm mại tạo ra chuyển động thật. Tránh bất đồng không phải thước đo của hòa hợp."},
+    {"position": 5, "title": "Thay đổi lời hứa cần thay đổi cả cách sống", "interpretation": "Một cam kết mới chỉ có ý nghĩa khi hai người hiểu vì sao cần đổi, điều gì sẽ khác và cách nhận ra nó đang được giữ. Những lần trao đổi sau đó không phải dấu hiệu thất bại; chúng giúp lời hứa thích nghi với đời sống thật. Tình cảm trưởng thành qua việc sửa cách làm, không chỉ nhắc lại ý tốt."},
+    {"position": 6, "title": "Đừng đánh mất mình để giữ một người", "interpretation": "Nếu sự bình yên luôn đòi bạn từ bỏ quyền lựa chọn, nguồn lực hoặc những nguyên tắc bảo vệ phẩm giá, thích nghi đã trở thành tự xóa mình. Không mối quan hệ nào được làm lành bằng việc một người mất tiếng nói. Tình cảm cần chỗ cho hai người cùng tồn tại, không phải một người liên tục lùi."}
+  ],
+  "source": {"file": "57-thuan-ton.json", "reflectionQuestionId": 57, "editorialVersion": "2.0"}
+}

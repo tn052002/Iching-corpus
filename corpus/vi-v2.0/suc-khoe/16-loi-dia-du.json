@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến động lực chăm sóc mình thành một nhịp sống giữ được",
+    "coreMeaning": "Cảm hứng có thể giúp bạn bắt đầu vận động, nghỉ ngơi đều hơn hoặc sắp xếp lại nếp sinh hoạt. Nó có ích khi được chuyển thành lựa chọn vừa sức và lặp lại được trong ngày thường. Thay vì đo mình bằng khí thế lúc bắt đầu, hãy nhìn khả năng duy trì, mức năng lượng quan sát được và khoảng hồi phục còn lại sau mỗi lần gắng sức.",
+    "shadow": "Không khí hăng hái dễ biến chăm sóc bản thân thành cuộc trình diễn mục tiêu, thành tích hoặc khả năng chịu đựng. Bạn có thể chạy theo nhịp của người khác, xem phấn chấn là bằng chứng mình luôn đủ sức và bỏ qua nhu cầu nghỉ. Động lực mạnh nhưng không biết điều chỉnh thường tự làm mất chính sự đều đặn nó muốn tạo ra.",
+    "distilledWisdom": "Động lực tốt không đẩy bạn quá sức; nó giúp một nhịp sống vừa sức được duy trì."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng công bố mục tiêu trước khi nếp sống hình thành",
+      "interpretation": "Cảm giác mạnh mẽ lúc bắt đầu dễ khiến bạn đặt mục tiêu lớn và nói như thể mình đã thay đổi. Khi ngày thường trở lại, khoảng cách giữa lời tuyên bố và khả năng duy trì sẽ tạo thêm sức ép. Hãy để nếp ngủ, nghỉ, vận động và làm việc ổn định dần trước khi biến chúng thành thành tích."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nhịp riêng giữa cơn hăng hái của số đông",
+      "interpretation": "Một trào lưu hoặc nhóm đồng hành có thể tạo động lực, nhưng nhịp phù hợp với người khác chưa chắc phù hợp với bạn. Hãy dựa vào mức sức quan sát được, khả năng hồi phục và đời sống thực để quyết định. Điều chỉnh sớm là sáng suốt, không phải thiếu ý chí hay làm mất khí thế chung."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chăm sóc mình chỉ để được khen",
+      "interpretation": "Khi mọi nỗ lực đều nhắm tới ánh nhìn hoặc lời xác nhận của người khác, bạn dễ bỏ qua điều cơ thể và tinh thần thực sự cần. Thành tích nhìn thấy được không nói hết chất lượng nghỉ ngơi, mức căng thẳng hay sự thoải mái trong ngày. Nếp sống tốt phải phục vụ bạn trước khi phục vụ hình ảnh."
+    },
+    {
+      "position": 4,
+      "title": "Dùng năng lượng chung để giữ một nếp sống lành mạnh",
+      "interpretation": "Sự đồng hành có thể giúp việc vận động, nghỉ ngơi hoặc giữ giờ giấc bớt đơn độc. Người khơi động lực tốt không ép mọi người theo cùng một mức, mà tạo không gian để mỗi người giữ phần phù hợp với mình. Khi niềm vui gắn với sự tôn trọng giới hạn, nó mới nâng đỡ được thói quen lâu dài."
+    },
+    {
+      "position": 5,
+      "title": "Sinh hoạt vẫn tiếp diễn không có nghĩa sức ép đã được giải tỏa",
+      "interpretation": "Bạn vẫn có thể hoàn thành việc hằng ngày trong khi thiếu ngủ, căng thẳng hoặc mệt mỏi cứ lặp lại. Khả năng tiếp tục không phải bằng chứng nhịp sống hiện tại đang phù hợp. Hãy nhận ra điều gì liên tục lấy mất khoảng nghỉ và vì sao nó chưa được điều chỉnh, thay vì chỉ cố giữ vẻ bình thường."
+    },
+    {
+      "position": 6,
+      "title": "Khi hăng hái thành quá sức, hãy đổi nhịp",
+      "interpretation": "Một nếp sinh hoạt từng đem lại phấn chấn có thể trở nên nặng nề khi bạn liên tục tăng cường độ hoặc chạy theo thành tích. Nhận ra và điều chỉnh sau một giai đoạn quá đà vẫn là thay đổi có giá trị. Giảm mức gắng sức, dành lại khoảng nghỉ hoặc bỏ cuộc đua hình ảnh không phải thất bại."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "2.0"
+  }
+}

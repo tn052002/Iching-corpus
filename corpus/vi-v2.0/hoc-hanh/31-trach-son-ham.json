@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ hứng thú học tập đi cùng hiểu biết thật",
+    "coreMeaning": "Việc học được khơi mở bởi tò mò, người hướng dẫn và sự trao đổi với những người cùng học. Cảm hứng giúp bạn bước vào một chủ đề, nhưng hiểu biết chỉ sâu khi bạn lắng nghe phản hồi, tự kiểm tra điều đã hiểu và giữ mục tiêu của mình. Sự giao cảm trong học tập có giá trị khi nó tạo đối thoại chân thành, không biến thành chạy theo sự công nhận.",
+    "shadow": "Một người nói cuốn hút, một chủ đề đang nổi hoặc lời khen đúng lúc dễ làm cảm xúc dẫn thay việc học. Bạn có thể chọn hướng học chỉ để thuộc về một nhóm, nhầm khả năng trình bày với hiểu biết hoặc bảo vệ hình ảnh giỏi giang thay vì nhìn phần còn yếu. Hứng thú khi ấy che mất mục tiêu.",
+    "distilledWisdom": "Cảm hứng mở cửa cho việc học; phản hồi và thực hành cho biết bạn đã hiểu đến đâu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hứng thú mới xuất hiện chưa cần thành lựa chọn lớn",
+      "interpretation": "Một bài giảng, cuốn sách hoặc ý tưởng mới có thể làm bạn muốn đổi ngay hướng học. Cảm giác ấy cho biết chủ đề đang chạm vào sự tò mò, chưa cho biết nó có phục vụ mục tiêu và nền kiến thức của bạn hay không. Tìm hiểu đủ sâu trước khi cam kết giúp hứng thú trở thành động lực thay vì phân tán."
+    },
+    {
+      "position": 2,
+      "title": "Đừng học chỉ theo nhịp khen chê bên ngoài",
+      "interpretation": "Lời khen, sự cạnh tranh hoặc tốc độ của người khác dễ khiến bạn đổi cách học để phản ứng. Chạy theo nhịp ấy có thể tạo nhiều hoạt động nhưng ít hiểu biết thật. Khoảng dừng để nhận ra mình chưa hiểu gì, cần rèn kỹ năng nào và phản hồi nào đáng dùng giữ việc học gắn với mục tiêu của bạn."
+    },
+    {
+      "position": 3,
+      "title": "Chủ đề được ưa chuộng chưa chắc đáng theo đuổi",
+      "interpretation": "Một lĩnh vực hoặc phương pháp đang được nhiều người ca ngợi có thể tạo cảm giác bạn sẽ tụt lại nếu không theo. Học vì sức hút đám đông dễ khiến thời gian bị lấy khỏi phần nền thực sự cần thiết. Sự tò mò đáng được khám phá, nhưng vẫn phải qua phép thử về mục tiêu, nguồn lực và giá trị lâu dài."
+    },
+    {
+      "position": 4,
+      "title": "Học đều và nói thật tạo nên sự tin cậy",
+      "interpretation": "Người học đáng tin không cần tỏ ra chắc chắn ở mọi lúc. Họ giữ nhịp thực hành, thừa nhận phần chưa hiểu và dùng phản hồi để sửa cách làm. Nếu quan điểm đổi chỉ để được người hướng dẫn hay nhóm học chấp nhận, kiến thức khó thành của mình. Sự nhất quán nằm ở cách theo đuổi sự thật, không ở việc giữ nguyên kết luận."
+    },
+    {
+      "position": 5,
+      "title": "Quan tâm tiến bộ mà không ép từng kết quả",
+      "interpretation": "Bạn có thể coi trọng việc học mà không kiểm soát mọi điểm số, tốc độ hoặc phản hồi. Đòi mỗi lần luyện tập phải chứng minh mình tiến bộ dễ làm sai sót trở thành mối đe dọa. Sự gắn bó trưởng thành cho phép thử, nhận lỗi và tự điều chỉnh, trong khi vẫn giữ nhịp học và tiêu chuẩn rõ ràng."
+    },
+    {
+      "position": 6,
+      "title": "Nói trôi chảy chưa chứng minh đã hiểu sâu",
+      "interpretation": "Thuật ngữ đúng và cách giải thích hấp dẫn có thể tạo ấn tượng hiểu biết trước khi nền tảng được kiểm chứng. Nếu không vận dụng được, không trả lời được phản biện hoặc không nhận ra giới hạn, lời nói chỉ đang che phần trống. Hiểu biết thật hiện ra qua khả năng giải thích rõ, thực hành và sửa mình trước bằng chứng."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "2.0"
+  }
+}

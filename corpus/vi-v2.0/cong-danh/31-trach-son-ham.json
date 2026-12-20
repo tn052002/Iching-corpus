@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để sự đồng cảm tạo nên tín nhiệm trong công việc",
+    "coreMeaning": "Trong công việc, con người luôn ảnh hưởng lẫn nhau qua cách lắng nghe, phản hồi và giữ cam kết. Sự đồng cảm giúp bạn nhận ra điều đồng nghiệp, đối tác hoặc người được phục vụ thực sự coi trọng. Nhưng kết nối chỉ tạo thành tín nhiệm khi sự cởi mở đi cùng tiêu chuẩn rõ, tôn trọng vai trò của nhau và hành động nhất quán sau những lời đã nói.",
+    "shadow": "Cảm giác được chú ý, được đồng tình hoặc được một người có sức ảnh hưởng đánh giá cao rất dễ bị nhầm với sự phù hợp nghề nghiệp. Nếu để hứng khởi thay cho việc xét trách nhiệm và nguyên tắc, bạn có thể nhận một vai trò, theo một hướng hoặc hứa điều mình không thể giữ.",
+    "distilledWisdom": "Tín nhiệm nghề nghiệp bắt đầu từ sự thấu hiểu, nhưng chỉ bền qua hành động nhất quán."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hứng khởi ban đầu chưa đủ để nhận lời",
+      "interpretation": "Một vai trò mới, lời mời hợp tác hoặc lần được ghi nhận có thể khơi động lực rất nhanh. Cảm giác ấy cho biết điều gì đang hấp dẫn bạn, chưa cho biết trách nhiệm có phù hợp hay không. Nhận rõ sự hứng khởi rồi đối chiếu phạm vi, tiêu chuẩn và khả năng cam kết giúp quyết định không chạy trước hiểu biết."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để kỳ vọng của người khác thúc mình quá sớm",
+      "interpretation": "Lời khen, sức ép hoặc khí thế của một nhóm dễ khiến bạn nhận việc hay đổi hướng trước khi hiểu điều sẽ phải gánh. Phản ứng nhanh có thể làm bạn phục vụ sự mong đợi hơn là mục tiêu thật. Khoảng dừng để làm rõ quyền hạn, nguồn lực và hệ quả giữ quyết định nghề nghiệp ở trong tay bạn."
+    },
+    {
+      "position": 3,
+      "title": "Hướng đi được ưa chuộng chưa chắc hợp với bạn",
+      "interpretation": "Một người thuyết phục hoặc một xu hướng nghề nghiệp đang được nhiều người theo có thể tạo sức hút lớn. Nếu chạy theo chỉ vì sợ bị bỏ lại, bạn dễ đổi tiêu chuẩn của mình lấy cảm giác thuộc về. Sự quan tâm đáng được lắng nghe, nhưng vẫn phải qua phép thử về giá trị, năng lực và trách nhiệm thực tế."
+    },
+    {
+      "position": 4,
+      "title": "Sự nhất quán khiến người khác dám tin cậy",
+      "interpretation": "Khả năng lắng nghe tạo thiện cảm, còn cách bạn giữ nguyên tắc và thực hiện lời hứa mới tạo tín nhiệm. Thay đổi cam kết theo người đang gây ảnh hưởng mạnh nhất làm đồng nghiệp khó biết điều gì thực sự dẫn đường cho bạn. Sự chân thành hiện ra khi lời nói, tiêu chuẩn và quyết định vẫn cùng một hướng qua các dao động."
+    },
+    {
+      "position": 5,
+      "title": "Quan tâm mà không kiểm soát cách người khác làm việc",
+      "interpretation": "Bạn có thể coi trọng kết quả chung và hỗ trợ người khác mà không giành hết quyền quyết định của họ. Liên tục đòi phản hồi, can thiệp từng bước hoặc giữ mọi việc quanh mình thường xuất phát từ bất an hơn là trách nhiệm. Sự hợp tác trưởng thành cho mỗi người đủ không gian để thực hiện phần việc và chịu trách nhiệm tương ứng."
+    },
+    {
+      "position": 6,
+      "title": "Lời nói thuyết phục không thay được việc đã làm",
+      "interpretation": "Một người trình bày hay có thể tạo niềm tin trước khi năng lực và sự chân thành được kiểm chứng. Đánh giá công việc chỉ qua sức hút của lời nói dễ trao uy tín nhầm chỗ. Điều đáng tin nằm ở sự khớp nhau giữa điều họ tuyên bố, cách họ đối xử với người liên quan và trách nhiệm họ thực sự hoàn thành."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chấp nhận sự vụng về của một người đang học",
+    "coreMeaning": "Một môn học hay kỹ năng mới thường khiến bạn chậm, sai và chưa biết mình thiếu gì. Đó chưa phải bằng chứng rằng bạn không có khả năng. Hãy dựng nền bằng khái niệm căn bản, thời gian luyện tập, phản hồi đáng tin và một mức thử thách vừa sức. Tiến bộ xuất hiện khi điều chưa hiểu được gọi đúng tên và xử lý từng phần.",
+    "shadow": "Sợ bị đánh giá dễ khiến bạn giấu lỗ hổng, đổi phương pháp liên tục hoặc chọn một lộ trình hứa kết quả nhanh. Ngược lại, lặp mãi một cách học không hiệu quả chỉ vì đã dành nhiều thời gian cũng là mắc kẹt. Kiên trì cần đi cùng dấu hiệu hiểu sâu hơn hoặc làm được tốt hơn.",
+    "distilledWisdom": "Khó lúc mới học là lời mời dựng nền, không phải phán quyết về năng lực."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nắm phần căn bản trước khi chạy theo bài khó",
+      "interpretation": "Nếu thuật ngữ, nguyên lý hoặc thao tác nền còn mơ hồ, cố giải bài nâng cao chỉ làm lỗi chồng lên lỗi. Chậm lại để biết mình đã hiểu gì và phần nào cần luyện. Một nền kiến thức rõ giúp bạn nhận ra tiến bộ thật, thay vì chỉ hoàn thành nhiều nội dung."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chọn lộ trình chỉ vì nó hứa kết quả sớm",
+      "interpretation": "Một khóa học, kỳ thi hay chứng nhận có thể hấp dẫn vì cho cảm giác đang tiến nhanh. Nhưng cam kết thời gian và công sức chỉ đáng khi nó phù hợp mục tiêu học thật của bạn. Điều xuất hiện đúng lúc đang hoang mang chưa chắc là con đường cần theo lâu dài."
+    },
+    {
+      "position": 3,
+      "title": "Tự học mất hướng thì cần một điểm dẫn đáng tin",
+      "interpretation": "Khi không biết mình sai ở bước nào, luyện thêm theo cùng một cách có thể củng cố hiểu lầm. Tìm tài liệu có cấu trúc, người hướng dẫn hoặc phản hồi cụ thể giúp bạn thấy đúng lỗ hổng. Dừng để sửa nền hiệu quả hơn tiếp tục tích lũy những lần làm sai."
+    },
+    {
+      "position": 4,
+      "title": "Phản hồi tốt bổ sung điều tự nhìn chưa thấy",
+      "interpretation": "Bạn không cần giao toàn bộ việc học cho người khác, nhưng có những điểm yếu khó tự nhận ra. Một người hướng dẫn hoặc bạn học phù hợp sẽ chỉ rõ khoảng cách giữa điều bạn tưởng đã hiểu và điều bạn thực sự làm được. Sự hợp tác có giá trị khi giúp bạn ngày càng tự học tốt hơn."
+    },
+    {
+      "position": 5,
+      "title": "Luyện một phần vừa sức cho đến khi thật sự làm được",
+      "interpretation": "Khối lượng lớn dễ tạo cảm giác chăm chỉ nhưng không bảo đảm hiểu bài. Chọn một kỹ năng nhỏ, thực hành đủ sâu và kiểm chứng bằng việc tự giải thích hoặc vận dụng. Thành thạo từng phần tạo nền để tăng độ khó mà không phải quay lại vá quá nhiều lỗ hổng."
+    },
+    {
+      "position": 6,
+      "title": "Học lâu không tiến là lúc đổi cách học",
+      "interpretation": "Nếu cùng một lỗi lặp lại và mức hiểu không thay đổi dù bạn đã bỏ nhiều thời gian, cố thêm theo cách cũ không còn là kiên trì. Xem lại mục tiêu, tài liệu, nhịp luyện và chất lượng phản hồi. Thay phương pháp không làm thời gian trước vô nghĩa; nó biến kinh nghiệm thành hướng đi tốt hơn."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "2.0"
+  }
+}

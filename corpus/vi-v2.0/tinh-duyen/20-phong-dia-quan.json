@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn cách hai người đối xử thay vì đoán lòng nhau",
+    "coreMeaning": "Tình cảm được hiểu qua cách hai người lắng nghe, giữ lời và đối diện khác biệt trong nhiều hoàn cảnh, không qua một cử chỉ hay một nhãn gọi. Quan sát đủ lâu còn giúp bạn nhận ra cách chính mình đến gần, rút lui hoặc tạo áp lực. Khi cả hành vi lẫn ảnh hưởng đã rõ, lựa chọn gắn bó mới bớt bị dẫn bởi tưởng tượng.",
+    "shadow": "Khao khát có câu trả lời dễ khiến bạn giải thích mọi dấu hiệu theo điều mình hy vọng hoặc lo sợ. Bạn có thể nhìn một khoảnh khắc rồi gán cho người kia cả tính cách, tin rằng mình hiểu họ hơn chính họ, hoặc bỏ qua phần mình trong xung đột. Phán xét ấy làm hai người xa nhau dù chưa thực sự đối thoại.",
+    "distilledWisdom": "Hiểu một người cần thời gian, đối thoại và khả năng nhìn lại cách mình đang yêu."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng gọi tên tình cảm từ ấn tượng đầu", "interpretation": "Một lần quan tâm, một khoảng im lặng hoặc sự cuốn hút ban đầu chưa nói được hai người có thể xây gì cùng nhau. Nếu vội gán ý nghĩa, bạn dễ đòi câu trả lời mà sự hiểu biết chưa đủ sức nâng đỡ. Hãy nhìn cách cả hai cư xử qua thời gian và trong những lúc không thuận ý."},
+    {"position": 2, "title": "Thừa nhận điều mình chưa biết về người kia", "interpretation": "Bạn chỉ nhìn thấy người kia trong những hoàn cảnh hai người đã cùng trải qua. Phần đời, áp lực và giới hạn họ chưa nói ra vẫn có thể làm thay đổi ý nghĩa của một hành vi. Biết góc nhìn của mình còn hẹp giúp bạn hỏi và lắng nghe thay vì biến suy đoán thành sự thật."},
+    {"position": 3, "title": "Nhìn lại cách mình đến gần và rút lui", "interpretation": "Trước khi quyết định tiến sâu hơn hay tạo khoảng cách, hãy xem lại cách bạn phản ứng khi cần được quan tâm, khi bất đồng hoặc khi sợ mất người kia. Một khuôn mẫu lặp lại có thể đang tạo ra đúng điều bạn muốn tránh. Tự xét giúp lựa chọn tiếp theo không chỉ đổ trách nhiệm sang đối phương."},
+    {"position": 4, "title": "Hiểu nền tảng trước khi bước vào cam kết lớn", "interpretation": "Một mối quan hệ có thể trông hòa hợp trong những lúc thuận lợi nhưng cam kết còn dựa trên cách hai người chia sẻ trách nhiệm, giữ ranh giới và xử lý khác biệt. Nhìn bức tranh lớn không phải tìm sự hoàn hảo. Đó là hiểu điều đang nâng đỡ mối quan hệ và phần nào chỉ mới đẹp ở bề mặt."},
+    {"position": 5, "title": "Nhìn vào ảnh hưởng của cách mình yêu", "interpretation": "Quan tâm xuất phát từ thiện chí vẫn có thể khiến người kia ngột ngạt nếu nó đi kèm kiểm soát, dò xét hoặc quyết định thay. Điều cần nhìn không chỉ là bạn muốn bảo vệ mối quan hệ, mà là người kia có được tôn trọng và tự do nói thật hay không. Ảnh hưởng thực tế mới cho thấy chất lượng của sự quan tâm."},
+    {"position": 6, "title": "Đừng giữ vai người hiểu mọi điều", "interpretation": "Khi quen làm người phân tích hoặc quyết định hướng đi, bạn dễ đứng ngoài cảm xúc thật và xem lời mình là kết luận cuối. Khoảng cách ấy khiến người kia ngại sửa cách bạn nhìn họ. Tình cảm trưởng thành cần khả năng nhận ra mình đã hiểu sai, dù bạn từng là người được tin cậy hơn."}
+  ],
+  "source": {"file": "20-phong-dia-quan.json", "reflectionQuestionId": 20, "editorialVersion": "2.0"}
+}

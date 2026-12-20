@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một người không thể gánh thay cả mối quan hệ",
+    "coreMeaning": "Tình cảm có thể đi qua một giai đoạn đòi hỏi nhiều kiên nhẫn, chăm sóc hoặc thay đổi hơn bình thường. Nhưng mối quan hệ mất nền khi một người liên tục giữ liên lạc, sửa xung đột và gánh mọi bất an thay cho hai người. Cần phân biệt khó khăn đáng cùng nhau vượt qua với một cách gắn bó chỉ tồn tại nhờ sự chịu đựng của một phía.",
+    "shadow": "Những cử chỉ nồng nhiệt sau khủng hoảng dễ tạo cảm giác tình cảm đã hồi sinh, dù lòng tin và trách nhiệm đôi bên chưa được sửa. Nếu bạn xem hy sinh là bằng chứng yêu đủ nhiều, sự mệt mỏi sẽ bị giấu dưới lòng tận tụy. Tình yêu không trở nên bền chỉ vì một người cố thêm.",
+    "distilledWisdom": "Tình cảm chịu được thử thách khi cả hai cùng đỡ sức nặng của mối quan hệ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ giới hạn trước một cam kết lớn",
+      "interpretation": "Khi mối quan hệ sắp bước sang mức gắn bó sâu hơn, những điều nhỏ như thời gian, khoảng riêng, trách nhiệm và cách xử lý bất đồng cần được nói rõ. Sự thận trọng này không làm tình cảm kém tự nhiên. Nó ngăn hai người đặt một cam kết lớn lên những giả định chưa từng được kiểm chứng."
+    },
+    {
+      "position": 2,
+      "title": "Tình cảm cũ có thể lớn lại theo cách mới",
+      "interpretation": "Một kết nối từng nguội đi vẫn có thể có sức sống khi hai người gặp nhau bằng sự hiểu biết và cách ứng xử mới. Điều đáng tin không phải cảm giác quen thuộc quay lại, mà là nền giao tiếp đã thay đổi đủ để mối quan hệ không lặp nguyên điều từng làm nó suy yếu."
+    },
+    {
+      "position": 3,
+      "title": "Gánh hết cảm xúc của hai người sẽ làm tình yêu mất nền",
+      "interpretation": "Nếu bạn luôn là người làm hòa, đoán nhu cầu và chịu phần tổn thương để giữ yên, mối quan hệ đang dựa quá nhiều vào một phía. Tiếp tục cố hơn chỉ che đi việc người kia chưa cùng chịu trách nhiệm. Một sự gắn bó như vậy dễ gãy ngay khi bạn không còn sức đỡ."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố lòng tin trước khi tiến sâu hơn",
+      "interpretation": "Sự hỗ trợ phù hợp, ranh giới rõ và cách giải quyết bất đồng nhất quán có thể giúp hai người chịu được một giai đoạn khó. Nhưng nếu vừa sửa nền vừa tăng thêm cam kết, áp lực mới sẽ lấn át phần vừa hồi phục. Tình cảm cần thời gian chứng minh khả năng cùng gánh."
+    },
+    {
+      "position": 5,
+      "title": "Cử chỉ nồng nhiệt không thay thế được lòng tin",
+      "interpretation": "Một lời hứa lớn, chuyến đi đẹp hoặc quãng gần gũi trở lại có thể tạo vẻ hồi sinh sau rạn nứt. Nếu sự thành thật, tôn trọng và trách nhiệm vẫn thiếu, cảm giác ấy chỉ phủ lên nền cũ. Hãy nhìn cách hai người đối xử khi không còn cao trào để biết điều gì thực sự đã đổi."
+    },
+    {
+      "position": 6,
+      "title": "Yêu hết mình không có nghĩa chịu đựng vô hạn",
+      "interpretation": "Bạn có thể chọn ở lại trong một giai đoạn khó vì tình cảm và trách nhiệm thật. Lựa chọn ấy đáng tôn trọng nhưng vẫn có giới hạn và cái giá. Nếu sự hy sinh đòi bạn liên tục bỏ qua phẩm giá, an toàn hoặc quyền tự quyết, nó không còn là thước đo của tình yêu."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "2.0"
+  }
+}

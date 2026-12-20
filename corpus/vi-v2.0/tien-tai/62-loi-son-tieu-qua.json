@@ -1,0 +1,23 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ tiền bằng những điều chỉnh nhỏ nhưng đúng chỗ",
+    "coreMeaning": "Trong tiền bạc, nguồn lực chưa dày đòi hỏi sự chính xác hơn là một bước mở rộng gây ấn tượng. Làm rõ khoản vào ra, nghĩa vụ phải gánh và phần công sức thực sự tạo thu nhập thường hữu ích hơn việc chạy theo quy mô lớn. Tiểu Quá hướng bạn về những điều chỉnh vừa sức có thể duy trì, để mỗi quyết định tiền không vượt quá khả năng xoay xở thực tế.",
+    "shadow": "Thận trọng tài chính không đồng nghĩa giữ chặt mọi khoản tiền hoặc từ chối mọi cách tăng thu. Nguy hiểm xuất hiện khi một cơ hội lớn kích thích lòng tham, hoặc nỗi sợ khiến bạn không dám sửa một cách kiếm và dùng tiền đã kém hiệu quả. Cả liều lĩnh lẫn co cụm đều làm mất khả năng phán đoán theo điều kiện thật.",
+    "distilledWisdom": "Quy mô tiền bạc chỉ nên tăng khi nghĩa vụ vẫn nằm trong sức xoay xở."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nguồn tiền chưa vững thì đừng mở nghĩa vụ lớn", "interpretation": "Một khoản thu mới hoặc vài lần thuận lợi chưa đủ chứng minh khả năng gánh cam kết dài hơn. Nếu chi phí nền, thời hạn và phần phải trả còn chưa rõ, mở rộng sớm sẽ lấy mất quyền xoay xở. Củng cố nguồn thu và hiểu nghĩa vụ trước giúp quyết định sau dựa trên sức thật, không trên hưng phấn nhất thời."},
+    {"position": 2, "title": "Chọn mức tiền phù hợp với phần giá trị tạo ra", "interpretation": "Không phải khoản lớn nhất hay lựa chọn nổi bật nhất luôn là lựa chọn đúng. Một mức thu, chi hoặc thỏa thuận phù hợp cần phản ánh công sức, điều kiện và trách nhiệm của các bên. Đi đúng trình tự và trao đổi với đúng người giữ cho tiền phục vụ việc thật, thay vì biến quy mô thành thước đo duy nhất."},
+    {"position": 3, "title": "Khoản nhỏ lặp lại có thể thành lỗ hổng lớn", "interpretation": "Một chi phí thường bị bỏ quên, điều khoản mơ hồ hoặc nghĩa vụ nhỏ liên tục phát sinh có thể bào mòn quyền xoay xở trước khi bạn nhận ra. Tự tin rằng mình sẽ xử lý được không thay thế việc đối chiếu con số và trách nhiệm. Phòng ngừa nằm ở thấy sớm phần rò rỉ, không ở sợ mọi giao dịch."},
+    {"position": 4, "title": "Cách tạo và dùng tiền cần đổi theo hoàn cảnh", "interpretation": "Một nguồn thu, cách phân bổ hoặc thỏa thuận từng phù hợp có thể trở nên nặng nề khi điều kiện đã khác. Giữ nó chỉ vì từng có lợi dễ biến kiên trì thành cố chấp. Nguyên tắc là bảo vệ phần thiết yếu và nghĩa vụ chính; cách thực hiện phải được điều chỉnh khi bằng chứng thực tế thay đổi."},
+    {"position": 5, "title": "Vốn mỏng thì làm chắc dòng tiền hiện có", "interpretation": "Khi tiền, thời gian hoặc khả năng chịu biến động chưa đủ cho quy mô lớn, tập trung làm rõ dòng vào ra và hoàn thành nghĩa vụ hiện tại là lựa chọn có giá trị. Việc nhỏ ở đây tạo độ bền cho tài chính, không phải dấu hiệu thiếu chí tiến lên. Nền vững phải có trước cam kết lớn hơn."},
+    {"position": 6, "title": "Đừng để một bước tiền lớn nuốt mất nền cũ", "interpretation": "Tăng quy mô nghĩa vụ vượt khả năng tạo thu nhập và xử lý biến động có thể khiến toàn bộ phần đã gây dựng bị kéo căng. Cảm giác cơ hội hiếm không làm giới hạn biến mất. Khi một lựa chọn chỉ đứng được nếu mọi điều đều thuận, nó đang đòi hỏi nhiều hơn sức tài chính thực tế cho phép."}
+  ],
+  "source": {"file": "62-loi-son-tieu-qua.json", "reflectionQuestionId": 62, "editorialVersion": "2.0"}
+}

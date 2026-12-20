@@ -1,0 +1,23 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà đổi từ cách người thân lắng nghe nhau",
+    "coreMeaning": "Một gia đình hiếm khi thay đổi chỉ nhờ một cuộc nói chuyện lớn. Cách người thân nghe nhau, giữ lời trong việc nhỏ và điều chỉnh nếp sống từng ngày mới dần làm không khí trong nhà khác đi. Sự mềm mỏng giúp lời góp ý được tiếp nhận, nhưng hòa khí chỉ bền khi trách nhiệm, vai trò và giới hạn của mỗi người không bị xóa nhòa.",
+    "shadow": "Muốn nhà cửa yên ổn có thể khiến một người luôn đổi ý, gánh thay hoặc im lặng trước cách cư xử thiếu tôn trọng. Sự nhẫn nhịn ấy không tự tạo hòa thuận; nó khiến nếp nhà phụ thuộc vào việc một người phải chịu phần bất công mà không được gọi tên.",
+    "distilledWisdom": "Hòa khí lớn lên từ lắng nghe, nhưng đứng vững nhờ trách nhiệm được chia rõ."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nếp nhà cần nhất quán, không đổi theo từng tiếng nói", "interpretation": "Lắng nghe từng người là cần thiết, nhưng thay quy ước sau mỗi lời phàn nàn làm trách nhiệm chung mất nền. Khi đã hiểu nhu cầu và khả năng của mọi người, gia đình cần một cách sống đủ rõ để cùng giữ. Linh hoạt nằm ở cách thực hiện, không phải ở việc hôm nay đúng mai lại bỏ."},
+    {"position": 2, "title": "Tìm nguyên nhân căng thẳng mà không quy chụp", "interpretation": "Không khí nặng nề có thể đến từ việc chăm nom lệch, khoảng riêng bị xâm phạm hoặc kỳ vọng chưa từng nói rõ. Đừng dùng lời truyền lại và phỏng đoán để kết tội một người. Nhìn vào những việc lặp lại trong đời sống chung giúp gia đình chạm đúng nguyên nhân cần giải quyết."},
+    {"position": 3, "title": "Một người nhường mãi không làm nhà yên", "interpretation": "Nếu cùng một người luôn nhận phần việc khó, bỏ nhu cầu riêng hoặc chịu lời nặng để tránh xung đột, sự yên ổn chỉ là bề mặt. Nếp nhà lành mạnh cho phép người ấy nói không và yêu cầu chia lại trách nhiệm. Nhường nhịn chỉ có ý nghĩa khi không biến thành bổn phận một chiều."},
+    {"position": 4, "title": "Lắng nghe phải dẫn đến cách chăm nom rõ ràng", "interpretation": "Biết ai đang quá tải, ai cần khoảng riêng và ai có thể gánh phần nào giúp gia đình phối hợp thực tế hơn. Một cuộc trò chuyện chưa tạo thay đổi nếu việc chăm nom vẫn không có người nhận trách nhiệm. Sự thấu hiểu được chứng minh bằng nếp sống mà mọi người có thể cùng thực hiện."},
+    {"position": 5, "title": "Đổi nếp sống cần thời gian và theo dõi", "interpretation": "Một cách phân việc hoặc sinh hoạt mới dễ được đồng ý khi ai cũng muốn hết căng thẳng. Điều khó là giữ nó qua ngày thường và sửa phần không hợp với khả năng thực tế. Nhắc lại mục đích, nhìn vào tác động rồi điều chỉnh giúp thay đổi bén vào đời sống gia đình."},
+    {"position": 6, "title": "Đừng chiều theo đến mức mất tiếng nói trong nhà", "interpretation": "Khi mọi quyết định đều nghiêng về người gây áp lực mạnh nhất, những người còn lại dần mất quyền lựa chọn và nguồn lực riêng. Gia đình không thể gọi là hòa thuận nếu một thành viên phải thu nhỏ đời sống để giữ yên chuyện chung. Giới hạn rõ là phần cần thiết của sự tôn trọng."}
+  ],
+  "source": {"file": "57-thuan-ton.json", "reflectionQuestionId": 57, "editorialVersion": "2.0"}
+}

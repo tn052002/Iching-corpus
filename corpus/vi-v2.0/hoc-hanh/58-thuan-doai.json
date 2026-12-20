@@ -1,0 +1,23 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ niềm vui học hỏi gắn với hiểu biết thật",
+    "coreMeaning": "Học cùng người khác, trao đổi điều chưa hiểu và cảm nhận niềm vui khi một ý khó dần sáng ra có thể nuôi động lực lâu hơn áp lực thành tích. Một môi trường cởi mở giúp bạn hỏi, sai và nhận phản hồi mà không phải bảo vệ hình ảnh. Niềm vui học tập có chiều sâu khi sự tò mò dẫn tới năng lực thật, không chỉ lời khen hay cảm giác mới lạ.",
+    "shadow": "Muốn được thầy, bạn hoặc người đánh giá yêu mến dễ khiến bạn giấu phần chưa biết, lặp lại ý được tán thưởng và tránh bài tập làm mình lúng túng. Khi học chỉ để nhận phản ứng tốt từ bên ngoài, sự tự tin sẽ phụ thuộc vào lời khen thay vì khả năng tự hiểu và kiểm chứng.",
+    "distilledWisdom": "Niềm vui mở cửa cho việc học; phản hồi chân thật giúp hiểu biết đi qua cánh cửa ấy."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Học vui hơn khi không biến thành cuộc hơn thua", "interpretation": "Trao đổi với người cùng học có thể giúp một ý khó trở nên sáng và bớt nặng nề. Nếu mọi câu hỏi, điểm số hay tốc độ đều dùng để xếp hạng nhau, sự cởi mở sẽ mất. Niềm vui học tập lớn lên khi mỗi người được tiến bộ mà không phải làm người khác nhỏ đi."},
+    {"position": 2, "title": "Phản hồi đáng tin không chỉ nói điều bạn thích", "interpretation": "Lời khen tạo động lực, nhưng người hướng dẫn tốt còn chỉ ra chỗ lập luận yếu, kỹ năng chưa vững và việc cần luyện thêm. Phản hồi khó nghe không phải phủ nhận năng lực. Khi dựa trên bài làm và tiêu chuẩn rõ, nó giúp niềm tin vào việc học có căn cứ thật."},
+    {"position": 3, "title": "Đừng để lời khen quyết định mình còn muốn học", "interpretation": "Nếu chỉ hào hứng khi được chú ý hoặc đạt kết quả nổi bật, động lực sẽ biến mất ở giai đoạn phải âm thầm luyện tập. Sự công nhận có thể vui, nhưng không nên thay thế tò mò và mục tiêu riêng. Khả năng tiếp tục khi chưa ai nhìn thấy mới làm kỹ năng lớn lên."},
+    {"position": 4, "title": "Bỏ cách học vui nhưng né phần khó", "interpretation": "Nội dung hấp dẫn, bài dễ và cảm giác hiểu ngay có thể khiến bạn tưởng mình đang tiến nhanh trong khi phần cốt lõi chưa được luyện. Rời sự dễ chịu ấy để đối diện lỗi thật mở đường cho niềm vui sâu hơn: biết mình làm được điều trước đây chưa làm được."},
+    {"position": 5, "title": "Người cuốn hút chưa chắc dạy điều đáng tin", "interpretation": "Cách trình bày sinh động có thể khiến một phương pháp hoặc kết luận được tin nhanh hơn mức bằng chứng cho phép. Hứng thú là điểm khởi đầu, không phải sự kiểm chứng. Hãy đối chiếu điều học được với nguồn, tiêu chuẩn và khả năng tự giải thích trước khi lấy nó làm nền."},
+    {"position": 6, "title": "Đừng để phần thưởng điều khiển hướng học", "interpretation": "Điểm, huy hiệu, lời khen hay sức hút của một nhóm có thể kéo bạn theo mục tiêu không còn phù hợp với điều cần học. Động lực bên ngoài hữu ích khi còn quyền lựa chọn. Khi chỉ học để tiếp tục được chấp nhận, bạn đang giao hướng phát triển của mình cho người khác."}
+  ],
+  "source": {"file": "58-thuan-doai.json", "reflectionQuestionId": 58, "editorialVersion": "2.0"}
+}

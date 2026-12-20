@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến tình cảm thành cách gắn bó nuôi dưỡng cả hai",
+    "coreMeaning": "Tình cảm có giá trị khi sự quan tâm, tin cậy và khác biệt giữa hai người được chuyển thành một cách gắn bó làm cả hai trưởng thành. Điều này cần nhiều hơn cảm xúc mạnh hoặc một danh xưng mới: cần lắng nghe, ranh giới và phần trách nhiệm hỗ trợ nhau. Mối quan hệ sâu lên khi những gì mỗi người mang đến được kết hợp đúng cách.",
+    "shadow": "Một lời cam kết hay hình thức quan hệ mới không tự biến thói quen cũ thành sự gần gũi. Hai người cũng có thể có tình cảm thật nhưng không đưa được điều ấy vào cách nói, giữ lời và đón nhận nhau. Nếu một bên gánh quá khả năng hoặc mọi giá trị chỉ phục vụ người kia, sự gắn bó mất tính nuôi dưỡng.",
+    "distilledWisdom": "Tình cảm chín khi điều mỗi người trao làm cả hai sống tốt hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bỏ lối ứng xử cũ trước khi xây sự gần gũi mới",
+      "interpretation": "Im lặng để trừng phạt, đoán ý thay vì hỏi hoặc lặp lại cách phòng vệ cũ khiến tình cảm mới cũng đi vào khuôn cũ. Nhận ra phần không còn công dụng là bước dọn chỗ cho một cách liên hệ trung thực hơn. Giữ kỷ niệm không đòi hỏi giữ cả thói quen làm hai người xa nhau."
+    },
+    {
+      "position": 2,
+      "title": "Có tin cậy thật thì không cần diễn cho người khác xem",
+      "interpretation": "Sự hiện diện đều đặn, lời nói đáng tin và khả năng tôn trọng khác biệt tạo nên thực chất giữa hai người. Đừng để so sánh, lời bàn hoặc nhu cầu chứng minh hạnh phúc làm lệch điều đang có. Một mối quan hệ đáng giữ cần được bảo vệ bằng ranh giới và cách đối xử, không bằng hình ảnh."
+    },
+    {
+      "position": 3,
+      "title": "Có tình cảm nhưng không truyền đạt được vẫn tạo khoảng cách",
+      "interpretation": "Bạn có thể thật lòng quan tâm nhưng cách nói khiến người kia chỉ nghe thấy phán xét, hoặc điều cần trao không đến vào lúc họ có thể đón nhận. Điểm nghẽn nằm ở con đường giữa ý tốt và trải nghiệm thực tế. Tình cảm cần một ngôn ngữ mà cả hai cùng hiểu."
+    },
+    {
+      "position": 4,
+      "title": "Đừng nhận lời cam kết vượt quá sức mình",
+      "interpretation": "Hứa một mức hiện diện, hy sinh hoặc trách nhiệm mà bạn không thể duy trì khiến niềm tin chịu hậu quả. Cam kết sâu cần thời gian, năng lực cảm xúc và sự tự nguyện của cả hai, không chỉ một khoảnh khắc mạnh. Thành thật về giới hạn tốt hơn để lời hứa lớn làm mối quan hệ đổ vỡ."
+    },
+    {
+      "position": 5,
+      "title": "Gắn bó bền cần biết kết hợp thế mạnh của hai người",
+      "interpretation": "Một người không cần nắm mọi quyết định để giữ quan hệ vững. Khi cả hai biết lắng nghe, chia trách nhiệm theo khả năng và giữ nguyên tắc tôn trọng, khác biệt trở thành nguồn bổ sung thay vì cuộc tranh quyền. Vị trí trung tâm thuộc về điều hai người cùng xây, không thuộc riêng ai."
+    },
+    {
+      "position": 6,
+      "title": "Tình yêu trưởng thành làm mỗi người rộng hơn",
+      "interpretation": "Sự gắn bó đã chín không giữ một người nhỏ lại để người kia thấy an toàn. Nó tạo chỗ cho cả hai phát triển, nói thật và nhận sự nâng đỡ mà không mất quyền tự quyết. Khi năng lực yêu thương trở thành khả năng nuôi dưỡng lẫn nhau, mối quan hệ có giá trị vượt khỏi cảm xúc ban đầu."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "2.0"
+  }
+}

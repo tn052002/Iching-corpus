@@ -1,0 +1,23 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thu nhập đã tốt vẫn cần giữ khả năng xoay xở",
+    "coreMeaning": "Một khoản thu lớn, giai đoạn làm ăn thuận lợi hoặc nghĩa vụ vừa được giải quyết có thể đưa tài chính về trật tự. Việc tiếp theo không phải mặc định đà ấy sẽ kéo dài, mà là hiểu dòng tiền, giữ phần thiết yếu và điều chỉnh cam kết khi điều kiện đổi. Ký Tế đặt trọng tâm vào khả năng bảo toàn thành quả mà không khóa mình trong cách kiếm tiền cũ.",
+    "shadow": "Khi tiền đang vào đều, chi phí tăng và nghĩa vụ dài hạn rất dễ được xem là bình thường. Bạn cũng có thể đuổi theo một lợi thế đã mất chỉ để khôi phục cảm giác thắng thế. Thành quả suy yếu từ lúc sự thuận lợi được dùng làm bằng chứng rằng rủi ro không còn đáng kể.",
+    "distilledWisdom": "Tiền giữ được giá trị khi nghĩa vụ vẫn nằm trong sức xoay xở."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vừa có tiền, đừng vội mở rộng nghĩa vụ", "interpretation": "Một khoản thu tốt hoặc giai đoạn bán hàng thuận lợi chưa đủ chứng minh dòng tiền sẽ bền. Nếu lập tức tăng chi phí và nhận thêm cam kết, bạn biến kết quả vừa có thành áp lực mới. Chậm lại để đối chiếu tiền vào, tiền ra và phần phải duy trì giúp thành quả có chỗ đứng."},
+    {"position": 2, "title": "Mất nguồn lợi, đừng vội chạy theo khoản thay thế", "interpretation": "Khi một nguồn thu giảm hoặc điều kiện từng có không còn, sự sốt ruột dễ đẩy bạn vào thỏa thuận bất lợi. Bảo vệ khoản thiết yếu, giữ nguyên tắc và chờ thông tin đủ rõ tốt hơn nhận tiền bằng mọi giá. Một mất mát tạm thời không buộc bạn phải tạo thêm nghĩa vụ lâu dài."},
+    {"position": 3, "title": "Kết quả tài chính đẹp có thể che phần hao tổn", "interpretation": "Doanh thu, tiền công hoặc khoản tích lũy tăng không tự nói hết cái giá để tạo ra chúng. Chi phí bị dồn lại, thời gian bị hút cạn hoặc nghĩa vụ chưa ghi nhận vẫn làm nền tài chính yếu đi. Tính đủ phần hao tổn giúp bạn biết thành quả thực sự còn lại bao nhiêu."},
+    {"position": 4, "title": "Khoản lệch nhỏ lặp lại cần được xử lý sớm", "interpretation": "Một chi phí thường vượt dự tính, khoản phải thu liên tục trễ hoặc điều khoản hay bị hiểu khác nhau là dấu hiệu đáng xem lại. Vì tổng thể vẫn cân bằng, chúng dễ bị coi là chuyện nhỏ. Làm rõ sớm giữ quyền xoay xở trước khi sai lệch tích thành gánh nặng."},
+    {"position": 5, "title": "Thực hiện đúng nghĩa vụ quý hơn phô bày dư dả", "interpretation": "Một khoản thanh toán đúng hẹn, thỏa thuận minh bạch hoặc quyết định giữ phần thiết yếu có giá trị hơn màn chi tiêu lớn để chứng minh thành công. Tiền bạc được tin cậy qua cách bạn thực hiện cam kết nhỏ. Hình ảnh thịnh vượng không bù được trách nhiệm bị bỏ quên."},
+    {"position": 6, "title": "Đừng giữ cách kiếm tiền đã hết thời", "interpretation": "Một nguồn thu hoặc cách làm ăn từng hiệu quả có thể không còn phù hợp khi nhu cầu, chi phí và trách nhiệm đã đổi. Đổ thêm công sức chỉ để bảo vệ quá khứ khiến bạn khó nhìn lựa chọn hiện tại. Biết thu hẹp, đổi cách hoặc kết thúc đúng lúc cũng là bảo toàn tài chính."}
+  ],
+  "source": {"file": "63-thuy-hoa-ky-te.json", "reflectionQuestionId": 63, "editorialVersion": "2.0"}
+}

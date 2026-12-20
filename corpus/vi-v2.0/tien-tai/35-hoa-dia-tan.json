@@ -1,0 +1,51 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thu nhập tăng cần mở rộng giá trị, không mở rộng lòng tham",
+    "coreMeaning": "Khi công sức bắt đầu tạo ra thu nhập tốt hơn, bạn có thêm khả năng thực hiện nghĩa vụ và củng cố cách mình tạo giá trị. Đừng chỉ nhìn số tiền tăng lên; hãy nhìn cả mức ổn định của nguồn thu, chữ tín với người liên quan và phần đời sống cần được bảo vệ. Tiến bộ tài chính có ý nghĩa khi nó làm quyền xoay xở rộng hơn mà không đẩy trách nhiệm sang người khác.",
+    "shadow": "Một giai đoạn kiếm tiền thuận lợi dễ biến thành nhu cầu phải có thêm liên tục. Bạn có thể giữ phần lợi cho mình, kéo dài nghĩa vụ quá sức hoặc xem mọi quan hệ như phương tiện tạo thu nhập. Càng sợ mất thành quả, tiền bạc càng trở thành nguồn bất an thay vì nền cho lựa chọn tự chủ.",
+    "distilledWisdom": "Tiền bạc tiến lên khi khả năng tạo giá trị lớn cùng trách nhiệm gánh nghĩa vụ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thu nhập chưa phản ánh công sức, đừng xoay hướng vội",
+      "interpretation": "Một kỹ năng hoặc việc làm mới chưa đem lại tiền ngay không có nghĩa nó vô giá trị. Trước khi bỏ hướng, cần nhìn rõ nhu cầu thật, cách định giá và điều người khác sẵn lòng trả cho. Đừng vì sốt ruột mà nhận mọi khoản tiền hoặc hạ chuẩn cam kết; sự thiếu nhất quán sẽ làm nguồn thu khó được tin cậy lâu dài."
+    },
+    {
+      "position": 2,
+      "title": "Nỗi lo tiền bạc không nên quyết định thay bạn",
+      "interpretation": "Khi thu nhập hoặc nghĩa vụ đổi khác, bất an dễ khiến bạn cắt nhầm phần thiết yếu, nhận cam kết thiếu rõ ràng hoặc chạy theo khoản tiền trước mắt. Giữ sổ sách, thỏa thuận và quan hệ làm ăn đáng tin giúp quyết định còn căn cứ. Sự nâng đỡ có ích nhất khi làm bạn sáng hơn, không làm bạn phó mặc trách nhiệm."
+    },
+    {
+      "position": 3,
+      "title": "Nguồn thu bền được xây trên chữ tín chung",
+      "interpretation": "Khách hàng, cộng sự hoặc người cùng gánh nghĩa vụ tiếp tục đồng hành vì họ biết bạn giữ lời và chia phần trách nhiệm công bằng. Vẻ ngoài thành công không thay thế được sự tin cậy ấy. Khi cách kiếm tiền chịu được đối chiếu và người liên quan hiểu điều họ đang nhận, tăng trưởng mới có nền vượt qua một thời kỳ thuận lợi."
+    },
+    {
+      "position": 4,
+      "title": "Càng kiếm được nhiều, càng phải tránh giữ phần bất chính",
+      "interpretation": "Dùng lợi thế để giữ thông tin, ép phần chia hoặc tích lũy bằng cách đẩy rủi ro sang người khác sẽ làm mọi thành quả trở nên bất an. Càng phải canh giữ phần lợi thiếu công bằng, bạn càng mất tự do trước chính tiền mình có. Thu nhập đáng giữ cần đến từ giá trị rõ và điều khoản người liên quan có thể hiểu."
+    },
+    {
+      "position": 5,
+      "title": "Đừng để khoản được mất ngắn hạn phá nền tài chính",
+      "interpretation": "Không bận tâm được mất không có nghĩa bỏ qua con số hay chấp nhận thiệt hại mù quáng. Điều cần buông là phản ứng vội trước từng biến động nhỏ. Khi nghĩa vụ, phần thiết yếu và cách tạo thu nhập còn được bảo vệ, bạn có thể chọn điều giữ chữ tín và giá trị lâu dài thay vì cố lấy lợi tối đa trong mỗi lần trao đổi."
+    },
+    {
+      "position": 6,
+      "title": "Dùng nguồn lực để củng cố phần mình phải gánh",
+      "interpretation": "Khả năng kiếm tiền tốt hơn trước hết nên làm những nghĩa vụ hiện có vững hơn và giảm các điểm dễ đổ vỡ trong đời sống. Nếu mọi phần dư đều lập tức trở thành lý do mở thêm cam kết, tiến bộ sẽ biến thành cuộc chạy không dừng. Sức tài chính trưởng thành khi giải quyết đúng trách nhiệm trước khi tìm thêm phạm vi để chinh phục."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.json",
+    "reflectionQuestionId": 35,
+    "editorialVersion": "2.0"
+  }
+}

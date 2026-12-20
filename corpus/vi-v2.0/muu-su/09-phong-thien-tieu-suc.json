@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gom đủ điều kiện trước khi mở việc lớn",
+    "coreMeaning": "Một dự định chưa tạo ra kết quả lớn vẫn có thể đang tiến đúng hướng nếu giả định được kiểm chứng, nguồn lực dần rõ và phần việc nhỏ được hoàn thành. Hãy dùng giai đoạn này để bồi đắp điều còn thiếu thay vì ép kế hoạch chứng minh giá trị quá sớm. Sự chuẩn bị có sức nặng khi mỗi bước nhỏ làm quyết định kế tiếp sáng hơn.",
+    "shadow": "Nóng lòng muốn dự định thành hình dễ khiến bạn mở rộng trước khi cách làm đứng vững hoặc kéo người khác vào một cam kết chưa rõ. Nhưng chuẩn bị vô hạn cũng có thể che nỗi sợ hành động. Tiến bộ nhỏ phải tạo thêm bằng chứng, không chỉ tạo cảm giác mình đang bận rộn.",
+    "distilledWisdom": "Bước nhỏ đáng làm là bước khiến điều kiện cho quyết định lớn trở nên rõ hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở lại mục đích ban đầu của dự định",
+      "interpretation": "Một cơ hội mới, lời khen hoặc áp lực phải làm cho lớn có thể kéo kế hoạch xa khỏi vấn đề cần giải quyết. Khi điều đó xảy ra, thu hẹp về mục tiêu cốt lõi giúp ngừng tiêu hao nguồn lực. Quay lại không phải bỏ cuộc; đó là sửa hướng trước khi sai lệch trở nên đắt hơn."
+    },
+    {
+      "position": 2,
+      "title": "Chọn người nhắc mình quay về bằng chứng",
+      "interpretation": "Một cộng sự đáng tin có thể nhìn thấy giả định yếu hoặc phần việc đang trượt khỏi mục tiêu. Lời nhắc có giá trị khi nó dựa trên điều quan sát được và giúp kế hoạch rõ hơn. Đừng đổi hướng chỉ vì người khác hào hứng; ảnh hưởng tập thể cũng có thể kéo cả nhóm đi sai."
+    },
+    {
+      "position": 3,
+      "title": "Cộng sự chưa thuận, khoan tăng quy mô",
+      "interpretation": "Khi vai trò, tiêu chuẩn và cách xử lý bất đồng chưa rõ, thêm người hoặc thêm việc chỉ nhân rộng sự rạn nứt. Tiến độ không sửa được một nền hợp tác yếu. Trước khi mở rộng, các bên cần biết ai quyết định, ai chịu trách nhiệm và điều gì xảy ra khi cam kết không được giữ."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ giới hạn để kế hoạch tránh rủi ro",
+      "interpretation": "Thành thật về nguồn lực còn thiếu, điều chưa kiểm chứng và mức tổn thất có thể gánh giúp mọi người điều chỉnh trước khi quá muộn. Sự chân thành không thay thế cho chuẩn bị, nhưng ngăn vẻ tự tin che khuất nguy cơ. Một giới hạn được nói rõ thường hữu ích hơn một lời hứa rộng."
+    },
+    {
+      "position": 5,
+      "title": "Góp nguồn lực để nhiều người cùng tạo giá trị",
+      "interpretation": "Khi dự định đã tích lũy được hiểu biết, quan hệ hoặc phương tiện cần thiết, chia đúng phần cho cộng sự giúp năng lực chung lớn lên. Đừng dùng nguồn lực để mua sự phục tùng hay giữ mọi quyết định cho mình. Hợp tác bền khi lợi ích, trách nhiệm và cơ hội trưởng thành được phân chia có căn cứ."
+    },
+    {
+      "position": 6,
+      "title": "Đạt mốc rồi, đừng mở thêm chỉ vì đang thuận",
+      "interpretation": "Một thử nghiệm thành công hoặc giai đoạn hoàn thành tốt dễ tạo cảm giác kế hoạch đã sẵn sàng cho mọi bước tiếp theo. Đây là lúc để kết quả được kiểm chứng, phần yếu được củng cố và nguồn lực được nhìn lại. Mở rộng theo quán tính có thể làm mất chính nền tảng vừa gây dựng."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "2.0"
+  }
+}

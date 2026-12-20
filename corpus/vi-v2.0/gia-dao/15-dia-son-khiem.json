@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Vai trò trong nhà không đặt ai cao hơn người khác",
+    "coreMeaning": "Khiêm nhường trong gia đình là biết mình có tiếng nói, kinh nghiệm hay phần đóng góp nào mà không biến chúng thành quyền quyết thay. Bạn cũng không phải phủ nhận công sức để giữ hòa khí. Khi mỗi người đứng đúng vai, lắng nghe cả người ít tiếng nói và gánh phần trách nhiệm thực của mình, nếp nhà có chỗ cho tôn trọng lẫn trưởng thành.",
+    "shadow": "Nhường nhịn mọi việc, giấu nhu cầu hoặc nhận hết gánh nặng có thể mang tên hy sinh nhưng nuôi bất mãn lâu dài. Ngược lại, tuổi tác, vai vế hay công lao dễ được dùng như bằng chứng rằng một người luôn biết điều tốt nhất cho cả nhà. Hai cực ấy đều làm hòa khí mất thật lòng.",
+    "distilledWisdom": "Nếp nhà vững khi vai trò tạo trách nhiệm, không tạo đặc quyền hay sự tự xóa mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa hiểu chuyện trong nhà thì lắng nghe nhiều phía",
+      "interpretation": "Một bất đồng gia đình thường có lịch sử và phần trách nhiệm bạn chưa nhìn thấy. Thừa nhận mình chưa hiểu hết giúp bạn nghe người liên quan, tìm hỗ trợ phù hợp và tránh can thiệp bằng phán đoán vội. Vai vế không thay thế được thông tin cần có để gánh một việc khó."
+    },
+    {
+      "position": 2,
+      "title": "Được người nhà quý trọng mà không giữ họ mắc nợ",
+      "interpretation": "Sự chăm lo chân thành thường được nhận ra và tạo cho bạn một tiếng nói đáng tin. Hãy đón nhận tình cảm ấy, nhưng đừng dùng công sức đã bỏ ra để buộc người khác nghe theo. Chỗ dựa bền không cần liên tục nhắc công hoặc thu lại sự biết ơn như một món nợ."
+    },
+    {
+      "position": 3,
+      "title": "Công lao cũ không làm mọi lựa chọn hiện tại đúng",
+      "interpretation": "Bạn từng gánh vác nhiều hoặc giúp gia đình vượt một giai đoạn khó, nhưng hoàn cảnh và khả năng của các thành viên vẫn thay đổi. Nếu thành tựu ấy trở thành lý do bác bỏ tiếng nói khác, kinh nghiệm đang biến thành quyền lực. Điều từng đúng vẫn cần được nhìn lại trong hiện tại."
+    },
+    {
+      "position": 4,
+      "title": "Khiêm nhường thể hiện qua cách chia việc và lắng nghe",
+      "interpretation": "Lời nói nhường nhịn không đủ nếu việc nhà vẫn dồn vào một người, ý kiến của người trẻ bị bỏ qua hoặc sai lầm không được sửa. Cách gia đình phân phần trách nhiệm, ghi nhận đóng góp và cho nhau quyền lên tiếng mới cho thấy sự tôn trọng có thật."
+    },
+    {
+      "position": 5,
+      "title": "Giữ tình thân không đồng nghĩa bỏ qua điều gây hại",
+      "interpretation": "Bạn có thể nói chuyện đúng mực mà vẫn ngăn một hành vi làm tổn thương người nhà, phá vỡ trách nhiệm chung hoặc xâm phạm giới hạn. Im lặng để tránh mang tiếng cứng rắn chỉ khiến vấn đề có thêm chỗ lặp lại. Sự nghiêm khắc đúng mức phục vụ nếp nhà, không phục vụ vai vế."
+    },
+    {
+      "position": 6,
+      "title": "Muốn nhà yên, hãy sửa phần thuộc trách nhiệm mình",
+      "interpretation": "Thay vì bắt đầu bằng việc liệt kê lỗi của người thân, hãy nhìn cách mình góp vào căng thẳng, bỏ quên cam kết hoặc duy trì một phần việc bất hợp lý. Sửa phần ấy không miễn trách nhiệm cho người khác. Nó làm lời đề nghị thay đổi của bạn bớt đổ lỗi và có nền thực tế hơn."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "2.0"
+  }
+}

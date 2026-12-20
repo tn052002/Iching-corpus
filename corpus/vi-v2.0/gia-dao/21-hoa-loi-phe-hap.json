@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giải quyết việc sai mà không làm tổn thương nếp nhà",
+    "coreMeaning": "Một trách nhiệm chung bị né tránh, một quy tắc chỉ áp dụng cho vài người hay một mâu thuẫn bị che dưới vẻ yên ổn đều có thể làm gia đình mất hòa khí. Khi vật cản đã rõ, cần gọi đúng hành vi, nghe đủ các phía và phân chia trách nhiệm theo nguyên tắc công bằng. Sự dứt khoát có ích khi nó giúp nếp nhà trở lại rõ ràng.",
+    "shadow": "Người có vai vế dễ dùng danh nghĩa giữ trật tự để áp đặt, bêu lỗi hoặc buộc người yếu tiếng hơn chịu phần thiệt. Nếu hình phạt phục vụ cơn giận hay thể diện, nó chỉ khiến người thân giấu vấn đề kỹ hơn. Một mái nhà im tiếng chưa chắc là một mái nhà công bằng.",
+    "distilledWisdom": "Giữ nếp nhà bằng giới hạn nhất quán, không bằng sự sợ hãi hay thiên vị."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chỉnh việc nhỏ trước khi nó thành nếp xấu",
+      "interpretation": "Một phần việc liên tục bị bỏ lại hoặc một cách nói thiếu tôn trọng cần được nhắc ngay khi còn dễ sửa. Nêu rõ ảnh hưởng và trách nhiệm mà không bêu xấu người mắc lỗi. Giới hạn sớm giúp người thân hiểu điều cần thay đổi trước khi bất mãn tích thành đối đầu."
+    },
+    {
+      "position": 2,
+      "title": "Quy tắc trong nhà phải đúng mức và nhất quán",
+      "interpretation": "Cùng một sai phạm không nên bị xử khác nhau chỉ vì tuổi tác, vai vế hay mức độ được yêu chiều. Phản ứng quá nặng làm tổn thương lòng tin; bỏ qua tùy tiện làm quy tắc mất ý nghĩa. Công bằng đòi hỏi mức chịu trách nhiệm phù hợp và có thể giải thích cho mọi người."
+    },
+    {
+      "position": 3,
+      "title": "Mâu thuẫn lâu ngày thường không chỉ vì chuyện trước mắt",
+      "interpretation": "Một tranh cãi về việc nhà có thể mang theo cảm giác bị xem nhẹ, gánh vác không đều hoặc nhiều lần không được lắng nghe. Chốt lỗi ở người nói to nhất sẽ bỏ qua nguyên nhân sâu hơn. Cần nhìn lại cách trách nhiệm và tiếng nói đã được chia trong gia đình."
+    },
+    {
+      "position": 4,
+      "title": "Việc khó trong nhà cần sự thật và nguyên tắc",
+      "interpretation": "Khi một vấn đề liên quan nhiều người, lời kể một phía và sức ép tình cảm không đủ để phân xử. Cần kiểm chứng điều đã xảy ra, thống nhất giới hạn và kiên trì giữ điều đã thống nhất. Đừng dùng đe dọa, im lặng hay kéo người khác về phe mình để ép kết quả."
+    },
+    {
+      "position": 5,
+      "title": "Có vai vế càng phải tránh bên trọng bên khinh",
+      "interpretation": "Người được tin cậy trong nhà thường có tiếng nói lớn hơn khi chia trách nhiệm hoặc giải quyết bất đồng. Nếu ưu ái người gần mình và khắt khe với người ít tiếng nói, quyết định sẽ phá lòng tin. Công tâm là để mọi người được nghe và chịu phần tương xứng với hành vi."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để mọi cảnh báo trong nhà bị xem nhẹ",
+      "interpretation": "Khi những lời góp ý liên tục bị gạt đi, người thân sẽ dần im lặng hoặc chỉ nói khi mâu thuẫn đã bùng lên. Vấn đề lúc ấy không còn nằm ở một lần cư xử sai mà ở nếp không chịu lắng nghe. Muốn sửa cần thừa nhận mức tích tụ và mở lại cách đối thoại công bằng."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "2.0"
+  }
+}

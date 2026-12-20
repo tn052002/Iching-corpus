@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng thay đổi mà không đánh mất quyền lựa chọn của mỗi người",
+    "coreMeaning": "Tình cảm trưởng thành khi hai người biết điều chỉnh cách gần nhau theo hoàn cảnh và sự trưởng thành của mỗi bên. Bạn có thể thay đổi nhịp gặp gỡ, cách trò chuyện hoặc điều đã thỏa thuận, nhưng sự tin cậy, tự nguyện và tôn trọng ranh giới phải còn nguyên. Thuận theo nhau không phải một người luôn nhường; đó là cùng tìm cách để cả hai vẫn là mình.",
+    "shadow": "Nỗi sợ khác biệt dễ khiến bạn đồng ý cho yên chuyện, chọn người làm mình thấy được tán thành hoặc ở lại vì đã quen thuộc. Khi sự hòa hợp chỉ tồn tại nhờ một người liên tục tự thu nhỏ, tình yêu đã biến thành thích nghi một chiều. Gắn bó lâu không tự chứng minh hai người còn tự nguyện chọn nhau.",
+    "distilledWisdom": "Tình yêu biết thích ứng vẫn giữ nguyên sự tự nguyện và tiếng nói của hai người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi cách yêu nhưng đừng đổi sự tôn trọng",
+      "interpretation": "Khi hoàn cảnh hoặc nhu cầu thay đổi, cách hai người từng gần gũi có thể không còn phù hợp. Điều cần giữ là khả năng nói thật, nghe nhau và tôn trọng lời đồng ý hoặc từ chối. Một mối quan hệ sống được không nhờ lặp lại thói quen cũ, mà nhờ biết đổi cách mà không xóa ranh giới."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chọn người chỉ vì họ luôn chiều ý",
+      "interpretation": "Sự đồng thuận liên tục dễ tạo cảm giác hợp nhau, nhưng chưa cho thấy hai người có thể đối diện khác biệt hay không. Người dám nói thật và vẫn tôn trọng bạn thường đáng tin hơn người chỉ làm mọi điều để được giữ lại. Hãy nhìn vào cách cả hai xử lý bất đồng, không chỉ cảm giác dễ chịu ban đầu."
+    },
+    {
+      "position": 3,
+      "title": "Ở bên người giúp bạn trưởng thành và tự chủ",
+      "interpretation": "Một người đồng hành tốt không đòi bạn phải phụ thuộc để chứng minh tình yêu. Họ tôn trọng quan hệ khác, lựa chọn riêng và khả năng tự chịu trách nhiệm của bạn. Nếu càng gắn bó bạn càng sợ quyết định, mất tiếng nói hoặc phải xin phép cho điều thuộc về mình, sự gần gũi ấy đang trở thành ràng buộc."
+    },
+    {
+      "position": 4,
+      "title": "Được yêu nhiều vẫn phải nhìn rõ điều đúng",
+      "interpretation": "Sự say mê và chiều chuộng từ người kia dễ khiến bạn xem mọi mong muốn của mình là chính đáng. Khi một người nắm nhiều ảnh hưởng hơn, họ càng cần nghe lời không thuận ý và tôn trọng giới hạn. Tình cảm không trao cho ai quyền quyết định thay; được yêu không phải giấy phép để chi phối."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lòng tin ở cách hai người đối xử tử tế",
+      "interpretation": "Hoàn cảnh và hình thức quan hệ có thể đổi, nhưng sự trung thực, tôn trọng và thiện chí sửa sai vẫn là nền đáng tin. Đừng trung thành mù quáng với một lời hứa cũ nếu cách đối xử hiện tại đã trái với điều hai người từng trân trọng. Gắn bó đúng là giữ điều tốt đẹp sống trong lựa chọn hôm nay."
+    },
+    {
+      "position": 6,
+      "title": "Giữ gắn bó mà không giữ chặt một người",
+      "interpretation": "Tình cảm sâu có thể khiến hai người muốn ở bên nhau lâu dài, nhưng nghĩa vụ, nỗi sợ hoặc thói quen không nên thay thế lựa chọn tự nguyện. Khi một người cần khoảng cách hoặc muốn đổi cách gắn bó, ép họ ở lại chỉ giữ được hình thức. Tôn trọng tự do mới cho tình yêu cơ hội còn ý nghĩa."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "2.0"
+  }
+}

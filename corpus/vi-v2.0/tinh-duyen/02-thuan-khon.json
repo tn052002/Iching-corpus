@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Yêu bằng sự đón nhận mà không đánh mất mình",
+    "coreMeaning": "Tình cảm trưởng thành khi hai người có thể lắng nghe, dành chỗ cho khác biệt và nâng đỡ nhau phát triển theo bản tính riêng. Bạn không cần uốn người kia theo hình dung của mình, cũng không cần thu nhỏ bản thân để được giữ lại. Sự mềm mại có sức mạnh khi nó đi cùng một nền tảng rõ ràng: điều bạn trân trọng, điều bạn cần và giới hạn cả hai phải tôn trọng.",
+    "shadow": "Khi luôn ưu tiên cảm xúc của người kia, bạn dễ quen với việc bỏ qua nhu cầu và tiếng nói của mình. Sự chịu đựng kéo dài không làm tình yêu sâu hơn; nó chỉ giấu bất mãn cho đến khi một chuyện nhỏ cũng đủ biến khoảng cách thành đối đầu.",
+    "distilledWisdom": "Đón nhận người mình yêu không đòi hỏi bạn từ bỏ sự tự trọng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng xem nhẹ những lần thiếu tôn trọng nhỏ",
+      "interpretation": "Một lời hứa thường bị quên, một nhu cầu liên tục bị gạt đi hay cảm giác chỉ một người phải giữ kết nối đều cho thấy chiều hướng đáng nhìn lại. Nói về điều ấy từ sớm giúp hai người sửa cách đối xử trước khi tổn thương trở thành nếp quen."
+    },
+    {
+      "position": 2,
+      "title": "Giữ sự chân thật khi bước vào tình yêu",
+      "interpretation": "Bạn có thể điều chỉnh thói quen để hai người gần nhau hơn, nhưng không cần đổi những giá trị cốt lõi chỉ để được chấp nhận. Một mối quan hệ chỉ biết đến phiên bản dễ chiều của bạn sẽ khó chứa nổi con người thật. Sự nhất quán tạo nền cho lòng tin."
+    },
+    {
+      "position": 3,
+      "title": "Chăm sóc không phải cách buộc người kia đáp lại",
+      "interpretation": "Cho đi mà không tranh công là một vẻ đẹp của tình yêu. Nhưng nếu bạn âm thầm ghi nhớ từng hy sinh để chờ được trả lại, sự chăm sóc đã thành món nợ không nói ra. Hãy trao điều mình tự nguyện và nói rõ điều mình cần, thay vì dùng tận tâm để đổi lấy cam kết."
+    },
+    {
+      "position": 4,
+      "title": "Chưa hiểu rõ, đừng vội kết luận tình cảm",
+      "interpretation": "Một khoảng im lặng, sự do dự hay thay đổi trong cách cư xử có thể mang nhiều nghĩa. Đừng tự lấp phần chưa biết bằng hy vọng hoặc nghi ngờ. Hãy giữ phán đoán trong giới hạn thông tin đang có và tìm sự rõ ràng trước một quyết định ảnh hưởng đến cả hai."
+    },
+    {
+      "position": 5,
+      "title": "Có ưu thế cũng không quyết định thay người mình yêu",
+      "interpretation": "Kinh nghiệm, điều kiện hay mức độ chủ động lớn hơn không trao cho bạn quyền định hướng cuộc đời người kia. Tình yêu được nâng đỡ khi người mạnh hơn biết nhường chỗ cho tiếng nói và lựa chọn của đối phương. Khiêm nhường giữ mối quan hệ bình đẳng mà không làm bạn nhỏ đi."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đợi đến lúc chịu hết nổi mới lên tiếng",
+      "interpretation": "Mỗi lần miễn cưỡng đồng ý để tránh bất hòa đều để lại một phần bất mãn. Khi giới hạn bị vượt qua quá lâu, phản ứng sau cùng thường mạnh hơn điều đang xảy ra. Nói rõ nhu cầu và điều không thể tiếp tục chấp nhận từ sớm giúp hai người còn cơ hội hiểu nhau."
+    }
+  ],
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "2.0"
+  }
+}

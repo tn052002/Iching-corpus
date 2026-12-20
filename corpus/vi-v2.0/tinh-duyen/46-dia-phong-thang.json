@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để tình cảm trưởng thành trước khi gọi tên cột mốc",
+    "coreMeaning": "Một mối quan hệ đi xa nhờ lòng tin, sự hiểu nhau và khả năng cùng gánh trách nhiệm được xây qua những việc nhỏ. Danh phận hay cột mốc bên ngoài không tự làm hai người trưởng thành hơn. Mỗi bước tiến chỉ có nền khi cả hai đủ tự nguyện, hiểu điều sẽ thay đổi và đã cho nhau thấy cách mình giữ lời trong đời sống thật.",
+    "shadow": "Mong muốn đưa tình cảm lên một nấc mới dễ khiến hai người dùng lời hứa hoặc danh phận để thay cho phần tin cậy còn thiếu. Tiến nhanh qua các cột mốc không giải quyết được khác biệt, ranh giới mơ hồ hay trách nhiệm chưa được bàn rõ.",
+    "distilledWisdom": "Tình yêu lớn lên bằng độ tin cậy, không bằng tốc độ đạt cột mốc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự đón nhận mở đường, nhưng lòng tin cần thời gian",
+      "interpretation": "Tín hiệu quan tâm từ người kia có thể giúp bạn đủ can đảm bước tới. Đừng xem sự khích lệ ban đầu là lời bảo đảm cho tương lai. Hai người vẫn cần học cách lắng nghe, tôn trọng ranh giới và chứng minh bằng hành vi rằng kết nối này có chỗ để trưởng thành."
+    },
+    {
+      "position": 2,
+      "title": "Một lời được giữ đáng giá hơn cử chỉ phô trương",
+      "interpretation": "Tình cảm lâu dài không cần liên tục được chứng minh bằng những biểu hiện lớn. Nói thật điều mình muốn, có mặt như đã hẹn và thừa nhận khi chưa làm được tạo ra sự an tâm thực. Sự chân thành mất ý nghĩa nếu chỉ đẹp trong lời nói mà không đi vào cách đối xử."
+    },
+    {
+      "position": 3,
+      "title": "Cánh cửa mở ra không miễn hai người khỏi trách nhiệm",
+      "interpretation": "Khi tình cảm được đáp lại hoặc một cột mốc trở nên khả thi, sự thuận lợi dễ khiến hai người chỉ nhìn niềm vui phía trước. Tiến xa hơn cũng làm kỳ vọng và ảnh hưởng lên nhau lớn hơn. Cần nói rõ sự tự nguyện, giới hạn và phần mỗi người sẵn sàng gánh."
+    },
+    {
+      "position": 4,
+      "title": "Tình yêu được nâng đỡ nhưng vẫn cần quyền lựa chọn",
+      "interpretation": "Bạn bè, gia đình hoặc hoàn cảnh thuận lợi có thể giúp hai người đến gần và đứng vững hơn. Hãy biết ơn sự nâng đỡ mà không trao cho người ngoài quyền quyết định thay mối quan hệ. Điều được vun đắp từ nhiều phía vẫn phải dựa trên lựa chọn chân thành của hai người."
+    },
+    {
+      "position": 5,
+      "title": "Cam kết đi từng bậc để hai người cùng theo kịp",
+      "interpretation": "Từ tìm hiểu đến tin cậy, từ lời hứa đến trách nhiệm chung, mỗi bước đều cần thời gian để kiểm chứng. Bỏ qua một bậc dễ khiến một người tiến theo mong muốn còn người kia theo vì áp lực. Nhịp đúng là nhịp cả hai hiểu và tự nguyện nhận phần của mình."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đẩy tình yêu tiến tới khi phương hướng đã mờ",
+      "interpretation": "Một mối quan hệ có thể liên tục hướng tới cột mốc tiếp theo mà không ai còn hỏi điều đó phục vụ đời sống chung nào. Nếu việc tiến lên làm sự tôn trọng, tự do hoặc niềm vui nghèo đi, kiên trì không còn là bằng chứng yêu sâu. Cần nhìn lại hướng trước khi hứa thêm."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "2.0"
+  }
+}

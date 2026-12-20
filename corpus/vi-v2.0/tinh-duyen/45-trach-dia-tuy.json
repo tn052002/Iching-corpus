@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng hướng về một mối quan hệ có trách nhiệm",
+    "coreMeaning": "Một mối quan hệ sâu dần khi hai người cùng dành thời gian, sự quan tâm và lựa chọn cho điều họ muốn xây dựng. Bạn bè chung, sự ủng hộ của gia đình hay cảm xúc mạnh có thể giúp hai người gần lại, nhưng lòng tin vẫn phải được tạo giữa chính họ. Mong muốn thuộc về nhau chỉ bền khi ranh giới, trách nhiệm và hướng cam kết được nói rõ.",
+    "shadow": "Được nhiều người ủng hộ hoặc cùng xoay quanh một người có sức hút dễ tạo cảm giác đây là mối gắn bó chắc chắn. Nhưng sự chú ý không thay được lựa chọn đôi bên. Nếu một người luôn dẫn còn người kia chỉ cố hòa vào, gần gũi sẽ che mất cô đơn.",
+    "distilledWisdom": "Thỏa thuận và ranh giới rõ giúp lòng tin đứng vững khi cảm xúc thay đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để lời người ngoài làm tình cảm chao đảo",
+      "interpretation": "Bạn có thể muốn tiến gần một người nhưng lại đổi ý theo lời bạn bè, tín hiệu mập mờ hoặc điều mình chưa dám hỏi. Hãy đưa sự bất an trở lại cuộc nói chuyện giữa hai người. Sự chân thành đủ rõ giúp phân biệt hiểu lầm nhỏ với khác biệt thật sự về mong muốn."
+    },
+    {
+      "position": 2,
+      "title": "Tình cảm được tin qua những việc nhỏ nhất quán",
+      "interpretation": "Một lời hứa được giữ, sự có mặt khi cần và cách tôn trọng giới hạn thường nói nhiều hơn cử chỉ lớn. Không cần phô bày mối quan hệ để chứng minh nó quan trọng. Lòng tin đôi bên được xây từ những hành động bình thường lặp lại ngay cả khi không có ai chứng kiến."
+    },
+    {
+      "position": 3,
+      "title": "Ở bên nhau mà vẫn không được nhìn thấy",
+      "interpretation": "Bạn có thể mang danh đang tìm hiểu hoặc đang gắn bó nhưng nhu cầu, tiếng nói và đóng góp của mình vẫn đứng ngoài mọi quyết định. Nỗi cô đơn trong quan hệ không biến mất chỉ vì hai người xuất hiện cùng nhau. Cần gọi đúng điều chưa được đón nhận trước khi cố gắn bó sâu hơn."
+    },
+    {
+      "position": 4,
+      "title": "Sức hút phải đưa mối quan hệ về điều tốt",
+      "interpretation": "Một người có thể khiến người kia đi theo bằng sự cuốn hút, vị thế hoặc những lời hứa về tương lai. Điều đáng xét là ảnh hưởng ấy có làm cả hai trung thực, tự do và có trách nhiệm hơn hay không. Tình cảm đông người ngưỡng mộ vẫn có thể lệch nếu chỉ một người định hướng."
+    },
+    {
+      "position": 5,
+      "title": "Tên gọi mối quan hệ không tự tạo tin cậy",
+      "interpretation": "Một cam kết chính thức có thể tạo vị trí rõ nhưng không thay được sự nhất quán trong cách đối xử. Lòng tin lớn lên khi hai người giữ nguyên tắc ngay cả lúc phải từ bỏ lợi thế, nhận lỗi hoặc bảo vệ ranh giới của nhau. Danh phận chỉ có ý nghĩa khi đời sống chung nâng đỡ nó."
+    },
+    {
+      "position": 6,
+      "title": "Đau lòng khi chia xa không phải điều đáng xấu hổ",
+      "interpretation": "Một kết nối đổi khác hoặc kết thúc có thể làm bạn buồn dù quyết định ấy là cần thiết. Nói thật nỗi mất mát giúp khép lại điều từng quan trọng, miễn cảm xúc không bị dùng để ép người kia ở lại. Trưởng thành không phải rời đi mà không còn cảm thấy gì."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tháo rào cản để công việc trở lại thông suốt",
+    "coreMeaning": "Nghi kỵ, cách làm khép kín và trách nhiệm không rõ có thể khiến những người cùng làm xa nhau dù vẫn hướng đến một kết quả. Hoán nhắc bạn nhận diện điều đang chặn sự phối hợp, nói rõ phần việc và khôi phục tiêu chuẩn chung. Uy tín không đến từ việc giữ mọi người trong một khuôn, mà từ khả năng làm cho năng lực và thông tin lưu chuyển đúng chỗ.",
+    "shadow": "Phá bỏ mọi ranh giới hoặc kêu gọi đoàn kết mà không giải quyết nguyên nhân chỉ làm trách nhiệm thêm phân tán. Một tập thể trông hòa thuận nhưng vẫn giấu sai sót, tranh quyền hoặc thiếu đầu mối sẽ tiếp tục mất lòng tin dưới bề mặt dễ chịu.",
+    "distilledWisdom": "Gỡ đúng vật cản giúp người giỏi cùng làm; ép đồng thuận chỉ che sự chia cách."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Xử lý lệch nhịp trước khi thành mất lòng tin", "interpretation": "Một thông tin bị bỏ sót, lời góp ý chưa được hiểu hoặc phần việc giao mơ hồ có thể sớm chia người cùng làm thành các phía. Làm rõ khi dấu hiệu còn nhỏ giúp bảo vệ kết quả lẫn uy tín. Đợi đến lúc sai sót lặp lại sẽ biến vấn đề phối hợp thành nghi ngờ về năng lực và thiện chí."},
+    {"position": 2, "title": "Tìm lại điểm tựa nghề nghiệp đủ đáng tin", "interpretation": "Giữa thay đổi, bạn cần một điểm tựa có thể kiểm chứng: tiêu chuẩn công việc, người hiểu việc hoặc cam kết được thực hiện nhất quán. Bám vào chức danh hay lời trấn an chỉ vì sợ bất ổn sẽ không giúp định hướng lâu dài. Chỗ dựa tốt làm bạn nhìn rõ trách nhiệm của mình mà không tước quyền phán đoán."},
+    {"position": 3, "title": "Bỏ hơn thua để nghe điều công việc đang cần", "interpretation": "Nhu cầu bảo vệ ý tưởng, công lao hoặc thể diện có thể khiến phản hồi đúng bị xem như sự công kích. Buông phần hơn thua giúp bạn nghe vấn đề và sửa cách làm trước khi uy tín tổn hại. Điều đó không có nghĩa nhận mọi phán xét; phẩm giá nghề nghiệp vẫn cần ranh giới và bằng chứng công bằng."},
+    {"position": 4, "title": "Vượt khỏi phe nhóm để giữ kết quả chung", "interpretation": "Khi mỗi nhóm chỉ bảo vệ phạm vi, nguồn lực hoặc cách làm của mình, toàn bộ công việc dễ mắc kẹt giữa những ranh giới nội bộ. Giá trị chung cần đủ rõ để các bên chia sẻ thông tin và phối hợp lại. Hợp tác rộng hơn không đòi xóa chuyên môn hay im lặng trước bất đồng có căn cứ."},
+    {"position": 5, "title": "Người dẫn dắt phải làm rõ và làm thật", "interpretation": "Khi bất an lan rộng, thông điệp mập mờ khiến người khác tự lấp khoảng trống bằng tin đồn và phòng thủ. Người có trách nhiệm cần nói rõ quyết định, phần việc và điều chưa biết, rồi tháo vật cản bằng hành động nhất quán. Quyền hạn chỉ khôi phục lòng tin khi lời nói đi cùng cách xử lý đáng tin."},
+    {"position": 6, "title": "Rời môi trường liên tục làm tổn hại phẩm giá", "interpretation": "Không phải nơi làm việc nào cũng có thể hàn gắn bằng cố gắng cá nhân. Khi sự hạ thấp, ép buộc hoặc tổn hại lặp lại và mọi lối sửa chữa đều bị khước từ, giữ khoảng cách có thể là cách bảo vệ mình. Hoán nói về giải phóng khỏi ngăn cách, không buộc bạn ở lại để chứng minh lòng trung thành."}
+  ],
+  "source": {"file": "59-phong-thuy-hoan.json", "reflectionQuestionId": 59, "editorialVersion": "2.0"}
+}

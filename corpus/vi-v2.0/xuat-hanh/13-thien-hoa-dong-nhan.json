@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bước vào nơi mới mà không khép mình trong nhóm quen",
+    "coreMeaning": "Rời nơi quen buộc bạn gặp những người có ngôn ngữ, nếp sống và cách nhìn khác mình. Hòa nhập không đòi bạn từ bỏ căn tính, mà đòi khả năng tìm điều chung trong việc đi lại, cư trú và tôn trọng nơi đến. Người đồng hành có thể rất khác nhau nếu cùng giữ trách nhiệm với hành trình. Ở mãi trong vòng quen thuộc giúp bớt bất an nhưng làm trải nghiệm nơi mới trở nên khép kín.",
+    "shadow": "Khi ở nơi lạ, con người dễ co lại thành phe của người giống mình hoặc xem khác biệt là dấu hiệu đáng nghi. Cách ấy tạo cảm giác được bảo vệ nhưng làm thông tin méo đi và khoảng cách với nơi đến sâu hơn. Hòa nhập cưỡng ép cũng sai: bạn không cần thân với mọi người mới có thể cư xử tôn trọng.",
+    "distilledWisdom": "Ở nơi mới, điều chung mở đường còn ranh giới rõ giữ bạn không đánh mất mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mở lòng gặp người ngoài vòng đồng hành quen thuộc",
+      "interpretation": "Một người địa phương hoặc người đi khác cách có thể cho bạn góc nhìn mà nhóm quen không có. Cởi mở vẫn cần phân định: thông tin nên được kiểm tra, trách nhiệm nên được nói rõ và giới hạn cá nhân vẫn cần giữ. Hành trình rộng ra khi gặp gỡ không đồng nghĩa tin tưởng mù quáng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng mang phe quen thuộc dựng tường ở nơi mới",
+      "interpretation": "Chỉ ở với người giống mình khiến bạn dễ nhìn nơi đến qua lời kể của một nhóm nhỏ. Sự gắn bó với đồng hương hay bạn đồng hành không có gì sai, nhưng nó trở nên hạn hẹp khi người ngoài mặc định bị gạt bỏ. Hòa nhập bắt đầu khi thông tin và sự tôn trọng vượt khỏi vòng quen."
+    },
+    {
+      "position": 3,
+      "title": "Nghi kỵ khiến hành trình chỉ còn là phòng thủ",
+      "interpretation": "Nếu mọi khác biệt đều bị đọc thành đe dọa, bạn sẽ tiêu nhiều sức vào né tránh, giữ thông tin và đề phòng người xung quanh. Thận trọng cần dựa trên điều quan sát và kiểm chứng được. Suy đoán kéo dài làm bạn khó phối hợp với người cùng đi và khó hiểu nơi mình đang đến."
+    },
+    {
+      "position": 4,
+      "title": "Dừng va chạm không cần thiết trên đường đi",
+      "interpretation": "Bạn có thể đủ lý để tranh đến cùng về lộ trình, chỗ ở hoặc cách ứng xử, nhưng chiến thắng ấy đôi khi chỉ làm hành trình nặng thêm. Khi bất đồng không liên quan tới giới hạn quan trọng, nhường một bước giữ được khả năng phối hợp. Biết dừng không có nghĩa bỏ qua điều gây tổn hại."
+    },
+    {
+      "position": 5,
+      "title": "Vượt cách biệt bằng trách nhiệm với hành trình chung",
+      "interpretation": "Khác ngôn ngữ, tập quán hoặc kỳ vọng có thể khiến người đi cùng và người nơi đến hiểu sai nhau. Điểm gặp không đến từ việc một phía phải giống phía kia. Nó hình thành khi các bên cùng làm rõ nhu cầu thực tế, giữ lời và tôn trọng điều chính đáng của nhau."
+    },
+    {
+      "position": 6,
+      "title": "Hòa nhập vừa đủ mà không cưỡng cầu thân thuộc",
+      "interpretation": "Bạn có thể cư xử tốt, phối hợp đúng việc và tôn trọng nơi đến mà không cần trở thành người thân với tất cả. Một khoảng cách phù hợp giúp giữ sự độc lập và tránh kỳ vọng giả. Khác biệt không nhất thiết phải được xóa; chỉ cần nó không biến thành khinh miệt hay đối đầu."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "2.0"
+  }
+}

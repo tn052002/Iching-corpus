@@ -1,0 +1,51 @@
+{
+  "number": 49,
+  "name": "Trạch Hỏa Cách",
+  "shortName": "Cách",
+  "chineseName": "革",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi hành trình khi nơi cũ không còn phù hợp với đời sống mới",
+    "coreMeaning": "Một tuyến đi, nơi ở hoặc cách hòa nhập từng hợp lý có thể không còn đáp ứng hoàn cảnh hiện tại. Thay đổi lớn về nơi chốn cần bằng chứng rõ, chuẩn bị thực tế và sự đồng thuận của người chịu ảnh hưởng. Rời đi đúng lúc không phải chạy trốn; đó là chọn một cấu trúc sống phù hợp hơn sau khi đã hiểu cái giá của việc chuyển đổi.",
+    "shadow": "Một chuyến đi bất tiện chưa đủ để kết luận phải đổi nơi, còn sự quen thuộc không đủ để giữ bạn ở một chỗ liên tục làm đời sống bế tắc. Quyết định vì bực bội dễ mang vấn đề cũ sang nơi mới; trì hoãn vô hạn khiến cơ hội chuẩn bị dần mất đi.",
+    "distilledWisdom": "Đổi nơi khi lý do, điều kiện đến và trách nhiệm rời đi đều đã rõ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra bất tiện chưa đủ để vội rời đi",
+      "interpretation": "Một lần trễ chuyến, khó hòa nhập hoặc không hài lòng với nơi ở mới chỉ cho thấy điều cần tìm hiểu. Trước khi đổi tuyến hay chuyển chỗ, cần biết vấn đề thuộc tình huống nhất thời hay điều kiện lâu dài, và nơi thay thế thực sự đáp ứng điều gì."
+    },
+    {
+      "position": 2,
+      "title": "Điều kiện nơi đến đã đủ thì đừng chần chừ",
+      "interpretation": "Khi nơi cũ liên tục không còn phù hợp, thông tin về nơi đến đã được kiểm chứng và các phần thiết yếu như lịch, chỗ ở, giấy tờ cùng người liên quan đã sẵn sàng, trì hoãn chỉ kéo dài trạng thái không ổn định. Đây là lúc chuyển từ cân nhắc sang thực hiện."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi hành trình vì một lần không thuận",
+      "interpretation": "Một sự cố trên đường hoặc một trải nghiệm khó chịu ở nơi mới có thể là biến động nhất thời. Nhưng khi cùng một trở ngại lặp lại qua nhiều lần kiểm chứng và các đầu mối độc lập cùng xác nhận, tiếp tục coi đó là chuyện nhỏ sẽ làm bạn mắc sâu hơn."
+    },
+    {
+      "position": 4,
+      "title": "Lòng tin giúp mọi người cùng bước qua việc chuyển nơi",
+      "interpretation": "Người quyết định hành trình không thể chỉ thông báo rồi để người khác tự gánh tác động. Khi lý do, chi phí, phần việc và lựa chọn của từng người được nói rõ, sự thay đổi mới có nền đồng thuận. Sự dẫn dắt đáng tin làm người đi cùng hiểu mình đang bước vào điều gì."
+    },
+    {
+      "position": 5,
+      "title": "Việc chuyển nơi phải hiện ra trong chuẩn bị cụ thể",
+      "interpretation": "Nói muốn bắt đầu lại ở một nơi khác không đủ nếu lịch trình, chỗ ở, nghĩa vụ cũ và cách hòa nhập vẫn bỏ ngỏ. Khi các quyết định hằng ngày cùng hướng về nơi đến một cách nhất quán, người liên quan có căn cứ tin rằng đây là chuyển đổi thật, không phải ý muốn nhất thời."
+    },
+    {
+      "position": 6,
+      "title": "Đến nơi mới rồi cần thời gian để ổn định",
+      "interpretation": "Sau một lần chuyển đi, người khởi xướng có thể đã sẵn sàng về tinh thần trong khi người đi cùng mới chỉ theo được phần sắp xếp. Lại đổi chỗ hoặc tuyến quá sớm khiến đời sống không kịp bén rễ. Cần củng cố nếp sinh hoạt và quan hệ nơi đến trước khi rời tiếp."
+    }
+  ],
+  "source": {
+    "file": "49-trach-hoa-cach.json",
+    "reflectionQuestionId": 49,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà yên khi các thế hệ còn nghe được nhau",
+    "coreMeaning": "Gia đạo hanh thông khi người nhiều quyền biết lắng nghe, người ít tiếng nói được tham gia và trách nhiệm chung không dồn mãi vào một phía. Hòa khí không đến từ việc mọi người cùng một tính, mà từ khả năng giữ vai trò riêng trong một nếp sống có trao đổi. Lúc nhà đang yên càng cần chăm những thỏa thuận và sự quan tâm đã tạo nên bình ổn ấy.",
+    "shadow": "Một gia đình có thể yên tiếng nhưng không thật sự hòa thuận. Vai vế khiến người trẻ không dám nói, người gánh nhiều việc ngại làm xáo trộn, còn sự đùm bọc biến thành thiên vị giữa người thân. Khi im lặng được gọi là hòa khí, những bất mãn chưa mất đi mà chỉ khó nhìn thấy hơn.",
+    "distilledWisdom": "Hòa khí bền khi tình thân không xóa tiếng nói, ranh giới và trách nhiệm của mỗi người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng góp sức vì việc nhà chứ không vì phe",
+      "interpretation": "Khi một người chủ động nhận phần trách nhiệm, những người khác dễ cùng đứng lên và tạo thành sức chung. Nhưng đoàn kết trong nhà không nên biến thành nhóm người liên kết để cô lập một thành viên. Mục tiêu phải là giải quyết việc chung và giữ phẩm giá cho mọi người liên quan."
+    },
+    {
+      "position": 2,
+      "title": "Bao dung khác biệt mà không dung túng bất công",
+      "interpretation": "Mỗi thế hệ có giới hạn và cách biểu đạt khác nhau; hiểu điều đó giúp gia đình bớt phán xét. Tuy nhiên, thương người thân không có nghĩa bỏ qua việc một người luôn gánh thay hoặc bị đối xử thiếu công bằng. Nếp nhà vững cần tình nghĩa rộng và nguyên tắc áp dụng nhất quán."
+    },
+    {
+      "position": 3,
+      "title": "Đừng xem sự yên ổn trong nhà là mãi mãi",
+      "interpretation": "Hoàn cảnh, vai trò và nhu cầu của người thân đều đổi theo thời gian. Việc từng vận hành tốt có thể trở nên quá sức hoặc không còn phù hợp. Nhìn thấy giới hạn của thời thuận giúp gia đình điều chỉnh trách nhiệm sớm, thay vì chỉ phản ứng khi mâu thuẫn đã thành khủng hoảng."
+    },
+    {
+      "position": 4,
+      "title": "Gần gũi tự nhiên nhưng vẫn giữ vai trò rõ ràng",
+      "interpretation": "Tình thân không cần được chứng minh bằng quà cáp, quyền kiểm soát hay việc mọi người luôn ở cạnh nhau. Lòng tin lớn lên khi lời nói và việc làm nhất quán. Dù vậy, sự gần gũi không xóa quyền riêng tư hoặc trách nhiệm riêng; thiếu ranh giới dễ biến quan tâm thành can thiệp."
+    },
+    {
+      "position": 5,
+      "title": "Người có tiếng nói lớn cần chủ động hạ mình",
+      "interpretation": "Cha mẹ, người lớn tuổi hoặc người gánh chính thường có ảnh hưởng lớn đến quyết định chung. Khi họ biết nghe người ít quyền hơn, khoảng cách thế hệ có thể trở thành sự bổ sung thay vì đối đầu. Khiêm nhường không làm mất vai trò; nó khiến vai trò phục vụ hòa khí thật."
+    },
+    {
+      "position": 6,
+      "title": "Không thể giữ nếp cũ chỉ bằng quyền uy",
+      "interpretation": "Khi cách sống chung đã gây căng thẳng, siết kỷ luật hoặc viện truyền thống không làm gia đình gần lại. Cần thu hẹp điều đang đòi hỏi quá mức, nhìn nguyên nhân và lập lại trách nhiệm phù hợp với hiện tại. Cố bảo vệ nguyên trạng dễ làm người thân rời xa cả trong cùng một mái nhà."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "2.0"
+  }
+}

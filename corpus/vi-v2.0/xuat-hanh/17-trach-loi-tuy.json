@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hòa nhập với nơi mới mà không đánh mất phương hướng riêng",
+    "coreMeaning": "Rời nơi quen đòi hỏi bạn thích ứng với lộ trình, nếp sống và cách giao tiếp ở nơi đến. Hãy quan sát người am hiểu, điều chỉnh thói quen và chấp nhận rằng kế hoạch ban đầu có thể phải đổi. Hòa nhập không có nghĩa làm theo mọi điều để được chấp nhận; bạn vẫn cần giữ mục đích chuyến đi, giới hạn cá nhân và khả năng tự quyết định.",
+    "shadow": "Nỗi sợ lạc lõng dễ khiến bạn đi theo người khác, bỏ qua cảnh báo hoặc ở lại một nơi chỉ vì ngại khác biệt. Bạn cũng có thể chọn điểm đến được nhiều người ca ngợi thay vì nơi phù hợp với điều mình cần. Khi thuộc về quan trọng hơn sự tỉnh táo, hành trình sẽ dần do người khác định hướng.",
+    "distilledWisdom": "Học cách sống ở nơi mới mà vẫn biết vì sao mình đến và khi nào nên đổi hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi lộ trình nhưng giữ rõ mục đích chuyến đi",
+      "interpretation": "Thời tiết, lịch trình hoặc thực tế nơi đến có thể khiến kế hoạch cũ không còn phù hợp. Bạn được phép đổi đường, thời điểm hoặc chỗ ở, miễn là vẫn hiểu điều chuyến đi cần đáp ứng và giới hạn mình phải giữ. Bám kế hoạch không phải kiên định nếu thực tế đã chỉ ra một cách đi tốt hơn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đi theo người chỉ vì họ khiến bạn yên tâm",
+      "interpretation": "Ở nơi lạ, người luôn quyết định thay có thể đem lại cảm giác an toàn, nhưng cũng khiến bạn xa người cung cấp thông tin thật hoặc cảnh báo cần thiết. Hãy nhìn vào hiểu biết về nơi đến, mức minh bạch và sự tôn trọng lựa chọn. Dễ đi cùng chưa chắc là đáng giao phương hướng."
+    },
+    {
+      "position": 3,
+      "title": "Đi cùng người giúp bạn tự xoay xở ở nơi mới",
+      "interpretation": "Người đồng hành tốt chia sẻ cách tìm đường, hiểu nếp sống và xử lý việc phát sinh để bạn dần tự chủ. Họ không giữ thông tin hoặc tạo cảm giác thiếu họ là bạn không thể tiếp tục. Nếu càng đi bạn càng mất khả năng tự quyết, mối đồng hành ấy đang thu hẹp hành trình của bạn."
+    },
+    {
+      "position": 4,
+      "title": "Được nhiều người theo không bảo đảm đường đi phù hợp",
+      "interpretation": "Một người dẫn đường được tin tưởng dễ xem sự hưởng ứng là bằng chứng mọi lựa chọn đều đúng. Nhưng lộ trình vẫn phải xét theo mục đích, điều kiện thực tế và nhu cầu của người đi cùng. Người dẫn dắt đáng tin cho phép nêu lo ngại và đổi kế hoạch, thay vì dùng uy tín để giữ cả nhóm im lặng."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều tốt ở nơi đến, không giữ mọi thói quen",
+      "interpretation": "Hòa nhập đòi hỏi bạn học cách sống mới, nhưng không phải phong tục hoặc thói quen nào cũng phù hợp với mục đích và giới hạn của mình. Hãy giữ những điều giúp hiểu người, tự lo cuộc sống và xây quan hệ có qua có lại. Thích nghi có chọn lọc giúp nơi mới thành chỗ sống, không thành nơi bạn đánh mất mình."
+    },
+    {
+      "position": 6,
+      "title": "Gắn bó với nơi mới mà không tự buộc phải ở lại",
+      "interpretation": "Một nơi đến có thể cho bạn quan hệ và trải nghiệm sâu sắc, nhưng công sức đã bỏ ra hay lòng biết ơn không bắt buộc bạn ở lại mãi. Khi mục đích, điều kiện hoặc khả năng hòa nhập đã đổi, chuyển nơi khác hay quay về vẫn là lựa chọn chính đáng. Gắn bó có ý nghĩa khi còn tự nguyện."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng giữ nếp nhà khi khó khăn nối tiếp",
+    "coreMeaning": "Có những giai đoạn gia đình phải xử lý hết việc chung này đến căng thẳng khác, nên một người cố gắng thêm chưa đủ đưa mọi thứ về yên ổn. Điều quan trọng là giữ cách nói chuyện tôn trọng, phân đúng trách nhiệm và điều chỉnh nếp sống theo khả năng thật của từng người. Gia đạo vững dần khi khó khăn được cùng nhìn nhận, không bị giấu hoặc dồn mãi cho một người.",
+    "shadow": "Lo sợ gia đình rạn nứt dễ khiến một người nắm hết quyết định, còn những người khác im lặng để tránh xung đột. Kiểm soát và né tránh đều làm vấn đề quay lại dưới hình thức nặng hơn. Một căn nhà có vẻ yên vì không ai nói thật thường đang mất dần khả năng cùng giải quyết việc chung.",
+    "distilledWisdom": "Nhà qua được lúc khó khi trách nhiệm và tiếng nói vẫn được chia đúng chỗ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng giấu việc nhà cho đến khi quá muộn",
+      "interpretation": "Khi một vấn đề đã xuất hiện, che thông tin, đổ lỗi hoặc tự ý gánh thay chỉ khiến người thân phản ứng trên một bức tranh thiếu thật. Việc cần dừng trước tiên là nếp xử lý làm khó khăn âm thầm lớn thêm. Nói đúng điều đang xảy ra giúp cả nhà còn cơ hội phân trách nhiệm trước khi xung đột sâu hơn."
+    },
+    {
+      "position": 2,
+      "title": "Giải quyết một việc chung trong tầm sức",
+      "interpretation": "Giữa nhiều chuyện rối, cố sửa toàn bộ nếp nhà trong một lần thường tạo thêm chống đối và mệt mỏi. Hoàn tất một việc thiết thực, thống nhất một trách nhiệm hoặc giữ một cuộc trò chuyện không biến thành công kích đã là nền đáng kể. Việc nhỏ rõ ràng giúp người thân thấy hợp tác vẫn còn khả thi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi nếp nhà chỉ để dập căng thẳng",
+      "interpretation": "Khi giữ cách cũ không ổn mà thay đổi lớn cũng chưa được bàn kỹ, quyết định vội dễ đẩy người thân vào thế đã rồi. Đừng chuyển chỗ, cắt liên lạc hoặc nhận thêm nghĩa vụ chỉ để cuộc tranh cãi tạm ngừng. Cần nhận rõ nguyên nhân và mức sẵn sàng của những người chịu ảnh hưởng."
+    },
+    {
+      "position": 4,
+      "title": "Lời thật giản dị mở lại sự hợp tác",
+      "interpretation": "Trong lúc cả nhà thiếu thời gian, tiền bạc hoặc sức lực, một người nói rõ mình làm được gì và cần hỗ trợ ở đâu có giá trị hơn lời hứa lo hết. Sự chân thành làm trách nhiệm trở nên nhìn thấy được. Khi mỗi người bớt giữ hình thức, việc chung mới có chỗ để được chia lại."
+    },
+    {
+      "position": 5,
+      "title": "Nề nếp được dựng lại từng việc một",
+      "interpretation": "Một lần sum họp hoặc một cuộc nói chuyện êm chưa chứng minh mâu thuẫn đã qua. Gia đạo ổn dần khi công việc được chia đều hơn, lời hứa được giữ và những bất đồng nhỏ được xử lý trước khi tích tụ. Đừng đòi mọi người thay đổi đồng loạt; hãy nhìn vào nếp hợp tác có bền hơn qua thời gian không."
+    },
+    {
+      "position": 6,
+      "title": "Nếp kiểm soát sẽ trói cả người thân",
+      "interpretation": "Khi một người quen quyết định thay, còn người khác quen im lặng hoặc phụ thuộc, cả nhà dần mất tự do điều chỉnh vai trò. Tình thương không tự hóa giải được một nếp ràng buộc kéo dài. Tôn trọng quyền tự quyết, giới hạn trách nhiệm và hậu quả của mỗi lựa chọn từ sớm giúp gia đình không mắc kẹt trong chính cách bảo vệ nhau."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ kiến thức nền khi cách học cũ đang rệu rã",
+    "coreMeaning": "Một phương pháp, lịch học hay thành tích từng tạo cảm giác vững vàng có thể dần mất tác dụng. Khi việc học trở nên rời rạc, hãy phân biệt hình thức cần bỏ với phần đáng giữ: kiến thức căn bản, khả năng tự kiểm chứng và thói quen nhận phản hồi. Củng cố phần nền giúp bạn học lại mà không phải bảo vệ một cách học đã yếu đi.",
+    "shadow": "Sợ thừa nhận mình hổng kiến thức dễ khiến bạn học thêm thật nhiều, giữ điểm số bằng cách né phần khó hoặc lặp lại phương pháp quen thuộc dù không còn hiểu sâu. Cố giữ vẻ tiến bộ khiến lỗ hổng lan rộng và làm việc học mới mất chỗ bám.",
+    "distilledWisdom": "Giữ khả năng hiểu và tự sửa trước khi giữ một thành tích đẹp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lỗ hổng căn bản sẽ làm phần nâng cao lung lay",
+      "interpretation": "Khái niệm nền và kỹ năng cơ bản thường chỉ lộ tầm quan trọng khi bài mới không còn hiểu được. Nếu tiếp tục chồng kiến thức lên phần chưa vững, việc học sẽ thành đoán và ghi nhớ rời rạc. Quay lại sửa nền là bảo vệ khả năng tiến xa, không phải tụt lùi."
+    },
+    {
+      "position": 2,
+      "title": "Một lỗi học sai lặp lại sẽ thành thói quen",
+      "interpretation": "Một lần hiểu nhầm hoặc làm bài thiếu kiểm chứng có thể sửa dễ dàng. Nhưng nếu kết quả sai không được phân tích, cách học ấy sẽ lặp lại và lan sang phần khác. Sự xuống cấp hiếm khi tự dừng khi người học chỉ làm thêm mà không sửa nguyên nhân."
+    },
+    {
+      "position": 3,
+      "title": "Tách khỏi chuẩn học tập đang bị hạ thấp",
+      "interpretation": "Một nhóm cùng sao chép, học đối phó hoặc né phản hồi không biến những cách ấy thành hữu ích. Bạn vẫn có thể giữ tiêu chuẩn hiểu thật, làm thật và thừa nhận phần chưa biết. Rời khỏi thói quen chung sai lệch giúp bảo vệ năng lực tự học của mình."
+    },
+    {
+      "position": 4,
+      "title": "Kết quả yếu đã lộ ra thì đừng che giấu",
+      "interpretation": "Khi bạn không còn tự giải thích, vận dụng hoặc sửa lỗi ở phần đã học, thêm chứng chỉ hay lời bào chữa không làm kiến thức vững hơn. Nhìn thẳng vào điều chưa hiểu giúp xác định phần cần học lại. Một kết quả kém là dữ kiện, không phải bản án về năng lực."
+    },
+    {
+      "position": 5,
+      "title": "Sắp lại việc học theo phần cần nhất",
+      "interpretation": "Khi thời gian và sự tập trung có hạn, cần giảm phần dàn trải để ưu tiên kiến thức nền, thực hành và phản hồi. Trật tự mới phải phục vụ khả năng hiểu và tiến bộ thật, không chỉ bảo vệ điểm số hoặc hình ảnh của người học. Bớt nội dung có thể làm việc học chắc hơn."
+    },
+    {
+      "position": 6,
+      "title": "Giữ tò mò khi một phương pháp không còn hiệu quả",
+      "interpretation": "Một khóa học, lộ trình hay cách luyện quen thuộc có thể đã hết vai trò. Điều đáng mang sang chặng mới là kiến thức cốt lõi, khả năng đặt câu hỏi và kinh nghiệm nhận ra sai lầm. Buông phương pháp cũ không xóa công sức nếu năng lực học vẫn còn sống."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "2.0"
+  }
+}

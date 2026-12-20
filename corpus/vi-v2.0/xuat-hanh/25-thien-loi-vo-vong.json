@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi vì mục đích thật, không vì nơi đến tưởng tượng",
+    "coreMeaning": "Khi đi xa hoặc bắt đầu ở nơi mới, hãy dựa vào mục đích thật, điều kiện tại điểm đến và trách nhiệm mình phải thu xếp. Chuẩn bị bằng thông tin có căn cứ, không để hình dung đẹp hay nỗi sợ bất định quyết định thay. Một hành trình được tính kỹ vẫn có thể bị gián đoạn; lên đường đúng đắn không đồng nghĩa mọi việc sẽ thuận ý.",
+    "shadow": "Mong muốn chuyến đi diễn ra đúng kế hoạch dễ khiến bạn phủ nhận thông tin mới, tự trách mọi trục trặc hoặc ép người đi cùng tiếp tục. Ngược lại, một bất tiện bất ngờ cũng có thể bị phóng thành bằng chứng phải quay về. Cả hai phản ứng đều lấy kỳ vọng thay cho hoàn cảnh thực tế.",
+    "distilledWisdom": "Giữ mục đích rõ ràng và để thực tế quyết định cách đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lên đường khi mục đích và điều kiện cơ bản đã rõ",
+      "interpretation": "Khi đã hiểu vì sao cần đi, thu xếp nghĩa vụ và có thông tin cốt lõi về hành trình cùng nơi đến, đừng chờ một bảo đảm rằng không có gì thay đổi. Chuẩn bị ngay thẳng là biết giới hạn của mình và vẫn chừa khả năng điều chỉnh, không phải loại bỏ mọi bất định."
+    },
+    {
+      "position": 2,
+      "title": "Sống được ở nơi đến, đừng chỉ chạy tới đích",
+      "interpretation": "Nếu chuyến đi chỉ được đo bằng việc đến đúng giờ, có trải nghiệm đẹp hoặc chứng minh lựa chọn của mình, bạn dễ bỏ qua nhịp sống thực tại nơi mới. Hãy học cách đi lại, giao tiếp và thực hiện nghĩa vụ hằng ngày. Khả năng hòa nhập được tạo trong những việc bình thường ấy."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận mọi trục trặc dọc đường là lỗi mình",
+      "interpretation": "Lịch trình có thể đổi, quyết định bên ngoài có thể ảnh hưởng hoặc điều kiện nơi đến có thể khác thông tin ban đầu. Hãy nhận phần chuẩn bị mình còn thiếu nhưng đừng biến mọi bất ngờ thành tự kết tội. Giữ đầu óc rõ giúp bạn ứng phó mà không tạo thêm quyết định hấp tấp."
+    },
+    {
+      "position": 4,
+      "title": "Giữ trách nhiệm, nhưng linh hoạt đổi lộ trình",
+      "interpretation": "Những nghĩa vụ đã thu xếp, sự tôn trọng người đi cùng và nếp sống nơi đến không nên bị bỏ chỉ để giữ lịch cũ. Tuy vậy, tuyến đường, thời điểm hay cách hòa nhập có thể đổi theo thực tế. Kiên định với mục đích khác với cố đi đúng mọi chi tiết ban đầu."
+    },
+    {
+      "position": 5,
+      "title": "Không phải mọi bỡ ngỡ đều cần đổi nơi",
+      "interpretation": "Một lần lạc nhịp, một bất tiện ban đầu hay cảm giác chưa thuộc về chưa đủ để kết luận nơi mới không phù hợp. Hãy phân biệt thời gian cần để thích nghi với vấn đề thực sự ảnh hưởng đến khả năng sống và trách nhiệm của bạn. Quyết định vội chỉ chuyển bất định sang chặng khác."
+    },
+    {
+      "position": 6,
+      "title": "Đừng ép hành trình tiếp tục vì ý định tốt",
+      "interpretation": "Bạn có thể muốn giữ lời hứa, giúp người đi cùng hoặc hoàn thành chuyến đi nhưng vẫn phải đọc lại hoàn cảnh. Khi điều kiện đã đổi hoặc người liên quan không còn đồng thuận, tiếp tục thúc ép không chứng minh sự chân thành. Ý định tốt cần dừng trước giới hạn và thông tin mới."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhịp sống mới cần thời gian trước khi thành nền",
+    "coreMeaning": "Một vài ngày ngủ đủ, ăn đều, vận động vừa sức hoặc bớt căng thẳng cho thấy hướng sống đang có ích, chưa chứng minh nếp ấy đã bền. Hãy tiếp tục quan sát khả năng duy trì khi công việc và trách nhiệm thay đổi. Vị Tế nhắc giữ sự tỉnh táo ở chặng gần ổn định: điều chỉnh mức gắng sức và khoảng nghỉ theo đời sống thật, không chạy trước khả năng thích nghi.",
+    "shadow": "Cảm giác khá hơn hoặc một chuỗi ngày đều đặn dễ khiến bạn tăng cường độ, bỏ giờ nghỉ hay xem lệch nhịp là thất bại phải bù ngay. Bạn cũng có thể biến một kế hoạch sinh hoạt thành thước đo giá trị bản thân. Khi mong đạt đích quá nhanh, cách chăm sóc mình lại trở thành nguồn sức ép mới.",
+    "distilledWisdom": "Nếp sống có ích khi còn duy trì được trong những ngày không thuận."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Mới đổi nhịp, đừng vội tăng mức gắng sức", "interpretation": "Một khởi đầu hứng khởi dễ khiến bạn đặt lịch vận động, làm việc hoặc nghỉ ngơi quá khác đời sống thường ngày. Khi nền chưa ổn, mục tiêu lớn tạo vòng cố sức rồi bỏ dở. Chọn mức cơ thể và thời gian thực tế chịu được giúp nếp mới có cơ hội bén rễ."},
+    {"position": 2, "title": "Có tiến triển vẫn cần biết giảm tốc", "interpretation": "Khi thấy mình theo được kế hoạch, tăng ngay khối lượng hoặc lấp đầy khoảng nghỉ dễ lấy mất khả năng duy trì. Giảm một nhịp để nhìn mức mệt, giấc ngủ và áp lực hằng ngày giúp bạn điều chỉnh trước khi quá tải. Tự kiềm chế bảo vệ sức bền tốt hơn việc liên tục nâng mục tiêu."},
+    {"position": 3, "title": "Nhịp cũ không hợp thì cần chuẩn bị cách đổi", "interpretation": "Tiếp tục ép mình theo lịch sinh hoạt đã không còn phù hợp chỉ vì quen thuộc dễ làm sức ép tích lại. Một thay đổi lớn cũng cần đủ thời gian, hỗ trợ và khoảng thích nghi. Phân biệt điều cần bỏ với điều chưa đủ điều kiện thay giúp bạn không mắc giữa quán tính và nóng vội."},
+    {"position": 4, "title": "Nếp sống bền được gây dựng qua thời gian", "interpretation": "Giữ giờ nghỉ, khoảng vận động và giới hạn gắng sức qua nhiều hoàn cảnh khó hơn một khởi đầu quyết liệt. Sự bền bỉ có ích khi kế hoạch còn phù hợp với khả năng thực tế và được điều chỉnh lúc trách nhiệm đổi. Chịu đựng một nhịp làm mình kiệt quệ không phải kỷ luật."},
+    {"position": 5, "title": "Sự đều đặn đáng tin hơn lời hứa đổi đời", "interpretation": "Một bữa ăn có thời gian, một khoảng nghỉ được giữ hoặc một cách giải tỏa sức ép lặp lại được có giá trị hơn tuyên bố sẽ thay đổi toàn bộ. Những lựa chọn nhỏ nhất quán cho thấy nếp sống đang thật sự thành hình. Bạn không cần biến chăm sóc bản thân thành màn chứng minh ý chí."},
+    {"position": 6, "title": "Một giai đoạn dễ chịu chưa phải điểm kết thúc", "interpretation": "Khi nhịp sống vừa ổn hơn, vui và thư giãn là cần thiết, nhưng bỏ ngay giới hạn từng giúp mình cân bằng dễ kéo căng thẳng trở lại. Giữ chút tỉnh táo để nhận ra phần nào vẫn cần chăm sóc. Tận hưởng kết quả không đòi bạn quên cách đã tạo ra nó."}
+  ],
+  "source": {"file": "64-hoa-thuy-vi-te.json", "reflectionQuestionId": 64, "editorialVersion": "2.0"}
+}

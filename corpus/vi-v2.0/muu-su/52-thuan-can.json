@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng đúng lúc để dự định không tự kéo mình đi",
+    "coreMeaning": "Một dự định dễ tạo quán tính: đã nghĩ tới thì muốn bắt đầu, đã bắt đầu thì ngại dừng dù điều kiện thay đổi. Khoảng dừng giúp kiểm tra lại mục đích, giả định, người cùng làm và nguồn lực trước khi cam kết thêm. Dừng có trí tuệ nhằm trả quyền quyết định cho bạn, rồi tiếp tục khi nền đủ rõ, không phải bỏ việc vì gặp khó.",
+    "shadow": "Liên tục chuẩn bị mà không bước vào thử nghiệm có thể là trì hoãn đội lốt thận trọng. Ngược lại, coi mọi tín hiệu bên ngoài là mệnh lệnh phải đổi hướng khiến kế hoạch mất trục. Khi nỗi sợ thất bại hoặc sợ bỏ lỡ cầm quyền, cả đứng yên lẫn chuyển động đều thiếu phán đoán.",
+    "distilledWisdom": "Một kế hoạch đáng làm chịu được khoảng dừng để kiểm tra trước khi nhận thêm cam kết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng từ đầu khi giả định cốt lõi chưa đứng vững",
+      "interpretation": "Nếu nhu cầu, quyền quyết hoặc nguồn lực nền còn dựa trên điều chưa kiểm chứng, triển khai ngay chỉ làm sai lệch trở nên đắt hơn. Dừng để xác nhận điều kiện đầu vào bảo vệ dự định khỏi quán tính. Nhưng sau khi giả định đã đủ rõ, thận trọng không còn là lý do trì hoãn mãi."
+    },
+    {
+      "position": 2,
+      "title": "Không thể giữ kế hoạch bằng cách kéo người khác",
+      "interpretation": "Người cùng làm có thể chọn khác điều bạn khuyên hoặc không cam kết như kỳ vọng. Cố thúc họ bằng áp lực chỉ che sự thật rằng quyền quyết và động lực không đồng nhất. Hãy làm rõ phần phụ thuộc, trách nhiệm và phương án của mình; bạn không thể gánh ý chí của người khác thay cho họ."
+    },
+    {
+      "position": 3,
+      "title": "Kìm mọi thay đổi sẽ làm kế hoạch cứng gãy",
+      "interpretation": "Giữ nguyên phạm vi, cách làm và thời hạn chỉ để bảo vệ cảm giác kiểm soát có thể khiến dự định chống lại dữ kiện mới. Nhưng đổi tùy hứng cũng không phải linh hoạt. Tự chủ nằm ở việc phân biệt mục tiêu cần giữ với giả định và phương pháp phải được điều chỉnh."
+    },
+    {
+      "position": 4,
+      "title": "Giữ phạm vi của mình trước khi sửa cả hoàn cảnh",
+      "interpretation": "Bạn không kiểm soát được mọi phản hồi, đối tác hay biến động quanh dự định, nhưng có thể giữ tiêu chí, giới hạn nguồn lực và quyền quyết đã thống nhất. Khi phần mình ổn định, vấn đề bên ngoài không còn kéo kế hoạch đổi liên tục. Điều cần thương lượng hoặc bỏ đi cũng hiện rõ hơn."
+    },
+    {
+      "position": 5,
+      "title": "Một lời hứa mơ hồ sẽ trói cả kế hoạch",
+      "interpretation": "Cam kết về phạm vi, thời hạn hoặc kết quả được nói quá sớm dễ trở thành tiêu chuẩn mà nguồn lực thật không đáp ứng. Im lặng về giới hạn cũng tạo kỳ vọng sai. Nói đúng điều đã biết, điều còn phụ thuộc và phần chưa nhận giúp dự định giữ được khả năng điều chỉnh."
+    },
+    {
+      "position": 6,
+      "title": "Ý tưởng hấp dẫn không tự trở thành việc đáng làm",
+      "interpretation": "Khi nhiều hướng mở ra, sự hứng thú dễ khiến bạn nhận thêm mục tiêu trước khi hiểu chúng phục vụ điều gì. Người giữ được tĩnh không dập tắt ý tưởng, nhưng không để mỗi ham muốn tạo thành một dự án. Họ chọn theo mục đích, năng lực thực hiện và cái giá của sự phân tán."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "2.0"
+  }
+}

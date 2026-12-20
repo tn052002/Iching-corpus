@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dựng một nhịp sống bền từ những điều căn bản",
+    "coreMeaning": "Khi lịch sống vừa đổi hoặc bạn bắt đầu chăm sóc mình theo cách mới, sự lúng túng ban đầu là bình thường. Thời gian nghỉ, mức dùng sức và nếp sinh hoạt chưa ăn khớp ngay. Thay vì đòi một thay đổi lớn tức thì, hãy nhận ra điều cơ thể và tinh thần cần để duy trì ngày thường, rồi xây từ những điều nhỏ có thể giữ được.",
+    "shadow": "Mong thấy kết quả nhanh dễ khiến bạn chạy theo một nếp quá sức, thay đổi liên tục hoặc tự kết luận từ những dấu hiệu chưa rõ. Ngược lại, gọi mọi mệt mỏi là chuyện phải chịu cũng làm vấn đề bị bỏ quên. Thận trọng đúng nghĩa là quan sát có căn cứ và tìm hỗ trợ phù hợp khi cần.",
+    "distilledWisdom": "Một nhịp sống tốt phải nâng đỡ bạn trong ngày thường, không chỉ trên kế hoạch."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu từ nhịp nghỉ và mức dùng sức thực tế",
+      "interpretation": "Trước khi đặt mục tiêu lớn, hãy nhìn cách giấc ngủ, bữa ăn, công việc và khoảng nghỉ đang chen vào nhau. Một nếp mới không có chỗ trong lịch sống thật sẽ nhanh chóng đổ vỡ. Nền tảng nằm ở việc dành đủ không gian cho phục hồi, không ở một giai đoạn cố gắng quá mức."
+    },
+    {
+      "position": 2,
+      "title": "Đừng cam kết với một nhịp quá sức vì lời hứa nhanh",
+      "interpretation": "Một phương pháp nghe hấp dẫn có thể đòi thời gian, kỷ luật hoặc mức chịu đựng không phù hợp với đời sống của bạn. Đừng xem sự khắc nghiệt là bằng chứng của hiệu quả. Hiểu điều mình đang theo, giới hạn của bản thân và khả năng duy trì quan trọng hơn cảm giác quyết tâm lúc bắt đầu."
+    },
+    {
+      "position": 3,
+      "title": "Chưa hiểu điều đang xảy ra, đừng tự dẫn mình đi xa",
+      "interpretation": "Một thay đổi về thể chất, tinh thần hay sức chịu đựng không nên được giải thích chỉ bằng suy đoán hoặc lời truyền miệng. Nếu thông tin chưa đủ, tiếp tục thử nhiều cách thiếu căn cứ có thể làm bạn thêm rối. Quan sát rõ và tìm nguồn hỗ trợ phù hợp giúp lựa chọn có nền hơn."
+    },
+    {
+      "position": 4,
+      "title": "Sự hỗ trợ phù hợp có thể tháo nút thắt",
+      "interpretation": "Có lúc trở ngại không nằm ở ý chí mà ở việc bạn đang tự xoay xở với quá nhiều điều chưa hiểu. Một người đáng tin, nguồn thông tin có căn cứ hoặc sự chăm sóc chuyên môn khi cần có thể giúp nhìn rõ lựa chọn. Hỗ trợ tốt không phủ nhận khả năng tự chăm sóc; nó bổ sung phần còn thiếu."
+    },
+    {
+      "position": 5,
+      "title": "Giữ một thay đổi nhỏ đủ lâu để hiểu nó",
+      "interpretation": "Đổi quá nhiều thứ cùng lúc khiến bạn khó biết điều gì thật sự phù hợp và điều gì chỉ tạo thêm áp lực. Một nếp nghỉ, vận động hoặc sinh hoạt vừa sức được duy trì đều sẽ cho tín hiệu rõ hơn. Quy mô nhỏ giúp bạn điều chỉnh theo đời sống thật mà không biến chăm sóc thành cuộc thi."
+    },
+    {
+      "position": 6,
+      "title": "Cách chăm sóc làm bạn cạn sức cần được đổi",
+      "interpretation": "Nếu một nếp sinh hoạt liên tục tạo thêm căng thẳng, tội lỗi hoặc quá tải mà không giúp đời sống ổn định hơn, công sức đã bỏ ra không buộc bạn tiếp tục. Hãy đánh giá lại mục tiêu, nhịp độ và loại hỗ trợ đang có. Đổi phương pháp đúng lúc cũng là một phần của biết sức."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "2.0"
+  }
+}

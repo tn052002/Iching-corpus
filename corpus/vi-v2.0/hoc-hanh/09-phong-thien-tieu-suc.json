@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tích lũy hiểu biết trước khi đòi một bước nhảy",
+    "coreMeaning": "Khả năng học tập lớn lên qua nhiều lần hiểu đúng một khái niệm, sửa một lỗi và vận dụng điều đã học. Khi điểm số hoặc kết quả lớn chưa đến, những tiến bộ nhỏ vẫn cho biết nền tảng đang dày lên. Hãy giữ nhịp học có phản hồi thay vì tìm một cách đi tắt. Kiến thức bền thường được gây dựng trước khi nó biểu hiện thành thành tích.",
+    "shadow": "Nôn nóng muốn giỏi nhanh khiến bạn dễ nhảy qua phần căn bản, gom quá nhiều tài liệu hoặc luyện theo mẹo mà không hiểu. Ngược lại, học mãi trong vùng quen thuộc cũng không phải kiên nhẫn. Tích lũy cần có hướng và phải dần làm năng lực thực hành rõ hơn.",
+    "distilledWisdom": "Một lỗi được hiểu và sửa đến nơi có giá trị hơn nhiều bài làm vội."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở lại mục tiêu học tập thực sự quan trọng",
+      "interpretation": "Điểm số, xu hướng mới hoặc kỳ vọng của người khác có thể kéo bạn khỏi điều mình cần hiểu. Khi thấy việc học chỉ còn là chạy theo bề ngoài, quay lại câu hỏi cốt lõi và phần kiến thức nền giúp nỗ lực có hướng. Học lại không phải đi lùi nếu nó sửa được chỗ hổng thật."
+    },
+    {
+      "position": 2,
+      "title": "Học cùng người giúp bạn sửa sai",
+      "interpretation": "Người hướng dẫn hoặc bạn học có nguyên tắc có thể chỉ ra lỗi mà bạn tự nhìn mãi không thấy. Phản hồi tốt dẫn bạn trở lại bằng chứng và cách hiểu rõ ràng. Đừng đổi phương pháp chỉ để theo số đông; ảnh hưởng có ích phải làm khả năng tự học của bạn mạnh hơn."
+    },
+    {
+      "position": 3,
+      "title": "Nhóm chưa phối hợp, đừng chạy theo tiến độ",
+      "interpretation": "Khi mục tiêu, cách làm và phần đóng góp trong nhóm học chưa thống nhất, hoàn thành thật nhanh dễ che việc một người làm thay hoặc mọi người hiểu khác nhau. Cần làm rõ chuẩn bài và trách nhiệm trước. Một kết quả chung không có giá trị nếu nó không tạo ra hiểu biết thật cho từng người."
+    },
+    {
+      "position": 4,
+      "title": "Thừa nhận chỗ chưa hiểu để tránh sai sâu hơn",
+      "interpretation": "Nói rõ mình đang vướng ở khái niệm nào, đã kiểm tra đến đâu và giới hạn hiện tại giúp người hướng dẫn phản hồi đúng chỗ. Giả vờ theo kịp chỉ khiến lỗ hổng lan sang phần khó hơn. Sự thành thật trong học tập bảo vệ cả hiểu biết lẫn tính liêm chính của kết quả."
+    },
+    {
+      "position": 5,
+      "title": "Chia sẻ hiểu biết để cả nhóm cùng tiến",
+      "interpretation": "Khi đã nắm chắc một phần, giải thích cho người khác và trao đổi tài liệu có thể làm hiểu biết chung sâu hơn. Đừng dùng việc giúp đỡ để giữ vai trò người biết hết hoặc khiến người khác phụ thuộc. Chia sẻ tốt để lại cho mỗi người khả năng tự kiểm chứng điều mình học."
+    },
+    {
+      "position": 6,
+      "title": "Đã đạt một mốc, hãy củng cố trước khi học thêm",
+      "interpretation": "Sau một kỳ học, chứng chỉ hoặc kỹ năng mới, gom thêm mục tiêu ngay dễ làm kiến thức vừa có trở nên hời hợt. Hãy dành thời gian vận dụng, nối các phần và nhận ra điều còn chưa chắc. Biết dừng để tiêu hóa kiến thức giúp thành tích chuyển thành năng lực có thể dùng được."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "2.0"
+  }
+}

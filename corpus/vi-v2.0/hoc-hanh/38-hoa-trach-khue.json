@@ -1,0 +1,23 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Góc nhìn khác giúp bạn thấy chỗ mình chưa hiểu",
+    "coreMeaning": "Trong học tập, lời giải khác hoặc phản biện trái ý không nhất thiết phủ nhận năng lực của bạn. Nó có thể làm lộ một giả định, lỗ hổng hoặc cách tiếp cận bạn chưa từng xét. Hãy giữ tiêu chuẩn kiểm chứng chung, nhưng cho nhiều cách giải thích được cạnh tranh bằng bằng chứng. Hiểu sâu không đến từ việc mọi người nhắc lại cùng một đáp án.",
+    "shadow": "Khi gắn kiến thức với thể diện, bạn dễ xem câu hỏi là thách thức và chỉ tìm tài liệu xác nhận điều mình đã tin. Chiều ngược lại, coi mọi ý kiến đều đúng như nhau làm việc học mất chuẩn. Tranh luận chỉ có ích khi khác biệt được kiểm tra, không được thờ phụng hoặc dập tắt.",
+    "distilledWisdom": "Giữ tiêu chuẩn bằng chứng và để góc nhìn khác sửa phần hiểu còn thiếu."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng cưỡng ép một cách học đã hết tác dụng", "interpretation": "Một phương pháp, nhóm học hoặc nhịp luyện không còn hợp chưa chắc cần cứu bằng cách tăng thêm thời gian. Cố bám dễ làm bạn lặp lại sự bế tắc và mất hứng với chính nội dung. Giữ mục tiêu học, nhưng cho phép cách tiếp cận cũ rời đi để thấy lựa chọn khác."},
+    {"position": 2, "title": "Một câu hỏi bên lề có thể mở nút thắt", "interpretation": "Điều bạn không dám hỏi trong buổi học chính thức đôi khi được làm rõ qua cuộc trao đổi ngắn với người học cùng hoặc người hướng dẫn. Không khí ít áp lực giúp lộ đúng chỗ chưa hiểu. Một cuộc gặp giản dị có giá trị nếu nó đưa bạn trở lại việc kiểm chứng và tự làm."},
+    {"position": 3, "title": "Bài đầu làm chưa tốt không định nghĩa năng lực", "interpretation": "Kết quả ban đầu thấp hoặc phản hồi khó nghe dễ khiến bạn kết luận mình không hợp với điều đang học. Nếu còn nhìn được lỗi và sửa cách luyện, quá trình vẫn có thể đổi khác. Đừng phủ nhận thiếu sót, nhưng cũng đừng biến một lần vấp thành bản án cho khả năng tiến bộ."},
+    {"position": 4, "title": "Tìm người phản hồi thật, không chỉ người đồng ý", "interpretation": "Khi lạc hướng trong việc học, lời khen dễ tạo cảm giác được nâng đỡ nhưng không chỉ ra điểm mù. Người đáng tin dùng tiêu chuẩn rõ, giải thích được nhận xét và tôn trọng quyền tự làm của bạn. Một phản hồi tốt giúp hiểu biết vững hơn, dù nó không đứng cùng ý kiến ban đầu."},
+    {"position": 5, "title": "Vượt khác biệt để học từ cách giải của người khác", "interpretation": "Một cách trình bày xa lạ có thể che đi ý tưởng hữu ích. Khi nhìn qua thuật ngữ, phong cách hoặc xuất phát điểm khác nhau, bạn có thể nhận ra phần logic chung và chỗ mình cần bổ sung. Tiếp nhận góc nhìn mới không đòi bỏ khả năng phản biện; nó đòi hiểu trước khi bác bỏ."},
+    {"position": 6, "title": "Đừng xem người sửa mình là người chống mình", "interpretation": "Khi sợ mất mặt, bạn dễ đọc câu hỏi kiểm chứng thành công kích và phản hồi thành ý định hạ thấp. Hãy tách giọng điệu, bằng chứng và kết luận để xem điều gì thật sự đúng. Nghi ngờ được kiểm tra giúp bạn nhận ra người trái ý đôi khi đang bảo vệ chất lượng việc học."}
+  ],
+  "source": {"file": "38-hoa-trach-khue.json", "reflectionQuestionId": 38, "editorialVersion": "2.0"}
+}

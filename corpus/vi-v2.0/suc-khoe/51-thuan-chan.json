@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi nhịp sống đột ngột báo rằng cách cũ không còn đủ",
+    "coreMeaning": "Một giai đoạn xáo trộn về giấc nghỉ, mức gắng sức hoặc tinh thần có thể làm bạn lo mình đang mất cân bằng. Đừng vội coi phản ứng ấy là điều phải đàn áp hay là bằng chứng cho một kết luận lớn. Nó là tín hiệu để nhìn lại nhịp sống, giới hạn và phần đang cần được nâng đỡ bằng thông tin phù hợp và lựa chọn có trách nhiệm.",
+    "shadow": "Hoảng sợ dễ kéo bạn vào việc đổi mọi thói quen cùng lúc, ép mình kiểm soát tuyệt đối hoặc bỏ qua nhu cầu vì không muốn đối diện. Cả phản ứng cực đoan lẫn né tránh đều làm nhịp sống khó ổn định hơn. Quẻ không xác định tình trạng sức khỏe; điều quan trọng là không để suy đoán thay cho quan sát và hỗ trợ phù hợp.",
+    "distilledWisdom": "Lắng nghe xáo trộn bằng tỉnh táo, đừng biến nó thành nỗi sợ dẫn đường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bất an có thể đánh thức sự chú ý đến giới hạn",
+      "interpretation": "Một ngày hụt sức hoặc khó giữ tập trung có thể làm bạn lo lắng. Thay vì vội ép nhịp trở lại, hãy xem lịch nghỉ, mức gắng sức và áp lực gần đây đang liên hệ ra sao. Phản ứng ban đầu trở nên hữu ích khi nó giúp bạn nhận ra giới hạn, không phải khi nó tạo thêm một cuộc chiến với chính mình."
+    },
+    {
+      "position": 2,
+      "title": "Đừng cố giành lại phong độ bằng cách gắng thêm",
+      "interpretation": "Khi cảm giác sung sức hoặc nhịp quen thuộc tạm mất, bạn dễ muốn bù bằng lịch dày hơn và kỷ luật cứng hơn. Cách ấy có thể tiếp tục lấy đi khoảng nghỉ đang thiếu. Chấp nhận điều chỉnh nhịp trong lúc chưa rõ toàn cảnh thực tế hơn việc dùng sức ép để chứng minh mình vẫn như trước."
+    },
+    {
+      "position": 3,
+      "title": "Sợ thay đổi không nên giữ bạn trong nếp gây mệt",
+      "interpretation": "Bạn có thể thấy lịch sống hiện tại không còn phù hợp nhưng ngại điều chỉnh vì sợ ảnh hưởng công việc hoặc người khác. Sự bất động ấy vẫn có cái giá. Cần gọi rõ phần nào đang chiếm mất thời gian nghỉ, khả năng tập trung hay khoảng hồi sức để thay đổi đúng chỗ, thay vì chịu đựng mơ hồ."
+    },
+    {
+      "position": 4,
+      "title": "Liên tục cứu lịch sống là dấu hiệu của cách sắp xếp mắc kẹt",
+      "interpretation": "Nếu tuần nào bạn cũng bù ngủ, bỏ nghỉ rồi lại cố khôi phục, vấn đề không còn nằm ở một ngày xấu. Nghĩa vụ, mức gắng sức và khoảng hồi sức đang không nâng đỡ nhau. Thêm quyết tâm chỉ kéo dài vòng lặp khi cách phân bổ thời gian và năng lượng chưa được xem lại."
+    },
+    {
+      "position": 5,
+      "title": "Giữa nhiều xáo trộn, giữ một nhịp chăm sóc căn bản",
+      "interpretation": "Khi lịch làm, việc nhà và cảm xúc cùng biến động, bạn khó tối ưu mọi thứ ngay. Hãy giữ những điều nền tảng mà mình hiểu rõ và thực hiện được, đồng thời thừa nhận phần cần hỗ trợ phù hợp. Sự ổn định đến từ một nhịp có thể duy trì, không từ nỗ lực kiểm soát mọi phản ứng."
+    },
+    {
+      "position": 6,
+      "title": "Học từ sự quá tải quanh mình mà không tự chẩn đoán",
+      "interpretation": "Thấy người khác trả giá cho một nhịp sống thiếu nghỉ có thể khiến bạn nhận ra điểm tương tự trong lịch của mình. Dùng bài học ấy để xem lại cách gắng sức, ranh giới và nguồn hỗ trợ. Đừng áp biểu hiện hay kết luận của họ lên bản thân; hoàn cảnh của mỗi người cần được nhìn bằng dữ kiện riêng."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "2.0"
+  }
+}

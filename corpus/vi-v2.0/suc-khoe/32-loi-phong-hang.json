@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nhịp sống bằng những điều vừa sức lâu dài",
+    "coreMeaning": "Một nếp sinh hoạt có ích khi nó còn chỗ cho ngủ, nghỉ, ăn uống, vận động và công việc trong điều kiện thực tế của bạn. Sự đều đặn quan trọng hơn những đợt cố gắng quá mức, nhưng đều đặn không có nghĩa giữ nguyên cường độ khi lịch sống đổi. Điều cần bền là khả năng nhận biết giới hạn và điều chỉnh mà không bỏ mặc nhu cầu căn bản.",
+    "shadow": "Mong thấy thay đổi nhanh dễ kéo nhịp sống sang những quy tắc quá gắt, rồi thất vọng khi không giữ nổi. Ở chiều khác, liên tục đổi cách ăn, ngủ, vận động hoặc nghỉ ngơi theo mỗi nỗi lo khiến bạn khó biết nếp nào thực sự phù hợp và có thể duy trì.",
+    "distilledWisdom": "Nhịp sống bền không cần hoàn hảo; nó cần vừa sức và biết đổi khi điều kiện đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp mới chưa thể thành sức bền ngay lập tức",
+      "interpretation": "Một lịch ngủ, nghỉ hoặc vận động vừa bắt đầu chưa cho biết nó có hợp với nhịp sống lâu dài hay không. Tăng yêu cầu quá sớm dễ biến chăm sóc thành gánh nặng rồi bỏ dở. Sự bền vững hình thành từ mức vừa sức được lặp lại và điều chỉnh qua nhiều ngày bình thường, không chỉ lúc quyết tâm cao."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nhu cầu căn bản, điều chỉnh nhịp thực hiện",
+      "interpretation": "Khi lịch làm việc hoặc sinh hoạt đổi, giờ giấc và cường độ cũ có thể không còn phù hợp. Cố giữ nguyên dễ làm phần nghỉ bị lấn; buông toàn bộ lại khiến ngày sống mất điểm tựa. Điều đáng giữ là chỗ cho ngủ, ăn, nghỉ và vận động, còn cách sắp xếp cần theo khả năng hiện tại."
+    },
+    {
+      "position": 3,
+      "title": "Nếp sống thất thường khó tạo cảm giác ổn định",
+      "interpretation": "Liên tục đổi giờ ngủ, bữa ăn, mức vận động hoặc cách nghỉ theo tâm trạng khiến cơ thể và lịch sống luôn phải chạy theo một nhịp mới. Một lần điều chỉnh có chủ đích khác với thay đổi không có nền. Sự nhất quán vừa đủ giúp bạn nhận ra điều gì có thể duy trì và phần nào cần sửa."
+    },
+    {
+      "position": 4,
+      "title": "Lặp lại một nếp không hợp chỉ làm hao sức",
+      "interpretation": "Một lịch sinh hoạt có vẻ kỷ luật vẫn có thể không phù hợp với thời gian, sức lực hoặc trách nhiệm hiện tại. Cố thêm trong cùng cách sắp xếp dễ lấy giờ nghỉ để bù cho mục tiêu quá cao. Bền bỉ có giá trị khi nhịp sống còn nâng đỡ bạn; nếu nền đã lệch, cách thực hiện phải đổi."
+    },
+    {
+      "position": 5,
+      "title": "Mỗi hoàn cảnh cần một cách giữ sức khác nhau",
+      "interpretation": "Có giai đoạn bạn cần chủ động giảm việc để bảo vệ thời gian nghỉ; có lúc cần tự tạo nhịp vận động thay vì chờ lịch rảnh. Một công thức cố định cho mọi hoàn cảnh dễ thành quá sức hoặc quá thụ động. Nguyên tắc không đổi là tôn trọng giới hạn; cách giữ nhịp phải hợp đời sống thực."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đổi nếp sống liên tục vì sốt ruột",
+      "interpretation": "Mỗi lần lo lắng lại đặt một lịch mới, tăng một yêu cầu hoặc bỏ toàn bộ cách đang làm khiến không điều gì có thời gian thành thói quen. Chuyển động liên tục có thể tạo cảm giác kiểm soát nhưng làm nhịp sống thêm rối. Giữ một mức vừa sức đủ lâu giúp bạn đánh giá bằng trải nghiệm thật thay vì bất an."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "2.0"
+  }
+}

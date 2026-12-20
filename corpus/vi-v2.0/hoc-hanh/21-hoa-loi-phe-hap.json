@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tìm đúng lỗ hổng đang chặn việc học",
+    "coreMeaning": "Một khái niệm hiểu sai, một lỗi liên tục bị bỏ qua hay một cách học không còn hiệu quả có thể khiến bạn cố nhiều mà vẫn mắc ở cùng chỗ. Khi điểm nghẽn đã rõ, cần đối chiếu kết quả, nhận phản hồi và sửa đúng phần còn thiếu. Sự quyết đoán trong học tập là dám bỏ cách làm sai, không phải ép mình lặp lại nhiều hơn.",
+    "shadow": "Nôn nóng tiến bộ dễ khiến bạn tự gắn nhãn kém cỏi sau một lỗi hoặc dùng kỷ luật để che việc chưa hiểu. Nếu chọn bài khó, học thêm giờ hay đổi phương pháp mà chưa xác định đúng lỗ hổng, nỗ lực chỉ làm sự nhầm lẫn bám sâu hơn.",
+    "distilledWisdom": "Sửa đúng chỗ chưa hiểu quan trọng hơn tăng lượng học để tự trấn an."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa hiểu lầm nhỏ trước khi học phần tiếp theo",
+      "interpretation": "Một định nghĩa nhớ lệch hoặc một bước làm thường xuyên bị bỏ qua có thể kéo sai cả chuỗi kiến thức sau đó. Ghi nhận lỗi sớm mà không biến nó thành lý do xấu hổ. Quay lại làm rõ phần căn bản giúp ngăn một thiếu sót nhỏ trở thành lỗ hổng khó gỡ."
+    },
+    {
+      "position": 2,
+      "title": "Một kết quả kém không định nghĩa năng lực của bạn",
+      "interpretation": "Bài làm sai cần được phân tích đúng mức: sai ở kiến thức, cách hiểu đề hay cách trình bày. Bỏ qua lỗi sẽ làm nó lặp lại, nhưng tự kết luận mình không có khả năng cũng là phản ứng quá mức. Công bằng với việc học là sửa phần sai mà vẫn nhìn thấy phần đã nắm được."
+    },
+    {
+      "position": 3,
+      "title": "Lỗ hổng lâu ngày thường nằm sâu hơn bài đang học",
+      "interpretation": "Khi liên tục vướng ở cùng một dạng vấn đề, nguyên nhân có thể nằm ở kiến thức nền, phương pháp luyện tập hoặc phản hồi từng bị bỏ qua. Cố giải thêm bài giống nhau chưa chắc chạm đúng chỗ thiếu. Cần lần lại quá trình để biết mình bắt đầu hiểu sai từ đâu."
+    },
+    {
+      "position": 4,
+      "title": "Phần khó cần bằng chứng từ thực hành và phản hồi",
+      "interpretation": "Cảm giác đã hiểu không thay thế được khả năng giải thích, vận dụng và tự sửa lỗi. Kiên trì với một chủ đề khó cần bài làm thực tế, tiêu chí rõ và phản hồi có căn cứ. Đừng dùng mẹo đối phó hoặc học thuộc bề mặt để vượt qua kiểm tra mà bỏ lại hiểu biết rỗng."
+    },
+    {
+      "position": 5,
+      "title": "Đánh giá công bằng, đừng để thành kiến dẫn đường",
+      "interpretation": "Khi tự đánh giá hoặc góp ý cho người khác, thành tích cũ và ấn tượng cá nhân dễ che khuất kết quả hiện tại. Dùng cùng tiêu chí cho những bài làm tương đương và chỉ ra bằng chứng cụ thể. Phản hồi công tâm giúp người học biết điều gì cần sửa mà không bị đóng khung bởi nhãn cũ."
+    },
+    {
+      "position": 6,
+      "title": "Phản hồi bị bỏ qua sẽ làm lỗ hổng tích lại",
+      "interpretation": "Nếu cùng một lỗi đã được chỉ ra nhiều lần mà cách học không đổi, khó khăn sẽ lan sang phần kiến thức mới. Thêm thời gian học không tự giải quyết điều ấy. Cần dừng lại, thừa nhận phản hồi nào mình đã né và xây lại phần nền trước khi tiếp tục tăng độ khó."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "2.0"
+  }
+}

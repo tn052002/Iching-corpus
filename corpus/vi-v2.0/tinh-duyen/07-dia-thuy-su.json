@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng hướng về một điều, không để một người chỉ huy",
+    "coreMeaning": "Một mối quan hệ đi qua việc khó khi hai người thống nhất điều muốn gìn giữ, ai chịu phần trách nhiệm nào và giới hạn nào không được vượt qua. Người chủ động hơn có thể mở đường, nhưng không vì thế được quyết định thay người kia. Sự gắn bó mạnh lên khi cả hai tin rằng tiếng nói của mình được nghe và lời hứa được gánh cùng nhau.",
+    "shadow": "Mong muốn bảo vệ tình yêu dễ biến thành nhu cầu tổ chức mọi thứ theo ý một người. Khi sự quan tâm đi cùng mệnh lệnh, người kia có thể làm theo để tránh xung đột chứ không phải vì đồng thuận. Một mối quan hệ có vẻ ổn định vẫn có thể đang mất dần sự tự nguyện bên trong.",
+    "distilledWisdom": "Tình yêu cần phối hợp, nhưng không ai được biến người kia thành cấp dưới."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ giới hạn trước khi cam kết sâu hơn",
+      "interpretation": "Hai người cần hiểu điều gì được mong đợi, trách nhiệm nào sẽ chia sẻ và cách bất đồng được xử lý trước khi tiến xa. Nguyên tắc rõ không làm tình yêu lạnh đi; nó ngăn một người tự đặt luật cho cả hai. Cam kết vững bắt đầu từ điều cả hai cùng hiểu và tự nguyện nhận."
+    },
+    {
+      "position": 2,
+      "title": "Người chủ động hơn vẫn phải biết lắng nghe",
+      "interpretation": "Một người có thể thường xuyên mở lời, thu xếp và giữ nhịp cho mối quan hệ. Vai trò ấy chỉ tạo lòng tin khi họ nghe được nhu cầu của người kia và nhận trách nhiệm cho tác động mình gây ra. Chủ động không phải quyền nói câu cuối; đó là khả năng giúp cả hai cùng tham gia."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao tương lai cho người chưa sẵn sàng",
+      "interpretation": "Tình cảm mạnh không thay thế được khả năng giữ lời, đối thoại và cùng gánh hệ quả của cam kết. Nếu một người liên tục né trách nhiệm nhưng vẫn được trao quyền quyết định tương lai chung, người còn lại sẽ phải gánh phần thiếu hụt. Hãy nhìn năng lực yêu qua hành động, không chỉ qua lời hứa."
+    },
+    {
+      "position": 4,
+      "title": "Lùi khỏi cuộc giằng co để giữ sự tôn trọng",
+      "interpretation": "Khi cuộc nói chuyện chỉ còn ép buộc, phòng thủ hoặc giành quyền quyết định, tiếp tục đẩy căng không đưa hai người gần nhau hơn. Tạm lùi giúp ngăn lời nói làm tổn thương và cho thấy điều gì cần thay đổi. Rút khỏi thế đối đầu khác với im lặng để trừng phạt người kia."
+    },
+    {
+      "position": 5,
+      "title": "Để mỗi người gánh phần mình làm được",
+      "interpretation": "Sự tận tình không có nghĩa một người phải lo mọi việc, còn tình yêu cũng không bảo đảm ai phù hợp với mọi trách nhiệm. Hãy phân chia theo khả năng, hoàn cảnh và mức cam kết thật. Mối quan hệ bền khi hai người bổ sung cho nhau mà không biến đóng góp thành quyền kiểm soát."
+    },
+    {
+      "position": 6,
+      "title": "Một lần cứu vãn không trao quyền kiểm soát",
+      "interpretation": "Người từng đứng ra giải quyết khủng hoảng hoặc hy sinh nhiều cho mối quan hệ đáng được trân trọng. Nhưng công lao đó không cho phép họ quyết định thay, đòi sự phục tùng hay giữ người kia trong món nợ tình cảm. Thành quả của việc vượt khó cần dẫn tới bình đẳng hơn, không phải quyền lực lâu dài."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chưa đủ điều kiện rời đi thì chuẩn bị cho đúng",
+    "coreMeaning": "Một chuyến đi, lần chuyển chỗ ở hoặc khởi đầu tại nơi mới có thể phải chờ lộ trình, giấy tờ, chỗ ở hay đầu mối tại nơi đến rõ hơn. Chờ chủ động là kiểm tra điều thiết yếu và giữ khả năng thay đổi đường đi. Nó khác với trì hoãn vì sợ rời nơi quen: sự chuẩn bị thật làm hành trình khả thi hơn qua từng bước.",
+    "shadow": "Nỗi bất an có thể khiến bạn tìm thêm thông tin mãi mà không quyết định, dù những điều thiết yếu đã đủ rõ. Ngược lại, nóng lòng thoát khỏi nơi cũ dễ biến việc lên đường thành phản ứng vội vàng. Nếu thời gian chờ không làm lộ trình, nơi đến hoặc khả năng tự xoay xở chắc hơn, bạn chỉ đang đứng yên trước nỗi sợ.",
+    "distilledWisdom": "Chờ chuyến đi đúng lúc là làm nơi đến bớt mơ hồ và mình bớt lệ thuộc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa rõ điều thiết yếu thì đừng vội lên đường",
+      "interpretation": "Lộ trình, giấy tờ, chỗ ở và khả năng liên lạc tại nơi đến là phần nền cần được kiểm tra trước một thay đổi nơi chốn. Giữ khoảng cách với hành trình khi các điều kiện ấy còn thiếu không phải nhút nhát. Đó là cách tránh đưa mình vào rủi ro chưa cần thiết và dùng thời gian chờ có mục đích."
+    },
+    {
+      "position": 2,
+      "title": "Phân biệt lời đồn với cảnh báo thật về nơi đến",
+      "interpretation": "Một nơi xa thường được kể bằng cả sự lý tưởng hóa lẫn nỗi sợ thiếu căn cứ. Thông tin đáng tin phải gắn với điều kiện sống, quy định, lộ trình hoặc trải nghiệm có thể kiểm chứng. Giữ ý định đi không có nghĩa bỏ qua cảnh báo; nó đòi bạn không để tiếng ồn thay thế việc tìm hiểu thực tế."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tự đưa mình vào chặng đường chưa thể xoay xở",
+      "interpretation": "Rời đi quá sớm, chọn lộ trình vượt khả năng hoặc đến nơi chưa có điều kiện tối thiểu có thể tạo nguy cơ từ chính quyết định của bạn. Trước khi trách đường khó, cần nhìn lại thời điểm và vị trí mình đã chọn. Can đảm đi xa vẫn cần chừa khả năng dừng, đổi đường và tìm trợ giúp."
+    },
+    {
+      "position": 4,
+      "title": "Khi hành trình nguy cấp, ưu tiên tìm đường rút an toàn",
+      "interpretation": "Có lúc phải rời một chặng đường, chỗ ở hoặc tình thế tại nơi mới trước khi thiệt hại lớn hơn. Cố ở lại chỉ để chứng minh mình không thất bại dễ làm mất điều cốt lõi. Tạm dừng, trở về hoặc đổi lộ trình là lựa chọn có trách nhiệm khi nó bảo vệ khả năng tiếp tục về sau."
+    },
+    {
+      "position": 5,
+      "title": "Sống trọn nơi đang ở trong khi chờ ngày đi",
+      "interpretation": "Một chuyến đi chưa thể bắt đầu không nên khiến trách nhiệm, quan hệ và đời sống ở nơi hiện tại bị bỏ quên. Chuẩn bị hành lý và lộ trình có thể song hành với việc sống tử tế trong quãng chờ. Người chỉ hướng về nơi sắp đến dễ đánh mất phần đời đang thật sự diễn ra dưới chân mình."
+    },
+    {
+      "position": 6,
+      "title": "Sẵn sàng thích nghi với người và đường ngoài dự tính",
+      "interpretation": "Hành trình có thể xuất hiện một đầu mối mới, thay đổi lộ trình hoặc hoàn cảnh nơi đến khác điều bạn hình dung. Chuẩn bị tốt không loại bỏ mọi bất ngờ; nó giúp bạn đánh giá sự hỗ trợ và đổi cách đi mà vẫn giữ giới hạn. Nhờ vậy, điều mới không lập tức trở thành cám dỗ hay đe dọa."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "2.0"
+  }
+}

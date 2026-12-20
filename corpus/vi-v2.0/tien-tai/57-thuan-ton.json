@@ -1,0 +1,23 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nguyên tắc tiền bạc trong những điều chỉnh nhỏ",
+    "coreMeaning": "Tài chính thường đổi hướng qua những thỏa thuận, khoản chi và cách tạo thu nhập lặp lại mỗi ngày hơn là một quyết định duy nhất. Biết lắng nghe người liên quan và điều chỉnh theo dữ kiện giúp dòng tiền thích nghi với thực tế. Sự mềm dẻo chỉ có ích khi nghĩa vụ, giới hạn và quyền quyết định tiền bạc vẫn được giữ rõ.",
+    "shadow": "Muốn làm vừa lòng hoặc giải quyết áp lực trước mắt dễ khiến bạn liên tục đổi kế hoạch, nới điều khoản và nhận thêm nghĩa vụ. Những nhượng bộ nhỏ có thể âm thầm lấy mất khả năng xoay xở nếu không ai còn biết đâu là giới hạn của khoản tiền đang có.",
+    "distilledWisdom": "Điều khoản có thể thương lượng; giới hạn chịu nghĩa vụ không nên biến mất trong lúc thương lượng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng đổi kế hoạch tiền bạc theo mỗi áp lực", "interpretation": "Một khoản phát sinh hay lời đề nghị mới không nhất thiết đòi bạn thay toàn bộ cách dùng tiền. Nếu cứ chuyển ưu tiên theo việc vừa xuất hiện, các nghĩa vụ quan trọng sẽ không còn nền để thực hiện. Khi giới hạn đã rõ, hãy giữ một hướng đủ lâu để thấy nó có tác dụng hay không."},
+    {"position": 2, "title": "Tìm đúng nguyên nhân của chỗ mất cân đối", "interpretation": "Tiền thiếu hụt hoặc thu nhập thất thường có thể đến từ nhiều khoản nhỏ, điều khoản chưa rõ hoặc công sức chưa được trả đúng. Đừng dựa vào cảm giác để quy lỗi cho một người hay một khoản. Đối chiếu dòng tiền và nghĩa vụ sẽ chỉ ra nơi cần thương lượng hoặc điều chỉnh."},
+    {"position": 3, "title": "Cả nể nhiều lần sẽ làm nghĩa vụ phình ra", "interpretation": "Giảm phần mình được nhận, nhận trả thay hoặc lùi thời hạn vì quan hệ có thể hợp lý trong một lần cụ thể. Khi nhượng bộ trở thành mặc định, bạn đang gánh một thỏa thuận chưa từng được nói rõ. Minh bạch giới hạn bảo vệ cả tiền bạc lẫn mối quan hệ liên quan."},
+    {"position": 4, "title": "Thương lượng tốt phải tạo giá trị thực", "interpretation": "Lắng nghe nhu cầu của các bên giúp tìm cách chia chi phí, công sức và thành quả hợp lý hơn. Một thỏa thuận tốt không chỉ tránh tranh cãi mà còn làm rõ ai đóng góp gì, nhận gì và chịu nghĩa vụ nào. Sự linh hoạt được đo bằng khả năng tạo giá trị mà không che giấu cái giá."},
+    {"position": 5, "title": "Điều chỉnh tài chính cần được kiểm chứng sau đó", "interpretation": "Đổi cách tạo thu nhập, phân chia khoản dùng chung hoặc sắp xếp thời điểm thanh toán đều cần mục đích và điều kiện rõ. Sau khi thực hiện, hãy nhìn xem dòng tiền và nghĩa vụ có thật sự dễ kiểm soát hơn không. Một quyết định hợp lý vẫn cần được sửa khi thực tế không khớp dự tính."},
+    {"position": 6, "title": "Đừng nhượng quyền quyết định cùng nguồn lực thiết yếu", "interpretation": "Khi liên tục chiều theo yêu cầu của người khác, bạn có thể mất cả khoản dự phòng lẫn quyền nói không với nghĩa vụ mới. Sự thích nghi đã đi quá xa nếu phần thiết yếu bị đem ra bù cho một thỏa thuận không có giới hạn. Mềm dẻo không đồng nghĩa trao người khác quyền định đoạt tiền của bạn."}
+  ],
+  "source": {"file": "57-thuan-ton.json", "reflectionQuestionId": 57, "editorialVersion": "2.0"}
+}

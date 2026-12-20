@@ -1,0 +1,23 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gỡ ngăn cách để thật sự bước vào nơi mới",
+    "coreMeaning": "Rời nơi quen không tự động làm khoảng cách tan đi; nỗi sợ, thông tin thiếu và thói quen chỉ tìm người giống mình vẫn có thể giữ bạn ở ngoài nơi mới. Hoán hướng đến việc tháo các rào cản ấy bằng chuẩn bị rõ, điểm tựa đáng tin và sự cởi mở với nếp sống khác. Hòa nhập là tạo dòng kết nối, không phải xóa căn tính của mình.",
+    "shadow": "Đi liên tục hoặc buông mọi điểm tựa có thể biến tự do thành trôi dạt. Ngược lại, bám vào nhóm quen khiến bạn chưa thực sự tiếp xúc với nơi đến. Một hành trình có ý nghĩa cần đủ mở để thay đổi và đủ tâm để biết điều gì mình đang tìm.",
+    "distilledWisdom": "Nơi mới mở ra khi rào cản tan bớt mà mục đích và quyền lựa chọn vẫn còn."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Gỡ trục trặc nhỏ trước khi hành trình bị chia nhịp", "interpretation": "Một thông tin chưa xác nhận, người đi cùng hiểu khác hoặc việc chuẩn bị bị bỏ trống có thể làm hành trình căng lên nhanh. Xử lý khi vấn đề còn nhỏ giúp thời gian và nguồn lực không tiếp tục tản ra. Sự hỗ trợ sớm không bảo đảm mọi việc thuận lợi, nhưng ngăn một lệch nhịp thành mâu thuẫn lớn."},
+    {"position": 2, "title": "Giữ một điểm tựa đáng tin giữa nơi lạ", "interpretation": "Ở nơi mới, điểm tựa có thể là thông tin đã kiểm chứng, người liên hệ rõ vai trò hoặc chỗ ở có điều kiện được biết trước. Nó giúp bạn định hướng mà không phải bám vào bất kỳ ai vì sợ lạc lõng. Sự hỗ trợ tốt tăng khả năng tự quyết, không khiến quyền đi hay ở của bạn phụ thuộc hơn."},
+    {"position": 3, "title": "Bỏ ngại ngùng để hỏi điều mình chưa biết", "interpretation": "Sợ lộ vẻ xa lạ dễ khiến bạn đoán quy tắc, im lặng trước điều chưa rõ hoặc cố tỏ ra đã thích nghi. Hỏi và điều chỉnh giúp khoảng cách với nơi đến thu hẹp nhanh hơn. Cởi mở không có nghĩa bỏ cảnh giác, phẩm giá hay ranh giới; bạn vẫn có quyền từ chối cách đối xử không phù hợp."},
+    {"position": 4, "title": "Bước khỏi vòng quen để hiểu cộng đồng rộng hơn", "interpretation": "Chỉ ở cùng người quen giúp bạn bớt lạc lõng nhưng cũng có thể giữ trải nghiệm trong một chiếc vòng cũ. Tiếp xúc với nếp sống, quy tắc và con người đa dạng hơn giúp nơi mới trở nên thật. Hòa nhập rộng không yêu cầu bạn từ bỏ ngôn ngữ, giá trị hay mối liên hệ đã tạo nên mình."},
+    {"position": 5, "title": "Người tổ chức phải làm rõ mọi thay đổi", "interpretation": "Khi lịch trình, nơi ở hoặc điều kiện di chuyển thay đổi, thông tin mập mờ dễ làm bất an lan giữa những người liên quan. Người chịu trách nhiệm cần nói rõ điều đã biết, điều còn mở và phương án đang thực hiện. Lời trấn an không thay thế được sự nhất quán giữa thông báo và cách sắp xếp thực tế."},
+    {"position": 6, "title": "Rời nơi đang gây tổn hại là một lựa chọn", "interpretation": "Không phải địa điểm, chỗ ở hay nhóm đồng hành nào cũng đáng ở lại để chứng minh khả năng thích nghi. Khi ranh giới bị xâm phạm hoặc tổn hại lặp lại, tạo khoảng cách và tìm hỗ trợ phù hợp là điều chính đáng. Hoán coi trọng kết nối tự nguyện, không buộc bạn duy trì một hành trình đang gây hại."}
+  ],
+  "source": {"file": "59-phong-thuy-hoan.json", "reflectionQuestionId": 59, "editorialVersion": "2.0"}
+}

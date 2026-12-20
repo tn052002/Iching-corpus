@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm mở ra khi hai khác biệt thật sự gặp nhau",
+    "coreMeaning": "Một mối quan hệ trở nên hanh thông khi hai người có thể trao đổi điều mình nghĩ, hiểu khác biệt và tự nguyện điều chỉnh để cùng tiến. Hòa hợp không đòi một người trở thành bản sao của người kia; nó cần tình cảm, ranh giới và cam kết cùng được tôn trọng. Khi mọi việc đang êm, chính cách hai người tiếp tục lắng nghe sẽ gìn giữ sự gần gũi.",
+    "shadow": "Êm ấm bên ngoài dễ che những điều chưa được nói. Một người có thể nhường liên tục để tránh xáo trộn, sự thân mật biến thành phe chống lại người ngoài, hoặc lời hứa cũ được xem là đủ cho hiện tại. Khi đồng thuận chỉ còn là im lặng, khoảng cách vẫn lớn lên trong vẻ hòa hợp.",
+    "distilledWisdom": "Hòa hợp thật cho phép hai người gần nhau mà vẫn được khác nhau và nói thật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng tiến khi ý muốn của hai người gặp nhau",
+      "interpretation": "Một bước gần hơn có ý nghĩa khi cả hai cùng nhìn về một dạng gắn kết và tự nguyện góp phần. Sự đồng điệu không nên biến thành áp lực đứng cùng phe hoặc tách khỏi các quan hệ khác. Tình cảm tốt nâng đỡ mỗi người trưởng thành, không thu hẹp thế giới của họ."
+    },
+    {
+      "position": 2,
+      "title": "Bao dung khuyết điểm nhưng không bỏ qua ranh giới",
+      "interpretation": "Yêu một người chưa hoàn thiện không buộc bạn chấp nhận mọi cách cư xử. Bao dung cần đi cùng khả năng gọi đúng điều làm tổn thương và đối xử công bằng với nhu cầu của cả hai. Khi tình cảm không thiên vị một phía, khác biệt có cơ hội được hiểu thay vì bị nuốt xuống."
+    },
+    {
+      "position": 3,
+      "title": "Chăm sóc nền gắn kết khi mọi chuyện đang êm",
+      "interpretation": "Một giai đoạn gần gũi không bảo đảm hai người sẽ luôn hiểu nhau. Lời hứa cần được sống bằng lựa chọn hằng ngày, còn điều khó nói vẫn cần chỗ để xuất hiện. Nhận ra tình cảm có lúc đổi nhịp giúp bạn trân trọng hiện tại mà không xem sự hòa hợp là điều hiển nhiên."
+    },
+    {
+      "position": 4,
+      "title": "Tin nhau mà không cần liên tục chứng minh tình cảm",
+      "interpretation": "Khi lòng tin có nền, hai người không cần dùng quà tặng, kiểm soát hay những màn công khai để xác nhận vị trí của mình. Sự gần gũi tự nhiên đến từ cách giữ lời và có mặt chân thành. Tuy vậy, tin tưởng vẫn cần ranh giới để mỗi người giữ được quyền lựa chọn."
+    },
+    {
+      "position": 5,
+      "title": "Hạ cái tôi để tạo một cam kết ngang hàng",
+      "interpretation": "Người có nhiều kinh nghiệm, địa vị hoặc sức ảnh hưởng hơn dễ định nghĩa mối quan hệ theo ý mình. Khiêm nhường là nghe điều người kia thực sự muốn và không dùng ưu thế để đổi lấy sự thuận theo. Một cam kết chỉ có giá trị khi cả hai đều có tiếng nói."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cưỡng giữ hình thức khi gắn kết đã đổi",
+      "interpretation": "Khi lòng tin suy giảm hoặc nhu cầu hai người không còn gặp nhau, ép duy trì danh xưng không phục hồi được sự gần gũi. Cần thu lại những lời hứa không còn thực, nhìn thẳng nguyên nhân và xác định dạng quan hệ cả hai còn tự nguyện xây dựng. Giữ bằng ép buộc chỉ làm tổn thương sâu hơn."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "2.0"
+  }
+}

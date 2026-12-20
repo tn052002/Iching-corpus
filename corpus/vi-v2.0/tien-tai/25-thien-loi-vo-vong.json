@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dùng tiền theo thực tế, không theo kết quả tưởng tượng",
+    "coreMeaning": "Sự ngay thẳng với tiền bạc bắt đầu từ việc nhìn đúng nguồn thu, nghĩa vụ và khả năng mình đang có. Hãy tạo thu nhập bằng giá trị thật, thực hiện cam kết rõ ràng và quyết định dựa trên dữ kiện thay vì một kết quả đang mong. Làm cẩn trọng vẫn có thể gặp tổn thất; không khoản tiền nào buộc cuộc đời phải diễn ra theo dự tính.",
+    "shadow": "Mong muốn kiểm soát kết quả dễ khiến bạn gọi kỳ vọng là kế hoạch hoặc xem một biến động ngoài ý muốn là lỗi của bản thân. Bạn có thể vội bù đắp, thay đổi liên tục hay cố chứng minh quyết định cũ là đúng. Ý định kiếm tiền chính đáng không làm một cách dùng tiền thiếu căn cứ trở nên sáng suốt.",
+    "distilledWisdom": "Giữ nghĩa vụ rõ ràng và đừng dùng kỳ vọng thay cho dữ kiện."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thực hiện nghĩa vụ rõ ràng, đừng chờ chắc chắn tuyệt đối",
+      "interpretation": "Khi khoản phải chi, phần phải trả hoặc công việc tạo thu nhập đã rõ và nằm trong khả năng, hãy xử lý minh bạch thay vì kéo dài để tìm một phương án không còn bất định. Sự ngay thẳng nằm ở việc biết mình đang gánh gì, không ở lời hứa rằng kết quả sẽ hoàn hảo."
+    },
+    {
+      "position": 2,
+      "title": "Tạo giá trị trước khi đòi phần thưởng tức thì",
+      "interpretation": "Nếu mọi công sức chỉ được đo bằng số tiền nhận ngay, bạn dễ bỏ qua chất lượng, uy tín và khả năng duy trì nguồn thu. Hãy làm rõ giá trị mình tạo ra và điều kiện trao đổi. Thành quả bền hơn thường bắt đầu từ công việc thật, không từ việc ám ảnh với con số mong muốn."
+    },
+    {
+      "position": 3,
+      "title": "Một khoản hụt không phải lúc nào cũng do bạn sai",
+      "interpretation": "Thu nhập có thể chậm, chi phí có thể phát sinh hoặc người khác có thể không giữ cam kết dù bạn đã chuẩn bị cẩn thận. Hãy tách nguyên nhân khách quan khỏi phần mình cần chịu trách nhiệm. Tự trách mù quáng dễ dẫn tới những quyết định bù đắp còn thiếu căn cứ hơn."
+    },
+    {
+      "position": 4,
+      "title": "Giữ minh bạch, nhưng điều chỉnh cách xoay xở",
+      "interpretation": "Nghĩa vụ đã nhận, giới hạn tiền thật và sự minh bạch không nên bị bẻ cong để cứu một kết quả mong muốn. Bạn vẫn có thể đổi nhịp chi, cách tạo thu nhập hoặc thỏa thuận phù hợp với hoàn cảnh mới. Giữ nguyên tắc khác với cố giữ một phương án đã mất cơ sở."
+    },
+    {
+      "position": 5,
+      "title": "Đừng phản ứng quá mức với mọi dao động tiền bạc",
+      "interpretation": "Một khoản thu đến chậm hoặc một giai đoạn chi phí tăng chưa đủ để kết luận toàn bộ cách xoay xở đã hỏng. Hãy nhìn vào nghĩa vụ, dòng tiền và xu hướng thực tế trước khi thay đổi lớn. Phản ứng liên tục theo từng dao động có thể làm mất khả năng chủ động vốn còn nguyên."
+    },
+    {
+      "position": 6,
+      "title": "Đừng dùng tiền để ép một kết quả tốt đẹp",
+      "interpretation": "Bạn có thể thật lòng muốn giúp người thân, giữ một thỏa thuận hoặc cứu một việc đang khó, nhưng hỗ trợ thiếu giới hạn dễ tạo phụ thuộc và áp lực. Khi người liên quan chưa đồng thuận hoặc điều kiện đã đổi, bỏ thêm tiền không thể thay thế một quyết định sáng suốt."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có nhiều tiền hơn cũng có nghĩa vụ lớn hơn",
+    "coreMeaning": "Thu nhập, tài sản và khả năng tạo ra tiền cho bạn thêm lựa chọn, nhưng đồng thời mở rộng phần trách nhiệm phải quản lý. Giá trị của nguồn lực tài chính không chỉ nằm ở số đang nắm giữ, mà ở cách nó đáp ứng nhu cầu thật, nghĩa vụ đã nhận và điều có ích lâu dài. Khi tiền bạc dồi dào hơn, sự rõ ràng về quyền sở hữu và khoản phải gánh càng quan trọng.",
+    "shadow": "Tiền bạc dễ trở thành bằng chứng về giá trị bản thân, khiến bạn tiêu để phô vị thế, coi thường nghĩa vụ hoặc dùng lợi thế tài chính để chi phối người khác. Có nhiều mà không biết mình đang gánh gì sẽ tạo ra những cam kết vượt quá sự vững vàng thực tế.",
+    "distilledWisdom": "Nguồn lực lớn chỉ thành của cải thật khi được dùng có trách nhiệm và đúng mục đích."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tài chính vừa thuận, đừng vội nhận thêm ràng buộc",
+      "interpretation": "Một khoản thu tốt hơn hoặc lợi thế mới dễ tạo cảm giác mọi nghĩa vụ đều nằm trong khả năng. Nếu nóng lòng mở rộng chi tiêu, cho mượn uy tín hoặc nhận cam kết chưa hiểu rõ, phần thuận lợi ban đầu sẽ kéo theo xung đột. Có dư địa không đồng nghĩa phải dùng hết dư địa ấy."
+    },
+    {
+      "position": 2,
+      "title": "Nguồn tiền mạnh cần một nền quản lý đủ chắc",
+      "interpretation": "Khả năng tạo thu nhập chỉ bền khi bạn theo dõi được khoản đang có, nghĩa vụ phải trả và phần mình thực sự được quyền sử dụng. Nguồn lực càng lớn, sự lẫn lộn càng gây hậu quả rộng. Gánh được trách nhiệm tài chính quan trọng hơn cảm giác đang nắm nhiều tiền."
+    },
+    {
+      "position": 3,
+      "title": "Để tiền phục vụ giá trị lớn hơn sự phô trương",
+      "interpretation": "Tiền bạc có thể nuôi những nhu cầu chính đáng, hoàn thành cam kết và đóng góp cho việc có ích. Khi mọi khoản chi chỉ nhằm củng cố hình ảnh hơn người, sự sở hữu đã quay lại điều khiển người sở hữu. Mục đích sử dụng nói rõ phẩm chất của nguồn tiền hơn con số."
+    },
+    {
+      "position": 4,
+      "title": "Không cần tiêu lớn để chứng minh mình có nhiều",
+      "interpretation": "Khả năng chi trả không buộc bạn biến mọi lựa chọn thành màn thể hiện. Biết giới hạn giữa nhu cầu thật và nhu cầu gây ấn tượng giúp tiền bạc giữ được công dụng của nó. Tiết chế ở đây không phải phủ nhận thành quả, mà là không để ánh nhìn của người khác quyết định cách dùng tiền."
+    },
+    {
+      "position": 5,
+      "title": "Thiện chí tài chính vẫn cần nguyên tắc rõ ràng",
+      "interpretation": "Tin cậy giúp việc tiền bạc bớt nặng nề, nhưng chỉ dựa vào tình cảm sẽ khiến quyền lợi và nghĩa vụ dễ nhập nhằng. Ngược lại, quá cứng rắn có thể biến mọi trao đổi thành áp lực. Sự chân thành có giá trị khi đi cùng con số rõ và giới hạn được tôn trọng."
+    },
+    {
+      "position": 6,
+      "title": "Đừng xem mọi thành quả tiền bạc là công riêng",
+      "interpretation": "Thu nhập và tài sản thường được tạo nên từ nỗ lực cá nhân cùng cơ hội, sự hợp tác và điều kiện mà bạn không tự tạo ra hết. Nhìn nhận phần đóng góp ấy giúp bạn không tuyệt đối hóa năng lực của mình. Sự biết ơn giữ cách dùng tiền công bằng và tỉnh táo hơn."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "2.0"
+  }
+}

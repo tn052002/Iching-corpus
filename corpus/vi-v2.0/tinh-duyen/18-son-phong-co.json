@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đối diện điều cũ đang làm tình cảm xuống cấp",
+    "coreMeaning": "Một cách yêu học từ quá khứ, lời hứa bị bỏ quên hoặc tổn thương chưa từng được gọi tên có thể tiếp tục chi phối cách hai người đến gần nhau. Sửa chữa đòi hỏi bạn nhận phần mình, nói rõ điều đang hỏng và thay cách ứng xử khiến nó tái diễn. Trân trọng những gì đã có không buộc hai người bảo vệ một khuôn mẫu đang làm mất tin cậy.",
+    "shadow": "Sợ khơi lại chuyện cũ dễ khiến hai người giữ yên bề mặt trong khi khoảng cách tiếp tục lớn lên. Nhưng biến sửa sai thành cuộc kết tội toàn bộ quá khứ cũng chỉ làm đối phương phòng thủ và xóa đi những phần tình cảm vẫn còn chân thật.",
+    "distilledWisdom": "Tình cảm chỉ được sửa khi trách nhiệm hiện tại lớn hơn nhu cầu bảo vệ quá khứ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra khuôn mẫu cũ mà không đổ lỗi",
+      "interpretation": "Bạn có thể bước vào tình yêu với nỗi sợ, cách im lặng hoặc cách kiểm soát đã học từ những quan hệ trước. Nguồn gốc ấy giúp giải thích, nhưng không miễn trách nhiệm. Giữ điều tốt từng nhận được và sửa cách cư xử đang khiến người hiện tại phải gánh hậu quả."
+    },
+    {
+      "position": 2,
+      "title": "Nói điều đau bằng cách còn chỗ cho đối thoại",
+      "interpretation": "Một tổn thương cần được gọi đúng tên, nhưng cách nói chỉ nhằm làm người kia thấy tội lỗi sẽ đóng lại cuộc trò chuyện. Rõ ràng về ranh giới và hệ quả, đồng thời tách hành vi sai khỏi giá trị toàn bộ con người. Mềm mại không có nghĩa chấp nhận điều tiếp tục gây hại."
+    },
+    {
+      "position": 3,
+      "title": "Sửa dứt khoát nhưng đừng phủ nhận mọi kỷ niệm",
+      "interpretation": "Khi một cách ứng xử đã lặp lại và làm mất tin cậy, chỉ hứa chung chung không còn đủ. Hai người cần thay đổi điều cụ thể, nhưng không nhất thiết biến mọi điều từng có thành giả dối. Quyết đoán với vấn đề giúp bạn nhìn quá khứ chính xác hơn, không cực đoan hơn."
+    },
+    {
+      "position": 4,
+      "title": "Đừng gọi chịu đựng là gìn giữ tình yêu",
+      "interpretation": "Sự thiếu tôn trọng, lời hứa liên tục bị phá hoặc im lặng dùng để trừng phạt sẽ nặng hơn nếu được bỏ qua vì sợ mất quan hệ. Bao dung chỉ có ý nghĩa khi hành vi gây tổn thương dừng lại và trách nhiệm xuất hiện. Tình cảm không yêu cầu bạn dung túng điều đang làm mình nhỏ đi."
+    },
+    {
+      "position": 5,
+      "title": "Sửa niềm tin bằng hành vi khác đi",
+      "interpretation": "Lời xin lỗi mở đầu việc sửa chữa, nhưng sự tin cậy trở lại nhờ cách ứng xử nhất quán qua thời gian. Nhận sai, tôn trọng ranh giới và thay điều kiện khiến lỗi cũ dễ tái diễn. Mục tiêu không phải xóa ký ức, mà để quá khứ không còn quyết định cách hai người đối xử hôm nay."
+    },
+    {
+      "position": 6,
+      "title": "Rời đi vẫn cần nhận phần mình đã gây ra",
+      "interpretation": "Có quan hệ không còn phù hợp để tiếp tục, và rời đi không phải thất bại. Nhưng chấm dứt không biến phần tổn thương do bạn tạo ra thành chuyện của riêng người kia. Nói rõ, hoàn tất phần trách nhiệm còn thuộc về mình và đừng dùng tự do mới để né việc nhìn lại."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "2.0"
+  }
+}

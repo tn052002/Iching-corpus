@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tạo đủ điều kiện để dự định tự đứng vững",
+    "coreMeaning": "Một dự định không chỉ cần người khởi xướng; nó cần điều kiện để nhiều phần việc cùng phát triển. Hãy lắng nghe người liên quan, thu xếp nguồn lực và làm rõ ai chịu trách nhiệm cho điều gì. Vai trò của bạn có thể là kết nối, hỗ trợ và giữ nền hơn là đứng ở trung tâm. Kế hoạch bền khi mỗi người gánh được phần của mình, không khi một người âm thầm cứu mọi chỗ hổng.",
+    "shadow": "Muốn công việc trôi chảy, bạn dễ nhận thêm phần chưa có người làm, bỏ qua bất đồng và bù cho những cam kết không được giữ. Cách nâng đỡ ấy che mất điểm yếu của kế hoạch. Đến khi bạn không còn sức gánh, cả dự định mới lộ ra mức phụ thuộc thật sự.",
+    "distilledWisdom": "Dự định vững khi trách nhiệm được chia đúng, không dồn vào người tận tâm nhất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa dấu hiệu lệch hướng khi còn nhỏ",
+      "interpretation": "Một giả định liên tục bị thực tế bác bỏ, một việc cứ chậm ở cùng chỗ hay người cùng làm thường xuyên không giữ cam kết đều báo hiệu vấn đề sâu hơn. Đừng lấy nỗ lực bù mãi cho sai lệch ấy. Nhìn thẳng từ sớm giúp dự định đổi cách trước khi chi phí tăng lên."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nguyên tắc, linh hoạt cách triển khai",
+      "interpretation": "Tiến độ, vai trò và phương pháp có thể đổi theo hoàn cảnh, nhưng mục đích, trách nhiệm và điều không được đánh đổi cần đủ rõ. Một kế hoạch có nền không phụ thuộc vào việc mọi thứ đi đúng bản dự tính. Nó giữ được phương hướng ngay khi phải thay cách làm."
+    },
+    {
+      "position": 3,
+      "title": "Góp sức lớn vẫn cần vai trò rõ ràng",
+      "interpretation": "Bạn có thể làm phần hậu trường và để thành quả chung đứng trước tên tuổi cá nhân. Nhưng nếu quyền quyết định, trách nhiệm và sự ghi nhận không tương xứng, khiêm nhường sẽ nuôi một cấu trúc thiếu công bằng. Làm rõ vai trò giúp sự hợp tác bền hơn, không làm công việc kém cao đẹp."
+    },
+    {
+      "position": 4,
+      "title": "Điều kiện chưa rõ, đừng nhận cam kết khó rút",
+      "interpretation": "Khi mục tiêu, nguồn lực hoặc người chịu trách nhiệm còn mơ hồ, lời đồng ý sớm dễ đẩy bạn vào việc phải gánh phần chưa được nói ra. Hãy giữ lựa chọn mở cho đến khi những điều cốt lõi được xác nhận. Thận trọng khác với trì hoãn: nó làm rõ trước khi buộc mình."
+    },
+    {
+      "position": 5,
+      "title": "Điều phối tốt không cần giành mọi quyết định",
+      "interpretation": "Khi dự định đã có nhiều người tham gia, người giữ nền cần tạo chỗ cho chuyên môn và phản biện thay vì kiểm soát từng bước. Hãy giữ mục tiêu chung, trao quyền đúng người và xử lý chỗ giao nhau. Sự khiêm nhường lúc này làm kế hoạch mạnh hơn vì nó giảm phụ thuộc vào một cá nhân."
+    },
+    {
+      "position": 6,
+      "title": "Gánh thay quá lâu sẽ dẫn đến xung đột",
+      "interpretation": "Nếu bạn liên tục cứu tiến độ, nhận việc bỏ dở và không nói rõ cái giá mình đang trả, bất mãn sẽ tích sau mỗi lần hỗ trợ. Khi giới hạn vỡ, cuộc đối đầu có thể làm dự định dừng hẳn. Chia lại trách nhiệm sớm cho thấy kế hoạch có thực sự tự đứng được hay không."
+    }
+  ],
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "2.0"
+  }
+}

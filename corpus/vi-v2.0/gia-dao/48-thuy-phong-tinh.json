@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nguồn chăm sóc chung đến được với từng người",
+    "coreMeaning": "Một gia đình được nuôi dưỡng bởi sự chăm nom, kinh nghiệm sống, nếp tôn trọng và những phần việc được duy trì qua nhiều thế hệ. Nguồn chung ấy chỉ có ích khi từng người được tiếp cận công bằng và có thể góp sức gìn giữ. Vai vế không thay cho trách nhiệm; truyền thống cũng không còn nuôi được nhà nếu cách thực hiện làm ai đó bị bỏ quên.",
+    "shadow": "Trong nhà có thể không thiếu người thương nhau nhưng việc chăm sóc vẫn dồn lên một người, lời khuyên không đến đúng người hoặc nguồn lực chung bị giữ theo vai vế. Bổ sung thêm tiền và công sức không sửa được một nếp phân chia đang làm sự nâng đỡ thất thoát.",
+    "distilledWisdom": "Nếp nhà bền khi nguồn chăm sóc được cùng giữ và chia đến nơi cần."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một mối dây trong nhà bị bỏ quên sẽ dần suy yếu",
+      "interpretation": "Người ít được hỏi đến, việc chung không ai nhận hoặc một nếp tốt không còn được thực hành đều có thể rời khỏi đời sống gia đình trong im lặng. Quan hệ huyết thống không tự giữ được sự gần gũi. Điều chung chỉ tồn tại khi có người tiếp tục chăm nom."
+    },
+    {
+      "position": 2,
+      "title": "Có người sẵn lòng nhưng cách chia việc đang làm công sức rò rỉ",
+      "interpretation": "Cả nhà có thể muốn đỡ đần nhau nhưng việc vẫn chồng chéo, bỏ sót hoặc dồn vào người quen gánh. Gọi thêm người vào cùng một cách phân chia mơ hồ không tạo ra sự san sẻ. Cần nhìn chỗ công sức đang mất trước khi đòi ai đó làm nhiều hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đóng góp thầm lặng cần đến được với nhu cầu thật trong nhà",
+      "interpretation": "Một người có kinh nghiệm, thời gian hoặc sự quan tâm nhưng không được trao phần phù hợp dễ cảm thấy mình vô ích. Ngược lại, giúp điều không ai cần cũng có thể thành can thiệp. Giá trị gia đình xuất hiện khi phần đóng góp gặp đúng nhu cầu và tôn trọng quyền tự chủ."
+    },
+    {
+      "position": 4,
+      "title": "Sửa nếp phân trách nhiệm để giữ khả năng chăm sóc lâu dài",
+      "interpretation": "Khi việc nhà phụ thuộc vào trí nhớ của một người, quyền quyết không đi cùng phần gánh hoặc bất đồng không có chỗ nói, nguồn nâng đỡ rất dễ cạn. Làm rõ trách nhiệm, quyền lên tiếng và cách bàn giao giúp gia đình không phải chờ khủng hoảng mới sắp xếp lại."
+    },
+    {
+      "position": 5,
+      "title": "Sự chăm nom đáng tin không cần kể công",
+      "interpretation": "Người có mặt khi cần, làm phần đã nhận và đối xử công bằng tạo ra chỗ dựa tự nhiên trong nhà. Họ không cần dùng hy sinh để giành quyền quyết thay người khác. Sự chăm sóc trong sáng được nhận ra qua độ tin cậy, không qua số lần công lao được nhắc lại."
+    },
+    {
+      "position": 6,
+      "title": "Chia sẻ nguồn chung nhưng không để trách nhiệm thành vô chủ",
+      "interpretation": "Kinh nghiệm, tiền bạc, thời gian và sự chăm nom trong nhà có thể được mở cho nhiều người cùng dùng và đóng góp. Sự rộng mở vẫn cần nguyên tắc công bằng, đồng thuận và người giữ việc. Nguồn chung bền khi không ai độc chiếm, cũng không ai mặc nhiên phải gánh hết."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "2.0"
+  }
+}

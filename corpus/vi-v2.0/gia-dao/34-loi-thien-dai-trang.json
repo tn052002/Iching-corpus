@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có tiếng nói trong nhà càng cần biết giới hạn của mình",
+    "coreMeaning": "Người có nhiều kinh nghiệm, nguồn lực hoặc khả năng gánh việc thường có sức ảnh hưởng lớn trong gia đình. Sức ấy có thể giải quyết việc khó và bảo vệ nếp chung, nhưng không trao quyền quyết định thay cho mọi người. Gia đạo vững khi trách nhiệm đi cùng lắng nghe, quy tắc có lý do và người yếu thế vẫn có tiếng nói. Điều làm được bằng uy quyền chưa chắc giữ được hòa khí.",
+    "shadow": "Khi quen là người thu xếp mọi chuyện, bạn dễ xem ý kiến khác là thiếu hiểu biết và lấy công lao làm căn cứ để áp đặt. Sự cứng rắn có thể tạo yên ổn bề mặt nhưng đẩy bất mãn vào im lặng. Một nếp nhà chỉ vận hành khi mọi người sợ chống lại sẽ mất khả năng tự điều chỉnh khi người mạnh không còn gánh hết.",
+    "distilledWisdom": "Sức mạnh trong nhà đáng quý khi nó tạo chỗ cho người khác trưởng thành."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đặt luật mới chỉ vì bạn vừa có tiếng nói",
+      "interpretation": "Khi vừa nắm thêm trách nhiệm hoặc đóng góp nhiều hơn, bạn dễ muốn sửa ngay cách cả nhà đang sống. Nếu chưa hiểu nhu cầu và phần việc của từng người, quy tắc mới sẽ khiến quyền ảnh hưởng đi trước sự tín nhiệm. Hãy để khả năng gánh vác được kiểm chứng trước khi dùng nó làm căn cứ định đoạt nếp chung."
+    },
+    {
+      "position": 2,
+      "title": "Người mạnh giữ nếp mà không giành hết quyền",
+      "interpretation": "Bạn có thể giữ giới hạn rõ và vẫn để người thân tự chịu trách nhiệm cho phần họ đủ sức làm. Không can thiệp vào mọi lựa chọn không phải thờ ơ; đó là tự chủ trong cách nâng đỡ. Gia đình tin nhau hơn khi sự giúp đỡ không đi kèm yêu cầu mọi người phải sống theo ý người giúp."
+    },
+    {
+      "position": 3,
+      "title": "Dùng uy để thắng sẽ nuôi sự chống đối",
+      "interpretation": "Một bất đồng trong nhà không hết chỉ vì người có tiếng nói lớn hơn đã chốt. Càng dùng công lao, tuổi tác hoặc phần đóng góp để buộc nghe theo, bạn càng khiến người khác phòng thủ hoặc chống ngầm. Hãy phân biệt việc cần giới hạn rõ với cuộc hơn thua đang lấy mất khả năng nói thật của cả nhà."
+    },
+    {
+      "position": 4,
+      "title": "Đồng thuận và trách nhiệm rõ sẽ tháo việc khó",
+      "interpretation": "Khi vấn đề đã được gọi đúng tên, mỗi người hiểu phần mình và người có khả năng nhận trách nhiệm tương xứng, gia đình có thể xử lý một việc lớn mà không cần ép buộc. Sức mạnh lúc này nằm trong sự phối hợp. Một quyết định dứt khoát có giá trị vì nó làm nếp chung thông hơn, không vì ai đó thắng."
+    },
+    {
+      "position": 5,
+      "title": "Bớt kiểm soát để giữ sự gần gũi",
+      "interpretation": "Có những việc người thân làm khác ý bạn nhưng không phá trách nhiệm chung. Tiếp tục chỉnh từng lựa chọn chỉ để chứng minh mình biết hơn sẽ làm sự quan tâm biến thành giám sát. Buông phần kiểm soát không cần thiết giúp mỗi người giữ phẩm giá và cho tình thân cơ hội tồn tại ngoài quan hệ người chỉ đạo với người phải nghe."
+    },
+    {
+      "position": 6,
+      "title": "Quy tắc quá cứng sẽ khóa cả nếp nhà",
+      "interpretation": "Một cách phân việc hoặc nguyên tắc từng giúp gia đình ổn định có thể trở thành điểm kẹt khi hoàn cảnh đã đổi. Cố siết thêm chỉ làm bất mãn tăng mà việc vẫn không thông. Dừng cưỡng ép, nghe lại nhu cầu hiện tại và đổi cách chia trách nhiệm giúp nếp nhà phục vụ con người thay vì bắt con người phục vụ nếp cũ."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "2.0"
+  }
+}

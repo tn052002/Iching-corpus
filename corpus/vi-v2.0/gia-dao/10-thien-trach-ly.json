@@ -1,0 +1,51 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ đúng trách nhiệm mà không lấy vai vế áp người",
+    "coreMeaning": "Trong gia đình, tuổi tác, khả năng tài chính và phần trách nhiệm mỗi người gánh thường tạo ra ảnh hưởng không ngang nhau. Mỗi bước giải quyết việc chung cần tính đến vai trò, giới hạn và tiếng nói của người chịu tác động. Nếp nhà có nguyên tắc không buộc người ít quyền hơn phải im lặng; nó giúp mọi người hiểu phần mình, cư xử đúng mực và chịu trách nhiệm cho quyết định của mình.",
+    "shadow": "Một gia đình có thể giữ đủ phép tắc bên ngoài nhưng né tránh bất công bên trong. Người có vai vế dễ gọi sự phục tùng là hòa khí, còn người nhường nhịn dùng im lặng để che bất mãn. Khi nghi thức thay thế đối thoại, điều tưởng là trật tự chỉ đẩy mâu thuẫn xuống sâu hơn.",
+    "distilledWisdom": "Vai vế chỉ có giá trị khi giúp trách nhiệm rõ hơn, không làm tiếng nói của ai biến mất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Góp phần vào việc nhà mà không đòi ghi công",
+      "interpretation": "Những việc giữ cho đời sống chung ổn định thường không nổi bật, nhưng giá trị của chúng nằm ở sự đều đặn và đáng tin. Làm phần mình vì trách nhiệm khác với âm thầm gánh thay mọi người để được công nhận. Sự giản dị đúng lúc giúp cả nhà nhìn rõ việc nào thực sự cần làm."
+    },
+    {
+      "position": 2,
+      "title": "Đừng biến gia đình thành nơi so bì vị thế",
+      "interpretation": "So thu nhập, thành tựu hay mức hy sinh chỉ khiến mỗi cuộc trò chuyện trở thành một lần phân hạng. Khi mọi người hiểu trách nhiệm của mình và tôn trọng đóng góp khác nhau, gia đình không cần chọn ra người quan trọng nhất. Sự bình thản giữ cho việc chung được giải quyết theo nhu cầu thật."
+    },
+    {
+      "position": 3,
+      "title": "Đừng quyết việc nhà vượt quá hiểu biết của mình",
+      "interpretation": "Ý tốt không bảo đảm bạn hiểu hết nhu cầu, giới hạn và hậu quả mà người thân sẽ chịu. Tự nhận quyền sắp đặt vì tin mình biết điều tốt nhất dễ biến chăm lo thành kiểm soát. Hỏi lại, thừa nhận phần chưa biết và chia quyền quyết định là cách chịu trách nhiệm với ảnh hưởng của mình."
+    },
+    {
+      "position": 4,
+      "title": "Thận trọng nhưng đừng né cuộc nói chuyện khó",
+      "interpretation": "Một bất đồng về việc chung, ranh giới hoặc trách nhiệm có thể làm không khí gia đình căng thẳng. Lựa lời và hiểu điều mỗi người đang gánh giúp cuộc nói chuyện bớt gây tổn thương. Nhưng im lặng kéo dài chỉ để tránh va chạm sẽ khiến vấn đề tiếp tục chi phối nếp nhà."
+    },
+    {
+      "position": 5,
+      "title": "Người quyết việc càng cần nghe người ít tiếng nói",
+      "interpretation": "Kinh nghiệm hoặc vị thế có thể cho bạn trách nhiệm chốt một số việc, nhưng không khiến góc nhìn của bạn đầy đủ. Hãy nghe người sẽ sống với hậu quả của quyết định và kiểm tra điều mình đang giả định. Quyết đoán có lắng nghe tạo trật tự; áp đặt chỉ tạo sự yên lặng tạm thời."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại nếp nhà qua ảnh hưởng nó để lại",
+      "interpretation": "Một quy tắc tồn tại lâu năm chưa chắc còn công bằng hoặc phù hợp. Hãy nhìn cách nó phân chia trách nhiệm, tạo an toàn để lên tiếng và ảnh hưởng đến sự gần gũi giữa người thân. Hiểu điều nếp cũ đã giữ được và đã làm tổn thương giúp gia đình điều chỉnh mà không phủ nhận toàn bộ quá khứ."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.json",
+    "reflectionQuestionId": 10,
+    "editorialVersion": "2.0"
+  }
+}

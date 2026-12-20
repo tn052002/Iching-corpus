@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Quan sát nhịp sống đủ lâu trước khi đổi cách chăm mình",
+    "coreMeaning": "Một ngày nhiều năng lượng hay một đêm ngủ kém chưa nói hết nhịp sống của bạn. Điều đáng quan sát là cách giấc ngủ, vận động, thời gian nghỉ và sức ép thay đổi qua nhiều hoàn cảnh. Nhìn cả khuôn mẫu lẫn lựa chọn của chính mình giúp bạn nhận ra điều nào đang nâng đỡ sinh hoạt và điều nào liên tục làm khả năng hồi phục bị thu hẹp.",
+    "shadow": "Bạn dễ chọn một dấu hiệu nổi bật rồi dùng nó để kết luận về toàn bộ tình trạng của mình. So sánh với người khác hoặc chạy theo một khuôn mẫu lý tưởng càng làm góc nhìn hẹp hơn. Khi quan sát biến thành tự phán xét, bạn có thể tăng thêm sức ép thay vì hiểu nhịp sống thực tế đang cần gì.",
+    "distilledWisdom": "Nhìn một nhịp sống qua thời gian đáng tin hơn phán xét từ một ngày bất thường."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng kết luận từ một ngày khác thường", "interpretation": "Một hôm mệt hơn, ngủ ít hơn hoặc tập luyện tốt hơn thường chịu ảnh hưởng của nhiều điều tạm thời. Dùng khoảnh khắc ấy để đánh giá toàn bộ nếp sống dễ dẫn tới thay đổi quá mức. Hãy nhìn mức năng lượng, nghỉ ngơi và căng thẳng qua đủ nhiều ngày trước khi nhận định điều gì đang lặp lại."},
+    {"position": 2, "title": "Một thước đo không nói hết nhịp sống", "interpretation": "Thời lượng ngủ, số buổi vận động hay mức bận rộn chỉ phản ánh một phần đời sống hằng ngày. Chúng không tự giải thích bạn có hồi phục, thư thái hoặc duy trì được nếp ấy hay không. Nhận ra phần chưa thấy giúp bạn tránh lấy một con số làm khuôn phán xét bản thân."},
+    {"position": 3, "title": "Nhìn lại điều đang bồi sức hoặc rút sức", "interpretation": "Trước khi tăng cường độ, đổi toàn bộ thời khóa biểu hoặc bỏ một nếp đang có, hãy xem điều gì khiến bạn giữ được sự tỉnh táo và điều gì thường làm thời gian nghỉ bị lấn át. Quan sát đời sống thật giúp phân biệt thay đổi cần thiết với phản ứng nhất thời trước cảm giác chưa hài lòng."},
+    {"position": 4, "title": "Nhìn toàn bộ lịch sống trước khi đổi nếp", "interpretation": "Một kế hoạch chăm sóc bản thân hấp dẫn có thể không phù hợp với công việc, trách nhiệm và thời gian hồi phục hiện có. Đừng chỉ nhìn phần hoạt động nổi bật. Khi thấy được cách ăn, ngủ, vận động, nghỉ ngơi và sức ép cùng tác động lên lịch sống, bạn mới biết thay đổi nào có thể duy trì."},
+    {"position": 5, "title": "Đánh giá nếp sống bằng ảnh hưởng thực tế", "interpretation": "Một thời khóa biểu được xây từ ý định tốt vẫn có thể khiến bạn liên tục thiếu thời gian nghỉ hoặc thêm áp lực phải hoàn thành. Điều cần nhìn là sau một thời gian, bạn có giữ được nhịp, có khoảng hồi phục và còn sự linh hoạt hay không. Ý chí không thay thế được phản hồi từ đời sống hằng ngày."},
+    {"position": 6, "title": "Càng kỷ luật càng cần lắng nghe giới hạn", "interpretation": "Khi đã quen giữ một nếp nghiêm ngặt, thành tích và lời khen dễ làm bạn xa khỏi cảm nhận thực tế của mình. Bạn có thể xem mọi điều chỉnh là yếu đuối dù lịch sống không còn cân bằng. Khả năng tự xét giúp kỷ luật phục vụ đời sống thay vì biến thành một chuẩn phải chịu đựng."}
+  ],
+  "source": {"file": "20-phong-dia-quan.json", "reflectionQuestionId": 20, "editorialVersion": "2.0"}
+}

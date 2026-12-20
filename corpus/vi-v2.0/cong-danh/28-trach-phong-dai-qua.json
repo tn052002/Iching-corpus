@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để trách nhiệm lớn hơn nền năng lực đang có",
+    "coreMeaning": "Một vai trò quan trọng có thể đòi hỏi nhiều hơn tay nghề, quyền hạn hoặc sức phối hợp hiện tại của bạn. Tình thế này không được giải quyết bằng cách làm việc quyết liệt hơn mãi. Cần nhìn đúng phần đang chịu tải, củng cố năng lực và phân lại trách nhiệm trước khi nhận thêm. Gánh việc lớn chỉ tạo uy tín khi nền vận hành đủ sức đỡ nó.",
+    "shadow": "Khát vọng chứng minh mình dễ khiến bạn nhận mọi đầu việc, giữ mọi quyết định và xem sự quá tải là dấu hiệu tận tâm. Khi kết quả vẫn xuất hiện, điểm yếu bên dưới càng dễ bị bỏ qua. Đến lúc chất lượng, chữ tín hoặc khả năng phối hợp cùng suy giảm, một chức vị cao hơn cũng không cứu được nền nghề nghiệp đã bị bào mòn.",
+    "distilledWisdom": "Trọng trách chỉ nâng vị thế khi năng lực và cách vận hành cùng chịu được sức nặng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ quyền hạn trước khi nhận việc lớn",
+      "interpretation": "Một trách nhiệm quan trọng cần tiêu chuẩn, quyền quyết định và người hỗ trợ đủ rõ ngay từ đầu. Những điều tưởng nhỏ này ngăn bạn phải chịu trách nhiệm cho kết quả mà mình không có điều kiện tạo ra. Thận trọng trước khi nhận việc bảo vệ cả uy tín lẫn chất lượng công việc."
+    },
+    {
+      "position": 2,
+      "title": "Kinh nghiệm cũ có thể sống lại trong cách làm mới",
+      "interpretation": "Một năng lực từng ít được dùng có thể trở nên hữu ích khi gặp nhu cầu mới, công cụ mới hoặc người cộng tác phù hợp. Giá trị không nằm ở việc quay lại cách cũ nguyên vẹn, mà ở khả năng đưa kinh nghiệm đã có vào một hoàn cảnh mới đủ thực tế để nó tiếp tục phát triển."
+    },
+    {
+      "position": 3,
+      "title": "Ôm thêm trách nhiệm có thể làm gãy uy tín",
+      "interpretation": "Khi chất lượng đã giảm, cam kết thường xuyên trễ hoặc mọi quyết định đều dồn về bạn, nhận thêm việc không còn là can đảm. Đó là dấu hiệu nền làm việc đang chịu quá tải. Cố giữ hình ảnh người gánh được tất cả sẽ khiến một sai sót lớn làm lộ cả hệ thống yếu bên dưới."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố cách vận hành trước khi mở rộng vai trò",
+      "interpretation": "Thêm người, trao quyền hoặc sửa quy trình có thể giúp bạn gánh trách nhiệm lớn hơn. Nhưng nền mới chỉ vững khi phạm vi công việc cũng được giới hạn rõ. Nếu vừa củng cố vừa tiếp tục nhận mọi mục tiêu, sức chịu tải tăng thêm sẽ nhanh chóng bị tiêu hết."
+    },
+    {
+      "position": 5,
+      "title": "Chức danh mới không sửa được nền nghề nghiệp yếu",
+      "interpretation": "Một lần được khen, một dự án nổi bật hoặc chức vị mới có thể tạo cảm giác sự nghiệp đã hồi phục. Nếu năng lực cốt lõi, quan hệ làm việc và cách chịu trách nhiệm chưa đổi, đó chỉ là vẻ khởi sắc bên ngoài. Hãy nhìn vào khả năng duy trì chất lượng sau khi sự chú ý qua đi."
+    },
+    {
+      "position": 6,
+      "title": "Hy sinh đến kiệt sức không phải chuẩn nghề nghiệp",
+      "interpretation": "Có lúc bạn chấp nhận phần khó để bảo vệ công việc chung, dù biết mình sẽ chịu thiệt. Lựa chọn ấy có thể đáng trọng mà vẫn gây tổn thất thật. Một môi trường chỉ vận hành nhờ bạn liên tục bỏ sức quá mức đang che giấu vấn đề trách nhiệm, không chứng minh giá trị nghề nghiệp của bạn."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "2.0"
+  }
+}

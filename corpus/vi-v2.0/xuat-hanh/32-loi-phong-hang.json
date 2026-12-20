@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ mục đích khi hành trình buộc phải đổi cách",
+    "coreMeaning": "Đi xa, chuyển chỗ ở hoặc bắt đầu tại nơi mới đòi hỏi một nhịp đủ ổn định để bạn hiểu đường đi, nếp sống và trách nhiệm ở nơi đến. Mục đích cùng những nhu cầu thiết yếu cần được giữ rõ, còn lộ trình, chỗ ở và cách hòa nhập phải có chỗ điều chỉnh. Bền bỉ không phải bám một kế hoạch khi thực tế đã khác.",
+    "shadow": "Háo hức ban đầu dễ biến một nơi mới thành cam kết dài hạn trước khi đời sống thực được hiểu. Ngược lại, liên tục đổi điểm đến, chỗ ở hoặc lịch trình vì bất an không cho bạn cơ hội ổn định. Cố đi tiếp sai hướng và đổi hướng vô cớ đều làm hành trình hao sức.",
+    "distilledWisdom": "Hành trình bền khi mục đích còn rõ, còn lộ trình biết đổi theo đời sống thực."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nơi mới cần thời gian để thành chỗ sống",
+      "interpretation": "Một chuyến thăm thuận lợi hoặc vài ngày đầu dễ chịu chưa cho biết bạn có thể duy trì đời sống tại nơi mới ra sao. Quyết định gắn bó dài hạn quá sớm bỏ qua nhịp sinh hoạt, nghĩa vụ và khả năng tự lo. Sự ổn định hình thành khi trải nghiệm thường ngày được nhìn đủ lâu, không chỉ qua ấn tượng ban đầu."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nhu cầu thiết yếu, linh hoạt đường đi",
+      "interpretation": "Khi thời tiết, lịch trình hoặc điều kiện nơi đến đổi, lộ trình và chỗ dừng có thể phải điều chỉnh. Bám kế hoạch cũ chỉ để đi đúng dự kiến dễ làm mất phần nghỉ và nguồn lực cần thiết. Đổi đường có trách nhiệm vẫn giữ rõ mục đích, nghĩa vụ và nhu cầu sinh hoạt của người liên quan."
+    },
+    {
+      "position": 3,
+      "title": "Thay lịch thất thường làm người đi cùng mất tin",
+      "interpretation": "Liên tục đổi giờ, điểm đến hoặc phần đã hứa tự lo khiến người đồng hành và người chờ ở nơi đến không thể sắp xếp phần của họ. Một thay đổi vì điều kiện thật là cần thiết, nhưng phải được báo rõ. Sự nhất quán trong trách nhiệm giữ hành trình có thể thích nghi mà không trở thành hỗn loạn."
+    },
+    {
+      "position": 4,
+      "title": "Đi mãi không làm một lộ trình sai trở nên đúng",
+      "interpretation": "Một tuyến đường, chỗ ở hoặc nơi đến không còn đáp ứng mục đích sẽ không phù hợp hơn chỉ vì bạn đã đi xa. Bám tiếp để bảo vệ quyết định cũ làm thời gian và nguồn lực hao thêm. Bền bỉ không ngăn bạn dừng, đổi chặng hoặc chọn nơi khác khi thực tế cho thấy nền ban đầu đã sai."
+    },
+    {
+      "position": 5,
+      "title": "Đi cùng người khác đòi hỏi trách nhiệm khác đi một mình",
+      "interpretation": "Khi đi một mình, bạn tự quyết và tự gánh phần lớn hệ quả. Khi đi cùng hoặc chuyển đến nơi có người liên quan, lịch trình, chỗ ở và thay đổi lớn cần được nói rõ với họ. Một cách quyết định cho mọi hành trình dễ thành lệ thuộc hoặc áp đặt. Tự chủ phải đi cùng trách nhiệm phù hợp."
+    },
+    {
+      "position": 6,
+      "title": "Đừng liên tục chuyển chỗ chỉ vì chưa thấy yên",
+      "interpretation": "Bất an ở nơi mới dễ khiến mỗi khó khăn trở thành lý do đổi chỗ ở, đổi lịch hoặc lên đường lần nữa. Chuyển động liên tục có thể trì hoãn việc học nếp sống và xây quan hệ cần thiết tại nơi đến. Một khoảng đủ ổn định giúp bạn nhận ra điều thật sự không phù hợp, thay vì để cảm giác lạ lẫm quyết định."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "2.0"
+  }
+}

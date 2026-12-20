@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt quá tải, giữ khoảng hồi phục vừa có",
+    "coreMeaning": "Khi một giai đoạn bận rộn vừa qua, khoảng nhẹ mới có cần được dùng để đưa ngủ, nghỉ, ăn uống và vận động trở lại nhịp có thể duy trì. Nhìn lại điều từng liên tục đẩy lịch sống quá sức, rồi bớt đúng phần ấy. Sự giải tỏa có giá trị khi cơ thể và tinh thần không phải lập tức gánh một vòng căng thẳng mới.",
+    "shadow": "Vừa thấy dễ chịu hơn, bạn dễ xem mình đã hồi phục hoàn toàn và lấp kín thời gian bằng mục tiêu mới. Nếu cách nhận việc, nghỉ ngơi hoặc đặt kỳ vọng vẫn giữ nguyên, khoảng nhẹ sẽ nhanh chóng bị tiêu hết mà không tạo được nền sống ổn định.",
+    "distilledWisdom": "Khoảng hồi phục chỉ bền khi bạn không lập tức dùng nó để cố thêm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Vừa bớt mệt, đừng vội tăng cường độ",
+      "interpretation": "Sau một đợt quá tải, thêm ngay mục tiêu vận động, công việc hoặc sinh hoạt dày đặc dễ làm mất khoảng hồi phục vừa có. Giữ nhịp ngủ, nghỉ và hoạt động ở mức thực tế trước. Sự ổn định bình thường đáng giá hơn một lần cố sức để chứng minh mình đã trở lại."
+    },
+    {
+      "position": 2,
+      "title": "Nhìn đúng phần nếp sống đang gây quá tải",
+      "interpretation": "Lịch làm việc, thời gian nghỉ bị xâm lấn hoặc cách phân việc thiếu công bằng có thể là phần gây sức ép rõ nhất. Dựa vào điều quan sát được để sắp xếp lại, không tự gán một nguyên nhân y khoa từ quẻ. Tháo đúng nguồn quá tải hữu ích hơn thay đổi mọi thứ cùng lúc."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng kỷ luật để phủ nhận giới hạn",
+      "interpretation": "Một hình ảnh khỏe, bền bỉ hoặc năng suất không cho phép bạn xem nhu cầu nghỉ ngơi là đặc quyền mình có thể bỏ qua. Khi mức đòi hỏi vượt khả năng duy trì, kỷ luật trở thành sức ép. Giá trị của nếp sống nằm ở việc nó nâng đỡ bạn, không ở vẻ cứng rắn."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ một ràng buộc để nhận được hỗ trợ thật",
+      "interpretation": "Thói quen tự nhận mọi việc, giữ lịch kín hoặc ngại nói mình cần khoảng nghỉ có thể cản người khác chia sẻ trách nhiệm. Buông một ràng buộc nhỏ mở chỗ cho sự hỗ trợ đáng tin. Giảm tải không phải giao hết việc, mà là ngừng bảo vệ một cách sống đang làm mình kiệt sức."
+    },
+    {
+      "position": 5,
+      "title": "Tự đổi nhịp trước khi đòi hoàn cảnh đổi",
+      "interpretation": "Bạn khó bảo vệ thời gian nghỉ nếu chính mình vẫn nhận thêm việc, phá ranh giới hoặc dùng khoảng trống để làm tiếp. Hãy sửa phần lựa chọn thuộc quyền mình và giữ nó nhất quán. Một nếp mới được chứng minh bằng khả năng duy trì, không bằng lời hứa sẽ biết giữ sức."
+    },
+    {
+      "position": 6,
+      "title": "Giải quyết nốt sức ép còn lặp lại trong lịch",
+      "interpretation": "Một nghĩa vụ chưa phân, một khoảng nghỉ liên tục bị lấy mất hoặc một kỳ vọng chưa nói rõ có thể đưa lịch sống trở lại quá tải. Hãy xử lý đúng phần còn gây sức ép và tìm hỗ trợ phù hợp khi cần. Mục tiêu là nếp sống rõ ràng hơn, không phải kiểm soát mọi biến động."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "2.0"
+  }
+}

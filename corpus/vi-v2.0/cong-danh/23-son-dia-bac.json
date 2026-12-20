@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ năng lực cốt lõi khi vị thế đang lung lay",
+    "coreMeaning": "Một vai trò, đội ngũ hay cách làm từng nâng đỡ bạn có thể dần mất hiệu lực. Khi dấu hiệu xuống cấp xuất hiện, cần phân biệt chức danh và thói quen cũ với phần thật sự tạo nên uy tín: năng lực, trách nhiệm và kết quả kiểm chứng được. Bảo vệ phần cốt lõi ấy quan trọng hơn việc cố giữ nguyên mọi vị trí.",
+    "shadow": "Nỗi sợ mất chỗ đứng dễ khiến bạn che giấu vấn đề, bám vào quyền hạn hoặc tiếp tục bảo vệ một cơ chế đã làm chất lượng suy giảm. Càng cố giữ hình thức nghề nghiệp không còn nền tảng, bạn càng tiêu hao chính uy tín và khả năng tạo dựng chặng tiếp theo.",
+    "distilledWisdom": "Giữ năng lực và chữ tín trước khi cố giữ một vị trí đã mất nền."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhìn lại điều đang âm thầm nâng đỡ uy tín",
+      "interpretation": "Tiêu chuẩn nghề, tay nghề và những cam kết được giữ đúng thường ít được chú ý khi công việc còn thuận. Khi một trong các nền ấy liên tục bị xem nhẹ, kết quả phía trên sớm muộn cũng lung lay. Sửa từ phần căn bản trước khi tìm cách bảo vệ hình ảnh hay chức danh."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để sự dễ dãi thành cách làm chung",
+      "interpretation": "Một lần bỏ qua chất lượng hoặc đẩy trách nhiệm chưa làm hỏng cả tập thể. Nhưng khi điều đó lặp lại mà không được gọi đúng tên, ngoại lệ sẽ thành chuẩn mới. Uy tín nghề nghiệp suy giảm từng lớp khi mọi người quen với việc kết quả yếu vẫn được chấp nhận."
+    },
+    {
+      "position": 3,
+      "title": "Tách mình khỏi cách làm đang xuống cấp",
+      "interpretation": "Môi trường chung có thể quen với việc giấu lỗi, nhận công hoặc hạ tiêu chuẩn để dễ hoàn thành. Số đông không làm cách ấy trở nên đúng. Giữ bằng chứng, nói rõ phần trách nhiệm và từ chối tham gia sai lệch giúp bạn bảo vệ nền nghề nghiệp của mình."
+    },
+    {
+      "position": 4,
+      "title": "Kết quả đã sa sút thì phải nhìn thẳng",
+      "interpretation": "Khi chất lượng, sự tín nhiệm hoặc khả năng hoàn thành trách nhiệm đã bị ảnh hưởng, trấn an bằng lời không còn đủ. Cần thừa nhận phạm vi tổn thất và điều mình thực sự còn làm được. Phủ nhận chỉ khiến một vấn đề nghề nghiệp tiến gần hơn đến phần danh dự cá nhân."
+    },
+    {
+      "position": 5,
+      "title": "Sắp xếp lại vai trò vì công việc chung",
+      "interpretation": "Khi nguồn lực thu hẹp, phân lại trách nhiệm có thể ngăn tổn thất lan rộng. Việc này phải dựa trên năng lực, mức tải và nhu cầu thật của công việc, không chỉ bảo vệ người có vị thế. Trật tự mới chỉ vững khi người chịu tác động được đối xử công bằng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ tay nghề khi một vai trò kết thúc",
+      "interpretation": "Một chức danh, dự án hoặc cách tổ chức có thể đã hoàn thành vai trò và không còn đáng cứu. Điều cần mang sang chặng sau là năng lực, chữ tín và bài học đã được trả giá. Buông hình thức cũ không xóa thành quả nếu phần có sức sống vẫn được giữ lại."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "2.0"
+  }
+}

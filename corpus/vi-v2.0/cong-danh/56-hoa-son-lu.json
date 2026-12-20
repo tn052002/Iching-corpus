@@ -1,0 +1,23 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ uy tín khi chỗ đứng nghề nghiệp chưa vững",
+    "coreMeaning": "Khi mới nhận vai trò, đổi môi trường hoặc làm việc trong một vị thế còn tạm thời, bạn chưa thể dựa vào uy tín cũ để được tin cậy. Hiểu cách công việc vận hành, tôn trọng người đang nâng đỡ nó và giữ lời trong phần mình đảm nhận sẽ tạo chỗ đứng thực. Lúc chưa có nền vững, cách bạn thích nghi quan trọng không kém năng lực chuyên môn.",
+    "shadow": "Nóng lòng chứng minh mình dễ khiến bạn tranh hơn thua vì chuyện nhỏ, phê phán điều chưa hiểu hoặc thay đổi cách làm trước khi biết nó đang bảo vệ điều gì. Một màn thể hiện mạnh có thể gây chú ý, nhưng thái độ xem nhẹ đồng nghiệp và nền tảng sẵn có sẽ làm vị thế vốn chưa ổn định càng mong manh.",
+    "distilledWisdom": "Chỗ đứng chưa vững, cách bạn cư xử nói nhiều hơn chức danh đang có."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng để va chạm nhỏ làm hỏng chỗ đứng", "interpretation": "Ở môi trường mới, một lời góp ý, cách giao việc lạ hoặc sự bất tiện dễ bị hiểu thành xem thường. Nếu phản ứng với mọi chuyện để bảo vệ vị thế, bạn sẽ tiêu hao uy tín vào những cuộc hơn thua không cần thiết. Phân biệt điều ảnh hưởng tiêu chuẩn nghề với điều chỉ cần thời gian thích nghi."},
+    {"position": 2, "title": "Giữ phạm vi rõ và tìm người đáng tin", "interpretation": "Một vai trò còn mới cần phạm vi trách nhiệm đủ rõ, nguồn lực thiết yếu và người có thể nói thật về cách công việc đang vận hành. Những điểm tựa ấy giúp bạn làm được việc trước khi có ảnh hưởng rộng. Lòng tin nghề nghiệp được tạo qua cam kết được giữ, không qua việc kết thân thật nhanh."},
+    {"position": 3, "title": "Đừng phá cách làm đang nâng đỡ công việc", "interpretation": "Nóng lòng tạo dấu ấn có thể khiến bạn gạt bỏ quy trình, quan hệ hoặc kinh nghiệm của người đã giữ công việc chạy ổn. Thay đổi mà chưa hiểu nền tảng dễ làm mất cả sự hỗ trợ lẫn khả năng thực hiện. Muốn sửa điều cũ, trước hết phải biết nó đang phục vụ ai và ngăn rủi ro nào."},
+    {"position": 4, "title": "Có chức danh chưa chắc đã có chỗ thuộc về", "interpretation": "Bạn có thể đã có vai trò, công cụ và điều kiện làm việc nhưng vẫn thấy mình đứng ngoài những quyết định quan trọng. Sự bất an ấy không tự chứng minh lựa chọn sai; nó cho thấy vị thế chính thức và cảm giác có ý nghĩa là hai việc khác nhau. Hãy nhìn điều còn thiếu trước khi chỉ đòi thêm quyền hạn."},
+    {"position": 5, "title": "Chấp nhận phần học lại để tạo giá trị lớn hơn", "interpretation": "Bước vào môi trường mới thường đòi hỏi thêm thời gian, nhận việc ít nổi bật hoặc bỏ một phần tiện nghi nghề nghiệp cũ. Đánh đổi ấy có ý nghĩa khi nó giúp bạn hiểu việc và tạo kết quả thật, đồng thời vẫn có giới hạn rõ. Không phải mọi thiệt thòi đều đáng chịu chỉ để được công nhận."},
+    {"position": 6, "title": "Đừng để lời khen sớm làm mất người nâng đỡ", "interpretation": "Một kết quả ban đầu dễ khiến bạn tin rằng mình đã hiểu toàn bộ môi trường và không còn cần góp ý. Nếu xem nhẹ đồng nghiệp, phá cầu nối hoặc dùng thành công để biện minh cho thái độ kiêu căng, chỗ đứng mới sẽ mất nền. Uy tín non trẻ không chịu được lâu sự tự mãn."}
+  ],
+  "source": {"file": "56-hoa-son-lu.json", "reflectionQuestionId": 56, "editorialVersion": "2.0"}
+}

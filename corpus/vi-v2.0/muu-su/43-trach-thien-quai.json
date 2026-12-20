@@ -1,0 +1,51 @@
+{
+  "number": 43,
+  "name": "Trạch Thiên Quải",
+  "shortName": "Quải",
+  "chineseName": "夬",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Loại bỏ điểm nghẽn mà không đốt cả dự định",
+    "coreMeaning": "Khi một giả định sai, phạm vi thừa hay cách phối hợp đã giữ dự định ở thế bế tắc, thêm thời gian không còn giải quyết được vấn đề. Cần nói rõ điều phải dừng, thay hoặc tách khỏi kế hoạch rồi chịu trách nhiệm cho hệ quả. Quyết đoán đúng nhắm vào điểm nghẽn để việc còn giá trị tiếp tục, không phá toàn bộ chỉ vì thất vọng.",
+    "shadow": "Áp lực kéo dài dễ khiến bạn muốn đổi mọi thứ, loại người phản đối hoặc công bố một bước ngoặt trước khi có nền thực hiện. Hành động mạnh tạo cảm giác tiến lên nhưng có thể làm mất dữ liệu, nguồn lực và quan hệ vẫn cần. Cực đoan thường biến một điểm sai thành tổn thất cho cả dự định.",
+    "distilledWisdom": "Dứt khoát là bỏ đúng điểm nghẽn và giữ lại phần còn tạo được giá trị."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đủ điều kiện, đừng mở bước quyết định",
+      "interpretation": "Ý chí thoát bế tắc không thay thế được nguồn lực, quyền quyết và khả năng triển khai. Nếu bắt đầu một bước lớn khi nền chưa có, thất bại sẽ che khuất cả vấn đề bạn muốn giải quyết. Làm rõ điều kiện tối thiểu và phần mình gánh được trước khi chuyển dự định sang hướng khó quay lại."
+    },
+    {
+      "position": 2,
+      "title": "Chuẩn bị phương án để không bị rủi ro dắt đi",
+      "interpretation": "Một dự định có điểm đáng lo không cần lập tức bị hủy bỏ. Khi đã nhận diện giả định yếu, nguồn lực thiếu và giới hạn dừng, bạn có thể theo dõi tỉnh táo hơn. Cảnh giác giúp chuẩn bị lựa chọn thay thế; hoảng sợ khiến kế hoạch đổi liên tục theo từng tín hiệu chưa được kiểm chứng."
+    },
+    {
+      "position": 3,
+      "title": "Giữ quyết định cần thiết mà không phô trương",
+      "interpretation": "Có lúc phải bỏ một phần kế hoạch hoặc từ chối một hướng được nhiều người ưa thích. Không cần công bố quyết định như màn chứng minh ai nhìn xa hơn. Nêu căn cứ, giữ phần trách nhiệm của mình và để kết quả được kiểm chứng; sự vững vàng không cần hạ thấp người chưa đồng ý."
+    },
+    {
+      "position": 4,
+      "title": "Phản biện đúng phải làm kế hoạch được sửa",
+      "interpretation": "Một cộng sự có thể thấy điểm mù trong phương án bạn đang bảo vệ. Nếu mọi cảnh báo đều bị xem là thiếu cam kết, dự định sẽ mất cơ hội tránh tổn thất. Nghe phần có căn cứ và điều chỉnh phạm vi, thứ tự hoặc cách phối hợp giúp quyết đoán dựa trên thực tế thay vì cái tôi."
+    },
+    {
+      "position": 5,
+      "title": "Cắt điểm sai bằng nguyên tắc và trách nhiệm",
+      "interpretation": "Khi có quyền dừng một hạng mục, đổi người phụ trách hoặc thu hẹp phạm vi, hãy làm rõ tiêu chí và hệ quả với người liên quan. Đừng dùng áp lực để loại bỏ tiếng nói bất tiện. Một quyết định mạnh chỉ chính đáng khi bảo vệ mục tiêu chung và không đẩy trách nhiệm sang người khác."
+    },
+    {
+      "position": 6,
+      "title": "Điểm nghẽn bị lờ đi sẽ kéo thêm phần lệ thuộc",
+      "interpretation": "Một giả định không được kiểm chứng hay quyền quyết mơ hồ càng kéo dài càng khiến nguồn lực và công việc khác phụ thuộc vào nó. Khi đó việc sửa phải tháo nhiều mối ràng buộc hơn. Nhận diện sớm giúp dự định còn đủ khoảng để thay hướng mà không đánh mất mọi phần đã làm được."
+    }
+  ],
+  "source": {
+    "file": "43-trach-thien-quai.json",
+    "reflectionQuestionId": 43,
+    "editorialVersion": "2.0"
+  }
+}

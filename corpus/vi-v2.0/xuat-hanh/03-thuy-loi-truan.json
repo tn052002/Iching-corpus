@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tạo chỗ đứng giữa một nơi chốn còn xa lạ",
+    "coreMeaning": "Một chuyến đi dài, lần chuyển chỗ ở hay khởi đầu tại nơi mới thường đi cùng thiếu thông tin, nếp sinh hoạt đảo lộn và cảm giác chưa thuộc về. Những bất tiện đầu tiên chưa đủ nói rằng bạn nên quay lại. Chúng chỉ ra phần cần chuẩn bị: hành trình, giấy tờ, chỗ ở, người liên hệ và cách hòa nhập với môi trường thực tế.",
+    "shadow": "Mong thoát khỏi nơi cũ có thể khiến bạn nhận lời đi trước khi hiểu nơi đến, còn vài trục trặc ban đầu dễ làm bạn kết luận mọi thứ đã sai. Nguy hiểm hơn là tiếp tục một hành trình chỉ vì đã đi quá xa. Mỗi bước nên làm điều kiện ở nơi mới rõ hơn, không làm bạn phụ thuộc vào hy vọng.",
+    "distilledWisdom": "Nơi mới cần được hiểu bằng trải nghiệm và chuẩn bị, không bằng tưởng tượng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chuẩn bị chỗ đứng trước khi thúc mình đi nhanh",
+      "interpretation": "Khi lộ trình, giấy tờ, nơi ở hoặc điểm liên hệ còn mơ hồ, tốc độ không giải quyết được sự thiếu nền. Làm rõ những điều thiết yếu giúp chuyến đi có điểm tựa và giảm việc phải quyết trong lúc rối. Chậm ở bước đầu có thể là cách giữ sức cho quãng thích nghi dài hơn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chuyển đi chỉ vì nơi cũ đang bế tắc",
+      "interpretation": "Một lời mời hoặc điểm đến xuất hiện lúc bạn muốn thoát khỏi hoàn cảnh hiện tại dễ mang vẻ cứu cánh. Hãy nhìn vào điều kiện sống, nghĩa vụ và quyền lựa chọn sau khi đến nơi. Rời đi vì có hướng rõ khác với rời đi chỉ để né một khó khăn chưa được hiểu."
+    },
+    {
+      "position": 3,
+      "title": "Nơi càng lạ càng cần thông tin đáng tin",
+      "interpretation": "Nếu chưa hiểu cách đi lại, sinh hoạt, quy định hay những người mình sẽ phụ thuộc, tiến sâu chỉ bằng phỏng đoán làm rủi ro và chi phí tăng lên. Dừng để kiểm chứng thông tin hoặc tìm người hiểu địa bàn. Sự tự tin không thay thế được hiểu biết về nơi đến."
+    },
+    {
+      "position": 4,
+      "title": "Một người tại chỗ có thể giúp bạn bắt nhịp",
+      "interpretation": "Người quen địa phương, cộng đồng phù hợp hoặc đầu mối đáng tin có thể giúp bạn hiểu những điều bản đồ và mô tả không nói hết. Sự hỗ trợ tốt mở đường cho bạn tự xoay xở, không buộc bạn lệ thuộc. Hãy phân biệt người cung cấp thông tin với người muốn quyết thay hành trình."
+    },
+    {
+      "position": 5,
+      "title": "Làm quen từng phần trước khi đặt cược toàn bộ",
+      "interpretation": "Một lần lưu trú ngắn, một chặng đi vừa sức hoặc khoảng thời gian thử nếp sống mới có thể cho bạn dữ liệu thật về nơi đến. Trải nghiệm nhỏ giúp thấy chi phí, nhịp sống và khả năng hòa nhập trước một cam kết lớn. Không phải thay đổi nơi chốn nào cũng cần diễn ra trong một bước."
+    },
+    {
+      "position": 6,
+      "title": "Đã đi xa vẫn có quyền đổi lộ trình",
+      "interpretation": "Nếu điểm đến không còn phù hợp, điều kiện cốt lõi đã khác hoặc cùng một trở ngại cứ làm hành trình bế tắc, quãng đường đã qua không bắt bạn tiếp tục. Hãy đánh giá từ nơi đang đứng và phần lực còn lại. Đổi tuyến, đổi kế hoạch hoặc quay về đều cần dựa trên thực tế hiện tại."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "2.0"
+  }
+}

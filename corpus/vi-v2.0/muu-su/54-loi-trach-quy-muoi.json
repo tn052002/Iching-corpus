@@ -1,0 +1,23 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng bước vào dự định khi vai trò còn chưa rõ",
+    "coreMeaning": "Một ý tưởng hấp dẫn hoặc lời mời cộng tác dễ khiến bạn bắt tay làm trước khi hiểu mục tiêu, quyền quyết định và phần trách nhiệm của mỗi người. Sự hào hứng giúp việc khởi động, nhưng điều kiện triển khai mới quyết định dự định có đứng được hay không. Một vai trò nhỏ mà rõ còn hữu ích hơn vị trí lớn chỉ tồn tại trong lời nói.",
+    "shadow": "Sợ bỏ lỡ dễ khiến bạn chấp nhận kế hoạch mơ hồ, cam kết quá sớm hoặc nhường hết quyền lựa chọn để được tham gia. Khi mong muốn dự định thành hình lấn át việc kiểm chứng, bạn có thể bị giữ trong một vai trò không đủ điều kiện tạo ra kết quả.",
+    "distilledWisdom": "Chỉ bắt tay làm khi mục tiêu, quyền quyết định và phần phải gánh đã đủ rõ."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vai trò nhỏ nhưng rõ vẫn giúp việc tiến lên", "interpretation": "Bạn chưa cần nắm toàn bộ dự định mới tạo được giá trị. Nhận một phần việc vừa sức, xác định đầu ra và làm rõ điều gì không thuộc quyền mình giúp nhóm có căn cứ để đi tiếp. Phạm vi giới hạn là nền thử tốt nếu nó cho thấy năng lực và cách phối hợp thực tế."},
+    {"position": 2, "title": "Chưa thấy toàn cảnh, đừng bỏ tiêu chí quyết định", "interpretation": "Kế hoạch ban đầu thường chưa cho thấy hết chi phí, người bị ảnh hưởng và các ràng buộc phía sau. Trong lúc thông tin còn thiếu, giữ tiêu chí về giá trị, nguồn lực và giới hạn giúp bạn không bị cuốn theo sự hào hứng. Dự định vẫn có thể mở, nhưng lựa chọn không nên mù."},
+    {"position": 3, "title": "Đừng giành phần bằng cách nhận mọi rủi ro", "interpretation": "Nóng lòng được tham gia dễ khiến bạn nhận trách nhiệm không có quyền tương ứng, hoặc chấp nhận điều kiện mà người khác không cùng gánh. Một vị trí đạt được bằng cách ôm phần bất lợi sẽ làm dự định lệch ngay từ nền. Cần sự phù hợp giữa quyền quyết định, nguồn lực và trách nhiệm."},
+    {"position": 4, "title": "Chậm khởi động còn hơn cam kết khi chưa rõ", "interpretation": "Áp lực ra mắt hoặc bắt kịp người khác có thể khiến nhóm xem mọi câu hỏi là trì hoãn. Dành thời gian làm rõ giả định, người cùng làm và điều kiện tối thiểu giúp phân biệt chuẩn bị với sợ hành động. Khi nền chưa đủ, lùi mốc có trách nhiệm hơn khởi động bằng lời hứa rỗng."},
+    {"position": 5, "title": "Giá trị thật quan trọng hơn màn ra mắt đẹp", "interpretation": "Một dự định không cần hình ảnh lớn để chứng minh nó đáng làm. Dấu hiệu có thực chất nằm ở vấn đề được giải quyết, người liên quan hiểu phần mình và nguồn lực đủ cho bước tiếp theo. Hình thức nên phục vụ việc triển khai, không được dùng để che phần cốt lõi còn trống."},
+    {"position": 6, "title": "Kế hoạch đủ giấy tờ vẫn có thể rỗng", "interpretation": "Tên dự án, lịch họp và văn bản phân công không tạo ra tiến triển nếu không ai thực sự gánh đầu ra. Khi hình thức vận hành còn nguyên nhưng cam kết đã mất, tiếp tục tổ chức thêm chỉ kéo dài sự giả tạo. Một dự định sống bằng hành động có trách nhiệm, không bằng dấu hiệu bận rộn."}
+  ],
+  "source": {"file": "54-loi-trach-quy-muoi.json", "reflectionQuestionId": 54, "editorialVersion": "2.0"}
+}

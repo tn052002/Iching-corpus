@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Còn nhiều sức không có nghĩa phải dùng đến giới hạn",
+    "coreMeaning": "Một giai đoạn tràn năng lượng hoặc khả năng chịu tải tốt hơn cho phép bạn vận động, làm việc và theo đuổi nếp sống nhiều đòi hỏi hơn. Nhưng sức khỏe không được bảo vệ bằng việc dùng hết sức mỗi ngày. Năng lực thể chất và tinh thần cần đi cùng giờ nghỉ, nhịp tăng phù hợp và quyền dừng khi điều kiện đổi. Có thể cố thêm không đồng nghĩa cơ thể và lịch sống cần điều đó.",
+    "shadow": "Khi quen được khen là bền bỉ, bạn dễ biến việc chịu được nhiều thành tiêu chuẩn giá trị. Lịch kín, cường độ cao và thói quen vượt giới hạn có thể che mất nhu cầu nghỉ ngơi rất bình thường. Sự hiếu thắng với chính mình làm nếp sống phụ thuộc vào những lần gắng sức thay vì một nhịp có thể duy trì.",
+    "distilledWisdom": "Giữ sức mạnh lâu dài bắt đầu từ việc không dùng nó để tự áp đảo mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một ngày sung sức chưa chứng minh được sức bền",
+      "interpretation": "Cảm giác khỏe và hứng khởi dễ khiến bạn tăng ngay khối lượng vận động, công việc hoặc cam kết. Khi nhịp mới chưa được kiểm chứng qua nhiều ngày, tăng quá nhanh làm lịch sống mất khoảng điều chỉnh. Hãy để khả năng duy trì được nhìn thấy rõ trước khi lấy một lúc nhiều sức làm chuẩn cho mọi ngày."
+    },
+    {
+      "position": 2,
+      "title": "Sức bền đáng tin luôn đi cùng tự chủ",
+      "interpretation": "Bạn không cần thức lâu hơn, làm nhiều hơn hoặc chịu áp lực giỏi hơn người khác để chứng minh mình mạnh. Giữ giờ ngủ, bữa ăn, vận động và khoảng nghỉ trong một nhịp có thể lặp lại giúp sức lực phục vụ đời sống. Tự giới hạn cường độ là một phần của sức bền, không phải dấu hiệu thiếu quyết tâm."
+    },
+    {
+      "position": 3,
+      "title": "Cố xuyên qua mọi mệt mỏi sẽ làm nhịp sống mắc kẹt",
+      "interpretation": "Khi mỗi dấu hiệu cần nghỉ đều bị xem là thứ phải thắng, bạn dễ dùng thêm ý chí để giữ một lịch đã quá chật. Càng cố, việc nghỉ càng mang cảm giác thất bại và nhịp sống càng khó điều chỉnh. Hãy phân biệt khó chịu tạm thời với một cách sắp xếp đang liên tục lấy mất khoảng hồi phục."
+    },
+    {
+      "position": 4,
+      "title": "Nền nghỉ vững mới đỡ được cường độ lớn",
+      "interpretation": "Khi giờ nghỉ tương đối ổn, sinh hoạt có nhịp và mức vận động đã tăng dần đủ lâu, bạn có thể nhận một thử thách lớn hơn mà không cần đột ngột phá toàn bộ lịch sống. Sức mạnh đúng hướng dựa trên nền nâng đỡ. Cường độ chỉ đáng tăng khi phần hồi phục vẫn còn chỗ đứng rõ ràng."
+    },
+    {
+      "position": 5,
+      "title": "Bỏ cuộc đua cường độ để giữ nếp bền",
+      "interpretation": "Giảm một mục tiêu, bớt so sánh hoặc dừng việc luôn phải vượt thành tích cũ có thể giữ được thói quen quan trọng hơn. Bạn không mất đi sự mạnh mẽ khi chọn một mức vừa sức với lịch hiện tại. Buông hiếu thắng giúp vận động, nghỉ ngơi và công việc trở lại thành những phần hỗ trợ nhau thay vì tranh giành sức lực."
+    },
+    {
+      "position": 6,
+      "title": "Lịch sống cứng nhắc sẽ giữ bạn trong thế quá sức",
+      "interpretation": "Một kế hoạch từng phù hợp có thể trở thành điểm kẹt khi công việc, giấc ngủ hoặc trách nhiệm đã đổi. Cố giữ nguyên cường độ chỉ để không phá chuỗi thành tích làm bạn mất quyền thích nghi. Dừng cưỡng ép, nhìn lại khả năng hiện tại và đổi nhịp là cách dùng sự sáng suốt thay cho sức chịu đựng."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "2.0"
+  }
+}

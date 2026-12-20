@@ -1,0 +1,23 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Uy tín nghề nghiệp bắt đầu từ cách bạn giữ trách nhiệm hằng ngày",
+    "coreMeaning": "Một tập thể ổn định không chỉ nhờ năng lực riêng của từng người, mà còn nhờ kỳ vọng rõ, trách nhiệm được giữ và cách cư xử nhất quán. Điều bạn đòi hỏi ở đồng nghiệp chỉ có sức nặng khi chính bạn cũng sống theo chuẩn ấy. Hãy làm rõ phần việc, giữ lời trong việc thường ngày và dùng ảnh hưởng để người khác làm tốt hơn, thay vì dựa vào chức vị để buộc họ phục tùng.",
+    "shadow": "Danh nghĩa kỷ luật dễ che một môi trường khắt khe, nơi người có quyền đòi hỏi nhiều nhưng không tự chịu cùng tiêu chuẩn. Chiều ngược lại, ngại va chạm có thể khiến trách nhiệm bị bỏ trống và sai lệch lặp lại. Cả kiểm soát lẫn dễ dãi đều làm uy tín chung suy yếu.",
+    "distilledWisdom": "Chuẩn nghề nghiệp đáng tin là chuẩn được người có trách nhiệm sống trước khi yêu cầu người khác làm theo."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Làm rõ trách nhiệm trước khi bất đồng thành nếp", "interpretation": "Một vai trò mới hoặc nhóm mới cần biết ai quyết định, ai thực hiện và tiêu chuẩn nào được dùng. Nếu những kỳ vọng ấy chỉ xuất hiện sau khi có lỗi, trách nhiệm dễ biến thành đổ lỗi. Quy tắc rõ từ đầu bảo vệ sự phối hợp, miễn là chúng áp dụng công bằng cho cả người đặt ra chúng."},
+    {"position": 2, "title": "Giữ đều những việc ít được chú ý", "interpretation": "Uy tín không chỉ đến từ lúc xử lý việc lớn. Nó còn được tạo bởi những cam kết nhỏ, phần bàn giao và việc hỗ trợ người khác mà bạn làm đều đặn. Khi công việc nền bị xem nhẹ, tập thể phải trả giá bằng sự chậm trễ và mất lòng tin dù thành tích bề nổi vẫn đẹp."},
+    {"position": 3, "title": "Giữ tiêu chuẩn mà không dùng áp lực để cai quản", "interpretation": "Buông lỏng khiến trách nhiệm thành tùy chọn, nhưng quản lý bằng sợ hãi chỉ tạo sự tuân thủ bề mặt. Phản hồi cần gọi đúng sai lệch, nêu hậu quả và mở đường sửa việc. Kỷ luật nghề nghiệp có giá trị khi làm năng lực trưởng thành, không phải khi củng cố quyền lực của một người."},
+    {"position": 4, "title": "Bồi đắp nền tảng để mọi người cùng làm tốt", "interpretation": "Một nơi làm việc thực sự vững có đủ thông tin, thời gian, công cụ và lòng tin để người chịu trách nhiệm hoàn thành việc. Giữ mọi nguồn lực cho một cá nhân có thể tạo vẻ mạnh trước mắt nhưng làm tập thể phụ thuộc. Thành quả bền hơn khi điều kiện làm tốt được chia sẻ."},
+    {"position": 5, "title": "Dẫn dắt bằng công bằng và lòng tin", "interpretation": "Người có tiếng nói không cần can thiệp vào mọi quyết định để chứng minh vai trò. Uy tín đến từ việc nghe người làm trực tiếp, phân quyền rõ và đánh giá theo cùng một chuẩn. Khi người khác được tin để trưởng thành, quyền hạn của bạn trở thành chỗ dựa thay vì điểm nghẽn."},
+    {"position": 6, "title": "Sống đúng điều bạn đòi hỏi ở đồng nghiệp", "interpretation": "Một người khó giữ được sự tôn trọng nếu thường nói về trách nhiệm nhưng né phần việc khó, yêu cầu minh bạch nhưng giữ đặc quyền cho mình. Sự chân thành cần đi cùng nguyên tắc áp dụng nhất quán. Lời nói và cách làm càng lệch nhau, chức vị càng mất khả năng tạo uy tín."}
+  ],
+  "source": {"file": "37-phong-hoa-gia-nhan.json", "reflectionQuestionId": 37, "editorialVersion": "2.0"}
+}

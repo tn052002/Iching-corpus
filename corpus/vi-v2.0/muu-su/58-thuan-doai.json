@@ -1,0 +1,23 @@
+{
+  "number": 58,
+  "name": "Thuần Đoài",
+  "shortName": "Đoài",
+  "chineseName": "兌",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dùng sự hào hứng để mở đối thoại, không che rủi ro",
+    "coreMeaning": "Một dự định dễ tạo chuyển động khi người cùng làm có thể trao đổi cởi mở, bổ sung hiểu biết và tìm thấy niềm vui trong mục tiêu chung. Sự hào hứng giúp con người bước qua ngần ngại ban đầu, nhưng lòng tin mới cho phép họ nói rõ nguồn lực, trở ngại và điều chưa đồng thuận. Kế hoạch mạnh lên khi không khí tốt phục vụ sự thật.",
+    "shadow": "Muốn mọi người ủng hộ dễ khiến bạn chỉ nói phần hấp dẫn, gạt phản biện sang bên hoặc thêm cam kết để giữ sự hào hứng. Một dự định được yêu mến nhưng không ai dám nói điều khó sẽ tiến nhanh trong cảm xúc và chậm lại khi gặp thực tế.",
+    "distilledWisdom": "Hào hứng giúp một việc bắt đầu; trao đổi chân thật cho biết nó có đáng tiếp tục."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Không khí hợp tác tốt không cần tranh phần hơn", "interpretation": "Khi người cùng làm có thể chia sẻ ý tưởng mà không phải giành công hay bảo vệ vị trí, dự định nhận được nhiều góc nhìn hơn. Niềm vui ở đây đến từ việc cùng tạo ra điều có ích, không phải ai thắng trong cuộc thảo luận. Hòa nhã là nền cho phối hợp, không phải né quyết định."},
+    {"position": 2, "title": "Người đáng tin dám nói kế hoạch còn yếu ở đâu", "interpretation": "Một cộng sự chỉ cổ vũ sẽ giữ tinh thần cao nhưng có thể để điểm mù lớn dần. Lòng tin thể hiện ở khả năng nêu thiếu hụt về nguồn lực, phạm vi và cam kết mà không phá sự tôn trọng. Dự định cần người nói thật hơn người chỉ làm bạn thấy yên tâm."},
+    {"position": 3, "title": "Đừng để sự chú ý bên ngoài nuôi toàn bộ dự định", "interpretation": "Lời khen và phản ứng hào hứng có thể tạo động lực mạnh lúc đầu, nhưng chúng không thay thế mục tiêu rõ và khả năng thực hiện. Nếu chỉ muốn làm khi được cổ vũ, kế hoạch sẽ chao đảo theo sự chú ý của người khác. Giá trị cốt lõi phải còn đủ để bạn tiếp tục lúc vắng tiếng reo."},
+    {"position": 4, "title": "Từ chối phần hấp dẫn đang làm kế hoạch lệch lõi", "interpretation": "Một tính năng mới, lời mời hợp tác hoặc cơ hội gây chú ý có thể đem lại hứng khởi nhưng kéo nguồn lực khỏi mục tiêu chính. Bỏ nó không phải thiếu tham vọng. Đó là chọn niềm vui sâu hơn từ việc hoàn thành điều đáng làm thay vì chạy theo mọi thứ khiến dự định trông hấp dẫn."},
+    {"position": 5, "title": "Lời cổ vũ không thay được bằng chứng thực tế", "interpretation": "Một người thuyết phục, phản hồi tích cực hoặc lời hứa hỗ trợ có thể làm rủi ro dường như nhỏ đi. Điều khiến bạn phấn chấn chưa chắc đủ đáng tin để giao nguồn lực và quyền quyết định. Hãy nhìn vào cam kết thực, năng lực và điều kiện trước khi đặt kế hoạch lên đó."},
+    {"position": 6, "title": "Đừng lôi kéo người khác bằng phần vui mà giấu giá", "interpretation": "Sức hút của ý tưởng có thể quy tụ người tham gia, nhưng sự đồng hành mất tính tự nguyện nếu nghĩa vụ, khó khăn hoặc quyền rút lui bị làm mờ. Một dự định đáng theo không cần giữ người bằng áp lực tình cảm. Mọi bên phải biết mình đang nhận gì và gánh gì."}
+  ],
+  "source": {"file": "58-thuan-doai.json", "reflectionQuestionId": 58, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học để hiểu thật, không chỉ để đạt kết quả",
+    "coreMeaning": "Sự ngay thẳng trong học tập là thừa nhận chỗ chưa hiểu, tự làm phần cần luyện và dùng phản hồi để kiểm chứng năng lực. Hãy đặt hiểu biết thật lên trước điểm số, chứng chỉ hay cảm giác phải tiến nhanh. Một kết quả chưa tốt không tự chứng minh bạn thiếu khả năng; điều quan trọng là nó cho thấy gì về cách học hiện tại.",
+    "shadow": "Khi quá gắn mình với thành tích, bạn dễ đoán đáp án, che phần chưa hiểu hoặc đổi phương pháp sau mỗi lần vấp. Bạn cũng có thể nhận mọi kết quả kém là lỗi của bản thân dù yêu cầu hay điều kiện đã đổi. Chăm chỉ chỉ có ý nghĩa khi không bị ham muốn kết quả làm sai lệch.",
+    "distilledWisdom": "Giữ sự trung thực với điều mình hiểu và điều còn phải học."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu học khi câu hỏi đã đủ rõ",
+      "interpretation": "Khi biết mình cần hiểu gì, có tài liệu phù hợp và sẵn sàng tự làm phần việc cần thiết, đừng tiếp tục chuẩn bị chỉ để tránh khả năng làm sai. Một lần giải, viết hoặc thực hành thật sẽ cho nhiều dữ kiện hơn việc cố bảo đảm mình không bao giờ lúng túng."
+    },
+    {
+      "position": 2,
+      "title": "Hiểu bài trước khi nghĩ đến điểm số",
+      "interpretation": "Nếu việc học chỉ có giá trị khi đổi thành điểm, chứng chỉ hay lời khen, bạn dễ ghi nhớ bề mặt và né phần khó kiểm chứng. Hãy tập trung vào khả năng giải thích, vận dụng và sửa lỗi. Thành tích có ý nghĩa khi nó phản ánh năng lực thật, không khi nó thay thế năng lực ấy."
+    },
+    {
+      "position": 3,
+      "title": "Một kết quả kém không định nghĩa năng lực",
+      "interpretation": "Đề bài có thể khác dự kiến, hướng dẫn có thể thiếu rõ ràng hoặc điều kiện thực hiện có thể gây bất lợi dù bạn đã chuẩn bị. Hãy tách yếu tố bên ngoài khỏi lỗ hổng mình cần sửa. Tự kết luận rằng mình không có khả năng chỉ làm mất dữ kiện mà lần vấp đang đem lại."
+    },
+    {
+      "position": 4,
+      "title": "Giữ mục tiêu hiểu sâu, nhưng đổi phương pháp học",
+      "interpretation": "Trung thực với chỗ chưa biết và tự mình kiểm chứng kiến thức là nguyên tắc cần giữ. Cách đọc, luyện, nhận phản hồi hay sắp nhịp học thì có thể thay đổi. Bám một phương pháp không còn hiệu quả không phải kiên trì; đó là để hình thức lấn át mục đích học thật."
+    },
+    {
+      "position": 5,
+      "title": "Đừng đổi phương pháp sau mỗi lần học khó",
+      "interpretation": "Một buổi học bế tắc hoặc một bài làm nhiều lỗi chưa chắc cho thấy toàn bộ cách học đã sai. Hãy xem lỗi có lặp lại và phương pháp có tạo hiểu biết qua thời gian hay không. Thay đổi liên tục theo cảm giác trước mắt khiến bạn không đủ lâu để kiểm chứng điều gì."
+    },
+    {
+      "position": 6,
+      "title": "Đừng ép người khác học theo nhịp của mình",
+      "interpretation": "Bạn có thể thật lòng muốn giúp nhưng vẫn giải thay, thúc quá nhanh hoặc áp một phương pháp không hợp người học. Khi họ chưa cần hoặc điều kiện đã đổi, can thiệp thêm chỉ làm giảm tính tự chủ. Hướng dẫn tốt cần tôn trọng câu hỏi, nhịp độ và phản hồi thực tế."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "2.0"
+  }
+}

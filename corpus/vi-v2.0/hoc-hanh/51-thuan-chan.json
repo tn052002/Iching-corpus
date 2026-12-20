@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để một cú vấp đánh thức cách học thật",
+    "coreMeaning": "Một kết quả bất ngờ, phản hồi khó nghe hoặc phần kiến thức bỗng lộ ra chưa vững có thể làm bạn nghi ngờ toàn bộ năng lực. Cú sốc chỉ có ích khi nó giúp phân biệt điều đã hiểu, điều chỉ nhớ và kỹ năng chưa được luyện đủ. Học trưởng thành không đòi bạn không sợ sai; nó đòi bạn dùng nỗi sợ để nhìn đúng lỗ hổng và sửa có căn cứ.",
+    "shadow": "Hoảng hốt dễ khiến bạn đổi tài liệu, học dồn hoặc chạy theo kết quả bù lại trước khi hiểu nguyên nhân. Sợ bị đánh giá cũng có thể làm bạn né bài khó và phản hồi thật. Khi cảm xúc về năng lực lấn át bằng chứng học tập, cả cố gắng quá mức lẫn trì hoãn đều giữ lỗ hổng nguyên vẹn.",
+    "distilledWisdom": "Cú vấp có giá trị khi nó làm cách hiểu và cách luyện chính xác hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lo mình chưa đủ giỏi nên dẫn tới học kỹ",
+      "interpretation": "Bước vào một phần học mới, bạn có thể thấy choáng vì khoảng cách giữa yêu cầu và khả năng hiện tại. Cảm giác ấy không chứng minh bạn không học được. Nó trở thành lợi thế khi khiến bạn hỏi rõ khái niệm, luyện phần nền và kiểm tra hiểu biết thay vì che lỗ hổng bằng tốc độ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng giành lại điểm số bằng một cuộc học hoảng loạn",
+      "interpretation": "Một kết quả thấp hoặc cơ hội tạm mất dễ làm bạn muốn học dồn để xóa cảm giác thất bại. Nhưng bù số giờ không tự sửa được cách hiểu sai. Giữ lại phản hồi, xem lỗi thuộc kiến thức, cách làm hay điều kiện luyện rồi xây lại nền đáng tin hơn việc đuổi theo một kết quả tức thời."
+    },
+    {
+      "position": 3,
+      "title": "Sợ lộ chỗ yếu sẽ làm việc học đứng yên",
+      "interpretation": "Bạn có thể né câu hỏi, bài kiểm tra hoặc người hướng dẫn vì không muốn thấy mình sai. Chính sự né tránh ấy làm lỗ hổng không có cơ hội được sửa. Dám đưa hiểu biết ra kiểm chứng, nhận phản hồi và làm lại phần chưa chắc là hành động cần thiết khi việc học đang bị nỗi sợ khóa lại."
+    },
+    {
+      "position": 4,
+      "title": "Đổi phương pháp liên tục có thể làm việc học sa lầy",
+      "interpretation": "Nếu mỗi lần gặp khó bạn lại thay khóa học, công cụ hoặc lịch luyện, năng lượng bị dùng để khởi động thay vì đào sâu. Vấn đề có thể nằm ở việc thiếu phản hồi, luyện không đều hoặc chưa hiểu nền. Phương pháp chỉ đáng đổi khi bạn biết điểm nghẽn nào nó cần giải quyết."
+    },
+    {
+      "position": 5,
+      "title": "Qua nhiều lần chao đảo, giữ chắc nguyên lý học",
+      "interpretation": "Khi yêu cầu, lịch và phản hồi liên tục thay đổi, bạn vẫn có thể giữ một trục ổn định: hiểu khái niệm, luyện có mục đích và kiểm tra lại sai sót. Không cần chạy theo mọi nguồn tài liệu hay mọi đánh giá. Sự tiến bộ bền hơn khi cách học cốt lõi không bị hoảng hốt kéo lệch."
+    },
+    {
+      "position": 6,
+      "title": "Thấy người khác vấp thì xem lại nền của mình",
+      "interpretation": "Sai sót của một người học khác có thể cho bạn thấy dạng hiểu nhầm hoặc thói quen luyện mà mình cũng mắc. Đừng dùng nó để so hơn kém hay sợ một kết quả tương tự. Hãy kiểm tra lại kiến thức và cách làm của chính mình trước khi lỗ hổng ấy xuất hiện trong thử thách trực tiếp."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "2.0"
+  }
+}

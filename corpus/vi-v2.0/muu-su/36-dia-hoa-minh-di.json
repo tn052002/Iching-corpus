@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ mục tiêu và bằng chứng khi dự định gặp thế bất lợi",
+    "coreMeaning": "Có lúc một dự định đúng hướng không được người có quyền ủng hộ hoặc chưa thể công khai toàn bộ. Đẩy mạnh đối đầu có thể làm mất nguồn lực trước khi kế hoạch chứng minh được giá trị. Hãy bảo vệ phần cốt lõi, chọn điều cần trình bày và kín đáo chuẩn bị bằng chứng cùng người hỗ trợ. Giữ kế hoạch không có nghĩa bám nó vô hạn; sự sáng suốt còn nằm ở việc nhận ra môi trường nào không còn đáng triển khai.",
+    "shadow": "Sợ dự định bị bác bỏ có thể khiến bạn giấu mọi thông tin, né phản biện hoặc làm việc trong bóng tối đến mức người liên quan không còn hiểu trách nhiệm. Chiều ngược lại, công khai quá sớm để chứng minh mình đúng dễ biến một kế hoạch thành cuộc đấu vị thế và làm mất phần có thể cứu được.",
+    "distilledWisdom": "Trong thế bất lợi, bảo vệ dự định bằng bằng chứng và quyền lựa chọn tốt hơn bằng tiếng động."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận lùi tiến độ để giữ phần cốt lõi",
+      "interpretation": "Dừng một lần công bố, bỏ một lợi thế hoặc thu hẹp phạm vi có thể khiến người khác hiểu rằng dự định đã thất bại. Nếu tiếp tục đòi bạn đánh đổi mục tiêu cốt lõi hay nhận cam kết vượt khả năng, lùi lại là cách giữ kế hoạch còn sống. Thiệt trước mắt chỉ có ý nghĩa khi nó mua lại thời gian, nguồn lực và quyền sửa hướng."
+    },
+    {
+      "position": 2,
+      "title": "Khi kế hoạch bị cản, hãy tìm sự hỗ trợ đúng",
+      "interpretation": "Một lần bị từ chối hoặc mất nguồn lực dễ khiến người khởi xướng ôm hết việc và giấu khó khăn. Cộng sự đáng tin có thể bổ sung năng lực, mở một kênh trao đổi hoặc giúp nhìn lại giả định. Nhận hỗ trợ không phải trao kế hoạch cho người khác; đó là cách giữ khả năng tiến tiếp mà không để tổn thương ban đầu làm quyết định méo đi."
+    },
+    {
+      "position": 3,
+      "title": "Xử lý nguyên nhân chính rồi xây lại điều kiện triển khai",
+      "interpretation": "Khi đã xác định đúng người, giả định hoặc cơ chế đang làm dự định bất ổn, hãy xử lý nguồn thay vì tiếp tục vá từng hậu quả. Nhưng loại bỏ một trở ngại chưa làm kế hoạch sẵn sàng. Vai trò, lòng tin, nguồn lực và tiêu chí thành công vẫn cần được dựng lại. Đừng vội mở rộng chỉ vì cảm giác nhẹ nhõm sau khi điểm nghẽn biến mất."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu thế lực chi phối rồi quyết định rời cuộc chơi",
+      "interpretation": "Một dự định có thể thất bại không vì thiếu giá trị mà vì môi trường thưởng cho mục tiêu khác, giữ thông tin hoặc đẩy rủi ro sai chỗ. Khi đã nhìn rõ cơ chế ấy và không còn cách sửa trong phạm vi của mình, chuyển nơi triển khai hoặc kết thúc là lựa chọn có trách nhiệm. Đừng tiếp tục tiêu nguồn lực để xin một sự ủng hộ không có cơ sở."
+    },
+    {
+      "position": 5,
+      "title": "Giữ ý định kín đáo nhưng không che trách nhiệm",
+      "interpretation": "Trong giai đoạn dễ bị cản trở, bạn không cần công khai mọi hướng thử, giới hạn hay thời điểm hành động. Kín đáo giúp kế hoạch có chỗ kiểm chứng trước khi chịu sức ép. Tuy vậy, người sẽ gánh hậu quả vẫn cần biết phần trách nhiệm và rủi ro liên quan. Bảo vệ dự định khác hoàn toàn với dùng bí mật để né phản biện chính đáng."
+    },
+    {
+      "position": 6,
+      "title": "Quyền dẫn dắt có thể che mất sự thật của kế hoạch",
+      "interpretation": "Khi một dự định từng thành công, người đứng đầu dễ xem quyền quyết định là bằng chứng cho mọi giả định mới. Nếu dữ liệu bất lợi và tiếng nói khác bị loại bỏ, vị thế sẽ đẩy kế hoạch từ sáng sang tối. Hãy để tiêu chí ban đầu, người chịu tác động và bằng chứng thực tế có quyền sửa hướng, kể cả khi điều đó làm người khởi xướng mất thể diện."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "2.0"
+  }
+}

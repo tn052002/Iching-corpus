@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng uy tín bằng khả năng nâng đỡ người khác",
+    "coreMeaning": "Không phải ai tạo ảnh hưởng cũng đứng ở vị trí dẫn đầu. Người biết lắng nghe, phối hợp và giúp đồng nghiệp làm tốt phần việc của họ thường giữ cho công việc chung tiến lên. Hãy làm rõ trách nhiệm, hoàn thành phần mình đến nơi đến chốn và tạo điều kiện để năng lực quanh bạn được phát huy. Uy tín bền không cần phô trương, nhưng cần được nhận diện công bằng.",
+    "shadow": "Khi luôn nhận phần khó để giữ mọi việc yên ổn, bạn dễ làm thay trách nhiệm của người khác và để đóng góp của mình trở nên vô hình. Sự tận tâm thiếu giới hạn có thể giữ tập thể vận hành trước mắt nhưng khiến bạn kiệt sức, còn người khác không trưởng thành.",
+    "distilledWisdom": "Nâng đỡ tập thể không có nghĩa gánh thay phần việc của mọi người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Xử lý sớm những sai lệch đang lặp lại",
+      "interpretation": "Một việc thường xuyên trễ hẹn, một tiêu chuẩn liên tục bị hạ thấp hay trách nhiệm cứ bị đẩy sang người khác đều là dấu hiệu đáng chú ý. Nếu bỏ qua để giữ hòa khí, sai lệch nhỏ sẽ thành nếp làm việc. Nói rõ từ sớm giúp tập thể sửa việc trước khi phải sửa người."
+    },
+    {
+      "position": 2,
+      "title": "Linh hoạt cách làm, giữ vững tiêu chuẩn",
+      "interpretation": "Bạn có thể thay đổi cách phối hợp theo từng người và hoàn cảnh, nhưng chất lượng, trách nhiệm và chữ tín không nên đổi theo áp lực nhất thời. Sự nhất quán ấy khiến người khác biết họ có thể trông cậy vào điều gì, ngay cả khi bạn không phải người nói lớn nhất."
+    },
+    {
+      "position": 3,
+      "title": "Đóng góp thầm lặng vẫn cần được nhìn nhận",
+      "interpretation": "Giúp một dự án thành công mà không tranh công là sự trưởng thành. Nhưng khi vai trò, kết quả và trách nhiệm của bạn luôn bị xóa mờ, khiêm nhường đã biến thành tự hạ thấp mình. Hãy để công việc lên tiếng và bảo đảm sự ghi nhận đủ rõ để quyền lợi không bị bỏ quên."
+    },
+    {
+      "position": 4,
+      "title": "Tình thế chưa rõ, đừng vội đứng về phía nào",
+      "interpretation": "Khi thông tin còn thiếu hoặc nội bộ đang đổi chiều, một lời khẳng định sớm dễ bị hiểu thành cam kết. Hãy kiểm chứng điều mình biết và giữ lời nói trong giới hạn ấy. Thận trọng không phải im lặng mãi; khi trách nhiệm đòi hỏi, bạn vẫn cần nêu điều đã rõ."
+    },
+    {
+      "position": 5,
+      "title": "Có vị thế, hãy để người khác cùng trưởng thành",
+      "interpretation": "Khi tiếng nói của bạn đã có trọng lượng, không cần dùng quyền hạn để chứng minh mình quan trọng. Hãy làm rõ tiêu chuẩn, trao cơ hội và lắng nghe người ở gần công việc nhất. Sự khiêm nhường củng cố uy tín khi nó giúp năng lực chung lớn lên, không phải khi bạn né quyết định."
+    },
+    {
+      "position": 6,
+      "title": "Nhẫn nhịn quá lâu sẽ biến thành đối đầu",
+      "interpretation": "Nếu bạn liên tục nhận phần thiệt, làm thêm phần của người khác và không nói rõ giới hạn, bất mãn sẽ tích lại sau vẻ hợp tác. Đến lúc bùng ra, tranh chấp thường gay gắt hơn vấn đề ban đầu. Phân định trách nhiệm sớm giữ được cả công việc lẫn sự tôn trọng."
+    }
+  ],
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "2.0"
+  }
+}

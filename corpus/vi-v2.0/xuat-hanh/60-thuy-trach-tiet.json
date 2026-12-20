@@ -1,0 +1,23 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ giới hạn để hành trình không chiếm hết đời sống",
+    "coreMeaning": "Đi xa hoặc bắt đầu ở nơi mới luôn chịu giới hạn về thời gian, sức lực, hành lý, chi phí và quy định tại điểm đến. Tiết nhắc bạn chọn điều cần ưu tiên, giữ khoảng nghỉ và hiểu ranh giới của người đồng hành lẫn cộng đồng mình bước vào. Khuôn vừa đủ giúp hành trình có trật tự mà vẫn còn chỗ cho thực tế khác dự tính.",
+    "shadow": "Lịch trình quá chặt có thể biến chuyến đi thành cuộc chạy theo kế hoạch, còn quá nhiều quy tắc kiểm soát sẽ làm người đi cùng mất quyền lựa chọn. Nhưng bỏ hết giới hạn cũng khiến việc di chuyển, nơi ở và cam kết dễ xung đột. Hành trình cần cấu trúc, không cần một chiếc lồng.",
+    "distilledWisdom": "Đi xa tự do hơn khi biết điều gì cần giữ và điều gì nên linh hoạt."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Thông tin chưa đủ, khoan rời nơi quen", "interpretation": "Khi lịch trình, chỗ ở, nghĩa vụ trước lúc đi hoặc điều kiện tại nơi đến còn mơ hồ, tạm chưa khởi hành giúp tránh mang sự rối ren sang một địa điểm khác. Sự thận trọng này cần dẫn đến việc làm rõ điều cốt lõi. Nó không phải lý do để đòi mọi chi tiết đều chắc chắn rồi mới cho phép mình đi."},
+    {"position": 2, "title": "Đừng để phòng xa giữ bạn ở lại mãi", "interpretation": "Khi thông tin thiết yếu, nơi đến và khả năng xoay xở đã đủ rõ, tiếp tục trì hoãn vì muốn loại hết bất ngờ có thể làm hành trình mất thời điểm phù hợp. Không chuyến đi nào được kiểm soát hoàn toàn. Giới hạn tốt giúp bạn biết phần rủi ro nào đã được cân nhắc và phần nào cần khả năng thích nghi."},
+    {"position": 3, "title": "Lịch không có khoảng trống sẽ bào mòn hành trình", "interpretation": "Xếp quá nhiều điểm đến, cuộc hẹn hoặc việc phải hoàn thành dễ khiến ăn, ngủ, nghỉ và thời gian thích nghi bị lấn hết. Khi chuyến đi trở thành chuỗi chạy theo giờ, tiếc vì không tận hưởng được là hệ quả của việc thiếu giới hạn. Bớt một phần có thể giữ lại ý nghĩa của toàn hành trình."},
+    {"position": 4, "title": "Khuôn vừa đủ giúp người đi cùng dễ hòa nhịp", "interpretation": "Khi thời gian di chuyển, khoảng riêng, điểm dừng và cách thay đổi lịch đã được hiểu chung, hành trình bớt phát sinh tranh cãi. Giới hạn tự nhiên cho mỗi người biết phần mình cần tôn trọng mà không phải xin phép mọi việc. Khuôn ấy vẫn cần nhường chỗ cho nếp sống và điều kiện thực tế tại nơi đến."},
+    {"position": 5, "title": "Người tổ chức phải giữ lịch trình có tình", "interpretation": "Một kế hoạch đi xa dễ được đồng thuận khi người sắp xếp tính đến sức, quyền lựa chọn và ưu tiên khác nhau của người đi cùng. Giới hạn hợp lý không bắt tất cả theo nhịp của người khỏe hoặc nhiều quyền nhất. Sự điều độ thể hiện ở cách giữ việc chính mà vẫn chừa khoảng cho nghỉ, đổi ý và trải nghiệm riêng."},
+    {"position": 6, "title": "Kế hoạch quá cứng sẽ chống lại nơi đến", "interpretation": "Nếu mọi thay đổi đều bị xem là phá hỏng chuyến đi, lịch trình đã quan trọng hơn con người và thực tế địa phương. Cố giữ đủ điểm dừng, giờ giấc hoặc hình dung ban đầu có thể làm trải nghiệm co lại. Biết bỏ một phần kế hoạch cho phép bạn thích nghi mà không đánh mất mục đích chính của việc rời nơi quen."}
+  ],
+  "source": {"file": "60-thuy-trach-tiet.json", "reflectionQuestionId": 60, "editorialVersion": "2.0"}
+}

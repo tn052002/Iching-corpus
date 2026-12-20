@@ -1,0 +1,23 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm đang mở ra vẫn cần thời gian thành hình",
+    "coreMeaning": "Hai người vừa đến gần, vừa vượt qua bất đồng hoặc đang đứng trước một cam kết chưa có nghĩa lòng tin đã hoàn chỉnh. Phần còn lại cần sự rõ ràng, tự nguyện và cách cư xử nhất quán trong đời thường. Vị Tế nhắc bạn đừng dùng hy vọng về tương lai thay cho điều mối quan hệ đang thật sự có; gần nhau hơn vẫn là một quá trình chưa hoàn tất.",
+    "shadow": "Khi tin rằng chuyện tình cảm sắp ổn, bạn dễ thúc một lời hứa, bỏ qua ranh giới hoặc xem một khoảnh khắc ấm áp là bằng chứng mọi vấn đề đã qua. Mong muốn có kết quả nhanh cũng có thể khiến bạn nói thay cảm xúc của người kia. Lòng tin bị tổn hại khi cái đích quan trọng hơn sự tự nguyện trên đường đi.",
+    "distilledWisdom": "Cam kết chỉ chín khi cả hai cùng sống được với điều đã nói."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Mới có cảm tình, đừng vội đòi sự chắc chắn", "interpretation": "Những lần trò chuyện thuận và cảm giác được thấu hiểu chưa đủ để biết hai người xử lý khác biệt ra sao. Thúc quan hệ đi nhanh dễ làm mong muốn che mất dữ kiện thật. Để sự tin cậy được kiểm chứng bằng thời gian giúp tình cảm có nền trước khi mang một lời hứa lớn."},
+    {"position": 2, "title": "Muốn tiến gần vẫn cần giữ được tự chủ", "interpretation": "Khi tình cảm có đà, nhắn liên tục, đòi câu trả lời ngay hoặc gấp rút xác lập quan hệ dễ tạo sức ép không cần thiết. Chậm lại để nghe điều người kia thật sự muốn giúp bạn phân biệt chủ động với nóng lòng. Tự kiềm chế bảo vệ sự tự nguyện của cả hai."},
+    {"position": 3, "title": "Chưa đủ tin cậy thì đừng cưỡng ép cam kết", "interpretation": "Một cột mốc mới không sửa được những điều hai người còn né tránh. Nếu ranh giới, mong đợi hoặc cách xử lý tổn thương chưa rõ, tiến bằng danh nghĩa chỉ chuyển bất ổn vào mối quan hệ sâu hơn. Chuẩn bị cho cam kết là cùng đối diện phần khó, không phải buộc tương lai đến sớm."},
+    {"position": 4, "title": "Xây lại lòng tin là công việc cần thời gian", "interpretation": "Sau một giai đoạn xa cách hoặc bất đồng, vài cuộc trò chuyện tốt chưa đủ tạo lại nền gắn bó. Sự bền bỉ có ý nghĩa khi cả hai tiếp tục giữ lời, sửa cách cư xử và nhìn thẳng hệ quả đã gây ra. Kiên trì không đồng nghĩa chịu đựng một quan hệ thiếu tôn trọng."},
+    {"position": 5, "title": "Sự nhất quán khiến lời yêu có trọng lượng", "interpretation": "Lòng tin lớn lên khi điều bạn hứa được nhận ra trong cách lắng nghe, tôn trọng giới hạn và có mặt lúc cần. Bạn không phải chứng minh tình cảm bằng lời tuyên bố lớn hay sức ép. Phẩm chất của mối quan hệ hiện ra ở việc hai người còn đáng tin khi cảm xúc không thuận."},
+    {"position": 6, "title": "Được gần nhau không có nghĩa mọi chuyện đã xong", "interpretation": "Một lần hòa hợp, một lời đồng ý hoặc cột mốc chung đáng để vui, nhưng xem đó là giấy phép bỏ qua phần chưa giải quyết sẽ làm bất ổn quay lại. Hãy tận hưởng sự gần gũi mà vẫn giữ khả năng trò chuyện thật. Niềm vui bền hơn khi không phải che những điều còn dang dở."}
+  ],
+  "source": {"file": "64-hoa-thuy-vi-te.json", "reflectionQuestionId": 64, "editorialVersion": "2.0"}
+}

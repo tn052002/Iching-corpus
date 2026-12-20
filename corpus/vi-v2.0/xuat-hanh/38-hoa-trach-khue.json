@@ -1,0 +1,23 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khác biệt nơi đến không nhất thiết biến thành xa cách",
+    "coreMeaning": "Rời nơi quen thuộc đặt bạn trước nếp sống, ngôn ngữ và cách ứng xử không giống mình. Khác biệt ấy có thể mở rộng cách nhìn nếu bạn quan sát trước khi phán xét và vẫn giữ ranh giới cần thiết. Hòa nhập không phải bắt chước mọi thứ hoặc buộc nơi mới giống nơi cũ; đó là tìm cách sống có trách nhiệm giữa những điều chưa quen.",
+    "shadow": "Khi mang thói quen cũ làm thước đo duy nhất, bạn dễ xem người nơi đến là lạnh nhạt, bất tiện hoặc chống mình. Chiều ngược lại, cố hòa vào bằng mọi giá khiến bạn bỏ qua nhu cầu và giới hạn của bản thân. Cả khép kín lẫn tự xóa mình đều làm nơi mới thêm xa lạ.",
+    "distilledWisdom": "Hòa nhập bắt đầu khi bạn hiểu khác biệt mà không vội biến nó thành đối lập."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng cố giữ một lộ trình đã không còn phù hợp", "interpretation": "Một chuyến đi, chỗ ở hoặc kế hoạch chuyển nơi có thể thay đổi ngoài dự tính. Cố kéo mọi thứ về đúng hình dung cũ dễ tăng chi phí và ràng buộc không cần thiết. Giữ nghĩa vụ thiết yếu rồi cho phép mình đổi nhịp, đổi đường hoặc lùi lại để thấy lựa chọn phù hợp hơn."},
+    {"position": 2, "title": "Một cuộc gặp tình cờ có thể giúp bạn hòa nhập", "interpretation": "Thông tin và cảm giác thuộc về không phải lúc nào cũng đến từ nơi chính thức. Một cuộc trò chuyện với người địa phương, hàng xóm hoặc người cùng hành trình có thể tháo điều bạn đang hiểu sai. Sự cởi mở giản dị giúp nơi lạ trở nên có đường đi, miễn là bạn vẫn tự phân định."},
+    {"position": 3, "title": "Khởi đầu lạc lõng chưa định nghĩa nơi bạn sẽ sống", "interpretation": "Những ngày đầu ở nơi mới có thể đầy sai nhịp, hiểu lầm và việc nhỏ không quen. Nếu bạn còn quan sát, hỏi lại và điều chỉnh cách sinh hoạt, trải nghiệm sau có thể đổi khác. Đừng phủ nhận khó khăn thật, nhưng cũng đừng để ấn tượng đầu đóng kín khả năng thích nghi."},
+    {"position": 4, "title": "Tìm người đáng tin khi chưa có chỗ dựa", "interpretation": "Ở nơi lạ, cảm giác cô lập khiến lời mời giúp đỡ dễ được tin quá nhanh. Người đáng tin tôn trọng quyền lựa chọn, nói rõ điều họ biết và không dùng sự phụ thuộc của bạn để gây áp lực. Một kết nối có phẩm chất giúp bạn tự chủ hơn, không khiến bạn mắc thêm ràng buộc."},
+    {"position": 5, "title": "Nhìn thiện chí sau những khác biệt nơi đến", "interpretation": "Một cách giao tiếp ngắn, quy ước lạ hoặc thói quen khác có thể bị hiểu nhầm là thiếu thân thiện. Khi nhận ra thiện chí qua hành vi thực tế, bạn dễ tháo định kiến và tìm cách tham gia phù hợp. Hòa nhập không đòi bỏ bản sắc; nó đòi học đủ để không phán xét từ xa."},
+    {"position": 6, "title": "Đừng để lo sợ biến người lạ thành mối đe dọa", "interpretation": "Khi chưa hiểu môi trường, bạn dễ đọc một ánh nhìn, câu hỏi hoặc lời nhắc quy ước theo hướng thù địch. Cần phân biệt cảnh giác có căn cứ với câu chuyện do nỗi sợ dựng nên. Kiểm tra thông tin và quan sát hành vi giúp bạn vừa giữ an toàn cá nhân vừa không tự cô lập."}
+  ],
+  "source": {"file": "38-hoa-trach-khue.json", "reflectionQuestionId": 38, "editorialVersion": "2.0"}
+}

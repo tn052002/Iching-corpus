@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp tôn trọng khi gia đình cùng chịu sức ép",
+    "coreMeaning": "Có lúc thời gian, sức người và sự lắng nghe trong nhà đều cạn, khiến những cách hòa giải quen thuộc không còn tác dụng. Khi ấy, vai vế hay lời nói lớn không thay được phần việc thực tế và quyền tự chủ của mỗi người. Gia đình giữ được nền khi khó khăn không trở thành lý do để một người gánh hết hoặc bị buộc im tiếng.",
+    "shadow": "Sức ép kéo dài dễ làm cả nhà tin rằng nói gì cũng vô ích, bám vào một trật tự thiếu công bằng hoặc giao quyền cho người không giữ trách nhiệm. Nếp cũ khi không được xem lại có thể biến sự quen thuộc thành cảnh vây hãm.",
+    "distilledWisdom": "Trong nhà lúc khó, tôn trọng được chứng minh bằng trách nhiệm và quyền lên tiếng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Xung đột kéo dài dễ làm mọi người thôi nhìn thấy lối hòa giải",
+      "interpretation": "Khi một bất đồng lặp lại, người trong nhà dễ tin rằng mọi cuộc nói chuyện đều chỉ dẫn về chỗ cũ. Sự mệt mỏi ấy có thật, nhưng biến nó thành kết luận rằng không ai có thể thay đổi sẽ làm các lựa chọn công bằng hơn không còn được nhìn thấy."
+    },
+    {
+      "position": 2,
+      "title": "Nhà đủ đầy vẫn có thể khiến một người mất tiếng nói",
+      "interpretation": "Điều kiện sống ổn định và các nề nếp được giữ không có nghĩa mọi người đều được tôn trọng. Nghĩa vụ, vai vế hoặc mong đợi truyền lại có thể làm một người không còn quyền quyết phần đời mình. Thêm một nghi thức chung không sửa được sự mất cân bằng ấy."
+    },
+    {
+      "position": 3,
+      "title": "Đừng trao việc chung cho người không giữ trách nhiệm",
+      "interpretation": "Khi cả nhà đã mệt, giao phó cho người sẵn có dễ hơn tìm một cách phân chia đáng tin. Nhưng quan hệ thân thuộc không bảo đảm lời hứa sẽ được làm. Một chỗ dựa chỉ có giá trị khi quyền hạn đi cùng trách nhiệm và khả năng chịu phần hậu quả."
+    },
+    {
+      "position": 4,
+      "title": "Vai vế và lời hứa cũ có thể làm sửa đổi đến chậm",
+      "interpretation": "Một người biết cách chia việc hiện tại không còn công bằng nhưng ngại thay đổi vì vai vế, danh dự hoặc cam kết trước đây. Tháo gỡ cần thời gian và đối thoại rõ. Tôn trọng truyền thống không có nghĩa giữ nguyên điều đang làm người khác kiệt sức."
+    },
+    {
+      "position": 5,
+      "title": "Quyền quyết trong nhà không tạo ra sự gần gũi",
+      "interpretation": "Người giữ nhiều trách nhiệm hoặc tiếng nói lớn nhất vẫn có thể bất lực khi lòng tin đã suy giảm. Quyết thay người khác chỉ làm khoảng cách rộng hơn. Nền nếp cần được dựng lại bằng việc nghe đủ, nhận sai và phân chia trách nhiệm có sự đồng thuận."
+    },
+    {
+      "position": 6,
+      "title": "Sợ xáo trộn dễ giữ cả nhà trong một nếp sống tổn hại",
+      "interpretation": "Sau nhiều lần thay đổi không thành, mọi cách sắp xếp mới đều có thể bị xem là nguy hiểm. Nhưng sự quen thuộc không làm một nếp bất công trở nên đáng giữ. Không ai cần chịu đựng tổn hại để bảo vệ vẻ yên ổn của gia đình."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "2.0"
+  }
+}

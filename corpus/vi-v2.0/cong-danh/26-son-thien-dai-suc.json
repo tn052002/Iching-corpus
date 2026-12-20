@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tích lũy năng lực để gánh việc lớn đúng lúc",
+    "coreMeaning": "Uy tín nghề nghiệp được gây dựng từ tri thức, kinh nghiệm, khả năng phối hợp và cách bạn dùng quyền hạn. Có năng lực chưa đồng nghĩa phải thể hiện ngay; đôi khi cần giữ sức, bổ sung phần còn thiếu và chờ đúng điều kiện. Sự chuẩn bị chỉ có giá trị khi cuối cùng giúp bạn nhận và hoàn thành một trách nhiệm xứng đáng.",
+    "shadow": "Tích lũy dễ biến thành giữ bằng cấp, kinh nghiệm hoặc ảnh hưởng như một thứ để sở hữu. Bạn cũng có thể gọi sự do dự là chuẩn bị, hoặc nhận việc lớn chỉ để chứng minh mình đã đủ tầm. Cả hai đều tách năng lực khỏi trách nhiệm thực tế.",
+    "distilledWisdom": "Năng lực trưởng thành khi đủ vững để hành động và đủ tự chủ để chưa hành động."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng trước vai trò vượt quá phần đã chuẩn bị",
+      "interpretation": "Một chức trách hấp dẫn vẫn có thể gây tổn hại nếu bạn chưa hiểu phạm vi, thiếu nguồn lực hoặc không có quyền hạn tương xứng. Từ chối tiến ngay không làm bạn yếu đi. Nó bảo vệ uy tín khỏi một cam kết mà năng lực hiện tại chưa thể gánh trọn."
+    },
+    {
+      "position": 2,
+      "title": "Dùng thời gian chờ để bù đúng chỗ thiếu",
+      "interpretation": "Chưa được giao việc lớn hoặc chưa gặp môi trường phù hợp không có nghĩa tài năng bị phủ nhận. Hãy nhìn rõ phần còn thiếu về kỹ năng, kinh nghiệm hay sự tín nhiệm. Chuẩn bị tạo ra bằng chứng mới; trì hoãn chỉ lặp lại lý do cũ."
+    },
+    {
+      "position": 3,
+      "title": "Rèn khả năng phối hợp trước khi nhận việc khó",
+      "interpretation": "Năng lực cá nhân không đủ cho trách nhiệm lớn nếu bạn chưa biết trao đổi, xử lý sai lệch và làm việc cùng người khác dưới áp lực. Thực hành trong những việc vừa sức giúp bộc lộ điểm yếu khi cái giá còn thấp, thay vì đợi đến lúc vai trò lớn mới học."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn ngay khi vừa có thêm quyền hạn",
+      "interpretation": "Một quyền quyết định mới cần đi kèm phạm vi, trách nhiệm giải trình và người có thể phản biện từ đầu. Đợi đến khi thói quen tự quyết đã thành nếp mới sửa sẽ khó hơn. Giới hạn sớm giúp ảnh hưởng nghề nghiệp lớn lên mà không thành lạm quyền."
+    },
+    {
+      "position": 5,
+      "title": "Sửa điều kiện khiến sai sót cứ lặp lại",
+      "interpretation": "Khi một nhóm liên tục mắc cùng lỗi, trách mắng từng người chỉ xử lý phần nổi. Cần xem lại cách giao việc, thông tin, áp lực thành tích hoặc quyền quyết định đang nuôi lỗi ấy. Sửa môi trường làm việc bền hơn việc liên tục tìm một người chịu tội."
+    },
+    {
+      "position": 6,
+      "title": "Nhận trách nhiệm lớn khi nền tảng đã hội đủ",
+      "interpretation": "Khi năng lực đã được kiểm chứng, phẩm chất đủ đáng tin và hoàn cảnh mở đường, tiếp tục thu mình sẽ không còn là thận trọng. Đây là lúc đưa phần tích lũy vào một trách nhiệm có ích. Cơ hội lớn chỉ đáng nhận khi ba điều ấy cùng hiện diện."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "2.0"
+  }
+}

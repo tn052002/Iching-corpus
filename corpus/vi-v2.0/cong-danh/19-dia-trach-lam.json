@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đến gần công việc trước khi dẫn dắt con người",
+    "coreMeaning": "Khi có tiếng nói trong công việc, hãy đến gần thực tế đủ để hiểu người khác đang vướng ở đâu và cần điều kiện gì để làm tốt. Sự dẫn dắt có giá trị khi làm rõ tiêu chuẩn, gỡ trở ngại và giúp đồng nghiệp tự chịu trách nhiệm. Vị thế không chỉ cho bạn quyền quyết định; nó còn buộc bạn phải lắng nghe những điều mình dễ bỏ sót.",
+    "shadow": "Người có trách nhiệm dễ nhầm việc xuất hiện thường xuyên với thấu hiểu. Hỏi han để lấy lệ, hứa hẹn để được ủng hộ hoặc can thiệp vào mọi chi tiết đều làm đội ngũ dè chừng. Khi mọi quyết định phải chờ một người, sự tận tâm đã trở thành điểm nghẽn.",
+    "distilledWisdom": "Lúc công việc thuận, hãy xây năng lực để tập thể vẫn vững khi bạn lùi lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu việc thật rồi mới đưa ra chỉ dẫn",
+      "interpretation": "Trước khi đổi cách làm hoặc phân trách nhiệm, hãy nhìn vào điều kiện mà người thực hiện đang đối mặt. Một quyết định hợp lý trên giấy vẫn có thể tạo thêm vướng mắc nếu bỏ qua nguồn lực, giới hạn và kinh nghiệm tại chỗ. Lắng nghe lúc này là nền của uy tín, không phải thủ tục lấy ý kiến."
+    },
+    {
+      "position": 2,
+      "title": "Lòng tin cho phép hai phía cùng tiến bộ",
+      "interpretation": "Khi đồng nghiệp dám nói điều chưa ổn và người dẫn dắt dám sửa phán đoán, năng lực chung mới lớn lên. Bạn không mất vị thế khi học từ người gần công việc hơn mình. Sự trao đổi hai chiều giúp chỉ dẫn bám thực tế và giúp người nhận việc trưởng thành trong trách nhiệm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng lời hứa để mua sự ủng hộ",
+      "interpretation": "Khen ngợi, chiều ý hoặc vẽ ra cơ hội hấp dẫn có thể tạo đồng thuận nhanh nhưng không tạo được tín nhiệm lâu dài. Nếu lời nói không đi cùng tiêu chuẩn rõ và cam kết được giữ, người khác sẽ sớm nhận ra mình chỉ đang được thu phục. Uy tín nghề nghiệp nằm ở sự nhất quán."
+    },
+    {
+      "position": 4,
+      "title": "Hỗ trợ đúng chỗ, đừng quản từng chi tiết",
+      "interpretation": "Có người cần một quyết định rõ, có người chỉ cần được tháo một trở ngại để tự làm tiếp. Can thiệp quá sâu khiến năng lực tại chỗ bị bỏ phí và trách nhiệm trở nên mơ hồ. Dẫn dắt đúng mức là hiện diện khi cần, rồi để người đủ năng lực tự hoàn thành phần việc."
+    },
+    {
+      "position": 5,
+      "title": "Trao quyền phán đoán, không chỉ giao thêm việc",
+      "interpretation": "Nếu mọi lựa chọn đều phải xin phép, tập thể chỉ học cách chờ bạn. Hãy làm rõ giới hạn, kết quả cần đạt và quyền quyết định thuộc về ai. Người dẫn dắt sáng suốt không giữ mình ở trung tâm; họ xây khả năng để công việc vẫn vận hành tốt khi mình không trực tiếp can thiệp."
+    },
+    {
+      "position": 6,
+      "title": "Nâng người khác lên rồi biết lúc lùi lại",
+      "interpretation": "Ảnh hưởng lớn nhất không nằm ở số người luôn cần bạn giải quyết hộ. Nó nằm ở số người đã đủ vững để nhận trách nhiệm, dẫn dắt người khác và tự sửa sai. Chia sẻ kinh nghiệm, mở cơ hội rồi nhường chỗ đúng lúc giúp năng lực tiếp tục lan rộng thay vì dừng ở một cá nhân."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "2.0"
+  }
+}

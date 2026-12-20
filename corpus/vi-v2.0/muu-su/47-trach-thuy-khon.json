@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ mục đích rõ khi dự định bị vây hãm",
+    "coreMeaning": "Có lúc nguồn lực, người cùng làm và những cách triển khai quen thuộc đều không còn đưa dự định tiến lên. Tình thế ấy đòi hỏi phân biệt điều cốt lõi với phần chỉ được giữ vì đã hứa hoặc đã bỏ công. Khi lời thuyết phục không mở thêm đường, một kế hoạch còn giá trị phải dựa vào giả định thật, trách nhiệm rõ và nguồn lực thực sự còn có.",
+    "shadow": "Sức ép phải tiến dễ khiến bạn chọn một đối tác thiếu tin cậy, thêm cam kết để giữ thể diện hoặc xem một lối bị chặn là bằng chứng cả dự định vô vọng. Sự bế tắc bên ngoài khi ấy làm sai cả cách đánh giá vấn đề.",
+    "distilledWisdom": "Khi kế hoạch thiếu đường tiến, giữ đúng mục đích trước khi giữ cách làm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở ngại nối tiếp dễ làm một lối chặn thành toàn bộ bức tranh",
+      "interpretation": "Nhiều lần thử chưa cho kết quả có thể khiến bạn tin rằng dự định không còn đường nào khác. Cái cần phân định là mục tiêu thật sự đã mất cơ sở, hay chỉ một giả định và cách triển khai đang thất bại. Hai kết luận ấy dẫn đến lựa chọn rất khác."
+    },
+    {
+      "position": 2,
+      "title": "Có nguồn lực vẫn có thể không còn quyền hành động",
+      "interpretation": "Ngân sách, nhân lực hoặc sự ủng hộ bề ngoài có thể hiện diện trong khi phê duyệt và kỳ vọng làm người thực hiện không thể quyết điều cần thiết. Thêm nguồn lực không giải phóng kế hoạch nếu quyền hạn, nghĩa vụ và tiêu chí kết quả vẫn mâu thuẫn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng chọn người cùng làm chỉ vì đang cần cứu tiến độ",
+      "interpretation": "Khi thời gian cạn, một lời hứa nhanh hoặc năng lực chưa được kiểm chứng dễ trở thành chỗ dựa. Sự sẵn có không thay cho độ tin cậy. Người cùng làm phải hiểu phần việc, giữ cam kết và chịu trách nhiệm với hệ quả của quyết định."
+    },
+    {
+      "position": 4,
+      "title": "Chi phí đã bỏ và lời hứa cũ làm đổi hướng chậm lại",
+      "interpretation": "Công sức đã đầu tư, danh tiếng gắn với dự định hoặc cam kết với người khác có thể khiến bạn trì hoãn một điều chỉnh cần thiết. Thay đổi có trách nhiệm không phủ nhận quá khứ. Nó tháo từng ràng buộc để phần còn giá trị không tiếp tục bị tiêu hao."
+    },
+    {
+      "position": 5,
+      "title": "Quyền quyết không khiến một kế hoạch thiếu nền tự vận hành",
+      "interpretation": "Người đứng đầu vẫn có thể bất lực khi nhóm không tin nhau, nguồn lực không khớp hoặc mục tiêu mất ý nghĩa. Ra quyết định mạnh hơn không sửa được các điều kiện ấy. Nền tảng phải được dựng lại qua mục đích chung, quyền rõ và kết quả có thể kiểm chứng."
+    },
+    {
+      "position": 6,
+      "title": "Sợ một lần sai nữa có thể giữ dự định đứng yên",
+      "interpretation": "Sau nhiều trở ngại, mọi thử nghiệm mới đều dễ bị xem là quá nguy hiểm. Nhưng giữ một kế hoạch chông chênh vì sợ đổi cách cũng là một lựa chọn có hệ quả. Cần phân biệt rủi ro còn tồn tại với nỗi sợ được tích lũy từ những lần trước."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "2.0"
+  }
+}

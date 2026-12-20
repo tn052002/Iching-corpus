@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để phần tăng thêm củng cố đời sống tài chính",
+    "coreMeaning": "Thu nhập cao hơn hay nguồn lực dồi dào hơn chỉ có ý nghĩa khi làm khả năng gánh nghĩa vụ và tạo giá trị của bạn vững hơn. Một khoản tăng thêm có thể mở rộng lựa chọn, nhưng cũng kéo theo cam kết mới. Hãy nhìn cả dòng tiền, công sức và trách nhiệm để biết lợi ích ấy đang bồi nền hay chỉ làm mức chi và kỳ vọng cùng phình lên.",
+    "shadow": "Có thêm tiền dễ tạo cảm giác mọi giới hạn đã lùi xa. Nếu khoản thu tăng lập tức biến thành nghĩa vụ lớn hơn, quyết định thiếu rõ ràng hoặc nhu cầu chứng minh mình dư dả, phần lợi sẽ nhanh chóng mất tác dụng. Số tiền nhiều hơn không bù được một cách dùng tiền khiến bạn ngày càng khó tự chủ.",
+    "distilledWisdom": "Tiền tăng có ích khi năng lực gánh vác và quyền lựa chọn cùng tăng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng phần dư để củng cố điều thật sự cần",
+      "interpretation": "Khi có khoản thu hoặc khoảng trống tài chính mới, đừng vội coi đó là phần có thể tiêu hết. Xem nghĩa vụ nào cần được đáp ứng và năng lực tạo thu nhập nào cần được bảo vệ. Phần tăng thêm tạo giá trị khi giúp nền tài chính chịu được biến động tốt hơn, không chỉ làm đời sống trông sung túc hơn."
+    },
+    {
+      "position": 2,
+      "title": "Nhận nguồn lực sau khi hiểu rõ nghĩa vụ",
+      "interpretation": "Tiền hỗ trợ, phần chia hay một điều kiện thanh toán thuận lợi đều có thể hữu ích. Giá trị của chúng phụ thuộc vào quyền lợi, cam kết và giới hạn được nói rõ từ đầu. Đừng để sự nhẹ nhõm trước mắt khiến bạn chấp nhận một nghĩa vụ mơ hồ hoặc trao quyền quyết định vượt quá điều mình thực sự đồng ý."
+    },
+    {
+      "position": 3,
+      "title": "Biến lần thiếu hụt thành hiểu biết về dòng tiền",
+      "interpretation": "Một giai đoạn thu chi căng thẳng không tự tạo ra sự khôn ngoan. Nó chỉ có ích khi bạn nhận ra khoản nào thường bị bỏ sót, nguồn thu nào quá lệ thuộc và cam kết nào vượt khả năng gánh. Nếu chỉ vá chỗ thiếu rồi lặp lại nếp cũ, khó khăn đã đi qua mà hiểu biết không tăng."
+    },
+    {
+      "position": 4,
+      "title": "Phân chia lợi ích bằng thỏa thuận rõ ràng",
+      "interpretation": "Khi nhiều người cùng tạo ra hoặc sử dụng một nguồn tiền, thiện chí không thay thế được sự minh bạch. Làm rõ phần đóng góp, quyền quyết định, nghĩa vụ và cách xử lý thay đổi. Một thỏa thuận công bằng giúp nguồn lực tạo giá trị rộng hơn; sự mập mờ khiến phần tăng thêm trở thành nguyên nhân tranh chấp."
+    },
+    {
+      "position": 5,
+      "title": "Giúp trong khả năng, đừng dùng tiền để ràng buộc",
+      "interpretation": "Chia sẻ nguồn lực có giá trị khi người nhận được tôn trọng và bạn vẫn giữ được nghĩa vụ của mình. Nếu sự giúp đỡ đi kèm quyền kiểm soát, đòi biết ơn hoặc buộc người khác sống theo lựa chọn của bạn, lòng tốt đã biến thành một khoản nợ không được nói tên."
+    },
+    {
+      "position": 6,
+      "title": "Chỉ chăm phần mình nhận sẽ mất người cùng tạo",
+      "interpretation": "Ép phần chia có lợi cho mình, chậm thực hiện nghĩa vụ hoặc luôn đẩy rủi ro sang người khác có thể làm số tiền trước mắt tăng lên. Nhưng đối tác, khách hàng hay người cùng gánh chi phí sẽ dần rút lui. Nguồn thu khó bền khi cách phân bổ lợi ích làm những người tạo ra nó mất lòng tin."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "2.0"
+  }
+}

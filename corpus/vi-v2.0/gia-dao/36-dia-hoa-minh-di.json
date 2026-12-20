@@ -1,0 +1,51 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ điều đúng khi nếp nhà không cho phép nói thẳng",
+    "coreMeaning": "Có gia đình giữ vẻ yên bằng việc tránh một sự thật, đặt vai vế cao hơn lẽ phải hoặc buộc người ít tiếng nói phải im lặng. Đối đầu ngay không phải lúc nào cũng làm nếp chung tốt hơn. Hãy giữ nhận thức rõ, tìm người có thể cùng gánh và chọn cách bảo vệ ranh giới. Kín đáo giúp tránh tổn hại không cần thiết, nhưng không biến điều sai thành nếp phải chịu mãi.",
+    "shadow": "Danh nghĩa hòa thuận dễ khiến bạn giấu bất công, nhận hết trách nhiệm hoặc tập quen với việc không được nói thật. Ngược lại, phơi bày mọi chuyện trong giận dữ có thể kéo cả người không liên quan vào xung đột. Giữ nhà không đồng nghĩa giữ nguyên mọi trật tự đang có.",
+    "distilledWisdom": "Hòa khí thật không được xây bằng việc một người phải tắt tiếng nói và ranh giới của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chấp nhận mất phần thuận lợi để giữ phẩm giá",
+      "interpretation": "Từ chối một vai trò, rời một cuộc tranh chấp hoặc giữ khoảng cách với người thân có thể khiến bạn bị cho là vô ơn. Nếu sự gần gũi đòi bạn nhận trách nhiệm không thuộc về mình hay chịu cách đối xử thiếu tôn trọng, cái giá ấy không còn nhỏ. Giữ phẩm giá đôi khi bắt đầu bằng việc chấp nhận người nhà chưa hiểu lựa chọn của bạn."
+    },
+    {
+      "position": 2,
+      "title": "Khi bị tổn thương trong nhà, đừng chịu một mình",
+      "interpretation": "Một nếp nhà khép kín dễ khiến mỗi người tin rằng chuyện trong nhà không được phép nói với ai. Nhưng cô lập làm khả năng phân định yếu đi. Hãy tìm người thân đáng tin hoặc sự hỗ trợ phù hợp có thể lắng nghe mà không kích động xung đột. Được nâng đỡ giúp bạn giữ an toàn và chọn phần trách nhiệm thực sự thuộc về mình."
+    },
+    {
+      "position": 3,
+      "title": "Sửa gốc nếp xấu rồi xây lại lòng tin",
+      "interpretation": "Một mâu thuẫn lặp lại thường được nuôi bởi cách phân quyền, chia việc hoặc né tránh trách nhiệm, chứ không chỉ bởi người vừa gây chuyện. Khi đã nhận ra nguồn, cần thay đúng quy tắc và hành vi tạo ra nó. Tuy vậy, gia đình không lành lại chỉ nhờ một người nhận lỗi; lòng tin phải được xây qua cách cư xử mới được giữ đủ lâu."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu điều đang chi phối gia đình rồi biết lùi ra",
+      "interpretation": "Có lúc bạn chỉ nhìn rõ nếp nhà sau khi thấy ai được quyền quyết định, điều gì luôn bị che và ai phải gánh hậu quả. Nếu tiếp tục ở trung tâm chỉ khiến bạn bị kéo vào vai cũ, tạo khoảng cách là một lựa chọn có cơ sở. Lùi ra không nhất thiết cắt bỏ tình thân; nó ngăn mô thức cũ tiếp tục quyết định đời sống của bạn."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều đúng mà không đối đầu mọi lúc",
+      "interpretation": "Khi vai vế hoặc áp lực trong nhà quá lớn, bạn không cần tranh thắng từng cuộc nói chuyện để chứng minh mình sáng suốt. Hãy giữ ranh giới, phần việc và những quan hệ giúp mình đứng vững. Nhưng đừng gọi sự im lặng kéo dài là hiếu thuận nếu nó buộc bạn tiếp tục chịu tổn hại hoặc che điều gây hại cho người khác."
+    },
+    {
+      "position": 6,
+      "title": "Vai vế cao vẫn có thể làm nếp nhà tối đi",
+      "interpretation": "Người từng gánh vác nhiều dễ tin rằng công lao cho họ quyền nói câu cuối. Khi không còn nghe người ít tiếng nói, sự bảo bọc biến thành kiểm soát và kinh nghiệm biến thành thành kiến. Nếp nhà chỉ còn sáng khi người có ảnh hưởng biết tự xét, trả lại trách nhiệm đúng chỗ và chấp nhận rằng tình thân không xóa quyền lựa chọn của nhau."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.json",
+    "reflectionQuestionId": 36,
+    "editorialVersion": "2.0"
+  }
+}

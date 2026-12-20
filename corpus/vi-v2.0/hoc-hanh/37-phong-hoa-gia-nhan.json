@@ -1,0 +1,23 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Năng lực học tập được xây bằng nếp rèn luyện nhất quán",
+    "coreMeaning": "Hiểu biết không chỉ đến từ hứng thú hay một lần học tốt, mà từ kỳ vọng rõ, luyện tập đều và cách bạn chịu trách nhiệm với phần chưa hiểu. Tiêu chuẩn bạn dùng để đánh giá người khác cũng cần áp dụng vào việc học của mình. Kỷ luật có ích khi giúp khả năng trưởng thành; nó mất ý nghĩa nếu chỉ giữ điểm số, uy quyền hoặc nỗi sợ sai.",
+    "shadow": "Người học dễ đòi kết quả nhưng né việc luyện căn bản, còn người hướng dẫn dễ đòi kỷ luật mà không lắng nghe khó khăn thật. Quá lỏng làm lỗ hổng tích lại; quá nghiêm làm câu hỏi bị giấu. Cả hai đều tạo vẻ học tập mà thiếu hiểu biết sống.",
+    "distilledWisdom": "Tiêu chuẩn học tập đáng tin phải hiện diện trong cách bạn luyện, hỏi và sửa sai mỗi ngày."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đặt nếp học trước khi trì hoãn thành thói quen", "interpretation": "Khi mục tiêu, thời gian và cách nhận phản hồi chưa rõ, việc học dễ chỉ diễn ra lúc còn hứng. Một nếp đơn giản được xác định sớm giúp bạn biết phần nào phải giữ đều. Nếp ấy cần phục vụ hiểu biết, không biến lịch học thành thước đo duy nhất của sự tiến bộ."},
+    {"position": 2, "title": "Làm đều phần luyện tập ít gây hứng thú", "interpretation": "Khả năng thường được xây ở những lần đọc lại, luyện căn bản và sửa lỗi không ai nhìn thấy. Bỏ qua phần thường ngày để chỉ tìm bài khó hoặc kết quả nổi bật làm nền hiểu biết rỗng. Sự tận tâm thể hiện ở việc giữ trách nhiệm với phần nhỏ nhưng thiết yếu."},
+    {"position": 3, "title": "Giữ kỷ luật mà không làm người học sợ sai", "interpretation": "Dễ dãi khiến lỗi lặp lại mà không được sửa, nhưng phê bình làm người học xấu hổ sẽ khiến họ giấu câu hỏi. Tiêu chuẩn tốt gọi đúng điểm chưa đạt và cho thấy cách tiếp tục rèn. Kỷ luật phục vụ khả năng hiểu và vận dụng, không phục vụ quyền uy của người chấm."},
+    {"position": 4, "title": "Bồi đắp môi trường giúp hiểu biết phát triển", "interpretation": "Nền học phong phú không chỉ có nhiều tài liệu. Nó còn cần thời gian tập trung, người phản hồi thành thật và cơ hội vận dụng điều đã học. Gom kiến thức mà không tạo điều kiện thực hành dễ sinh cảm giác tiến bộ giả. Nguồn lực có giá trị khi làm năng lực thật lớn lên."},
+    {"position": 5, "title": "Người hướng dẫn tạo lòng tin bằng công bằng", "interpretation": "Biết nhiều hơn không cho một người quyền quyết định thay mọi cách học. Người hướng dẫn đáng tin biết lắng nghe, dùng tiêu chuẩn rõ và trao dần quyền tự đánh giá. Khi người học được phép đặt câu hỏi và chịu trách nhiệm, sự dẫn dắt tạo tự chủ thay vì lệ thuộc."},
+    {"position": 6, "title": "Sống đúng tinh thần học hỏi mình thường nói", "interpretation": "Nói coi trọng hiểu biết nhưng né phản biện, đòi người khác sửa sai nhưng không nhận lỗi của mình là một tiêu chuẩn kép. Lòng thành trong học tập thể hiện ở khả năng kiểm chứng và thay đổi khi bằng chứng mới xuất hiện. Nguyên tắc càng cao càng cần được chính người nêu ra thực hành."}
+  ],
+  "source": {"file": "37-phong-hoa-gia-nhan.json", "reflectionQuestionId": 37, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một dự định đẹp cần có cơ chế đứng vững",
+    "coreMeaning": "Tên gọi, câu chuyện và bản trình bày rõ ràng có thể giúp người khác nhìn thấy giá trị của một dự định. Hình thức tốt làm mục tiêu và cách triển khai dễ hiểu hơn. Nó không thay thế nhu cầu thật, nguồn lực, người chịu trách nhiệm và bằng chứng cho thấy việc này có thể vận hành.",
+    "shadow": "Một ý tưởng được kể hấp dẫn dễ tạo cảm giác đã tiến xa dù phần khó chưa được làm. Bạn có thể bảo vệ hình ảnh của kế hoạch, né dữ kiện trái ý hoặc tiếp tục thêm tính năng và nghi thức thay vì giải quyết điều kiện cốt lõi.",
+    "distilledWisdom": "Hãy dùng cách trình bày để làm lộ cơ chế thật, không để che phần còn trống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khởi đầu bằng phiên bản giản dị nhất có ích",
+      "interpretation": "Khi dự định còn mới, quy mô lớn và màn ra mắt cầu kỳ chỉ làm tăng cam kết trước khi giá trị được kiểm chứng. Hãy làm rõ vấn đề cốt lõi và phần nhỏ nhất có thể cho thấy cách giải quyết. Sự giản dị giúp bạn thấy thực chất sớm hơn."
+    },
+    {
+      "position": 2,
+      "title": "Bản trình bày phải bám vào cách vận hành",
+      "interpretation": "Một câu chuyện mạch lạc có ích khi nó giải thích đúng người cần gì, ai làm phần nào và kết quả được kiểm chứng ra sao. Nếu những điều ấy còn trống, chỉnh thêm hình ảnh chỉ làm kế hoạch trông chín hơn thực tế. Cách kể phải theo sau cơ chế."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để lời khen khóa chặt ý tưởng",
+      "interpretation": "Khi người khác thích tên gọi hoặc viễn cảnh của dự định, bạn dễ xem phản hồi ấy là bằng chứng toàn bộ kế hoạch đúng. Sự tán thưởng có thể dành cho cách kể, không phải khả năng triển khai. Giữ quyền sửa hoặc bỏ phần không đứng vững."
+    },
+    {
+      "position": 4,
+      "title": "Phản hồi vụng về vẫn có thể chỉ đúng vấn đề",
+      "interpretation": "Một người góp ý thiếu khéo léo hoặc giải pháp chưa đẹp mắt có thể đang chạm vào điểm yếu quan trọng. Đừng bác bỏ vì cách trình bày không hợp gu. Hãy tách phong cách khỏi nội dung và kiểm tra điều họ nêu bằng dữ kiện thực tế."
+    },
+    {
+      "position": 5,
+      "title": "Một thử nghiệm nhỏ có thể chứa nhiều thành ý",
+      "interpretation": "Thay vì hứa một kết quả lớn, đưa ra phần việc vừa sức và làm nó đến nơi cho thấy cam kết rõ hơn. Người cùng làm có thể đánh giá từ điều thật đang diễn ra. Quy mô khiêm tốn không làm dự định kém giá trị nếu nó tạo được bằng chứng hữu ích."
+    },
+    {
+      "position": 6,
+      "title": "Bỏ phần trang trí để thấy việc cần làm",
+      "interpretation": "Khi mục tiêu đã rõ, hãy gỡ những nghi thức, tính năng hoặc lời hứa không còn phục vụ nó. Một kế hoạch trưởng thành thường dễ giải thích hơn vì cơ chế cốt lõi đã lộ ra. Sự tinh giản không làm ý tưởng nhỏ đi; nó trả nguồn lực về đúng phần tạo giá trị."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "2.0"
+  }
+}

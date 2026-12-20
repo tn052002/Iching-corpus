@@ -1,0 +1,23 @@
+{
+  "number": 61,
+  "name": "Phong Trạch Trung Phu",
+  "shortName": "Trung Phu",
+  "chineseName": "中孚",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm đáng tin khi lời nói đi cùng cách đối xử",
+    "coreMeaning": "Trong tình duyên, lòng tin hình thành khi ý định, lời hứa và cách một người hiện diện không chống nhau. Trung Phu coi sự chân thành là khả năng nói đúng điều mình muốn, tôn trọng lựa chọn của đối phương và giữ trách nhiệm qua những lúc cảm xúc thay đổi. Gần gũi sâu không cần một người tin vô điều kiện; nó cần cả hai nhìn thấy sự nhất quán mà mình có thể dựa vào.",
+    "shadow": "Lời yêu thương, sự quan tâm dồn dập hoặc hình ảnh tận tâm có thể che nhu cầu kiểm soát và lợi ích riêng. Nếu một người đòi được tin nhưng tránh trả lời, đổi quy tắc theo cảm xúc hoặc dùng cam kết để giữ người kia ở lại, sự gắn bó sẽ mất tính tự nguyện. Vẻ chân thành không bù được hành vi mâu thuẫn.",
+    "distilledWisdom": "Tin cậy không phải nhắm mắt tin; đó là nhận ra lời và việc đang cùng một hướng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nói đúng ý định trước khi trao lời hứa", "interpretation": "Bước vào một mối quan hệ bằng lời cam kết trong khi chỉ muốn sự chú ý, tiện lợi hoặc một lựa chọn tạm thời sẽ đặt hai người trên hai câu chuyện khác nhau. Ý định chưa chắc chắn vẫn có thể được nói thành thật. Lòng tin bắt đầu khi lời hứa không được dùng để che điều bạn chưa sẵn sàng gánh."},
+    {"position": 2, "title": "Sự chân thành mời gọi gần gũi, không ép buộc", "interpretation": "Một lần lắng nghe thật, giữ điều đã hẹn hoặc tôn trọng ranh giới có thể khiến đối phương tự nguyện mở lòng. Sức lan tỏa ấy không cần đòi đáp lại ngay hay lấy sự tử tế làm món nợ tình cảm. Khi người kia được quyền chọn nhịp của mình, sự đáp lại mới cho thấy gần gũi đang đến từ lòng tin."},
+    {"position": 3, "title": "Nóng lạnh thất thường làm cam kết mất chỗ dựa", "interpretation": "Cảm xúc yêu thương có lúc gần, lúc xa, nhưng biến mỗi thay đổi thành im lặng, thử lòng hoặc rút lại trách nhiệm khiến đối phương luôn phải đoán. Sự ổn định không có nghĩa giả vờ vui; nó nằm ở cách báo rõ nhu cầu và vẫn tôn trọng điều hai người đã thống nhất. Cảm xúc cần được nói ra, không được dùng làm hình phạt."},
+    {"position": 4, "title": "Buông một gắn bó đã khác hướng bằng sự thật", "interpretation": "Không phải mối quan hệ từng sâu sắc nào cũng còn phù hợp với lựa chọn và trách nhiệm hiện tại. Rời đi có thể chân thành nếu lý do được nói rõ, ranh giới được giữ và người kia không bị nuôi hy vọng chỉ để bạn còn một chỗ dựa. Kết thúc vì hướng sống đã khác không giống bỏ người vì một lợi ích thoáng qua."},
+    {"position": 5, "title": "Cam kết sâu vẫn phải giữ quyền tự nguyện", "interpretation": "Lòng tin vững khi cả hai giữ lời, đối xử công bằng và có thể nói điều khó mà không sợ bị trừng phạt. Cam kết lúc ấy nối hai người bằng trách nhiệm tự chọn, không bằng giám sát hay món nợ hy sinh. Ai dùng tình yêu để buộc đối phương từ bỏ tiếng nói đang tạo ràng buộc, không phải sự gắn kết."},
+    {"position": 6, "title": "Lời yêu lớn không thay được hành động nhỏ", "interpretation": "Những tuyên bố về mãi mãi, hy sinh hay thấu hiểu sẽ mất nghĩa nếu cách cư xử hằng ngày liên tục trái ngược. Khi lời nói vượt quá điều một người thực sự làm được, đòi thêm niềm tin chỉ kéo dài sự mơ hồ. Một hành động nhất quán và có thể nhận ra đáng tin hơn lời hứa cao mà không có nền."}
+  ],
+  "source": {"file": "61-phong-trach-trung-phu.json", "reflectionQuestionId": 61, "editorialVersion": "2.0"}
+}

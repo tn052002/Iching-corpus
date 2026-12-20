@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Việc nhà cần đúng nhịp nhưng trách nhiệm không được treo lại",
+    "coreMeaning": "Một thay đổi trong gia đình đôi khi phải chờ thêm thông tin, sự đồng thuận hoặc khả năng của những người liên quan. Chờ có trách nhiệm là tiếp tục lo việc thiết yếu, nói rõ điều còn vướng và chuẩn bị phần mỗi người phải gánh. Ép quyết định quá sớm dễ tạo chống đối; để mọi thứ mơ hồ quá lâu lại khiến một người âm thầm chịu thay tất cả.",
+    "shadow": "Giữ hòa khí có thể trở thành lý do né một cuộc nói chuyện cần thiết. Một việc chung bị hoãn mãi, trách nhiệm không phân định hoặc hy vọng người khác tự hiểu sẽ làm bất mãn tích lại. Nếu thời gian không đem đến thêm hiểu biết, đồng thuận hay sự chuẩn bị, gia đình chỉ đang kéo dài điều khó nói.",
+    "distilledWisdom": "Chờ trong gia đình phải làm trách nhiệm rõ hơn, không làm gánh nặng vô hình hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đủ điều kiện thì đừng ép cả nhà đổi ngay",
+      "interpretation": "Một thay đổi về nếp sống, chỗ ở hay cách phân việc có thể đúng về hướng nhưng chưa đủ nguồn lực và đồng thuận để thực hiện. Giữ khoảng cách với quyết định lớn giúp mọi người chuẩn bị phần thiết yếu. Thận trọng không có nghĩa bỏ mặc; việc chung hiện tại vẫn phải được chăm lo rõ ràng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để lời ngoài nhà làm lệch nhu cầu bên trong",
+      "interpretation": "So sánh với gia đình khác và những lời phán xét bên ngoài dễ khiến người trong nhà vội đổi cách sống để giữ thể diện. Điều đáng nghe là ý kiến chỉ ra ảnh hưởng thật lên các thành viên và trách nhiệm chung. Một nếp nhà vững biết tiếp nhận cảnh báo mà không giao quyền quyết định cho dư luận."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đẩy việc chung tới giới hạn rồi mới bàn",
+      "interpretation": "Khi một người gánh thay quá lâu, nghĩa vụ bị dồn lại hoặc thay đổi được áp đặt vào phút cuối, chính cách trì hoãn tạo ra khủng hoảng. Trước khi trách người thân không hợp tác, cần nhìn xem họ đã có thông tin, tiếng nói và thời gian chuẩn bị hay chưa. Chủ động sớm giúp cả nhà tránh thế bị ép."
+    },
+    {
+      "position": 4,
+      "title": "Khi xung đột nóng lên, bảo vệ người và việc cốt lõi",
+      "interpretation": "Một cuộc tranh cãi có lúc cần được dừng trước khi lời nói trở thành tổn thương khó sửa. Tạm lùi không xóa trách nhiệm phải giải quyết, nhưng giúp mọi người thoát khỏi thế chỉ muốn thắng. Điều cần giữ trước tiên là sự an toàn, phẩm giá và những nhu cầu thiết yếu của người trong nhà."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nếp sống hiện tại trong khi chờ việc lớn rõ hơn",
+      "interpretation": "Một quyết định gia đình chưa ngã ngũ không nên làm bữa ăn, lời hỏi han và phần việc thường ngày bị bỏ quên. Chính những điều nhỏ được giữ đều giúp mọi người có nền để bàn chuyện lớn. Chờ đúng cách là không đánh mất cuộc sống chung hôm nay vì một tương lai còn chưa thống nhất."
+    },
+    {
+      "position": 6,
+      "title": "Nếp nhà linh hoạt mới đón được điều ngoài dự tính",
+      "interpretation": "Hoàn cảnh của một thành viên hoặc nhu cầu chung có thể đổi theo cách gia đình chưa chuẩn bị trước. Vai trò rõ, khả năng nói thật và tinh thần chia sẻ giúp cả nhà điều chỉnh mà không hoảng loạn. Đón nhận thay đổi không có nghĩa ai cũng phải hy sinh; trách nhiệm vẫn cần được phân định công bằng."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "2.0"
+  }
+}

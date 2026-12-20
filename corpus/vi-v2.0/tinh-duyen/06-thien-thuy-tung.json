@@ -1,0 +1,52 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nói điều cần nói mà không biến tình yêu thành phiên tòa",
+    "coreMeaning": "Bất đồng không tự làm một mối quan hệ trở nên sai. Điều quyết định là hai người đang tìm sự thật và cách sống cùng khác biệt, hay đang thu thập lỗi để phân thắng thua. Hãy bảo vệ ranh giới và điều quan trọng với mình, đồng thời chừa chỗ để lời của người kia có thể làm bạn hiểu khác đi.",
+    "shadow": "Tổn thương dễ khiến bạn muốn người kia thừa nhận hoàn toàn lỗi của họ trước khi mình chịu lắng nghe. Mỗi cuộc nói chuyện khi ấy trở thành bản cáo trạng, chuyện cũ bị gọi lại để tăng phần thắng và sự gần gũi dần mất đi. Đúng mà không còn tin nhau vẫn là một mất mát.",
+    "distilledWisdom": "Mục tiêu của đối thoại là làm sự thật rõ hơn, không làm một người nhỏ lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ hiểu lầm trước khi nó thành bản án",
+      "interpretation": "Một lời nói vụng, lần lỡ hẹn hay kỳ vọng chưa được nêu ra nên được hỏi lại trước khi gán thành bản chất của người kia. Khi bất đồng còn nhỏ, đối thoại chân thành có thể sửa cách hiểu. Kéo dài im lặng thường khiến tưởng tượng thay thế điều thực sự đã xảy ra."
+    },
+    {
+      "position": 2,
+      "title": "Tạm lùi khi cuộc nói chuyện chỉ còn công kích",
+      "interpretation": "Khi một người áp đảo, ép trả lời hoặc dùng lời nói làm tổn thương, tiếp tục tranh luận không làm sự thật sáng hơn. Rời cuộc đối đầu giúp bạn giữ phẩm giá và ranh giới. Việc cần giải quyết vẫn còn đó, nhưng nó không phải được giải quyết trong thế một bên không thể lên tiếng."
+    },
+    {
+      "position": 3,
+      "title": "Giữ giá trị của mình, đừng tranh quyền đúng hết",
+      "interpretation": "Bạn có thể giữ ranh giới, lòng tự trọng và điều đã cam kết mà không cần phủ nhận mọi điều người kia cảm nhận. Nhận phần mình đã góp vào xung đột không làm quyền lợi của bạn nhỏ đi. Nó ngăn việc bảo vệ bản thân biến thành cuộc tranh giành ai vô tội hơn."
+    },
+    {
+      "position": 4,
+      "title": "Khi hiểu khác đi, hãy dám đổi cách yêu",
+      "interpretation": "Một cách cư xử từng được xem là quan tâm có thể bị người kia trải nghiệm như kiểm soát hoặc áp lực. Nếu điều đó đã rõ, bảo vệ ý định ban đầu không đủ. Dám thay đổi lời nói, kỳ vọng và cách đến gần cho thấy bạn coi mối quan hệ quan trọng hơn việc giữ hình ảnh đúng."
+    },
+    {
+      "position": 5,
+      "title": "Công bằng bắt đầu từ việc nghe đủ hai phía",
+      "interpretation": "Khi bất đồng đã sâu, mỗi người cần có cơ hội nói điều đã xảy ra, ảnh hưởng mình chịu và giới hạn mình muốn giữ. Nguyên tắc chung phải áp dụng cho cả hai, không chỉ người yếu tiếng hơn. Sự phân định đáng tin bảo vệ phẩm giá, sự tự nguyện và quyền nói không."
+    },
+    {
+      "position": 6,
+      "title": "Thắng mọi lý lẽ vẫn có thể mất nhau",
+      "interpretation": "Bạn có thể buộc người kia im tiếng, xin lỗi hoặc chấp nhận cách kể của mình. Nhưng nếu họ làm vậy chỉ để thoát khỏi tranh cãi, chiến thắng không tạo ra hiểu biết hay tin cậy. Trước khi đẩy cuộc đấu đến cùng, cần nhìn xem phần tôn trọng nào còn lại giữa hai người."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "2.0"
+  }
+}
+

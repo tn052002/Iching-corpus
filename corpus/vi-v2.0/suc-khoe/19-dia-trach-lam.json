@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lắng nghe nhịp sống thay vì ép mình theo khuôn",
+    "coreMeaning": "Chăm sóc bản thân bắt đầu từ việc nhận ra mình đang ngủ, ăn, vận động, làm việc và hồi phục ra sao trong đời sống thật. Điều phù hợp cần giúp bạn hiểu sức mình và chủ động điều chỉnh, không khiến bạn lệ thuộc vào sự nhắc nhở hay một khuôn mẫu cứng. Quan sát đều đặn tạo nền cho lựa chọn sáng suốt hơn là cố kiểm soát từng dấu hiệu.",
+    "shadow": "Mong muốn sống khỏe dễ biến thành việc theo dõi bản thân quá mức hoặc chạy theo những lời hứa nghe rất hấp dẫn. Bạn có thể ép một nếp sinh hoạt không hợp với điều kiện hiện tại rồi tự trách khi không duy trì nổi. Sự chăm sóc mất ý nghĩa khi nó làm căng thẳng tăng thêm.",
+    "distilledWisdom": "Lúc nhịp sống thuận, hãy xây nếp tự chăm sóc đủ linh hoạt cho lúc đổi khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Quan sát nhịp thật trước khi đổi nếp sống",
+      "interpretation": "Trước khi tăng vận động, giảm việc hay đổi giờ sinh hoạt, hãy nhìn vào khả năng duy trì và khoảng hồi phục hiện có. Chọn theo một hình mẫu mà không hiểu điều kiện của mình dễ tạo thêm sức ép. Sự chân thành với bản thân bắt đầu từ việc thừa nhận đúng sức và nhu cầu đang có."
+    },
+    {
+      "position": 2,
+      "title": "Học từ phản hồi của chính đời sống hằng ngày",
+      "interpretation": "Một nếp chăm sóc chỉ có giá trị khi bạn nhận ra nó ảnh hưởng thế nào đến giấc ngủ, mức căng thẳng và khả năng sinh hoạt. Quan sát ấy giúp bạn điều chỉnh thay vì chỉ làm theo lời khuyên chung. Khi cần hỗ trợ, thông tin rõ từ trải nghiệm thực tế cũng làm cuộc trao đổi hữu ích hơn."
+    },
+    {
+      "position": 3,
+      "title": "Lời hứa dễ chịu không thay được nếp bền",
+      "interpretation": "Một cách sống được quảng bá hấp dẫn hoặc khiến bạn hào hứng vài ngày chưa chắc phù hợp lâu dài. Nếu nó đòi hỏi cố sức liên tục, làm rối nhịp nghỉ hoặc tạo cảm giác thất bại, hãy nhìn lại. Điều đáng tin không nằm ở lời hứa lớn mà ở khả năng duy trì trong ngày thường."
+    },
+    {
+      "position": 4,
+      "title": "Quan tâm sức khỏe nhưng đừng kiểm soát cả ngày",
+      "interpretation": "Theo dõi quá nhiều chỉ số, giờ giấc hoặc cảm giác có thể khiến mọi sinh hoạt trở thành một bài kiểm tra. Chỉ giữ những quan sát thực sự giúp bạn biết lúc nên gắng sức và lúc cần nghỉ. Khoảng linh hoạt cần thiết để nếp sống nâng đỡ bạn thay vì trở thành nguồn áp lực mới."
+    },
+    {
+      "position": 5,
+      "title": "Hiểu nguyên tắc để tự chọn nhịp phù hợp",
+      "interpretation": "Làm đúng theo một kế hoạch không quan trọng bằng việc hiểu vì sao nó hợp với sức, lịch sống và khả năng hồi phục của bạn. Khi nguyên tắc đã rõ, bạn có thể tự điều chỉnh lúc hoàn cảnh thay đổi. Sự chủ động trưởng thành không phụ thuộc vào một người luôn quyết định hộ từng lựa chọn."
+    },
+    {
+      "position": 6,
+      "title": "Xây nếp tự chăm sóc không cần thúc ép",
+      "interpretation": "Sự hỗ trợ tốt giúp bạn dần tự nhận ra giới hạn, sắp xếp khoảng nghỉ và giữ những thói quen có thể lặp lại. Nếu mọi lựa chọn chỉ tồn tại khi có người giám sát hoặc nhắc liên tục, nền tự chủ vẫn chưa hình thành. Đích của nâng đỡ là giúp nhịp lành mạnh tiếp tục khi sự hỗ trợ lùi đi."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "2.0"
+  }
+}

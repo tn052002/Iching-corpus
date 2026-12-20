@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ phán đoán khi công việc bất ngờ rung chuyển",
+    "coreMeaning": "Một thay đổi đột ngột về vai trò, người cùng làm hoặc cách vận hành dễ làm bạn phản ứng trước khi hiểu rõ tình thế. Sự lo lắng lúc đầu có ích nếu nó kéo sự chú ý về trách nhiệm, năng lực và điều đang thật sự bị đe dọa. Bản lĩnh nghề nghiệp nằm ở chỗ lấy lại phán đoán rồi hành động đúng phần, không phải tỏ ra mình không sợ.",
+    "shadow": "Hoảng hốt khiến bạn vội bảo vệ vị trí, đổ lỗi hoặc thay đổi mọi thứ cùng lúc. Ở chiều ngược lại, sợ sai có thể làm bạn đứng yên trong khi công việc cần một quyết định. Khi nỗi sợ cầm quyền, cả hành động nóng vội lẫn bất động đều làm uy tín suy yếu.",
+    "distilledWisdom": "Biến động thử thách uy tín bằng chất lượng phán đoán, không bằng vẻ bình thản."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nỗi lo ban đầu có thể đánh thức sự chuẩn bị",
+      "interpretation": "Một nhiệm vụ mới hoặc thay đổi bất ngờ có thể làm bạn nghi ngờ năng lực của mình. Đừng che giấu phản ứng ấy bằng sự tự tin vội vã. Khi nỗi lo được chuyển thành việc hỏi rõ trách nhiệm, kiểm tra phần chưa biết và chuẩn bị nghiêm túc, nó trở thành sự thận trọng có ích."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vội giành lại vị thế vừa lung lay",
+      "interpretation": "Khi mất quyền quyết, sự ghi nhận hoặc một chỗ đứng quen thuộc, phản xạ đầu tiên thường là chứng minh mình ngay lập tức. Hành động trong hoảng hốt dễ làm bạn đánh đổi uy tín dài hạn để cứu hình ảnh trước mắt. Giữ năng lực cốt lõi và đọc lại tình thế quan trọng hơn đuổi theo vị thế cũ."
+    },
+    {
+      "position": 3,
+      "title": "Sợ sai không miễn cho bạn trách nhiệm quyết định",
+      "interpretation": "Biến động có thể làm mọi phương án đều có vẻ nguy hiểm, nhưng trì hoãn vô hạn cũng là một lựa chọn có hệ quả. Khi công việc cần phản ứng, hãy tách điều đã biết khỏi điều còn đoán và xử lý ưu tiên rõ nhất. Bình tĩnh được chứng minh bằng quyết định có căn cứ, không bằng việc né quyết định."
+    },
+    {
+      "position": 4,
+      "title": "Chạy theo từng khủng hoảng chỉ làm công việc sa lầy",
+      "interpretation": "Nếu nhóm liên tục họp gấp, đổi ưu tiên và làm lại mà vấn đề vẫn trở về, nỗ lực nhiều hơn không còn là câu trả lời. Sự mắc kẹt nằm ở cách phân quyền, truyền thông hoặc xử lý nguyên nhân. Cần đổi phương pháp vận hành thay vì tiếp tục lấy phản ứng khẩn cấp làm bằng chứng của tận tâm."
+    },
+    {
+      "position": 5,
+      "title": "Giữa biến động, giữ chắc trách nhiệm cốt lõi",
+      "interpretation": "Khi nhiều thay đổi nối tiếp, bạn không cần có ngay mọi câu trả lời để giữ được vai trò. Điều quan trọng là không để hoảng loạn lan thành chỉ đạo mâu thuẫn, tiêu chuẩn thất thường hoặc lời hứa thiếu căn cứ. Giữ phần việc thiết yếu vận hành và nói rõ điều chưa biết là một dạng lãnh đạo."
+    },
+    {
+      "position": 6,
+      "title": "Học từ khủng hoảng nơi khác trước khi đến lượt mình",
+      "interpretation": "Một sai lầm của nhóm khác hoặc biến động trong ngành có thể chỉ ra điểm yếu mà công việc của bạn cũng đang có. Đừng biến bài học ấy thành tin đồn hay nỗi sợ lan rộng. Dùng nó để xem lại trách nhiệm, đường báo động và khả năng thay thế trước khi chính tình thế buộc bạn phải học."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "2.0"
+  }
+}

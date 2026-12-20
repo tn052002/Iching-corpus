@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhịp sống quá sức cần được sắp xếp lại",
+    "coreMeaning": "Khi nếp sinh hoạt liên tục khó duy trì, tăng ý chí chưa chắc tháo được trở ngại. Khối lượng việc, thời gian ngủ nghỉ, mức vận động hoặc sự hỗ trợ quanh bạn có thể đang không khớp với sức mình. Giảm cường độ và quay về củng cố những nền nếp căn bản tạo khoảng để quan sát rõ hơn, thay vì tiếp tục một nhịp sống chỉ đứng vững nhờ cố sức.",
+    "shadow": "Nỗi sợ mình yếu đi dễ khiến bạn xem mệt mỏi là thứ phải thắng, giữ lịch quá tải hoặc âm thầm chịu đựng để không làm phiền ai. Càng dùng ý chí che lấp giới hạn, bạn càng khó nhận ra phần nào trong đời sống đang cần được chia bớt hoặc thay đổi.",
+    "distilledWisdom": "Biết sức là đổi nhịp trước khi cố gắng biến thành tự bào mòn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Quá tải đã rõ, đừng tăng thêm cường độ",
+      "interpretation": "Khi lịch sống hiện tại đã để lại quá ít thời gian ngủ, nghỉ hoặc thư giãn, thêm một mục tiêu mới chỉ làm nền nếp mong manh hơn. Dừng trước một cam kết vượt sức không phải thiếu kỷ luật. Đó là giữ khoảng cần thiết để bạn duy trì những điều đang thực sự nâng đỡ mình."
+    },
+    {
+      "position": 2,
+      "title": "Giai đoạn bận rộn vẫn cần ranh giới hồi phục",
+      "interpretation": "Có lúc trách nhiệm khiến bạn phải đi qua một quãng căng thẳng khó tránh. Điều đó không biến nghỉ ngơi thành xa xỉ. Xác định phần việc cần làm, phần có thể chia và khoảng nghỉ phải giữ giúp nỗ lực có giới hạn, thay vì để một giai đoạn bất thường trở thành nhịp sống kéo dài."
+    },
+    {
+      "position": 3,
+      "title": "Quay về giữ lại những nền nếp căn bản",
+      "interpretation": "Khi lịch sống rối lên, cố thêm nhiều thay đổi cùng lúc thường làm bạn càng khó duy trì. Trở lại với giờ ngủ, bữa ăn, vận động và khoảng nghỉ phù hợp trong đời sống thật giúp bạn nhìn rõ điều gì đang nâng đỡ mình. Căn bản ổn định quan trọng hơn một kế hoạch chăm sóc quá cầu kỳ."
+    },
+    {
+      "position": 4,
+      "title": "Không cần tự mình gánh hết sức ép",
+      "interpretation": "Một lịch sống quá tải đôi khi không thể sửa chỉ bằng kỷ luật cá nhân. Chia lại việc nhà, trách nhiệm hoặc kỳ vọng với người liên quan có thể tạo ra khoảng nghỉ thực tế. Nhận hỗ trợ không làm bạn yếu đi; nó thừa nhận rằng sức khỏe chịu ảnh hưởng từ cách đời sống được tổ chức quanh mình."
+    },
+    {
+      "position": 5,
+      "title": "Áp lực lớn cần những người biết giữ lời",
+      "interpretation": "Khi bạn đang đi qua một giai đoạn nhiều sức ép, sự hỗ trợ đáng tin nằm ở hành động đều đặn hơn là lời động viên lớn. Người biết tôn trọng giới hạn, chia phần việc đã nhận và không làm bạn phải quản thêm họ mới thực sự giảm gánh. Chọn chỗ dựa bằng cách họ cư xử."
+    },
+    {
+      "position": 6,
+      "title": "Cách chăm sóc không phù hợp thì nên đổi",
+      "interpretation": "Một nếp sinh hoạt từng hữu ích có thể không còn hợp với lịch sống và khả năng hiện tại. Quay lại nhu cầu căn bản, xem phản ứng thực tế và tìm hỗ trợ chuyên môn phù hợp khi cần giúp bạn đổi cách có căn cứ. Giữ mục tiêu chăm sóc mình không buộc bạn trung thành với một khuôn cũ."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "2.0"
+  }
+}

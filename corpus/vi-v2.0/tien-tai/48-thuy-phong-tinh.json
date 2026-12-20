@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ cho nguồn tạo thu nhập không bị hao mòn",
+    "coreMeaning": "Thu nhập lâu dài thường được nuôi bởi tay nghề, uy tín, quan hệ trao đổi và một cách làm giữ được chất lượng qua thời gian. Có nguồn giá trị chưa đủ; người cần còn phải hiểu, tiếp cận và sẵn lòng trả cho điều bạn cung cấp. Gìn giữ khả năng tạo tiền vì thế gồm cả chăm phần cốt lõi lẫn sửa con đường đưa giá trị ấy ra trao đổi.",
+    "shadow": "Một nguồn thu có tiềm năng vẫn cạn dần khi công sức thất thoát qua cách định trách nhiệm mơ hồ, điều khoản thiếu rõ hoặc chi phí không được nhìn thấy. Tìm thêm khoản thu không giải quyết được việc phần giá trị đang có chưa đến được người cần hoặc không trở về thành tiền.",
+    "distilledWisdom": "Nguồn thu bền cần giá trị thật và một cách trao đổi không làm nó rò rỉ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khả năng kiếm tiền bị bỏ lâu sẽ dần suy yếu",
+      "interpretation": "Một tay nghề không còn được rèn, một mối làm ăn thiếu chăm sóc hoặc một nguồn thu bị xem là đương nhiên đều có thể mất giá trị. Khoản tiền từng tạo ra trong quá khứ không bảo đảm nguồn ấy còn sống. Điều nuôi thu nhập cần tiếp tục được dùng và gìn giữ."
+    },
+    {
+      "position": 2,
+      "title": "Có giá trị nhưng cách thu tiền đang làm công sức thất thoát",
+      "interpretation": "Bạn có thể làm ra điều người khác cần mà tiền vẫn không trở về tương xứng vì báo giá, thỏa thuận, thanh toán hoặc phân chia trách nhiệm không rõ. Làm nhiều hơn qua cùng một cách trao đổi chỉ làm chỗ rò lớn hơn. Vấn đề nằm ở đường đưa giá trị thành thu nhập."
+    },
+    {
+      "position": 3,
+      "title": "Giá trị chưa gặp đúng nhu cầu thì chưa thành nguồn thu",
+      "interpretation": "Một sản phẩm, kỹ năng hay kinh nghiệm tốt vẫn có thể không được trả tiền nếu người cần không nhận ra hoặc không tiếp cận được. Cảm giác bị đánh giá thấp không tự tạo đầu ra. Giá trị tài chính xuất hiện khi điều bạn làm giải quyết nhu cầu thật bằng cách người khác hiểu và sử dụng được."
+    },
+    {
+      "position": 4,
+      "title": "Sửa nền trao đổi trước khi mở thêm nguồn thu",
+      "interpretation": "Sổ sách thiếu rõ, nghĩa vụ lẫn lộn và cách thu chi tùy hứng làm một nguồn tiền tốt cũng khó bền. Củng cố cách ghi nhận, thỏa thuận và phân trách nhiệm giúp công sức không tiếp tục rơi khỏi hệ thống. Mở rộng trước khi sửa nền chỉ nhân thêm phần khó kiểm soát."
+    },
+    {
+      "position": 5,
+      "title": "Giá trị rõ ràng tự tạo ra sự tin cậy trong trao đổi",
+      "interpretation": "Khi điều bạn cung cấp hữu ích, chất lượng nhất quán và điều kiện trao đổi minh bạch, người khác có căn cứ để quay lại. Nguồn thu như nước trong: ý nghĩa nằm ở việc nó phục vụ đúng nhu cầu, không ở lời quảng bá lớn hơn giá trị thực tế."
+    },
+    {
+      "position": 6,
+      "title": "Mở cơ hội cùng tạo giá trị nhưng giữ nghĩa vụ rõ ràng",
+      "interpretation": "Một nguồn tạo tiền đã vững có thể nuôi nhiều người qua việc chia sẻ tay nghề, đầu việc hoặc cơ hội hợp tác. Sự rộng mở không có nghĩa để một bên lấy hết lợi ích hay đẩy rủi ro sang bên khác. Cách phân chia minh bạch bảo vệ cả nguồn thu lẫn người cùng góp sức."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "2.0"
+  }
+}

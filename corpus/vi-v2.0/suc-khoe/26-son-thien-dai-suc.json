@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng sức bền trước khi tăng thêm mức tải",
+    "coreMeaning": "Khả năng chịu tải được gây dựng qua nhịp ngủ nghỉ, vận động, hồi sức và sự đều đặn phù hợp với hoàn cảnh. Biết giữ lại sức, không tăng cường độ chỉ vì hưng phấn, là một phần của chuẩn bị. Nếp sống chỉ có ý nghĩa khi giúp bạn tham gia những việc cần làm mà không phủ nhận giới hạn thực tế.",
+    "shadow": "Tích lũy sức khỏe dễ bị biến thành cuộc đua dự trữ thành tích, trong khi nghỉ ngơi lại bị xem là yếu đuối. Chiều ngược lại, chuẩn bị cũng có thể trở thành lý do né mọi hoạt động. Quẻ không cho biết tình trạng y khoa và không thay thế đánh giá chuyên môn khi cần.",
+    "distilledWisdom": "Sức bền đến từ nhịp tích lũy có giới hạn, không từ việc ép cơ thể chứng minh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng tăng tải khi nền hồi sức chưa đủ",
+      "interpretation": "Nếu nhịp hiện tại đã vượt phần nghỉ ngơi và hồi sức bạn thực sự duy trì được, thêm cường độ chỉ làm khoảng thiếu hụt lớn hơn. Giảm hoặc dừng bước tăng lúc này là quản lý sức, không phải thất bại. Một kế hoạch tốt phải chứa được giới hạn đang có."
+    },
+    {
+      "position": 2,
+      "title": "Dùng giai đoạn chậm để củng cố nếp nền",
+      "interpretation": "Khi chưa phù hợp để tăng hoạt động, hãy nhìn xem nhịp ngủ, nghỉ, vận động và áp lực nào còn thiếu ổn định. Chuẩn bị tạo ra một nếp có thể duy trì và dữ kiện rõ hơn về mức chịu tải. Chờ mà không thay đổi điều kiện nào chỉ kéo dài sự né tránh."
+    },
+    {
+      "position": 3,
+      "title": "Rèn sức bằng tiến trình có thể kiểm chứng",
+      "interpretation": "Cảm giác sung sức trong một ngày không thay thế được sự đều đặn qua thời gian. Mức tải vừa sức giúp bạn nhận ra khả năng duy trì, cách hồi phục và điểm cần điều chỉnh trước khi đòi hỏi nhiều hơn. Việc rèn luyện không cần trở thành cuộc thử gan."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn trước khi quá tải thành nếp",
+      "interpretation": "Giờ làm, trách nhiệm chăm sóc và thời gian nghỉ cần có ranh giới từ khi áp lực mới tăng. Nếu mọi khoảng trống đều bị lấp bằng việc phải làm, cơ thể sẽ liên tục trả giá cho một nếp sống thiếu giới hạn. Sửa sớm dễ hơn chờ đến khi không còn khoảng hồi sức."
+    },
+    {
+      "position": 5,
+      "title": "Sửa điều kiện tạo ra quá tải lặp lại",
+      "interpretation": "Khi cùng một kiểu kiệt sức hoặc căng thẳng cứ quay lại, tự trách thiếu ý chí chỉ che mất môi trường đang nuôi nó. Hãy nhìn vào mức tải, nhịp sinh hoạt và trách nhiệm chưa được phân lại. Những dấu hiệu kéo dài, nghiêm trọng hoặc đáng lo cần được chăm sóc chuyên môn phù hợp."
+    },
+    {
+      "position": 6,
+      "title": "Mở rộng hoạt động khi sức và hoàn cảnh cùng hợp",
+      "interpretation": "Khi nếp nền đã ổn định, mức chịu tải được hiểu rõ và hoàn cảnh cho phép, tiếp tục giữ mình quá mức có thể làm sức tích lũy không được sử dụng. Tăng hoạt động nên phản ánh khả năng thực tế, không phải lời hứa rằng sẽ an toàn hay đạt một trạng thái nhất định."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "2.0"
+  }
+}

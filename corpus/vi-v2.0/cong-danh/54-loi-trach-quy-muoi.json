@@ -1,0 +1,23 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng nhận danh vị khi quyền hạn và trách nhiệm còn mơ hồ",
+    "coreMeaning": "Một vai trò mới có thể hấp dẫn vì danh xưng, sự công nhận hoặc cảm giác được tiến lên. Trước khi nhận, cần nhìn rõ việc mình phải gánh, quyền quyết định thực có và tiêu chuẩn dùng để đánh giá kết quả. Vị trí còn khiêm tốn vẫn có giá trị nếu nó cho bạn phạm vi rõ để làm tốt và trưởng thành.",
+    "shadow": "Mong muốn được thừa nhận dễ khiến bạn nhận một chức danh lớn nhưng quyền hạn nhỏ, hoặc gánh trách nhiệm mà không có điều kiện hoàn thành. Khi vị thế đi trước năng lực và thỏa thuận, nỗ lực chứng minh mình thường làm uy tín hao mòn nhanh hơn.",
+    "distilledWisdom": "Chức vị chỉ đáng nhận khi bạn hiểu mình được quyền làm gì và phải chịu trách nhiệm đến đâu."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vị trí còn nhỏ vẫn đủ để chứng minh năng lực", "interpretation": "Một vai trò giới hạn không làm công sức của bạn trở nên vô nghĩa. Khi phạm vi còn hẹp, hãy hiểu chuẩn công việc, hoàn thành phần được giao và nhận rõ ranh giới quyết định của mình. Kết quả chắc chắn trong việc vừa sức tạo nền tốt hơn việc đòi quyền lớn trước khi có đủ căn cứ."},
+    {"position": 2, "title": "Chưa thấy toàn cảnh, hãy giữ nguyên tắc nghề nghiệp", "interpretation": "Bạn có thể chưa biết hết những quan hệ, kỳ vọng hoặc ràng buộc phía sau một vai trò mới. Trong lúc thông tin còn thiếu, đừng hứa điều mình chưa kiểm chứng hay bỏ chuẩn nghề để chiều lòng người có quyền. Giữ nguyên tắc giúp bạn bảo toàn khả năng lựa chọn khi bức tranh rõ hơn."},
+    {"position": 3, "title": "Đừng giành vị trí bằng cách nhận mọi điều kiện", "interpretation": "Nóng lòng tiến lên dễ khiến bạn chấp nhận trách nhiệm lớn nhưng quyền hạn mơ hồ, hoặc im lặng trước điều kiện làm việc bất hợp lý. Một chức vị có được bằng cách tự hạ thấp giới hạn sẽ khó giúp bạn làm đúng vai trò. Sự phù hợp quan trọng hơn việc bước lên bằng mọi giá."},
+    {"position": 4, "title": "Chậm nhận vai trò còn hơn bước vào sai chỗ", "interpretation": "Áp lực phải tiến nhanh có thể khiến một lời mời chưa rõ ràng trông giống cơ hội không thể bỏ lỡ. Chờ thêm để hiểu quyền hạn, người cùng làm và điều kiện thành công là một phần của trách nhiệm nghề nghiệp. Sự chậm lại có ý nghĩa khi nó giúp bạn chọn đúng nơi để đóng góp."},
+    {"position": 5, "title": "Năng lực thật quan trọng hơn vẻ ngoài chức vị", "interpretation": "Một vai trò ít hào nhoáng nhưng cho phép bạn làm việc có chất lượng và giữ được chuẩn nghề có thể đáng giá hơn danh xưng nổi bật. Uy tín đến từ phán đoán, kết quả và cách bạn đối xử với người cùng làm. Vẻ ngoài của vị thế không thay được giá trị nghề nghiệp bên trong."},
+    {"position": 6, "title": "Chức danh rỗng không thay được quyền hạn thực", "interpretation": "Một danh xưng nghe lớn nhưng không có quyền quyết định, nguồn lực hoặc trách nhiệm được xác lập chỉ tạo ra hình thức của vị thế. Nếu mọi bên dựa vào tên gọi mà né việc làm rõ vai trò, mâu thuẫn sẽ dồn vào người thực hiện. Công danh cần thực chất, không chỉ cần một chỗ đứng trên sơ đồ."}
+  ],
+  "source": {"file": "54-loi-trach-quy-muoi.json", "reflectionQuestionId": 54, "editorialVersion": "2.0"}
+}

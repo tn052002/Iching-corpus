@@ -1,0 +1,23 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gỡ điểm nghẽn để việc học lại liền mạch",
+    "coreMeaning": "Một phần chưa hiểu, nỗi ngại hỏi hoặc phản hồi thiếu rõ có thể làm kiến thức tách thành những mảnh không nối được với nhau. Hoán hướng đến việc tìm đúng chỗ đang nghẽn, trở lại nền tảng và khôi phục dòng học qua giải thích, luyện tập và kiểm chứng. Tiến bộ không đến từ học tản ra thật nhiều, mà từ làm tan điều đang cản sự hiểu.",
+    "shadow": "Bỏ hết cấu trúc mỗi khi gặp khó dễ biến tò mò thành sự phân tán. Ngược lại, bám một cách học chỉ vì đã quen có thể giữ nguyên điểm mù. Tháo gỡ đúng không phải né phần khó; nó giúp bạn nhìn phần khó bằng một đường tiếp cận có căn cứ hơn.",
+    "distilledWisdom": "Việc học thông trở lại khi điểm nghẽn được gọi tên và nền tảng được nối liền."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Gỡ lỗ hổng nhỏ trước khi nó chặn phần sau", "interpretation": "Một khái niệm hiểu sai hoặc thao tác chưa vững có thể làm nhiều bài tiếp theo trở nên rối. Xác định và sửa sớm giúp bạn không phải học chồng lên nền thiếu chắc. Đừng dùng số giờ hay lượng tài liệu để che chỗ chưa hiểu; một câu hỏi đúng lúc có thể khôi phục cả mạch học."},
+    {"position": 2, "title": "Trở về nguồn giải thích đủ đáng tin", "interpretation": "Khi nhiều cách giải làm bạn mất phương hướng, hãy tìm điểm tựa có thể kiểm chứng: tài liệu rõ nguồn, người giải thích được lý do hoặc ví dụ cho thấy nguyên tắc vận hành. Chọn chỗ dựa không có nghĩa phụ thuộc vào một người. Mục tiêu là lấy lại khả năng tự hiểu và tự kiểm tra."},
+    {"position": 3, "title": "Bỏ ngại ngùng để thừa nhận phần chưa hiểu", "interpretation": "Sợ bị đánh giá dễ khiến bạn im lặng, đoán tiếp hoặc học thuộc điều mình chưa nắm. Nói đúng chỗ vướng mở đường cho phản hồi hữu ích và tiết kiệm nhiều vòng lặp sai. Buông thể diện không đồng nghĩa chấp nhận lời hạ thấp; môi trường học tốt phải cho phép sai mà vẫn giữ sự tôn trọng."},
+    {"position": 4, "title": "Vượt khỏi nhóm quen để mở rộng cách hiểu", "interpretation": "Một nhóm học hoặc trường phái có thể vô tình củng cố cùng một điểm mù vì mọi người dùng chung giả định. Đối chiếu cách giải khác giúp bạn nhìn kiến thức ở phạm vi rộng hơn. Mở rộng không phải trộn mọi ý kiến thành một; tiêu chuẩn, bằng chứng và khả năng giải thích vẫn quyết định điều nên giữ."},
+    {"position": 5, "title": "Người hướng dẫn phải làm rõ chỗ đang tắc", "interpretation": "Khi người học rối, thêm mệnh lệnh hoặc tài liệu không chắc giải quyết được vấn đề. Người hướng dẫn có trách nhiệm chỉ rõ mục tiêu, tiêu chuẩn và mối nối còn thiếu, rồi phản hồi nhất quán với bài làm thực tế. Uy tín dạy học nằm ở khả năng làm người học hiểu hơn, không ở lời khẳng định quyền uy."},
+    {"position": 6, "title": "Rời cách học đang bào mòn mà không khai sáng", "interpretation": "Một lớp, nguồn tài liệu hoặc cách luyện không còn đáng theo nếu nó liên tục làm bạn lệ thuộc, sợ sai hoặc mất quyền đặt câu hỏi mà kiến thức vẫn không sáng hơn. Đổi khoảng cách không phải bỏ việc học. Đó là bảo vệ khả năng tiếp tục học trong môi trường có giải thích, phản hồi và tôn trọng."}
+  ],
+  "source": {"file": "59-phong-thuy-hoan.json", "reflectionQuestionId": 59, "editorialVersion": "2.0"}
+}

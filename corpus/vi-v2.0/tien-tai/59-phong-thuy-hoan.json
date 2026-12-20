@@ -1,0 +1,23 @@
+{
+  "number": 59,
+  "name": "Phong Thủy Hoán",
+  "shortName": "Hoán",
+  "chineseName": "渙",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gỡ mập mờ để tiền bạc trở lại đúng dòng",
+    "coreMeaning": "Tiền bạc dễ chia cách con người khi nghĩa vụ, quyền quyết định và phần đóng góp bị giấu sau những giả định khác nhau. Hoán hướng đến việc tháo nút thắt ấy bằng thông tin rõ, thỏa thuận có thể kiểm chứng và ưu tiên chung. Dòng tiền thông suốt không có nghĩa tiền phải tản đi; nó có nghĩa nguồn lực được nhìn thấy và đi tới đúng nhu cầu đã được thống nhất.",
+    "shadow": "Chia nhỏ nguồn lực hoặc cắt mọi cam kết trong lúc bất an có thể làm tình thế thêm rời rạc. Ngược lại, giữ một thỏa thuận chỉ để tránh mất hòa khí cũng khiến nghĩa vụ âm thầm tích lại. Tháo gỡ có giá trị khi nó trả lại sự minh bạch và quyền lựa chọn.",
+    "distilledWisdom": "Tiền bớt chia cách khi nghĩa vụ rõ và quyền quyết định không bị che khuất."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Làm rõ sai lệch nhỏ trước khi thành món nợ lòng", "interpretation": "Một khoản chưa khớp, phần chi chưa được nói hoặc kỳ vọng hoàn trả khác nhau có thể nhanh chóng biến thành nghi ngờ. Xác nhận con số và trách nhiệm khi vấn đề còn nhỏ giúp giữ cả nguồn lực lẫn quan hệ. Im lặng vì ngại nói chuyện tiền chỉ khiến mỗi bên tự tạo một câu chuyện riêng."},
+    {"position": 2, "title": "Đặt nguồn lực trên điểm tựa kiểm chứng được", "interpretation": "Giữa biến động, điểm tựa đáng tin là điều bạn nhìn rõ: nguồn thu thực, nghĩa vụ đã biết, thỏa thuận có bằng chứng và phần dự phòng trong quyền kiểm soát. Lời hứa thuận tai không thay thế được nền ấy. Sự ổn định bắt đầu từ cái có thể xác nhận, không từ việc bám vào một cơ hội để bớt lo."},
+    {"position": 3, "title": "Bỏ sĩ diện để nói thật khả năng gánh tiền", "interpretation": "Muốn giữ hình ảnh dư dả hoặc không thua kém dễ khiến bạn nhận phần chi và nghĩa vụ vượt quá khả năng hiện có. Nói rõ giới hạn giúp ngăn áp lực tiền bạc kéo dài và tạo cơ hội phân chia công bằng hơn. Thành thật về nguồn lực không đồng nghĩa giao quyền quyết định hay chấp nhận sự hạ thấp."},
+    {"position": 4, "title": "Vượt lợi ích riêng để giữ nghĩa vụ chung", "interpretation": "Khi mỗi người chỉ bảo vệ phần mình, các khoản thiết yếu và cam kết chung dễ bị bỏ giữa khoảng trống trách nhiệm. Thống nhất điều cần được bảo đảm trước giúp nguồn lực quy tụ đúng chỗ. Mục tiêu chung không phải lý do để một bên gánh thay mọi người hoặc từ bỏ quyền hỏi rõ cách tiền được dùng."},
+    {"position": 5, "title": "Người giữ quyền tiền phải nói rõ và làm đúng", "interpretation": "Khi thông tin về số tiền, thời hạn hoặc nghĩa vụ không nhất quán, bất an sẽ lan nhanh hơn chính thiếu hụt. Người đang giữ quyền quyết định cần công khai phần đã biết, phần chưa chắc và cách cam kết được thực hiện. Lời trấn an chỉ có giá trị khi dòng tiền và trách nhiệm phản ánh đúng điều đã nói."},
+    {"position": 6, "title": "Rời ràng buộc tiền bạc đang gây tổn hại", "interpretation": "Một thỏa thuận không còn đáng giữ khi nó dựa vào ép buộc, che giấu hoặc khiến bạn liên tục mất quyền từ chối. Tách khỏi ràng buộc gây hại không phải phủ nhận mọi cam kết; đó là ngừng để tiền trở thành công cụ kiểm soát. Quyết định tài chính vẫn cần dựa trên thông tin và trách nhiệm cụ thể của bạn."}
+  ],
+  "source": {"file": "59-phong-thuy-hoan.json", "reflectionQuestionId": 59, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Quản tiền chung mà không giữ mọi quyền quyết định",
+    "coreMeaning": "Khi bạn có quyền phân bổ tiền hoặc đang nâng đỡ tài chính cho người khác, hãy hiểu rõ nhu cầu, nghĩa vụ và khả năng tự gánh của các bên. Nói rõ con số và phạm vi trách nhiệm giúp sự hỗ trợ tạo thêm năng lực thay vì tạo lệ thuộc. Tiền được trao đúng cách không chỉ giải quyết thiếu hụt trước mắt; nó còn giữ được phẩm giá và quyền lựa chọn.",
+    "shadow": "Giúp đỡ bằng tiền dễ đi kèm mong muốn kiểm soát cách người khác sống hoặc buộc họ biết ơn. Lời hứa rộng rãi nhưng thiếu khả năng thực hiện cũng làm lòng tin hao mòn. Khi một bên giữ hết thông tin và quyền quyết định, quan hệ tiền bạc sẽ che giấu sự lệch quyền lực.",
+    "distilledWisdom": "Lúc nguồn lực thuận, hãy trao trách nhiệm để sự tự chủ còn lại khi hỗ trợ giảm đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu nghĩa vụ thật trước khi đưa tiền",
+      "interpretation": "Một khoản hỗ trợ hoặc phân bổ chỉ đúng khi dựa trên nhu cầu và trách nhiệm thực tế. Nếu vội quyết theo điều bạn cho là tốt, tiền có thể đi sai chỗ hoặc gắn người nhận vào điều kiện họ chưa hiểu. Hỏi rõ mục đích, giới hạn và phần mỗi bên sẽ gánh là sự tôn trọng cần thiết."
+    },
+    {
+      "position": 2,
+      "title": "Minh bạch con số để cùng chịu trách nhiệm",
+      "interpretation": "Lòng tin về tiền không đến từ việc một người lo hết và người kia chỉ làm theo. Khi các bên cùng nhìn được nguồn thu, khoản phải chi và nghĩa vụ liên quan, họ có thể góp cách giải quyết và học từ lựa chọn của nhau. Sự rõ ràng biến hỗ trợ thành trách nhiệm chung."
+    },
+    {
+      "position": 3,
+      "title": "Ưu đãi hấp dẫn không thay thế được cam kết thật",
+      "interpretation": "Lời hứa về lợi ích, sự dễ dãi hoặc một khoản nhượng bộ có thể khiến người khác đồng ý nhanh. Nhưng nếu điều kiện bị giấu hoặc khả năng thực hiện không chắc, thiện chí sẽ sớm thành ngờ vực. Trong chuyện tiền bạc, đáng tin quan trọng hơn cảm giác hào phóng nhất thời."
+    },
+    {
+      "position": 4,
+      "title": "Hỗ trợ đủ dùng, đừng kiểm soát từng khoản",
+      "interpretation": "Người nhận trách nhiệm cần biết giới hạn và mục đích của nguồn tiền, nhưng không nhất thiết phải xin phép cho mọi lựa chọn nhỏ. Giám sát quá sâu làm chậm quyết định và khiến họ né trách nhiệm thật. Kiểm soát đúng mức bảo vệ nghĩa vụ chung mà vẫn để người có năng lực tự xoay xở."
+    },
+    {
+      "position": 5,
+      "title": "Đặt nguyên tắc để người khác tự quyết",
+      "interpretation": "Nếu chỉ một người hiểu số liệu và quyết định mọi khoản, hệ thống tiền bạc sẽ phụ thuộc vào người đó. Hãy làm rõ tiêu chí, giới hạn và cách đối chiếu để người liên quan có thể tự lựa chọn trong phần mình gánh. Trí tuệ tài chính còn nằm ở việc tạo ra trách nhiệm có thể tiếp nối."
+    },
+    {
+      "position": 6,
+      "title": "Giúp người khác đủ sức tự gánh phần mình",
+      "interpretation": "Sự rộng rãi có chiều sâu không giữ người nhận trong vai cần được cứu. Khi điều kiện cho phép, việc chia sẻ thông tin, trao dần quyền quản lý và xác định điểm kết thúc hỗ trợ giúp họ đứng vững hơn. Khoản giúp đỡ tốt nhất mở thêm khả năng tự chủ, không mua sự lệ thuộc."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dự định vững khi người cùng làm sống đúng cam kết",
+    "coreMeaning": "Một dự định không được giữ chỉ bằng mục tiêu hấp dẫn. Người liên quan cần hiểu vai trò, nguyên tắc quyết định và phần trách nhiệm phải làm đều khi sự hào hứng ban đầu qua đi. Điều người khởi xướng yêu cầu ở cộng sự cũng phải hiện diện trong cách họ chia thông tin, giữ lời và nhận hậu quả. Nề nếp đúng giúp kế hoạch tiến mà không phụ thuộc vào quyền lực của một người.",
+    "shadow": "Quy trình có thể bị dùng để kiểm soát thay vì phối hợp, trong khi danh nghĩa linh hoạt dễ che việc không ai chịu trách nhiệm. Tiêu chuẩn kép từ người dẫn dắt làm cam kết mất giá trị nhanh nhất. Một kế hoạch thiếu nề nếp sớm muộn cũng phải dùng áp lực để giữ người cùng làm.",
+    "distilledWisdom": "Kế hoạch đáng tin khi nguyên tắc chung được sống bởi chính người đặt ra nó."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đặt nguyên tắc trước khi bắt tay triển khai", "interpretation": "Trước khi công việc tăng tốc, cần làm rõ mục tiêu, quyền quyết định và điều mỗi người phải bàn giao. Nếu quy tắc chỉ được đặt sau khi xảy ra lỗi, chúng dễ trở thành cách quy trách nhiệm. Một khung rõ từ đầu giúp bất đồng được xử lý theo việc, không theo vị thế."},
+    {"position": 2, "title": "Giữ đều những việc nền của kế hoạch", "interpretation": "Dự định thường không hỏng ở ý tưởng lớn mà ở thông tin không cập nhật, cam kết nhỏ bị quên và phần việc không ai muốn nhận. Làm đều việc nền giữ cho người khác có thể phối hợp và thấy tiến độ thật. Sự tận tâm cần hiện diện sau khi cảm giác mới mẻ đã hết."},
+    {"position": 3, "title": "Giữ kỷ luật mà không bóp nghẹt phản biện", "interpretation": "Buông lỏng làm vai trò mờ và chất lượng trượt, nhưng áp quy trình cứng lên mọi tình huống khiến người cùng làm chỉ biết tuân lệnh. Kỷ luật tốt xác định giới hạn, hậu quả và khoảng được thử. Nó giúp dự định trưởng thành thay vì bảo vệ quyền kiểm soát của người khởi xướng."},
+    {"position": 4, "title": "Đầu tư vào nền tảng để dự định tự đứng vững", "interpretation": "Nguồn lực không chỉ là tiền hoặc số người tham gia. Dự định còn cần lòng tin, thông tin, năng lực và thời gian đủ để người chịu trách nhiệm làm tốt. Dồn mọi hiểu biết vào một người tạo tốc độ trước mắt nhưng làm kế hoạch mong manh. Nền chung mạnh mới mở được đường dài."},
+    {"position": 5, "title": "Dẫn dắt bằng lòng tin và quyền hạn rõ", "interpretation": "Người khởi xướng không cần quyết mọi chi tiết để giữ hướng. Họ cần nghe người làm trực tiếp, giao quyền tương xứng và đánh giá công bằng. Khi cộng sự được tin để tự chịu trách nhiệm, dự định có thêm năng lực phán đoán thay vì chỉ thêm người thực hiện mệnh lệnh."},
+    {"position": 6, "title": "Giữ lời với chính nguyên tắc của kế hoạch", "interpretation": "Một dự định mất nền khi người dẫn dắt đòi minh bạch nhưng giấu thông tin, đòi đúng hạn nhưng thay ưu tiên tùy ý hoặc đòi nhận lỗi nhưng tự giữ ngoại lệ. Lòng thành phải thấy được qua quyết định. Nguyên tắc chỉ gắn kết người cùng làm khi không ai đứng cao hơn nó."}
+  ],
+  "source": {"file": "37-phong-hoa-gia-nhan.json", "reflectionQuestionId": 37, "editorialVersion": "2.0"}
+}

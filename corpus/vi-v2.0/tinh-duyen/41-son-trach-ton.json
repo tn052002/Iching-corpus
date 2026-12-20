@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt điều dư thừa để tình cảm có chiều sâu",
+    "coreMeaning": "Tình cảm không sâu hơn nhờ thêm lời hứa, sự chú ý hay những mối dây chưa được phân định. Có lúc bạn cần bớt một kỳ vọng, thói quen kiểm soát hoặc quan hệ mập mờ để điều quan trọng giữa hai người có khoảng phát triển. Giảm đúng phần không làm tình yêu nghèo đi; nó trả lại sự tự nguyện và rõ ràng cho lựa chọn gần nhau.",
+    "shadow": "Nhân danh hy sinh, bạn có thể liên tục thu nhỏ nhu cầu, ranh giới và tiếng nói của mình để giữ một mối quan hệ. Đó không phải tinh thần của giảm bớt sáng suốt. Nếu chỉ một người phải mất đi còn người kia không chịu trách nhiệm, sự gần gũi sẽ đổi thành lệ thuộc hoặc bất bình âm thầm.",
+    "distilledWisdom": "Bớt điều cản trở, không bớt sự tự trọng và trách nhiệm đôi bên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Quan tâm người ấy mà vẫn giữ trách nhiệm riêng",
+      "interpretation": "Có mặt khi người kia cần không đồng nghĩa bỏ hết cam kết, nếp sống và giới hạn của mình. Nếu bạn liên tục gánh thay để chứng minh tình cảm, hai người sẽ khó nhìn rõ ai phải chịu trách nhiệm cho lựa chọn nào. Sự chăm sóc lành mạnh biết lượng sức và không dùng hy sinh để đòi lại sự gắn bó."
+    },
+    {
+      "position": 2,
+      "title": "Nâng đỡ mà không tự làm mình nhỏ lại",
+      "interpretation": "Bạn có thể lắng nghe, nói thật hoặc chia sẻ kinh nghiệm mà không phải nhận hết nỗi lo và hậu quả của người kia. Tình cảm trưởng thành không đòi một người yếu đi để người còn lại thấy được cứu giúp. Hỗ trợ đúng làm cả hai có khả năng tự đứng vững hơn, thay vì kéo dài sự phụ thuộc."
+    },
+    {
+      "position": 3,
+      "title": "Thu gọn những mối dây làm cam kết mơ hồ",
+      "interpretation": "Quá nhiều sự chú ý, lựa chọn chưa khép hoặc người ngoài cùng quyết dễ khiến mối quan hệ không biết đang đứng ở đâu. Bớt một mối dây không còn phù hợp có thể làm lựa chọn giữa hai người rõ hơn. Điều quan trọng không phải sở hữu nhau, mà là tự nguyện dành chỗ cho cam kết có chiều sâu."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ cách cư xử đang bào mòn gần gũi",
+      "interpretation": "Né nói thật, thử lòng hoặc kiểm soát có thể trở thành thói quen khiến cả hai mệt mỏi. Khi nhận ra, thay đổi sớm quan trọng hơn giữ thể diện. Giảm điều gây hại không bảo đảm một kết quả định sẵn, nhưng giúp hai người nhìn mối quan hệ bằng hành vi thật thay vì tiếp tục sống trong phòng vệ."
+    },
+    {
+      "position": 5,
+      "title": "Đón nhận tình cảm mà không nghi ngờ mọi điều",
+      "interpretation": "Khi đã bớt so sánh và nhu cầu kiểm soát, bạn dễ nhận ra sự quan tâm được thể hiện đều đặn qua hành động. Đừng gạt bỏ chỉ vì nó không giống hình dung cũ, nhưng cũng đừng gọi mọi lời hứa là chân thành. Biết nhận tình cảm cần đi cùng khả năng nhìn rõ sự tự nguyện và trách nhiệm."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục nhường khi đã mất cân bằng",
+      "interpretation": "Một mối quan hệ không thể lớn lên bằng việc một người mãi giảm nhu cầu và quyền lựa chọn. Khi phần dư thừa đã bỏ, bước tiếp theo là cùng tạo thêm tin cậy, khoảng sống và sự nâng đỡ. Cho đi có ý nghĩa khi làm cả hai vững hơn, không phải khi giữ một người ở vị trí luôn phải hy sinh."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "2.0"
+  }
+}

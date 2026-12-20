@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhịp sống được nuôi bằng điều bạn lặp lại mỗi ngày",
+    "coreMeaning": "Khả năng duy trì thân và tâm chịu ảnh hưởng từ nhịp ngủ, nghỉ, vận động, làm việc và những thông tin bạn tiếp nhận. Không một lựa chọn riêng lẻ thay cho cả nếp sống. Nuôi dưỡng đúng là nhận ra điều nào thực sự giúp bạn giữ sức, điều nào chỉ tạo cảm giác dễ chịu tạm thời và khi nào cần thêm hỗ trợ.",
+    "shadow": "So thể trạng hay nhịp sống với người khác có thể khiến bạn bỏ qua giới hạn của mình. Dùng kích thích, phân tán hoặc cố gắng quá mức để che nhu cầu nghỉ ngơi chỉ làm nếp sống lệch thêm. Chăm người khác đến mức không còn phần hồi sức cho mình cũng không bền.",
+    "distilledWisdom": "Sức khỏe được nâng đỡ bởi một nhịp sống phù hợp, đều đặn và có giới hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng dùng nhịp sống người khác ép lên mình",
+      "interpretation": "Khả năng chịu tải, hoàn cảnh và nhu cầu nghỉ của mỗi người không giống nhau. Chạy theo lịch làm việc, tập luyện hay nghỉ ngơi của người khác dễ khiến bạn bỏ qua những tín hiệu và nguồn lực mình đang có. Một nhịp sống có ích phải phù hợp với khả năng duy trì của chính bạn."
+    },
+    {
+      "position": 2,
+      "title": "Giải khuây tạm thời không thay được hồi sức",
+      "interpretation": "Thêm kích thích, đổi việc liên tục hoặc tranh thủ một khoảng nghỉ ngắn có thể giúp bạn dễ chịu lúc ấy nhưng chưa chắc đáp ứng nhu cầu thật. Điều thiếu có thể là giấc ngủ, khoảng lặng, vận động hoặc bớt một phần tải. Gọi đúng nhu cầu giúp bạn không lệ thuộc vào cách bù đắp sai chỗ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiếp tục nuôi nếp sống làm mình kiệt sức",
+      "interpretation": "Một thói quen đem lại khoái cảm hoặc hiệu suất tức thời vẫn có thể chiếm mất giờ nghỉ và làm nhịp sinh hoạt khó giữ. Dấu hiệu cần nhìn là bạn biết điều ấy khiến mình mất cân bằng nhưng vẫn dùng nó để né mệt mỏi hay áp lực. Cảm giác dễ chịu trước mắt không phải thước đo duy nhất."
+    },
+    {
+      "position": 4,
+      "title": "Muốn chăm người khác, bạn cũng cần người đỡ phần",
+      "interpretation": "Khi nhiều trách nhiệm chăm sóc hoặc công việc đang dựa vào bạn, tự mình gánh hết sẽ lấy mất phần nghỉ cần thiết. Nhờ người chia việc, điều chỉnh kỳ vọng hoặc tìm hỗ trợ phù hợp không phải bỏ trách nhiệm. Đó là cách giữ khả năng nâng đỡ người khác mà không xóa nhu cầu của chính mình."
+    },
+    {
+      "position": 5,
+      "title": "Biết sức mình để giữ nhịp sống ổn định",
+      "interpretation": "Khi thời gian và năng lượng còn hạn chế, giữ một vài nếp nền có thể duy trì quan trọng hơn liên tục thêm mục tiêu mới. Bạn không cần tự giải quyết mọi áp lực. Giảm phần quá sức và nhận hỗ trợ đúng lúc giúp việc chăm sóc bản thân không biến thành một nghĩa vụ nữa phải chạy theo."
+    },
+    {
+      "position": 6,
+      "title": "Người khác cần bạn không có nghĩa bạn luôn sẵn sàng",
+      "interpretation": "Khi nhiều người dựa vào sự có mặt của bạn, mỗi lời nhận thêm trách nhiệm đều ảnh hưởng đến thời gian nghỉ và mức tải đang mang. Nâng đỡ có trách nhiệm bao gồm nói rõ giới hạn và bảo vệ một nhịp sống có thể tiếp tục. Sự tận tâm không được đo bằng việc xóa hết nhu cầu của mình."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chọn sự đồng hành tôn trọng nhịp sống của bạn",
+    "coreMeaning": "Một nhóm cùng vận động, nghỉ ngơi hoặc giữ nếp sinh hoạt có thể tạo động lực và nâng đỡ lúc bạn dễ bỏ cuộc. Sự đồng hành tốt không bắt mọi người theo cùng một nhịp; nó giúp từng người nói được giới hạn và nhận hỗ trợ phù hợp. Những thỏa thuận về thời gian, cường độ và khoảng nghỉ giữ lòng tin khi năng lượng hoặc hoàn cảnh sống thay đổi.",
+    "shadow": "Đông người tham gia hoặc một người dẫn dắt đầy nhiệt tình chưa bảo đảm nếp chung phù hợp. Khi sự thuộc về phụ thuộc vào việc theo kịp số đông, bạn dễ bỏ qua nhu cầu nghỉ ngơi hoặc giữ im điều không thể duy trì chỉ để không bị đứng ngoài.",
+    "distilledWisdom": "Nhóm nâng đỡ thật sự để mỗi người giữ được giới hạn và quyền điều chỉnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đổi nhịp theo mọi lời khuyên quanh mình",
+      "interpretation": "Bạn có thể muốn tham gia một nếp sinh hoạt chung nhưng lại dao động trước nhiều ý kiến trái chiều. Cần nói rõ thời gian, sức chịu đựng và giới hạn thực tế của mình rồi quan sát cách nhóm đáp lại. Sự tôn trọng cụ thể đáng tin hơn khí thế hoặc lời trấn an chung chung."
+    },
+    {
+      "position": 2,
+      "title": "Hỗ trợ thật nằm trong những cử chỉ vừa sức",
+      "interpretation": "Một người đồng hành đáng tin không cần liên tục tạo thử thách lớn. Việc giữ đúng giờ, tôn trọng nhịp riêng, nhắc phần đã thống nhất và cho nhau khoảng nghỉ tạo nền hỗ trợ bền hơn. Những hành động nhỏ cho thấy sự quan tâm không phụ thuộc vào thành tích hay vẻ ngoài cố gắng."
+    },
+    {
+      "position": 3,
+      "title": "Ở trong nhóm mà giới hạn vẫn không được thấy",
+      "interpretation": "Bạn có thể tham gia đều nhưng vẫn cảm thấy lạc lõng khi nhịp sống, nhu cầu nghỉ hoặc điều mình không muốn làm luôn bị bỏ qua. Sự hiện diện không đồng nghĩa được nâng đỡ. Hãy nhìn xem môi trường ấy có thật sự cho phép mỗi người lên tiếng và điều chỉnh hay không."
+    },
+    {
+      "position": 4,
+      "title": "Khí thế chung không được lấn át giới hạn riêng",
+      "interpretation": "Một người dẫn dắt có thể quy tụ mọi người bằng năng lượng, thành tích hoặc lời hứa thay đổi mạnh mẽ. Điều cần xét là nếp chung có chừa chỗ cho nghỉ ngơi, khác biệt và quyền dừng hay không. Hào hứng chỉ đáng theo khi nó không biến việc cố sức thành thước đo thuộc về."
+    },
+    {
+      "position": 5,
+      "title": "Vị trí dẫn dắt phải được chứng minh bằng nhất quán",
+      "interpretation": "Người đặt lịch hoặc dẫn hoạt động thường được làm theo vì vai trò của họ. Lòng tin chỉ hình thành khi họ giữ cùng một nguyên tắc, tôn trọng giới hạn đã nói và chấp nhận giảm nhịp khi cần, kể cả điều đó làm kế hoạch kém ấn tượng. Quyền dẫn dắt không thay thế sự lắng nghe."
+    },
+    {
+      "position": 6,
+      "title": "Buồn khi rời một nếp chung là điều tự nhiên",
+      "interpretation": "Không còn theo được một lịch chung hoặc phải rời nhóm từng nâng đỡ có thể đem lại hụt hẫng. Bạn không cần cố duy trì bằng mọi giá để tránh cảm giác mất mát. Thừa nhận nỗi buồn giúp giữ phần kết nối có ích và tìm một nhịp khác phù hợp hơn."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "2.0"
+  }
+}

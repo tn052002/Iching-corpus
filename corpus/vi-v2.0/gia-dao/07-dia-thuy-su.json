@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà bằng trách nhiệm được chia đúng chỗ",
+    "coreMeaning": "Gia đình vững khi việc chung có người đứng ra thu xếp, nhưng mỗi người vẫn hiểu phần mình phải gánh và được lên tiếng về điều ảnh hưởng tới mình. Người có nhiều ảnh hưởng cần giữ nguyên tắc công bằng, phân việc theo khả năng và nhận trách nhiệm cho quyết định của mình. Trật tự trong nhà phải giúp mọi người cùng sống tốt hơn, không phục vụ quyền của một người.",
+    "shadow": "Vai vế, tiền bạc hoặc công sức đã bỏ ra dễ bị biến thành quyền chỉ huy lâu dài. Khi người thân làm theo vì sợ hoặc vì mang ơn, nếp nhà có vẻ yên nhưng trách nhiệm thật không lớn lên. Một người càng nắm hết mọi việc, những người còn lại càng khó học cách tự gánh phần của mình.",
+    "distilledWisdom": "Nếp nhà bền khi quyền quyết định đi cùng trách nhiệm và sự công bằng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Việc chung cần nguyên tắc rõ từ đầu",
+      "interpretation": "Phần việc, giới hạn và cách quyết định nên được nói rõ trước khi bất mãn xuất hiện. Một quy tắc chỉ áp dụng cho người ít tiếng nói không tạo ra kỷ cương, mà tạo ra sự phục tùng. Nếp nhà đáng tin là nếp được thực hiện nhất quán và có thể giải thích bằng lợi ích chung."
+    },
+    {
+      "position": 2,
+      "title": "Người đứng ra lo phải biết nghe cả nhà",
+      "interpretation": "Người thường xuyên thu xếp việc chung dễ được trao nhiều ảnh hưởng. Lòng tin ấy được giữ khi họ hỏi nhu cầu, chia việc hợp lý và nhận lỗi nếu quyết định gây khó cho người khác. Gánh vác không có nghĩa tự quyết; nó là trách nhiệm giúp mọi người cùng tham gia vào nếp sống chung."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giao việc nặng chỉ vì vai vế",
+      "interpretation": "Tuổi tác, vị trí trong nhà hay sự sẵn lòng không bảo đảm một người đủ sức đảm đương việc quan trọng. Phân trách nhiệm sai khiến người ấy quá tải và người khác phải âm thầm sửa hậu quả. Giao việc theo khả năng thực tế bảo vệ cả người nhận lẫn những người phụ thuộc vào kết quả."
+    },
+    {
+      "position": 4,
+      "title": "Biết dừng một kế hoạch làm cả nhà quá sức",
+      "interpretation": "Khi tiền bạc, thời gian hoặc sức người không còn đủ, tiếp tục việc lớn chỉ để giữ lời hay giữ thể diện có thể làm áp lực lan khắp nhà. Thu hẹp, hoãn lại hoặc đổi cách là bảo vệ lợi ích chung. Người có trách nhiệm không buộc mọi người gánh một quyết định đã mất cơ sở."
+    },
+    {
+      "position": 5,
+      "title": "Để đúng người đảm nhận đúng việc trong nhà",
+      "interpretation": "Người nhiệt tình chưa chắc phù hợp với mọi phần việc; người có kinh nghiệm cũng không nên nắm hết quyền quyết định. Hãy nhìn vào khả năng, thời gian và mức sẵn sàng thật của từng người. Phân công đúng giúp việc chung được làm tốt mà không biến đóng góp thành món nợ giữa người thân."
+    },
+    {
+      "position": 6,
+      "title": "Công lao cũ không cho quyền áp đặt lâu dài",
+      "interpretation": "Người từng cứu gia đình qua một giai đoạn khó xứng đáng được biết ơn. Nhưng đóng góp ấy không trao quyền quyết định mọi chuyện về sau, nhất là khi cách họ dùng ảnh hưởng thiếu công bằng. Biết ơn công lao và giới hạn quyền lực có thể cùng tồn tại trong một nếp nhà trưởng thành."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "2.0"
+  }
+}

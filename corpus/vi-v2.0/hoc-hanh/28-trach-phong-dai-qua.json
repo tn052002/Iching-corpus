@@ -1,0 +1,51 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để khối lượng học vượt quá nền hiểu biết",
+    "coreMeaning": "Một kỳ học, kỳ thi hoặc kỹ năng mới có thể đòi hỏi nhiều hơn nền kiến thức và thời gian hiện có. Tình thế này không được giải quyết chỉ bằng học lâu hơn. Cần nhận ra phần căn bản đang chịu tải, giảm bớt phạm vi và tìm phản hồi đúng chỗ. Học việc khó là hợp lý; bắt hiểu biết yếu gánh khối lượng quá lớn mới là điều làm tiến bộ gãy giữa đường.",
+    "shadow": "Hoàn thành nhiều bài hoặc trình bày trôi chảy dễ tạo cảm giác bạn đã bắt kịp, dù khả năng tự giải thích và tự làm vẫn chưa vững. Khi coi kiệt sức là bằng chứng cố gắng, bạn có thể dùng khối lượng để che lỗ hổng. Thành tích nhất thời không thay được một nền hiểu biết chịu được câu hỏi mới.",
+    "distilledWisdom": "Khối lượng học chỉ có ích khi nền hiểu biết đủ sức biến nó thành năng lực."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kiểm tra kiến thức nền trước khi nhận phần học khó",
+      "interpretation": "Trước một mục tiêu lớn, việc xác định phần đã hiểu, tài liệu cần dùng và cách nhận phản hồi là lớp bảo vệ quan trọng. Những chuẩn bị nhỏ ngăn bạn mất nhiều thời gian vì một lỗ hổng căn bản. Thận trọng ban đầu không làm chậm việc học; nó giúp công sức đi đúng chỗ."
+    },
+    {
+      "position": 2,
+      "title": "Kiến thức cũ có thể sống lại nhờ câu hỏi mới",
+      "interpretation": "Một điều từng học nhưng ít dùng có thể trở nên sáng rõ khi được đặt vào bài toán hoặc cách giải thích mới. Sự kết nối ấy giúp kiến thức cũ tiếp tục phát triển. Tuy vậy, cảm giác quen thuộc chỉ có giá trị khi bạn thực sự vận dụng và kiểm chứng được điều mình hiểu."
+    },
+    {
+      "position": 3,
+      "title": "Học thêm khi nền còn hổng sẽ làm tiến bộ đứt gãy",
+      "interpretation": "Khi bạn phải chép cách làm, đoán đáp án hoặc không thể giải thích phần căn bản, tăng thêm nội dung chỉ dồn sức nặng lên chỗ yếu. Cố theo kịp bằng khối lượng dễ tạo một lần vỡ lớn hơn. Quay lại sửa nền là giữ đường học, không phải thừa nhận thất bại."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố cách học trước khi tăng mục tiêu",
+      "interpretation": "Một người hướng dẫn, nhịp ôn phù hợp hoặc cách luyện có phản hồi có thể giúp bạn gánh phần học khó hơn. Nhưng hiệu quả mới sẽ bị tiêu hết nếu cùng lúc mở quá nhiều môn hoặc kỹ năng. Cách học cần được chứng minh qua hiểu biết duy trì được, không qua lịch học kín."
+    },
+    {
+      "position": 5,
+      "title": "Bài làm đẹp không thay thế được hiểu biết thật",
+      "interpretation": "Một sản phẩm trau chuốt, lời trình bày lưu loát hoặc kết quả tốt có thể tạo vẻ tiến bộ rõ rệt. Nếu bạn vẫn không tự làm lại, giải thích lý do hoặc xử lý câu hỏi khác đi, phần nền chưa thực sự hồi phục. Hãy nhìn năng lực đứng sau kết quả, không chỉ hình thức của kết quả."
+    },
+    {
+      "position": 6,
+      "title": "Hy sinh mọi nhịp sống không chứng minh bạn học đúng",
+      "interpretation": "Có lúc một mục tiêu quan trọng đòi hỏi bạn cố gắng vượt mức thường ngày, dù biết sẽ mệt. Sự quyết tâm ấy đáng trọng nhưng vẫn có giới hạn. Nếu việc học chỉ tiếp tục nhờ liên tục bỏ ngủ, bỏ nghỉ và dồn ép, cách học đang chuyển cái giá sang nền sống thay vì xây năng lực."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.json",
+    "reflectionQuestionId": 28,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "number": 62,
+  "name": "Lôi Sơn Tiểu Quá",
+  "shortName": "Tiểu Quá",
+  "chineseName": "小過",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một nhịp sống vừa sức được dựng từ điều nhỏ",
+    "coreMeaning": "Trong sức khỏe, một thay đổi nhỏ về giờ nghỉ, mức gắng sức hoặc khoảng yên thường bền hơn kế hoạch đảo lộn toàn bộ đời sống. Khi nền sinh hoạt chưa ổn định, tăng cường độ chỉ để thấy mình đang tiến dễ làm nhịp sống thêm chao đảo. Tiểu Quá hướng sự chú ý về giới hạn thực tế, dấu hiệu hằng ngày và phần điều chỉnh vừa sức có thể được duy trì.",
+    "shadow": "Biết sức không đồng nghĩa sợ mọi vận động, né mọi thay đổi hoặc tự kết luận rằng mình yếu. Cực đoan còn lại là coi mệt mỏi và xáo trộn nhỏ như thứ phải thắng bằng ý chí. Cả co cụm lẫn ép quá mức đều khiến bạn khó nghe được giới hạn thật của cơ thể và tinh thần.",
+    "distilledWisdom": "Nhịp sống tiến bộ khi mức thay đổi vừa sức và đủ bền để duy trì."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nền nghỉ ngơi chưa vững thì đừng tăng cường độ", "interpretation": "Một kế hoạch vận động, làm việc hoặc sinh hoạt quá mạnh dễ tạo cảm giác khởi đầu quyết liệt khi nền ăn, ngủ và nghỉ còn thất thường. Tăng nhanh không chứng minh được sức bền. Giữ mức gắng sức phù hợp giúp bạn quan sát phản ứng thực tế và tránh để hưng phấn ban đầu làm nhịp sống quá tải."},
+    {"position": 2, "title": "Chọn mức sinh hoạt phù hợp thay vì mức cao nhất", "interpretation": "Mức vận động, nghỉ ngơi hoặc kết nối có ích là mức phù hợp với khả năng và hoàn cảnh hiện tại, không phải mức gây ấn tượng. Đi đúng trình tự cho phép một thay đổi trở thành nếp thay vì cuộc thử sức ngắn. Vừa sức không phải làm ít; đó là chọn mức bạn còn có thể trở lại đều đặn."},
+    {"position": 3, "title": "Xáo trộn nhỏ lặp lại không nên bị xem thường", "interpretation": "Giờ ngủ liên tục trượt, khoảng nghỉ thường bị lấn hoặc mức gắng sức hay vượt dự định đều là dữ kiện đáng nhìn. Tin rằng mình sẽ chịu được không thay thế việc điều chỉnh nhịp sống. Chú ý sớm giúp một bất tiện nhỏ không tích tụ thành tình trạng quá tải khó tháo gỡ trong sinh hoạt hằng ngày."},
+    {"position": 4, "title": "Cách giữ nhịp cần đổi khi hoàn cảnh đổi", "interpretation": "Một lịch sinh hoạt từng phù hợp có thể không còn vừa sức khi công việc, trách nhiệm hoặc môi trường đã khác. Bám chặt cách cũ dễ biến kỷ luật thành sức ép. Điều đáng giữ là sự chú ý đến ăn, ngủ, nghỉ, vận động và khoảng yên; cách sắp xếp chúng cần theo điều kiện đang có."},
+    {"position": 5, "title": "Sức lực có hạn thì ổn định một nếp nhỏ", "interpretation": "Khi thời gian và sức lực chưa đủ để thay đổi nhiều mặt cùng lúc, chọn một nếp nền có ảnh hưởng rõ sẽ thực tế hơn kế hoạch toàn diện. Một giờ nghỉ được bảo vệ hoặc mức gắng sức đều đặn tạo điểm tựa cho phần khác. Làm ít hơn trong phạm vi kiểm soát không đồng nghĩa bỏ mặc sức khỏe."},
+    {"position": 6, "title": "Đừng ép nhịp sống vượt giới hạn thực tế", "interpretation": "Kéo dài cường độ chỉ để giữ hình ảnh kỷ luật có thể khiến ăn, ngủ, nghỉ và quan hệ với chính mình cùng rối loạn. Ý chí không làm nhu cầu phục hồi biến mất. Khi một nếp chỉ tồn tại bằng tự trách và liên tục vượt sức, giới hạn đã bị bỏ qua và cách tổ chức cần được xem lại."}
+  ],
+  "source": {"file": "62-loi-son-tieu-qua.json", "reflectionQuestionId": 62, "editorialVersion": "2.0"}
+}

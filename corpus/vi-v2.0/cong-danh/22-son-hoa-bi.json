@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để cách thể hiện làm sáng rõ năng lực thật",
+    "coreMeaning": "Cách trình bày công việc, ứng xử đúng mực và hình ảnh chuyên nghiệp giúp người khác nhận ra giá trị bạn đang tạo ra. Hình thức có ích khi nó làm rõ năng lực, trách nhiệm và tiêu chuẩn nghề nghiệp vốn đã có. Phần cốt lõi vẫn là việc bạn làm được gì và giữ lời ra sao.",
+    "shadow": "Danh tiếng dễ trở thành lớp trang trí che cho kết quả yếu hoặc cách làm thiếu ngay thẳng. Khi quá bận giữ hình ảnh, bạn có thể né phản hồi, giành phần nổi bật hoặc chọn việc dễ gây chú ý hơn việc thực sự cần làm.",
+    "distilledWisdom": "Uy tín bền khi cách thể hiện giúp người khác thấy đúng giá trị bạn tạo ra."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm tốt phần việc trước khi tìm cách nổi bật",
+      "interpretation": "Ở giai đoạn chưa có nhiều thành quả, chức danh, vẻ ngoài bận rộn hay lời giới thiệu lớn không làm năng lực tăng lên. Chọn cách làm giản dị, hoàn thành phần việc căn bản và để kết quả lên tiếng. Một nền nghề nghiệp chắc đáng giá hơn ấn tượng vượt trước thực lực."
+    },
+    {
+      "position": 2,
+      "title": "Trình bày tốt phải phục vụ chất lượng công việc",
+      "interpretation": "Một báo cáo rõ, cách nói mạch lạc hay diện mạo chỉn chu đều có giá trị khi giúp người khác hiểu đúng việc đã làm. Nếu nội dung còn yếu, tô đẹp câu chữ chỉ kéo dài sự nhầm lẫn. Hãy để hình thức nâng đỡ bằng chứng, trách nhiệm và quyết định nghề nghiệp."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi nguyên tắc lấy sự tán thưởng",
+      "interpretation": "Khi một cách thể hiện liên tục đem lại lời khen, bạn dễ lặp lại nó dù phần việc quan trọng đang bị bỏ quên. Sự chú ý không phải thước đo đầy đủ của đóng góp. Giữ tiêu chuẩn nghề nghiệp ngay cả khi lựa chọn đúng ít hào nhoáng hơn."
+    },
+    {
+      "position": 4,
+      "title": "Đừng đánh giá năng lực chỉ qua vẻ tự tin",
+      "interpretation": "Người nói chưa trôi chảy hoặc đề xuất còn thô có thể đang mang một ý tưởng đáng giá. Ngược lại, sự lưu loát không bảo đảm hiểu biết sâu. Trước khi trao việc hay bác bỏ một đóng góp, hãy nhìn vào căn cứ, cách làm và mức sẵn sàng chịu trách nhiệm."
+    },
+    {
+      "position": 5,
+      "title": "Sự ghi nhận chân thành không cần phô trương",
+      "interpretation": "Một lời ghi nhận đúng việc, cơ hội được phát triển hay sự hỗ trợ thiết thực thường có ý nghĩa hơn nghi thức lớn nhưng rỗng. Khi muốn tôn trọng đóng góp của ai đó, giá trị nằm ở sự công bằng và thành ý, không nằm ở mức độ phô bày trước nhiều người."
+    },
+    {
+      "position": 6,
+      "title": "Uy tín cao nhất không cần tô vẽ",
+      "interpretation": "Khi kết quả, cách ứng xử và trách nhiệm đã nhất quán, bạn không cần liên tục chứng minh mình quan trọng. Nói đúng phần đã làm, thừa nhận phần chưa biết và để người khác kiểm chứng. Sự minh bạch khiến hình ảnh nghề nghiệp nhẹ đi mà giá trị thật rõ hơn."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "2.0"
+  }
+}

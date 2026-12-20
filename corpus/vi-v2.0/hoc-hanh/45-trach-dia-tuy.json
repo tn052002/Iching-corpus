@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học cùng nhau quanh một tiêu chuẩn hiểu thật",
+    "coreMeaning": "Nhóm học, lớp học hoặc cộng đồng thực hành có thể gom nhiều cách hiểu, tài liệu và phản hồi mà một người khó tự có. Giá trị ấy chỉ xuất hiện khi mọi người cùng hướng đến việc hiểu và làm được, thay vì chỉ theo một đáp án hoặc người nói có sức hút. Quy ước về nguồn, phản biện và phần chuẩn bị giúp lòng tin học thuật đứng vững khi quan điểm khác nhau.",
+    "shadow": "Một lớp đông, người dạy nổi bật hoặc sự đồng thuận nhanh dễ bị nhầm với chất lượng. Nếu người học không dám hỏi, không biết ai chịu trách nhiệm về sai sót và chỉ lặp lại điều được tán thành, đám đông sẽ làm sự hổng kiến thức khó bị nhìn thấy hơn.",
+    "distilledWisdom": "Cộng đồng học tốt quy tụ quanh bằng chứng, thực hành và quyền đặt câu hỏi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để lời bàn làm lung lay điều đang học",
+      "interpretation": "Bạn có thể muốn theo một lớp hoặc nhóm học nhưng dao động vì nhận xét trái chiều và điều mình chưa hiểu. Hãy xem cách họ giải thích nguồn, tiếp nhận câu hỏi và sửa sai. Một cuộc trao đổi thẳng thắn cho thấy chất lượng rõ hơn danh tiếng hoặc phản ứng nhất thời của số đông."
+    },
+    {
+      "position": 2,
+      "title": "Niềm tin học tập được xây từ việc nhỏ",
+      "interpretation": "Chuẩn bị phần đã nhận, ghi nguồn rõ, trả phản hồi đúng hẹn và thừa nhận điều chưa biết tạo ra một nhóm học đáng tin. Không cần buổi trình bày lớn để chứng minh năng lực. Sự đều đặn giúp mọi người biết kiến thức nào đã được kiểm chứng và phần nào còn phải làm rõ."
+    },
+    {
+      "position": 3,
+      "title": "Có mặt trong lớp nhưng chưa được tham gia",
+      "interpretation": "Bạn có thể dự đầy đủ nhưng câu hỏi không được đón nhận, phần đóng góp không đi vào thảo luận và tiến bộ của mình không được phản hồi. Đừng nhầm việc ngồi cùng phòng với việc thuộc về môi trường học. Cần tìm cách lên tiếng hoặc chọn nơi thật sự cho phép bạn học chủ động."
+    },
+    {
+      "position": 4,
+      "title": "Người thu hút học viên phải dẫn về hiểu biết",
+      "interpretation": "Một người dạy có thể quy tụ đông người nhờ cách nói hấp dẫn, uy tín hoặc lời hứa kết quả. Điều đáng xét là phương pháp ấy có giúp người học tự giải thích, thực hành và nhận ra sai lầm hay không. Sự ngưỡng mộ không thay cho năng lực hình thành sau quá trình học."
+    },
+    {
+      "position": 5,
+      "title": "Danh vị người dạy không tự bảo đảm đúng đắn",
+      "interpretation": "Bằng cấp hoặc vị trí có thể khiến một ý kiến được chấp nhận trước khi được kiểm chứng. Lòng tin học thuật đến từ cách dùng bằng chứng nhất quán, nhận sai và giữ tiêu chuẩn ngay cả khi điều đó làm mất sự tán thưởng. Người đáng tin giúp người học có khả năng tự xét, không lệ thuộc vào danh tiếng."
+    },
+    {
+      "position": 6,
+      "title": "Tiếc một chặng học không buộc bạn ở lại",
+      "interpretation": "Khi khóa học, nhóm học hoặc quan hệ với người hướng dẫn kết thúc, nỗi buồn có thể phản ánh giá trị thật của chặng đường ấy. Hãy ghi nhận điều đã nhận được và nói lời chia tay cần thiết. Gắn bó với việc học không có nghĩa phải giữ nguyên một môi trường đã tới lúc khép lại."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "2.0"
+  }
+}

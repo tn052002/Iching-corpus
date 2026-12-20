@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn cách mình hiểu bài thay vì chỉ nhìn kết quả",
+    "coreMeaning": "Một điểm số hoặc cảm giác quen thuộc với bài học chưa cho biết bạn hiểu sâu đến đâu. Hãy quan sát cách mình giải thích, vận dụng và sửa sai trong nhiều tình huống, đồng thời xem phương pháp học đang tạo hiểu biết hay chỉ tạo sự bận rộn. Khi thấy rõ cả kết quả lẫn quá trình, bạn mới biết nên tiến tiếp hay học lại phần nền.",
+    "shadow": "Góc nhìn hẹp dễ khiến bạn đồng nhất một lần làm tốt với năng lực vững, hoặc một lần vấp với việc mình không có khả năng. Bạn có thể chỉ tìm phản hồi xác nhận điều đã tin và bỏ qua lỗi lặp lại. Phán xét quá sớm làm việc học chạy theo hình ảnh thay vì sửa đúng chỗ chưa hiểu.",
+    "distilledWisdom": "Hiểu biết được nhận ra qua cách bạn vận dụng và sửa sai, không qua một kết quả đơn lẻ."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng đánh giá năng lực từ một bài làm", "interpretation": "Một bài dễ làm đúng hoặc một bài khó làm sai chưa đủ để nói bạn đã nắm vững hay không có khả năng. Nếu vội gắn nhãn, bạn dễ bỏ qua phần kiến thức cần củng cố. Hãy nhìn cách mình giải thích, áp dụng và lặp lại kết quả qua nhiều dạng bài."},
+    {"position": 2, "title": "Nhận ra giới hạn của một cách học", "interpretation": "Một cuốn sách, người hướng dẫn hoặc phương pháp quen thuộc chỉ mở ra một phần của vấn đề. Khi chỉ nhìn qua khung ấy, bạn dễ tưởng điều chưa được nhắc tới là không quan trọng. So sánh cách giải thích và kiểm chứng bằng bài tập khác giúp lộ ra phần hiểu biết còn thiếu."},
+    {"position": 3, "title": "Xem lại cách học trước khi tăng độ khó", "interpretation": "Trước khi chuyển sang nội dung cao hơn hoặc bỏ một mục tiêu, hãy nhìn lại lỗi nào đang lặp lại và thời gian học thực sự tạo ra điều gì. Có lúc cần tiếp tục luyện, có lúc cần quay về khái niệm nền hoặc đổi cách tiếp cận. Kết quả của chính bạn là dữ kiện để phân định."},
+    {"position": 4, "title": "Thấy cấu trúc lớn trước khi học phần nâng cao", "interpretation": "Một chủ đề mới có thể hấp dẫn bởi độ khó hoặc giá trị bên ngoài, nhưng hiểu sâu đòi hỏi biết nó dựa trên những khái niệm nào. Nhìn được mối liên hệ giữa các phần giúp bạn chọn nơi cần đầu tư công sức và biết kiến thức của mình có thể đóng góp vào bài toán nào."},
+    {"position": 5, "title": "Đo cách dạy bằng điều người học hiểu", "interpretation": "Giải thích nhiều hoặc đưa ra đáp án đúng chưa chắc giúp người khác hình thành khả năng tự suy luận. Hãy nhìn vào việc người học có thể diễn đạt lại, vận dụng và tự sửa lỗi hay không. Ý định truyền đạt tốt cần được kiểm chứng bằng ảnh hưởng thật, kể cả khi người hướng dẫn phải đổi cách."},
+    {"position": 6, "title": "Biết nhiều vẫn phải giữ khả năng học lại", "interpretation": "Khi đã được xem là người giỏi, bạn dễ chỉ tiếp xúc với câu hỏi quen và bỏ qua phản hồi làm lung lay cách hiểu cũ. Vị thế ấy có thể che đi khoảng trống mà người mới lại nhìn thấy. Năng lực trưởng thành gồm cả việc thừa nhận giới hạn và học lại điều từng tưởng đã rõ."}
+  ],
+  "source": {"file": "20-phong-dia-quan.json", "reflectionQuestionId": 20, "editorialVersion": "2.0"}
+}

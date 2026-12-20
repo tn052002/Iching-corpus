@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tăng nguồn thu trên một nền tài chính chịu được sức nặng",
+    "coreMeaning": "Thu nhập bền hơn khi khả năng tạo giá trị, cách giữ cam kết và năng lực gánh nghĩa vụ cùng lớn lên. Một khoản tiền nhỏ được tạo đều và quản lý rõ có thể trở thành nền cho quy mô lớn hơn. Điều đáng theo dõi không chỉ là tiền vào tăng bao nhiêu, mà là sau mỗi bước bạn có hiểu rõ chi phí, phần phải trả và sức duy trì hay không.",
+    "shadow": "Doanh số, mức thu nhập hoặc nguồn tiền mới dễ tạo cảm giác năng lực tài chính đã đổi khác. Nếu chi phí, nghĩa vụ và khả năng tạo tiền chưa được kiểm chứng qua thời gian, vẻ ngoài đi lên có thể che một nền tảng ngày càng dễ đổ vỡ.",
+    "distilledWisdom": "Chỉ tăng quy mô nghĩa vụ khi khả năng tạo và giữ tiền đã theo kịp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một cơ hội kiếm tiền vẫn cần được chứng minh bằng kết quả",
+      "interpretation": "Người quen, khách hàng hoặc cộng sự có thể tin tưởng trao cho bạn cơ hội tạo thu nhập đầu tiên. Sự giới thiệu ấy giúp mở đường nhưng không thay phần việc phải làm. Giao đúng giá trị, minh bạch điều chưa chắc và giữ cam kết mới biến niềm tin ban đầu thành nguồn thu có nền."
+    },
+    {
+      "position": 2,
+      "title": "Giao dịch rõ ràng đáng giá hơn vẻ ngoài dư dả",
+      "interpretation": "Một thỏa thuận vừa sức, nói thật về điều cung cấp và thực hiện đúng hạn tạo tín nhiệm tốt hơn màn phô bày quy mô. Tiền bạc bền với sự minh bạch về giá trị, chi phí và nghĩa vụ. Hình thức lớn không bù được một cam kết thiếu căn cứ."
+    },
+    {
+      "position": 3,
+      "title": "Nguồn thu mới mở ra cũng mở thêm nghĩa vụ",
+      "interpretation": "Khi đầu ra, đơn hàng hoặc cơ hội làm thêm xuất hiện thuận lợi, bạn dễ chỉ nhìn phần tiền sẽ nhận. Hãy tính cả công sức, chi phí, thời gian và trách nhiệm đi kèm. Con đường ít vật cản vẫn có thể làm nguồn lực mỏng đi nếu nhận quá phần mình duy trì được."
+    },
+    {
+      "position": 4,
+      "title": "Thành quả tài chính luôn đứng trên nhiều phần đóng góp",
+      "interpretation": "Nguồn thu của bạn có thể được nâng bởi người cùng làm, gia đình chia sẻ gánh nặng hoặc điều kiện sẵn có. Nhìn nhận những phần ấy giúp việc phân chia lợi ích và nghĩa vụ công bằng hơn. Tự coi mọi thành quả là của riêng mình dễ làm mất chính sự hỗ trợ đã tạo đà."
+    },
+    {
+      "position": 5,
+      "title": "Mỗi bậc tăng trưởng cần một nền kiểm soát tương xứng",
+      "interpretation": "Trước khi nhận thêm nghĩa vụ hoặc mở rộng nguồn thu, cần biết dòng tiền hiện tại vận hành ra sao và phần nào còn phụ thuộc vào may mắn nhất thời. Đi từng bậc cho phép bạn sửa sai khi cái giá còn nhỏ. Tăng nhanh hơn khả năng kiểm soát chỉ làm số lớn che rủi ro."
+    },
+    {
+      "position": 6,
+      "title": "Đừng chạy theo con số khi tiền đã mất mục đích",
+      "interpretation": "Bạn có thể tiếp tục làm nhiều hơn, xoay vòng lớn hơn hoặc nhận những ràng buộc khó hiểu chỉ để thấy con số tăng. Khi việc kiếm tiền làm đời sống nghèo đi và nghĩa vụ vượt khỏi tầm nhìn, cố gắng thêm chưa chắc là tiến bộ. Cần trở lại mục đích và giới hạn thực."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "2.0"
+  }
+}

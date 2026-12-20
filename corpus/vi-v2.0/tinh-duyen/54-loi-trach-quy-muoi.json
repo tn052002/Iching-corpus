@@ -1,0 +1,23 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sức hút không thay thế được vị trí rõ ràng giữa hai người",
+    "coreMeaning": "Một sự rung động mạnh có thể khiến bạn muốn bước nhanh vào gắn bó trước khi hai người hiểu mong muốn, giới hạn và mức cam kết của nhau. Cảm xúc mở ra cuộc gặp, nhưng sự tự nguyện và trách nhiệm mới cho biết mối quan hệ có nền hay không. Chậm lại để nhìn rõ vị trí của mình không làm tình cảm kém chân thành.",
+    "shadow": "Sợ mất một người dễ khiến bạn chấp nhận mập mờ, im lặng trước điều làm mình tổn thương hoặc cố giành một vị trí chưa được hai bên cùng xác nhận. Khi mong muốn được gắn bó lấn át lòng tự trọng, tên gọi của quan hệ có thể che khuất sự bất bình đẳng bên trong.",
+    "distilledWisdom": "Chỉ bước sâu hơn khi cả hai hiểu và tự nguyện nhận cùng một mức cam kết."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Gần nhau trong giới hạn đã được hai bên hiểu rõ", "interpretation": "Một mối quan hệ đang hình thành chưa cần mang ngay mọi lời hứa của gắn bó lâu dài. Điều quan trọng là hai người hiểu mình đang ở đâu, giữ lời trong phạm vi đã nói và không dùng kỳ vọng ngầm để buộc nhau. Sự rõ ràng trong bước nhỏ tạo nền cho tin cậy lớn hơn."},
+    {"position": 2, "title": "Chưa hiểu hết nhau, vẫn phải giữ ranh giới", "interpretation": "Cảm xúc mạnh không cho bạn biết toàn bộ cách một người giữ lời, đối diện khác biệt hay tôn trọng điều bạn không đồng ý. Khi bức tranh còn thiếu, giữ nguyên tắc và quan sát hành động giúp bạn không trao hết quyền lựa chọn quá sớm. Thận trọng không có nghĩa phủ nhận rung động."},
+    {"position": 3, "title": "Đừng giành tình cảm bằng cách hạ thấp mình", "interpretation": "Nóng lòng được chọn có thể khiến bạn chấp nhận một vị trí mập mờ, chịu điều mình không đồng thuận hoặc liên tục chứng minh mình xứng đáng. Tình cảm đạt được bằng cách từ bỏ ranh giới khó tạo ra sự bình đẳng. Bạn không cần ép một cam kết chưa đủ nền để xác nhận giá trị của mình."},
+    {"position": 4, "title": "Đừng để nỗi sợ muộn thúc ép cam kết", "interpretation": "Áp lực từ thời gian, sự cô đơn hoặc kỳ vọng xung quanh dễ khiến một cột mốc trở nên cấp bách hơn sự phù hợp. Chờ thêm để hai người hiểu nhu cầu và trách nhiệm của nhau có thể giữ bạn khỏi một lời hứa vội. Sự chờ đợi chỉ có ý nghĩa khi vẫn có đối thoại thật."},
+    {"position": 5, "title": "Chân thành đáng tin hơn vẻ ngoài lãng mạn", "interpretation": "Những biểu hiện đẹp dễ gây xúc động, nhưng giá trị của tình cảm nằm ở sự nhất quán, đúng mực và khả năng tôn trọng nhau khi không thuận ý. Một người không cần phô bày tình yêu để chứng minh sự gắn bó. Hành động kín đáo mà đáng tin thường nói rõ hơn hình ảnh hào nhoáng."},
+    {"position": 6, "title": "Tên gọi không cứu được một gắn bó rỗng", "interpretation": "Một mối quan hệ có danh phận hoặc nghi thức vẫn có thể thiếu đối thoại, chăm sóc và trách nhiệm hai chiều. Khi chỉ còn hình thức, cố giữ tên gọi dễ trì hoãn việc nhìn thẳng vào điều đã mất. Thực chất của gắn bó nằm ở cách hai người hiện diện cho nhau, không ở nhãn được đặt bên ngoài."}
+  ],
+  "source": {"file": "54-loi-trach-quy-muoi.json", "reflectionQuestionId": 54, "editorialVersion": "2.0"}
+}

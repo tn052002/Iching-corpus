@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Mở rộng dự định bằng giá trị tạo ra",
+    "coreMeaning": "Thêm người, tiền, thời gian hay phạm vi không mặc nhiên làm một dự định tốt hơn. Nguồn lực chỉ có ích khi giúp giả định được kiểm chứng, việc quan trọng được làm chắc và những người liên quan nhìn thấy giá trị chung. Trước khi mở rộng, hãy phân định phần tăng thêm đang giải quyết một điểm nghẽn thật hay chỉ nuôi cảm giác mọi thứ đang tiến nhanh.",
+    "shadow": "Một dự định thuận lợi ban đầu dễ phình to trước khi nền được thử. Bạn có thể thêm mục tiêu, kéo thêm người hoặc hứa thêm lợi ích trong khi quyền quyết định và trách nhiệm còn mơ hồ. Sự gia tăng thiếu trật tự làm chi phí phối hợp lớn hơn giá trị tạo ra và khiến người cùng làm mất niềm tin.",
+    "distilledWisdom": "Chỉ mở rộng phần làm giá trị và khả năng thực hiện cùng tăng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng thời cơ để hoàn thành việc có giá trị",
+      "interpretation": "Khi điều kiện vừa mở ra, đừng phân tán nguồn lực vào quá nhiều hướng. Chọn một kết quả quan trọng đủ để kiểm chứng dự định và làm nó đến nơi đến chốn. Thời cơ lớn trở thành lợi ích khi tạo ra bằng chứng thật; nếu chỉ làm phạm vi lớn hơn, nó sẽ nhanh chóng biến thành áp lực."
+    },
+    {
+      "position": 2,
+      "title": "Nhận hỗ trợ mà giữ rõ mục đích ban đầu",
+      "interpretation": "Một cộng sự, nguồn lực hay cánh cửa mới có thể giúp dự định tiến nhanh hơn. Trước khi nhận, cần hiểu kỳ vọng, quyền can dự và nghĩa vụ đi kèm. Sự giúp đỡ đáng dùng là thứ củng cố mục đích chính; hỗ trợ buộc bạn đổi hướng mà không thể nói rõ lý do sẽ làm dự định mất tính ngay thẳng."
+    },
+    {
+      "position": 3,
+      "title": "Biến trở ngại thành dữ liệu để sửa kế hoạch",
+      "interpretation": "Một lần triển khai thất bại không tự làm dự định mạnh hơn. Hãy nhìn xem giả định nào sai, nguồn lực nào thiếu và cách phối hợp nào không chịu được thực tế. Khi nguyên nhân được chuyển thành thay đổi cụ thể, khó khăn trở thành vốn hiểu biết. Nếu chỉ đổi lời giải thích, lần vấp tiếp theo sẽ vẫn như cũ."
+    },
+    {
+      "position": 4,
+      "title": "Muốn đổi lớn phải tạo được sự đồng thuận",
+      "interpretation": "Một thay đổi tác động đến nhiều người cần hơn một ý tưởng đúng. Người chịu trách nhiệm và người chịu hệ quả phải hiểu mục đích, được nói điều họ biết và thấy rõ phần mình sẽ gánh. Dùng ảnh hưởng để nối các bên tạo ra lực triển khai; dùng ảnh hưởng để bỏ qua phản đối chỉ đẩy rủi ro về sau."
+    },
+    {
+      "position": 5,
+      "title": "Góp điều cần thiết mà không giành quyền sở hữu",
+      "interpretation": "Khi bạn có nguồn lực hoặc kinh nghiệm mà dự định đang thiếu, sự đóng góp chân thành có thể giúp việc chung tiến xa. Đừng biến phần góp ấy thành lý do để đòi quyền quyết định mọi thứ hoặc nhận hết sự ghi nhận. Giá trị được tạo ra quan trọng hơn việc tên ai đứng trên nó."
+    },
+    {
+      "position": 6,
+      "title": "Chỉ thu lợi sẽ làm cộng sự rời đi",
+      "interpretation": "Nếu một dự định luôn gom lợi ích về một phía, chuyển rủi ro cho người khác và chỉ nhớ đến đóng góp chung khi cần thêm nguồn lực, sự hợp tác sẽ cạn. Thành quả khó bền khi những người tạo ra nó không thấy phần công bằng. Muốn đi tiếp, lợi ích và trách nhiệm phải được phân bổ lại rõ ràng."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "2.0"
+  }
+}

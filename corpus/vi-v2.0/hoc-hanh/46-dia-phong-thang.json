@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nâng trình độ bằng nền hiểu biết được xây từng lớp",
+    "coreMeaning": "Khả năng học tập lớn lên khi kiến thức nền, thực hành và phản hồi được tích lũy theo thứ tự. Một chứng nhận hay cấp học mới có thể ghi nhận bước tiến, nhưng không thay cho điều bạn thực sự hiểu và làm được. Càng học lên cao, bạn càng cần nối điều mới với nền cũ và chịu trách nhiệm về cách mình sử dụng kiến thức.",
+    "shadow": "Điểm số, bằng cấp hoặc lời khen dễ tạo cảm giác trình độ đã đi xa hơn thực lực. Nếu phần căn bản bị bỏ qua và sai sót không được sửa, cột mốc học tập cao hơn chỉ làm khoảng hổng khó thừa nhận hơn.",
+    "distilledWisdom": "Kiến thức đứng vững khi mỗi tầng mới được đặt trên phần nền đã hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Người tin vào bạn có thể mở cánh cửa học tập",
+      "interpretation": "Một người dạy hoặc bạn học có thể nhận ra khả năng trước khi bạn đủ tự tin. Sự khích lệ ấy giúp bạn bước vào phần khó hơn, nhưng tiến bộ vẫn cần thực hành và tiếp nhận phản hồi. Đừng dùng lời tin tưởng để tự mãn; hãy dùng nó làm chỗ bắt đầu."
+    },
+    {
+      "position": 2,
+      "title": "Một câu hỏi thật đáng giá hơn câu trả lời bóng bẩy",
+      "interpretation": "Trong việc học lâu dài, thừa nhận phần chưa hiểu và làm bài đều đặn quan trọng hơn biểu hiện thông thạo. Sự chân thành học thuật cho phép sai sót được nhìn thấy và sửa đúng chỗ. Một màn trình bày đẹp không bù được kiến thức chưa qua kiểm chứng."
+    },
+    {
+      "position": 3,
+      "title": "Qua một cột mốc chưa có nghĩa đã dùng được kiến thức",
+      "interpretation": "Khi hoàn thành một khóa học hoặc bước vào cấp độ mới, con đường phía trước có thể mở rộng nhanh. Cơ hội ấy cũng đòi bạn vận dụng điều đã học, tự nhận ra giới hạn và tiếp tục kiểm chứng. Đạt yêu cầu đầu vào không miễn cho phần học thật ở phía sau."
+    },
+    {
+      "position": 4,
+      "title": "Tri thức của bạn được nâng bởi nhiều nguồn",
+      "interpretation": "Điều bạn hiểu hôm nay mang công sức của người dạy, người phản biện và những nguồn đã được gây dựng trước đó. Ghi nhận đúng nguồn không làm suy giảm năng lực cá nhân. Nó đặt việc học vào một trật tự đáng tin và giúp người khác kiểm tra, tiếp nối điều bạn trình bày."
+    },
+    {
+      "position": 5,
+      "title": "Đi qua từng bậc trước khi nhận phần khó hơn",
+      "interpretation": "Muốn giải bài phức tạp phải nắm nguyên lý; muốn hướng dẫn người khác phải tự làm và giải thích được. Bỏ qua phần nền tạo cảm giác tiến nhanh nhưng làm sai sót lặp lại ở mức cao hơn. Mỗi bậc học cần chứng minh bằng khả năng sử dụng, không chỉ hoàn thành."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tích lũy kiến thức khi đã mất câu hỏi thật",
+      "interpretation": "Bạn có thể tiếp tục học thêm, lấy thêm chứng nhận hoặc thu gom tài liệu mà không biết chúng phục vụ điều gì. Khi việc học chỉ nhằm cảm thấy mình đang đi lên, bền bỉ dễ thành né tránh thực hành. Cần trở lại vấn đề muốn hiểu trước khi chất thêm nội dung."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "2.0"
+  }
+}

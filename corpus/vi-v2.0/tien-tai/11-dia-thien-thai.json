@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tiền bạc lưu thông khi lợi ích và nghĩa vụ cân bằng",
+    "coreMeaning": "Dòng tiền trở nên lành mạnh khi thu nhập, chi tiêu và nghĩa vụ được kết nối bằng thỏa thuận rõ ràng. Sự hanh thông không chỉ là có nhiều tiền hơn, mà là người tạo ra, người sử dụng và người cùng gánh đều hiểu phần của mình. Khi nguồn lực đang thuận, giữ minh bạch và khả năng đáp ứng cam kết quan trọng hơn việc mở rộng chỉ để chứng minh dư dả.",
+    "shadow": "Giai đoạn dễ xoay xở khiến bạn tưởng mọi khoản chi hoặc lời hứa đều có thể bù lại sau. Tiền chung dễ bị một người quyết định, lợi ích ngắn hạn che nghĩa vụ dài hơn, còn vẻ hòa thuận ngăn các bên nói rõ điều bất công. Dòng tiền vẫn chạy nhưng lòng tin có thể đã âm thầm cạn.",
+    "distilledWisdom": "Sự dư dả chỉ bền khi tiền đi cùng minh bạch, công bằng và nghĩa vụ vừa sức."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Góp nguồn lực với người cùng giữ một nguyên tắc",
+      "interpretation": "Một nguồn thu hoặc việc làm ăn có thể mở rộng nhờ nhiều người góp sức, nhưng sự quen biết không đủ làm nền. Cần cùng hiểu cách chia lợi ích, chịu chi phí và giữ lời. Liên kết đúng biến nguồn lực nhỏ thành sức chung; liên kết theo phe chỉ dồn rủi ro cho người ở ngoài."
+    },
+    {
+      "position": 2,
+      "title": "Rộng tay có giới hạn và đối xử công bằng",
+      "interpretation": "Bạn có thể chấp nhận một thiếu sót hoặc cho người khác thêm thời gian mà không xóa bỏ nghĩa vụ. Sự rộng lượng mất ý nghĩa khi chỉ dành cho người thân cận hoặc khiến người còn lại phải gánh thay. Công bằng cần cả lòng thông cảm lẫn điều kiện rõ ràng cho mọi bên."
+    },
+    {
+      "position": 3,
+      "title": "Bảo vệ nền tài chính trong lúc nguồn lực dồi dào",
+      "interpretation": "Thu nhập tốt hoặc việc buôn bán thuận lợi không xóa nhu cầu hiểu chi phí và các cam kết đã tạo ra. Thời thuận dễ khiến mức chi tăng nhanh hơn khả năng duy trì. Nhìn trước giới hạn giúp bạn gìn giữ sự chủ động, không biến một giai đoạn dư dả thành nghĩa vụ kéo dài."
+    },
+    {
+      "position": 4,
+      "title": "Giữ lòng tin mà không dùng tiền để ràng buộc",
+      "interpretation": "Quan hệ tiền bạc bền khi các bên giữ lời vì tôn trọng thỏa thuận, không vì một người liên tục phô khả năng chi trả hoặc tạo cảm giác mắc nợ. Tin nhau không có nghĩa bỏ chứng từ hay im lặng trước khoản chưa rõ. Minh bạch bảo vệ sự gần gũi khỏi hiểu lầm."
+    },
+    {
+      "position": 5,
+      "title": "Người nắm nguồn lực cần hạ bớt ưu thế",
+      "interpretation": "Có nhiều tiền hoặc tạo ra phần thu nhập lớn hơn không cho bạn quyền áp đặt cách dùng khoản chung. Khi người có ưu thế chịu nghe nhu cầu và giới hạn của người cùng gánh, một quyết định tài chính dễ đạt đồng thuận thực. Khiêm nhường ở đây là chia sẻ quyền hiểu và quyền lên tiếng."
+    },
+    {
+      "position": 6,
+      "title": "Thu hẹp cam kết khi dòng tiền không còn thông",
+      "interpretation": "Khi nghĩa vụ đã vượt khả năng hoặc cách tạo thu nhập cũ suy yếu, vay mượn niềm tin để duy trì vẻ ổn định chỉ kéo dài điểm gãy. Cần nhìn thẳng khoản nào không còn phù hợp, giảm phạm vi và lập lại thỏa thuận. Cưỡng giữ mức cũ dễ làm mất cả tiền lẫn quan hệ."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "2.0"
+  }
+}

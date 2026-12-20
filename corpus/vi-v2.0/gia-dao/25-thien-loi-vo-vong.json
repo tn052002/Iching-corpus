@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lo việc nhà bằng trách nhiệm, không bằng cưỡng cầu",
+    "coreMeaning": "Trong gia đình, sự chân thành nằm ở việc nhận đúng phần trách nhiệm, nói thật điều đang xảy ra và tôn trọng tiếng nói của người liên quan. Hãy làm điều cần làm vì nếp sống chung, không để mong muốn được biết ơn hay được nghe lời dẫn dắt. Thu xếp tận tâm vẫn có thể bị hiểu lầm; điều đó không cho ai quyền áp đặt.",
+    "shadow": "Người tin mình đang hy sinh vì gia đình dễ cho rằng ý tốt đủ để quyết định thay người khác. Khi mọi việc không như mong muốn, bạn cũng có thể ôm hết lỗi hoặc vội sửa mọi xáo trộn. Cả kiểm soát lẫn tự trách đều che khuất trách nhiệm thật của từng người trong nhà.",
+    "distilledWisdom": "Làm tròn phần mình và để người thân chịu trách nhiệm cho phần họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói thẳng việc chung khi trách nhiệm đã rõ",
+      "interpretation": "Khi một việc trong nhà cần được xử lý và bạn biết phần mình phải làm, đừng dùng im lặng, dò ý hay sắp đặt để tránh bất đồng. Một cuộc trao đổi rõ ràng giúp mọi người thấy trách nhiệm thực tế. Nó không bảo đảm ai cũng đồng ý, nhưng ngăn kỳ vọng ngầm dẫn dắt nếp nhà."
+    },
+    {
+      "position": 2,
+      "title": "Gánh việc nhà không phải để được mang ơn",
+      "interpretation": "Nếu mỗi đóng góp đều kèm mong đợi được nghe lời hoặc được công nhận, việc chăm lo sẽ dần trở thành một khoản nợ tình cảm. Hãy phân chia trách nhiệm theo khả năng và nhu cầu chung. Nếp nhà bền được tạo bởi phần việc thật, không bởi việc ghi công ai hy sinh nhiều hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận hết lỗi cho một xáo trộn trong nhà",
+      "interpretation": "Một thay đổi của người thân, quyết định từ bên ngoài hoặc biến cố bất ngờ có thể làm nếp sống đảo lộn dù bạn đã chu toàn. Hãy nhìn rõ phần mình cần sửa và phần thuộc trách nhiệm của người khác. Ôm mọi lỗi không làm gia đình công bằng hay vững hơn."
+    },
+    {
+      "position": 4,
+      "title": "Giữ sự công bằng, nhưng điều chỉnh cách phân việc",
+      "interpretation": "Tôn trọng, giữ lời và không thiên vị là nền cần được giữ ngay cả khi hoàn cảnh gia đình đổi khác. Vai trò, lịch sinh hoạt và cách chia trách nhiệm thì không nhất thiết bất biến. Giữ giá trị chung bằng một cách mới tốt hơn là ép mọi người sống theo khuôn cũ."
+    },
+    {
+      "position": 5,
+      "title": "Không phải mọi lệch nhịp đều cần can thiệp",
+      "interpretation": "Người thân có thể cần thời gian tự thích nghi với vai trò, thói quen hoặc khoảng cách mới. Vội phân xử và thu xếp thay dễ làm họ mất cơ hội tự chịu trách nhiệm. Hãy phân biệt một giai đoạn chuyển tiếp với sự bỏ bê, bất công hay tổn thương đang thực sự lặp lại."
+    },
+    {
+      "position": 6,
+      "title": "Đừng lấy tình thân làm lý do quyết định thay",
+      "interpretation": "Bạn có thể muốn bảo vệ người nhà nhưng vẫn can thiệp quá sâu vào lựa chọn họ đủ sức tự chịu. Khi nhu cầu và hoàn cảnh đã đổi, tiếp tục áp đặt nếp cũ dưới danh nghĩa yêu thương chỉ tạo thêm chống đối. Ý tốt cần dừng ở nơi quyền tự quyết của người khác bắt đầu."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "2.0"
+  }
+}

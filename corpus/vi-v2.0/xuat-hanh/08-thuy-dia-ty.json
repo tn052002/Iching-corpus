@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tạo chỗ thuộc về ở nơi mới mà không đánh mất mình",
+    "coreMeaning": "Rời nơi quen thuộc dễ hơn khi bạn có người dẫn đường, cộng đồng hỗ trợ và những mối quan hệ đáng tin ở nơi đến. Sự hòa nhập bền được xây qua cách bạn giữ lời, tôn trọng nếp sống tại chỗ và chọn người đồng hành có trách nhiệm. Thuộc về không đòi bạn làm theo mọi thứ; nó cần đủ tin cậy để bạn vừa kết nối vừa giữ phương hướng của mình.",
+    "shadow": "Cảm giác lạc lõng có thể khiến bạn bám vào nhóm đầu tiên đón nhận mình, đi theo người thiếu trách nhiệm hoặc làm điều trái nguyên tắc để được hòa nhập. Khi nỗi sợ bị bỏ lại dẫn đường, sự hỗ trợ ban đầu dễ biến thành lệ thuộc ở nơi xa lạ.",
+    "distilledWisdom": "Nơi mới thành chỗ thuộc về khi quan hệ giúp bạn đứng vững, không buộc bạn đánh mất phương hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tin người dẫn đường qua những việc họ làm",
+      "interpretation": "Một lời chào đón chưa đủ để giao hành trình hoặc chỗ ở mới cho người khác quyết định. Hãy nhìn cách họ giữ hẹn, nói rõ điều chưa chắc và xử lý thay đổi. Lòng tin nơi xa nên được gây từ những việc nhỏ đã kiểm chứng, không từ sự thân thiện ban đầu."
+    },
+    {
+      "position": 2,
+      "title": "Hòa nhập vì muốn hiểu, không vì sợ lạc lõng",
+      "interpretation": "Sự tò mò và tôn trọng giúp bạn học nếp sống nơi đến mà vẫn giữ được lựa chọn của mình. Nếu bạn làm theo mọi người chỉ để không bị tách ra, cảm giác thuộc về ấy rất mong manh. Hòa nhập tự nguyện tạo quan hệ hai chiều; lệ thuộc chỉ đổi cô độc lấy mất phương hướng."
+    },
+    {
+      "position": 3,
+      "title": "Chọn bạn đồng hành qua cách họ chịu trách nhiệm",
+      "interpretation": "Người vui tính hoặc quen đường chưa chắc là người đáng giao phần quan trọng của chuyến đi. Hãy nhìn cách họ chuẩn bị, giữ cam kết và phản ứng khi kế hoạch thay đổi. Đồng hành sai người ở nơi xa có thể khiến bạn phải gánh hậu quả mà mình không tạo ra."
+    },
+    {
+      "position": 4,
+      "title": "Kết nối nơi mới nhưng giữ rõ ranh giới",
+      "interpretation": "Gặp người khác nền tảng giúp bạn hiểu nơi đến sâu hơn và bớt bị cô lập. Tuy vậy, cởi mở không buộc bạn chấp nhận sự thiếu tôn trọng, mập mờ hoặc áp lực làm điều trái nguyên tắc. Quan hệ tốt mở thêm chỗ đứng mà không xóa đi ranh giới an toàn của bạn."
+    },
+    {
+      "position": 5,
+      "title": "Đừng dùng quyền điều phối để giữ người đi cùng",
+      "interpretation": "Người tổ chức hành trình tốt tạo đủ thông tin, tôn trọng lựa chọn và để mỗi người có tiếng nói về phần liên quan đến họ. Giữ người bằng áp lực hoặc kiểm soát chỉ tạo sự tuân theo tạm thời. Khi được đối xử đúng mực, người phù hợp tự nguyện phối hợp đến cuối chặng."
+    },
+    {
+      "position": 6,
+      "title": "Đừng nhập nhóm khi hành trình chưa rõ nền tảng",
+      "interpretation": "Cùng muốn đến một nơi chưa đủ để nhiều người đi chung. Lộ trình, trách nhiệm, chi phí và cách xử lý bất đồng cần được hiểu trước khi khởi hành. Nếu nền tảng ấy còn mơ hồ, cảm giác có bạn đồng hành dễ che đi những khác biệt sẽ lộ ra giữa đường."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ uy tín khi công việc liên tiếp gặp trở ngại",
+    "coreMeaning": "Có những giai đoạn hết vướng mắc này lại đến sai lệch khác, khiến công việc không thể trở lại bình thường chỉ sau một lần xử lý. Điều quan trọng là giữ chuẩn nghề nghiệp, nhận đúng phần mình kiểm soát và đổi cách làm theo tình thế thực tế. Mỗi bước giải quyết được một trở ngại sẽ giữ cho năng lực và uy tín không bị cuốn theo biến động.",
+    "shadow": "Sợ mất vị thế dễ khiến bạn che sai sót, nhận thêm việc để chứng minh mình hoặc rời bỏ trách nhiệm chỉ để thoát áp lực. Cả tiến lên bất chấp lẫn né tránh đều làm phán đoán kém đi. Một quyết định vội trong lúc rối có thể tạo thêm vấn đề khó sửa hơn trở ngại ban đầu.",
+    "distilledWisdom": "Giữa công việc khó, uy tín nằm ở cách bạn giữ chuẩn và điều chỉnh sáng suốt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng che một sai sót bằng sai sót khác",
+      "interpretation": "Khi công việc đã gặp lỗi, giấu thông tin, hứa quá khả năng hoặc đẩy trách nhiệm sang người khác chỉ làm rủi ro lan rộng. Việc cần làm trước tiên là ngừng cách xử lý đang khiến tình thế sâu thêm. Nhận đúng sai lệch bảo vệ uy tín tốt hơn một vẻ ngoài tạm thời yên ổn."
+    },
+    {
+      "position": 2,
+      "title": "Hoàn thành một phần việc vừa sức trước",
+      "interpretation": "Giữa nhiều đầu việc rối, cố giành lại toàn bộ kết quả trong một lần dễ làm nguồn lực bị phân tán. Hãy chọn phần thiết thực mà bạn có đủ quyền hạn và năng lực để hoàn thành rõ ràng. Một kết quả nhỏ nhưng đáng tin tạo nền cho bước tiếp theo và giữ người khác còn căn cứ để phối hợp."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi hướng nghề chỉ để thoát áp lực",
+      "interpretation": "Khi ở lại cũng nặng nề mà thay đổi cũng chưa có cơ sở, mọi lựa chọn vội đều dễ lặp lại vấn đề cũ. Đừng nhận vai trò mới, bỏ việc hoặc quay về cách làm trước đây chỉ vì muốn chấm dứt cảm giác bế tắc. Cần phân định điều gì thật sự phải đổi trước khi hành động."
+    },
+    {
+      "position": 4,
+      "title": "Nói thẳng khó khăn để mở đường hợp tác",
+      "interpretation": "Khi điều kiện làm việc thiếu thốn, một báo cáo rõ ràng về giới hạn, tiến độ và phần cần hỗ trợ có giá trị hơn lời hứa lớn. Sự chân thành giúp người liên quan biết họ có thể góp gì và tin vào thông tin đang nhận. Hợp tác thường bắt đầu từ cách trình bày giản dị nhưng đúng sự thật."
+    },
+    {
+      "position": 5,
+      "title": "Khôi phục chất lượng từng phần một",
+      "interpretation": "Một công việc đang nhiều trục trặc hiếm khi ổn lại nhờ một quyết định gây tiếng vang. Sửa quy trình, hoàn tất cam kết còn dang dở và làm rõ trách nhiệm từng phần sẽ dần tạo lại nền vận hành. Tiến bộ thật nằm ở việc vấn đề bớt tái diễn, không ở cảm giác đã giải quyết thật nhanh."
+    },
+    {
+      "position": 6,
+      "title": "Sai phạm kéo dài sẽ thu hẹp đường nghề nghiệp",
+      "interpretation": "Một lần xem nhẹ tiêu chuẩn có thể dẫn tới chuỗi cam kết, che giấu và phụ thuộc khiến bạn không còn tự do lựa chọn cách làm đúng. Ý chí không xóa được những giới hạn ấy. Tôn trọng trách nhiệm, ranh giới quyền hạn và hậu quả ngay từ đầu là cách ngăn một sai lầm khóa chặt vị thế về sau."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "2.0"
+  }
+}

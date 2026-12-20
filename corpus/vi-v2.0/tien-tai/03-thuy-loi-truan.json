@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ dòng tiền đứng vững trong giai đoạn mới bắt đầu",
+    "coreMeaning": "Một nguồn thu mới, việc làm ăn mới hay giai đoạn tài chính vừa thay đổi thường đi cùng số liệu ít, chi phí ban đầu và nhiều giả định chưa được kiểm chứng. Khó khăn này cần được đọc như tín hiệu về nền móng: tiền đang vào từ đâu, nghĩa vụ nào phải trả, khoản nào thiết yếu và cách tạo thu nhập có thực sự lặp lại được hay chưa.",
+    "shadow": "Mong thoát áp lực thật nhanh dễ khiến bạn nhận một khoản tiền có ràng buộc bất lợi, mở rộng trước khi hiểu chi phí hoặc tiếp tục bù thêm chỉ vì đã bỏ vào quá nhiều. Ngược lại, sợ thiếu cũng có thể khiến mọi nguồn lực nằm yên. Thận trọng chỉ có ích khi nó làm lựa chọn tiền bạc sáng rõ hơn.",
+    "distilledWisdom": "Nguồn lực còn ít càng cần được đặt vào cách tạo thu nhập có căn cứ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết tiền đang đi đâu trước khi tính chuyện lớn",
+      "interpretation": "Khi thu nhập chưa ổn định, cảm giác thiếu thường che mất con số thật. Làm rõ khoản vào, chi phí thiết yếu, nghĩa vụ đã nhận và phần có thể xoay xở giúp bạn thấy giới hạn hiện tại. Nền tài chính bắt đầu từ khả năng phân biệt điều cần giữ với điều chưa nên cam kết."
+    },
+    {
+      "position": 2,
+      "title": "Khoản tiền đến sớm có thể mang nghĩa vụ dài",
+      "interpretation": "Một nguồn vốn, khoản ứng trước hay cơ hội thu nhập trước mắt có thể hấp dẫn khi bạn đang cần tiền. Điều phải xét là quyền lợi nào bị ràng buộc và nghĩa vụ nào còn kéo dài sau khi nhu cầu trước mắt đã qua. Nhận tiền khi chưa hiểu cái giá dễ biến hỗ trợ thành gánh nặng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đặt tiền vào cơ chế bạn chưa hiểu",
+      "interpretation": "Nếu chưa biết thu nhập được tạo ra thế nào, chi phí phát sinh ở đâu và ai đang gánh rủi ro, sự tự tin không thay thế được hiểu biết. Dừng lại để kiểm chứng là hợp lý hơn tiếp tục vì sợ bỏ lỡ. Tiền đã bỏ ra không làm một cơ chế mơ hồ trở nên đáng tin."
+    },
+    {
+      "position": 4,
+      "title": "Tìm góc nhìn độc lập khi con số đang rối",
+      "interpretation": "Khi nghĩa vụ, chi phí và khả năng thu về khó tự đánh giá, người có kinh nghiệm và lợi ích minh bạch có thể giúp bạn nhìn phần đã bỏ sót. Sự hỗ trợ đáng giá phải làm điều kiện rõ hơn, không thúc bạn quyết nhanh. Trách nhiệm cuối cùng vẫn nằm ở việc hiểu điều mình chấp nhận."
+    },
+    {
+      "position": 5,
+      "title": "Kiểm chứng khả năng tạo thu nhập ở quy mô nhỏ",
+      "interpretation": "Nguồn lực hạn chế không phù hợp với một bước mở rộng dựa chủ yếu trên hy vọng. Một phạm vi nhỏ cho thấy doanh thu có thật không, chi phí có kiểm soát được không và công sức bỏ ra có thể duy trì không. Kết quả thực tế ấy đáng tin hơn lời hứa về quy mô lớn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng bù thêm chỉ để cứu phần đã mất",
+      "interpretation": "Khi một cách kiếm tiền liên tục tiêu tốn nguồn lực mà điều kiện tạo thu nhập không cải thiện, khoản đã bỏ ra dễ trở thành cái bẫy giữ bạn lại. Hãy đánh giá từ tình trạng hiện tại, không từ mong muốn gỡ lại quá khứ. Dừng hoặc đổi cách có thể giữ phần lực còn lại."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "2.0"
+  }
+}

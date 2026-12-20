@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Quay về phần căn bản để học tiếp",
+    "coreMeaning": "Khi việc học đã rời khỏi mục tiêu ban đầu hoặc kiến thức trở nên rời rạc, quay lại không phải bắt đầu từ con số không. Hãy nhận ra phần nền nào đang thiếu, cách học nào từng giúp bạn hiểu thật và bài nhỏ nào có thể làm để lấy lại nhịp. Sự trở lại đúng nghĩa không lặp lại nguyên cách cũ; nó dùng điều đã vấp để học sáng suốt hơn.",
+    "shadow": "Nỗi tiếc thời gian đã bỏ ra dễ khiến bạn tiếp tục một phương pháp không tạo hiểu biết hoặc cố lấy lại thành tích thật nhanh. Nếu lỗi cũ không được phân tích, học lại chỉ là lặp lại. Một khởi đầu mới cần thay đổi cách nhận phản hồi, luyện tập và đo mức hiểu.",
+    "distilledWisdom": "Quay lại phần chưa hiểu là cách mở đường cho tiến bộ mới."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa một chỗ hiểu sai trước khi học tiếp",
+      "interpretation": "Khi vừa nhận ra mình dùng sai một khái niệm, bỏ qua một bước hoặc học lệch mục tiêu, quay lại ngay sẽ ngăn lỗi lan sang phần sau. Thừa nhận chỗ chưa hiểu không làm giảm năng lực. Nó giúp công sức tiếp theo được xây trên kiến thức thật thay vì sự tự tin giả."
+    },
+    {
+      "position": 2,
+      "title": "Tìm lại cách học giúp bạn hiểu sâu",
+      "interpretation": "Sự trở lại tốt không bắt đầu bằng tự trách vì đã lơ là hoặc học sai. Nó bắt đầu từ một cách học có thực hành, phản hồi và người hướng dẫn đáng tin khi cần. Nhìn thấy điều tốt để theo giúp bạn quay về với việc hiểu bài, thay vì chỉ chạy theo cảm giác mình đang chăm chỉ."
+    },
+    {
+      "position": 3,
+      "title": "Sai nhiều lần thì phải đổi cách luyện",
+      "interpretation": "Một lỗi lặp lại không chứng minh bạn không thể học được. Nó cho thấy cách luyện hiện tại chưa chạm đúng nguyên nhân. Mỗi lần sửa cần giúp bạn phân biệt mình thiếu kiến thức nền, đọc sai yêu cầu hay không kiểm tra lại kết quả. Lặp lại có quan sát mới tạo tiến bộ."
+    },
+    {
+      "position": 4,
+      "title": "Giữ cách học đúng dù người khác học đối phó",
+      "interpretation": "Khi xung quanh chuộng ghi nhớ máy móc, sao chép hoặc chỉ tìm cách qua bài kiểm tra, quay lại việc hiểu và tự làm có thể khiến bạn chậm hơn trước mắt. Nhưng số đông không biến một cách học hời hợt thành vững chắc. Giữ chuẩn học thật là giữ khả năng dùng kiến thức về sau."
+    },
+    {
+      "position": 5,
+      "title": "Quyết tâm học lại cần thành việc làm đều đặn",
+      "interpretation": "Mua thêm tài liệu hoặc lập một kế hoạch đẹp chưa cho thấy điều gì đã đổi. Sự trở lại chân thành nằm ở việc bạn đọc kỹ, tự giải thích, luyện tập và sửa sai trong ngày thường. Tiến độ nhỏ nhưng có kiểm chứng đáng tin hơn một đợt cố sức nhằm bù lại thời gian đã mất."
+    },
+    {
+      "position": 6,
+      "title": "Đừng bảo vệ phương pháp chỉ vì đã học lâu",
+      "interpretation": "Một cách học đã tiêu tốn nhiều thời gian vẫn có thể không còn phù hợp. Tiếp tục chỉ để chứng minh công sức trước đây không vô ích sẽ kéo bạn xa hơn khỏi mục tiêu hiểu thật. Bỏ một phương pháp sai không xóa điều đã học; nó mở lại con đường để học đúng."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Mối quan hệ lớn lên từ điều hai người trao nhau",
+    "coreMeaning": "Tình cảm được nuôi bằng sự chú ý, lời nói, ranh giới và cách hai người đáp lại nhu cầu của nhau. Điều được lặp lại sẽ dần trở thành chất lượng của mối quan hệ. Nuôi dưỡng đúng không phải đáp ứng mọi đòi hỏi, mà là trao điều làm cả hai thêm tin cậy, tự chủ và có khả năng cam kết sáng suốt.",
+    "shadow": "Khao khát được chọn có thể khiến bạn lệ thuộc vào sự chú ý, so sánh chuyện tình cảm của mình với người khác hoặc tiếp tục một cách gắn bó làm mình suy yếu. Gánh toàn bộ cảm xúc và quyết định cho đối phương cũng không tạo ra thân mật; nó nuôi sự phụ thuộc.",
+    "distilledWisdom": "Tình duyên trưởng thành khi sự quan tâm nuôi cả tin cậy lẫn quyền tự quyết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ giá trị mình có để chạy theo người khác",
+      "interpretation": "Bị cuốn vào sức hút hoặc câu chuyện tình cảm của người khác dễ làm bạn quên những phẩm chất, ranh giới và mối gắn kết mình đang có. Khi sự so sánh dẫn đường, bạn tìm cách trở thành điều người kia muốn thay vì nhìn xem hai người có thực sự phù hợp để nuôi một mối quan hệ hay không."
+    },
+    {
+      "position": 2,
+      "title": "Sự chú ý không thay được cảm giác được tôn trọng",
+      "interpretation": "Nếu chỉ yên lòng khi liên tục được nhắn hỏi, xác nhận hoặc giữ bên cạnh, nhu cầu sâu hơn có thể vẫn chưa được đáp ứng. Điều bạn thiếu có thể là sự rõ ràng, tin cậy hay quyền được là chính mình. Tìm đúng nhu cầu giúp bạn không lệ thuộc vào một nguồn an ủi không nuôi được tình cảm lâu dài."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiếp sức cho cách yêu làm mình nhỏ lại",
+      "interpretation": "Nhượng bộ để tránh mọi bất đồng, dùng ghen tuông để giữ người hoặc quay lại một cách giao tiếp gây tổn thương đều có thể đem lại yên ổn ngắn hạn. Nhưng điều được dung dưỡng sẽ lặp lại. Tình cảm không lớn lên từ một thói quen buộc một người phải mất tiếng nói hay chịu đựng tổn hại."
+    },
+    {
+      "position": 4,
+      "title": "Muốn nâng đỡ nhau, hãy tìm thêm góc nhìn",
+      "interpretation": "Có những lúc thiện ý không đủ để hai người hiểu điều đang xảy ra. Một người đáng tin, nguồn kiến thức phù hợp hoặc sự hỗ trợ có năng lực có thể giúp nhìn rõ hơn mà không quyết định thay hai bạn. Biết tìm sự giúp đỡ là cách bảo vệ mối quan hệ khỏi giới hạn nhận thức của chính mình."
+    },
+    {
+      "position": 5,
+      "title": "Bạn không thể là toàn bộ nguồn sống của ai",
+      "interpretation": "Yêu thương không buộc bạn phải đáp ứng mọi nhu cầu, chịu mọi cảm xúc hoặc gánh mọi lựa chọn của người kia. Khi một người trở thành nguồn nâng đỡ duy nhất, cả hai đều mất dần khả năng tự đứng vững. Giữ ranh giới và để mỗi người có thêm nguồn hỗ trợ là một phần của cam kết lành mạnh."
+    },
+    {
+      "position": 6,
+      "title": "Được yêu nhiều không cho phép bạn nắm quyền",
+      "interpretation": "Khi người kia đặt nhiều niềm tin vào lời nói và cam kết của bạn, ảnh hưởng của bạn cũng lớn hơn. Dùng sự lệ thuộc ấy để trì hoãn rõ ràng, áp đặt lựa chọn hoặc giữ người bằng hy vọng sẽ làm tình cảm méo đi. Sự nâng đỡ chỉ đáng quý khi đi cùng trung thực và tôn trọng tự nguyện."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "2.0"
+  }
+}

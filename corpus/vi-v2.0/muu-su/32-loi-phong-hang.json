@@ -1,0 +1,51 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ mục đích, thay cách đưa dự định vào đời",
+    "coreMeaning": "Một dự định bền cần mục đích rõ, trách nhiệm ổn định và đủ thời gian để kết quả thật xuất hiện. Kế hoạch, phạm vi và cách phối hợp có thể phải đổi khi dữ kiện mới đến, nhưng thay đổi ấy phải phục vụ cùng vấn đề cốt lõi. Kiên định không nằm ở việc bảo vệ bản kế hoạch đầu tiên, mà ở khả năng tiếp tục làm điều đáng làm bằng cách phù hợp hơn.",
+    "shadow": "Người khởi xướng dễ đòi một ý tưởng mới phải sớm chứng minh giá trị, rồi mở rộng trước khi nền vận hành được kiểm chứng. Khi khó khăn đến, hai phản ứng đều nguy hiểm: cố lặp cách sai vì đã bỏ nhiều công sức, hoặc đổi hướng liên tục chỉ để lấy lại cảm giác tiến triển.",
+    "distilledWisdom": "Dự định bền khi mục đích không lạc và cách thực hiện chịu được sự sửa đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đòi kế hoạch mới vận hành như việc đã chín",
+      "interpretation": "Một dự định vừa bắt đầu chưa có quy trình, phối hợp và hiểu biết được tích lũy qua thực tế. Đòi kết quả ổn định hoặc mở rộng ngay khiến phần nền phải gánh quá sức. Độ bền được xây từ phạm vi vừa đủ, trách nhiệm rõ và nhiều vòng thực hiện cho thấy điều gì lặp lại được."
+    },
+    {
+      "position": 2,
+      "title": "Giữ đúng vấn đề, linh hoạt cách giải quyết",
+      "interpretation": "Dữ kiện mới có thể buộc kế hoạch đổi phạm vi, thời điểm hoặc phương pháp. Giữ nguyên bản đầu chỉ để chứng minh mình nhất quán làm dự định xa thực tế; đổi mục tiêu theo mỗi trở ngại lại làm mất phương hướng. Điều cần giữ là vấn đề đáng giải và tiêu chí giá trị, còn cơ chế thực hiện phải chịu được kiểm chứng."
+    },
+    {
+      "position": 3,
+      "title": "Cam kết thất thường làm người cùng làm rời đi",
+      "interpretation": "Khi ưu tiên, phạm vi và phần trách nhiệm đổi mà không có lý do rõ, cộng sự không thể biết công sức hôm nay có còn giá trị ngày mai. Điều chỉnh dựa trên bằng chứng khác với đổi theo hứng. Một dự định đáng tin cần đường hướng đủ ổn định và cách thông báo thay đổi giúp mỗi người chủ động với phần của mình."
+    },
+    {
+      "position": 4,
+      "title": "Kiên trì sai cơ chế chỉ làm nguồn lực cạn dần",
+      "interpretation": "Nếu nhu cầu không có thật, cách phối hợp luôn tắc hoặc kết quả không tạo giá trị, thêm người và thời gian không tự sửa được nền sai. Tiếp tục vì đã bỏ nhiều công sức chỉ kéo dài tổn thất. Sự bền bỉ đúng hướng dám giữ mục đích nhưng thay hoặc bỏ cơ chế không còn phục vụ mục đích ấy."
+    },
+    {
+      "position": 5,
+      "title": "Vai trò khác nhau cần mức chủ động khác nhau",
+      "interpretation": "Người được giao một phần việc cần giữ cam kết và báo rõ điều vượt phạm vi. Người chịu trách nhiệm chung phải quyết định khi dữ kiện đủ, kể cả lúc không thể làm hài lòng mọi phía. Dùng một kiểu chờ đợi hoặc chỉ huy cho mọi vai trò làm kế hoạch trì trệ. Trách nhiệm phải được thể hiện đúng vị trí."
+    },
+    {
+      "position": 6,
+      "title": "Xoay hướng liên tục không phải là thích nghi",
+      "interpretation": "Mỗi phản hồi mới lại kéo theo đổi mục tiêu, đối tượng hoặc cách vận hành khiến không giả định nào được kiểm chứng đến nơi. Sự bận rộn của các lần chuyển hướng có thể che việc dự định đang bị nỗi lo dẫn dắt. Thích nghi cần một trục ổn định để biết thay đổi nào làm kế hoạch tốt hơn và thay đổi nào chỉ dập bất an."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.json",
+    "reflectionQuestionId": 32,
+    "editorialVersion": "2.0"
+  }
+}

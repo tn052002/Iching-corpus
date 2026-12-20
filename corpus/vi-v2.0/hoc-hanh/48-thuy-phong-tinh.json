@@ -1,0 +1,51 @@
+{
+  "number": 48,
+  "name": "Thủy Phong Tỉnh",
+  "shortName": "Tỉnh",
+  "chineseName": "井",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ cho tri thức luôn đi được vào cách hiểu",
+    "coreMeaning": "Tri thức là một nguồn sâu chỉ nuôi được việc học khi người học có cách tiếp cận, kiểm chứng và vận dụng. Có nhiều tài liệu hoặc người hướng dẫn chưa bảo đảm hiểu biết sẽ hình thành. Việc học bền đòi hỏi gìn giữ kiến thức căn bản, đồng thời sửa phương pháp đang làm điều đúng bị ghi nhớ rời rạc hoặc không đến được với bài toán thực tế.",
+    "shadow": "Một kho tài liệu phong phú vẫn vô ích khi cách đọc, luyện tập hoặc nhận phản hồi làm kiến thức rơi mất. Tìm thêm khóa học và lời giải có thể che đi việc công cụ học hiện tại không giúp bạn tự giải thích hay sử dụng điều đã học.",
+    "distilledWisdom": "Tri thức chỉ trở thành năng lực khi người học tiếp cận và dùng được nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kiến thức không được dùng sẽ dần trở nên xa lạ",
+      "interpretation": "Một nền tảng từng học nhưng lâu không ôn, một kỹ năng không thực hành hoặc một câu hỏi luôn bị bỏ qua đều có thể trở thành phần kiến thức không còn phục vụ bạn. Điểm số cũ không giữ hiểu biết sống. Điều đã biết cần tiếp tục được gọi ra và sử dụng."
+    },
+    {
+      "position": 2,
+      "title": "Có tài liệu nhưng phương pháp đang làm kiến thức rơi mất",
+      "interpretation": "Bạn có thể đọc nhiều mà không nhớ, làm nhiều bài mà không hiểu sai ở đâu hoặc nghe giảng nhưng không tự giải thích lại được. Thêm tài liệu chỉ đổ nước qua một công cụ đang rò. Cách học cần đưa kiến thức vào khả năng suy luận và thực hành."
+    },
+    {
+      "position": 3,
+      "title": "Điều đã hiểu cần một cơ hội được vận dụng",
+      "interpretation": "Một kiến thức có giá trị nhưng chưa được hỏi đến hoặc một kỹ năng chưa có bài toán phù hợp dễ tạo cảm giác học mà vô ích. Khả năng ấy cần đi vào bài tập, dự án hoặc cuộc trao đổi thật để lộ cả giá trị lẫn phần còn hổng."
+    },
+    {
+      "position": 4,
+      "title": "Sửa nền học tập trước khi tăng độ khó",
+      "interpretation": "Ghi chép rời rạc, lịch học thất thường và phản hồi không được xem lại làm chỗ hổng tiếp tục rộng. Sắp lại cách lưu kiến thức, luyện tập và sửa sai giúp nền học không phụ thuộc vào trí nhớ nhất thời. Tăng độ khó trên một cấu trúc yếu chỉ làm lỗi khó nhìn hơn."
+    },
+    {
+      "position": 5,
+      "title": "Hiểu biết rõ ràng tự cho thấy giá trị của nó",
+      "interpretation": "Khi bạn giải thích được nguyên lý, dùng đúng trong tình huống mới và nhận ra giới hạn của điều mình biết, kiến thức không cần được che bằng thuật ngữ phức tạp. Sự trong sáng của hiểu biết nằm ở khả năng làm sáng vấn đề cho cả mình và người khác."
+    },
+    {
+      "position": 6,
+      "title": "Chia sẻ tri thức rộng nhưng giữ căn cứ kiểm chứng",
+      "interpretation": "Kiến thức đã vững có thể được trao qua hướng dẫn, tài liệu hoặc phản hồi để nhiều người cùng tiến bộ. Mở rộng tiếp cận không có nghĩa đơn giản hóa đến sai lệch hay biến người học thành người phụ thuộc. Nguồn học chung cần được cập nhật và cho phép chất vấn bằng căn cứ."
+    }
+  ],
+  "source": {
+    "file": "48-thuy-phong-tinh.json",
+    "reflectionQuestionId": 48,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nếp nhà bằng giới hạn, không bằng kiểm soát",
+    "coreMeaning": "Trong gia đình, không phải căng thẳng nào cũng cần được giải quyết ngay bằng một cuộc đối chất hay quyết định thay nhau. Dừng đúng lúc giúp mỗi người trở về phần trách nhiệm của mình, hạ bớt phản ứng và nghe điều chưa được nói rõ. Khoảng lặng chỉ có ích khi giữ được kết nối và mở đường cho nếp chung tốt hơn.",
+    "shadow": "Một ngôi nhà có thể im tiếng nhưng không hề yên nếu mọi người dồn nén, né trách nhiệm hoặc dùng im lặng để buộc nhau nhượng bộ. Ở chiều khác, người gánh vác quá nhiều dễ tin rằng mình phải quyết thay tất cả. Cả sự rút lui lẫn kiểm soát đều làm người thân mất tiếng nói.",
+    "distilledWisdom": "Nếp nhà vững khi mỗi người giữ đúng phần mình mà vẫn để người khác có phần của họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng cuộc căng thẳng trước khi lời nói vượt giới hạn",
+      "interpretation": "Một bất đồng nhỏ dễ leo thang khi ai cũng muốn giải quyết ngay trong lúc đang phản ứng. Dừng từ đầu giúp ngăn lời xúc phạm hoặc quyết định vội trở thành vết lâu dài trong nhà. Việc cần bàn vẫn còn đó, nhưng nên được trở lại khi mọi người đủ khả năng nghe nhau."
+    },
+    {
+      "position": 2,
+      "title": "Thương người thân không đồng nghĩa quyết thay họ",
+      "interpretation": "Bạn có thể thấy một người trong nhà đang chọn điều mình không đồng ý, nhưng vai vế hay sự hy sinh không tự động trao quyền kiểm soát. Nói rõ ảnh hưởng lên nếp chung và giới hạn hỗ trợ là đủ phần trách nhiệm. Phần lựa chọn thuộc về họ cần được trả lại cho họ."
+    },
+    {
+      "position": 3,
+      "title": "Nén căng thẳng để giữ hòa khí chỉ là yên giả",
+      "interpretation": "Khi mọi người tránh nhắc tới việc chăm nom, phân việc hoặc ranh giới để khỏi cãi nhau, gánh nặng vẫn âm thầm rơi vào một vài người. Sự dồn nén lâu ngày dễ trở thành trách móc hoặc xa cách. Hòa khí thật cần vấn đề được gọi tên mà không biến thành cuộc công kích."
+    },
+    {
+      "position": 4,
+      "title": "Giữ phần mình trước khi chỉnh cả nếp nhà",
+      "interpretation": "Bạn không thể một mình buộc mọi người sống theo cùng nhịp, nhưng có thể giữ lời, tôn trọng ranh giới và hoàn thành phần việc đã nhận. Khi bớt cố điều khiển phản ứng của người khác, điều cần thay trong nếp chung hiện ra rõ hơn. Ảnh hưởng bền bắt đầu từ hành vi nhất quán."
+    },
+    {
+      "position": 5,
+      "title": "Lời trong nhà cần rõ mà không làm nhục nhau",
+      "interpretation": "Sự thân quen dễ khiến người ta nói quá lời hoặc cho rằng người thân phải tự hiểu điều mình không nói. Cả hai đều tạo hiểu lầm kéo dài. Nói đúng việc, đúng người và đúng lúc giúp trách nhiệm được phân định mà phẩm giá của mỗi người vẫn được giữ."
+    },
+    {
+      "position": 6,
+      "title": "Sự điềm tĩnh tạo chỗ cho cả nhà tự đứng",
+      "interpretation": "Người có ảnh hưởng trong gia đình không cần phản ứng trước mọi lựa chọn hay bất đồng để giữ vai trò. Khi họ lắng nghe mà không vội áp đặt, các thành viên có cơ hội nhận phần trách nhiệm của mình. Sự vững vàng ấy nuôi tự chủ, thay vì biến một người thành trung tâm của mọi quyết định."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà đẹp phải nâng đỡ người trong nhà",
+    "coreMeaning": "Một bữa cơm được chăm chút, lời ăn tiếng nói đúng mực hay không gian ngăn nắp có thể làm đời sống chung ấm và rõ nề nếp hơn. Hình thức đáng quý khi nó chuyên chở sự quan tâm, công bằng và trách nhiệm. Vẻ yên ổn bên ngoài không thay thế được việc người trong nhà thật sự được lắng nghe.",
+    "shadow": "Gia đình dễ giữ lễ nghĩa trước người ngoài nhưng né bất hòa, phân chia trách nhiệm lệch hoặc khoảng cách giữa các thế hệ. Khi thể diện của nhà quan trọng hơn trải nghiệm của từng người, sự trang trọng trở thành tấm màn che.",
+    "distilledWisdom": "Nếp nhà có giá trị khi điều đẹp mắt cũng làm đời sống chung tử tế hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Việc nhỏ được làm đều tạo nên nếp nhà",
+      "interpretation": "Một bữa ăn đơn giản, phần việc được hoàn thành hoặc lời hỏi han đúng lúc có thể giữ sự gắn kết tốt hơn nghi thức lớn thỉnh thoảng mới có. Đừng chờ dịp đặc biệt để thể hiện trách nhiệm. Nếp nhà hình thành từ điều bình thường được làm bằng sự có mặt thật."
+    },
+    {
+      "position": 2,
+      "title": "Quy tắc trong nhà phải phục vụ đời sống chung",
+      "interpretation": "Giờ giấc, cách xưng hô hay nghi thức có ích khi giúp mọi người tôn trọng nhau và chia việc rõ ràng. Nếu chỉ giữ hình thức mà một người luôn phải nhường hoặc gánh phần nặng, nề nếp đã rời khỏi mục đích. Quy tắc tốt bảo vệ sự công bằng trong nhà."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giữ thể diện bằng cách giấu bất hòa",
+      "interpretation": "Một gia đình trông yên ấm vẫn có thể có điều chưa được nói ra. Cố duy trì hình ảnh hòa thuận khiến khác biệt âm thầm tích lại và người yếu thế khó lên tiếng. Sự gắn kết thật cho phép mọi người nói về vấn đề mà không bị xem là làm xấu mặt nhà."
+    },
+    {
+      "position": 4,
+      "title": "Cách quan tâm khác lạ chưa chắc là hời hợt",
+      "interpretation": "Người thân có thể bày tỏ sự chăm lo bằng cách không giống điều bạn mong đợi, hoặc nói vụng về khi muốn gần lại. Đừng vội phán thành ý chỉ qua nghi thức quen thuộc. Hãy nhìn vào việc họ có hiện diện, tôn trọng và cùng gánh trách nhiệm hay không."
+    },
+    {
+      "position": 5,
+      "title": "Buổi sum họp giản dị vẫn đủ đầy thành ý",
+      "interpretation": "Sự trân trọng không nằm ở mâm cỗ lớn, quà đắt hay hình thức khiến người khác phải cố quá sức. Một dịp gặp gỡ vừa khả năng, có chỗ cho mọi người tham gia và trò chuyện thật có thể quý hơn. Đừng để nghi lễ biến sự gần gũi thành nghĩa vụ trình diễn."
+    },
+    {
+      "position": 6,
+      "title": "Trong nhà, chân thành quý hơn lời khéo",
+      "interpretation": "Khi sự tin cậy đã có, người trong nhà không cần tô đẹp mọi chuyện để giữ hòa khí. Nói rõ điều mình cần, phần mình làm chưa tốt và giới hạn mình có thể gánh giúp quan hệ bớt nặng. Sự thẳng thắn có tôn trọng làm nếp nhà vững hơn vẻ êm thuận."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "2.0"
+  }
+}

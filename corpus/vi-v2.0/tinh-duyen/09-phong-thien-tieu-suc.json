@@ -1,0 +1,51 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để lòng tin lớn lên từ những điều nhỏ",
+    "coreMeaning": "Một mối quan hệ sâu không được quyết định bởi vài khoảnh khắc mãnh liệt. Cách hai người giữ lời, tôn trọng thời gian của nhau và mở lại cuộc trò chuyện khó mới dần tạo nền cho cam kết. Khi bước tiến lớn chưa đến, những dấu hiệu nhỏ vẫn cho thấy tình cảm có đang trưởng thành hay không. Gần nhau bền cần thời gian được dùng có ý thức.",
+    "shadow": "Nóng lòng muốn biết mối quan hệ sẽ đi đâu dễ khiến bạn thúc lời hứa trước khi hai người hiểu nhau đủ sâu. Kiên nhẫn cũng không có nghĩa chấp nhận mập mờ vô hạn. Nếu chỉ một phía vun đắp còn phía kia né mọi trách nhiệm, thời gian không tự biến khoảng cách thành lòng tin.",
+    "distilledWisdom": "Cam kết đáng tin được báo trước bằng nhiều lần hai người đối xử tử tế và nhất quán."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở về điều bạn thực sự muốn trong tình cảm",
+      "interpretation": "Sức hút, nỗi sợ cô đơn hoặc kỳ vọng quanh mình có thể kéo bạn vào một quan hệ không đúng với giá trị đã chọn. Khi nhận ra mình đang cố giữ một hình ảnh hơn là một kết nối thật, quay lại với ranh giới và mong muốn chân thành là bước tiến."
+    },
+    {
+      "position": 2,
+      "title": "Lời nhắc tốt giúp bạn nhìn lại tình cảm",
+      "interpretation": "Một người thân đáng tin có thể nhận ra điều bạn bỏ qua khi đang xúc động. Hãy nghe để kiểm tra cách hai người giữ lời, tôn trọng và xử lý bất đồng. Tuy vậy, người ngoài không sống thay mối quan hệ; lời khuyên không được thay thế cho tiếng nói và lựa chọn của hai người trong cuộc."
+    },
+    {
+      "position": 3,
+      "title": "Còn rạn nứt, đừng ép quan hệ sang bước mới",
+      "interpretation": "Khi một bất đồng lặp lại mà chưa được nhìn thẳng, thêm một lời hứa lớn chỉ phủ lên vết nứt cũ. Hai người cần hiểu điều gì làm mất tin cậy và trách nhiệm nào chưa được nhận. Tiến gần hơn không thể bù cho việc vẫn chưa biết cách cùng giải quyết vấn đề."
+    },
+    {
+      "position": 4,
+      "title": "Thành thật về giới hạn giúp hai người bớt tổn thương",
+      "interpretation": "Nói rõ điều bạn sẵn sàng, điều chưa thể hứa và cách một hành vi đang tác động tới mình giúp quan hệ thoát khỏi đoán ý. Lòng thành không xóa mọi khác biệt, nhưng nó cho hai phía căn cứ để lựa chọn. Che giấu để giữ yên thường chỉ dời tổn thương sang lần sau."
+    },
+    {
+      "position": 5,
+      "title": "Cùng vun đắp mà không làm một người kiệt sức",
+      "interpretation": "Tình cảm lớn lên khi thời gian, sự quan tâm và trách nhiệm được trao qua lại. Nếu một người liên tục bù đắp cho phần né tránh của người kia, sự cho đi sẽ thành lệ thuộc. Chia sẻ bền vững làm cả hai có thêm sức sống, không dùng hy sinh để buộc người kia ở lại."
+    },
+    {
+      "position": 6,
+      "title": "Đã gần nhau hơn, đừng vội đòi lời hứa tiếp",
+      "interpretation": "Sau khi vừa vượt qua một giai đoạn khó hoặc đạt một mức tin cậy mới, thúc thêm cam kết có thể biến niềm vui thành áp lực. Hãy để thay đổi được kiểm chứng trong đời sống thường ngày. Mối quan hệ cần khoảng lặng để điều đã hứa trở thành cách hai người thực sự sống cùng nhau."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.json",
+    "reflectionQuestionId": 9,
+    "editorialVersion": "2.0"
+  }
+}

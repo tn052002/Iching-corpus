@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nhịp sống ổn định qua những ngày nhiều sức ép",
+    "coreMeaning": "Khi sức ép nối tiếp, một cuối tuần nghỉ ngơi hay một lần quyết tâm chưa đủ đưa nhịp sống trở lại cân bằng. Điều cần giữ là khả năng nhận ra sức mình, bảo vệ thời gian ngủ nghỉ và điều chỉnh nếp ăn, vận động, làm việc theo điều kiện thực tế. Những thay đổi vừa sức giúp đời sống không bị cuốn hoàn toàn theo mỗi đợt bận rộn mới.",
+    "shadow": "Sợ tụt lại dễ khiến bạn tiếp tục ép mình, còn thất vọng vì không giữ được kế hoạch lại khiến mọi nền nếp bị buông bỏ. Cả cố quá mức lẫn bỏ mặc đều làm khả năng phân định giảm đi. Khi mệt mỏi chỉ được đáp lại bằng thêm áp lực, nhịp sống càng khó lấy lại sự ổn định.",
+    "distilledWisdom": "Biết sợ hao sức mà vẫn giữ được nhịp vừa sức là một dạng sáng suốt."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để một đêm muộn kéo thành nếp",
+      "interpretation": "Một lịch làm việc lệch nhịp dễ dẫn tới việc tiếp tục lấn giờ ngủ, bỏ bữa hoặc lấy thời gian nghỉ để bù tiến độ. Khi ấy, cố thêm chỉ làm ngày sau khó xoay xở hơn. Điều cần dừng trước tiên là chuỗi lựa chọn đang lấy mất phần phục hồi cơ bản, không phải đặt thêm một mục tiêu khắt khe."
+    },
+    {
+      "position": 2,
+      "title": "Giữ một thói quen nhỏ có thể lặp lại",
+      "interpretation": "Trong giai đoạn nhiều sức ép, duy trì được một giờ nghỉ ổn định, một bữa ăn không vội hoặc khoảng vận động vừa sức đã có giá trị. Đừng xem bước nhỏ là không đáng kể vì nó chưa sửa được toàn bộ nhịp sống. Điều thực sự nâng đỡ bạn là điều còn lặp lại được giữa ngày thường."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dao động giữa cố quá và buông hết",
+      "interpretation": "Khi một kế hoạch chăm sóc mình bị gián đoạn, tăng cường độ để bù hoặc bỏ luôn mọi nền nếp đều là phản ứng thiếu sáng suốt. Tạm dừng giúp bạn nhận ra phần nào vượt sức, phần nào còn duy trì được và điều kiện nào đã thay đổi. Sự điều chỉnh thực tế có ích hơn một vòng tự trách mới."
+    },
+    {
+      "position": 4,
+      "title": "Nói rõ giới hạn để nhận hỗ trợ phù hợp",
+      "interpretation": "Khi thời gian và sức lực có hạn, nói thẳng rằng bạn cần chia việc, đổi nhịp hoặc có khoảng nghỉ thường hiệu quả hơn cố tỏ ra vẫn ổn. Một đề nghị cụ thể giúp người liên quan hiểu họ có thể hỗ trợ ở đâu. Sự giản dị và thành thật giữ cho việc chăm sóc bản thân không bị biến thành màn chịu đựng."
+    },
+    {
+      "position": 5,
+      "title": "Khôi phục nhịp sống theo từng phần",
+      "interpretation": "Không cần chờ một thay đổi lớn mới bắt đầu sống điều độ hơn. Giờ ngủ, bữa ăn, khoảng nghỉ và mức vận động có thể được sắp lại từng phần theo khả năng duy trì. Một ngày dễ chịu chưa chứng minh nền nếp đã ổn; tiến bộ nằm ở việc nhịp phù hợp xuất hiện đều hơn mà không đòi bạn gắng sức liên tục."
+    },
+    {
+      "position": 6,
+      "title": "Bỏ mặc nhu cầu lâu ngày sẽ thu hẹp đời sống",
+      "interpretation": "Khi công việc và nghĩa vụ luôn được đặt trước ngủ nghỉ, quan hệ và khoảng riêng, lịch sống dần không còn chỗ để bạn tự điều chỉnh. Ý chí không làm thời gian hay sức lực trở nên vô hạn. Giữ ranh giới từ sớm ngăn một nếp sống thiếu trách nhiệm khóa mọi lựa chọn vào vòng phải cố thêm."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "2.0"
+  }
+}

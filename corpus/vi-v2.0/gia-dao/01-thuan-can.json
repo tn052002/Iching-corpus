@@ -1,0 +1,51 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm chỗ dựa để cả nhà cùng vững vàng",
+    "coreMeaning": "Khi trong nhà có việc khó, người dám đứng ra thu xếp thường được mọi người tin cậy. Hãy nhận phần việc bạn có thể làm đến cùng và cùng người thân bàn những quyết định ảnh hưởng tới họ. Ngay cả khi bạn gánh phần nặng nhất, mỗi người vẫn cần có tiếng nói và cơ hội tự lo phần của mình.",
+    "shadow": "Người thường xuyên đứng ra lo liệu dễ tin rằng mình có quyền quyết định mọi chuyện. Bao bọc quá mức làm người thân yếu đi, còn sự hy sinh không được nói rõ dễ tích thành bất mãn. Một gia đình phụ thuộc vào một người mạnh chưa chắc là một gia đình vững.",
+    "distilledWisdom": "Người thân càng có thể tự đứng vững, bạn càng yên tâm khi lùi lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa hiểu đủ, khoan đứng ra phân xử",
+      "interpretation": "Chuyện trong nhà thường có nhiều lớp mà người ngoài cuộc đối thoại chưa nhìn thấy. Trước khi can thiệp, cần nghe các phía và nhận rõ điều gì thực sự thuộc trách nhiệm của mình. Vội giải quyết bằng uy quyền có thể dập yên bề mặt nhưng làm khoảng cách giữa người thân sâu thêm."
+    },
+    {
+      "position": 2,
+      "title": "Nhận phần việc mình đủ sức gánh",
+      "interpretation": "Khi có việc chung bị bỏ ngỏ, sự chủ động của bạn tạo ra khác biệt rõ rệt. Hãy nhận phần trách nhiệm phù hợp, làm đến nơi và học từ người hiểu nếp nhà hơn mình. Lòng tin gia đình được xây bằng đóng góp đều đặn, không bằng lời tuyên bố mình sẽ lo tất cả."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để trách nhiệm hóa thành khắt khe",
+      "interpretation": "Áp lực chu toàn dễ khiến bạn nói nặng với người gần nhất hoặc coi sự chậm chạp của họ là vô trách nhiệm. Hãy nhìn lại cách mình phân việc, đặt kỳ vọng và phản ứng khi kế hoạch lệch nhịp. Nỗ lực vì gia đình mất ý nghĩa nếu nó làm không khí trong nhà luôn căng thẳng."
+    },
+    {
+      "position": 4,
+      "title": "Việc lớn trong nhà cần tiếng nói chung",
+      "interpretation": "Chuyển nơi ở, thay nếp sinh hoạt hoặc nhận một trách nhiệm dài hạn đều ảnh hưởng nhiều người. Sự quyết đoán của một người không thay thế được mức sẵn sàng của cả nhà. Khi tác động và phần việc đã được nói rõ, quyết định chung mới có nền để đi qua thay đổi."
+    },
+    {
+      "position": 5,
+      "title": "Giữ sự công bằng khi mọi người tin ở bạn",
+      "interpretation": "Khi người thân tin bạn, hãy dùng ảnh hưởng để mọi người được lắng nghe và trách nhiệm được chia đúng chỗ. Người mạnh không chỉ giải quyết xung đột mà còn tạo điều kiện cho người ít tiếng nói được trưởng thành. Uy tín trong nhà nằm ở sự công bằng, không nằm ở quyền nói câu cuối."
+    },
+    {
+      "position": 6,
+      "title": "Đã đến lúc để người thân tự lo phần mình",
+      "interpretation": "Điều từng là bảo bọc có thể trở thành cản trở khi người thân đã đủ sức tự quyết. Nếu bạn tiếp tục giữ mọi việc trong tay, sự tận tâm sẽ nuôi phụ thuộc và mâu thuẫn. Biết trao lại trách nhiệm, đổi vai hoặc lùi khỏi trung tâm giúp nếp nhà trưởng thành."
+    }
+  ],
+  "source": {
+    "file": "01-thuan-can.json",
+    "reflectionQuestionId": 1,
+    "editorialVersion": "2.0"
+  }
+}

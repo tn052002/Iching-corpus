@@ -1,0 +1,51 @@
+{
+  "number": 40,
+  "name": "Lôi Thủy Giải",
+  "shortName": "Giải",
+  "chineseName": "解",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Qua cơn khó, khôi phục cách làm đáng tin",
+    "coreMeaning": "Khi một giai đoạn căng thẳng trong công việc vừa được tháo gỡ, điều quan trọng không phải lập tức tạo thêm dấu ấn. Hãy đưa trách nhiệm, nhịp phối hợp và tiêu chuẩn trở lại trạng thái rõ ràng, đồng thời xử lý phần nguyên nhân còn sót. Uy tín được phục hồi khi mọi người thấy công việc vận hành ổn định hơn, không chỉ khi một sự cố đã ngừng.",
+    "shadow": "Cảm giác nhẹ nhõm dễ khiến bạn tuyên bố đã xong, chuyển sang mục tiêu mới hoặc giữ nguyên cách làm từng tạo ra rối ren. Nếu trách nhiệm vẫn mơ hồ và căng thẳng cũ chưa được tháo, khó khăn sẽ trở lại dưới một hình thức khác.",
+    "distilledWisdom": "Thoát khỏi sự cố chỉ có ý nghĩa khi cách làm sau đó đáng tin hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Công việc vừa ổn, đừng vội tạo thêm biến động",
+      "interpretation": "Sau một đợt khủng hoảng, thay đổi vai trò, quy trình hoặc mục tiêu chỉ để chứng minh đà tiến có thể làm tập thể mất điểm tựa. Giữ nhịp, hoàn tất việc dang dở và để mọi người hiểu lại trách nhiệm của mình. Sự yên ổn lúc này là nền để tiến, không phải dấu hiệu thiếu tham vọng."
+    },
+    {
+      "position": 2,
+      "title": "Xử lý đúng nguồn gây rối trong công việc",
+      "interpretation": "Một sự cố thường có nguyên nhân cụ thể: tiêu chuẩn mơ hồ, quyền quyết định lệch hoặc thông tin bị che khuất. Hãy dùng bằng chứng và sự công bằng để sửa đúng chỗ, không tìm người chịu lỗi cho nhanh. Cách tháo gỡ ngay thẳng giúp uy tín phục hồi mà không tạo thêm phe phái."
+    },
+    {
+      "position": 3,
+      "title": "Chức vị phải đi cùng năng lực và trách nhiệm",
+      "interpretation": "Khi quyền hạn hoặc sự ghi nhận lớn hơn điều bạn thực sự gánh, đồng nghiệp sẽ sớm nhìn thấy khoảng cách ấy. Dùng chức danh để giữ đặc quyền chỉ làm bất mãn sâu thêm. Muốn đứng vững ở vị trí hiện tại, hãy làm rõ kết quả mình chịu trách nhiệm và chứng minh bằng cách hành xử hằng ngày."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ cách kiểm soát cũ để gây lại lòng tin",
+      "interpretation": "Một thói quen giữ thông tin, một liên minh cục bộ hoặc nhu cầu tự quyết mọi việc có thể từng giúp bạn vượt khó nhưng nay cản trở hợp tác. Buông phần ràng buộc ấy mở chỗ cho người đáng tin cùng tham gia. Lòng tin mới không hình thành khi quyền lực cũ vẫn khóa mọi lối vào."
+    },
+    {
+      "position": 5,
+      "title": "Muốn người khác đổi, hãy sửa cách dẫn dắt trước",
+      "interpretation": "Người có trách nhiệm không thể chỉ yêu cầu tập thể làm khác trong khi chính mình giữ nguyên quyết định thiếu công bằng hoặc cách giao việc gây rối. Hãy sửa điều thuộc quyền mình và để kết quả chứng minh sự thay đổi. Một hành động nhất quán có sức thuyết phục hơn nhiều lời tuyên bố cải tổ."
+    },
+    {
+      "position": 6,
+      "title": "Khép nốt điểm nghẽn trước khi tuyên bố hoàn tất",
+      "interpretation": "Một phụ thuộc chưa có người chịu trách nhiệm, một ngoại lệ không được kiểm soát hoặc một cam kết còn bỏ ngỏ có thể kéo sự cố quay lại. Hãy xử lý dứt điểm phần có khả năng gây rối thật sự, nhưng đừng biến việc chốt lại thành cuộc thanh trừng. Mục tiêu là ổn định, không phải trả đũa."
+    }
+  ],
+  "source": {
+    "file": "40-loi-thuy-giai.json",
+    "reflectionQuestionId": 40,
+    "editorialVersion": "2.0"
+  }
+}

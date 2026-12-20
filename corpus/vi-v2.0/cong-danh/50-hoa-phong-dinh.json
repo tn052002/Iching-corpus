@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến năng lực thành giá trị mà tập thể thực sự dùng được",
+    "coreMeaning": "Kinh nghiệm, chuyên môn và quyền hạn chỉ có ý nghĩa khi được chuyển thành kết quả hữu ích cho công việc chung. Hãy nhìn xem năng lực của bạn đang giải quyết vấn đề nào, có đến được đúng người và được nâng đỡ bởi cách phối hợp ra sao. Công danh vững lên khi giá trị thực được tổ chức tốt, không chỉ khi vị trí hoặc danh tiếng tăng thêm.",
+    "shadow": "Đổi chức danh, cơ cấu hay cách trình bày không tạo ra giá trị nếu công việc vẫn mắc ở chỗ cũ. Bạn cũng có thể giỏi thật nhưng giữ mọi thứ trong tay, nhận trách nhiệm vượt nền hỗ trợ hoặc không đưa được hiểu biết vào vận hành. Khi ấy, năng lực trở thành gánh nặng thay vì nguồn lực.",
+    "distilledWisdom": "Năng lực được ghi nhận lâu dài khi nó làm công việc chung tốt lên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bỏ cách làm cũ đang giữ chân năng lực",
+      "interpretation": "Một thói quen từng giúp bạn hoàn thành việc có thể nay chỉ tạo thêm vòng xin phép, sửa lại hoặc che giấu sai sót. Nhìn thẳng phần không còn công dụng giúp bạn dọn chỗ cho tiêu chuẩn và cách phối hợp tốt hơn. Giữ quy trình chỉ vì quen thuộc không phải là giữ kinh nghiệm."
+    },
+    {
+      "position": 2,
+      "title": "Có thực lực thì không cần liên tục tự chứng minh",
+      "interpretation": "Kết quả nhất quán, phán đoán đáng tin và khả năng làm việc cùng người khác tạo nên giá trị nghề nghiệp thật. Đừng để cạnh tranh, lời bàn hoặc nhu cầu được chú ý kéo bạn khỏi phần việc cốt lõi. Bảo vệ chất lượng đã gây dựng quan trọng hơn việc thắng mọi cuộc so sánh."
+    },
+    {
+      "position": 3,
+      "title": "Năng lực chưa đến đúng chỗ vẫn bị bỏ phí",
+      "interpretation": "Bạn có thể hiểu vấn đề và có cách giải tốt nhưng trình bày không rõ, chọn sai thời điểm hoặc không kết nối được với người có quyền quyết. Điểm nghẽn lúc này nằm ở đường đưa giá trị vào công việc. Chuyên môn cần một hình thức truyền đạt và phối hợp mà tổ chức tiếp nhận được."
+    },
+    {
+      "position": 4,
+      "title": "Đừng nhận trọng trách lớn hơn nền mình đang có",
+      "interpretation": "Một vai trò rộng hơn đòi hỏi không chỉ năng lực cá nhân mà còn thời gian, người hỗ trợ, quyền hạn và cơ chế kiểm soát sai sót. Nhận đủ trách nhiệm nhưng thiếu nền thực hiện khiến chất lượng đổ vỡ và nhiều người chịu hệ quả. Trung thực với sức gánh là một phần của uy tín nghề nghiệp."
+    },
+    {
+      "position": 5,
+      "title": "Người giữ vai trò trung tâm phải biết dùng người",
+      "interpretation": "Khi bạn có quyền điều phối, sức mạnh không nằm ở việc tự làm hết. Nó nằm ở khả năng nghe ý kiến có căn cứ, giao đúng người, giữ tiêu chuẩn và kết nối các phần việc thành một kết quả chung. Vị trí trung tâm có giá trị khi tài năng quanh bạn cùng phát huy được."
+    },
+    {
+      "position": 6,
+      "title": "Thành tựu cao nhất là làm người khác mạnh lên",
+      "interpretation": "Kinh nghiệm đã chín không chỉ giúp bạn giải quyết việc khó nhanh hơn. Nó còn giúp bạn tạo chuẩn rõ, truyền lại cách phán đoán và mở đường cho người khác trưởng thành. Khi năng lực nâng đỡ cả hệ thống thay vì củng cố vị thế riêng, công danh đã trở thành đóng góp bền vững."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "2.0"
+  }
+}

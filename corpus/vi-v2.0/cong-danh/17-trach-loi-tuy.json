@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thích ứng với công việc mà không đánh mất tiêu chuẩn nghề nghiệp",
+    "coreMeaning": "Khi vai trò, tập thể hoặc cách làm thay đổi, năng lực thích ứng giúp bạn tiếp tục tạo ra giá trị. Hãy điều chỉnh phương pháp, học từ người phù hợp và phối hợp theo điều kiện mới, nhưng giữ rõ tiêu chuẩn nghề nghiệp cùng trách nhiệm mình phải gánh. Thuận theo đúng lúc không làm bạn yếu đi; nó giúp công việc tiến lên mà uy tín vẫn còn nguyên.",
+    "shadow": "Nhu cầu hòa nhập dễ khiến bạn đồng ý với số đông, chiều người có quyền hoặc giữ một vị trí chỉ vì sợ trở thành người khác biệt. Khi sự công nhận quan trọng hơn điều đúng, bạn sẽ dần đổi nguyên tắc lấy cảm giác an toàn. Linh hoạt như vậy không còn phục vụ công việc mà chỉ bảo vệ chỗ đứng.",
+    "distilledWisdom": "Đổi cách làm theo hoàn cảnh, nhưng đừng đổi tiêu chuẩn chỉ để được chấp nhận."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi cách làm nhưng giữ nguyên tiêu chuẩn nghề nghiệp",
+      "interpretation": "Một phương pháp từng hiệu quả có thể không còn hợp với vai trò hoặc tập thể hiện tại. Điều cần giữ không phải thói quen cũ, mà là chất lượng, trách nhiệm và chữ tín. Khi tiêu chuẩn đã rõ, bạn có thể học quy trình mới hoặc đổi cách phối hợp mà không đánh mất căn cốt nghề nghiệp."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chọn người chỉ vì họ luôn đồng ý",
+      "interpretation": "Đồng nghiệp dễ chiều ý đem lại cảm giác thuận lợi trước mắt, nhưng có thể khiến bạn xa người đủ năng lực để nói thật. Hãy nhìn vào chất lượng đóng góp, mức tin cậy và khả năng cùng chịu trách nhiệm. Một tập thể tốt không chỉ làm bạn dễ chịu; nó giúp quyết định nghề nghiệp trở nên vững hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đi cùng người giúp bạn tự đứng vững",
+      "interpretation": "Một người dẫn dắt hoặc cộng sự đáng theo không giữ kiến thức và quyền quyết định để bạn phải lệ thuộc. Họ giúp bạn hiểu tiêu chuẩn, nhận phản hồi và dần tự gánh phần việc của mình. Nếu càng hợp tác bạn càng mất tiếng nói, mối đồng hành ấy đang thu hẹp năng lực thay vì phát triển nó."
+    },
+    {
+      "position": 4,
+      "title": "Được ủng hộ vẫn phải nghe ý kiến trái chiều",
+      "interpretation": "Khi nhiều người làm theo hoặc công nhận bạn, sự hưởng ứng dễ bị nhầm với bằng chứng rằng mọi quyết định đều đúng. Hãy giữ quyền phản biện và nhìn vào kết quả công việc, không chỉ số người đồng thuận. Uy tín bền khi bạn bảo vệ điều chính đáng hơn là bảo vệ ảnh hưởng cá nhân."
+    },
+    {
+      "position": 5,
+      "title": "Trung thành với điều đúng hơn với một vị trí",
+      "interpretation": "Vai trò, tổ chức hoặc người dẫn dắt đều có thể thay đổi, còn phẩm chất nghề nghiệp cần tiếp tục dẫn đường. Hãy đặt lòng tin vào nơi coi trọng năng lực, trách nhiệm và sự công bằng. Gắn bó đáng quý không nằm ở việc ở lại bằng mọi giá, mà ở khả năng phục vụ điều chính đáng bằng cách phù hợp."
+    },
+    {
+      "position": 6,
+      "title": "Giữ người bằng ý nghĩa chung, không bằng nghĩa vụ",
+      "interpretation": "Một mục tiêu nghề nghiệp có thể gắn kết tập thể rất sâu, nhưng sự gắn bó mất giá trị khi người ta ở lại chỉ vì sợ mất vị trí, mang ơn hoặc quen phục tùng. Hãy để trách nhiệm đi cùng quyền lựa chọn và tiếng nói thật. Người muốn đồng hành mới tạo được cam kết bền hơn người bị giữ lại."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "2.0"
+  }
+}

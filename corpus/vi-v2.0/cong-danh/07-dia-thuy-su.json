@@ -1,0 +1,51 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dẫn dắt bằng trách nhiệm, không chỉ bằng chức vị",
+    "coreMeaning": "Một tập thể làm được việc lớn khi mục tiêu, quyền hạn và trách nhiệm được nói rõ. Nếu bạn đang dẫn dắt, hãy phân công theo năng lực, giữ nguyên tắc công bằng và đứng ra chịu trách nhiệm khi kết quả lệch hướng. Chức vị khiến người khác phải nghe; cách bạn dùng quyền lực mới quyết định họ có còn tin và muốn cùng làm hay không.",
+    "shadow": "Số đông làm theo dễ tạo ảo tưởng rằng cách lãnh đạo đang đúng. Khi kỷ luật biến thành phục tùng, người có năng lực sẽ ngại góp ý còn người thiếu năng lực có thể được giữ lại vì trung thành. Tập thể khi ấy đông nhưng yếu, và sai lầm cuối cùng dồn lên những người ít quyền quyết định nhất.",
+    "distilledWisdom": "Quyền dẫn dắt chỉ bền khi đi cùng năng lực, công bằng và trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ nguyên tắc trước khi giao việc",
+      "interpretation": "Ngay từ đầu, mọi người cần hiểu mục tiêu, phạm vi quyền hạn và tiêu chuẩn của công việc. Kỷ luật nhất quán giúp phối hợp; những mệnh lệnh thay đổi theo ý người đứng đầu chỉ tạo sợ hãi và đối phó. Một đội ngũ vững bắt đầu từ luật chơi áp dụng công bằng cho tất cả."
+    },
+    {
+      "position": 2,
+      "title": "Muốn được tin, hãy cùng gánh trách nhiệm",
+      "interpretation": "Người dẫn dắt đáng tin không chỉ giao việc rồi chờ kết quả. Họ lắng nghe người trực tiếp thực hiện, điều chỉnh phân công khi cần và nhận phần trách nhiệm thuộc về quyết định của mình. Lòng tin nghề nghiệp được tạo bởi cách bạn có mặt khi công việc khó, không bởi chức danh trên giấy."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đặt người chưa đủ sức vào vị trí then chốt",
+      "interpretation": "Một vị trí quan trọng được giao vì thân quen, tiện lợi hoặc thiếu người có thể làm cả đội phải trả giá. Trao cơ hội phát triển khác với giao trách nhiệm vượt quá năng lực hiện tại. Khi vai trò và khả năng không khớp, tiến độ, chất lượng và lòng tin đều bị bào mòn."
+    },
+    {
+      "position": 4,
+      "title": "Tạm dừng đúng lúc để bảo vệ đội ngũ",
+      "interpretation": "Khi nguồn lực không đủ hoặc hướng triển khai đã mất cơ sở, tiếp tục chỉ để giữ hình ảnh quyết đoán là đẩy rủi ro xuống tập thể. Lùi một bước, thu hẹp phạm vi hoặc đổi kế hoạch có thể giữ người và uy tín. Bản lĩnh lãnh đạo còn nằm ở khả năng ngăn một thất bại có thể tránh."
+    },
+    {
+      "position": 5,
+      "title": "Chọn đúng người cho phần việc quyết định",
+      "interpretation": "Nhiệt tình, thâm niên hay lòng trung thành không tự bảo đảm một người phù hợp với nhiệm vụ khó. Hãy nhìn vào năng lực thực tế, phẩm chất và khả năng phối hợp trước khi giao quyền. Dùng đúng người giúp tập thể mạnh lên; dùng người theo cảm tình làm tiêu chuẩn chung mất giá trị."
+    },
+    {
+      "position": 6,
+      "title": "Đừng đổi công trạng lấy quyền lực lâu dài",
+      "interpretation": "Người từng giải quyết một việc khó xứng đáng được ghi nhận, nhưng thành tích ấy chưa chứng minh họ biết dùng quyền lực công bằng. Nếu một người giỏi giành kết quả nhưng thiếu chính trực, trao vị trí quản lý lâu dài sẽ biến công lao trước mắt thành rủi ro cho cả tổ chức."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.json",
+    "reflectionQuestionId": 7,
+    "editorialVersion": "2.0"
+  }
+}

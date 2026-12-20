@@ -1,0 +1,51 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lùi khỏi giằng co nhưng không bỏ phần trách nhiệm trong nhà",
+    "coreMeaning": "Có chuyện trong nhà càng can thiệp càng làm mọi người lệ thuộc hoặc đối đầu. Lùi khỏi vai trò phân xử, kiểm soát hay gánh thay có thể giữ hòa khí và trả lại phần trách nhiệm cho đúng người. Sự rút lui này không phải bỏ mặc người thân; nó giữ những nghĩa vụ chính đáng đồng thời ngừng một cách gắn bó đang lấy mất tiếng nói và tự do của cả nhà.",
+    "shadow": "Cảm giác mình là người duy nhất có thể lo liệu dễ giữ bạn trong một vai trò đã làm mọi bên mệt mỏi. Nhưng lấy cớ cần khoảng cách để né phần việc chung cũng khiến người khác phải gánh thay. Điều khó nhất là phân biệt trách nhiệm thật với thói quen kiểm soát, mặc cảm tội lỗi hoặc nhu cầu luôn được xem là chỗ dựa.",
+    "distilledWisdom": "Lùi đúng chỗ giúp người thân tự đứng lên mà trách nhiệm chung vẫn được giữ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Không có tiếng nói, đừng cố phân xử thêm",
+      "interpretation": "Khi các bên đang phòng vệ hoặc bạn chỉ biết một phần câu chuyện, can thiệp mạnh dễ biến mình thành một phía của xung đột. Hãy giữ việc thiết yếu, tránh đặt thêm quy tắc và chưa vội buộc ai phải làm theo. Lúc chưa thể rút khỏi chuyện chung, ít hành động hơn có thể ngăn mâu thuẫn lan rộng."
+    },
+    {
+      "position": 2,
+      "title": "Lùi khỏi xung đột vẫn giữ phần việc của mình",
+      "interpretation": "Bạn có thể không tiếp tục tranh cãi mà vẫn chăm lo phần trách nhiệm đã nhận, tôn trọng người yếu thế và giữ những thỏa thuận cần cho đời sống chung. Rút lui đúng không bỏ rơi gia đình. Nó chỉ ngừng cách can thiệp đang vô ích trong khi những nghĩa vụ đáng giữ vẫn được thực hiện rõ ràng và đều đặn."
+    },
+    {
+      "position": 3,
+      "title": "Mặc cảm khiến việc gánh thay kéo dài",
+      "interpretation": "Sợ bị trách, quen được mọi người cần đến hoặc nghĩ rằng từ chối là ích kỷ dễ khiến bạn ôm mãi phần việc của người khác. Hãy phân biệt điều cả nhà thực sự cần bạn đảm đương với sự quyến luyến vai trò cứu nguy. Gánh thay quá lâu vừa lấy mất tự do của bạn, vừa ngăn người thân trưởng thành."
+    },
+    {
+      "position": 4,
+      "title": "Chuyển vai rõ ràng để nếp nhà có chỗ thích nghi",
+      "interpretation": "Nếu không còn đứng ra lo một việc trong nhà, hãy nói trước điều gì bạn sẽ dừng, phần nào vẫn giữ và ai cần tiếp nhận. Một sự chuyển vai minh bạch tốt hơn im lặng biến mất rồi để người khác tự đoán. Cách lùi có tôn trọng giúp gia đình thay nếp mà không biến thay đổi thành một cuộc trừng phạt."
+    },
+    {
+      "position": 5,
+      "title": "Lùi trước khi tận tâm biến thành oán trách",
+      "interpretation": "Khi việc chăm lo liên tục làm bạn mất kiên nhẫn và người thân mất quyền tự quyết, kéo dài thêm không còn là hy sinh sáng suốt. Chọn thời điểm giảm vai trò giúp các bên còn đủ bình tĩnh để phân lại trách nhiệm. Đừng chờ đến lúc mọi đóng góp đều được nhắc lại như một món nợ mới chịu thay đổi."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để chuyện cũ quyết định mọi lần gặp nhau",
+      "interpretation": "Khi không còn phải nhắc ai từng đúng, ai đã hy sinh nhiều hoặc ai nợ ai một lời xin lỗi, bạn mới thật sự ra khỏi cuộc giằng co cũ. Khoảng cách lành mạnh không nhất thiết cắt đứt tình thân. Nó ngăn những bất đồng đã qua tiếp tục định đoạt cách cả nhà đối xử với nhau hôm nay."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.json",
+    "reflectionQuestionId": 33,
+    "editorialVersion": "2.0"
+  }
+}

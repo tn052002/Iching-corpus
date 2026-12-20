@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gọi đúng điều đang cản trở lòng tin giữa hai người",
+    "coreMeaning": "Một ranh giới liên tục bị xem nhẹ, một lời hứa không được giữ hay một bất đồng luôn bị né tránh có thể khiến hai người không còn tiến gần nhau. Khi vấn đề đã rõ, cần nói thẳng hành vi nào gây tổn thương, trách nhiệm thuộc về đâu và điều gì phải thay đổi. Sự quyết đoán ở đây nhằm khôi phục công bằng, không nhằm buộc người kia phục tùng.",
+    "shadow": "Nỗi đau dễ biến cuộc đối thoại thành phiên xét xử. Bạn có thể dùng lỗi cũ để hạ thấp người kia, đòi một hình phạt nhằm thỏa giận hoặc coi cảm xúc của mình là toàn bộ sự thật. Xử lý sai mức sẽ làm nỗi tổn thương mới che lấp chính vấn đề cần giải quyết.",
+    "distilledWisdom": "Bảo vệ ranh giới bằng sự rõ ràng, không dùng tình cảm để trừng phạt hoặc kiểm soát."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ ranh giới ngay từ lần đầu bị vượt qua",
+      "interpretation": "Một lời đùa làm bạn khó chịu, một cam kết nhỏ bị xem nhẹ hay một cách liên lạc thiếu tôn trọng cần được gọi tên sớm. Nêu hành vi và tác động thay vì làm người kia xấu hổ. Giới hạn rõ từ đầu giúp cả hai biết điều gì không nên trở thành thói quen."
+    },
+    {
+      "position": 2,
+      "title": "Đừng biến một sai lầm thành bản án về con người",
+      "interpretation": "Khi người kia làm sai, phản ứng cần tương xứng với mức tổn thương và thái độ sửa chữa. Bỏ qua mọi chuyện làm ranh giới mất giá trị, nhưng dùng một lỗi để phủ nhận toàn bộ mối quan hệ cũng là quá mức. Công bằng nằm ở việc nhìn đúng hành vi và trách nhiệm đi kèm."
+    },
+    {
+      "position": 3,
+      "title": "Xung đột cũ thường mang theo tổn thương chưa được nói",
+      "interpretation": "Một cuộc cãi vã hiện tại có thể chạm vào nhiều lần thất vọng đã tích tụ trước đó. Ép hai người chốt đúng sai ngay sẽ bỏ sót phần sâu hơn. Cần phân biệt sự việc đang xảy ra với lịch sử nó đánh thức, rồi mới biết điều gì có thể sửa và điều gì cần được thừa nhận."
+    },
+    {
+      "position": 4,
+      "title": "Giữ nguyên tắc khi cuộc nói chuyện trở nên khó khăn",
+      "interpretation": "Một vấn đề lớn cần được nhìn qua lời đã nói, việc đã làm và khuôn mẫu lặp lại, không qua suy đoán. Kiên trì đối thoại không đồng nghĩa gây áp lực cho đến khi người kia nhượng bộ. Đừng dùng im lặng, ghen tuông hay đe dọa rời đi như thủ thuật để giành phần thắng."
+    },
+    {
+      "position": 5,
+      "title": "Người có nhiều ảnh hưởng càng phải giữ công bằng",
+      "interpretation": "Khi một người nắm nhiều lợi thế hơn về tình cảm, tiếng nói hoặc khả năng quyết định, họ càng dễ biến mong muốn riêng thành luật chung. Một lựa chọn công bằng phải để cả hai được nói thật và được giữ ranh giới. Yêu thương không trao quyền quyết định thay cuộc đời người khác."
+    },
+    {
+      "position": 6,
+      "title": "Cảnh báo bị bỏ qua nhiều lần không còn là chuyện nhỏ",
+      "interpretation": "Khi một ranh giới đã được nói rõ mà vẫn liên tục bị vi phạm, thêm một cuộc tranh luận giống trước khó tạo khác biệt. Cần nhìn vào khuôn mẫu hành vi và mức an toàn của sự gắn bó. Bạn không có nghĩa vụ ở lại trong một quan hệ gây tổn hại chỉ để chứng minh mình kiên nhẫn."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đủ sức triển khai vẫn phải hỏi dự định có đáng làm",
+    "coreMeaning": "Một dự định có người, thời gian và nguồn lực dồi dào có thể tạo thay đổi lớn. Nhưng khả năng triển khai không tự chứng minh mục tiêu là đúng. Mưu sự vững khi sức làm đi cùng căn cứ, giới hạn và trách nhiệm với người chịu tác động. Trước khi đẩy nhanh, hãy xác định trở ngại nào thật sự cần phá bỏ và trở ngại nào đang cảnh báo một giả định sai. Sức mạnh đúng hướng mở đường mà không cần cưỡng ép.",
+    "shadow": "Khi đang có thế, người khởi xướng dễ xem hoài nghi là thiếu quyết tâm và đổ thêm nguồn lực để buộc kế hoạch thành công. Càng gắn danh dự với dự định, phản biện càng bị đối xử như chống đối. Một kế hoạch có thể tiến rất nhanh nhưng vẫn đi sai nếu sức triển khai thay thế việc kiểm chứng mục tiêu và hệ quả.",
+    "distilledWisdom": "Dự định lớn cần giới hạn đủ mạnh để ngăn năng lực chạy sai hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nguồn lực mới có chưa phải lý do triển khai lớn",
+      "interpretation": "Một nhóm vừa tập hợp, nguồn lực vừa có thêm hoặc tín hiệu thuận lợi đầu tiên dễ khiến bạn muốn đi thẳng vào quy mô lớn. Khi giả định cốt lõi chưa được kiểm chứng, sức triển khai chỉ làm cái giá của sai lầm tăng nhanh. Hãy để một bước nhỏ tạo bằng chứng trước khi tham vọng biến thành cam kết khó rút."
+    },
+    {
+      "position": 2,
+      "title": "Năng lực mạnh cần được giữ trong phạm vi rõ",
+      "interpretation": "Kế hoạch không cần dùng hết người, tiền và thời gian chỉ vì chúng đang sẵn có. Giới hạn phạm vi, quyền quyết định và điều kiện dừng giúp sức làm tập trung vào mục tiêu thật. Sự tự chủ khiến dự định đáng tin hơn, vì cộng sự biết nguồn lực sẽ không bị kéo vào một cuộc chứng minh không đáy."
+    },
+    {
+      "position": 3,
+      "title": "Đổ thêm lực không giải được giả định sai",
+      "interpretation": "Khi kế hoạch gặp phản ứng, bạn có thể muốn tăng người, tăng tốc hoặc tranh luận mạnh hơn để vượt qua. Nếu điểm nghẽn nằm ở nhu cầu không có thật hay cơ chế không phù hợp, sức đẩy chỉ làm dự định mắc sâu hơn. Hãy phân biệt trở ngại thi hành với bằng chứng rằng chính hướng đi cần được xem lại."
+    },
+    {
+      "position": 4,
+      "title": "Nền đã vững thì một bước lớn sẽ mở đường",
+      "interpretation": "Khi mục tiêu được kiểm chứng, vai trò rõ, nguồn lực đủ và điểm nghẽn đã được xác định đúng, dự định có thể tiến mạnh mà không cần ép người cùng làm. Sự dứt khoát lúc này tháo một cản trở thật. Thành quả đến từ sức làm đặt đúng hướng, không từ việc biến mọi dè dặt thành kẻ thù."
+    },
+    {
+      "position": 5,
+      "title": "Bỏ cuộc hơn thua để giữ mục tiêu ban đầu",
+      "interpretation": "Một dự định dễ trượt từ giải quyết vấn đề sang chứng minh người phản đối đã sai. Dừng tranh phần thắng, bỏ một tính năng hoặc đổi cách làm có thể bảo vệ giá trị cốt lõi tốt hơn. Buông hiếu thắng không làm kế hoạch nhỏ lại; nó ngăn danh dự của người khởi xướng chiếm chỗ của mục tiêu chung."
+    },
+    {
+      "position": 6,
+      "title": "Cam kết quá cứng sẽ khóa đường sửa kế hoạch",
+      "interpretation": "Khi thời hạn, phạm vi hoặc cách làm đã được tuyên bố quá tuyệt đối, bạn dễ tiếp tục đẩy chỉ để giữ lời cũ. Càng thêm nguồn lực, khoảng đổi hướng càng hẹp. Dừng cưỡng ép, nhìn lại bằng chứng và thiết kế lại phần đang kẹt là cách cứu giá trị còn lại mà không phải cứu mọi quyết định ban đầu."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "2.0"
+  }
+}

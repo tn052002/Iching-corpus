@@ -1,0 +1,23 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng chọn danh nghĩa học tập thay cho năng lực thật",
+    "coreMeaning": "Một khóa học, kỳ đánh giá hoặc trình độ mới có thể hấp dẫn vì tên gọi và cảm giác tiến nhanh. Trước khi bước vào, cần hiểu nền tảng hiện có, cách phản hồi và lượng thực hành mình phải gánh. Học ở mức còn giới hạn không phải tụt lại nếu mỗi phần đang giúp bạn hiểu chắc và tự làm được nhiều hơn.",
+    "shadow": "Mong muốn được xem là giỏi dễ khiến bạn vào phần quá sức, giấu điều chưa hiểu hoặc chạy theo chứng nhận trước khi có năng lực tương ứng. Khi danh nghĩa đi trước thực học, người học thường phải bù khoảng trống bằng đoán, học thuộc hoặc né phản hồi.",
+    "distilledWisdom": "Trình độ thật nằm ở điều bạn hiểu và tự làm được, không ở tên gọi đang mang."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Bài tập vừa sức vẫn làm năng lực lớn lên", "interpretation": "Bạn không cần bắt đầu ở phần khó nhất để chứng minh khả năng học. Làm chắc bài vừa tầm giúp lộ khái niệm còn hổng, cách suy nghĩ chưa rõ và bước nào cần luyện thêm. Vị trí ban đầu còn thấp không giới hạn sự trưởng thành nếu từng vòng học để lại hiểu biết thật."},
+    {"position": 2, "title": "Chưa thấy toàn bộ kiến thức, hãy giữ cách học chắc", "interpretation": "Khi mới tiếp cận một lĩnh vực, bạn chưa đủ căn cứ để biết phần nào quan trọng hay phương pháp nào phù hợp lâu dài. Giữ thói quen tự giải thích, thực hành và nhận phản hồi giúp tránh tin quá sớm vào cảm giác đã hiểu. Phần chưa biết cần được thừa nhận để việc học còn đường sửa."},
+    {"position": 3, "title": "Đừng chen vào trình độ bằng cách giấu lỗ hổng", "interpretation": "Nóng lòng theo kịp người khác dễ khiến bạn học tắt, chép cách giải hoặc né câu hỏi làm lộ phần yếu. Một vị trí đạt được bằng cách che lỗ hổng sẽ làm phần sau ngày càng khó hiểu. Quay lại nền cần thiết không làm bạn nhỏ đi; nó trả lại khả năng tự học."},
+    {"position": 4, "title": "Chậm một kỳ học còn hơn chọn sai mức", "interpretation": "Áp lực phải hoàn thành đúng mốc có thể khiến bạn nhận một chương trình hoặc thử thách chưa phù hợp với nền hiện tại. Dành thời gian hiểu yêu cầu, khối lượng và cách được phản hồi giúp lựa chọn có căn cứ hơn. Chờ đợi cần đi cùng chuẩn bị, không phải né việc kiểm chứng năng lực."},
+    {"position": 5, "title": "Hiểu sâu quý hơn hồ sơ học tập hào nhoáng", "interpretation": "Chứng chỉ, điểm số hoặc tên chương trình có thể gây ấn tượng nhưng không thay được khả năng giải thích và vận dụng. Một người học vững không cần dùng thành tích để che phần chưa biết. Giá trị bên trong lộ ra qua cách họ làm việc với lỗi và tiếp tục sửa hiểu biết."},
+    {"position": 6, "title": "Có tên trong lớp chưa có nghĩa đang học", "interpretation": "Đăng ký, dự đủ buổi hoặc giữ một danh nghĩa học tập không tạo ra năng lực nếu thiếu thực hành và phản hồi. Khi chỉ còn hình thức tham gia, việc học đã mất phần cốt lõi dù hồ sơ vẫn đầy đủ. Hiểu biết cần được chứng minh bằng khả năng tự làm, không bằng dấu xác nhận."}
+  ],
+  "source": {"file": "54-loi-trach-quy-muoi.json", "reflectionQuestionId": 54, "editorialVersion": "2.0"}
+}

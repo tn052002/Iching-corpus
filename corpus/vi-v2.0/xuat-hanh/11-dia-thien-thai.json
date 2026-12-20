@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nơi mới mở ra khi hành trình và thích nghi hòa nhịp",
+    "coreMeaning": "Việc đi xa hoặc chuyển chỗ ở trở nên thông suốt khi mục đích, điều kiện di chuyển, người đồng hành và nếp sống nơi đến hỗ trợ nhau. Thuận lợi không có nghĩa nơi mới phải giống nơi cũ; chính khả năng trao đổi với khác biệt giúp bạn tìm được nhịp sống phù hợp. Khi hành trình đang êm, vẫn cần giữ những chuẩn bị và liên hệ đã tạo nên sự hanh thông.",
+    "shadow": "Một chặng đi thuận dễ khiến bạn xem nhẹ thay đổi phía trước, phụ thuộc vào nhóm quen hoặc tưởng sự hiếu khách ban đầu đã là hòa nhập. Lịch trình trơn tru có thể che việc người đồng hành không được hỏi ý hoặc bạn chưa hiểu nếp sống nơi đến. Cảm giác thuận không thay thế cho khả năng thích nghi.",
+    "distilledWisdom": "Hành trình thuận bền khi bạn còn trao đổi được với người đi cùng và nơi mình đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đi cùng người chung mục đích và biết góp sức",
+      "interpretation": "Một hành trình dễ mở hơn khi người đồng hành hiểu vì sao cùng đi và mỗi người tự gánh được phần trách nhiệm. Đừng lập nhóm chỉ vì quen biết rồi để một người lo mọi việc, cũng đừng biến nhóm mình thành vòng khép kín với nơi đến. Đồng hành tốt làm cả nhóm thích nghi nhanh hơn."
+    },
+    {
+      "position": 2,
+      "title": "Đón nhận nơi lạ mà vẫn giữ giới hạn cần thiết",
+      "interpretation": "Cởi mở với cách sống khác giúp bạn bớt phán xét và học được điều chưa quen. Nhưng hòa nhập không đòi chấp nhận mọi yêu cầu hoặc bỏ qua điều kiện quan trọng với mình. Sự rộng lòng cần đi cùng thông tin đáng tin và cách đối xử công bằng với cả người địa phương lẫn người cùng đi."
+    },
+    {
+      "position": 3,
+      "title": "Giữ nền chuẩn bị khi hành trình đang suôn sẻ",
+      "interpretation": "Vài chặng thuận lợi không bảo đảm điều kiện di chuyển và nơi ở sẽ luôn giữ nguyên. Giấy tờ, liên lạc, nguồn lực và phương án thích nghi vẫn cần được chăm. Nhìn thấy giới hạn của thời thuận giúp bạn tận hưởng nơi mới mà không đánh mất khả năng xoay xở khi hoàn cảnh đổi."
+    },
+    {
+      "position": 4,
+      "title": "Tạo kết nối thật mà không phô mình ở nơi mới",
+      "interpretation": "Bạn không cần chứng minh mức trải nghiệm hoặc khả năng chi trả để được đón nhận. Sự tôn trọng, giữ lời và sẵn lòng học nếp địa phương tạo lòng tin tự nhiên hơn. Gần gũi vẫn cần ranh giới; hòa nhập không có nghĩa giao hết quyền quyết định cho người dẫn đường hoặc cộng đồng mới."
+    },
+    {
+      "position": 5,
+      "title": "Người dẫn đường cần nghe người cùng đi",
+      "interpretation": "Người quen địa bàn hoặc nắm lịch trình thường có lợi thế quyết định, nhưng không nên vì thế bỏ qua giới hạn và nhu cầu của người khác. Khiêm nhường giúp kế hoạch đón nhận đủ thông tin từ cả nhóm. Dẫn dắt tốt kết nối mọi người với nơi đến, không khiến họ lệ thuộc vào một người."
+    },
+    {
+      "position": 6,
+      "title": "Đổi cách đi khi hành trình không còn thông",
+      "interpretation": "Khi nơi ở, lộ trình hoặc khả năng hòa nhập không còn phù hợp, cố bám kế hoạch cũ vì đã đi quá xa dễ tăng thêm khó khăn. Thu hẹp chặng, nhìn lại nguyên nhân và lập một cách di chuyển hoặc ổn định thực tế hơn. Cưỡng tiến không chứng minh được giá trị của hành trình."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "2.0"
+  }
+}

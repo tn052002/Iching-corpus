@@ -1,0 +1,51 @@
+{
+  "number": 50,
+  "name": "Hỏa Phong Đỉnh",
+  "shortName": "Đỉnh",
+  "chineseName": "鼎",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến sự chăm lo thành nếp nhà nâng đỡ mọi người",
+    "coreMeaning": "Một gia đình không vững chỉ nhờ có người hy sinh nhiều; sự quan tâm cần được chuyển thành nếp phân việc, lắng nghe và hỗ trợ mà mọi người thật sự nhận được. Hãy nhìn xem kinh nghiệm của người đi trước, sức của người đang gánh và tiếng nói của người ít quyền đã kết nối ra sao. Nếp nhà có giá trị khi nuôi được sự trưởng thành chung.",
+    "shadow": "Đổi quy tắc hoặc sắp lại vai vế không đủ nếu cách đối xử cũ vẫn nguyên. Có nhà rất thương nhau nhưng việc chăm nom không đến đúng người, một người nhận quá nhiều trách nhiệm hoặc người có ảnh hưởng quyết thay tất cả. Khi sự tận tâm thiếu phối hợp, nó dễ tạo mệt mỏi và phụ thuộc.",
+    "distilledWisdom": "Nếp nhà tốt biến tình thân thành sự nâng đỡ mà không lấy mất tự chủ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dọn bỏ nếp cũ đang làm tình thân nặng thêm",
+      "interpretation": "Một cách phân việc, giữ thể diện hoặc né xung đột từng giúp nhà yên bề mặt có thể nay chỉ tích thêm bất mãn. Gọi đúng phần không còn ích lợi mở đường cho một nếp chung hợp hoàn cảnh hiện tại. Tôn trọng truyền thống không có nghĩa giữ mọi thói quen của quá khứ."
+    },
+    {
+      "position": 2,
+      "title": "Nhà có thực chất không cần phô sự hòa thuận",
+      "interpretation": "Sự quan tâm đều đặn, trách nhiệm được làm và khả năng nói chuyện khi bất đồng mới là phần nuôi gia đình. Đừng để lời bàn bên ngoài hoặc nhu cầu giữ hình ảnh kéo mọi người khỏi điều đang vận hành tốt. Bảo vệ nếp tin cậy bên trong quan trọng hơn chứng minh nhà mình không có vấn đề."
+    },
+    {
+      "position": 3,
+      "title": "Có lòng chăm nom nhưng trao sai cách vẫn khó nhận",
+      "interpretation": "Người thân có thể muốn giúp nhưng lời khuyên thành áp đặt, món quà thay cho lắng nghe hoặc sự lo lắng khiến người nhận thấy mình bị xem là yếu. Vấn đề không hẳn thiếu tình thương mà nằm ở cách nó được chuyển đến. Chăm đúng cần hiểu người kia thực sự cần gì."
+    },
+    {
+      "position": 4,
+      "title": "Một người không thể gánh thay cả nếp nhà",
+      "interpretation": "Khi việc chăm nom, quyết định và giải quyết xung đột dồn vào một người, nền gia đình trở nên mong manh dù người ấy rất tận tâm. Trách nhiệm lớn cần được chia theo sức, quyền quyết phải đi cùng phần việc và giới hạn cần được tôn trọng. Quá tải của người trụ cột ảnh hưởng đến mọi người."
+    },
+    {
+      "position": 5,
+      "title": "Người có ảnh hưởng cần biết nối các thế hệ",
+      "interpretation": "Sức mạnh trong nhà không nằm ở quyền nói câu cuối. Nó nằm ở khả năng nghe người trẻ, trọng kinh nghiệm người lớn, phân trách nhiệm công bằng và giữ những nguyên tắc bảo vệ mọi người. Khi khác biệt được đặt đúng chỗ, mỗi thành viên đều góp được phần tốt nhất của mình."
+    },
+    {
+      "position": 6,
+      "title": "Chỗ dựa trưởng thành giúp người thân tự đứng vững",
+      "interpretation": "Sự chăm sóc đạt tới độ chín khi nó không tạo ra món nợ tình cảm hay sự phụ thuộc kéo dài. Người có kinh nghiệm biết truyền lại cách lo việc, trao quyền quyết phù hợp và vẫn hiện diện khi cần. Năng lực gia đình được tinh luyện thành một nền đỡ để nhiều người cùng lớn lên."
+    }
+  ],
+  "source": {
+    "file": "50-hoa-phong-dinh.json",
+    "reflectionQuestionId": 50,
+    "editorialVersion": "2.0"
+  }
+}

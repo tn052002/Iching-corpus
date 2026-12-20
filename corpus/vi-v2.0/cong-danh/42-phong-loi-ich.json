@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biến cơ hội thành năng lực và giá trị chung",
+    "coreMeaning": "Một vai trò lớn hơn, thêm quyền hạn hay sự chú ý chỉ thực sự có ích khi giúp bạn tạo ra kết quả tốt hơn và làm năng lực chung phát triển. Đừng đo bước tiến bằng phần mình nhận được. Hãy nhìn xem sự gia tăng ấy có làm trách nhiệm rõ hơn, công việc đáng tin hơn và những người cùng làm có thêm điều kiện để tiến bộ hay không.",
+    "shadow": "Thăng tiến dễ bị hiểu thành phải giữ thêm quyền, nhận thêm công hoặc khiến mình trở nên không thể thay thế. Khi lợi ích chỉ tập trung vào một người, đồng nghiệp mất cơ hội trưởng thành và tập thể trở nên lệ thuộc. Vị thế tăng mà giá trị chung không tăng chỉ là sự phình to của quyền lợi.",
+    "distilledWisdom": "Bước tiến nghề nghiệp đáng giá khi năng lực và kết quả chung cùng lớn lên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng cơ hội mới để tạo kết quả có ý nghĩa",
+      "interpretation": "Khi được trao thêm phạm vi hoặc quyền chủ động, đừng tiêu hao nó vào việc gây chú ý. Chọn một trách nhiệm quan trọng và biến cơ hội thành kết quả nhìn thấy được. Một bước tiến được chứng minh bằng giá trị thực sẽ bền hơn danh xưng đến trước năng lực và thành quả."
+    },
+    {
+      "position": 2,
+      "title": "Nhận sự nâng đỡ mà không đánh đổi nguyên tắc",
+      "interpretation": "Một người dẫn đường, nguồn lực mới hay sự tín nhiệm từ cấp trên có thể mở rộng khả năng của bạn. Nhưng sự hỗ trợ không biến một yêu cầu thiếu minh bạch thành đúng đắn. Hãy hiểu rõ kỳ vọng và trách nhiệm đi kèm để phần được trao giúp bạn làm việc tốt hơn, không buộc bạn bảo vệ điều mình không tin."
+    },
+    {
+      "position": 3,
+      "title": "Dùng vấp váp để sửa cách làm việc",
+      "interpretation": "Một dự án trục trặc hoặc kết quả kém không tự khiến bạn trưởng thành. Giá trị chỉ xuất hiện khi bạn nhìn thẳng vào quyết định sai, lỗ hổng phối hợp và điều mình còn thiếu, rồi thay đổi cách làm. Che lỗi để giữ uy tín khiến khó khăn bị lặp lại và cơ hội học nghề bị bỏ phí."
+    },
+    {
+      "position": 4,
+      "title": "Dùng ảnh hưởng để kết nối người cùng làm",
+      "interpretation": "Một thay đổi vượt khỏi phạm vi cá nhân cần sự tin cậy của những người chịu trách nhiệm thực hiện. Trình bày rõ lợi ích chung, giới hạn quyền quyết định và phần mỗi người phải gánh. Ảnh hưởng nghề nghiệp có giá trị khi giúp các bên phối hợp được, không phải khi khiến mọi ý kiến phải đi qua bạn."
+    },
+    {
+      "position": 5,
+      "title": "Nâng người khác lên mà không đòi ghi công",
+      "interpretation": "Khi bạn có kinh nghiệm hoặc vị thế, một lời phản biện đúng lúc hay cơ hội được trao đúng người có thể làm năng lực chung lớn lên. Đừng biến sự nâng đỡ thành cách buộc người khác mang ơn. Giá trị của việc giúp đỡ nằm ở điều họ có thể tự làm tốt hơn sau đó."
+    },
+    {
+      "position": 6,
+      "title": "Giữ hết lợi thế sẽ làm vị thế suy yếu",
+      "interpretation": "Nếu bạn nhận công về mình, giữ thông tin và ngăn người khác tiếp cận cơ hội, lợi ích trước mắt sẽ đổi thành sự mất tin cậy. Một vai trò chỉ mạnh khi có người sẵn lòng phối hợp và nói thật. Chia quyền, ghi nhận đúng đóng góp và để năng lực quanh mình phát triển mới giữ được ảnh hưởng lâu dài."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "2.0"
+  }
+}

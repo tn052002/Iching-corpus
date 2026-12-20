@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tăng điều nuôi dưỡng, không tăng thêm sức ép",
+    "coreMeaning": "Thêm thời gian nghỉ, sự hỗ trợ hay một nếp sinh hoạt phù hợp có thể làm đời sống vững hơn. Nhưng gia tăng hoạt động, mục tiêu và kỷ luật chưa chắc đem lại lợi ích. Hãy nhìn vào khả năng duy trì, mức hồi sức và khoảng trống tinh thần: điều được thêm vào chỉ đáng giữ khi nó nuôi dưỡng nhịp sống thay vì trở thành một yêu cầu mới phải gồng lên đáp ứng.",
+    "shadow": "Mong muốn sống tốt hơn dễ biến thành việc chất thêm quy tắc, lịch tập hoặc tiêu chuẩn lên một ngày vốn đã chật. Bạn có thể trông rất kỷ luật nhưng ngày càng thiếu nghỉ ngơi và khó lắng nghe giới hạn của mình. Nhiều thói quen tốt đặt sai sức chứa vẫn tạo ra một đời sống quá tải.",
+    "distilledWisdom": "Điều thêm vào có ích khi nhịp sống trở nên bền và dễ thở hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng khoảng trống mới để dựng một nhịp bền",
+      "interpretation": "Khi có thêm thời gian hoặc năng lượng, đừng lấp đầy ngay bằng nhiều mục tiêu. Chọn một thay đổi thiết thực cho giấc ngủ, bữa ăn, vận động hoặc khoảng nghỉ và xem nó có duy trì được không. Giá trị nằm ở nhịp sống ổn định hơn, không ở số việc chăm sóc bản thân bạn cố đưa vào lịch."
+    },
+    {
+      "position": 2,
+      "title": "Nhận sự san sẻ mà vẫn biết giới hạn mình",
+      "interpretation": "Khi người khác chia bớt việc hoặc tạo cho bạn khoảng nghỉ, hãy đón nhận mà không xem đó là lý do để lại chất thêm cam kết. Sự hỗ trợ hữu ích khi giúp bạn nghe rõ nhu cầu của cơ thể và tinh thần hơn. Quyết định về nhịp sống vẫn cần dựa trên giới hạn thực tế của chính bạn."
+    },
+    {
+      "position": 3,
+      "title": "Một lần quá tải phải để lại hiểu biết",
+      "interpretation": "Lịch sống bị đảo lộn hoặc sức ép kéo dài không tự làm bạn biết chăm mình hơn. Điều có ích là nhận ra dấu hiệu đã bị bỏ qua, cam kết nào vượt sức chứa và khoảng nghỉ nào luôn bị hy sinh. Nếu chỉ cố trở lại tốc độ cũ, trải nghiệm khó khăn không tạo ra thay đổi cần thiết."
+    },
+    {
+      "position": 4,
+      "title": "Thay nhịp chung bằng sự đồng thuận thật",
+      "interpretation": "Nếp sinh hoạt của bạn thường liên quan đến người sống hoặc làm việc cùng. Một thay đổi về giờ giấc, phân việc hay khoảng yên tĩnh sẽ bền hơn khi người chịu ảnh hưởng được tham gia. Nói rõ nhu cầu và giới hạn giúp tạo sự phối hợp; áp đặt một nếp mới dễ biến ý tốt thành thêm căng thẳng."
+    },
+    {
+      "position": 5,
+      "title": "Tạo khoảng nghỉ cho người khác không cần kể công",
+      "interpretation": "San sẻ một phần việc, tôn trọng giờ nghỉ hay bớt gây áp lực có thể giúp người quanh bạn giữ nhịp sống tốt hơn. Sự quan tâm ấy mất ý nghĩa khi được dùng để đòi họ phải đáp lại hoặc sống theo tiêu chuẩn của bạn. Hỗ trợ đúng làm nhẹ gánh mà không lấy mất quyền tự quyết."
+    },
+    {
+      "position": 6,
+      "title": "Càng thêm mục tiêu, càng dễ mất khả năng hồi sức",
+      "interpretation": "Nếu mọi khoảng trống đều biến thành dịp làm thêm, tập thêm hoặc cải thiện thêm, đời sống sẽ không còn chỗ để hồi sức. Việc chỉ nhận thêm kỳ vọng từ chính mình còn khiến quan hệ quanh bạn chịu chung căng thẳng. Biết ngừng gia tăng là cách giữ những thay đổi có ích không quay thành gánh nặng."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nền tài chính vững được tạo từ trách nhiệm nhất quán",
+    "coreMeaning": "Tiền bạc ổn định hơn khi người liên quan hiểu rõ phần mình được quyết, phần mình phải góp và nghĩa vụ nào cần được ưu tiên. Lời hứa về tiền chỉ đáng tin khi đi cùng cách kiếm, chi và thực hiện cam kết hằng ngày. Hãy giữ nguyên tắc minh bạch và công bằng với người cùng gánh hậu quả, thay vì dùng quyền giữ tiền để quyết định thay tất cả.",
+    "shadow": "Tình thân hoặc lòng tin không thay thế được thỏa thuận rõ về tiền. Quản quá chặt dễ biến hỗ trợ thành kiểm soát; buông quá lỏng khiến nghĩa vụ bị đẩy cho người có trách nhiệm nhất. Bất ổn lớn dần khi một người đặt quy tắc nhưng tự miễn mình khỏi quy tắc ấy.",
+    "distilledWisdom": "Nguyên tắc tiền bạc chỉ bền khi quyền quyết định đi cùng nghĩa vụ và sự minh bạch tương xứng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nói rõ nghĩa vụ tiền bạc ngay từ đầu", "interpretation": "Trước khi cùng tạo thu nhập, chia chi phí hoặc nhận một cam kết, cần làm rõ ai chịu khoản nào và ai có quyền quyết định. Sự mập mờ ban đầu thường trở thành tranh chấp khi tiền thiếu hoặc ưu tiên đổi khác. Thỏa thuận rõ bảo vệ quan hệ khỏi những kỳ vọng chưa từng được nói ra."},
+    {"position": 2, "title": "Giữ đều những nghĩa vụ tài chính thiết yếu", "interpretation": "Một nền tài chính không được giữ bằng vài khoản thu lớn nếu các nghĩa vụ thường ngày liên tục bị quên hoặc đẩy sang người khác. Theo dõi tiền vào, tiền ra và phần phải thực hiện tạo nên sự tin cậy. Việc nhỏ được làm đều giữ quyền xoay xở tốt hơn lời hứa lớn nhưng thất thường."},
+    {"position": 3, "title": "Quản tiền có nguyên tắc nhưng đừng biến thành kiểm soát", "interpretation": "Chi tùy tiện làm phần thiết yếu dễ thiếu, nhưng siết mọi khoản mà không cho người cùng gánh nghĩa vụ có tiếng nói cũng phá lòng tin. Giới hạn cần dựa trên khả năng thực tế và áp dụng công bằng. Kỷ luật tiền bạc phục vụ sự ổn định, không trao quyền cho một người cai quản đời sống của người khác."},
+    {"position": 4, "title": "Dùng nguồn lực để củng cố nền tảng chung", "interpretation": "Sự sung túc không chỉ là số tiền đang có. Nó còn nằm ở khả năng giữ phần thiết yếu, thực hiện nghĩa vụ và duy trì năng lực tạo thu nhập của những người liên quan. Tích lũy mà làm một người kiệt sức hoặc mọi quyết định phụ thuộc vào một nguồn duy nhất chưa phải nền tài chính vững."},
+    {"position": 5, "title": "Quyền giữ tiền cần đi cùng sự công bằng", "interpretation": "Người quản phần lớn nguồn lực dễ tin rằng mình nên quyết mọi ưu tiên. Nhưng quyết định đáng tin phải nghe nhu cầu của người cùng chịu tác động, công khai giới hạn và phân quyền phù hợp. Lòng tin tăng khi tiền được quản có trách nhiệm mà không biến sự đóng góp thành đặc quyền."},
+    {"position": 6, "title": "Đừng nói tiết chế trong khi tự dành ngoại lệ", "interpretation": "Một nguyên tắc tài chính mất sức nặng khi người đặt ra yêu cầu người khác cắt giảm nhưng giữ phần thuận lợi cho mình. Sự chân thành cần thể hiện trong cách công khai nghĩa vụ, nhận phần hậu quả và sửa sai. Tiền bạc bền hơn khi lời cam kết và cách sử dụng nguồn lực không mâu thuẫn."}
+  ],
+  "source": {"file": "37-phong-hoa-gia-nhan.json", "reflectionQuestionId": 37, "editorialVersion": "2.0"}
+}

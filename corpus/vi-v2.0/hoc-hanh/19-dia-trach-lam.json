@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dạy để người học hiểu, không để họ chỉ làm theo",
+    "coreMeaning": "Sự hướng dẫn tốt bắt đầu từ việc hiểu người học đang nắm gì, vướng ở đâu và có thể tự làm đến mức nào. Người dạy đưa ra khung, phản hồi và thử thách phù hợp; người học vẫn phải tự suy nghĩ và chịu trách nhiệm với tiến bộ của mình. Khi câu hỏi được đón nhận thật sự, cả người dạy lẫn người học đều có cơ hội sửa hiểu biết.",
+    "shadow": "Người hướng dẫn dễ biến kinh nghiệm thành đáp án duy nhất, còn người học dễ quen chờ chỉ dẫn. Khen để tạo hứng thú nhưng né lỗi thật cũng làm tiến bộ dừng lại. Khi mọi bài đều được giải hộ, cảm giác thuận lợi che đi việc năng lực tự học chưa hình thành.",
+    "distilledWisdom": "Lúc việc học thuận, hãy xây khả năng tự học cho những bài khó hơn về sau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu chỗ chưa rõ rồi mới hướng dẫn",
+      "interpretation": "Đưa ngay một lời giải dễ bỏ qua nguyên nhân người học đang mắc. Hãy nghe cách họ hiểu vấn đề, xem phần nền nào còn thiếu và điều gì họ đã tự làm được. Sự hướng dẫn chân thành không phô kiến thức của người dạy; nó bắt đầu đúng nơi người học thực sự đứng."
+    },
+    {
+      "position": 2,
+      "title": "Câu hỏi thật giúp cả hai cùng học",
+      "interpretation": "Khi người học đủ tin để hỏi điều cơ bản và người hướng dẫn sẵn sàng xem lại cách giải thích, hiểu biết của cả hai sâu hơn. Một câu hỏi khó có thể lộ giả định mà người có kinh nghiệm đã quen bỏ qua. Học cùng nhau không xóa vai trò; nó làm vai trò ấy hữu ích hơn."
+    },
+    {
+      "position": 3,
+      "title": "Lời khen không thay được phản hồi thật",
+      "interpretation": "Khích lệ giúp giữ tinh thần, nhưng khen cho vui hoặc hứa hẹn kết quả dễ làm người học hiểu sai năng lực hiện tại. Phản hồi đáng tin chỉ rõ phần đã làm được, phần còn yếu và căn cứ của nhận xét. Được yêu mến không quan trọng bằng giúp người học nhìn đúng điều cần luyện."
+    },
+    {
+      "position": 4,
+      "title": "Chỉ dẫn vừa đủ để người học tự làm",
+      "interpretation": "Giải thích quá ít khiến người học mắc kẹt, nhưng làm hộ từng bước khiến họ không tập được phán đoán. Hãy trao đúng gợi ý, tiêu chuẩn hoặc phản hồi cần thiết rồi để họ tự đi tiếp. Khoảng tự xoay xở là nơi hiểu biết chuyển thành kỹ năng của chính người học."
+    },
+    {
+      "position": 5,
+      "title": "Dạy cách xét đúng sai, không chỉ đưa đáp án",
+      "interpretation": "Nếu người học luôn phải hỏi mình nên chọn gì, kiến thức vẫn nằm ở người hướng dẫn. Hãy giúp họ hiểu nguyên tắc, cách kiểm chứng và dấu hiệu của một lập luận yếu. Năng lực thật xuất hiện khi họ có thể tự quyết định, giải thích lựa chọn và sửa lỗi mà không cần chờ phê chuẩn."
+    },
+    {
+      "position": 6,
+      "title": "Trao lại việc học cho chính người học",
+      "interpretation": "Sự nâng đỡ đạt mục đích khi người học biết tự đặt câu hỏi, tìm phản hồi và duy trì luyện tập. Tiếp tục giữ vai người giải quyết mọi khó khăn chỉ kéo dài sự phụ thuộc. Rộng lượng nhất là chia sẻ điều cần thiết, mở đường tiếp cận rồi để họ tự chịu trách nhiệm với hành trình học."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "2.0"
+  }
+}

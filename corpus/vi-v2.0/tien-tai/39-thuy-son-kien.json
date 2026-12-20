@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dòng tiền bị nghẽn, giữ khả năng xoay xở trước",
+    "coreMeaning": "Khi thu nhập chậm lại hoặc nghĩa vụ tiền bạc cản bước, kiếm thêm bằng mọi giá chưa chắc là lời giải. Cần nhìn lại tiền vào, phần phải trả, sức tạo thu nhập và sự hỗ trợ thực sự có thể dựa vào. Thu hẹp một cam kết hoặc quay về nguồn thu căn bản có thể bảo vệ khả năng xoay xở để bạn tìm một hướng bền hơn.",
+    "shadow": "Bám lấy khoản tiền đã kỳ vọng dễ khiến bạn tiếp tục rót công sức vào việc không còn hiệu quả, nhận thêm nghĩa vụ hoặc che giấu khó khăn với người cùng liên quan. Cố giữ hình ảnh tài chính ổn định có thể làm điểm nghẽn sâu hơn và thu hẹp quyền lựa chọn của bạn.",
+    "distilledWisdom": "Khi tiền bị nghẽn, bảo vệ quyền xoay xở quan trọng hơn giữ một kế hoạch cũ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nghĩa vụ chưa rõ, đừng vội cam kết thêm",
+      "interpretation": "Một khoản tiền hấp dẫn nhưng đi kèm chi phí, trách nhiệm hoặc điều kiện bạn chưa hiểu có thể làm tình thế chật hơn. Dừng để nhìn đủ phần mình phải gánh là sự thận trọng cần thiết. Bạn không cần nhận một cam kết chỉ để chứng minh mình biết nắm cơ hội."
+    },
+    {
+      "position": 2,
+      "title": "Gánh nghĩa vụ cần thiết nhưng đừng che giấu giới hạn",
+      "interpretation": "Có những khoản phải lo vì trách nhiệm đã nhận hoặc vì đời sống chung, dù chúng làm bạn khó xoay xở trước mắt. Điều đó không buộc bạn im lặng nhận mọi yêu cầu. Nói rõ khả năng, thứ tự ưu tiên và phần cần chia sẻ giúp trách nhiệm được thực hiện mà không biến thành hy sinh vô hạn."
+    },
+    {
+      "position": 3,
+      "title": "Quay lại giữ nguồn thu và khoản thiết yếu",
+      "interpretation": "Khi một kế hoạch tiền bạc liên tục kéo bạn xa khỏi điều căn bản, cần trở lại với khả năng tạo thu nhập, nghĩa vụ đến hạn và phần chi thiết yếu. Bảo vệ nền tài chính không phải bước lùi đáng xấu hổ. Nó ngăn một tham vọng chưa thành lấy mất những gì đang nuôi đời sống."
+    },
+    {
+      "position": 4,
+      "title": "Khó khăn tiền bạc cần thỏa thuận minh bạch",
+      "interpretation": "Khi nghĩa vụ liên quan nhiều người, tự mình xoay xở dễ kéo dài hiểu lầm và phân chia thiếu công bằng. Cần đặt số liệu, trách nhiệm và quyền quyết định lên cùng một mặt bàn. Sự hợp tác chỉ có ích khi mỗi bên hiểu mình góp gì, chịu gì và được quyền từ chối điều gì."
+    },
+    {
+      "position": 5,
+      "title": "Việc tiền lớn chỉ đi cùng người giữ chữ tín",
+      "interpretation": "Một khó khăn tài chính đáng kể đòi hỏi nhiều hơn lời hứa lạc quan. Người đáng cùng gánh là người nói thật về giới hạn, minh bạch phần mình quản lý và giữ thỏa thuận khi áp lực tăng. Chữ tín ấy khiến nguồn lực được góp lại trên nền trách nhiệm, không phải trên sức ép hay lòng nể nang."
+    },
+    {
+      "position": 6,
+      "title": "Kế hoạch không còn đứng vững thì phải đổi",
+      "interpretation": "Công sức và tiền đã bỏ ra không làm một cách kiếm tiền hoặc sắp xếp nghĩa vụ trở nên phù hợp mãi mãi. Khi cơ sở cũ đã thay đổi, quay lại mục tiêu tài chính thiết yếu và tìm ý kiến độc lập có căn cứ giúp bạn nhìn rõ lựa chọn. Giữ mục tiêu không đồng nghĩa giữ nguyên phương tiện."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "2.0"
+  }
+}

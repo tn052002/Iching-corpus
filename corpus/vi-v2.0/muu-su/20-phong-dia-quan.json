@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn đủ điều kiện trước khi phán một dự định",
+    "coreMeaning": "Một ý tưởng hấp dẫn hoặc một trở ngại mới xuất hiện đều chưa nói hết giá trị của dự định. Hãy quan sát nhu cầu thật, điều kiện triển khai, người chịu tác động và những giả định của chính mình. Khi thấy được cả nền tảng lẫn ảnh hưởng có thể kiểm chứng, bạn mới có cơ sở để bắt đầu, điều chỉnh hoặc dừng thay vì chạy theo ấn tượng.",
+    "shadow": "Người khởi xướng thường nhìn dự định qua điều mình muốn chứng minh. Bạn có thể chỉ thu thập ý kiến ủng hộ, xem một tín hiệu nhỏ là bằng chứng cho cả kế hoạch hoặc quy phản đối thành thiếu quyết tâm. Góc nhìn ấy biến sự kiên định thành cố chấp và khiến nguồn lực bị kéo theo một nhận định chưa đủ sâu.",
+    "distilledWisdom": "Dự định đáng làm phải đứng vững trước dữ kiện nằm ngoài mong muốn của người khởi xướng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng phán cả dự định từ tín hiệu đầu tiên", "interpretation": "Một lời hưởng ứng hoặc một trở ngại ban đầu chỉ cho thấy dự định đã chạm vào thực tế, chưa chứng minh nó đúng hay sai. Nếu vội mở rộng hoặc bỏ cuộc, bạn đang để ấn tượng thay cho hiểu biết. Cần nhìn thêm nhu cầu, nguồn lực và phản hồi trong nhiều tình huống."},
+    {"position": 2, "title": "Nhận ra phần kế hoạch mình chưa thấy", "interpretation": "Người lập kế hoạch thường thấy rõ mục tiêu nhưng không trực tiếp gánh mọi khâu triển khai. Góc nhìn từ người sử dụng, người cùng làm hoặc người chịu ảnh hưởng có thể làm lộ điều bị bỏ sót. Thừa nhận khoảng hẹp ấy giúp dự định được sửa trước khi cam kết trở nên khó rút."},
+    {"position": 3, "title": "Nhìn lại động cơ và kết quả trước khi tiến", "interpretation": "Trước khi dốc thêm nguồn lực hoặc rút khỏi dự định, hãy xem những lần thử đã tạo kết quả gì và điều gì đang chi phối quyết định của bạn. Mong muốn giữ thể diện có thể khiến bạn tiến, còn nỗi sợ bị đánh giá có thể khiến bạn lui. Tự xét giúp dữ kiện trở lại vị trí dẫn đường."},
+    {"position": 4, "title": "Hiểu nền tảng trước khi nhận phần việc lớn", "interpretation": "Một dự định lớn thường hấp dẫn bằng mục tiêu và hình ảnh thành công, trong khi nền tảng nằm ở nhu cầu thật, quyền quyết định và khả năng phối hợp. Nhìn được bức tranh ấy giúp bạn biết mình có thể đóng góp ở đâu, điều kiện nào còn thiếu và phần nào chỉ mới đẹp trên lời trình bày."},
+    {"position": 5, "title": "Đo kế hoạch bằng ảnh hưởng nó đang tạo", "interpretation": "Thiện chí của người khởi xướng không bảo đảm dự định đang giải quyết đúng vấn đề. Hãy nhìn vào việc người liên quan có nhận được giá trị, trách nhiệm có rõ và cái giá phát sinh có được thừa nhận hay không. Kết quả thực tế có quyền sửa lại cách bạn hiểu mục tiêu ban đầu."},
+    {"position": 6, "title": "Người dẫn dắt càng cần dữ kiện không thuận ý", "interpretation": "Khi bạn giữ quyền quyết định, người khác dễ báo điều bạn muốn nghe hoặc giấu rắc rối chưa có lời giải. Khoảng cách ấy làm một kế hoạch trông tốt hơn thực tế. Giữ đường cho phản biện và tiếp xúc với khâu triển khai giúp quyền lãnh đạo không biến thành phán đoán từ xa."}
+  ],
+  "source": {"file": "20-phong-dia-quan.json", "reflectionQuestionId": 20, "editorialVersion": "2.0"}
+}

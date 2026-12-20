@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Kế hoạch bị chặn, sửa điều kiện trước khi đẩy tiếp",
+    "coreMeaning": "Khi một dự định liên tục không qua được cùng một điểm, cần xem lại mục tiêu, nguồn lực, người cùng làm và giả định ban đầu. Đẩy mạnh triển khai trong lúc nền chưa đủ chỉ tạo thêm cam kết khó gỡ. Thu hẹp phạm vi hoặc quay về chuẩn bị phần cốt lõi có thể là bước đúng, nếu nó làm rõ một con đường khả thi hơn.",
+    "shadow": "Gắn danh dự với kế hoạch khiến bạn dễ coi mọi trở ngại là phép thử ý chí và mọi phản biện là sự cản đường. Từ đó, nguồn lực tiếp tục bị tiêu hao chỉ để chứng minh quyết định ban đầu đúng. Một dự định mất khả năng học từ bế tắc sẽ tự biến nỗ lực thành quán tính.",
+    "distilledWisdom": "Trở ngại đáng giá khi nó buộc kế hoạch chứng minh lại điều kiện tồn tại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Rủi ro đã lộ, khoan biến ý tưởng thành cam kết",
+      "interpretation": "Khi nhu cầu, nguồn lực hoặc quyền quyết định còn thiếu rõ ràng, khởi động chỉ để tạo khí thế sẽ khóa bạn vào lời hứa chưa có cơ sở. Dừng trước một bước triển khai yếu không phải thiếu can đảm. Đó là giữ quyền sửa kế hoạch khi chi phí thay đổi còn thấp."
+    },
+    {
+      "position": 2,
+      "title": "Việc cần làm vẫn phải có giới hạn chịu đựng",
+      "interpretation": "Có dự định khó nhưng đáng theo vì nó phục vụ một trách nhiệm hoặc giá trị lớn hơn lợi ích trước mắt. Tuy vậy, ý nghĩa tốt không miễn cho kế hoạch khỏi giới hạn về nguồn lực, thời gian và người chịu tác động. Nỗ lực chỉ đáng tiếp tục khi cái giá được nhìn rõ và phân chia có trách nhiệm."
+    },
+    {
+      "position": 3,
+      "title": "Quay lại sửa phần nền trước khi mở rộng",
+      "interpretation": "Khi triển khai xa hơn chỉ làm lỗi cũ nhân lên, cần trở về với mục tiêu, giả định và việc căn bản chưa hoàn tất. Thu hẹp phạm vi để kiểm chứng một phần cốt lõi giúp bạn lấy lại dữ liệu thật. Đây là bước lùi về quy mô, không nhất thiết là lùi khỏi mục tiêu."
+    },
+    {
+      "position": 4,
+      "title": "Điểm nghẽn phức tạp cần người bổ sung năng lực",
+      "interpretation": "Một dự định chạm giới hạn chuyên môn hoặc quan hệ không thể được cứu chỉ bằng việc người khởi xướng cố hơn. Tìm người có năng lực bổ sung, thống nhất mục tiêu và phân định quyền quyết định. Cộng sự đúng làm kế hoạch sáng hơn; thêm người để chia áp lực mà không rõ vai trò chỉ tạo nghẽn mới."
+    },
+    {
+      "position": 5,
+      "title": "Dự định khó cần người khởi xướng giữ chữ tín",
+      "interpretation": "Khi trở ngại lớn, người khác chỉ tự nguyện chung sức nếu họ tin cách bạn dẫn dắt. Nói thật về rủi ro, chia quyền và giữ cam kết quan trọng hơn lời kêu gọi hào hứng. Uy tín biến một ý định riêng thành việc chung; sức ép chỉ tạo ra sự tham gia miễn cưỡng."
+    },
+    {
+      "position": 6,
+      "title": "Đổi phương án để cứu mục tiêu đáng giữ",
+      "interpretation": "Nếu một phương án đã mất điều kiện triển khai, tiếp tục vì tiếc công chỉ làm dự định xa thêm khỏi mục tiêu. Quay lại điều bạn thật sự muốn tạo ra và tìm phản biện từ người có kinh nghiệm giúp tách mục tiêu khỏi cách làm. Thay đường đi có thể là quyết định trung thành nhất với ý định ban đầu."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "2.0"
+  }
+}

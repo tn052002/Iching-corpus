@@ -1,0 +1,23 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nhịp căn bản khi đời sống thiếu ổn định",
+    "coreMeaning": "Khi lịch làm việc, nơi ở hoặc trách nhiệm thay đổi, những nền nếp từng giúp bạn ngủ, nghỉ và vận động có thể không còn dễ giữ. Hãy bắt đầu từ khoảng hồi sức và mức gắng sức thực tế thay vì cố tái tạo ngay mọi tiêu chuẩn cũ. Trong giai đoạn chưa ổn định, một nhịp sống đơn giản nhưng duy trì được là điểm tựa đáng giá.",
+    "shadow": "Khó chịu vì những xáo trộn nhỏ dễ khiến bạn liên tục đổi lịch, ép mình thích nghi thật nhanh hoặc xem nghỉ ngơi là dấu hiệu yếu đuối. Cảm giác sung sức nhất thời cũng có thể che việc các khoảng hồi phục đang bị lấy mất. Kỷ luật thiếu linh hoạt sẽ làm hoàn cảnh tạm thời trở thành thêm một nguồn sức ép.",
+    "distilledWisdom": "Khi nhịp sống đổi, giữ được điều căn bản đã là một sức mạnh."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng để bất tiện nhỏ chi phối cả nhịp sống", "interpretation": "Một đêm ngủ lệch giờ, bữa ăn không như ý hoặc buổi vận động bị lỡ dễ khiến bạn cho rằng toàn bộ nền nếp đã hỏng. Phản ứng bằng cách ép bù hoặc đổi mọi thứ thường tạo thêm căng thẳng. Nhìn sự xáo trộn đúng kích thước giúp bạn giữ sức cho phần thực sự cần điều chỉnh."},
+    {"position": 2, "title": "Tạo chỗ nghỉ và giữ sự hỗ trợ đáng tin", "interpretation": "Một khoảng nghỉ đủ yên, vài nền nếp dễ thực hiện và người tôn trọng giới hạn của bạn có thể tạo điểm tựa khi lịch sống thay đổi. Sự hỗ trợ hữu ích không ép bạn theo thành tích của người khác. Nó giúp bạn nói thật về mức gắng sức và duy trì phần chăm sóc căn bản."},
+    {"position": 3, "title": "Đừng tự phá khoảng hồi sức đang có", "interpretation": "Nóng lòng trở lại nhịp cũ có thể khiến bạn cắt bớt ngủ, nghỉ hoặc từ chối sự giúp đỡ chỉ để chứng minh mình vẫn ổn. Chính những khoảng bị xem nhẹ lại đang nâng đỡ khả năng duy trì đời sống. Ý chí mất tác dụng khi nó phá nền hồi phục mà cơ thể và tinh thần đang cần."},
+    {"position": 4, "title": "Đủ điều kiện vẫn chưa chắc thấy thư thái", "interpretation": "Bạn có thể có thời gian nghỉ, chỗ ở tiện nghi hoặc lịch sinh hoạt hợp lý mà vẫn khó buông sức ép. Điều đó không tự nói lên một tình trạng sức khỏe hay chứng minh mọi sắp xếp đều sai. Nó nhắc rằng tiện nghi bên ngoài và khả năng thực sự nghỉ ngơi cần được nhìn như hai việc khác nhau."},
+    {"position": 5, "title": "Chấp nhận điều chỉnh nhỏ để giữ nhịp bền", "interpretation": "Đổi giờ nghỉ, giảm một mục tiêu hoặc dành thêm thời gian làm quen có thể là cái giá nhỏ để nếp sống phù hợp hơn với hoàn cảnh mới. Sự điều chỉnh cần có mục đích và không biến thành tự ép buộc. Giữ sức lâu dài quan trọng hơn bảo vệ hình ảnh mình thích nghi ngay lập tức."},
+    {"position": 6, "title": "Đừng dùng lúc sung sức để vượt mọi giới hạn", "interpretation": "Một giai đoạn nhiều năng lượng dễ khiến bạn lấp đầy lịch và bỏ qua những khoảng từng giúp mình hồi sức. Khi tự tin biến thành xem nhẹ giới hạn, nền nếp ổn định có thể bị chính tham vọng làm cho tan vỡ. Cường độ cao không tự chứng minh rằng nhịp ấy phù hợp để duy trì."}
+  ],
+  "source": {"file": "56-hoa-son-lu.json", "reflectionQuestionId": 56, "editorialVersion": "2.0"}
+}

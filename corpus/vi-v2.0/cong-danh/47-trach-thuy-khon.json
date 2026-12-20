@@ -1,0 +1,51 @@
+{
+  "number": 47,
+  "name": "Trạch Thủy Khốn",
+  "shortName": "Khốn",
+  "chineseName": "困",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ phẩm chất nghề nghiệp khi đường tiến bị thu hẹp",
+    "coreMeaning": "Có lúc quyền hạn, nhân lực và những cách làm từng hiệu quả đều không còn đủ để xoay chuyển công việc. Khó khăn ấy không tự chứng minh bạn thiếu năng lực, nhưng buộc bạn nhận rõ phần trách nhiệm còn có thể gánh. Khi tiếng nói ít được nghe và cơ hội trở nên hẹp, phẩm chất nghề nghiệp nằm ở cách bạn dùng nguồn lực còn lại mà không phản bội tiêu chuẩn đúng.",
+    "shadow": "Càng bị cản trở, bạn càng dễ cố chứng minh bằng lời, bám vào một vai trò không còn phù hợp hoặc tin rằng mọi cánh cửa đều đã đóng. Phản ứng ấy khiến hoàn cảnh bên ngoài dần biến thành giới hạn trong chính cách nhìn của bạn.",
+    "distilledWisdom": "Khi vị thế không còn nâng đỡ, cách làm việc vẫn cho thấy bạn là ai."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khó khăn kéo dài dễ làm tầm nhìn nghề nghiệp tối lại",
+      "interpretation": "Một chuỗi công việc bế tắc hoặc những lần không được ghi nhận có thể khiến bạn tin rằng không còn vai trò nào phù hợp. Điều nguy hiểm là lấy giới hạn của môi trường hiện tại làm kết luận về toàn bộ năng lực và con đường nghề nghiệp của mình."
+    },
+    {
+      "position": 2,
+      "title": "Vị trí ổn định vẫn có thể làm bạn mất quyền xoay xở",
+      "interpretation": "Thu nhập, chức danh hoặc điều kiện làm việc có thể đầy đủ trong khi trách nhiệm và kỳ vọng khiến bạn khó hành động theo nhận định chuyên môn. Một cơ hội mới chưa chắc giải phóng tình thế nếu nó chỉ thêm nghĩa vụ mà không làm rõ quyền quyết định."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nương vào một chỗ dựa nghề nghiệp thiếu tin cậy",
+      "interpretation": "Khi sợ mất việc hoặc bị bỏ lại, bạn dễ dựa vào một lời hứa mơ hồ, một người không giữ cam kết hay một tập thể không bảo vệ chuẩn chung. Sự gần gũi và tiện lợi không biến một chỗ dựa yếu thành nền tảng đáng tin."
+    },
+    {
+      "position": 4,
+      "title": "Danh tiếng và cam kết cũ có thể làm bước chuyển chậm lại",
+      "interpretation": "Uy tín đã gây dựng, chức danh đang giữ hoặc lời hứa với người khác có thể khiến bạn chậm thay đổi điều mình biết là không còn đúng. Chậm không đồng nghĩa phải đứng yên; điều quan trọng là tháo từng ràng buộc mà không phủ nhận trách nhiệm thật."
+    },
+    {
+      "position": 5,
+      "title": "Quyền hạn không thể thay thế lòng tin đã suy giảm",
+      "interpretation": "Ngay cả người có quyền quyết định cũng có thể bất lực khi đồng nghiệp không còn tin, nguồn lực đã cạn hoặc mục tiêu mất ý nghĩa. Ra thêm mệnh lệnh không sửa được nền tảng ấy. Uy tín phải được gây dựng lại bằng quyết định nhất quán và trách nhiệm được nhận rõ."
+    },
+    {
+      "position": 6,
+      "title": "Nỗi sợ thất bại có thể giữ bạn trong vai trò chật hẹp",
+      "interpretation": "Sau nhiều lần hụt bước, mọi nhiệm vụ hoặc hướng đi mới đều dễ mang dáng vẻ nguy hiểm. Nếu bạn chỉ ở lại vì sợ thay đổi, sự chật hẹp quen thuộc sẽ tiếp tục quyết định nghề nghiệp. Cần phân biệt rủi ro thực tế với nỗi sợ được tích lũy từ quá khứ."
+    }
+  ],
+  "source": {
+    "file": "47-trach-thuy-khon.json",
+    "reflectionQuestionId": 47,
+    "editorialVersion": "2.0"
+  }
+}

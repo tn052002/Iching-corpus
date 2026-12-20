@@ -1,0 +1,51 @@
+{
+  "number": 41,
+  "name": "Sơn Trạch Tổn",
+  "shortName": "Tổn",
+  "chineseName": "損",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bớt sức ép để giữ nhịp sống có thể duy trì",
+    "coreMeaning": "Chăm sóc sức khỏe không nhất thiết bắt đầu bằng việc thêm một mục tiêu hay một khuôn kỷ luật mới. Khi lịch sống đã chật, bớt một cam kết, giảm cường độ hoặc bỏ thói quen làm mình căng thẳng có thể trả lại khoảng cho ngủ, nghỉ, ăn uống và vận động đều đặn. Điều cần giữ là một nhịp sống phù hợp với sức mình.",
+    "shadow": "Giảm bớt dễ trượt thành kiêng khem cực đoan, bỏ mọi vận động hoặc thu mình khỏi đời sống vì sợ quá sức. Chiều ngược lại, bạn có thể chỉ cắt giờ nghỉ mà vẫn giữ toàn bộ đòi hỏi khác. Bớt đúng phần phải làm sức ép nhẹ đi, không làm những nhu cầu căn bản tiếp tục bị thiếu hụt.",
+    "distilledWisdom": "Bớt điều gây hao mòn để giữ được nếp chăm sóc căn bản."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chăm người khác mà vẫn giữ giờ nghỉ của mình",
+      "interpretation": "Việc hỗ trợ người thân hoặc gánh thêm phần việc có thể cần thiết trong một giai đoạn, nhưng không nên khiến nhu cầu nghỉ ngơi của bạn luôn bị xóa khỏi lịch. Giúp đỡ trong giới hạn thực tế giữ cho nếp sinh hoạt không đổ vỡ và tránh biến sự tận tâm thành một vòng kiệt sức rồi bù đắp thất thường."
+    },
+    {
+      "position": 2,
+      "title": "Đừng làm mình quá sức để nâng đỡ người khác",
+      "interpretation": "Bạn có thể nhắc việc, chia sẻ kinh nghiệm hoặc phân lại phần cần làm mà không phải nhận hết sức ép về mình. Gánh thay liên tục khiến giờ nghỉ, bữa ăn và khoảng thư giãn dễ bị lấy mất. Nâng đỡ đúng giúp cả hai tự giữ nhịp sống của mình, thay vì một người khỏe lên bằng sự hao mòn của người kia."
+    },
+    {
+      "position": 3,
+      "title": "Thu gọn cam kết để nếp sống bớt phân tán",
+      "interpretation": "Quá nhiều lịch hẹn, mục tiêu rèn luyện hoặc người cùng chi phối thời gian dễ khiến bạn không giữ nổi một nhịp căn bản. Bớt một cam kết không còn cần thiết có thể làm giờ ngủ, nghỉ và vận động rõ ràng hơn. Ít hoạt động chỉ có ích khi tạo được sự đều đặn, không phải khi dẫn đến thu mình."
+    },
+    {
+      "position": 4,
+      "title": "Bỏ thói quen đang làm nhịp sống nặng thêm",
+      "interpretation": "Một nếp như thức quá khuya, giữ lịch kín hoặc dùng bận rộn để bỏ qua nhu cầu nghỉ có thể làm sức ép tích tụ. Nhận ra và giảm sớm giúp đời sống có khoảng điều chỉnh. Điều này không thay thế việc tìm hỗ trợ phù hợp khi cần; nó chỉ ngăn một thói quen gây hao mòn tiếp tục được xem là bình thường."
+    },
+    {
+      "position": 5,
+      "title": "Cho phép mình nhận sự chăm sóc cần thiết",
+      "interpretation": "Khi đã bớt quan niệm phải tự chịu mọi thứ, bạn dễ chấp nhận việc người khác san sẻ công việc, dành cho mình khoảng nghỉ hoặc góp một lời nhắc có căn cứ. Nhận hỗ trợ không làm bạn yếu đi. Nó giúp nếp sống có thêm chỗ thở, miễn là bạn vẫn giữ quyền nhận biết giới hạn và nhu cầu của mình."
+    },
+    {
+      "position": 6,
+      "title": "Ngừng cắt giảm khi đời sống đã cân lại",
+      "interpretation": "Mục tiêu của giảm bớt không phải sống với lịch ngày càng hẹp hoặc luôn dè chừng sức mình. Khi nhịp nghỉ, ăn uống, vận động và công việc đã có thể cùng tồn tại, phần năng lượng còn lại có thể dành cho kết nối và việc có ý nghĩa. Đừng biến tiết chế thành một chuẩn mới để tiếp tục ép bản thân."
+    }
+  ],
+  "source": {
+    "file": "41-son-trach-ton.json",
+    "reflectionQuestionId": 41,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "number": 57,
+  "name": "Thuần Tốn",
+  "shortName": "Tốn",
+  "chineseName": "巽",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hòa nhập nơi mới mà không đánh mất phương hướng",
+    "coreMeaning": "Khi đi xa hoặc bắt đầu ở nơi mới, khả năng quan sát và điều chỉnh từng chút giúp bạn hiểu nếp sống mà không phải va đập với mọi khác biệt. Hỏi người am hiểu, để thực tế sửa hình dung ban đầu và xây quan hệ dần dần sẽ tạo chỗ đứng tự nhiên hơn. Hòa nhập có giá trị khi bạn vẫn giữ quyền lựa chọn, nguồn lực và lý do mình rời nơi quen.",
+    "shadow": "Muốn được đón nhận dễ khiến bạn đổi hành trình theo mọi lời khuyên, chiều theo nếp mà mình chưa hiểu hoặc bỏ qua giới hạn cá nhân. Khi việc thích nghi lấy mất nguồn lực và lựa chọn rời đi, nơi mới đang quyết định thay bạn nhiều hơn bạn tưởng.",
+    "distilledWisdom": "Học nếp nơi đến để đi cùng nó, không phải để giao hết quyền tự quyết."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng đổi hành trình theo mỗi lời góp ý", "interpretation": "Người khác có thể cho bạn nhiều kinh nghiệm hữu ích, nhưng liên tục đổi điểm đến, chỗ ở hoặc lịch trình làm mục đích chuyến đi mờ dần. Khi thông tin cốt lõi đã đủ, hãy chọn một hướng phù hợp với nguồn lực và trách nhiệm của mình. Linh hoạt không có nghĩa để mọi lời nói dẫn đường."},
+    {"position": 2, "title": "Tìm hiểu điều chưa rõ bằng nguồn đáng tin", "interpretation": "Một nơi lạ dễ sinh nhiều phỏng đoán về quy tắc, chi phí và cách người địa phương ứng xử. Đừng để lời truyền miệng hoặc nỗi lo dẫn toàn bộ quyết định. Đối chiếu thông tin và hỏi người thực sự hiểu nơi đến giúp bạn thấy phần ẩn mà không tự làm mình rối thêm."},
+    {"position": 3, "title": "Hòa nhập không đòi bạn chấp nhận mọi điều", "interpretation": "Tôn trọng nếp địa phương khác với đồng ý mọi yêu cầu hoặc ở lại trong hoàn cảnh làm mất phẩm giá. Nếu bạn không còn nói được điều mình không chấp nhận, sự hòa nhập đã thành phục tùng. Giữ giới hạn giúp quan hệ nơi mới được xây trên tôn trọng thay vì nhu cầu được chấp nhận."},
+    {"position": 4, "title": "Lắng nghe người địa phương để thu xếp thực tế", "interpretation": "Người hiểu nơi đến có thể giúp bạn nối chỗ ở, cách di chuyển và những nghĩa vụ đời sống thành một kế hoạch phù hợp hơn. Lời khuyên chỉ có giá trị khi được kiểm tra với điều kiện thật của bạn. Khả năng hòa nhập được chứng minh qua đời sống vận hành, không qua việc tỏ ra quen thuộc."},
+    {"position": 5, "title": "Đổi nơi ở cần chuẩn bị và nhìn lại", "interpretation": "Một thay đổi dài ngày cần mục đích rõ, nguồn lực cần thiết và cách nhận ra đời sống mới có đang phù hợp hay không. Sau khi đến, những điều chỉnh tiếp theo là bình thường vì hình dung ban đầu luôn có giới hạn. Theo dõi thực tế giúp bạn đổi cách mà không đánh mất lý do đã lên đường."},
+    {"position": 6, "title": "Đừng thích nghi đến mức mất lựa chọn rời đi", "interpretation": "Nếu muốn ở lại khiến bạn giao hết nguồn lực, giấy tờ, quyền quyết định hoặc đường lui cho người khác, sự mềm dẻo đã vượt giới hạn. Một nơi mới chỉ có thể thành chỗ sống khi bạn vẫn giữ được khả năng tự chủ. Được chấp nhận không đáng đổi bằng việc không còn quyền lựa chọn hành trình."}
+  ],
+  "source": {"file": "57-thuan-ton.json", "reflectionQuestionId": 57, "editorialVersion": "2.0"}
+}

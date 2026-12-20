@@ -1,0 +1,51 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giải quyết vật cản thực tế trước khi rời nơi quen",
+    "coreMeaning": "Một giấy tờ chưa rõ, một nghĩa vụ chưa thu xếp hay một bất đồng về nơi đến có thể cản chuyến đi hoặc việc chuyển chỗ ở. Khi vật cản đã hiện ra, cần xác minh đúng yêu cầu, phân định trách nhiệm và xử lý theo cách hợp lệ thay vì hy vọng lên đường rồi sẽ ổn. Sự dứt khoát giúp hành trình có nền rõ ràng hơn.",
+    "shadow": "Nôn nóng rời đi dễ khiến bạn xem mọi giới hạn là cản trở phải vượt bằng sức ép hoặc đường tắt. Nếu hiểu sai vấn đề, bạn có thể đẩy người đi cùng chịu phần thiệt, bỏ lại nghĩa vụ chưa xong hoặc tạo thêm rắc rối ở nơi đến. Chuyển động nhanh không sửa được chuẩn bị sai.",
+    "distilledWisdom": "Gỡ đúng việc còn vướng trước khi đi, đừng mang sự mập mờ sang nơi mới."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Xử lý thiếu sót nhỏ trước ngày khởi hành",
+      "interpretation": "Một giấy tờ chưa kiểm tra, một phần hành lý chưa thu xếp hoặc một nghĩa vụ chưa bàn rõ có thể sửa dễ khi còn sớm. Đừng xem việc chuẩn bị nhỏ là phiền phức. Làm rõ từ đầu giúp ngăn một sơ suất đơn lẻ kéo theo nhiều thay đổi trên đường."
+    },
+    {
+      "position": 2,
+      "title": "Một trục trặc không cần biến thành quyết định cực đoan",
+      "interpretation": "Khi lịch trình lệch hoặc một khâu chuẩn bị sai, phản ứng phải theo mức ảnh hưởng thực tế. Cố đi bằng mọi giá có thể làm rủi ro tăng, nhưng hủy toàn bộ chỉ vì một việc sửa được cũng là quá mức. Cần phân biệt điều phải xử lý ngay với điều có thể điều chỉnh."
+    },
+    {
+      "position": 3,
+      "title": "Chuyến đi trì hoãn lâu có thể vướng nhiều nghĩa vụ",
+      "interpretation": "Một kế hoạch rời nơi quen kéo dài thường không chỉ mắc ở vé, chỗ ở hay thời điểm. Nó có thể liên quan đến trách nhiệm với người ở lại, nguồn lực và mức sẵn sàng thích nghi. Ép khởi hành sớm sẽ làm phần chưa giải quyết xuất hiện giữa đường."
+    },
+    {
+      "position": 4,
+      "title": "Hành trình khó cần thông tin đã được kiểm chứng",
+      "interpretation": "Khi thủ tục, lộ trình hoặc điều kiện nơi đến phức tạp, lời truyền miệng và sự tự tin không đủ. Cần nguồn tin đáng tin, cách làm hợp lệ và sự kiên trì hoàn tất từng yêu cầu. Đừng dùng đường tắt mập mờ; rắc rối bị né lúc khởi đầu thường theo bạn đến nơi mới."
+    },
+    {
+      "position": 5,
+      "title": "Người quyết định phải tính phần gánh của mọi người",
+      "interpretation": "Khi một người có tiếng nói lớn hơn về việc đi, ở hoặc chọn nơi đến, mong muốn riêng dễ lấn át nhu cầu của người đi cùng và người ở lại. Quyết định công bằng cần nói rõ lợi ích, nghĩa vụ và phần đánh đổi. Không ai nên bị buộc theo một hành trình họ không được tham gia cân nhắc."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục phớt lờ cảnh báo về nơi đến",
+      "interpretation": "Khi thông tin bất lợi, giới hạn nguồn lực hoặc khó khăn thích nghi liên tục bị gạt đi, lựa chọn còn lại sẽ ngày càng ít. Lúc này cần xem lại toàn bộ cơ sở của hành trình và chấp nhận đổi lịch, đổi nơi hoặc chưa đi. Quãng đường đã chuẩn bị không buộc bạn phải theo một hướng sai."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.json",
+    "reflectionQuestionId": 21,
+    "editorialVersion": "2.0"
+  }
+}

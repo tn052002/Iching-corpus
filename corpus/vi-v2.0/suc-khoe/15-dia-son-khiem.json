@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết sức mình là một dạng vững vàng",
+    "coreMeaning": "Khiêm nhường với cơ thể là nhìn đúng mức năng lượng, giới hạn và nhu cầu hồi phục thay vì so khả năng chịu đựng với người khác. Bạn không cần phô sức bằng cách lấp kín lịch, cũng không phải xem một ngày mệt mỏi là bằng chứng mình yếu kém. Nhịp sống bền bắt đầu khi sức lực được dùng đúng mức cho điều thực sự cần.",
+    "shadow": "Tự hào vì chịu được nhiều dễ khiến bạn bỏ qua dấu hiệu quá tải, còn tự hạ thấp có thể làm bạn mất niềm tin vào những điều cơ thể vẫn làm được. Cả hai đều thay quan sát thực bằng một câu chuyện về giá trị bản thân, khiến nghỉ ngơi và vận động mất đúng tỷ lệ.",
+    "distilledWisdom": "Sức bền đến từ việc dùng đúng sức, không từ việc tỏ ra mạnh hay yếu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa quen nhịp mới thì đừng ngại giảm mức gắng sức",
+      "interpretation": "Một lịch sinh hoạt, hoạt động thể chất hay áp lực mới có thể vượt kinh nghiệm hiện tại của bạn. Đi chậm để nhận ra khả năng chịu đựng, nhu cầu nghỉ và sự hỗ trợ cần thiết giúp cơ thể thích nghi có nền. Cố theo hình ảnh mạnh mẽ chỉ che mất thông tin quan trọng từ chính nhịp sống."
+    },
+    {
+      "position": 2,
+      "title": "Sức lực được nhìn nhận nhưng không cần biến thành thành tích",
+      "interpretation": "Khi bạn duy trì một nếp sống tốt hoặc làm được điều trước đây còn khó, sự tiến bộ ấy xứng đáng được ghi nhận. Tuy nhiên, nếu mọi ngày đều phải chứng minh mình khỏe và kỷ luật, việc chăm sóc sẽ thành cuộc thi. Giá trị nằm ở nhịp phù hợp, không ở lời khen về sức chịu đựng."
+    },
+    {
+      "position": 3,
+      "title": "Từng chịu được không có nghĩa hôm nay vẫn nên cố",
+      "interpretation": "Mức gắng sức từng phù hợp chỉ phản ánh điều kiện của một giai đoạn. Giấc ngủ, áp lực và khả năng hồi phục hôm nay có thể khác. Dùng thành tích cũ để bác bỏ giới hạn hiện tại khiến bạn hành động theo ký ức thay vì quan sát điều đang diễn ra."
+    },
+    {
+      "position": 4,
+      "title": "Tôn trọng cơ thể phải hiện ra trong nếp sinh hoạt",
+      "interpretation": "Nói rằng sức khỏe quan trọng không đủ nếu giờ nghỉ luôn bị lấy mất, vận động chỉ diễn ra khi có hứng hoặc mọi nhu cầu đều đứng sau công việc. Cách bạn dành thời gian cho ăn, ngủ, chuyển động và hồi phục mới là bằng chứng. Sự điều độ được tạo bằng hành vi lặp lại."
+    },
+    {
+      "position": 5,
+      "title": "Dịu với mình không có nghĩa buông bỏ mọi giới hạn",
+      "interpretation": "Tôn trọng nhu cầu nghỉ không đồng nghĩa để nhịp sinh hoạt trôi theo sự tiện nhất thời, cũng như kỷ luật không phải ép cơ thể vượt mọi dấu hiệu quá tải. Sự vững vàng nằm ở khả năng giữ một giới hạn hợp lý và điều chỉnh khi điều kiện thực thay đổi, không dùng sức để trừng phạt mình."
+    },
+    {
+      "position": 6,
+      "title": "Muốn nhịp sống đổi khác, hãy sửa phần gần nhất",
+      "interpretation": "Bạn không kiểm soát được mọi áp lực hay hoàn cảnh, nhưng vẫn có thể nhìn phần lịch, cam kết và thói quen do mình duy trì. Bắt đầu từ đó giúp thay đổi bám vào đời sống thật thay vì một hình mẫu lý tưởng. Đây là phân định về trách nhiệm, không phải suy đoán tình trạng sức khỏe."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "2.0"
+  }
+}

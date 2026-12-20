@@ -1,0 +1,51 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để rung động dẫn tới một lựa chọn có trách nhiệm",
+    "coreMeaning": "Sự rung động có thể mở lòng hai người và tạo dũng khí để đến gần nhau. Nó trở thành nền tảng khi mỗi người vẫn nhìn rõ mong muốn, ranh giới và điều mình sẵn sàng cam kết. Đừng lấy cường độ cảm xúc làm bằng chứng rằng quan hệ đã vững. Điều đáng tin hơn là cách hai người đối thoại, tôn trọng lựa chọn và cùng biến thiện ý thành hành động.",
+    "shadow": "Phấn khích ban đầu dễ khiến sự chú ý được hiểu thành cam kết, đồng điệu nhất thời được hiểu thành thấu hiểu lâu dài. Bạn có thể phô bày tình cảm, chạy theo sự tán thưởng hoặc bỏ qua điều chưa rõ để giữ cảm giác đẹp. Một mối quan hệ không bền hơn chỉ vì nó bắt đầu thật mãnh liệt.",
+    "distilledWisdom": "Rung động có ý nghĩa khi nó vẫn chừa chỗ cho sự thật, ranh giới và lựa chọn đôi bên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng công bố tình cảm trước khi hai người cùng chọn",
+      "interpretation": "Một tín hiệu gần gũi dễ khiến bạn nói về quan hệ như thể cam kết đã thành. Khi sự phô bày đi trước cuộc trao đổi giữa hai người, người còn lại có thể bị đặt vào kỳ vọng họ chưa nhận. Niềm vui đáng giữ ở đây là sự chân thành riêng tư, cho đến khi lựa chọn đôi bên thật sự rõ."
+    },
+    {
+      "position": 2,
+      "title": "Giữ phán đoán khi cảm xúc đang dâng cao",
+      "interpretation": "Rung động mạnh không làm mất đi những dữ kiện về cách hai người lắng nghe, giữ lời và tôn trọng giới hạn. Người vững lòng nhận ra sớm điều nào đáng tiến và điều nào cần dừng. Quyết định đúng lúc không phải lạnh lùng; đó là không để cơn phấn khích kéo dài một mối gắn kết thiếu nền tảng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng yêu bằng ánh mắt tán thưởng của người khác",
+      "interpretation": "Nếu giá trị của một mối quan hệ phụ thuộc vào việc người khác ngưỡng mộ hay chấp thuận, hai người sẽ khó nghe được mong muốn thật của mình. Bạn cũng có thể chờ đối phương liên tục xác nhận rồi mới thấy an tâm. Tình cảm trưởng thành không dùng sự tán thưởng làm thước đo cho phẩm giá hoặc cam kết."
+    },
+    {
+      "position": 4,
+      "title": "Cùng nuôi niềm vui quanh điều hai người tin",
+      "interpretation": "Một người có thể khơi lại sự gần gũi, nhưng quan hệ không nên chỉ sống nhờ sức hút hay nỗ lực của riêng người ấy. Khi niềm vui gắn với giá trị chung và mỗi người đều có phần chủ động, sự hưởng ứng trở thành kết nối thật. Mục tiêu không phải kéo người kia đi theo, mà là cùng chọn hướng."
+    },
+    {
+      "position": 5,
+      "title": "Còn ở bên nhau không có nghĩa khúc mắc đã được giải quyết",
+      "interpretation": "Một mối quan hệ có thể tiếp tục trong khi im lặng, mất tin cậy hoặc bất cân bằng đã kéo dài. Việc hai người chưa rời đi không tự chứng minh sự gắn kết đang lành mạnh. Điều cần nhìn là nguyên nhân khiến vấn đề cứ lặp lại và liệu cả hai còn thật sự tham gia vào việc sửa nó hay không."
+    },
+    {
+      "position": 6,
+      "title": "Tỉnh khỏi say mê để nhìn lại điều đang gắn kết",
+      "interpretation": "Bạn có thể nhận ra mình đã theo đuổi một hình dung về tình yêu hơn là con người và quan hệ thật. Nhìn lại sau khi đã đi xa vẫn có giá trị. Sửa cách yêu, đặt lại giới hạn hoặc rời một gắn kết gây tổn hại không làm cảm xúc cũ trở thành giả; nó trả lại quyền lựa chọn hiện tại."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.json",
+    "reflectionQuestionId": 16,
+    "editorialVersion": "2.0"
+  }
+}

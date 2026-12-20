@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Việc học hanh thông khi kiến thức được nối thành hiểu biết",
+    "coreMeaning": "Học tập tiến tốt khi lý thuyết, thực hành, phản hồi và kinh nghiệm của người khác có thể gặp nhau. Bạn không cần mọi nguồn đều nói giống nhau; điều quan trọng là biết chúng bổ sung hoặc sửa nhau ở đâu. Khi đang hiểu nhanh và tiến bộ đều, hãy giữ những nền tảng đã tạo ra sự thông suốt ấy thay vì chỉ chạy theo phần mới hấp dẫn hơn.",
+    "shadow": "Giai đoạn học thuận lợi dễ tạo cảm giác mình đã nắm chắc. Điểm số, sự tán thưởng hoặc việc làm bài nhanh có thể che lỗ hổng trong khả năng giải thích và vận dụng. Khi người học chỉ nghe nguồn quen hoặc nhóm cùng quan điểm, sự đồng thuận làm kiến thức hẹp đi dù cảm giác tự tin tăng lên.",
+    "distilledWisdom": "Hiểu biết bền khi kiến thức khác nhau còn đối chiếu, bổ sung và kiểm chứng được nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Học cùng người có chung tinh thần tiến bộ",
+      "interpretation": "Một nhóm học tốt giúp câu hỏi của người này mở hiểu biết cho người khác và biến nỗ lực riêng thành nhịp chung. Chọn bạn học vì sự nghiêm túc và khả năng hỗ trợ lẫn nhau, không chỉ vì cùng trình độ hoặc cùng ý kiến. Nhóm chỉ bảo vệ nhau khỏi phản biện sẽ làm cả nhóm chậm lại."
+    },
+    {
+      "position": 2,
+      "title": "Chấp nhận chỗ chưa biết nhưng giữ chuẩn kiểm chứng",
+      "interpretation": "Bạn không cần hiểu ngay mọi phần để tiếp tục học, cũng không nên xấu hổ vì một cách giải còn vụng. Bao dung với quá trình giúp bạn tiếp nhận phản hồi. Nhưng mọi kết luận vẫn cần căn cứ và người quen không nên được miễn khỏi phản biện; cởi mở khác với tin dễ dãi."
+    },
+    {
+      "position": 3,
+      "title": "Củng cố nền tảng khi việc học đang tiến nhanh",
+      "interpretation": "Hiểu bài nhanh trong một giai đoạn không bảo đảm kiến thức đã thành năng lực. Khái niệm cũ cần được gọi lại, thực hành và nối với phần mới. Nhìn thấy giới hạn của cảm giác thông thạo giúp bạn giữ thành quả bằng khả năng vận dụng, thay vì chỉ dựa vào trí nhớ còn mới."
+    },
+    {
+      "position": 4,
+      "title": "Trao đổi tự nhiên mà không cần phô hiểu biết",
+      "interpretation": "Khi người học tin nhau, câu hỏi khó và lỗi sai có thể được đưa ra mà không biến thành cuộc thi. Bạn không cần dùng thuật ngữ hay thành tích để giữ vị trí trong nhóm. Sự cởi mở vẫn cần nguyên tắc: ý kiến thân quen cũng phải được kiểm tra như bất kỳ nhận định nào khác."
+    },
+    {
+      "position": 5,
+      "title": "Người biết nhiều cần tạo chỗ cho người khác hiểu",
+      "interpretation": "Kiến thức hoặc vai trò hướng dẫn dễ khiến một người nói thay cả nhóm. Khiêm nhường là giải thích để người khác tự nắm được vấn đề, lắng nghe cách hiểu khác và chấp nhận câu hỏi làm lộ điểm thiếu. Năng lực dẫn dắt có giá trị khi làm hiểu biết lưu chuyển, không tập trung quyền nói."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cưỡng kéo một cách học đã mất tác dụng",
+      "interpretation": "Khi học mãi mà không còn hiểu sâu hơn, tăng thời lượng hoặc lặp đúng phương pháp cũ chưa chắc giải quyết được điểm nghẽn. Thu hẹp phần cần nắm, xác định lỗ hổng và dựng lại cách luyện tập phù hợp sẽ thực chất hơn. Giữ hình thức chăm chỉ không thay thế được sự tiến bộ có thể kiểm chứng."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "2.0"
+  }
+}

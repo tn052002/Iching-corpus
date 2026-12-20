@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có nhiều sức lực càng phải biết dùng cho đúng",
+    "coreMeaning": "Những lúc có đủ năng lượng, thời gian và một nhịp sinh hoạt ổn định, bạn có thêm khả năng chăm lo cho nhiều phần của đời sống. Nguồn lực ấy đáng quý, nhưng không phải giấy phép để nhận mọi việc hoặc liên tục đẩy giới hạn. Biết phân bổ sức cho vận động, nghỉ ngơi, công việc và quan hệ giúp sự dồi dào hôm nay trở thành nền bền hơn thay vì một đợt gắng sức.",
+    "shadow": "Cảm giác khỏe khoắn dễ nuôi ảo tưởng rằng mình không cần nghỉ, có thể chịu nhiều hơn người khác hoặc phải biến thể lực thành thành tích. Khi sức khỏe trở thành cách chứng minh giá trị, tín hiệu mệt mỏi và nhu cầu hồi phục dễ bị xem nhẹ.",
+    "distilledWisdom": "Sức lực là nguồn vốn sống; dùng đúng nhịp quan trọng hơn chứng minh mình có nhiều."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đang sung sức, đừng vội chất kín thời gian",
+      "interpretation": "Một giai đoạn nhiều năng lượng dễ khiến bạn nhận thêm việc, tăng cường độ hoặc bỏ qua khoảng nghỉ vì tin mình còn chịu được. Sự nóng lòng ấy tạo ràng buộc trước khi nhịp sống kịp ổn định. Dư sức trong một lúc không có nghĩa mọi ngày đều phải được lấp đầy."
+    },
+    {
+      "position": 2,
+      "title": "Sức bền cần nền sinh hoạt đủ vững",
+      "interpretation": "Khả năng gắng sức chỉ trở thành nguồn lực lâu dài khi ăn, ngủ, vận động và nghỉ ngơi có chỗ tương xứng trong đời sống thật. Một lịch trình lớn đặt trên nền thất thường sẽ khó được mang đến cùng. Điều quan trọng không phải làm được bao nhiêu trong một ngày, mà là nhịp ấy có thể duy trì hay không."
+    },
+    {
+      "position": 3,
+      "title": "Dùng phần dư sức cho điều thực sự đáng gánh",
+      "interpretation": "Khi có nhiều năng lượng hơn, bạn có thể chăm sóc trách nhiệm quan trọng và hiện diện tốt hơn với người xung quanh. Nếu phần sức ấy chỉ bị đưa vào một cuộc đua năng suất hay hình thể, đời sống vẫn có thể mất cân bằng. Cách phân bổ sức nói rõ điều bạn đang xem là có giá trị."
+    },
+    {
+      "position": 4,
+      "title": "Không cần phô sức để chứng minh mình khỏe",
+      "interpretation": "So cường độ, khoe khả năng chịu đựng hoặc cố vượt người khác dễ khiến bạn dùng cơ thể như công cụ giữ hình ảnh. Tiết chế không phải nghi ngờ năng lực của mình. Đó là chọn mức gắng sức phù hợp với nhu cầu thật, thay vì để sự công nhận bên ngoài định nhịp sống."
+    },
+    {
+      "position": 5,
+      "title": "Chăm sóc bản thân cần dịu dàng và kỷ luật",
+      "interpretation": "Quá khắt khe khiến nếp sống thành hình phạt, nhưng chỉ làm theo cảm hứng lại khó tạo nền ổn định. Sự chân thành với nhu cầu của mình cần đi cùng giới hạn rõ về thời gian nghỉ và mức việc nhận thêm. Một nhịp sống đáng tin không dựa vào cưỡng ép hay buông xuôi."
+    },
+    {
+      "position": 6,
+      "title": "Nhịp sống tốt không chỉ do ý chí cá nhân",
+      "interpretation": "Khả năng giữ sức còn được nâng đỡ bởi thời gian, người san sẻ trách nhiệm, môi trường sống và những điều kiện thuận lợi khác. Nhìn nhận các yếu tố ấy giúp bạn không tự tôn khi mọi thứ đang ổn hoặc phán xét người có hoàn cảnh khác. Biết ơn làm cách dùng sức bớt cực đoan."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "2.0"
+  }
+}

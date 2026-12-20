@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để năng lực chín qua luyện tập thay vì chờ tự tin",
+    "coreMeaning": "Hiểu biết và kỹ năng cần thời gian để kết nối thành khả năng dùng được. Trong lúc kết quả chưa rõ, hãy giữ nhịp học, luyện phần còn yếu và dùng phản hồi để kiểm chứng tiến bộ. Chờ đúng thời trong học hành là tiếp tục tạo bằng chứng về năng lực; nó không phải đợi đến khi hết sợ, có hứng hoặc chắc chắn thành công mới bắt đầu.",
+    "shadow": "Chuẩn bị có thể trở thành nơi ẩn náu an toàn. Bạn đọc thêm mãi nhưng tránh bài khó, chờ phương pháp hoàn hảo hoặc trì hoãn việc để người khác đánh giá năng lực thật. Nếu thời gian học tăng mà khả năng tự làm, nhận lỗi và sửa lỗi không tăng, sự kiên nhẫn chỉ đang bảo vệ nỗi sợ thất bại.",
+    "distilledWisdom": "Sự sẵn sàng được tạo bởi luyện tập, không bởi chờ cho nỗi sợ biến mất."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nền chưa vững thì đừng vội nhận thử thách quá sức",
+      "interpretation": "Một bài thi, dự án học tập hoặc kỹ năng nâng cao có thể đòi những khái niệm và thao tác bạn chưa làm chủ. Lùi về củng cố nền giúp việc tiến lên có cơ sở hơn. Điều đó không phải trốn thử thách, miễn là thời gian chờ được dùng để luyện phần cụ thể còn thiếu."
+    },
+    {
+      "position": 2,
+      "title": "Lọc lời nhận xét để giữ đúng hướng học",
+      "interpretation": "So sánh thành tích và lời bàn thiếu căn cứ dễ khiến bạn đổi tài liệu, mục tiêu hoặc phương pháp liên tục. Phản hồi hữu ích chỉ ra chỗ hiểu sai, sản phẩm chưa đạt hoặc cách luyện cần điều chỉnh. Kiên định trong việc học là biết tiếp nhận bằng chứng mà không để mọi ý kiến làm mình mất phương hướng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng bước vào đánh giá khi chưa kiểm chứng năng lực",
+      "interpretation": "Nôn nóng chứng minh mình có thể khiến bạn bỏ qua bài luyện, nhận thử thách vượt nền hoặc che phần chưa hiểu. Khi đó, áp lực không chỉ đến từ đề bài mà từ thời điểm bạn tự chọn. Một lần tự kiểm tra trung thực trước khi tiến sâu giúp phân biệt can đảm với việc đặt mình vào thế dễ thất bại."
+    },
+    {
+      "position": 4,
+      "title": "Khi cách học bế tắc, rút ra để giữ mục tiêu",
+      "interpretation": "Một lộ trình, tài liệu hoặc nhịp luyện có lúc làm bạn mắc kẹt đến mức chỉ còn cố chịu. Dừng để tìm cách giải thích khác, bổ sung nền hoặc nhờ phản hồi không phải từ bỏ việc học. Bảo vệ mục tiêu hiểu và làm được quan trọng hơn việc trung thành với một phương pháp không còn giúp mình tiến bộ."
+    },
+    {
+      "position": 5,
+      "title": "Giữ niềm vui học hỏi khi kết quả chưa xuất hiện",
+      "interpretation": "Điểm số, chứng nhận hay khả năng thành thạo thường đến sau nhiều ngày tiến bộ khó nhìn thấy. Nếu mọi buổi học chỉ có giá trị khi đem lại kết quả lớn, bạn dễ đánh mất chính quá trình tạo năng lực. Một khái niệm hiểu sâu hơn hoặc thao tác làm chắc hơn đã là phần hiện tại đáng sống."
+    },
+    {
+      "position": 6,
+      "title": "Nền học vững giúp bạn đón câu hỏi ngoài dự tính",
+      "interpretation": "Bài kiểm tra, công việc thực tế hoặc người hướng dẫn có thể đưa ra vấn đề khác với điều bạn chuẩn bị. Học thuộc một lối giải khiến bất ngờ thành đe dọa; hiểu nguyên lý và biết tự kiểm chứng giúp bạn thích ứng. Sự chuẩn bị tốt không đoán trước mọi câu hỏi mà tạo khả năng học tiếp khi gặp điều mới."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "2.0"
+  }
+}

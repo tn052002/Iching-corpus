@@ -1,0 +1,23 @@
+{
+  "number": 60,
+  "name": "Thủy Trạch Tiết",
+  "shortName": "Tiết",
+  "chineseName": "節",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đặt phạm vi để dự định còn đường hoàn thành",
+    "coreMeaning": "Một dự định cần giới hạn về mục tiêu, thời gian, nguồn lực và quyền quyết định để không phình ra theo mỗi ý tưởng mới. Tiết hướng bạn xác định điều bắt buộc phải giữ, phần có thể bỏ và mức cam kết người cùng làm thực sự gánh được. Phạm vi rõ không làm việc kém tham vọng; nó biến mong muốn thành việc có thể hoàn thành.",
+    "shadow": "Ràng buộc quá chặt có thể làm dự định mất khả năng thích nghi trước dữ kiện mới. Nhưng giữ mọi lựa chọn mở cũng khiến nguồn lực bị chia nhỏ và không ai biết lúc nào việc đã đủ. Một khuôn tốt phải bảo vệ cốt lõi mà vẫn cho phép sửa cách triển khai khi thực tế thay đổi.",
+    "distilledWisdom": "Giới hạn đúng biến ý định rộng thành một cam kết có thể làm đến cùng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Điều kiện chưa rõ, khoan công bố khởi sự", "interpretation": "Khi mục tiêu, người chịu trách nhiệm hoặc nguồn lực tối thiểu còn mơ hồ, tuyên bố bắt đầu sẽ tạo cam kết trước khi có nền thực hiện. Tạm giữ dự định trong phạm vi chuẩn bị giúp tránh kéo người khác vào sự chưa rõ. Sự kín đáo này phải đi cùng việc kiểm chứng điều kiện, không phải trì hoãn vì muốn chắc chắn tuyệt đối."},
+    {"position": 2, "title": "Đừng để chuẩn bị kéo dài qua thời điểm hành động", "interpretation": "Khi phạm vi tối thiểu, người phụ trách và cách quan sát kết quả đã đủ rõ, tiếp tục thêm kế hoạch chỉ làm dự định nặng hơn trước khi chạm thực tế. Giới hạn lúc này phải áp vào việc chuẩn bị, không chỉ áp vào rủi ro. Một bước triển khai có kiểm soát sẽ cho bằng chứng mà suy tính thêm không tạo ra."},
+    {"position": 3, "title": "Không chặn phạm vi, dự định sẽ nuốt nguồn lực", "interpretation": "Mỗi yêu cầu mới nghe riêng đều hợp lý, nhưng cộng lại có thể làm thời gian, người và sự chú ý vượt xa mục tiêu ban đầu. Khi kế hoạch trễ và các bên thất vọng, đổ lỗi cho thiếu nỗ lực sẽ bỏ qua sự phình phạm vi. Tiếc nuối hữu ích phải dẫn đến quyết định phần nào giữ, hoãn hoặc bỏ."},
+    {"position": 4, "title": "Khuôn vận hành rõ giúp dự định tiến đều", "interpretation": "Khi cách quyết định, mức nguồn lực và tiêu chí hoàn thành đã được người cùng làm hiểu, giới hạn trở thành đường dẫn cho hành động thay vì vật cản. Mọi người bớt tranh luận lại từ đầu và biết khi nào cần đưa vấn đề ra bàn. Cấu trúc tốt giảm ma sát nhưng vẫn có lối sửa khi giả định bị thực tế bác bỏ."},
+    {"position": 5, "title": "Người chủ trì phải giữ giới hạn công bằng", "interpretation": "Một phạm vi dễ được tôn trọng khi người dẫn việc giải thích điều cần bảo vệ, từ chối yêu cầu ngoài mục tiêu và không tự tạo ngoại lệ cho ý riêng. Sự chừng mực thuyết phục bằng cách dùng nguồn lực nhất quán. Người cùng làm cần có quyền nêu bằng chứng cho thấy giới hạn hiện tại đang cản kết quả cốt lõi."},
+    {"position": 6, "title": "Ràng buộc quá cứng sẽ làm kế hoạch vô dụng", "interpretation": "Nếu mọi thay đổi đều bị cấm dù dữ kiện, nguồn lực hoặc nhu cầu đã khác, kỷ luật đang bảo vệ bản kế hoạch hơn mục đích thật. Một dự định có thể đúng về phạm vi ban đầu nhưng sai trong cách giữ nó. Sửa giới hạn lúc này là trách nhiệm, không phải nhượng bộ trước khó khăn hay phủ nhận công sức đã bỏ ra."}
+  ],
+  "source": {"file": "60-thuy-trach-tiet.json", "reflectionQuestionId": 60, "editorialVersion": "2.0"}
+}

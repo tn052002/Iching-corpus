@@ -1,0 +1,51 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tập hợp đúng người quanh một mục tiêu có thật",
+    "coreMeaning": "Một dự định vượt khỏi sức một người cần những người cùng tin vào mục tiêu và sẵn sàng chịu phần trách nhiệm của họ. Sự đồng hành bền không đến từ lời hô hào mà từ cam kết được làm thật, quyền quyết định rõ và khả năng nói thẳng khi bất đồng. Hãy chọn người theo giá trị, cách làm và mức chịu trách nhiệm, không chỉ theo sự nhiệt tình lúc khởi đầu.",
+    "shadow": "Mong dự định sớm có lực dễ khiến bạn kéo người vào khi mục tiêu còn mơ hồ, bỏ qua khác biệt nền tảng hoặc giữ cộng sự bằng áp lực. Một nhóm đông nhưng thiếu tự nguyện và trách nhiệm chỉ làm kế hoạch phức tạp hơn, đồng thời khiến không ai biết ai phải xử lý hậu quả.",
+    "distilledWisdom": "Dự định có lực khi đúng người tự nguyện cùng làm và biết rõ phần trách nhiệm của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu hợp tác bằng một cam kết làm được",
+      "interpretation": "Đừng trao phần quan trọng chỉ dựa trên sự hào hứng hoặc lời hứa lớn. Một nhiệm vụ nhỏ có thời hạn, tiêu chuẩn và người chịu trách nhiệm sẽ cho thấy cách các bên thật sự làm việc. Lòng tin trong kế hoạch nên lớn theo bằng chứng, không đi trước khả năng thực hiện."
+    },
+    {
+      "position": 2,
+      "title": "Cùng làm vì tin mục tiêu, không vì sức ép",
+      "interpretation": "Người đồng hành có động lực bên trong không cần liên tục bị thúc ép mới hoàn thành phần việc. Họ hiểu điều kế hoạch hướng tới và tự nguyện nhận trách nhiệm phù hợp. Nếu một người chỉ ở lại vì sợ mất quan hệ hoặc bị đánh giá, sự đồng thuận ấy khó đứng vững khi dự định gặp khó."
+    },
+    {
+      "position": 3,
+      "title": "Chọn cộng sự qua cách họ xử lý cam kết",
+      "interpretation": "Sự thân quen, tiếng tăm hay nhiệt tình không thay thế được khả năng làm việc và chịu hậu quả. Hãy nhìn cách một người báo sớm khi trễ, sửa sai và bảo vệ lợi ích chung khi phải lựa chọn. Cộng sự sai có thể khiến cả kế hoạch trả giá cho phần việc họ bỏ lại."
+    },
+    {
+      "position": 4,
+      "title": "Mở rộng người cùng làm mà không lệch mục tiêu",
+      "interpretation": "Thêm người khác chuyên môn có thể giúp dự định vượt qua giới hạn ban đầu. Sự mở rộng chỉ hữu ích khi mục tiêu, nguyên tắc và quyền quyết định vẫn rõ. Nếu bạn thay đổi điều cốt lõi chỉ để được một nhóm chấp nhận, kế hoạch có thêm lực nhưng đã đi sang hướng khác."
+    },
+    {
+      "position": 5,
+      "title": "Quy tụ bằng ý nghĩa, không bằng cách giữ người",
+      "interpretation": "Người dẫn việc không cần kiểm soát mọi lựa chọn để bảo đảm lòng trung thành. Hãy làm mục tiêu đủ rõ, phân quyền đúng và để người không còn phù hợp rời đi trong trách nhiệm. Những người tự nguyện ở lại sẽ tạo nền hợp tác vững hơn một đội ngũ đông nhưng bị níu giữ."
+    },
+    {
+      "position": 6,
+      "title": "Chưa rõ nền tảng chung thì chưa nên tập hợp",
+      "interpretation": "Nếu mục tiêu, vai trò và cách giải quyết bất đồng còn bỏ trống, lời kêu gọi cùng làm chỉ tạo ra một liên minh bề mặt. Mỗi người sẽ tự hiểu kế hoạch theo cách riêng và xung đột xuất hiện khi phải quyết định thật. Nền tảng cần được thống nhất trước khi nguồn lực được kéo vào."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.json",
+    "reflectionQuestionId": 8,
+    "editorialVersion": "2.0"
+  }
+}

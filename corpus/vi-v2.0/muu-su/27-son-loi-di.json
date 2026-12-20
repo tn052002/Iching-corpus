@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dự định lớn lên từ điều bạn liên tục cấp cho nó",
+    "coreMeaning": "Một dự định được nuôi bằng dữ kiện, thời gian, nguồn lực và những người tham gia. Thứ bạn cấp cho nó mỗi ngày sẽ quyết định nó trưởng thành hay chỉ phình to. Nuôi đúng là đáp ứng nhu cầu thật của việc sắp làm, loại bỏ phần làm nó yếu đi và tìm thêm năng lực khi trách nhiệm vượt quá khả năng của một người.",
+    "shadow": "Mải nhìn dự định của người khác, phụ thuộc vào một lời hứa hoặc tiếp tục đổ nguồn lực vào giả định chưa được kiểm chứng dễ làm bạn bỏ quên nền mình đang có. Gánh mọi vai trò cũng khiến kế hoạch lệ thuộc vào một người và che giấu điểm yếu của cách tổ chức.",
+    "distilledWisdom": "Mưu sự thành hình khi nguồn lực được đặt đúng nhu cầu và đúng người chịu trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ lợi thế mình có để bắt chước người khác",
+      "interpretation": "Một dự định bên ngoài có thể hấp dẫn vì kết quả đã hiện rõ, nhưng bạn không thấy hết điều kiện đứng sau nó. Nếu vội đổi hướng, bạn dễ bỏ phí hiểu biết, quan hệ và nguồn lực đang phù hợp với việc của mình. Học từ người khác không đồng nghĩa lấy hoàn cảnh của họ làm bản thiết kế."
+    },
+    {
+      "position": 2,
+      "title": "Một lời hứa không thể nuôi cả kế hoạch",
+      "interpretation": "Khi dự định chỉ đứng nhờ một người, một nguồn lực hoặc một điều kiện chưa chắc chắn, nó đang lệ thuộc sai chỗ. Phần thiếu có thể là dữ kiện, người chịu trách nhiệm hoặc phương án khi cam kết thay đổi. Gọi đúng nhu cầu giúp bạn củng cố nền thay vì tiếp tục chờ một nguồn không phù hợp."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiếp sức cho giả định đang làm việc yếu đi",
+      "interpretation": "Thêm thời gian và nguồn lực vào một cách làm chưa được kiểm chứng có thể tạo cảm giác quyết tâm nhưng không tạo thêm hiểu biết. Nếu phản hồi xấu liên tục bị giải thích bỏ qua, chính niềm tin cũ đang được nuôi. Một dự định cần dữ kiện mới hơn là thêm cố gắng bảo vệ giả định ban đầu."
+    },
+    {
+      "position": 4,
+      "title": "Muốn dẫn việc, hãy tìm người bù phần thiếu",
+      "interpretation": "Người khởi xướng không cần tự có mọi kỹ năng, nhưng phải nhận ra phần nào cần chuyên môn, kinh nghiệm hoặc quyền quyết định khác. Mời đúng người vào đúng lúc giúp kế hoạch trưởng thành mà không mất chủ đích. Cố tự làm hết chỉ biến giới hạn cá nhân thành giới hạn của cả dự định."
+    },
+    {
+      "position": 5,
+      "title": "Thu hẹp phạm vi khi nguồn lực chưa đủ nuôi",
+      "interpretation": "Một dự định vượt quá thời gian, người và khả năng hiện có sẽ liên tục thiếu ở phần cốt lõi. Giữ một phạm vi có thể chăm đến nơi đến chốn, đồng thời tìm hỗ trợ cho điểm thiếu, tốt hơn mở rộng rồi để mọi phần cùng dở dang. Trách nhiệm nằm ở chất lượng gánh vác, không ở quy mô lời hứa."
+    },
+    {
+      "position": 6,
+      "title": "Người dẫn việc phải chịu trách nhiệm về cách nuôi nó",
+      "interpretation": "Khi nhiều người đã góp thời gian và nguồn lực, quyết định của người dẫn không còn là lựa chọn cá nhân. Cách phân bổ công việc, cung cấp thông tin và xử lý bất đồng sẽ định hình khả năng tiếp tục của cả nhóm. Quyền định hướng chỉ đáng tin khi đi cùng minh bạch và sự cân nhắc hệ quả."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "2.0"
+  }
+}

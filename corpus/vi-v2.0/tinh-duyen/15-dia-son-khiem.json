@@ -1,0 +1,51 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Yêu không cần hơn người, cũng không cần nhỏ lại",
+    "coreMeaning": "Khiêm nhường trong tình cảm là nhìn người kia như một người ngang hàng, đồng thời không phủ nhận nhu cầu và giá trị của chính mình. Bạn có thể mở lòng học cách yêu khác với điều đã quen, nhận sự trân trọng mà không xem đó là quyền sở hữu. Một mối quan hệ trưởng thành có chỗ cho cả năng lực yêu thương lẫn giới hạn của hai người.",
+    "shadow": "Tự xóa nhu cầu, nhận hết lỗi hoặc chịu phần thiệt để tỏ ra bao dung chỉ tạo một sự cân bằng giả. Ở phía khác, được yêu và từng giữ một mối quan hệ lâu dài dễ khiến bạn tin cách mình yêu luôn đúng. Cả tự ti lẫn tự mãn đều làm đối thoại mất tính ngang hàng.",
+    "distilledWisdom": "Khiêm nhường trong tình yêu giữ hai người ngang hàng, không khiến ai phải nhỏ đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa hiểu nhau thì đừng giả vờ đã biết cách yêu",
+      "interpretation": "Một người mới bước vào đời bạn hoặc một giai đoạn mới của quan hệ luôn có phần chưa biết. Hỏi, lắng nghe và thừa nhận kinh nghiệm của mình có giới hạn giúp hai người tránh áp khuôn cũ lên nhau. Sự chân thành về điều chưa hiểu đáng tin hơn vẻ từng trải được dựng lên."
+    },
+    {
+      "position": 2,
+      "title": "Đón nhận tình cảm mà không lệ thuộc vào việc được chọn",
+      "interpretation": "Sự quan tâm của người khác là điều bạn có thể ghi nhận và đáp lại bằng lòng chân thành. Nhưng nếu giá trị bản thân hoàn toàn phụ thuộc vào lời khen, tin nhắn hay cam kết từ họ, tình cảm sẽ thành phép đo không bao giờ đủ. Được yêu không cần biến thành nhu cầu được xác nhận liên tục."
+    },
+    {
+      "position": 3,
+      "title": "Từng yêu tốt không có nghĩa bạn luôn hiểu người kia",
+      "interpretation": "Những gì từng giúp hai người gần nhau có thể không còn hợp với nhu cầu hiện tại. Kinh nghiệm và thiện ý không miễn cho bạn khỏi hiểu sai hoặc làm tổn thương. Khi ký ức thành công lấn át điều người kia đang nói, quá khứ tốt đẹp bắt đầu cản trở sự gần gũi hôm nay."
+    },
+    {
+      "position": 4,
+      "title": "Sự trân trọng phải hiện ra trong cách bạn đối thoại",
+      "interpretation": "Nói rằng mình yêu và tôn trọng chưa đủ nếu bạn vẫn gạt cảm xúc, giữ quyền quyết định hoặc chỉ xin lỗi để khép chuyện. Biết lắng nghe đến hết, nhận đúng phần sai và thay đổi cách ứng xử là bằng chứng cụ thể. Khiêm nhường trong tình cảm được đo bằng hành vi giữa hai người."
+    },
+    {
+      "position": 5,
+      "title": "Dịu dàng không buộc bạn dung thứ điều gây tổn hại",
+      "interpretation": "Bạn có thể không hơn thua mà vẫn nói rõ giới hạn trước sự coi thường, kiểm soát hoặc lặp lại điều làm mình tổn thương. Né xung đột chỉ để giữ hình ảnh người dễ chịu sẽ làm vấn đề chìm sâu hơn. Sự cứng rắn ở đây bảo vệ phẩm giá và tính tự nguyện của quan hệ."
+    },
+    {
+      "position": 6,
+      "title": "Muốn quan hệ đổi khác, hãy nhìn phần mình tạo ra",
+      "interpretation": "Bạn không thể sửa người kia, nhưng có thể nhận ra cách mình im lặng, phản ứng, hứa rồi bỏ hoặc kéo dài một khuôn mẫu cũ. Bắt đầu từ phần trách nhiệm ấy không có nghĩa nhận hết lỗi. Nó đưa cuộc đối thoại về nơi bạn thực sự có khả năng thay đổi."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.json",
+    "reflectionQuestionId": 15,
+    "editorialVersion": "2.0"
+  }
+}

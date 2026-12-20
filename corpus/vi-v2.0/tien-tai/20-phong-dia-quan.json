@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn toàn bộ dòng tiền trước khi đưa ra phán đoán",
+    "coreMeaning": "Một khoản thu lớn hay một tháng chi tiêu thấp có thể tạo cảm giác tài chính đã vững, nhưng điều đáng nhìn là cả nhịp tiền vào, tiền ra và những nghĩa vụ phải gánh. Hãy đối chiếu con số qua đủ thời gian và nhìn lại lựa chọn của chính mình. Bức tranh đầy đủ giúp bạn phân biệt khả năng thực tế với cảm giác nhất thời.",
+    "shadow": "Khi chỉ chú ý tới con số thuận mắt, bạn dễ bỏ qua chi phí đi kèm, thời điểm phải trả hoặc phần trách nhiệm của người khác. Thành kiến sẵn có khiến cùng một dữ kiện được dùng để biện minh cho điều bạn đã muốn làm. Quyết định tiền bạc dựa trên góc nhìn hẹp thường làm giảm khả năng xoay xở.",
+    "distilledWisdom": "Một con số chỉ có nghĩa khi được đặt cạnh dòng tiền và nghĩa vụ thật."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng kết luận tài chính từ một con số", "interpretation": "Một khoản tiền vừa nhận, một chi phí bất thường hoặc vài ngày bán tốt chưa đại diện cho khả năng tài chính lâu dài. Trước một cam kết đáng kể, cái nhìn sơ lược dễ khiến bạn nhận nghĩa vụ vượt sức. Cần xem nguồn tiền ấy có lặp lại và còn những khoản nào đang chờ được thanh toán."},
+    {"position": 2, "title": "Thừa nhận phần nghĩa vụ mình chưa thấy", "interpretation": "Bạn có thể nắm rõ tiền trong tay nhưng chưa biết hết các khoản phải chi, thời điểm thanh toán hoặc trách nhiệm chung với người khác. Nhìn qua một phần sổ sách dễ tạo cảm giác dư dả giả. Xác định điều còn thiếu trước khi phân bổ tiền giúp quyết định dựa trên bức tranh thật hơn."},
+    {"position": 3, "title": "Xem lại cách dùng tiền trước khi đổi hướng", "interpretation": "Muốn tăng chi, giảm một nguồn thu hoặc nhận thêm nghĩa vụ, trước hết hãy nhìn lại những lựa chọn đã tạo nên tình hình hiện tại. Khoản nào thực sự cần thiết, khoản nào lặp lại vì thói quen và nguồn thu nào thiếu ổn định? Lịch sử của chính bạn cho biết nên tiến, giữ hay thu hẹp tốt hơn cảm hứng nhất thời."},
+    {"position": 4, "title": "Nhìn nền tảng phía sau nguồn thu hấp dẫn", "interpretation": "Một cơ hội tạo tiền nổi bật có thể che đi công sức duy trì, chi phí, nghĩa vụ hoặc mức phụ thuộc vào người khác. Đừng chỉ nhìn phần rực rỡ bên ngoài. Khi hiểu cách nguồn thu được tạo ra và điều gì phải tiếp tục gánh, bạn mới biết mình có đủ khả năng tham gia hay không."},
+    {"position": 5, "title": "Đo thiện chí bằng tác động lên nghĩa vụ chung", "interpretation": "Bạn có thể tin rằng một quyết định chi tiêu hay phân chia tiền là hợp lý, nhưng người cùng gánh nghĩa vụ lại chịu tác động khác. Hãy nhìn vào việc lựa chọn ấy làm phần thiết yếu vững hơn hay tạo thêm áp lực. Ý định tốt không thay thế được trách nhiệm với hậu quả tài chính có thật."},
+    {"position": 6, "title": "Người giữ tiền càng cần nghe người trực tiếp gánh", "interpretation": "Khi nắm quyền quyết định ngân sách, bạn dễ nhìn các khoản chi như con số và xa dần nhu cầu hằng ngày của người chịu ảnh hưởng. Báo cáo gọn không cho thấy hết cái giá của việc cắt hoặc dồn nghĩa vụ. Giữ thông tin hai chiều giúp quyền phân bổ tiền không biến thành phán đoán từ xa."}
+  ],
+  "source": {"file": "20-phong-dia-quan.json", "reflectionQuestionId": 20, "editorialVersion": "2.0"}
+}

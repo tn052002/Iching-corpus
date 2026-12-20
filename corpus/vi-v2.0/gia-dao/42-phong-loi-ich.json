@@ -1,0 +1,51 @@
+{
+  "number": 42,
+  "name": "Phong Lôi Ích",
+  "shortName": "Ích",
+  "chineseName": "益",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bồi đắp nếp nhà bằng lợi ích được sẻ chia",
+    "coreMeaning": "Một gia đình không khá lên chỉ vì có thêm tiền, tiện nghi hay một người gánh được nhiều hơn. Điều tăng thêm phải giúp trách nhiệm được san sẻ, tiếng nói được lắng nghe và mỗi người có điều kiện trưởng thành. Nguồn lực chung có ích khi làm nếp nhà vững hơn, không khiến mọi người phụ thuộc thêm vào người đang nắm giữ nó.",
+    "shadow": "Người đóng góp nhiều dễ tin rằng mình có quyền quyết định thay cả nhà; người được chăm lo lâu ngày cũng dễ quên phần trách nhiệm của mình. Khi sự giúp đỡ đổi thành quyền kiểm soát hoặc thói quen dựa dẫm, nguồn lực tăng nhưng hòa khí và khả năng tự gánh của từng người lại giảm.",
+    "distilledWisdom": "Nhà thêm nguồn lực chỉ thực sự tốt khi trách nhiệm và tiếng nói được cùng lớn lên."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dùng thuận lợi mới để giải quyết việc chung",
+      "interpretation": "Khi gia đình có thêm thời gian, tiền bạc hoặc người góp sức, hãy đưa nguồn lực vào một việc lâu nay cần được xử lý. Giá trị không nằm ở cảm giác dư dả mà ở thay đổi cụ thể cho đời sống chung. Chọn điều thiết thực giúp phần tăng thêm trở thành nền, thay vì nhanh chóng tan vào những nhu cầu không rõ ưu tiên."
+    },
+    {
+      "position": 2,
+      "title": "Nhận người thân giúp mà không bỏ phần mình",
+      "interpretation": "Được người nhà san sẻ là điều đáng quý, nhưng sự hỗ trợ không xóa trách nhiệm bạn đủ sức đảm đương. Nói rõ phần nào cần giúp, phần nào bạn vẫn tự chịu và giới hạn của người hỗ trợ. Cách tiếp nhận ngay thẳng giữ lòng tốt khỏi biến thành nghĩa vụ kéo dài hoặc lý do để can dự quá sâu."
+    },
+    {
+      "position": 3,
+      "title": "Dùng biến động để sửa một nếp nhà cũ",
+      "interpretation": "Một giai đoạn xáo trộn có thể làm lộ cách phân việc bất công, điều bị né tránh hoặc thói quen khiến cả nhà mệt mỏi. Nhưng khó khăn chỉ có ích khi mọi người chịu gọi đúng vấn đề và đổi cách sống chung. Trở lại y nguyên nếp cũ sau khi tình thế lắng xuống là bỏ phí điều đã được nhìn thấy."
+    },
+    {
+      "position": 4,
+      "title": "Người có tiếng nói phải mở đường cho phối hợp",
+      "interpretation": "Khi cần thay đổi một việc ảnh hưởng đến nhiều thế hệ hoặc nhiều người cùng sống, quyền lớn tuổi hay đóng góp nhiều không đủ để quyết thay. Người có ảnh hưởng nên làm rõ mục đích, nghe người chịu tác động và phân trách nhiệm hợp lý. Sự dẫn dắt tốt giúp cả nhà cùng tham gia thay vì chỉ làm theo."
+    },
+    {
+      "position": 5,
+      "title": "Chăm lo mà không đòi người nhà mang ơn",
+      "interpretation": "Một bữa cơm, phần việc được gánh giúp hay sự hiện diện lúc khó khăn có thể nuôi hòa khí sâu hơn những lời kể công. Khi đã tự nguyện cho đi, đừng dùng điều đó để giành quyền phán xét hoặc buộc người khác đáp lại theo ý mình. Lòng tốt trong nhà cần sự tôn trọng hơn sự ghi nhận."
+    },
+    {
+      "position": 6,
+      "title": "Giữ lợi ích cho một người làm nhà mất cân",
+      "interpretation": "Nếu tiện nghi, sự chú ý hay quyền quyết định luôn dồn về một người, những người còn lại sẽ dần mất tiếng nói hoặc ngừng đóng góp. Lợi ích chung không thể bền trên sự thiên lệch kéo dài. Phân lại nguồn lực và trách nhiệm giúp mỗi người vừa được nâng đỡ vừa có phần phải gánh trong nếp nhà."
+    }
+  ],
+  "source": {
+    "file": "42-phong-loi-ich.json",
+    "reflectionQuestionId": 42,
+    "editorialVersion": "2.0"
+  }
+}

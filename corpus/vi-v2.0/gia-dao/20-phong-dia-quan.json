@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu nếp nhà trước khi phân xử chuyện của người thân",
+    "coreMeaning": "Một mâu thuẫn trong nhà hiếm khi chỉ bắt đầu từ câu nói vừa nghe. Muốn góp phần thu xếp, bạn cần quan sát nếp sống, trách nhiệm và những điều mỗi người chưa thể nói rõ, đồng thời nhìn lại ảnh hưởng từ vai trò của mình. Khi hiểu được cả bối cảnh lẫn phần mình, lời góp ý mới bớt thiên lệch và áp đặt.",
+    "shadow": "Vai vế hoặc sự gần gũi dễ tạo ảo tưởng rằng bạn đã hiểu hết người thân. Từ một lời kể, bạn có thể đứng hẳn về một phía, gán nguyên nhân cho người vắng mặt hoặc dùng kinh nghiệm của mình làm khuôn cho thế hệ khác. Phán xử quá sớm làm người trong nhà im lặng chứ không làm vấn đề biến mất.",
+    "distilledWisdom": "Muốn giữ hòa khí, hãy nhìn cả nếp nhà và ảnh hưởng từ chính vai trò của mình."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng phân xử chuyện nhà từ điều vừa nghe", "interpretation": "Một câu nói hoặc phản ứng bộc phát thường chỉ là phần nổi của chuyện đã tích tụ lâu hơn. Nếu vội xác định ai đúng ai sai, bạn có thể dập yên cuộc cãi vã nhưng bỏ sót nguyên nhân. Người có trách nhiệm cần nghe đủ các phía và hiểu việc gì đã diễn ra trước đó."},
+    {"position": 2, "title": "Mỗi người chỉ thấy một phần chuyện chung", "interpretation": "Người kể chuyện thường nói từ phần tổn thương và nghĩa vụ họ đang gánh; người khác có thể nhìn cùng sự việc theo cách khác. Nhận ra khung nhìn ấy chưa đầy đủ giúp bạn không biến một lời tâm sự thành bản án. Hòa khí cần chỗ cho nhiều trải nghiệm cùng được nói ra."},
+    {"position": 3, "title": "Nhìn lại vai trò của mình trong nếp nhà", "interpretation": "Trước khi can thiệp sâu hơn hoặc lùi khỏi một việc chung, hãy xem cách bạn phân việc, đặt kỳ vọng và phản ứng khi người thân không làm theo ý mình. Có lúc chính thói quen gánh thay hoặc nói thay đang duy trì căng thẳng. Tự xét giúp bạn biết phần nào nên nhận và phần nào nên trả lại."},
+    {"position": 4, "title": "Hiểu nền nếp trước khi đổi việc lớn", "interpretation": "Chuyển chỗ ở, thay cách chăm lo hoặc sắp xếp lại trách nhiệm đều chạm đến nhiều mối quan hệ trong nhà. Nhìn bề ngoài thuận tiện chưa đủ; cần hiểu ai sẽ gánh thêm, ai mất tiếng nói và điều gì đang giữ gia đình vận hành. Bức tranh đầy đủ cho thấy thay đổi nào thực sự đáng làm."},
+    {"position": 5, "title": "Đo sự chăm lo bằng ảnh hưởng lên người thân", "interpretation": "Lo liệu nhiều không tự động có nghĩa là bạn đang giúp đúng cách. Nếu người thân ngày càng ngại nói thật, phụ thuộc hoặc phải sống theo quyết định đã có sẵn, thiện chí đang tạo hệ quả khác mong muốn. Hãy nhìn vào khả năng cùng bàn và cùng chịu trách nhiệm, không chỉ vào công sức mình đã bỏ ra."},
+    {"position": 6, "title": "Người có vai vế càng cần nghe lời trái ý", "interpretation": "Khi lời bạn thường được nghe theo, người thân có thể chọn im lặng để tránh xung đột. Sự yên ổn ấy dễ khiến bạn tưởng nếp nhà không còn vấn đề. Giữ khả năng hỏi lại, nghe người ít tiếng nói và sửa cách mình cư xử là trách nhiệm của người có ảnh hưởng."}
+  ],
+  "source": {"file": "20-phong-dia-quan.json", "reflectionQuestionId": 20, "editorialVersion": "2.0"}
+}

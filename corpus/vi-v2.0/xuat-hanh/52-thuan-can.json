@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng hành trình khi điều kiện chưa đủ rõ",
+    "coreMeaning": "Rời nơi quen thường tạo sức ép phải đi đúng lịch, giữ kế hoạch cũ hoặc hòa nhập thật nhanh. Một khoảng dừng giúp bạn kiểm tra giấy tờ, lộ trình, nơi đến và khả năng thích nghi trước khi bước tiếp. Dừng đúng lúc bảo vệ quyền lựa chọn; nó không đòi bạn từ bỏ chuyến đi chỉ vì có điều chưa quen.",
+    "shadow": "Cố đi chỉ để không thấy mình thất bại có thể biến một thiếu sót nhỏ thành ràng buộc lớn hơn. Nhưng ở mãi một chỗ vì sợ bất định cũng khiến việc chuẩn bị không bao giờ kết thúc. Cả vội lên đường lẫn trì hoãn vô hạn đều làm nỗi sợ quyết thay điều kiện thực.",
+    "distilledWisdom": "Hành trình sáng suốt biết lúc cần đứng lại và điều kiện nào cho phép bước tiếp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng trước khi rời đi nếu điều kiện còn thiếu",
+      "interpretation": "Một thiếu sót về giấy tờ, lịch, phương tiện hoặc nơi đến dễ bị xem nhẹ vì bạn đã chuẩn bị tinh thần lên đường. Dừng ở bước đầu thường ít tốn kém hơn xử lý khi đã rời nơi quen. Điều quan trọng là xác định điều kiện bắt buộc, không phải chờ mọi bất định biến mất."
+    },
+    {
+      "position": 2,
+      "title": "Không thể bắt người đi cùng theo lựa chọn của mình",
+      "interpretation": "Người đồng hành hoặc người bị ảnh hưởng bởi việc chuyển chỗ có thể không muốn cùng lịch, cùng nơi đến hay cùng mức cam kết. Thuyết phục không đồng nghĩa quyết thay họ. Hãy tách phần hành trình phụ thuộc lẫn nhau khỏi phần mỗi người tự chọn để tránh biến quan tâm thành kéo buộc."
+    },
+    {
+      "position": 3,
+      "title": "Ở yên vì sợ hãi không tạo ra ổn định",
+      "interpretation": "Bạn có thể giữ mãi một lịch cũ, nơi ở cũ hoặc phương án quen thuộc chỉ để không phải đối diện bất định. Sự cố định ấy dễ tích thêm căng thẳng nếu nhu cầu di chuyển đã có căn cứ. Tĩnh lại nhằm hiểu điều kiện và nỗi sợ, không phải phủ nhận một thay đổi nơi chốn cần được quyết."
+    },
+    {
+      "position": 4,
+      "title": "Giữ lộ trình của mình trước khi trách ngoại cảnh",
+      "interpretation": "Thời tiết, thủ tục hay nhịp sống nơi đến có thể nằm ngoài quyền kiểm soát, nhưng thông tin mang theo, phương án liên lạc và giới hạn của hành trình vẫn có phần thuộc về bạn. Giữ phần ấy rõ ràng giúp một thay đổi bên ngoài không biến toàn bộ chuyến đi thành phản ứng nối tiếp."
+    },
+    {
+      "position": 5,
+      "title": "Nói rõ lịch và nghĩa vụ trước khi khởi hành",
+      "interpretation": "Một câu mơ hồ về ngày đi, nơi ở hay phần hỗ trợ dễ tạo hiểu lầm cho cả người rời đi lẫn người ở lại. Nói đúng điều đã chốt, phần còn phụ thuộc và nghĩa vụ chưa hoàn tất giúp các bên chuẩn bị thực tế. Thận trọng trong lời nói giữ cho hành trình không bắt đầu bằng kỳ vọng sai."
+    },
+    {
+      "position": 6,
+      "title": "Đến nơi mới mà không chạy theo mọi khác biệt",
+      "interpretation": "Một môi trường lạ có nhiều tín hiệu khiến bạn muốn đổi kế hoạch, bắt chước thật nhanh hoặc quay về ngay. Sự tĩnh tại cho phép quan sát đủ lâu trước khi kết luận điều gì cần thích nghi và điều gì nên giữ. Hòa nhập trưởng thành không đòi mỗi khác biệt lập tức điều khiển hành động."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "2.0"
+  }
+}

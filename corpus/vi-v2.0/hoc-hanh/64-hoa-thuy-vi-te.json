@@ -1,0 +1,23 @@
+{
+  "number": 64,
+  "name": "Hỏa Thủy Vị Tế",
+  "shortName": "Vị Tế",
+  "chineseName": "未濟",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gần hiểu ra càng cần kiểm tra phần còn hổng",
+    "coreMeaning": "Một bài học gần xong, kỹ năng bắt đầu dùng được hoặc kỳ ôn tập đi vào chặng cuối thường tạo cảm giác chỉ còn cố thêm là đủ. Đây lại là lúc cần phân biệt phần đã hiểu với phần mới quen, rà lỗi và hoàn tất nền kiến thức. Vị Tế xem sự chưa xong là cơ hội điều chỉnh cách học, không phải lý do để hấp tấp tìm một kết quả xác nhận mình đã giỏi.",
+    "shadow": "Tiến bộ rõ dễ khiến bạn bỏ bài căn bản, học tủ hoặc vội chuyển sang cấp độ cao để giữ cảm giác đang đi nhanh. Một kết quả tốt ban đầu cũng có thể che lỗi chưa được hiểu. Khi thành tích được coi là đích trước khi kiến thức dùng được, việc học dừng ngay bên ngoài sự thành thạo.",
+    "distilledWisdom": "Hiểu gần đủ vẫn cần được chứng minh bằng khả năng tự làm đúng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Mới học chưa lâu, đừng bỏ qua phần nền", "interpretation": "Một vài lần làm đúng dễ tạo cảm giác đã nắm được cách, nhưng kiến thức rời rạc chưa chịu được bài lạ. Chạy theo phần khó quá sớm làm bạn quen đoán thay vì hiểu. Củng cố khái niệm và nhận ra lỗi căn bản giúp bước đầu không trở thành chỗ yếu kéo dài."},
+    {"position": 2, "title": "Đang học nhanh vẫn nên chậm để kiểm tra", "interpretation": "Tiến độ tốt không cho biết kiến thức đã được giữ và vận dụng ra sao. Dừng lại để tự giải thích, làm lại không nhìn mẫu và đối chiếu phản hồi giúp phát hiện cảm giác hiểu giả. Hãm nhịp đúng lúc giữ khả năng học sâu thay vì chỉ hoàn tất nhiều nội dung."},
+    {"position": 3, "title": "Chưa đủ nền thì đừng cưỡng nhảy cấp", "interpretation": "Một kỳ thi khó hơn, dự án phức tạp hoặc kỹ năng mới cần những năng lực đầu vào cụ thể. Ép tiến khi phần căn bản còn thiếu thường biến việc học thành chữa cháy. Chuẩn bị cho thử thách lớn bằng cách lấp đúng lỗ hổng khác với trì hoãn vì sợ bị đánh giá."},
+    {"position": 4, "title": "Bài học khó cần sức bền có phương hướng", "interpretation": "Một đề tài dài hoặc kỹ năng phức tạp có thể cần nhiều vòng thử, sai và sửa. Kiên trì chỉ tạo tiến bộ khi mỗi vòng cho thấy điều gì đã hiểu hơn và phương pháp còn hợp hay không. Lặp lại mù quáng một cách học kém hiệu quả không phải chăm chỉ."},
+    {"position": 5, "title": "Sự nhất quán làm kiến thức trở nên đáng tin", "interpretation": "Khả năng giải thích rõ, làm bài trung thực và sửa lỗi giống nhau qua nhiều lần cho thấy việc học đang có nền. Bạn không cần tuyên bố mình đã thành thạo khi kết quả thực có thể tự nói. Phẩm chất người học nằm ở cách giữ tiêu chuẩn cả khi không có ai kiểm tra."},
+    {"position": 6, "title": "Mừng kết quả nhưng vẫn phải nhìn phần chưa hiểu", "interpretation": "Hoàn tất khóa học hoặc đạt một cột mốc đáng được ghi nhận, nhưng niềm vui dễ biến thành lý do ngừng nhận phản hồi. Xem lại lỗi, phần chỉ nhớ ngắn hạn và điều chưa vận dụng được giúp thành quả tiếp tục sống. Ăn mừng không cần đồng nghĩa với tự cho rằng việc học đã kết thúc."}
+  ],
+  "source": {"file": "64-hoa-thuy-vi-te.json", "reflectionQuestionId": 64, "editorialVersion": "2.0"}
+}

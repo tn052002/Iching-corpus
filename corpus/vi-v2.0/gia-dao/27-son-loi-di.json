@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà được nuôi bằng lời nói và trách nhiệm",
+    "coreMeaning": "Một gia đình được nuôi không chỉ bằng vật chất, mà bằng cách người trong nhà nói với nhau, chia trách nhiệm và dành chỗ cho từng tiếng nói. Những gì được lặp lại sẽ thành nếp. Chăm đúng là đáp ứng nhu cầu thật, giữ người đủ sức tự lo được phần của mình và tìm thêm nguồn lực khi gia đình vượt quá khả năng của một người.",
+    "shadow": "So nhà mình với nhà khác dễ khiến bạn bỏ quên điều đang có hoặc ép người thân sống theo một khuôn mẫu vay mượn. Khi một người gánh hết, những người còn lại có thể mất trách nhiệm; còn sự hy sinh không giới hạn dần nuôi mệt mỏi và oán trách.",
+    "distilledWisdom": "Gia đạo bền khi sự chăm sóc đi cùng phân chia trách nhiệm và tôn trọng giới hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lấy nhà người khác làm khuôn cho nhà mình",
+      "interpretation": "Mỗi gia đình có nguồn lực, thế hệ và cách sống khác nhau. So sánh dễ khiến bạn xem nhẹ những điều đang giữ nhà mình ổn định, rồi áp một chuẩn bên ngoài lên người thân. Nhìn đúng giá trị và vấn đề thật trong nhà hữu ích hơn việc chạy theo hình ảnh hòa thuận của người khác."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để cả nhà chỉ dựa vào một người",
+      "interpretation": "Khi mọi việc, cảm xúc hoặc quyết định đều dồn về một người, sự chăm sóc đã trở thành lệ thuộc. Phần thiếu có thể là kỹ năng, quyền được quyết hay sự phân chia chưa rõ. Giao lại trách nhiệm phù hợp giúp từng người trưởng thành và giữ người đang gánh vác không bị rút cạn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nuôi oán trách bằng những nếp sống cũ",
+      "interpretation": "Lời châm chọc, im lặng kéo dài hoặc việc mặc định một người phải nhường có thể giữ yên bề mặt nhưng làm bất mãn sâu thêm. Điều lặp lại trong nhà sẽ được xem như bình thường. Muốn hòa khí thật, cần ngừng tiếp sức cho nếp khiến một số người luôn mất tiếng nói hoặc chịu tổn hại."
+    },
+    {
+      "position": 4,
+      "title": "Chăm người nhà không có nghĩa phải tự xoay xở",
+      "interpretation": "Khi nhu cầu chăm sóc, học tập hay sinh hoạt vượt quá hiểu biết và thời gian của gia đình, tìm người có kinh nghiệm hoặc một nguồn hỗ trợ phù hợp là hành động có trách nhiệm. Sự giúp đỡ bên ngoài không thay thế tình thân; nó bổ sung phần mà thiện ý trong nhà chưa đủ sức đáp ứng."
+    },
+    {
+      "position": 5,
+      "title": "Giữ việc cốt lõi khi sức nhà còn hạn chế",
+      "interpretation": "Một gia đình không thể cùng lúc đáp ứng mọi mong muốn và gánh mọi việc. Khi thời gian, tiền bạc hay sức người còn mỏng, ưu tiên nhu cầu thiết yếu và phân công rõ ràng giúp nếp nhà đứng vững. Nhận hỗ trợ đúng chỗ tốt hơn để một người cố chịu rồi cả nhà cùng mất ổn định."
+    },
+    {
+      "position": 6,
+      "title": "Người giữ nếp nhà phải biết sức ảnh hưởng của mình",
+      "interpretation": "Ai đang nắm nhiều nguồn lực, tiếng nói hoặc trách nhiệm trong gia đình sẽ định hình cách những người khác sống và đối xử với nhau. Một quyết định tưởng là chăm lo vẫn có thể làm người thân mất quyền tự chủ. Nâng đỡ sáng suốt là tạo điều kiện để cả nhà vững hơn, không phải lệ thuộc hơn."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "2.0"
+  }
+}

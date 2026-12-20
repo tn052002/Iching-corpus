@@ -1,0 +1,51 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học nhanh càng cần biết giới hạn điều mình đã hiểu",
+    "coreMeaning": "Nền kiến thức tốt, khả năng tiếp thu nhanh hoặc nhiều thời gian hơn cho phép bạn nhận bài khó và tiến xa trong một kỹ năng. Nhưng năng lực học chỉ trưởng thành khi đi cùng kiểm chứng, phản hồi và sự khiêm tốn trước phần chưa biết. Trước khi tăng độ khó, hãy phân biệt cảm giác hiểu với khả năng tự giải thích và vận dụng. Học được nhiều không trao quyền bỏ qua nền tảng hoặc xem nhẹ người học khác.",
+    "shadow": "Một vài kết quả tốt dễ khiến bạn tranh trả lời, bảo vệ phương pháp quen thuộc và xem câu hỏi trái ý là dấu hiệu người khác kém hiểu. Sự tự tin thiếu tự chủ làm điểm mù lớn dần vì không còn phản hồi lọt vào. Năng lực bị dùng để thắng tranh luận sẽ ngừng phục vụ mục tiêu hiểu sâu và sửa sai.",
+    "distilledWisdom": "Năng lực học mạnh nhất khi đủ tự tin để kiểm tra lại chính mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một lần hiểu nhanh chưa đủ để bỏ qua nền tảng",
+      "interpretation": "Kết quả tốt ở phần đầu dễ khiến bạn nhảy ngay sang bài phức tạp hoặc nhận mình đã nắm chắc. Khi khả năng chưa được kiểm chứng qua nhiều dạng câu hỏi, tốc độ đi trước nền hiểu biết sẽ tạo lỗ hổng khó thấy. Hãy để kiến thức được giải thích và vận dụng lặp lại trước khi tăng độ khó."
+    },
+    {
+      "position": 2,
+      "title": "Biết nhiều không cần giành mọi câu trả lời",
+      "interpretation": "Năng lực thật cho phép bạn nghe hết một lập luận, hỏi rõ phần chưa hiểu và thừa nhận khi bằng chứng tốt hơn xuất hiện. Không áp đảo cuộc thảo luận không làm kiến thức kém giá trị. Sự tự chủ giữ cho việc học còn chỗ nhận phản hồi, thay vì biến lớp học hoặc nhóm học thành nơi bảo vệ vị thế."
+    },
+    {
+      "position": 3,
+      "title": "Tranh đến cùng không làm kiến thức đúng hơn",
+      "interpretation": "Khi mục tiêu là thắng người phản biện, bạn dễ chọn dữ kiện có lợi và bỏ qua lỗi trong cách hiểu của mình. Càng cố chứng minh, việc sửa sai càng mang cảm giác mất mặt. Hãy phân biệt lập luận cần bảo vệ với nhu cầu phải tỏ ra giỏi; tri thức không mạnh lên nhờ người nói lớn hơn."
+    },
+    {
+      "position": 4,
+      "title": "Nền vững và phản hồi đúng sẽ mở bài khó",
+      "interpretation": "Khi kiến thức căn bản đã chắc, lỗi thường gặp được nhận diện và độ khó tiếp theo phù hợp, một thử thách lớn có thể làm năng lực tiến rõ rệt. Bạn không cần lao vào bài khó để chứng minh mình. Bước tiến đáng giá xuất hiện khi nền học, phương pháp và phản hồi cùng hướng về một kỹ năng cần xây."
+    },
+    {
+      "position": 5,
+      "title": "Bỏ nhu cầu đứng đầu để giữ sự tò mò",
+      "interpretation": "Không phải câu hỏi nào bạn cũng cần trả lời trước, và không phải lỗi nào cũng đe dọa năng lực của bạn. Buông cuộc so hạng giúp bạn nghe được cách giải khác và quay lại phần mình chưa thật hiểu. Sự tò mò sống được khi việc học không còn là sân khấu để bảo vệ hình ảnh luôn nhanh hơn người khác."
+    },
+    {
+      "position": 6,
+      "title": "Phương pháp cứng sẽ giữ bạn ở đúng chỗ kẹt",
+      "interpretation": "Khi cùng một lỗi lặp lại, thêm giờ và làm nhiều bài theo cách cũ có thể chỉ làm thói quen sai chắc hơn. Cố giữ phương pháp vì nó từng đem lại kết quả khiến bạn mất đường điều chỉnh. Dừng ép, tìm phản hồi và đổi cách luyện là sáng suốt hơn việc dùng khối lượng để bù cho một điểm mù."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.json",
+    "reflectionQuestionId": 34,
+    "editorialVersion": "2.0"
+  }
+}
