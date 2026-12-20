@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để cú sốc tiền bạc quyết định thay bạn",
+    "coreMeaning": "Một khoản chi bất ngờ, nguồn thu thay đổi hoặc nghĩa vụ phát sinh dễ kích hoạt nhu cầu hành động thật nhanh. Phản ứng đầu tiên nên giúp bạn nhìn rõ số tiền thực có, phần phải bảo vệ và nghĩa vụ cần ưu tiên. Tỉnh táo về tiền không có nghĩa là không lo; nó là khả năng không để nỗi lo đẩy mình vào một quyết định thiếu căn cứ.",
+    "shadow": "Hoảng hốt dễ khiến bạn đuổi theo cách bù lại thật nhanh, che giấu thiếu hụt hoặc nhận thêm nghĩa vụ chưa hiểu rõ. Ngược lại, né nhìn con số vì sợ cũng làm lựa chọn hẹp dần. Khi cảm giác mất mát lớn hơn dữ kiện, tiền bạc bắt đầu bị điều khiển bởi phản xạ thay vì phán đoán.",
+    "distilledWisdom": "Sau cú sốc, bảo vệ nền tài chính quan trọng hơn giành lại cảm giác an toàn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bất an nên dẫn tới việc nhìn rõ nghĩa vụ",
+      "interpretation": "Một khoản phát sinh có thể làm bạn sợ mình không còn kiểm soát được tiền. Nỗi lo ấy hữu ích khi nó khiến bạn kiểm tra dòng tiền, phân biệt khoản bắt buộc với khoản có thể điều chỉnh và hiểu phần mình đang gánh. Che cảm giác bất an bằng chi tiêu hoặc quyết định vội chỉ làm dữ kiện mờ thêm."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đuổi theo khoản vừa mất bằng rủi ro mới",
+      "interpretation": "Mất tiền hoặc hụt một nguồn thu dễ tạo thôi thúc phải lấy lại ngay. Chính lúc ấy, lời hứa bù nhanh và lựa chọn chưa hiểu rõ trở nên hấp dẫn nhất. Chấp nhận khoảng trống tạm thời, giữ phần nguồn lực còn lại và xem lại nguyên nhân đáng tin hơn việc biến một tổn thất thành chuỗi nghĩa vụ mới."
+    },
+    {
+      "position": 3,
+      "title": "Sợ thiếu không thể thay cho một quyết định rõ",
+      "interpretation": "Có lúc bạn trì hoãn xem hóa đơn, thương lượng nghĩa vụ hoặc điều chỉnh chi tiêu vì mỗi lựa chọn đều khó chịu. Nhưng đứng yên không làm thời hạn và trách nhiệm biến mất. Cần nhìn con số thực, xác định điều cấp thiết và chọn bước phù hợp với khả năng hiện có thay vì chờ nỗi sợ tự lắng xuống."
+    },
+    {
+      "position": 4,
+      "title": "Vá từng khoản hụt sẽ giữ dòng tiền mắc kẹt",
+      "interpretation": "Nếu tháng nào bạn cũng xoay một nguồn để lấp nguồn khác, vấn đề không còn là một cú sốc riêng lẻ. Cách tạo thu nhập, mức chi hoặc cấu trúc nghĩa vụ đang cần được xem lại. Nỗ lực xoay xở liên tục có thể che một mô hình không chịu nổi, khiến nhiều công sức chỉ duy trì thế sa lầy."
+    },
+    {
+      "position": 5,
+      "title": "Biến động liên tiếp đòi một thứ tự ưu tiên ổn định",
+      "interpretation": "Khi thu chi cùng thay đổi, cố xử lý mọi áp lực ngang nhau dễ làm nguồn lực bị xé nhỏ. Hãy giữ rõ nghĩa vụ thiết yếu, điều kiện tạo thu nhập và giới hạn không được vượt. Bạn chưa cần giải quyết toàn bộ tương lai; cần ngăn sự hoảng hốt phá vỡ những phần đang giữ nền tài chính hoạt động."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn bài học tài chính của người khác mà chuẩn bị",
+      "interpretation": "Một trường hợp đứt nguồn thu, điều khoản bất lợi hoặc nghĩa vụ vượt sức ở quanh bạn có thể làm lộ rủi ro mình từng bỏ qua. Đừng sao chép nỗi sợ hay quyết định của họ. Hãy dùng bài học ấy để hiểu rõ cam kết, khoảng dự phòng và điểm phụ thuộc của chính mình trước khi có biến động trực tiếp."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "2.0"
+  }
+}

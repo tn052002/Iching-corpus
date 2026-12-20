@@ -1,0 +1,51 @@
+{
+  "number": 51,
+  "name": "Thuần Chấn",
+  "shortName": "Chấn",
+  "chineseName": "震",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ phương hướng khi hành trình bất ngờ đổi nhịp",
+    "coreMeaning": "Một thay đổi về lịch, phương tiện, chỗ ở hoặc nơi đến có thể làm cả hành trình chao đảo. Nỗi lo ban đầu giúp bạn nhận ra mắt xích nào chưa chắc và trách nhiệm nào cần xử lý trước, nhưng không nên biến thành quyết định rời đi hay quay lại trong hoảng hốt. Xuất hành sáng suốt là đọc lại điều kiện thực rồi giữ khả năng thích nghi.",
+    "shadow": "Sợ lỡ đường dễ khiến bạn vội nhận một phương án chưa rõ, bỏ qua nghĩa vụ hoặc cố giữ lịch cũ dù điều kiện đã đổi. Ngược lại, bất an có thể làm bạn trì hoãn mọi bước đến mức không còn lựa chọn. Khi nỗi sợ thay cho thông tin, cả đi tiếp lẫn dừng lại đều thiếu nền.",
+    "distilledWisdom": "Hành trình vững không nhờ mọi việc đúng kế hoạch, mà nhờ biết thích nghi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bối rối ban đầu nên dẫn tới việc kiểm tra lộ trình",
+      "interpretation": "Một thông báo đổi lịch hoặc điều kiện nơi đến có thể làm bạn lo toàn bộ chuyến đi sẽ hỏng. Đừng phản ứng chỉ để thoát cảm giác bất an. Kiểm tra lại giấy tờ, thời gian, phương tiện, chỗ ở và người liên quan giúp chuyển cú giật mình thành sự chuẩn bị thực tế."
+    },
+    {
+      "position": 2,
+      "title": "Đừng giành lại lịch cũ bằng một lựa chọn thiếu rõ ràng",
+      "interpretation": "Khi mất chỗ, lỡ mốc hoặc kế hoạch chuyển nơi bị gián đoạn, phương án bù nhanh thường rất hấp dẫn. Nhưng một lựa chọn chưa rõ điều kiện có thể tạo thêm nghĩa vụ và điểm phụ thuộc. Giữ giấy tờ, nguồn lực và liên lạc cốt lõi quan trọng hơn cố chứng minh hành trình vẫn diễn ra như cũ."
+    },
+    {
+      "position": 3,
+      "title": "Sợ phát sinh không thể thay cho quyết định đi hay dừng",
+      "interpretation": "Bạn có thể trì hoãn chốt lịch, nơi ở hoặc việc rời chỗ cũ vì chưa kiểm soát được mọi khả năng. Nhưng các mốc liên quan vẫn tiếp tục dịch chuyển. Hãy phân biệt điều kiện bắt buộc, phần có thể đổi và rủi ro cần chấp nhận để đưa ra một quyết định có giới hạn."
+    },
+    {
+      "position": 4,
+      "title": "Chữa từng trục trặc sẽ khiến hành trình mắc kẹt",
+      "interpretation": "Nếu lịch, phương tiện, chỗ ở và người đón liên tục không khớp, giải quyết riêng từng lỗi có thể không đủ. Vấn đề nằm ở cách các mắt xích được nối và ai giữ thông tin cuối cùng. Cần sắp lại lộ trình tổng thể thay vì tiếp tục chạy theo từng thay đổi rời rạc."
+    },
+    {
+      "position": 5,
+      "title": "Qua nhiều thay đổi, giữ chắc điều kiện thiết yếu",
+      "interpretation": "Một hành trình dài hoặc cuộc chuyển chỗ có thể đổi nhiều lần trước khi ổn định. Bạn chưa cần kiểm soát mọi chi tiết, nhưng phải giữ rõ giấy tờ, nguồn lực, nơi có thể đến và nghĩa vụ cần hoàn tất ở chỗ cũ. Những điểm neo ấy giúp việc thích nghi không biến thành đi theo tình thế."
+    },
+    {
+      "position": 6,
+      "title": "Học từ trục trặc của người đi trước mà chuẩn bị",
+      "interpretation": "Câu chuyện người khác lỡ thủ tục, khó hòa nhập hoặc phụ thuộc vào một mắt xích có thể chỉ ra phần bạn chưa tính đến. Đừng coi trải nghiệm ấy là kết cục của mình hay lời bảo đảm ngược lại. Dùng nó để kiểm tra điều kiện nơi đến và chuẩn bị khả năng ứng biến bằng dữ kiện riêng."
+    }
+  ],
+  "source": {
+    "file": "51-thuan-chan.json",
+    "reflectionQuestionId": 51,
+    "editorialVersion": "2.0"
+  }
+}
