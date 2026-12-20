@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tích lũy hiểu biết để làm được việc khó",
+    "coreMeaning": "Kiến thức trở thành năng lực khi được luyện tập, kiểm chứng, kết nối với phản hồi và dùng trong tình huống thật. Học nhiều chưa chắc đã sẵn sàng; đôi khi cần giữ tham vọng lại để củng cố phần nền. Sự tích lũy chỉ trọn ý nghĩa khi giúp bạn giải một bài toán đáng làm, không khi nó chỉ làm danh sách điều đã học dài hơn.",
+    "shadow": "Bạn có thể sưu tầm tài liệu, khóa học hoặc chứng chỉ để tránh khoảnh khắc phải thử sức. Ngược lại, quá tin vào khả năng ban đầu dễ khiến bạn bỏ qua nền tảng và phản hồi. Cả tích trữ kiến thức lẫn lao vào bài khó đều có thể che giấu chỗ chưa hiểu.",
+    "distilledWisdom": "Học đủ sâu để ứng dụng, và đủ thật để biết phần mình chưa sẵn sàng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng trước bài khó khi nền tảng còn thiếu",
+      "interpretation": "Một mục tiêu học tập hấp dẫn vẫn có thể làm bạn tiêu hao nếu khái niệm cơ bản, thời gian hoặc cách nhận phản hồi chưa đủ. Lùi lại củng cố nền không phải hạ thấp khả năng. Nó ngăn việc đoán mò và ghi nhớ bề mặt biến thành thói quen."
+    },
+    {
+      "position": 2,
+      "title": "Biến khoảng chờ thành phần học còn thiếu",
+      "interpretation": "Chưa thể vào lớp, thi hoặc bắt đầu dự án mong muốn không có nghĩa thời gian ấy vô ích. Hãy xác định lỗ hổng cụ thể và tạo bằng chứng rằng nó đang được lấp. Nếu không có điều gì được hiểu rõ hay làm tốt hơn, sự chờ đợi chỉ đang bảo vệ nỗi sợ sai."
+    },
+    {
+      "position": 3,
+      "title": "Luyện cách vận dụng trước khi bước vào thử thách",
+      "interpretation": "Hiểu một lời giải không giống tự mình giải quyết vấn đề. Việc thực hành, nhận phản hồi và phối hợp với người khác cho thấy kiến thức có đứng vững khi điều kiện thay đổi hay không. Năng lực được tạo trong những lần sửa sai có chủ đích, không chỉ trong lúc tiếp nhận."
+    },
+    {
+      "position": 4,
+      "title": "Đặt chuẩn học tập trước khi lối tắt thành nếp",
+      "interpretation": "Cách dùng tài liệu, công cụ hỗ trợ và sự giúp đỡ của người khác cần có giới hạn ngay từ đầu. Nếu quen nhận đáp án trước khi tự suy nghĩ, khả năng kiểm chứng sẽ teo lại. Kỷ luật sớm giúp công cụ mở rộng việc học thay vì làm thay phần phải hiểu."
+    },
+    {
+      "position": 5,
+      "title": "Sửa môi trường khiến cùng một lỗi tái diễn",
+      "interpretation": "Khi một lỗi cứ quay lại, học thêm nhiều giờ chưa chắc chạm đúng nguyên nhân. Cần xem cách luyện, nhịp phản hồi, mức phân tâm hoặc phần kiến thức nền đang tạo điều kiện cho lỗi ấy. Đổi điều kiện học tập bền hơn việc chỉ tự trách thiếu chăm chỉ."
+    },
+    {
+      "position": 6,
+      "title": "Đem kiến thức ra dùng khi năng lực đã chín",
+      "interpretation": "Khi bạn đã tự làm được, giải thích được và sửa được sai sót qua nhiều tình huống, tiếp tục học mà không ứng dụng có thể trở thành một nơi trú ẩn. Đây là lúc nhận một thử thách xứng tầm. Sự chuẩn bị không bảo đảm điểm số hay kết quả thi cử."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "2.0"
+  }
+}

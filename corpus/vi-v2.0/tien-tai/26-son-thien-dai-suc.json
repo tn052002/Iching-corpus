@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tích lũy để đủ sức gánh nghĩa vụ tiền bạc",
+    "coreMeaning": "Nguồn lực tài chính không chỉ là số tiền đang giữ mà còn gồm khả năng tạo thu nhập, hiểu nghĩa vụ và duy trì khoảng đệm trước biến động. Biết chưa chi, chưa nhận hoặc chưa mở rộng một cam kết cũng là một dạng năng lực. Phần tích lũy chỉ thật sự có giá trị khi giúp bạn đáp ứng một nhu cầu chính đáng mà không vượt quá sức gánh.",
+    "shadow": "Giữ tiền vô hạn không tự tạo ra sự vững vàng, cũng như có tiền chưa có nghĩa mọi khoản chi đều hợp lý. Bạn có thể dùng chữ chuẩn bị để né một quyết định cần thiết, hoặc dùng nguồn lực hiện có để nhận nghĩa vụ quá lớn. Cả tích trữ lẫn phô sức đều có thể làm dòng tiền mất mục đích.",
+    "distilledWisdom": "Nguồn lực đáng giá khi đi cùng hiểu biết về nghĩa vụ và thời điểm sử dụng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng trước khoản cam kết vượt sức gánh",
+      "interpretation": "Một khoản mua, vay, góp hay hỗ trợ có thể hấp dẫn nhưng vẫn nguy hiểm khi nghĩa vụ chưa rõ hoặc phần dự phòng không chịu nổi biến động. Chưa xuống tiền lúc này là giữ quyền lựa chọn. Sức mạnh tài chính bắt đầu từ khả năng không tự trói mình vào điều chưa hiểu."
+    },
+    {
+      "position": 2,
+      "title": "Tạm hoãn để làm rõ phần tiền còn thiếu",
+      "interpretation": "Khi dòng tiền, chi phí hoặc trách nhiệm giữa các bên chưa rõ, dừng lại để bổ sung dữ kiện là cần thiết. Sự chuẩn bị phải làm cho khả năng chi trả và điều kiện trao đổi sáng hơn. Nếu chỉ đợi mà không có thông tin mới, đó là do dự chứ không phải tích lũy."
+    },
+    {
+      "position": 3,
+      "title": "Rèn cách quản lý trước khi nguồn lực tăng lên",
+      "interpretation": "Thu nhập lớn hơn không sửa được thói quen ghi nhận mơ hồ, nghĩa vụ lẫn lộn hay quyết định thiếu phối hợp. Hãy để những khoản đang có kiểm chứng khả năng theo dõi, phân chia và chịu trách nhiệm. Quy mô nhỏ bộc lộ sai lệch với cái giá dễ sửa hơn."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn chi tiêu từ lúc quyền còn nhỏ",
+      "interpretation": "Khi vừa có thêm thu nhập hoặc quyền dùng tiền chung, cần làm rõ phạm vi và trách nhiệm ngay. Một thói quen chi tùy tiện sẽ khó sửa khi số tiền lớn hơn. Giới hạn sớm không làm nguồn lực kém linh hoạt; nó ngăn khả năng tài chính biến thành nghĩa vụ thiếu kiểm soát."
+    },
+    {
+      "position": 5,
+      "title": "Sửa nguyên nhân của thiếu hụt lặp đi lặp lại",
+      "interpretation": "Nếu tiền luôn thiếu ở cùng một điểm, bù thêm từng lần chỉ chống hậu quả. Cần nhìn vào chênh lệch giữa nguồn thu và nghĩa vụ, cách phân trách nhiệm hoặc điều kiện khiến khoản phát sinh cứ quay lại. Không có khoản tiền mới nào thay thế được việc sửa cấu trúc gây thất thoát."
+    },
+    {
+      "position": 6,
+      "title": "Dùng nguồn lực khi nhu cầu và điều kiện đã chín",
+      "interpretation": "Khi nghĩa vụ đã rõ, khả năng gánh đã được kiểm chứng và thời điểm phù hợp, giữ lại chỉ vì sợ hao hụt có thể làm tích lũy mất ý nghĩa. Đây là lúc đưa nguồn lực vào việc thực sự cần. Quẻ không bảo đảm lợi nhuận và không thay thế đánh giá tài chính phù hợp."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "2.0"
+  }
+}

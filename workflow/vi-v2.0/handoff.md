@@ -1,13 +1,14 @@
-# vi-v2.0 · Bàn giao sau quẻ 25
+# vi-v2.0 · Bàn giao sau quẻ 26
 
-Đã hoàn thành Thiên Lôi Vô Vọng ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=25`; tiến độ 25/64. Hàng đợi vẫn bật, không có `pauseAfter`.
+Đã hoàn thành Sơn Thiên Đại Súc ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=26`; tiến độ 26/64. Hàng đợi vẫn bật, không có `pauseAfter`.
 
-Rà G1–G10 đạt. Trục chung là hành động từ điều chính đáng và dữ kiện thật, không để tính toán thiếu căn cứ hay ham muốn kết quả bẻ cong phương pháp. Làm đúng vẫn có thể gặp trở ngại ngoài ý muốn; cần phân định trách nhiệm thay vì tự kết tội hoặc đổ lỗi. Sáu hào giữ riêng hành động khi điều kiện cốt lõi đã rõ; làm tốt việc không chỉ vì phần thưởng; nhận diện bất lợi ngoài ý; giữ nguyên tắc nhưng đổi cách; phân biệt dao động tự nhiên với vấn đề cần xử lý; và ngăn ý tốt thành cưỡng cầu.
+Rà G1–G10 đạt. Trục chung là tích lũy tri thức, kinh nghiệm, nguồn lực và phẩm chất; biết kiềm giữ sức mạnh cho đến khi đủ nền, đủ trách nhiệm và đúng thời; rồi đưa phần đã tích lũy vào việc đáng làm. Sáu hào giữ riêng dừng trước nguy hiểm; bù phần còn thiếu; rèn luyện và phối hợp; đặt giới hạn sớm; sửa điều kiện tạo lỗi lặp; và hành động khi năng lực, phẩm chất cùng thời điểm đã hội đủ.
 
-Các cặp dễ lẫn đã được tách theo chuẩn nghề và thẩm quyền/nghĩa vụ cùng dữ kiện tiền, tự nguyện đôi bên/trách nhiệm và nếp nhà, nhu cầu cùng điều kiện dự định/mục đích cùng thực tế hành trình. Sức khỏe chỉ nói mức tải, ngủ, nghỉ, vận động, hồi sức và dao động; không suy bệnh, trì hoãn chăm sóc hoặc hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
+Các cặp dễ lẫn đã được tách theo năng lực, trách nhiệm và tín nhiệm nghề/dòng tiền, nghĩa vụ và sức gánh; tin cậy và tự nguyện đôi bên/nếp phối hợp cùng tiếng nói trong nhà; điều kiện triển khai dự định/khả năng sống thực ở nơi đến. Sức khỏe chỉ nói mức tải, ngủ, nghỉ, vận động, hồi sức và khả năng duy trì; không suy bệnh, trì hoãn chăm sóc hoặc hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
 
-Vô Vọng khác Phục ở chỗ không tập trung quay lại sau sai lệch mà xét ngay động cơ và phương pháp có bị kỳ vọng kết quả làm méo hay không; khác Tùy vì trọng tâm không phải thích ứng mà là không vọng cầu; khác Càn vì đặt giới hạn cho ý chí muốn kiểm soát kết quả. Không sửa quẻ 01–24.
+Đại Súc khác Tiểu Súc ở chủ động gây dựng và kiềm giữ nguồn lực lớn để đủ sức làm việc đáng làm thay vì vun từng điều nhỏ khi điều kiện lớn chưa thành; khác Càn ở trọng tâm tích lũy, huấn luyện và điều phục sức mạnh thay vì tự cường nói chung; khác Đại Tráng ở việc chuẩn bị sức mạnh trước khi dùng thay vì giới hạn sức mạnh đã bộc lộ. Không sửa quẻ 01–25.
 
-Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, nội dung không trùng nguyên văn và toàn bộ kiểm thử repo. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=26`.
+Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, nội dung không trùng nguyên văn và toàn bộ kiểm tra của `round_v2.py`. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=27`.
 
-Tiếp theo: quẻ 26 · Sơn Thiên Đại Súc. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; không kéo trục không cưỡng cầu kết quả của Vô Vọng sang quẻ mới. Không tự đặt mốc dừng và không sửa `corpus/vi`.
+Tiếp theo: quẻ 27 · Sơn Lôi Di. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; không kéo trục tích lũy và kiềm giữ sức mạnh của Đại Súc sang quẻ mới. Không tự đặt mốc dừng và không sửa `corpus/vi`.
+

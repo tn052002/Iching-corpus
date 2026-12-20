@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng sức nhà trước khi gánh việc lớn",
+    "coreMeaning": "Một gia đình vững không chỉ nhờ tiền hay một người gánh giỏi, mà còn nhờ kinh nghiệm chung, nếp phối hợp và khả năng giữ giới hạn khi căng thẳng. Có việc cần chậm lại để cả nhà đủ sức tham gia, hiểu trách nhiệm và chuẩn bị cho thay đổi. Phần tích lũy nên giúp gia đình sống tốt hơn, không củng cố quyền quyết định của riêng ai.",
+    "shadow": "Người có nhiều kinh nghiệm hoặc đóng góp hơn dễ xem đó là quyền sắp đặt nếp sống cho cả nhà. Ngược lại, gia đình có thể giữ mọi thứ như cũ dưới danh nghĩa chưa sẵn sàng. Tích lũy chỉ là nền; nó không thay thế đối thoại, chia trách nhiệm và khả năng thay đổi đúng lúc.",
+    "distilledWisdom": "Sức nhà lớn lên khi nguồn lực đi cùng nếp phối hợp và giới hạn công bằng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng quyết định lớn khi nhà chưa đủ sức",
+      "interpretation": "Một thay đổi hấp dẫn vẫn có thể làm nếp nhà rạn nếu người chịu ảnh hưởng chưa được lắng nghe, trách nhiệm chưa rõ hoặc nguồn lực quá mỏng. Chậm quyết định không phải chống lại tiến bộ. Nó ngăn một người dùng sức của mình để buộc cả nhà gánh hậu quả."
+    },
+    {
+      "position": 2,
+      "title": "Dùng thời gian chờ để chuẩn bị vai trò",
+      "interpretation": "Khi một thành viên chưa thể nhận phần việc mới, cần làm rõ họ thiếu kỹ năng, thời gian hay quyền quyết định. Sự chuẩn bị tốt giúp trách nhiệm dần được chuyển giao. Nếu mọi việc vẫn do một người giữ và không ai được học cách gánh, chờ đợi chỉ kéo dài lệ thuộc."
+    },
+    {
+      "position": 3,
+      "title": "Tập phối hợp trước khi gia đình gặp việc khó",
+      "interpretation": "Nếp nhà không nên chỉ được thử khi biến cố đã xảy ra. Những việc thường ngày đủ cho mọi người học cách báo tin, chia phần và sửa lệch nhịp. Khả năng phối hợp được gây dựng từ trách nhiệm nhỏ sẽ giúp cả nhà không phụ thuộc hoàn toàn vào một người."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn sớm cho quyền quyết định trong nhà",
+      "interpretation": "Người vừa có thêm trách nhiệm hoặc ảnh hưởng cần biết phần nào mình được quyết và phần nào phải bàn chung. Nếu sự can thiệp nhỏ được mặc nhiên chấp nhận, nó dễ thành kiểm soát. Giới hạn rõ từ đầu bảo vệ cả hòa khí lẫn quyền tự chủ giữa các thế hệ."
+    },
+    {
+      "position": 5,
+      "title": "Sửa nếp sống làm mâu thuẫn cứ tái diễn",
+      "interpretation": "Khi cùng một xung đột lặp lại, quy lỗi cho người nóng tính hoặc người ít hợp tác chỉ chạm phần nổi. Cần nhìn vào cách phân việc, giờ giấc, kỳ vọng ngầm và tiếng nói bị bỏ qua. Nếp chung đổi thì mỗi người mới có cơ hội hành xử khác."
+    },
+    {
+      "position": 6,
+      "title": "Tiến hành việc lớn khi cả nhà đã có nền",
+      "interpretation": "Khi trách nhiệm đã được chia, người liên quan hiểu thay đổi và nguồn lực đủ sức chịu, tiếp tục trì hoãn vì sợ xáo trộn sẽ giữ gia đình trong chỗ cũ. Đây là lúc đưa sự chuẩn bị vào hành động. Quyết định chung vẫn cần tiếng nói của người chịu ảnh hưởng."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "2.0"
+  }
+}

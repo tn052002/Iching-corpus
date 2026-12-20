@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gom đủ năng lực trước khi mở việc lớn",
+    "coreMeaning": "Một dự định đáng làm cần tích lũy tri thức, nguồn lực, người phù hợp và khả năng chịu trách nhiệm trước khi triển khai. Biết giữ tham vọng lại để kiểm chứng điều kiện là một phần của sức mạnh. Chuẩn bị không nhằm loại bỏ mọi bất định, mà tạo đủ năng lực và sáng suốt để hành động khi cơ hội thực sự mở ra.",
+    "shadow": "Kế hoạch dễ phình to vì mỗi thứ tích lũy thêm lại sinh một yêu cầu mới. Bạn cũng có thể lấy việc chuẩn bị làm chỗ trú, hoặc coi nguồn lực lớn là lý do bỏ qua giới hạn. Một dự định không tiến gần hơn tới hành động phù hợp đang mất dần mục đích.",
+    "distilledWisdom": "Chuẩn bị đủ để hành động có trách nhiệm, không đủ để trì hoãn vô hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng khi rủi ro vượt phần đã hiểu",
+      "interpretation": "Một cơ hội hấp dẫn vẫn nên được giữ lại nếu giả định cốt lõi chưa kiểm chứng, nguồn lực quá mỏng hoặc hậu quả vượt sức chịu. Tiến chỉ vì sợ bỏ lỡ sẽ biến tham vọng thành gánh nặng. Biết dừng giúp dự định còn cơ hội được làm đúng hơn."
+    },
+    {
+      "position": 2,
+      "title": "Dùng quãng dừng để bổ sung điều kiện thiếu",
+      "interpretation": "Khi chưa thể triển khai, hãy xác định chính xác còn thiếu dữ kiện, người cùng làm, thẩm quyền hay nguồn lực nào. Một quãng dừng có giá trị phải làm ít nhất một điều kiện sáng hơn. Nếu danh sách lý do chỉ dài thêm, dự định đang bị nỗi sợ giữ lại."
+    },
+    {
+      "position": 3,
+      "title": "Thử khả năng phối hợp trước khi mở rộng",
+      "interpretation": "Kế hoạch tốt trên giấy chưa cho thấy nhóm có thể xử lý sai lệch, bàn giao và áp lực khi thực hiện. Một thử nghiệm vừa sức giúp kiểm chứng cách phối hợp và phát hiện chỗ yếu với cái giá còn kiểm soát được. Chuẩn bị thật luôn tạo ra thông tin mới."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn từ khi dự định còn nhỏ",
+      "interpretation": "Phạm vi, quyền quyết định và điều không được đánh đổi cần rõ trước khi nguồn lực cùng cam kết tăng lên. Một ngoại lệ nhỏ dễ thành tiền lệ khi kế hoạch lớn dần. Giới hạn sớm giúp sức triển khai phát triển đúng hướng thay vì nuôi một rủi ro khó thu lại."
+    },
+    {
+      "position": 5,
+      "title": "Sửa điều kiện làm trở ngại cứ quay lại",
+      "interpretation": "Nếu cùng một nút thắt xuất hiện qua nhiều lần thử, thúc người làm mạnh hơn chỉ chống lại hậu quả. Cần nhìn vào giả định, cách phân quyền, luồng thông tin hoặc động lực đang tạo ra nó. Giải quyết nguồn sinh của vấn đề bền hơn việc liên tục cứu tiến độ."
+    },
+    {
+      "position": 6,
+      "title": "Khởi động khi năng lực và thời điểm cùng chín",
+      "interpretation": "Khi điều kiện cốt lõi đã được kiểm chứng, người liên quan đủ khả năng gánh phần mình và hoàn cảnh mở đường, chuẩn bị thêm có thể không còn tạo giá trị. Đây là lúc đưa tích lũy vào hành động. Sự hanh thông đến từ sự phù hợp, không từ quy mô nguồn lực đơn thuần."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "2.0"
+  }
+}

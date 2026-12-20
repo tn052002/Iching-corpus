@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chuẩn bị đủ sức sống trước khi rời nơi quen",
+    "coreMeaning": "Một chuyến đi hay lần chuyển nơi cần nhiều hơn mong muốn lên đường: thông tin, nguồn lực, nghĩa vụ đã thu xếp và khả năng thích nghi đều phải được gây dựng. Biết giữ lại bước đi khi nền chưa đủ là tự chủ, không phải nhút nhát. Chuẩn bị chỉ hoàn tất khi giúp bạn thực sự sống và gánh trách nhiệm ở nơi đến.",
+    "shadow": "Bạn có thể sưu tầm kế hoạch mà không bao giờ rời đi, hoặc coi tiền và sự háo hức là đủ cho mọi hành trình. Cả do dự lẫn vội vàng đều bỏ qua việc nơi mới đòi hỏi một cách sống khác. Không có sự chuẩn bị nào bảo đảm chuyến đi luôn thuận lợi hay an toàn.",
+    "distilledWisdom": "Lên đường khi phần chuẩn bị đủ nâng đỡ đời sống thực ở nơi đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng lên đường khi nền an toàn còn thiếu",
+      "interpretation": "Nếu tuyến đi, nghĩa vụ phải thu xếp hoặc khả năng tự lo ở nơi đến còn quá mờ, sự hấp dẫn của việc rời đi không xóa được rủi ro. Hoãn bước đi lúc này giữ cho bạn quyền chuẩn bị thêm. Nó không phải lời bảo đảm rằng lần sau sẽ không có bất trắc."
+    },
+    {
+      "position": 2,
+      "title": "Biến thời gian chờ thành chuẩn bị cụ thể",
+      "interpretation": "Một lần khởi hành bị lùi có thể giúp bạn làm rõ lịch trình, nguồn lực, người liên quan và đời sống tại nơi đến. Sự chờ đợi có giá trị khi những điều ấy dần chắc hơn. Nếu chỉ tiếp tục hình dung mà không thu xếp gì, nỗi sợ đang đội tên thận trọng."
+    },
+    {
+      "position": 3,
+      "title": "Rèn khả năng tự xoay xở trước chuyến đi lớn",
+      "interpretation": "Những lần di chuyển vừa sức cho thấy bạn xử lý thay đổi, phối hợp với người đi cùng và giữ trách nhiệm thường ngày ra sao. Khả năng ấy đáng tin hơn cảm giác mình đã sẵn sàng. Chuẩn bị tốt không xóa bất ngờ, nhưng giúp bạn không phụ thuộc vào kế hoạch lý tưởng."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn trước khi hành trình kéo dài",
+      "interpretation": "Phần chi tiêu, lịch trình, trách nhiệm với người đi cùng và quy tắc nơi đến cần được làm rõ từ đầu. Một ngoại lệ nhỏ dễ thành gánh nặng khi quãng đường dài hơn. Giới hạn sớm giúp sự linh hoạt không biến thành tùy tiện hoặc đẩy rủi ro sang người khác."
+    },
+    {
+      "position": 5,
+      "title": "Sửa nguyên nhân khiến hành trình luôn rối",
+      "interpretation": "Nếu các chuyến đi thường vướng cùng một kiểu trễ, thiếu phối hợp hoặc bỏ sót nghĩa vụ, xử lý từng sự cố sẽ không đủ. Cần nhìn lại cách chuẩn bị, phân trách nhiệm và trao đổi thông tin. Đừng quy mọi rối loạn cho vận xấu hay một người duy nhất."
+    },
+    {
+      "position": 6,
+      "title": "Lên đường khi sức thích nghi đã có nền",
+      "interpretation": "Khi việc cần thu xếp đã rõ, nguồn lực đủ gánh và bạn hiểu những điều nơi đến đòi hỏi, tiếp tục ở lại chỉ vì sợ thay đổi có thể làm chuẩn bị mất mục đích. Đây là lúc đi. Điều kiện phù hợp không phải cam kết về an toàn hay kết quả của hành trình."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "2.0"
+  }
+}

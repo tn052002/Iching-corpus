@@ -1,0 +1,51 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để tin cậy lớn dần trước khi cam kết sâu hơn",
+    "coreMeaning": "Một mối quan hệ có sức chứa được gây dựng từ hiểu biết, tự chủ, cách xử lý khác biệt và sự tin cậy đã qua kiểm chứng. Cảm xúc mạnh không buộc hai người phải tiến nhanh; biết giữ nhịp cũng là bảo vệ điều đang hình thành. Sự chuẩn bị chỉ trọn vẹn khi giúp cả hai đủ rõ ràng để chọn một mức cam kết phù hợp.",
+    "shadow": "Chờ đợi có thể bị dùng để giữ người khác trong mơ hồ, còn cam kết vội dễ biến cường độ cảm xúc thành bằng chứng giả của sự bền vững. Bạn cũng có thể tích lũy tổn thương mà không nói, rồi gọi đó là nhẫn nại. Điều được giữ lại phải phục vụ hiểu biết và lựa chọn tự nguyện.",
+    "distilledWisdom": "Tình cảm trưởng thành khi đủ sâu để tiến và đủ tự chủ để giữ nhịp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chậm lại khi mức cam kết chưa đủ an toàn",
+      "interpretation": "Sự cuốn hút mạnh vẫn không thay thế được hiểu biết về ranh giới, mong đợi và cách người kia đối xử khi bất đồng. Nếu những điều cốt lõi còn mờ, tiến sâu hơn có thể làm cái giá của sai lệch lớn lên. Chậm lại là giữ quyền lựa chọn cho cả hai."
+    },
+    {
+      "position": 2,
+      "title": "Dùng khoảng chờ để xây thêm sự tin cậy",
+      "interpretation": "Một người chưa sẵn sàng cam kết không nhất thiết đang từ chối bạn, nhưng lời chờ đợi phải đi cùng sự rõ ràng và thay đổi có thể nhận thấy. Nếu thời gian giúp hai bên hiểu nhau, sửa cách giao tiếp và xác định mong muốn, đó là chuẩn bị. Mơ hồ kéo dài chỉ là né tránh."
+    },
+    {
+      "position": 3,
+      "title": "Rèn cách cùng nhau đi qua bất đồng",
+      "interpretation": "Sự hòa hợp lúc thuận lợi chưa cho thấy hai người có thể phối hợp khi nhu cầu khác nhau. Những cuộc trao đổi trung thực về giới hạn, trách nhiệm và điều khó nói giúp kiểm chứng khả năng đồng hành. Đừng đợi một quyết định lớn mới học cách lắng nghe và sửa sai."
+    },
+    {
+      "position": 4,
+      "title": "Đặt ranh giới từ khi tình cảm mới lớn",
+      "interpretation": "Quyền riêng tư, cách nói chuyện và mức can dự vào lựa chọn của nhau cần được tôn trọng từ đầu. Một hành vi kiểm soát nhỏ dễ thành nếp khi được bỏ qua vì đang yêu. Ranh giới sớm cho tình cảm chỗ phát triển mà không nuốt mất quyền tự quyết."
+    },
+    {
+      "position": 5,
+      "title": "Nhìn vào điều nuôi dưỡng xung đột lặp lại",
+      "interpretation": "Một lời xin lỗi không đủ nếu cùng kiểu ghen tuông, né tránh hoặc áp đặt vẫn quay lại. Cần nhìn vào nỗi sợ, cách phân quyền và thói quen giao tiếp đang tạo điều kiện cho xung đột. Không được dùng nguyên nhân để biện minh cho ép buộc hoặc tổn hại."
+    },
+    {
+      "position": 6,
+      "title": "Tiến tới cam kết khi nền tin cậy đã vững",
+      "interpretation": "Khi hiểu biết về nhau đã qua va chạm, lựa chọn vẫn tự nguyện và hoàn cảnh cho phép, tiếp tục giữ khoảng cách vì sợ thay đổi sẽ không còn là thận trọng. Đây là lúc hai người có thể gọi tên hướng đi chung. Không có quẻ nào quyết định thay sự đồng thuận ấy."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.json",
+    "reflectionQuestionId": 26,
+    "editorialVersion": "2.0"
+  }
+}
