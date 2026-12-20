@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dùng thời gian chờ để làm điều kiện hành động chín hơn",
+    "coreMeaning": "Một dự định đáng làm vẫn có thể chưa đủ dữ kiện, nguồn lực hoặc sự phối hợp để bắt đầu ở quy mô mong muốn. Chờ chủ động là xác định điều kiện còn thiếu, kiểm chứng giả định và giữ phương hướng trong khi chuẩn bị. Thời điểm đúng không tự rơi xuống; nó được nhận ra nhờ bạn biết rõ điều gì phải có trước khi tiến và giới hạn nào không được vượt.",
+    "shadow": "Nỗi sợ phải chịu trách nhiệm dễ khoác áo chuẩn bị kỹ. Bạn có thể nghiên cứu vô tận, chờ mọi người đồng ý hoặc đòi một mức chắc chắn không tồn tại. Nếu mỗi vòng chờ không tạo thêm dữ kiện, năng lực hay quyết định rõ hơn, kế hoạch đang được dùng để trì hoãn hành động thay vì dẫn tới hành động.",
+    "distilledWisdom": "Chờ đúng lúc phải làm kế hoạch sẵn sàng hơn, không chỉ làm ngày bắt đầu xa hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ khoảng cách với phần rủi ro chưa cần đối diện",
+      "interpretation": "Khi mục tiêu, nguồn lực hoặc vai trò còn chưa rõ, lao ngay vào phần khó nhất chỉ làm kế hoạch mất quyền lựa chọn. Hãy dựng nền và kiểm tra điều kiện thiết yếu trước khi cam kết sâu. Chờ ở khoảng cách an toàn là khôn ngoan nếu mỗi bước chuẩn bị đều đưa dự định gần khả năng thực hiện hơn."
+    },
+    {
+      "position": 2,
+      "title": "Lọc tiếng ồn nhưng không bỏ qua cảnh báo có căn cứ",
+      "interpretation": "Một dự định mới thường kéo theo lời bàn tán, hoài nghi và cả sự cổ vũ thiếu cơ sở. Ý kiến đáng giữ phải chỉ ra giả định, nguồn lực hoặc hệ quả cụ thể. Giữ hướng không có nghĩa đóng tai; nó là khả năng phân biệt phản biện giúp kế hoạch trưởng thành với tiếng ồn chỉ làm nhóm mất tập trung."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tự đưa kế hoạch vào thế không còn đường lùi",
+      "interpretation": "Cam kết quá nhiều nguồn lực, hứa thời hạn khi chưa hiểu việc hoặc mở rộng trước khi kiểm chứng có thể tạo nguy cơ từ chính cách triển khai. Trước khi trách hoàn cảnh, cần xem mình đã tiến quá gần phần bất định nào. Một kế hoạch tốt giữ được khả năng học và điều chỉnh trước khi cái giá trở nên quá lớn."
+    },
+    {
+      "position": 4,
+      "title": "Khi tình thế xấu đi, rút ra để giữ mục tiêu cốt lõi",
+      "interpretation": "Có lúc một phương án, thỏa thuận hoặc cuộc tranh luận phải dừng để tránh kéo toàn bộ dự định vào tổn thất lớn hơn. Cố bám chỉ để chứng minh mình đúng làm phương tiện quan trọng hơn mục tiêu. Lùi khỏi phần nguy cấp giúp bạn bảo toàn điều còn giá trị và tìm một đường triển khai khác."
+    },
+    {
+      "position": 5,
+      "title": "Chăm phần việc hiện tại trong khi chờ điều kiện chín",
+      "interpretation": "Một mốc lớn chưa thể khởi động không làm những việc nhỏ trước mắt mất ý nghĩa. Giữ liên lạc, hoàn thiện phần nền và thực hiện trách nhiệm đã có giúp kế hoạch tiếp tục sống mà không chiếm trọn đời sống. Chờ đúng cách tạo sự điềm tĩnh vì bạn vẫn đang làm phần thuộc quyền mình."
+    },
+    {
+      "position": 6,
+      "title": "Chuẩn bị vững giúp kế hoạch đón được biến số mới",
+      "interpretation": "Một cộng sự, dữ kiện hoặc hoàn cảnh ngoài dự tính có thể làm phương án ban đầu không còn là đường duy nhất. Khi mục tiêu, giới hạn và năng lực cốt lõi đã rõ, điều bất ngờ có thể được đánh giá thay vì lập tức bác bỏ hay chạy theo. Sự chuẩn bị tốt tạo chỗ cho cơ hội mà không làm mất phương hướng."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "2.0"
+  }
+}

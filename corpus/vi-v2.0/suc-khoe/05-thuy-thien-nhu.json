@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cho cơ thể thời gian nhưng đừng bỏ mặc nhịp sống",
+    "coreMeaning": "Thể lực, tinh thần và khả năng thích nghi không phải lúc nào cũng đổi theo tốc độ bạn mong muốn. Chờ sáng suốt là giữ nhịp nghỉ và dùng sức có thể duy trì, quan sát điều đang diễn ra trong đời sống thật và tìm hỗ trợ phù hợp khi cần. Thời gian có ích khi nó làm hiểu biết về giới hạn rõ hơn, không khi nó thay cho sự chăm sóc.",
+    "shadow": "Nỗi sợ phải thay đổi một nếp quen có thể được che bằng câu cứ chờ thêm. Ở chiều ngược lại, sốt ruột muốn trở lại một trạng thái lý tưởng dễ khiến bạn ép mình quá mức. Nếu thời gian trôi mà dấu hiệu quá tải vẫn bị bỏ qua, sự chờ đợi đã trở thành cách né điều cần được nhìn nhận.",
+    "distilledWisdom": "Kiên nhẫn với cơ thể vẫn phải đi cùng quan sát và chăm sóc có trách nhiệm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ khoảng cách với mức dùng sức chưa thể gánh",
+      "interpretation": "Khi nhịp nghỉ chưa ổn hoặc sức chịu đựng hiện tại còn giới hạn, đẩy mình vào một cường độ lớn dễ tạo thêm quá tải. Thận trọng là tôn trọng khả năng đang có và chuẩn bị nền sinh hoạt đủ đều. Điều này không nói trước tình trạng nào; nó giữ quyết định dựa trên quan sát thay vì ý muốn chứng minh."
+    },
+    {
+      "position": 2,
+      "title": "Phân biệt lời bàn với dấu hiệu bạn quan sát được",
+      "interpretation": "Nhận xét của người khác về dáng vẻ, tinh thần hay sức bền dễ làm bạn hoang mang hoặc cố tỏ ra ổn. Điều đáng chú ý hơn là những thay đổi lặp lại trong nhịp ngủ, mức dùng sức và khả năng sinh hoạt, cùng thông tin từ nguồn đáng tin. Lắng nghe không đồng nghĩa để mọi lời nói quyết định cách chăm sóc mình."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tự đẩy nhịp sống vào vùng quá tải",
+      "interpretation": "Dồn việc, bỏ nghỉ hoặc tăng cường độ chỉ vì muốn tiến nhanh có thể khiến khó khăn đến từ chính cách bạn phân bổ sức. Trước khi trách hoàn cảnh, cần nhìn lại những cam kết và nhịp sinh hoạt đang đưa mình quá gần giới hạn. Biết sức là một dạng chủ động, không phải lời kết luận về sức khỏe."
+    },
+    {
+      "position": 4,
+      "title": "Khi quá tải rõ ràng, ưu tiên thoát khỏi nhịp gây hại",
+      "interpretation": "Có lúc cần dừng một lịch trình hoặc rời khỏi hoàn cảnh đang ép mức dùng sức vượt quá giới hạn thấy rõ. Cố chịu chỉ để chứng minh mình không yếu có thể làm đời sống mất thêm cân bằng. Lùi lại, bảo toàn nhu cầu thiết yếu và tìm hỗ trợ phù hợp giúp bạn có khoảng trống để nhìn tình hình sáng hơn."
+    },
+    {
+      "position": 5,
+      "title": "Đừng chờ trạng thái hoàn hảo mới sống trọn hôm nay",
+      "interpretation": "Mong một nhịp sống tốt hơn không có nghĩa mọi niềm vui và trách nhiệm hiện tại phải bị hoãn lại. Những bữa ăn, khoảng nghỉ, sự kết nối và việc vừa sức vẫn tạo nên đời sống đáng sống. Kiên nhẫn là giữ điều nuôi dưỡng mình trong hiện tại, không phủ nhận giới hạn cũng không biến giới hạn thành toàn bộ con người."
+    },
+    {
+      "position": 6,
+      "title": "Nếp sống linh hoạt giúp bạn ứng phó thay đổi bất ngờ",
+      "interpretation": "Lịch làm việc, nơi ở hoặc trách nhiệm có thể đổi ngoài dự tính và làm nhịp sinh hoạt bị xáo trộn. Một nền nghỉ ngơi, giới hạn dùng sức và khả năng tìm hỗ trợ giúp bạn điều chỉnh thực tế hơn. Chuẩn bị không bảo đảm mọi thứ thuận lợi; nó giữ bạn khỏi phản ứng chỉ bằng hoảng hốt hoặc cố chịu."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "2.0"
+  }
+}

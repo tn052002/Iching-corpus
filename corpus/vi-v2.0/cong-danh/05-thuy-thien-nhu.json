@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chờ đúng thời nhưng đừng để nghề nghiệp đứng yên",
+    "coreMeaning": "Một vai trò lớn hơn chỉ đáng nhận khi năng lực, quyền hạn và điều kiện thực hiện đủ để bạn chịu trách nhiệm đến cùng. Trong lúc cơ hội chưa rõ, hãy làm tốt phần việc hiện tại, bồi đắp năng lực còn thiếu và giữ cho người khác thấy bạn đáng tin ở đâu. Chờ chủ động làm mức sẵn sàng tăng lên; nó không để tham vọng thay cho sự chuẩn bị.",
+    "shadow": "Nỗi sợ bị đánh giá hoặc thất bại dễ được gọi thành kiên nhẫn. Bạn có thể học mãi mà không nhận việc thật, chờ một lời bảo đảm không bao giờ đến hoặc dùng hoàn cảnh để né quyết định nghề nghiệp. Khi thời gian trôi mà năng lực, kết quả và mức trách nhiệm đều không đổi, sự chờ đợi đã thành trì hoãn.",
+    "distilledWisdom": "Đúng thời không chỉ là cơ hội xuất hiện, mà là lúc bạn đủ sức gánh nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa đủ lực thì đừng vội nhận trách nhiệm quá lớn",
+      "interpretation": "Một chức vị hoặc nhiệm vụ khó có thể hấp dẫn vì nó hứa hẹn sự công nhận. Nhưng nếu kỹ năng, quyền quyết định hay sự hỗ trợ còn thiếu, nhận lời sớm chỉ đưa uy tín đến gần rủi ro. Giữ khoảng cách lúc này là dành thời gian xây nền, không phải tự loại mình khỏi đường tiến lên."
+    },
+    {
+      "position": 2,
+      "title": "Phân biệt lời bàn tán với phản hồi đáng để nghe",
+      "interpretation": "Tin đồn về vị trí, đánh giá cảm tính và so sánh trong tập thể dễ làm bạn đổi hướng liên tục. Phản hồi đáng tin thường chỉ rõ công việc, hành vi và hệ quả có thể kiểm chứng. Giữ định hướng nghề nghiệp không có nghĩa bỏ ngoài tai mọi ý kiến; nó đòi bạn biết ý kiến nào giúp mình làm tốt hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tự đẩy uy tín vào một vai trò chưa sẵn sàng",
+      "interpretation": "Muốn tiến nhanh có thể khiến bạn nhận phạm vi quá rộng, hứa kết quả ngoài quyền kiểm soát hoặc bước vào cuộc tranh vị thế không cần thiết. Rủi ro khi ấy không chỉ đến từ hoàn cảnh mà từ chính cách chọn thời điểm. Trước khi tiến sâu, cần nhìn thẳng phần trách nhiệm mình chưa đủ sức giữ."
+    },
+    {
+      "position": 4,
+      "title": "Khi tình thế nguy cấp, bảo toàn điều làm nên uy tín",
+      "interpretation": "Một dự án rối, xung đột quyền hạn hoặc quyết định sai có lúc cần bạn dừng tranh hơn thua và tìm đường rút khỏi phần gây tổn hại. Cố đứng lại chỉ để chứng minh bản lĩnh có thể làm mất cả chất lượng lẫn chữ tín. Lùi đúng lúc giữ được khả năng sửa việc và tiếp tục nghề lâu dài."
+    },
+    {
+      "position": 5,
+      "title": "Làm trọn việc hiện tại trong khi chờ bước tiến mới",
+      "interpretation": "Chưa được trao vai trò mong muốn không có nghĩa quãng thời gian này vô ích. Chất lượng công việc, cách giữ lời và quan hệ hợp tác hôm nay chính là phần chuẩn bị có sức nặng nhất. Người chỉ sống cho lần thăng tiến kế tiếp dễ bỏ quên nơi uy tín thật sự được gây dựng."
+    },
+    {
+      "position": 6,
+      "title": "Sự chuẩn bị giúp bạn nhận ra cơ hội ngoài dự tính",
+      "interpretation": "Đường nghề nghiệp không phải lúc nào cũng mở theo kế hoạch đã vạch. Một phần việc khác, người cộng tác mới hoặc thay đổi trong tổ chức có thể đặt ra lựa chọn chưa từng tính tới. Khi năng lực và nguyên tắc đã vững, bạn có thể xem xét điều bất ngờ mà không bị nó cuốn khỏi phương hướng."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "2.0"
+  }
+}

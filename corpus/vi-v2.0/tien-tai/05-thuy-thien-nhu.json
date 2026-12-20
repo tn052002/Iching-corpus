@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nền tiền bạc vững khi khoản mong đợi chưa đến",
+    "coreMeaning": "Thu nhập, thanh toán hay một cơ hội làm ăn không phải lúc nào cũng đến theo nhịp bạn muốn. Chờ sáng suốt là hiểu nghĩa vụ hiện có, giữ dòng tiền trong giới hạn mình gánh được và chuẩn bị năng lực tạo thu nhập thay vì trông vào một khoản chưa chắc chắn. Thời gian chờ có ích khi nó làm bạn ít lệ thuộc hơn vào điều chưa xảy ra.",
+    "shadow": "Hy vọng về một khoản tiền tương lai dễ che đi việc cần quyết định hôm nay. Bạn có thể trì hoãn nhìn vào nghĩa vụ, giữ một cách kiếm tiền không còn cơ sở hoặc chờ điều kiện hoàn hảo mới bắt đầu tạo thu nhập. Nếu sự chờ đợi chỉ làm trách nhiệm dồn lại và lựa chọn hẹp đi, đó không còn là kiên nhẫn.",
+    "distilledWisdom": "Đừng dùng khoản tiền chưa có để chống đỡ nghĩa vụ đang hiện hữu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ khoảng cách với nghĩa vụ vượt quá sức gánh",
+      "interpretation": "Khi nguồn lực còn mỏng, một cam kết tiền bạc lớn có thể đưa bạn đến gần rủi ro trước khi lợi ích kịp xuất hiện. Thận trọng lúc này là hiểu rõ chi phí, thời hạn và phần trách nhiệm mình phải giữ. Chờ thêm để củng cố nền không phải bỏ lỡ; nó ngăn mong muốn đi trước khả năng thực tế."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để lời đồn điều khiển quyết định tiền bạc",
+      "interpretation": "Những câu chuyện về người khác kiếm được gì dễ tạo cảm giác mình đang chậm chân. Nhưng cảnh báo đáng nghe phải gắn với nghĩa vụ, chi phí hoặc dữ kiện có thể kiểm chứng. Bình tĩnh không phải phớt lờ thông tin; đó là không trao quyền quyết định cho sự sốt ruột và so sánh."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tự đặt dòng tiền vào thế quá căng",
+      "interpretation": "Nhận thêm nghĩa vụ, mở rộng quá sớm hoặc dựa vào khoản thu chưa chắc chắn có thể tạo ra nguy cơ từ chính lựa chọn của bạn. Trước khi trách hoàn cảnh, cần nhìn lại khoảng cách giữa tiền vào, trách nhiệm phải trả và khả năng chịu biến động. Tiến gần giới hạn mà không có nền không phải là can đảm."
+    },
+    {
+      "position": 4,
+      "title": "Khi áp lực dồn lên, giữ phần tài chính cốt lõi",
+      "interpretation": "Có lúc cần dừng một cách chi tiêu, thu hẹp một cam kết hoặc rời một thỏa thuận đang làm tổn hại nguồn lực. Cố tiếp tục chỉ để chứng minh quyết định cũ đúng thường khiến cái giá lớn thêm. Lùi khỏi phần nguy cấp giúp bạn bảo toàn khả năng thực hiện những nghĩa vụ thật sự quan trọng."
+    },
+    {
+      "position": 5,
+      "title": "Sống trong khả năng hiện tại khi chờ nguồn thu mới",
+      "interpretation": "Một mục tiêu tiền bạc chưa thành không nên làm toàn bộ đời sống bị treo lại. Giữ nhịp chi tiêu có trách nhiệm, làm tốt công việc tạo thu nhập hiện có và trân trọng phần đã đủ giúp bạn chờ mà không đánh mất hiện tại. Kiên nhẫn có nền khác hẳn việc giao tương lai cho một khoản tiền chưa đến."
+    },
+    {
+      "position": 6,
+      "title": "Nguồn lực sẵn sàng giúp bạn ứng phó điều bất ngờ",
+      "interpretation": "Tiền bạc luôn có những biến động ngoài dự tính: một nghĩa vụ mới, một cách tạo thu nhập khác hoặc một người đề nghị hợp tác. Chuẩn bị không bảo đảm điều gì sẽ xảy ra, nhưng giúp bạn đánh giá lựa chọn bằng dữ kiện thay vì hoảng hốt. Sự linh hoạt chỉ có giá trị khi vẫn giữ được giới hạn trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "2.0"
+  }
+}

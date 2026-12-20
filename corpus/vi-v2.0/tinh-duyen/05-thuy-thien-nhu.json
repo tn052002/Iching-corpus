@@ -1,0 +1,51 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để lòng tin có thời gian lớn lên trước cam kết",
+    "coreMeaning": "Tình cảm cần thời gian để lời nói, hành động và khả năng chịu trách nhiệm của hai người được nhìn rõ. Chờ chủ động không phải giữ ai trong mập mờ; đó là tiếp tục tìm hiểu, nói thật về mong muốn và quan sát xem lòng tin có được đáp lại hay không. Một cam kết chín muồi từ sự tự nguyện, không từ áp lực phải định danh thật nhanh.",
+    "shadow": "Sợ bị từ chối hoặc sợ trách nhiệm dễ khiến bạn kéo dài một mối quan hệ không rõ hướng rồi gọi đó là cần thêm thời gian. Ở chiều ngược lại, sốt ruột muốn có bảo đảm có thể đẩy sự gần gũi đi trước lòng tin. Khi không có cuộc nói thật hay dấu hiệu tiến triển, chờ đợi chỉ duy trì sự mơ hồ.",
+    "distilledWisdom": "Thời gian chỉ nuôi được tình cảm khi hai người vẫn đang xây lòng tin."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa rõ lòng nhau thì đừng vội cam kết sâu",
+      "interpretation": "Sức hút ban đầu không thay được hiểu biết về ranh giới, mong muốn và khả năng giữ lời. Giữ một khoảng cách đủ để quan sát giúp bạn không giao tương lai cho điều mới chỉ được tưởng tượng. Thận trọng ở đây không phải lạnh lùng; nó bảo vệ quyền lựa chọn của cả hai trước một cam kết lớn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để lời người ngoài thay thế đối thoại trực tiếp",
+      "interpretation": "Nhận xét, suy đoán và so sánh từ bên ngoài dễ làm bạn nghi ngờ hoặc lý tưởng hóa một mối quan hệ. Điều đáng xét là cách hai người nói thật, tôn trọng ranh giới và xử lý điều không đồng ý. Lắng nghe cảnh báo có căn cứ là cần thiết, nhưng quyết định không nên được dựng chỉ từ lời bàn tán."
+    },
+    {
+      "position": 3,
+      "title": "Đừng ép sự gần gũi đi trước lòng tin",
+      "interpretation": "Nỗi sợ mất nhau có thể khiến một người đòi cam kết, chia sẻ quá sâu hoặc bỏ qua ranh giới khi nền tin cậy chưa hình thành. Nguy cơ lúc ấy đến từ chính nhịp tiến quá nhanh. Tình cảm có sức bền khi mỗi bước gần hơn vẫn giữ được sự tự nguyện và khả năng nói không."
+    },
+    {
+      "position": 4,
+      "title": "Rút khỏi xung đột trước khi hai người làm tổn thương nhau",
+      "interpretation": "Khi cuộc nói chuyện chỉ còn công kích, buộc tội hoặc ép phải trả lời ngay, tiếp tục tranh luận hiếm khi làm sự thật sáng hơn. Tạm lùi giúp bảo vệ phẩm giá và mở đường cho đối thoại khi cả hai đủ bình tĩnh. Không chịu lùi chỉ để thắng có thể phá hỏng điều mình muốn giữ."
+    },
+    {
+      "position": 5,
+      "title": "Đừng treo cuộc sống vào một lời hứa tương lai",
+      "interpretation": "Chờ một người sẵn sàng hoặc chờ mối quan hệ rõ hơn không có nghĩa bỏ quên bạn bè, trách nhiệm và niềm vui hiện tại. Giữ đời sống của mình nguyên vẹn giúp tình cảm được lựa chọn từ sự đủ đầy, không từ lệ thuộc. Kiên nhẫn là vẫn sống thật trong khi sự thật giữa hai người dần lộ rõ."
+    },
+    {
+      "position": 6,
+      "title": "Giữ lòng rộng trước điều quan hệ chưa thể dự tính",
+      "interpretation": "Một cuộc trò chuyện, thay đổi hoàn cảnh hoặc cách nhìn mới có thể làm quan hệ chuyển theo hướng không ai vạch sẵn. Sự chuẩn bị ở đây là biết ranh giới, giá trị và điều mình có thể cam kết. Nhờ vậy, bạn đón nhận điều mới bằng tỉnh táo mà không gán nó thành duyên phận đã định."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.json",
+    "reflectionQuestionId": 5,
+    "editorialVersion": "2.0"
+  }
+}
