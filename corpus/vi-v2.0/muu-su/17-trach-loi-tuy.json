@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều chỉnh kế hoạch theo thực tế mà không để mất mục đích",
+    "coreMeaning": "Một dự định cần thay đổi khi dữ kiện, nguồn lực hoặc người cùng làm không còn như ban đầu. Hãy linh hoạt với phạm vi, cách triển khai và nhịp tiến, nhưng giữ rõ vấn đề cần giải quyết cùng giới hạn không nên vượt qua. Thuận theo hoàn cảnh là để kế hoạch còn khả thi, không phải để mỗi ý kiến mới kéo nó sang một hướng khác.",
+    "shadow": "Nỗi sợ đứng ngoài dễ khiến bạn chạy theo ý tưởng đang được hưởng ứng, chọn cộng sự chỉ biết đồng ý hoặc sửa kế hoạch để làm vừa lòng người có ảnh hưởng. Khi mục đích bị thay bằng nhu cầu được ủng hộ, dự định sẽ trôi theo người mạnh tiếng nhất. Nhiều người đi cùng không bảo đảm họ đang đi đúng hướng.",
+    "distilledWisdom": "Kế hoạch được phép đổi đường; mục đích và giới hạn phải còn đủ rõ để dẫn đường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi cách triển khai nhưng giữ mục đích ban đầu",
+      "interpretation": "Khi điều kiện khác dự tính, tiếp tục đúng kế hoạch cũ có thể chỉ tạo thêm việc mà không giải quyết được vấn đề. Hãy điều chỉnh phạm vi, thứ tự hoặc cách làm, nhưng giữ rõ kết quả nào còn đáng theo và nguyên tắc nào không nên đổi. Linh hoạt đúng làm dự định khả thi hơn, không làm nó mất phương hướng."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chọn cộng sự chỉ vì họ dễ đồng ý",
+      "interpretation": "Người luôn hưởng ứng giúp dự định khởi động nhanh, nhưng có thể khiến bạn bỏ xa người dám chỉ ra giả định sai. Hãy chọn người theo năng lực, mức cam kết và chất lượng phản biện. Một cộng sự tốt không chỉ đi theo kế hoạch; họ giúp việc chung tránh được quyết định thuận tai nhưng thiếu căn cứ."
+    },
+    {
+      "position": 3,
+      "title": "Đi cùng người làm kế hoạch bớt lệ thuộc",
+      "interpretation": "Người đồng hành phù hợp chia sẻ hiểu biết, làm rõ vai trò và giúp nhiều người tự gánh phần việc. Nếu mọi quyết định, quan hệ hoặc nguồn lực đều phải đi qua một cá nhân, dự định đang dựa vào quyền lực hơn là năng lực chung. Sự hợp tác tốt làm kế hoạch vẫn đứng được khi một người rời đi."
+    },
+    {
+      "position": 4,
+      "title": "Sự hưởng ứng không chứng minh kế hoạch đã đúng",
+      "interpretation": "Khi nhiều người tin và làm theo, người khởi xướng dễ bảo vệ ảnh hưởng của mình thay vì xem lại giả định. Hãy giữ kênh phản biện, tiêu chí đánh giá và quyền nêu dữ kiện trái chiều. Một dự định đáng làm không sợ kiểm chứng; chỉ kế hoạch lệ thuộc vào sức hút cá nhân mới cần mọi người đồng ý."
+    },
+    {
+      "position": 5,
+      "title": "Giữ điều có ích thay vì giữ nguyên kế hoạch",
+      "interpretation": "Phạm vi, công cụ và người tham gia có thể thay đổi trong quá trình thực hiện. Điều đáng trung thành là nhu cầu thật, giá trị tạo ra và trách nhiệm với người chịu tác động. Nếu một cách làm không còn phục vụ những điều ấy, sửa hoặc bỏ nó là giữ đúng tinh thần dự định, không phải thất bại."
+    },
+    {
+      "position": 6,
+      "title": "Đừng giữ người trong dự định bằng nghĩa vụ",
+      "interpretation": "Một mục tiêu chung có thể tạo cam kết sâu, nhưng không nên biến công sức đã bỏ ra hay lòng biết ơn thành dây buộc người tham gia. Vai trò cần có quyền thương lượng, bàn giao và rời đi có trách nhiệm. Người tự nguyện ở lại sẽ gánh việc thật; người bị giữ chỉ duy trì hình thức hợp tác."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "2.0"
+  }
+}

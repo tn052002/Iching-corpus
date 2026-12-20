@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Điều chỉnh cách dùng tiền mà không buông giới hạn tài chính",
+    "coreMeaning": "Thu nhập, chi phí và nghĩa vụ không đứng yên, nên cách quản lý tiền cũng phải thay đổi theo thực tế. Bạn có thể điều chỉnh mức chi, cách tạo thu nhập hoặc thỏa thuận với người liên quan, miễn là vẫn nhìn rõ số tiền mình có và trách nhiệm phải trả. Linh hoạt đúng nghĩa mở thêm đường xoay xở mà không đem nền tài chính đổi lấy sự thuận tiện trước mắt.",
+    "shadow": "Bạn dễ chi theo người khác, nhận một nghĩa vụ vì ngại từ chối hoặc tin một lời mời chỉ vì nhiều người đang hưởng ứng. Khi nhu cầu hòa nhập lấn át khả năng chi trả, tiền bạc sẽ bị dẫn bởi áp lực xã hội thay vì căn cứ thật. Đi theo số đông không làm một cam kết vượt sức trở nên phù hợp.",
+    "distilledWisdom": "Cách dùng tiền được phép đổi; giới hạn chi trả vẫn phải do con số thật quyết định."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi cách xoay xở nhưng giữ giới hạn chi trả",
+      "interpretation": "Khi nguồn thu hoặc chi phí thay đổi, cách phân bổ cũ có thể không còn phù hợp. Bạn cần điều chỉnh khoản chi, thời hạn hoặc cách tạo tiền, nhưng không nên xóa giới hạn chỉ để duy trì vẻ bình thường. Sự thích ứng có giá trị khi nó bảo vệ phần thiết yếu và giữ nghĩa vụ trong sức mình."
+    },
+    {
+      "position": 2,
+      "title": "Đừng theo khoản tiền chỉ vì nó dễ nhận",
+      "interpretation": "Một nguồn tiền thuận tiện hoặc người luôn đồng ý có thể hấp dẫn hơn lựa chọn đòi hỏi điều khoản rõ ràng. Nhưng sự dễ dàng ban đầu không nói hết nghĩa vụ về sau. Hãy ưu tiên khoản có căn cứ, quyền lợi minh bạch và khả năng thực hiện, thay vì rời bỏ người dám chỉ ra cái giá thật."
+    },
+    {
+      "position": 3,
+      "title": "Chọn người giúp bạn hiểu và tự quản tiền",
+      "interpretation": "Người đáng tin trong chuyện tiền bạc không khiến bạn phải làm theo điều mình không hiểu. Họ làm rõ con số, điều khoản và phần trách nhiệm để bạn tự quyết định. Nếu càng dựa vào một người bạn càng mất khả năng kiểm tra dòng tiền hoặc nói lời từ chối, sự hỗ trợ ấy đã biến thành lệ thuộc."
+    },
+    {
+      "position": 4,
+      "title": "Nhiều người góp tiền không thay thế được minh bạch",
+      "interpretation": "Sự hưởng ứng đông đảo dễ tạo cảm giác một việc dùng tiền đã đúng và an toàn. Nhưng tiền chung vẫn cần mục đích, quyền quyết định, nghĩa vụ và cách ghi nhận rõ ràng. Đừng để sự tin tưởng dành cho một cá nhân thay thế khả năng kiểm chứng. Số người tham gia không xóa được một thỏa thuận mơ hồ."
+    },
+    {
+      "position": 5,
+      "title": "Giữ tiền cho điều thực sự tạo giá trị",
+      "interpretation": "Khi hoàn cảnh đổi, trung thành với một cách kiếm hoặc dùng tiền không còn hiệu quả chỉ làm nguồn lực cạn dần. Điều đáng giữ là khả năng thực hiện nghĩa vụ và tạo giá trị bền vững. Hãy để tiêu chí ấy dẫn việc điều chỉnh, thay vì bị cuốn bởi khoản lợi trước mắt hoặc lựa chọn đang được tung hô."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để tiền biến lòng biết ơn thành ràng buộc",
+      "interpretation": "Sự hỗ trợ tài chính có thể tạo gắn bó, nhưng không nên buộc ai tiếp tục trả thay, chi thêm hoặc từ bỏ quyền lựa chọn. Thỏa thuận lành mạnh nói rõ phần phải hoàn lại và điểm kết thúc. Khi nghĩa vụ bị giữ bằng sợ hãi hay món nợ tình cảm, quan hệ tiền bạc đã lệch khỏi ý nghĩa ban đầu."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "2.0"
+  }
+}

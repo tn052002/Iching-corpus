@@ -1,0 +1,51 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đổi cách học theo phản hồi mà không học theo đám đông",
+    "coreMeaning": "Việc học cần thích ứng khi kiến thức mới, phản hồi hoặc kết quả thực hành cho thấy cách cũ chưa đủ. Bạn có thể đổi nguồn, phương pháp và người hướng dẫn, nhưng phải giữ mục tiêu hiểu thật và tự làm được. Thuận theo người giỏi là để mở rộng khả năng suy xét, không phải thay câu hỏi của mình bằng đáp án của họ.",
+    "shadow": "Một phương pháp nổi tiếng, người dạy cuốn hút hoặc nhóm học đồng lòng dễ khiến bạn tin theo trước khi kiểm chứng. Bạn cũng có thể chọn lời khen dễ chịu thay cho phản hồi chỉ đúng chỗ yếu. Khi việc học chỉ còn là bắt chước, sự tiến bộ bề ngoài sẽ che đi khả năng tự hiểu và tự sửa đang nhỏ dần.",
+    "distilledWisdom": "Theo người giỏi để học cách tự hiểu, không để giao quyền suy xét cho họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đổi phương pháp nhưng giữ mục tiêu hiểu thật",
+      "interpretation": "Một cách học từng hiệu quả có thể không còn hợp với phần kiến thức hoặc trình độ hiện tại. Hãy đổi nguồn, nhịp luyện hay cách ghi nhớ, nhưng vẫn kiểm chứng bằng khả năng giải thích và vận dụng. Thích ứng không phải nhảy từ phương pháp này sang phương pháp khác; nó là sửa cách để việc hiểu tiếp tục sâu hơn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chọn phản hồi chỉ vì nó dễ nghe",
+      "interpretation": "Người luôn khen khiến việc học nhẹ nhàng, nhưng có thể làm bạn xa người nhìn ra lỗi thật. Hãy ưu tiên phản hồi có bằng chứng, chỉ rõ chỗ chưa hiểu và cho bạn cơ hội tự sửa. Cảm giác được công nhận không thay thế được một lời góp ý giúp năng lực thay đổi rõ ràng."
+    },
+    {
+      "position": 3,
+      "title": "Học với người giúp bạn tự tìm câu trả lời",
+      "interpretation": "Người hướng dẫn đáng theo không biến kiến thức thành quyền lực khiến bạn phải phụ thuộc. Họ giải thích nguyên tắc, đặt câu hỏi và giúp bạn dần tự kiểm tra kết quả. Nếu chỉ làm được khi sao chép đúng cách của một người, bạn đang thuộc bài của họ chứ chưa thật sự làm chủ điều mình học."
+    },
+    {
+      "position": 4,
+      "title": "Được nhiều người tin không làm một ý thành đúng",
+      "interpretation": "Một người dạy nổi tiếng hoặc quan điểm được cả nhóm nhắc lại vẫn cần chịu phép thử của nguồn, lập luận và thực hành. Sự tán thành đông đảo dễ làm câu hỏi khác biệt bị gạt đi. Hãy giữ quyền kiểm chứng, vì tri thức bền được xây bằng khả năng giải thích và sửa sai, không bằng sức hút cá nhân."
+    },
+    {
+      "position": 5,
+      "title": "Giữ lòng trung thành với bằng chứng và sự thật",
+      "interpretation": "Kiến thức và cách giải thích có thể thay đổi khi xuất hiện dữ kiện tốt hơn. Điều đáng giữ không phải đáp án cũ hay danh tiếng của người đã dạy bạn, mà là sự trung thực với điều kiểm chứng được. Sẵn sàng sửa hiểu biết là dấu hiệu của việc học sâu, không phải phản bội công sức trước đây."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để lòng biết ơn ngăn bạn tự học",
+      "interpretation": "Một người thầy hoặc cộng đồng có thể giúp bạn đi rất xa, nhưng sự gắn bó không nên buộc bạn giữ mãi một phương pháp hay ngại đặt câu hỏi. Khi đã đủ nền tảng, tự tìm nguồn và hình thành phán đoán riêng là bước trưởng thành. Tôn trọng người dạy không có nghĩa dừng quyền học tiếp."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.json",
+    "reflectionQuestionId": 17,
+    "editorialVersion": "2.0"
+  }
+}
