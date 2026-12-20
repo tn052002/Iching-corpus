@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Rung động chân thành cần cả lắng nghe và tôn trọng",
+    "coreMeaning": "Sự rung động mở ra khả năng hai người nhìn thấy và ảnh hưởng đến nhau. Cảm giác gần gũi có ý nghĩa khi mỗi người đủ cởi mở để nghe điều người kia thực sự muốn, đồng thời giữ ranh giới và quyền lựa chọn của cả hai. Một mối gắn kết trưởng thành không chỉ dựa vào cảm xúc mạnh, mà vào sự chân thật và cách đôi bên đối xử nhất quán.",
+    "shadow": "Được chú ý, được khao khát hoặc cảm thấy hiểu nhau rất nhanh dễ bị nhầm với sự phù hợp lâu dài. Khi sức hút trở thành bằng chứng duy nhất, bạn có thể bỏ qua khác biệt về giá trị, ép một cam kết chưa tự nguyện hoặc chịu đựng điều gây tổn hại chỉ để giữ cảm giác gần gũi.",
+    "distilledWisdom": "Rung động đưa hai người đến gần; tôn trọng giúp họ thấy nhau như con người thật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Một rung động mới chưa phải là lời cam kết",
+      "interpretation": "Cảm giác bị thu hút vừa xuất hiện có thể rất rõ, nhưng chưa nói đủ về mong muốn, ranh giới và khả năng đồng hành của hai người. Hành động như thể mối quan hệ đã được xác định dễ tạo áp lực cho cả hai. Nhận biết cảm xúc mà chưa vội gọi tên tương lai giữ sự chân thành khỏi biến thành chiếm hữu."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để sự chú ý kéo bạn đi quá nhanh",
+      "interpretation": "Khi một người đáp lại nhiệt tình, bạn dễ phản ứng theo nhịp của họ trước khi hiểu cảm xúc của chính mình. Sự phấn khích có thể làm nhu cầu được công nhận trông giống sự phù hợp. Thời gian và đối thoại giúp phân biệt điều hai người thật sự muốn với điều chỉ được khuấy lên bởi sự chú ý."
+    },
+    {
+      "position": 3,
+      "title": "Sức hút không bù được khác biệt về nguyên tắc",
+      "interpretation": "Một người có thể rất hấp dẫn nhưng cách họ yêu, giữ ranh giới hoặc nhìn về cam kết lại không phù hợp với bạn. Chạy theo cảm giác mạnh dễ khiến những khác biệt quan trọng bị gọi là chuyện nhỏ. Tình cảm đáng được tôn trọng, nhưng không nên thay toàn bộ sự suy xét về cách hai người đối xử với nhau."
+    },
+    {
+      "position": 4,
+      "title": "Sự chân thành cần đứng vững qua những dao động",
+      "interpretation": "Niềm tin không hình thành từ những lúc cảm xúc lên cao mà từ cách lời nói, ranh giới và hành động vẫn nhất quán khi tâm trạng thay đổi. Liên tục đổi thái độ để giữ sự chú ý khiến người kia không biết đâu là điều thật. Sự ổn định cho phép tình cảm sâu hơn mà không cần phô diễn liên tục."
+    },
+    {
+      "position": 5,
+      "title": "Quan tâm sâu sắc không có nghĩa là sở hữu",
+      "interpretation": "Gắn bó trưởng thành cho phép bạn quan tâm đến lựa chọn của người kia mà không kiểm soát thời gian, các mối quan hệ hay cách họ biểu đạt cảm xúc. Nhu cầu xác nhận liên tục dễ biến yêu thương thành giám sát. Lòng tin lớn lên khi cả hai được tự do nói thật, giữ ranh giới và tự nguyện quay về với cam kết chung."
+    },
+    {
+      "position": 6,
+      "title": "Lời ngọt ngào phải được soi bằng cách đối xử",
+      "interpretation": "Một lời hứa đẹp hoặc cách nói khiến bạn rung động chưa chứng minh được sự chân thành. Nếu lời nói không khớp với việc tôn trọng ranh giới, giữ cam kết và nhận trách nhiệm, sức hút chỉ che một khoảng trống. Điều đáng tin không nằm ở mức độ cảm động, mà ở cách người nói đối xử khi không cần gây ấn tượng."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "2.0"
+  }
+}

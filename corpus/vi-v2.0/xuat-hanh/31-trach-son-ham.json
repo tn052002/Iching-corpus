@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để sức hút nơi mới đi cùng hiểu biết thực tế",
+    "coreMeaning": "Một nơi chốn mới thường gọi bạn bằng con người, nhịp sống và cảm giác thuộc về mà nó gợi ra. Sự cởi mở giúp bạn lắng nghe người ở đó và nhận ra cách mình sẽ thay đổi khi rời nơi quen. Nhưng một hành trình hay lần chuyển chỗ chỉ có nền khi sức hút đi cùng hiểu biết về đời sống thực, giới hạn và lựa chọn tự nguyện.",
+    "shadow": "Một lời mời nồng nhiệt, hình ảnh đẹp hoặc cảm giác được đón nhận có thể khiến bạn quyết định trước khi hiểu nơi đến. Khi rung động thay cho việc xét chỗ ở, trách nhiệm và khả năng thích nghi, bạn dễ đi theo mong muốn của người khác hoặc lý tưởng hóa một đời sống chưa từng trải qua.",
+    "distilledWisdom": "Nơi mới đáng bước tới khi sức hút của nó chịu được sự thật về đời sống tại đó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự háo hức chưa đủ để lên đường",
+      "interpretation": "Một nơi mới, lời mời hoặc khả năng chuyển chỗ có thể đánh thức mong muốn rời đi rất nhanh. Cảm giác ấy cho biết bạn đang bị điều gì thu hút, chưa nói rõ đời sống tại nơi đến sẽ đòi hỏi gì. Giữ quyết định mở cho đến khi hiểu chỗ ở, trách nhiệm và giới hạn giúp hành trình không chạy trước thực tế."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đi chỉ vì người khác đang thúc giục",
+      "interpretation": "Sự nhiệt tình của người mời, kế hoạch của bạn đồng hành hoặc không khí muốn thay đổi dễ kéo bạn theo nhịp của họ. Phản ứng sớm có thể làm nhu cầu của chính bạn bị mờ. Khoảng dừng để làm rõ lịch trình, phần tự lo và quyền đổi lựa chọn giữ việc lên đường là quyết định tự nguyện."
+    },
+    {
+      "position": 3,
+      "title": "Điểm đến được yêu thích chưa chắc hợp để sống",
+      "interpretation": "Một nơi đang được nhiều người ca ngợi có thể khiến bạn tin rằng chuyển đến đó tự nhiên sẽ tốt hơn. Sức hút chung không nói hết nhịp sống, nghĩa vụ và điều bạn phải từ bỏ. Chọn nơi đến cần xét cách đời sống thực ở đó gặp nhu cầu và giá trị của bạn, không chỉ hình ảnh được chia sẻ."
+    },
+    {
+      "position": 4,
+      "title": "Giữ cam kết rõ để hành trình không chao đảo",
+      "interpretation": "Khi đi cùng người khác hoặc nhờ người tại nơi đến hỗ trợ, sự tin cậy nằm ở việc lịch trình, phần trách nhiệm và giới hạn được giữ nhất quán. Đổi kế hoạch theo mỗi cảm xúc mới dễ làm mọi người mất phương hướng. Cởi mở với thay đổi vẫn cần một nguyên tắc rõ về điều ai phải tự lo và cùng chịu."
+    },
+    {
+      "position": 5,
+      "title": "Gắn bó nơi mới mà không đánh mất quyền tự chủ",
+      "interpretation": "Sự quan tâm của người tại nơi đến có thể giúp bạn hòa nhập mà không cần quyết định thay cách bạn sống. Phụ thuộc vào một mối liên hệ duy nhất hoặc để lòng biết ơn xóa ranh giới khiến lựa chọn dần thu hẹp. Kết nối trưởng thành cho phép bạn nhận hỗ trợ, đồng thời giữ quyền thay đổi chỗ ở và nhịp sống."
+    },
+    {
+      "position": 6,
+      "title": "Lời mời đẹp cần khớp với đời sống thật",
+      "interpretation": "Cách kể hấp dẫn về một hành trình hoặc nơi ở mới có thể làm khó khăn thực tế biến mất khỏi tầm nhìn. Nếu lời mời không đi cùng thông tin rõ về chỗ ở, lịch trình và phần trách nhiệm, sức hút chưa đủ đáng tin. Điều cần nhìn là sự khớp nhau giữa điều được hứa và điều thực sự được sắp xếp."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "2.0"
+  }
+}

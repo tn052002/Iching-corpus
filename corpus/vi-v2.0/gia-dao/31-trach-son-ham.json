@@ -1,0 +1,51 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lắng nghe để tình thân không biến thành áp đặt",
+    "coreMeaning": "Người trong nhà luôn tác động đến cảm xúc, lựa chọn và nếp sống của nhau. Sự gần gũi trở thành sức nâng đỡ khi mỗi người được lắng nghe như một con người riêng, không chỉ qua vai trò họ giữ trong gia đình. Tình thân bền hơn khi sự quan tâm đi cùng tôn trọng giới hạn, chia sẻ trách nhiệm và cách cư xử nhất quán qua những lúc bất đồng.",
+    "shadow": "Cảm xúc của một người có thể lan khắp nhà và khiến mọi người phản ứng trước khi hiểu chuyện. Danh nghĩa yêu thương cũng dễ được dùng để quyết định thay, đòi sự đồng thuận hoặc giữ một nếp cũ không còn phù hợp. Khi gần gũi đồng nghĩa với phải nghe lời, tình thân mất chỗ cho sự thật.",
+    "distilledWisdom": "Tình thân nuôi dưỡng con người khi sự quan tâm không tước mất tiếng nói riêng của họ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cảm xúc vừa dấy lên, khoan quyết định thay nhau",
+      "interpretation": "Một tin mới, lời than phiền hoặc thay đổi trong nhà dễ khiến người quan tâm nhất lập tức đứng ra xử lý. Phản ứng sớm có thể bỏ qua điều người chịu ảnh hưởng thực sự cần. Nhận rõ nỗi lo của mình rồi nghe đủ câu chuyện giúp sự quan tâm đi đúng chỗ thay vì trở thành quyết định hộ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để cảm xúc của một người dẫn cả nhà",
+      "interpretation": "Khi một người giận, buồn hoặc thúc giục mạnh, những người khác dễ đổi kế hoạch chỉ để làm không khí dịu lại. Cách phản ứng ấy có thể giữ yên tạm thời nhưng làm tiếng nói khác bị bỏ qua. Khoảng dừng để nghe từng phía và gọi đúng việc chung giúp gia đình không bị cuốn theo cảm xúc mạnh nhất."
+    },
+    {
+      "position": 3,
+      "title": "Nếp quen không nên thay thế điều đang phù hợp",
+      "interpretation": "Một truyền thống hoặc mong đợi được nhiều người trong nhà ủng hộ chưa chắc còn hợp với khả năng và giá trị của từng thành viên. Đi theo chỉ để tránh khác biệt khiến sự thuận hòa trở thành phục tùng. Tôn trọng gia đình không đòi một người phải bỏ nguyên tắc hoặc nhận vai trò họ không thể gánh."
+    },
+    {
+      "position": 4,
+      "title": "Sự nhất quán tạo cảm giác an tâm trong nhà",
+      "interpretation": "Người thân dễ tin nhau khi quy ước, lời hứa và giới hạn không đổi theo tâm trạng hay theo người đang có ưu thế. Nói yêu thương nhưng cư xử thất thường làm mọi người phải đoán điều gì sẽ xảy ra. Sự chân thành được nhận ra qua cách đối xử đều đặn, nhất là lúc bất đồng chưa được giải quyết."
+    },
+    {
+      "position": 5,
+      "title": "Chăm lo mà vẫn để người thân tự quyết",
+      "interpretation": "Bạn có thể nâng đỡ người thân mà không theo dõi, can thiệp hoặc buộc họ sống theo cách khiến mình yên tâm. Sự bảo bọc quá mức dễ làm người nhận mất quyền trưởng thành, còn người cho kiệt sức vì gánh thay. Tình thân chín chắn xác định rõ phần hỗ trợ và phần mỗi người phải tự chịu trách nhiệm."
+    },
+    {
+      "position": 6,
+      "title": "Lời phải trái cần khớp với cách sống",
+      "interpretation": "Một người nói hay về tình thân, bổn phận hoặc hòa khí chưa chắc đang sống đúng với những điều ấy. Nếu lời lẽ được dùng để khiến người khác thấy có lỗi, sức ảnh hưởng không còn chân thành. Điều đáng nghe nằm ở sự khớp nhau giữa lời nói, cách phân trách nhiệm và cách họ tôn trọng người yếu thế hơn."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.json",
+    "reflectionQuestionId": 31,
+    "editorialVersion": "2.0"
+  }
+}
