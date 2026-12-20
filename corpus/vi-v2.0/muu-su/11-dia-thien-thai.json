@@ -1,0 +1,51 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dự định thông suốt khi người và điều kiện gặp nhau",
+    "coreMeaning": "Một dự định dễ đi vào thực tế khi mục tiêu, người cùng làm, nguồn lực và thời điểm hỗ trợ lẫn nhau. Hanh thông không có nghĩa mọi ý kiến phải đồng nhất; khác biệt có ích khi được đặt vào một cơ chế phối hợp rõ ràng. Lúc việc đang thuận, cần tiếp tục giữ đường trao đổi và các điều kiện nền thay vì vội mở rộng vì tin đà tiến sẽ tự kéo dài.",
+    "shadow": "Khởi đầu thuận lợi dễ khiến nhóm bỏ qua giả định chưa được kiểm chứng, nhận thêm phạm vi hoặc chỉ nghe những người cùng hứng khởi. Bề ngoài ai cũng đồng ý trong khi trách nhiệm và giới hạn chưa rõ. Khi sự thuận hòa trở thành ngại phản biện, điểm yếu của dự định lớn lên cùng tốc độ triển khai.",
+    "distilledWisdom": "Thời thuận đáng dùng để củng cố phối hợp, không phải miễn kiểm chứng cho dự định."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tập hợp người cùng mục tiêu để mở bước đầu",
+      "interpretation": "Một người chuyển động có thể kéo cả nhóm tiến khi kỹ năng bổ sung cho nhau và mục tiêu đã đủ rõ. Đừng chọn người chỉ vì thân quen hoặc luôn đồng ý; dự định cần cộng sự dám chịu phần việc và nói thật. Liên kết đúng biến khởi đầu riêng lẻ thành lực triển khai chung."
+    },
+    {
+      "position": 2,
+      "title": "Dung nạp ý tưởng lạ nhưng giữ nguyên tắc chọn lọc",
+      "interpretation": "Một phương án chưa hoàn chỉnh vẫn đáng nghe nếu nó làm lộ điều nhóm đang bỏ sót. Cởi mở không có nghĩa giữ mọi đề xuất hoặc ưu ái tiếng nói thân cận. Dự định mạnh lên khi ý tưởng được xét bằng mục tiêu, dữ liệu và giới hạn nguồn lực thay vì người đưa ra nó."
+    },
+    {
+      "position": 3,
+      "title": "Giữ điều kiện nền khi dự định đang tiến thuận",
+      "interpretation": "Tiến độ tốt không bảo đảm nguồn lực, sự đồng thuận và thời cơ sẽ giữ nguyên. Những giả định quan trọng vẫn cần được kiểm tra, còn phần đang vận hành tốt cần người chăm. Nhìn thấy giới hạn của đà thuận giúp bạn bảo vệ khả năng triển khai thay vì tiêu hết nó cho việc mở rộng."
+    },
+    {
+      "position": 4,
+      "title": "Xây lòng tin mà không mua sự đồng thuận",
+      "interpretation": "Người cùng làm phối hợp tốt hơn khi họ tin thông tin được chia sẻ và lời hứa sẽ được giữ, không phải khi lợi ích ngắn hạn khiến họ im tiếng. Lòng tin không cần phô trương sự đoàn kết, nhưng phải có trách nhiệm rõ. Nếu ai cũng thân mà không ai chịu phần việc, dự định vẫn rỗng."
+    },
+    {
+      "position": 5,
+      "title": "Người chủ trì hạ mình để các năng lực kết nối",
+      "interpretation": "Người khởi xướng dễ xem quyền định hướng là quyền có câu trả lời cuối cho mọi việc. Khi biết nghe người nắm chuyên môn và người trực tiếp thực hiện, bạn tạo được một trật tự hợp tác thay vì lệ thuộc. Khiêm nhường giúp quyền quyết định nhận đủ thông tin trước khi được sử dụng."
+    },
+    {
+      "position": 6,
+      "title": "Thu hẹp dự định khi cấu trúc đã mất lực",
+      "interpretation": "Khi phối hợp đứt gãy hoặc điều kiện nền không còn, thúc mạnh tiến độ chỉ làm lỗi lan rộng. Cần dừng phần không còn căn cứ, xác định nguyên nhân và dựng lại phạm vi có thể chịu trách nhiệm. Cưỡng giữ kế hoạch ban đầu vì tiếc công đã bỏ ra khiến dự định sụp nhanh hơn."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.json",
+    "reflectionQuestionId": 11,
+    "editorialVersion": "2.0"
+  }
+}
