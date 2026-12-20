@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thành thật với tình cảm mà không cưỡng ép đáp lại",
+    "coreMeaning": "Trong tình cảm, chân thành là nói rõ lòng mình, đối xử nhất quán và tôn trọng lựa chọn của người kia. Hãy để mối quan hệ dựa trên điều hai người thực sự muốn, không trên những dấu hiệu được diễn giải theo hy vọng. Bạn có thể yêu ngay thẳng mà vẫn không được đáp lại; sự chân thành không tạo ra quyền sở hữu kết quả.",
+    "shadow": "Khi tin ý định của mình là tốt, bạn dễ xem sự theo đuổi là bằng chứng của tình yêu và biến mong muốn thành kỳ vọng người kia phải đáp lại. Một trở ngại cũng có thể khiến bạn nhận hết lỗi về mình. Cả cưỡng cầu lẫn tự hạ thấp đều làm mất sự bình đẳng cần có giữa hai người.",
+    "distilledWisdom": "Nói thật lòng mình và để người kia được tự do trả lời."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bày tỏ rõ ràng, không tính cách buộc người kia đáp lại",
+      "interpretation": "Khi đã hiểu tình cảm và sẵn sàng tôn trọng mọi câu trả lời, bạn không cần dùng im lặng, thử lòng hay sắp đặt để bảo đảm kết quả. Một lời nói ngay thẳng làm rõ nơi hai người đang đứng. Nó không ép mối quan hệ phải đi xa hơn điều cả hai tự nguyện."
+    },
+    {
+      "position": 2,
+      "title": "Quan tâm không phải để đổi lấy một lời cam kết",
+      "interpretation": "Nếu mỗi sự chăm sóc đều đi kèm mong đợi người kia phải yêu, ở lại hoặc biết ơn, tình cảm đã trở thành một cuộc trao đổi ngầm. Hãy nhìn vào cách hai người tự nguyện dành thời gian và giữ lời. Gắn bó bền không lớn lên từ món nợ tình cảm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận mọi khoảng cách là lỗi của mình",
+      "interpretation": "Người kia có thể đang chịu một thay đổi riêng, chưa sẵn sàng hoặc đưa ra lựa chọn không phụ thuộc vào cách bạn đã đối xử. Hãy chịu trách nhiệm cho lời nói và hành động của mình, nhưng đừng dùng tự trách để giải thích mọi khoảng cách. Điều đó chỉ tạo thêm suy diễn."
+    },
+    {
+      "position": 4,
+      "title": "Giữ sự tôn trọng, nhưng thay cách hai người trò chuyện",
+      "interpretation": "Trung thực, tự nguyện và ranh giới đôi bên là những điều không nên hy sinh để giữ một mối quan hệ. Cách bày tỏ, nhịp gần gũi hay thỏa thuận giữa hai người vẫn cần đổi theo hoàn cảnh. Kiên định với tình yêu không có nghĩa giữ nguyên một cách yêu."
+    },
+    {
+      "position": 5,
+      "title": "Đừng vội chữa mọi khoảng lặng giữa hai người",
+      "interpretation": "Một lúc ít nói, một nhịp gần xa hay một bất đồng nhỏ không nhất thiết báo hiệu tình cảm đã hỏng. Hãy phân biệt khoảng trống tự nhiên với việc thiếu tôn trọng, né tránh hoặc tổn thương lặp lại. Càng ép mọi thứ phải ổn ngay, hai người càng khó thành thật."
+    },
+    {
+      "position": 6,
+      "title": "Chân thành không biến sự từ chối thành đồng ý",
+      "interpretation": "Bạn có thể tin mình đang bảo vệ tình yêu nhưng vẫn vượt qua ranh giới hoặc tiếp tục thúc ép khi người kia chưa muốn. Ý định tốt không thay thế sự đồng thuận. Khi hoàn cảnh hay câu trả lời đã đổi, tôn trọng điều đó là phần không thể thiếu của tình cảm chân thành."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "2.0"
+  }
+}

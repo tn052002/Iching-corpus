@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm đúng việc thay vì chạy theo sự công nhận",
+    "coreMeaning": "Trong công việc, sự ngay thẳng thể hiện ở việc nhận đúng trách nhiệm, nói rõ điều mình biết và làm đến nơi phần đã cam kết. Hãy dựa vào tiêu chuẩn nghề nghiệp và thực tế công việc, không uốn cách làm chỉ để được chú ý hoặc giữ một hình ảnh. Kết quả chưa thuận lợi không tự động biến một lựa chọn đúng thành sai.",
+    "shadow": "Làm đúng không bảo đảm bạn luôn được ghi nhận, tránh được trở ngại hay được người khác đối xử công bằng. Nếu xem mỗi kết quả xấu là bằng chứng mình kém cỏi, bạn dễ tự trách hoặc vội đổi nguyên tắc. Ngược lại, ý định tốt cũng không miễn cho bạn trách nhiệm nhìn lại cách làm.",
+    "distilledWisdom": "Giữ chuẩn nghề nghiệp, nhưng để thực tế sửa cách bạn thực hiện."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận việc khi trách nhiệm và thẩm quyền đã rõ",
+      "interpretation": "Khi mục đích chính đáng, phạm vi công việc rõ và bạn đủ khả năng chịu trách nhiệm, đừng đòi một lời bảo đảm rằng mình sẽ thành công hay được ghi công. Tính toán quá mức để loại bỏ mọi bất định có thể làm bạn bỏ lỡ lúc cần hành động thẳng thắn."
+    },
+    {
+      "position": 2,
+      "title": "Chú tâm vào chất lượng, đừng chỉ nhắm chức vị",
+      "interpretation": "Nếu mọi việc chỉ đáng làm khi đem lại lời khen, chức danh hoặc cơ hội thăng tiến, chất lượng sẽ bị lệ thuộc vào phần thưởng trước mắt. Năng lực nghề nghiệp được gây dựng khi bạn làm tốt cả phần ít được nhìn thấy và để kết quả thực tế nói thay tham vọng."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nhận hết lỗi về một trở ngại khách quan",
+      "interpretation": "Một dự án có thể lệch vì quyết định ngoài quyền hạn, thông tin đến muộn hoặc điều kiện bất ngờ. Hãy phân biệt phần thuộc trách nhiệm của mình với phần không thể kiểm soát. Tự trách mọi thứ chỉ làm phán đoán rối thêm; phủi trách nhiệm thật cũng gây cùng một hậu quả."
+    },
+    {
+      "position": 4,
+      "title": "Giữ nguyên tắc, nhưng sẵn sàng đổi cách làm",
+      "interpretation": "Trung thực, giữ lời và tôn trọng tiêu chuẩn công việc không nên thay đổi chỉ vì kết quả trước mắt chưa thuận. Tuy vậy, kiên định không có nghĩa là bảo vệ mọi quy trình cũ. Khi hoàn cảnh đổi, hãy giữ điều chính đáng và điều chỉnh phương pháp thực hiện."
+    },
+    {
+      "position": 5,
+      "title": "Đừng biến mọi xáo trộn thành một cuộc cải tổ",
+      "interpretation": "Một giai đoạn phối hợp lúng túng hoặc hiệu suất dao động chưa chắc đòi hỏi thay người, đổi mục tiêu hay siết thêm kiểm soát. Hãy nhìn xem vấn đề đang tự ổn định hay thật sự làm hỏng trách nhiệm chung. Can thiệp vội có thể tạo thêm rối loạn mà công việc vốn không có."
+    },
+    {
+      "position": 6,
+      "title": "Ý tốt không cho bạn quyền quyết định thay người khác",
+      "interpretation": "Bạn có thể muốn cứu một dự án hoặc giúp đồng nghiệp nhưng lại can thiệp khi chưa có thẩm quyền hay sự đồng thuận. Khi điều kiện đã đổi, tiếp tục thúc ép dưới danh nghĩa tận tâm chỉ làm trách nhiệm thêm lẫn lộn. Sự chân thành cần đi cùng hiểu biết về giới hạn vai trò."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "2.0"
+  }
+}

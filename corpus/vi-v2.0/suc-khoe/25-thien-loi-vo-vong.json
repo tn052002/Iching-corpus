@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sống đúng sức mình, không cưỡng ép một trạng thái",
+    "coreMeaning": "Chăm sóc sức khỏe bắt đầu từ việc thành thật với mức tải, nhu cầu nghỉ ngơi và nếp sống mình thực sự duy trì được. Hãy đặt sự đều đặn lên trước ham muốn thấy kết quả ngay. Một ngày mệt hay một giai đoạn dao động không tự chứng minh bạn đã làm sai; cơ thể không vận hành theo mọi kỳ vọng của ý chí.",
+    "shadow": "Mong muốn kiểm soát cơ thể dễ khiến bạn đổi nếp liên tục, tự trách khi trạng thái không như ý hoặc cố chịu để chứng minh mình đủ mạnh. Ngược lại, ý niệm để mọi việc tự nhiên cũng có thể bị dùng để xem nhẹ dấu hiệu đáng lo. Quẻ không thay thế việc chăm sóc chuyên môn phù hợp.",
+    "distilledWisdom": "Giữ nếp sống thực tế và đừng dùng ý chí để phủ nhận giới hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu từ nhu cầu thật của cơ thể",
+      "interpretation": "Khi đã nhận ra mình cần điều chỉnh nhịp ngủ, nghỉ, vận động hoặc mức tải, đừng chờ một kế hoạch hoàn hảo mới bắt đầu. Chọn nếp phù hợp với khả năng hiện tại và theo dõi điều mình thực sự duy trì được. Mục tiêu là sống ngay thẳng với giới hạn, không ép một kết quả nhanh."
+    },
+    {
+      "position": 2,
+      "title": "Duy trì nếp tốt, đừng chỉ săn kết quả nhanh",
+      "interpretation": "Nếu mọi bữa ăn, giờ nghỉ hay lần vận động chỉ có giá trị khi tạo thay đổi nhìn thấy ngay, bạn dễ bỏ nếp trước khi nó kịp ổn định. Sự đều đặn cho biết điều gì phù hợp hơn cảm giác thắng thua từng ngày. Chăm sóc không phải một cuộc mặc cả với cơ thể."
+    },
+    {
+      "position": 3,
+      "title": "Đừng biến mọi dao động thành lỗi của bản thân",
+      "interpretation": "Trạng thái thể chất và tinh thần có thể thay đổi vì nhiều điều ngoài khả năng kiểm soát trực tiếp. Hãy xem lại mức tải và nếp sinh hoạt mà không kết tội chính mình. Tự trách không tạo thêm hiểu biết; nó còn dễ khiến bạn che giấu điều cần được nhìn nhận nghiêm túc."
+    },
+    {
+      "position": 4,
+      "title": "Tôn trọng giới hạn, nhưng linh hoạt đổi nhịp sống",
+      "interpretation": "Nhu cầu ngủ, nghỉ, vận động và hồi sức đáng được tôn trọng dù lịch sống thay đổi. Cách đáp ứng những nhu cầu ấy có thể cần điều chỉnh theo mức tải hiện tại. Kiên định với việc chăm sóc không có nghĩa ép cơ thể tiếp tục một nếp từng phù hợp nhưng nay không còn."
+    },
+    {
+      "position": 5,
+      "title": "Phân biệt dao động tự nhiên với điều cần lưu ý",
+      "interpretation": "Không phải một ngày xuống sức hay một nhịp sinh hoạt lệch đều cần phản ứng mạnh và đổi toàn bộ nếp sống. Tuy vậy, cũng không dùng quẻ để xem nhẹ tình trạng kéo dài, nghiêm trọng hoặc đáng lo. Sự sáng suốt nằm ở quan sát thực tế và tìm chăm sóc phù hợp khi cần."
+    },
+    {
+      "position": 6,
+      "title": "Đừng áp nếp của mình lên cơ thể người khác",
+      "interpretation": "Một cách sinh hoạt giúp bạn thấy tốt hơn chưa chắc phù hợp với người khác. Thúc ép, đánh giá hay đưa lời khuyên không được yêu cầu có thể biến sự quan tâm thành áp lực. Ý tốt không thay thế hiểu biết chuyên môn, hoàn cảnh riêng và quyền tự quyết của người đang được quan tâm."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm việc có căn cứ, không cưỡng ép thành quả",
+    "coreMeaning": "Một dự định ngay thẳng bắt đầu từ nhu cầu thật, điều kiện đang có và trách nhiệm được nói rõ. Hãy làm phần cần thiết bằng dữ kiện thay vì xây kế hoạch quanh kết quả mình muốn tin. Chuẩn bị kỹ vẫn có thể gặp trở ngại ngoài dự tính; điều đó không tự làm mục đích ban đầu sai, nhưng buộc bạn nhìn lại phương pháp.",
+    "shadow": "Khi quá muốn dự định thành công, bạn dễ thêm giả định để bảo vệ kết luận, xem mọi chậm trễ là lỗi của mình hoặc thúc người khác theo một kế hoạch họ chưa sẵn sàng. Ý định tốt không bù được điều kiện thiếu. Kiên trì mà không đọc hoàn cảnh sẽ biến thành cưỡng cầu.",
+    "distilledWisdom": "Giữ mục đích chính đáng và để thực tế sửa cách triển khai."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khởi sự khi mục đích và điều kiện cốt lõi đã rõ",
+      "interpretation": "Khi nhu cầu có thật, trách nhiệm đã phân định và bước đầu nằm trong nguồn lực hiện có, đừng kéo dài chỉ để tìm một kế hoạch không còn bất định. Hành động ngay thẳng là bắt đầu từ điều đã biết, đồng thời chừa chỗ cho thực tế sửa những giả định chưa được kiểm chứng."
+    },
+    {
+      "position": 2,
+      "title": "Làm chắc phần nền, đừng chỉ nhìn đích đến",
+      "interpretation": "Nếu mọi công việc chỉ được đánh giá bằng kết quả cuối, những phần âm thầm như kiểm chứng nhu cầu, phân trách nhiệm và giữ cam kết dễ bị xem nhẹ. Chính các phần ấy cho dự định khả năng đứng vững. Ám ảnh với thành quả khiến kế hoạch đẹp hơn trên giấy nhưng yếu hơn khi triển khai."
+    },
+    {
+      "position": 3,
+      "title": "Trở ngại bất ngờ không luôn chứng minh kế hoạch sai",
+      "interpretation": "Một quy định mới, quyết định của đối tác hoặc thay đổi ngoài phạm vi kiểm soát có thể làm dự định chậm lại. Hãy phân biệt trở ngại khách quan với giả định do mình đặt sai. Tự nhận mọi lỗi dẫn đến sửa nhầm chỗ; đổ hết cho hoàn cảnh lại ngăn kế hoạch học từ thực tế."
+    },
+    {
+      "position": 4,
+      "title": "Giữ mục đích, nhưng thay cách triển khai",
+      "interpretation": "Nhu cầu thật, giới hạn đã cam kết và lợi ích của người chịu tác động là những điều cần giữ. Tiến độ, phân công hay hình thức thực hiện có thể phải đổi khi hoàn cảnh thay đổi. Một dự định chính đáng không cần bảo vệ mọi chi tiết ban đầu để chứng minh người khởi xướng đúng."
+    },
+    {
+      "position": 5,
+      "title": "Đừng sửa lớn chỉ vì bước đầu chưa trơn tru",
+      "interpretation": "Ma sát ban đầu có thể đến từ việc người cùng làm đang học cách phối hợp hoặc quy trình cần thời gian ổn định. Hãy xem trở ngại có đụng vào nhu cầu và điều kiện cốt lõi hay không. Đổi toàn bộ kế hoạch quá sớm có thể phá phần đang hình thành đúng hướng."
+    },
+    {
+      "position": 6,
+      "title": "Đừng thúc tiếp khi điều kiện đã đổi",
+      "interpretation": "Bạn có thể chân thành tin dự định sẽ đem lại điều tốt nhưng vẫn gây áp lực lên người chưa đồng thuận hoặc nguồn lực không còn đủ. Khi hoàn cảnh bác bỏ giả định cốt lõi, ý chí không thể thay thế điều kiện. Biết dừng can thiệp cũng là giữ cho mục đích khỏi bị biến dạng."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.json",
+    "reflectionQuestionId": 25,
+    "editorialVersion": "2.0"
+  }
+}
