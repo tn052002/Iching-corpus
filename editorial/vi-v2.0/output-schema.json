@@ -1,0 +1,130 @@
+{
+  "type": "object",
+  "required": [
+    "number",
+    "name",
+    "shortName",
+    "chineseName",
+    "domain",
+    "locale",
+    "editorial",
+    "lineReadings",
+    "source"
+  ],
+  "properties": {
+    "number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64
+    },
+    "name": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "shortName": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "chineseName": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "domain": {
+      "enum": [
+        "cong-danh",
+        "tien-tai",
+        "tinh-duyen",
+        "gia-dao",
+        "suc-khoe",
+        "hoc-hanh",
+        "muu-su",
+        "xuat-hanh"
+      ]
+    },
+    "locale": {
+      "const": "vi"
+    },
+    "editorial": {
+      "type": "object",
+      "required": [
+        "title",
+        "coreMeaning",
+        "shadow",
+        "distilledWisdom"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "coreMeaning": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "shadow": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "distilledWisdom": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "lineReadings": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "position",
+          "title",
+          "interpretation"
+        ],
+        "properties": {
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          },
+          "title": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "interpretation": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "file",
+        "reflectionQuestionId",
+        "editorialVersion"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "reflectionQuestionId": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64
+        },
+        "editorialVersion": {
+          "const": "2.0"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
