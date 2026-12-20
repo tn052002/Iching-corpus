@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thừa nhận chưa biết là lúc việc học thật sự bắt đầu",
+    "coreMeaning": "Người học không yếu đi khi gặp điều mình chưa hiểu. Điểm khởi đầu đúng là gọi được lỗ hổng, chấp nhận phản hồi và luyện tập có kỷ luật cho đến khi tự làm được. Thầy, tài liệu và bạn học chỉ mở đường; việc trưởng thành diễn ra khi bạn dần chịu trách nhiệm cho câu hỏi, sai sót và cách sửa của chính mình.",
+    "shadow": "Sợ lộ sự non nớt dễ khiến bạn giấu câu hỏi, học thuộc câu trả lời hoặc chỉ tìm người xác nhận điều đã tin. Ham chứng chỉ, điểm số hay vẻ thông thạo cũng có thể làm mục tiêu học bị lệch. Khi bảo vệ hình ảnh quan trọng hơn hiểu biết, thời gian bỏ ra nhiều nhưng khả năng tự học không lớn lên.",
+    "distilledWisdom": "Học sâu bắt đầu khi bạn thôi giả vờ biết và chịu trách nhiệm cho phần chưa biết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kỷ luật học tập phải giúp sửa lỗi tận gốc",
+      "interpretation": "Lịch học, bài luyện và yêu cầu rõ ràng tạo khung để bạn nhận ra lỗi rồi làm lại tốt hơn. Nếu sai một lần đã bị làm nhục hoặc tự kết tội mình kém cỏi, nỗi sợ sẽ thay chỗ cho hiểu biết. Kỷ luật đúng làm năng lực tự sửa tăng lên, không làm người học chỉ biết phục tùng."
+    },
+    {
+      "position": 2,
+      "title": "Nâng đỡ người mới nhưng đừng học thay họ",
+      "interpretation": "Một người hướng dẫn tốt không đòi người mới hiểu ngay, cũng không cho sẵn mọi câu trả lời. Họ chia thử thách thành phần vừa sức, phản hồi rõ và để người học tự chịu trách nhiệm cho bước tiếp theo. Bao dung có giá trị khi nó tạo khả năng tự học thay vì kéo dài sự phụ thuộc."
+    },
+    {
+      "position": 3,
+      "title": "Đừng học chỉ vì bị hấp dẫn bởi danh vị",
+      "interpretation": "Một chứng chỉ, người nổi tiếng hoặc lời hứa tiến nhanh có thể làm bạn chọn lộ trình trước khi hiểu mình cần học gì. Khi danh vị trở thành mục tiêu, bạn dễ giao quyền đánh giá năng lực cho vẻ ngoài. Việc học đáng theo phải làm hiểu biết và khả năng thực hành cùng lớn lên."
+    },
+    {
+      "position": 4,
+      "title": "Khép mình trước phản hồi khiến lỗ hổng ở lại",
+      "interpretation": "Bạn có thể dành nhiều thời gian học nhưng vẫn mắc kẹt nếu mọi góp ý trái với cách hiểu cũ đều bị bác bỏ. Không ai chỉ ra được điểm mù cho người chỉ muốn nghe mình đã đúng. Mở lại giả định và thử cách giải thích khác là điều kiện để kiến thức tiếp tục phát triển."
+    },
+    {
+      "position": 5,
+      "title": "Người học giỏi vẫn nói được mình chưa hiểu",
+      "interpretation": "Kinh nghiệm và thành tích không làm mọi lỗ hổng biến mất. Khả năng hỏi một câu cơ bản, sửa một lập luận hoặc học từ người ít tuổi hơn cho thấy bạn đặt sự hiểu đúng cao hơn thể diện. Sự khiêm nhường giữ việc học sống động ngay cả khi người khác đã xem bạn là người biết."
+    },
+    {
+      "position": 6,
+      "title": "Sửa điều sai mà không tấn công người mắc lỗi",
+      "interpretation": "Một hiểu lầm nguy hiểm hoặc hành vi gian dối cần được chặn và chịu hậu quả rõ ràng. Nhưng đồng nhất người học với lỗi của họ khiến sự sửa sai biến thành trừng phạt. Hãy nghiêm với điều làm hỏng hiểu biết, đồng thời giữ cơ hội để người mắc lỗi nhận ra, chịu trách nhiệm và học lại."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "2.0"
+  }
+}

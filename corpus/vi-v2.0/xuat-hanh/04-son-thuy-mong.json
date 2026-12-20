@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đến nơi lạ với sự khiêm nhường của người đang học",
+    "coreMeaning": "Đi xa, chuyển chỗ ở hay bắt đầu tại nơi mới đặt bạn trước những quy tắc, nhịp sống và giới hạn mình chưa hiểu. Sự non kinh nghiệm không đáng xấu hổ; nguy hiểm nằm ở việc tưởng mình đã biết đủ. Hỏi người hiểu địa bàn, quan sát cách nơi ấy vận hành và giữ quyền tự xét giúp bạn hòa nhập mà không đánh mất phương hướng.",
+    "shadow": "Hình ảnh hấp dẫn về nơi đến dễ khiến bạn bỏ qua thông tin trái ý, còn nỗi sợ trông vụng về khiến bạn ngại hỏi những điều căn bản. Nếu cứ áp nếp cũ lên môi trường mới, mỗi va chạm sẽ bị hiểu như lỗi của nơi ấy. Kiêu hãnh có thể làm người đi xa cô lập trước khi thật sự hiểu mình đang ở đâu.",
+    "distilledWisdom": "Nơi mới không đòi bạn biết hết; nó đòi bạn chịu học trước khi phán đoán."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kỷ luật hành trình phải giúp bạn thích nghi tốt hơn",
+      "interpretation": "Giờ giấc, giấy tờ, quy định và giới hạn tại nơi đến cần được tôn trọng để hành trình có nền. Nhưng ép mình theo một lịch cứng chỉ để chứng minh bản lĩnh dễ làm bạn kiệt sức và che mất điều cần điều chỉnh. Kỷ luật đúng tạo khả năng học từ thực tế, không biến chuyến đi thành hình phạt."
+    },
+    {
+      "position": 2,
+      "title": "Người mới đến cần hỗ trợ nhưng vẫn phải tự xoay xở",
+      "interpretation": "Một đầu mối tại chỗ có thể giải thích nếp sống, chỉ đường và giúp bạn tránh lỗi ban đầu. Sự hỗ trợ tốt dần trao lại quyền chủ động thay vì quyết thay mọi việc. Hòa nhập trưởng thành khi bạn nhận chỉ dẫn, chịu trách nhiệm cho lựa chọn và từng bước tự đứng được ở nơi mới."
+    },
+    {
+      "position": 3,
+      "title": "Vẻ hấp dẫn của nơi đến không thay được hiểu biết",
+      "interpretation": "Danh tiếng, cơ hội hoặc cảm giác được bắt đầu lại có thể khiến bạn cam kết trước khi hiểu điều kiện sống và sự lệ thuộc đi kèm. Nếu mong muốn đến đó làm bạn ngại kiểm chứng, quyền chọn đường đang bị trao cho một hình ảnh. Nơi đáng đến phải chịu được cái nhìn tỉnh táo."
+    },
+    {
+      "position": 4,
+      "title": "Mang nguyên cách cũ sang nơi mới sẽ làm bạn mắc kẹt",
+      "interpretation": "Một thói quen từng hữu ích ở nơi quen có thể trở nên vụng về trong môi trường khác. Nếu mọi góp ý địa phương đều bị gạt vì trái với điều bạn đã biết, kinh nghiệm sẽ ngăn hòa nhập. Không ai giúp được người đi xa chỉ muốn nơi mới vận hành giống hệt nơi cũ."
+    },
+    {
+      "position": 5,
+      "title": "Dám hỏi điều căn bản giúp bạn đứng vững sớm hơn",
+      "interpretation": "Không hiểu một quy ước, tuyến đi hay cách sinh hoạt là điều bình thường khi mới đến. Hỏi rõ và sửa phán đoán sau trải nghiệm thực tế giúp bạn bớt phụ thuộc vào tưởng tượng. Sự khiêm nhường không làm người lữ hành nhỏ đi; nó biến điều xa lạ thành hiểu biết có thể dùng được."
+    },
+    {
+      "position": 6,
+      "title": "Ngăn rủi ro rõ ràng mà không kiểm soát cả hành trình",
+      "interpretation": "Một vi phạm giới hạn hoặc cách đi đang gây tổn hại cần được dừng và xử lý nghiêm túc. Nhưng cấm đoán mọi lựa chọn khác chỉ vì sợ sai khiến người đi không học được cách tự chịu trách nhiệm. Sự bảo vệ đúng chặn điều gây hại, không biến thận trọng thành giam giữ."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Chưa hiểu cơ thể thì đừng vội kết luận thay nó",
+    "coreMeaning": "Có lúc bạn chưa biết một nhịp sống, mức dùng sức hay cách nghỉ nào thực sự phù hợp. Sự chưa rõ ấy cần được thừa nhận thay vì lấp bằng suy đoán. Quan sát điều diễn ra trong đời sống thật, học từ nguồn đáng tin và tìm hỗ trợ phù hợp khi cần giúp bạn hiểu giới hạn của mình mà không biến việc chăm sóc thành cuộc chạy theo câu trả lời nhanh.",
+    "shadow": "Nhu cầu kiểm soát dễ khiến bạn bám vào một lời giải nghe chắc chắn, chỉ chọn thông tin hợp niềm tin cũ hoặc ép mình theo nếp quá khắc nghiệt. Ngược lại, xấu hổ vì chưa hiểu có thể khiến dấu hiệu cần chú ý bị bỏ qua. Khi cái tôi quyết định trước, dữ kiện từ chính đời sống không còn chỗ lên tiếng.",
+    "distilledWisdom": "Biết sức bắt đầu bằng việc phân biệt điều đang quan sát với điều mình chỉ suy đoán."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp sống đều đặn phải nuôi hiểu biết, không nuôi tội lỗi",
+      "interpretation": "Một giờ nghỉ, mức vận động hay nhịp sinh hoạt chỉ có ích khi giúp bạn nhận ra điều gì hỗ trợ đời sống hằng ngày. Nếu mỗi lần lệch nếp đều dẫn đến tự phạt và cố bù quá mức, kỷ luật sẽ làm bạn sợ quan sát trung thực. Sự đều đặn cần tạo khả năng điều chỉnh, không tạo ám ảnh hoàn hảo."
+    },
+    {
+      "position": 2,
+      "title": "Cho mình thời gian thích nghi nhưng vẫn nhìn vào thực tế",
+      "interpretation": "Một thay đổi trong nếp sống không cần được làm hoàn hảo ngay từ đầu. Bao dung giúp bạn học từ những ngày chưa ổn, nhưng không có nghĩa bỏ qua việc nếp ấy liên tục gây quá tải hoặc không thể duy trì. Kỳ vọng vừa sức và phản hồi thật giúp sự chăm sóc trưởng thành theo đời sống."
+    },
+    {
+      "position": 3,
+      "title": "Lời hứa hấp dẫn dễ làm bạn bỏ quên giới hạn",
+      "interpretation": "Một hình ảnh lý tưởng, phương pháp đang được ca ngợi hoặc người có sức ảnh hưởng có thể khiến bạn làm theo trước khi hiểu điều đó đòi hỏi gì. Khi mong muốn thay đổi nhanh lấn át quyền tự xét, bạn dễ ép mình vào một nhịp không phù hợp. Sức hút không thay được căn cứ."
+    },
+    {
+      "position": 4,
+      "title": "Thói quen cũ không đúng mãi chỉ vì từng hữu ích",
+      "interpretation": "Mức dùng sức và nhu cầu nghỉ có thể đổi theo hoàn cảnh. Nếu bạn gạt bỏ mọi tín hiệu mới để bảo vệ nếp từng quen, kinh nghiệm cũ sẽ che mất điều đang thực sự diễn ra. Giữ khả năng học lại giúp bạn điều chỉnh sớm hơn thay vì mắc kẹt trong một tiêu chuẩn đã lỗi thời."
+    },
+    {
+      "position": 5,
+      "title": "Khiêm nhường giúp bạn nhận ra điều mình chưa hiểu",
+      "interpretation": "Không phải thay đổi nào về thể chất, tinh thần hay sức chịu đựng cũng có thể tự giải thích ngay. Thừa nhận giới hạn hiểu biết giúp bạn tránh gán nhãn vội và tìm nguồn hỗ trợ phù hợp khi cần. Sự trưởng thành nằm ở cách tiếp nhận thông tin mới, không ở việc luôn có sẵn câu trả lời."
+    },
+    {
+      "position": 6,
+      "title": "Dừng điều gây hại mà không biến cơ thể thành kẻ thù",
+      "interpretation": "Một nếp sinh hoạt liên tục làm đời sống thêm kiệt quệ hoặc mất cân bằng cần được xem lại và đặt giới hạn. Nhưng trừng phạt bản thân vì không đạt một chuẩn cứng nhắc chỉ tạo thêm tổn hại. Mục tiêu là ngăn điều bất lợi và hiểu nhu cầu thật, không thắng một cuộc chiến với chính mình."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "2.0"
+  }
+}

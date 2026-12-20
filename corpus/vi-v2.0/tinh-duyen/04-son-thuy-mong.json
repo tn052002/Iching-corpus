@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng lấy phỏng đoán thay cho hiểu biết về nhau",
+    "coreMeaning": "Trong tình cảm, gần gũi không có nghĩa bạn đã hiểu hết nhu cầu, giới hạn và ý định của người kia. Khi chưa rõ, sự trưởng thành nằm ở việc hỏi, lắng nghe và để hành động thực tế sửa lại điều mình tưởng. Một mối quan hệ có khả năng lớn lên khi cả hai được phép chưa biết, nhưng không dùng sự chưa biết để né trách nhiệm.",
+    "shadow": "Khao khát được chọn dễ khiến bạn diễn giải sức hút thành cam kết, còn nhu cầu bảo vệ cái tôi khiến bạn chỉ nghe điều xác nhận câu chuyện mình muốn tin. Nếu một người luôn phải đoán và người kia luôn tránh làm rõ, sự mơ hồ sẽ nuôi lệ thuộc. Tình cảm không thể trưởng thành trên hiểu lầm được giữ có chủ ý.",
+    "distilledWisdom": "Yêu không làm bạn biết hết; nó đòi hai người đủ thật để hiểu thêm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giới hạn rõ giúp hai người học cách tôn trọng",
+      "interpretation": "Một ranh giới chỉ có ý nghĩa khi cả hai hiểu điều gì không được vượt qua và vì sao. Im lặng chịu đựng rồi trừng phạt nhau không dạy được sự tôn trọng. Sự nghiêm túc trong tình cảm cần giúp hành vi được sửa, lòng tin được kiểm chứng và mỗi người vẫn giữ được phẩm giá."
+    },
+    {
+      "position": 2,
+      "title": "Bao dung không có nghĩa gánh phần trưởng thành của nhau",
+      "interpretation": "Một người có thể cần thời gian để học cách nói thật, giữ lời hoặc xử lý bất đồng. Sự nâng đỡ phù hợp cho họ cơ hội thay đổi nhưng vẫn giữ kỳ vọng và trách nhiệm rõ ràng. Làm thay, bào chữa mãi hoặc chấp nhận tổn thương lặp lại không giúp tình yêu trưởng thành."
+    },
+    {
+      "position": 3,
+      "title": "Sức hút mạnh không phải nền cho một cam kết",
+      "interpretation": "Địa vị, sự chú ý hoặc cảm giác được cứu khỏi cô đơn có thể khiến bạn trao quyền lựa chọn quá sớm. Khi hấp dẫn làm mình bỏ qua điều chưa rõ và giới hạn của chính mình, tình cảm dễ biến thành lệ thuộc. Hãy giữ khả năng tự xét trước khi đặt một cam kết lớn."
+    },
+    {
+      "position": 4,
+      "title": "Câu chuyện đóng sẵn khiến hai người không còn gặp nhau",
+      "interpretation": "Nếu bạn đã quyết người kia luôn ích kỷ, luôn đúng hoặc chắc chắn sẽ thay đổi, mọi lời họ nói chỉ bị ép vào kết luận có sẵn. Sự khép kín ấy giữ quan hệ trong hiểu lầm. Không ai có thể làm rõ mình với một người chỉ muốn bảo vệ câu chuyện cũ."
+    },
+    {
+      "position": 5,
+      "title": "Nhận mình đã hiểu sai mở lại đường gần gũi",
+      "interpretation": "Thừa nhận một phán đoán sai không làm bạn yếu đi; nó cho thấy sự thật quan trọng hơn việc thắng trong bất đồng. Khi bạn đủ khiêm nhường để nghe điều không hợp kỳ vọng, người kia có cơ hội được nhìn đúng hơn. Lòng tin sâu lên từ khả năng sửa hiểu lầm, không từ vẻ hoàn hảo."
+    },
+    {
+      "position": 6,
+      "title": "Ngăn tổn hại nhưng đừng biến bất đồng thành tội lỗi",
+      "interpretation": "Hành vi xúc phạm, ép buộc hoặc vượt ranh giới cần được gọi đúng và dừng lại. Nhưng dùng im lặng, nhục mạ hay đe dọa để buộc người kia đồng ý chỉ lặp lại điều gây hại dưới tên gọi khác. Bảo vệ mối quan hệ bắt đầu bằng giới hạn sáng rõ, không bằng trừng phạt."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.json",
+    "reflectionQuestionId": 4,
+    "editorialVersion": "2.0"
+  }
+}
