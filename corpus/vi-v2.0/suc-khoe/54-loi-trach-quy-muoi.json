@@ -1,0 +1,23 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng để mục tiêu đẹp mắt chạy trước sức mình",
+    "coreMeaning": "Một nếp sinh hoạt mới hoặc mục tiêu thể chất hấp dẫn dễ khiến bạn tăng nhịp trước khi hiểu khả năng duy trì. Điều đáng xét không chỉ là cảm giác hào hứng ban đầu, mà còn là mức gắng sức, thời gian nghỉ và cách nhịp mới đi vào đời sống thật. Bắt đầu trong giới hạn rõ thường bền hơn cố đạt hình ảnh mong muốn thật nhanh.",
+    "shadow": "Mong muốn thay đổi nhanh dễ khiến bạn xem nhẹ mệt mỏi, so mình với người khác hoặc giữ một lịch sinh hoạt không còn phù hợp chỉ vì đã công bố mục tiêu. Khi vẻ ngoài tiến bộ quan trọng hơn khả năng hồi sức, kỷ luật có thể biến thành sức ép tự đặt lên mình.",
+    "distilledWisdom": "Một nếp sống chỉ có ý nghĩa khi sức của bạn còn đủ để duy trì nó."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Bắt đầu trong giới hạn vẫn tạo thay đổi thật", "interpretation": "Một mức vận động, nghỉ ngơi hoặc điều chỉnh nhịp sống còn nhỏ vẫn đáng làm nếu bạn duy trì được. Đừng xem nhẹ phần vừa sức chỉ vì nó chưa tạo cảm giác bứt phá. Hiểu cách cơ thể và tinh thần đáp ứng trong đời sống thật giúp bạn xây nền mà không phải chứng minh điều gì."},
+    {"position": 2, "title": "Chưa hiểu mức đáp ứng, đừng tăng thêm sức ép", "interpretation": "Khi một nếp mới chưa đi qua đủ ngày thường, bạn chưa biết nó ảnh hưởng thế nào đến ngủ, nghỉ và khả năng làm việc. Giữ cường độ trong giới hạn mình quan sát được giúp tránh biến hào hứng thành quá tải. Phần chưa rõ cần được nhìn nhận, không cần lấp bằng cố gắng."},
+    {"position": 3, "title": "Đừng ép mình theo một chuẩn không phù hợp", "interpretation": "Nóng lòng đạt một hình ảnh mong muốn dễ khiến bạn chạy theo nhịp của người khác hoặc xem mọi giới hạn là yếu đuối. Một chuẩn buộc bạn liên tục bỏ qua nhu cầu nghỉ đã không còn phục vụ đời sống. Chăm sóc mình cần sự phù hợp, không cần thắng một cuộc so sánh."},
+    {"position": 4, "title": "Cho nhịp mới thời gian để đi vào đời sống", "interpretation": "Áp lực phải thay đổi ngay dễ dẫn đến việc sửa toàn bộ lịch sinh hoạt trong một lần. Chờ để quan sát mức gắng sức, khả năng hồi sức và những việc khác bị ảnh hưởng giúp bạn chọn nhịp thực tế hơn. Chậm lại có giá trị khi nó làm lựa chọn rõ và bền hơn."},
+    {"position": 5, "title": "Cảm giác vững quan trọng hơn hình ảnh khỏe khoắn", "interpretation": "Một lịch trình đẹp, con số nổi bật hay vẻ ngoài năng động không nói hết cách bạn đang dùng sức. Điều đáng giữ là nhịp cho phép công việc, quan hệ và nghỉ ngơi cùng tồn tại mà không liên tục kéo bạn quá giới hạn. Sự vừa sức bên trong quan trọng hơn màn trình diễn bên ngoài."},
+    {"position": 6, "title": "Nghi thức chăm sóc không thay được việc nghỉ thật", "interpretation": "Theo dõi, lên lịch hoặc mua thêm công cụ dễ tạo cảm giác mình đang chăm sóc bản thân. Nhưng nếu thời gian ngủ, nghỉ và giảm sức ép vẫn bị lấy mất, hình thức ấy chưa chạm vào nhu cầu cốt lõi. Một nếp sống có thực chất phải xuất hiện trong cách bạn thật sự dùng thời gian và sức lực."}
+  ],
+  "source": {"file": "54-loi-trach-quy-muoi.json", "reflectionQuestionId": 54, "editorialVersion": "2.0"}
+}

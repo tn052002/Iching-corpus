@@ -1,0 +1,23 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng rời nơi quen khi chỗ đứng mới còn mơ hồ",
+    "coreMeaning": "Một điểm đến hấp dẫn hoặc cơ hội chuyển chỗ ở dễ thúc bạn lên đường trước khi hiểu mình sẽ sống, làm việc và dựa vào đâu. Sự mới mẻ có thể mở lối, nhưng chỗ ở, nghĩa vụ, nguồn lực và khả năng hòa nhập mới quyết định bạn có đứng được ở nơi đến. Đi trong phạm vi còn khiêm tốn vẫn tốt nếu quyền lựa chọn được giữ.",
+    "shadow": "Mong muốn đổi cảnh nhanh dễ khiến bạn xem nhẹ điều kiện ở nơi mới, phụ thuộc vào lời hứa hoặc chấp nhận một chỗ đứng không phù hợp chỉ để được đi. Khi hành trình trở thành cách chứng minh mình đã chọn đúng, hình ảnh về điểm đến có thể che mất đời sống thực tế.",
+    "distilledWisdom": "Nơi mới chỉ đáng đến khi bạn hiểu mình sẽ sống thế nào và còn quyền đổi hướng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Một bước đi ngắn vẫn giúp hiểu nơi mới", "interpretation": "Bạn không cần chuyển toàn bộ đời sống ngay mới biết một nơi có phù hợp hay không. Một chuyến đi giới hạn hoặc thời gian tìm hiểu rõ mục đích có thể cho thấy nếp sống, chi phí và khả năng tự lo. Bước nhỏ giữ được quyền lựa chọn trong khi thực tế dần hiện ra."},
+    {"position": 2, "title": "Chưa hiểu điểm đến, hãy giữ đường lựa chọn", "interpretation": "Thông tin ban đầu thường không cho thấy hết chỗ ở, quan hệ, nghĩa vụ và những khác biệt trong đời sống thường ngày. Khi bức tranh còn thiếu, đừng buộc toàn bộ nguồn lực vào một lộ trình duy nhất. Giữ khả năng điều chỉnh giúp bạn học nơi mới mà không phải giả vờ đã chắc chắn."},
+    {"position": 3, "title": "Đừng đổi nơi bằng cách nhận mọi bất lợi", "interpretation": "Nóng lòng rời đi dễ khiến bạn chấp nhận chỗ ở, điều kiện hoặc sự lệ thuộc mà bình thường mình không đồng ý. Một điểm đến đạt được bằng cách bỏ hết giới hạn sẽ làm khả năng hòa nhập yếu đi ngay từ đầu. Chuyển nơi cần một chỗ đứng phù hợp, không chỉ cần khoảng cách với nơi cũ."},
+    {"position": 4, "title": "Chậm lên đường còn hơn đến nơi chưa sẵn sàng", "interpretation": "Áp lực từ lịch trình hoặc kỳ vọng xung quanh có thể biến ngày đi thành mục tiêu quan trọng hơn điều kiện sống. Dành thêm thời gian thu xếp nghĩa vụ, tìm hiểu nơi ở và chuẩn bị khả năng tự lo giúp hành trình có nền hơn. Chờ đợi hữu ích khi nó phục vụ sự rõ ràng."},
+    {"position": 5, "title": "Nếp sống phù hợp quý hơn điểm đến hào nhoáng", "interpretation": "Một nơi nổi bật chưa chắc cho bạn chỗ đứng tốt bằng nơi ít gây ấn tượng nhưng phù hợp với nhu cầu và nguồn lực. Giá trị của việc chuyển nơi nằm ở đời sống có thể xây tại đó, không chỉ ở hình ảnh kể lại. Sự hòa nhập bền thường bắt đầu từ những điều bình dị."},
+    {"position": 6, "title": "Tấm vé không thay được chỗ đứng thực tế", "interpretation": "Vé đi, giấy tờ hoặc một địa chỉ mới chỉ xác nhận hình thức của việc rời chỗ. Nếu nơi ở, nguồn lực và quan hệ cần thiết không có thực, hành trình vẫn thiếu phần cốt lõi. Xuất hành không kết thúc ở lúc đến nơi; nó cần khả năng sống và thích nghi trong hoàn cảnh mới."}
+  ],
+  "source": {"file": "54-loi-trach-quy-muoi.json", "reflectionQuestionId": 54, "editorialVersion": "2.0"}
+}

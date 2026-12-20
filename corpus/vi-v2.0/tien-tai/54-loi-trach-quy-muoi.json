@@ -1,0 +1,23 @@
+{
+  "number": 54,
+  "name": "Lôi Trạch Quy Muội",
+  "shortName": "Quy Muội",
+  "chineseName": "歸妹",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng nhận khoản tiền trước khi hiểu nghĩa vụ đi kèm",
+    "coreMeaning": "Một nguồn thu mới hoặc lời đề nghị có con số hấp dẫn dễ thúc bạn nhận lời ngay. Giá trị thật còn nằm ở điều kiện thanh toán, chi phí phải gánh, quyền xoay xở và phần trách nhiệm kéo dài sau khi tiền đã nhận. Khoản thu nhỏ nhưng điều khoản rõ có thể hữu ích hơn một con số lớn đặt bạn vào thế lệ thuộc.",
+    "shadow": "Nhu cầu có tiền nhanh dễ làm bạn chỉ nhìn số tiền trước mắt và bỏ qua nghĩa vụ phía sau. Khi đã cam kết, bạn có thể phải chấp nhận điều kiện bất lợi hơn chỉ để giữ một nguồn thu chưa chắc phù hợp với khả năng và giới hạn của mình.",
+    "distilledWisdom": "Tiền chỉ thực sự có giá trị khi nghĩa vụ đi kèm vẫn nằm trong khả năng gánh vác."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Nguồn thu nhỏ vẫn có thể tạo nền vững", "interpretation": "Một khoản thu còn khiêm tốn không đáng xem thường nếu điều kiện rõ và công sức bỏ ra tương xứng. Làm tốt phần việc vừa sức giúp bạn hiểu dòng tiền, chi phí và khả năng duy trì của mình. Nền tài chính được gây dựng từ những cam kết có thể thực hiện, không chỉ từ con số gây ấn tượng."},
+    {"position": 2, "title": "Điều khoản chưa rõ, đừng buộc tiền vào cam kết mới", "interpretation": "Khi chưa biết đầy đủ thời hạn trả tiền, chi phí phát sinh hoặc quyền thay đổi thỏa thuận, bạn chưa nhìn thấy toàn bộ giá trị của khoản thu. Giữ các nghĩa vụ mới ở mức mình còn xoay xở được giúp bảo vệ lựa chọn. Con số hứa hẹn không thay thế cho điều kiện có thể kiểm chứng."},
+    {"position": 3, "title": "Đừng vì cần tiền mà nhận mọi điều kiện", "interpretation": "Nóng lòng có thêm thu nhập dễ khiến bạn chấp nhận giá quá thấp, nghĩa vụ quá rộng hoặc thời hạn vượt sức. Một thỏa thuận đạt được bằng cách bỏ hết giới hạn thường làm công sức tiếp tục mất giá. Biết điều mình có thể cung cấp và điều không thể gánh là phần thiết yếu của lựa chọn tài chính."},
+    {"position": 4, "title": "Chậm chốt còn hơn mang nghĩa vụ chưa hiểu", "interpretation": "Áp lực phải nắm lấy khoản tiền ngay dễ biến sự gấp gáp của người khác thành quyết định của bạn. Dành thời gian làm rõ điều kiện nhận tiền, chi phí và trách nhiệm sau đó giúp bạn biết khoản thu có thực sự phù hợp. Chờ đợi chỉ hữu ích khi dùng để thấy rõ cam kết."},
+    {"position": 5, "title": "Giá trị thực quan trọng hơn con số gây chú ý", "interpretation": "Một khoản tiền lớn trên giấy chưa chắc để lại nhiều quyền xoay xở nếu chi phí, thời gian và nghĩa vụ cũng tăng theo. Hãy nhìn phần giá trị thực mình giữ được cùng khả năng duy trì nguồn thu. Sự lành mạnh của một thỏa thuận nằm ở tính tương xứng, không ở vẻ hào nhoáng của con số."},
+    {"position": 6, "title": "Thỏa thuận có tên mà tiền không có thực", "interpretation": "Hợp đồng, lời hứa hoặc danh nghĩa hợp tác không tự tạo ra thu nhập nếu điều kiện thanh toán không được thực hiện. Khi hình thức còn nguyên nhưng giá trị trao đổi đã rỗng, tiếp tục dựa vào tên gọi chỉ kéo dài sự lệch lạc. Tiền tài cần dòng giá trị thật, không cần một giao dịch chỉ đẹp trên giấy."}
+  ],
+  "source": {"file": "54-loi-trach-quy-muoi.json", "reflectionQuestionId": 54, "editorialVersion": "2.0"}
+}
