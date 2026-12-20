@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trình bày sáng rõ phải dựa trên hiểu biết thật",
+    "coreMeaning": "Ghi chép mạch lạc, lời giải có cấu trúc và cách diễn đạt dễ hiểu giúp kiến thức hiện ra rõ hơn. Hình thức học tập tốt phải phục vụ việc hiểu, luyện và kiểm chứng khả năng. Một bài làm đẹp hoặc câu trả lời trôi chảy không thay thế được nền tảng và khả năng tự giải thích.",
+    "shadow": "Bạn dễ dành nhiều công sức làm cho việc học trông chỉn chu hơn là xử lý chỗ chưa hiểu. Điểm số, lời khen hoặc cách nói tự tin có thể che lỗ hổng kiến thức, khiến phản hồi quan trọng bị xem như điều làm xấu hình ảnh.",
+    "distilledWisdom": "Cách trình bày đáng giá khi nó cho thấy điều bạn thực sự hiểu và còn chưa hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nắm ý căn bản trước khi trang trí ghi chép",
+      "interpretation": "Màu sắc, công cụ và bố cục đẹp có thể tạo hứng thú, nhưng không tự làm kiến thức trở nên vững. Khi nền tảng còn mơ hồ, hãy ưu tiên đọc, hỏi và làm bài để thấy mình hiểu đến đâu. Ghi chép chỉ nên làm phần hiểu thật dễ tìm lại hơn."
+    },
+    {
+      "position": 2,
+      "title": "Cách diễn đạt phải phục vụ điều đã hiểu",
+      "interpretation": "Một câu trả lời có cấu trúc giúp người khác theo dõi lập luận, nhưng câu chữ trôi chảy không cứu được ý sai. Hãy dùng cách trình bày để làm rõ căn cứ, bước suy nghĩ và chỗ còn thiếu. Hình thức tốt đi theo nội dung, không chạy trước việc học."
+    },
+    {
+      "position": 3,
+      "title": "Đừng học chỉ để giữ hình ảnh giỏi giang",
+      "interpretation": "Khi quen được khen, bạn dễ chọn phần mình làm đẹp hoặc né câu hỏi có thể lộ điểm yếu. Sự công nhận lúc ấy cản trở việc học thật. Dám làm bài khó, nhận phản hồi và sửa sai quan trọng hơn việc luôn xuất hiện như người đã biết."
+    },
+    {
+      "position": 4,
+      "title": "Một câu trả lời thô vẫn có thể đúng hướng",
+      "interpretation": "Người đang học có thể hiểu điều cốt lõi nhưng chưa diễn đạt trọn vẹn. Đừng đánh đồng sự vụng về với thiếu năng lực, cũng đừng nhầm lời lẽ bóng bẩy với hiểu sâu. Hãy xem lập luận, cách kiểm chứng và khả năng sửa sau phản hồi."
+    },
+    {
+      "position": 5,
+      "title": "Phản hồi ngắn nhưng đúng chỗ rất quý",
+      "interpretation": "Một nhận xét cụ thể, tài liệu vừa đủ hoặc buổi hướng dẫn giản dị có thể giúp người học tiến xa hơn lời khen trang trọng. Giá trị nằm ở việc nó chạm đúng chỗ cần hiểu và được trao bằng sự tôn trọng. Hỗ trợ học tập không cần cầu kỳ để có chiều sâu."
+    },
+    {
+      "position": 6,
+      "title": "Hiểu sâu là tự nói được bằng lời mình",
+      "interpretation": "Khi kiến thức đã thành của mình, bạn không cần mượn nhiều thuật ngữ để chứng minh. Có thể giải thích rõ, chỉ ra giới hạn và thừa nhận câu chưa trả lời được mới cho thấy độ vững. Sự giản dị ở đây là kết quả của hiểu biết, không phải lược bỏ việc học."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "2.0"
+  }
+}

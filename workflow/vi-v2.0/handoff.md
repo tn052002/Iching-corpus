@@ -1,14 +1,13 @@
-# vi-v2.0 · Bàn giao sau quẻ 21
+# vi-v2.0 · Bàn giao sau quẻ 22
 
-Đã hoàn thành Hỏa Lôi Phệ Hạp ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=21`; tiến độ 21/64. Hàng đợi vẫn bật, không có `pauseAfter`.
+Đã hoàn thành Sơn Hỏa Bí ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=22`; tiến độ 22/64. Hàng đợi vẫn bật, không có `pauseAfter`.
 
-Rà G1–G10 đạt. Trục chung là nhận diện đúng vật cản, xử lý dứt khoát theo nguyên tắc công bằng và giữ mức phản ứng tương xứng. Sáu hào giữ riêng sửa sai khi còn nhỏ; tránh xử lý quá mức; nhìn phần tích tụ phía sau vấn đề; dựa vào chứng cứ và phương pháp chính đáng; công tâm khi có quyền quyết định; và đối diện hậu quả của việc liên tục bỏ qua cảnh báo.
+Rà G1–G10 đạt. Trục chung là hình thức có giá trị khi giúp phẩm chất và sự thật được biểu hiện rõ hơn, nhưng không thể thay thế nội dung thực chất. Sáu hào giữ riêng lựa chọn giản dị phù hợp; hình thức phụ thuộc nội dung; không đổi nguyên tắc lấy tán thưởng; nhận ra thành ý dưới vẻ ngoài không quen; quý biểu hiện khiêm nhường; và trở về sự chân thực khi giá trị đã rõ.
 
-Các cặp dễ lẫn đã được tách theo tiêu chuẩn nghề/nghĩa vụ tiền, ranh giới đôi bên/quy tắc cùng vai vế trong nhà, cơ chế triển khai/điều kiện thật của việc rời nơi quen. Sức khỏe chỉ nói dữ kiện sinh hoạt có thể quan sát như ngủ, nghỉ, vận động, sức ép, khả năng duy trì và khoảng hồi sức; không suy bệnh hay hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
+Các cặp dễ lẫn đã được tách theo năng lực nghề/giá trị trao đổi, biểu lộ giữa hai người/nếp sống chung trong nhà, cơ chế triển khai/điều kiện thật tại nơi đến. Sức khỏe chỉ nói dữ kiện sinh hoạt có thể quan sát và khả năng duy trì; không suy bệnh hoặc hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
 
-Phệ Hạp được tách khỏi Tụng, Cổ và Quan: Tụng xét tranh chấp và giới hạn của việc theo đuổi đối đầu; Cổ sửa phần đã hư hỏng lâu ngày; Quan giữ kỷ luật nhìn sâu trước khi phán xét. Phệ Hạp tập trung vào vật cản đã được nhận diện và trách nhiệm xử lý đúng hành vi, đúng mức, bằng cách chính đáng. Không biến quẻ thành lời khuyên trừng phạt.
+Bí được tách khỏi Càn, Quan và Đại Hữu: Càn nhấn chủ động tạo dựng năng lực; Quan nhấn quan sát sâu trước khi phán xét; Đại Hữu xét cách dùng thành quả lớn. Bí tập trung vào quan hệ giữa hình thức và giá trị thật, không phủ nhận vẻ đẹp hoặc nghi thức khi chúng phục vụ nội dung.
 
-Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, nội dung không trùng nguyên văn và 21 kiểm thử của repo. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=22`.
+Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, nội dung không trùng nguyên văn và toàn bộ kiểm thử repo. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=23`.
 
-Tiếp theo: quẻ 22 · Sơn Hỏa Bí. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; giữ riêng trục phân biệt vẻ đẹp, hình thức và giá trị thực chất, không kéo trục xử lý sai phạm hoặc kỷ luật của Phệ Hạp sang quẻ mới. Không tự đặt mốc dừng và không sửa `corpus/vi`.
-
+Tiếp theo: quẻ 23 · Sơn Địa Bác. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; không kéo trục hình thức–thực chất của Bí sang quẻ mới. Không tự đặt mốc dừng và không sửa `corpus/vi`.

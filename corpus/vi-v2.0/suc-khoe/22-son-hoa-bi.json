@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp chăm sóc bản thân cần hợp với đời sống thật",
+    "coreMeaning": "Không gian gọn gàng, lịch sinh hoạt rõ và cách chăm sóc bản thân có chủ ý có thể giúp bạn nhận ra nhu cầu nghỉ ngơi, vận động và giảm sức ép. Hình thức có ích khi nó nâng đỡ một nhịp sống duy trì được. Vẻ khỏe khoắn hoặc con số đẹp không thay thế trải nghiệm thực của cơ thể và tinh thần.",
+    "shadow": "Chăm sóc bản thân dễ biến thành màn thể hiện kỷ luật hoặc cuộc chạy theo hình ảnh. Khi quá chú ý mình trông ra sao, bạn có thể bỏ qua mệt mỏi, ép nếp sống vượt khả năng hoặc giấu việc đang cần sự hỗ trợ phù hợp.",
+    "distilledWisdom": "Một nếp sống đẹp phải giúp bạn sống được, không buộc bạn diễn vai khỏe mạnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bắt đầu bằng nếp đơn giản có thể duy trì",
+      "interpretation": "Một lịch chăm sóc cầu kỳ dễ tạo cảm giác tiến bộ trước khi đời sống thật kịp thích nghi. Chọn vài điều căn bản phù hợp với thời gian, sức lực và nhịp hằng ngày của bạn. Giá trị nằm ở khả năng lặp lại mà không phải liên tục ép mình để giữ hình ảnh."
+    },
+    {
+      "position": 2,
+      "title": "Theo dõi phải giúp bạn hiểu nhu cầu thật",
+      "interpretation": "Lịch, ứng dụng hay con số có ích khi chúng làm rõ cách ngủ, nghỉ, vận động và sức ép đang ảnh hưởng đến ngày sống. Nếu việc ghi nhận khiến bạn chỉ chạy theo chỉ số, hình thức đã lấn át mục đích. Dữ kiện nên hỗ trợ nhận biết, không thay thế cảm nhận và hỗ trợ chuyên môn khi cần."
+    },
+    {
+      "position": 3,
+      "title": "Đừng lấy lời khen làm thước đo sức khỏe",
+      "interpretation": "Vẻ ngoài năng động hoặc sự ngưỡng mộ dành cho tính kỷ luật có thể khiến bạn cố giữ nhịp không còn phù hợp. Người khác nhìn thấy hình ảnh, còn bạn sống với mức mệt và khả năng hồi sức của mình. Đừng đổi giới hạn thực lấy sự công nhận bên ngoài."
+    },
+    {
+      "position": 4,
+      "title": "Cách chăm sóc giản dị vẫn có giá trị",
+      "interpretation": "Một nếp nghỉ ngơi bình thường, cách vận động vừa sức hoặc lời đề nghị hỗ trợ vụng về có thể không giống hình mẫu bạn từng tin. Đừng bác bỏ chỉ vì nó thiếu vẻ hấp dẫn. Điều đáng xem là mức phù hợp, khả năng duy trì và căn cứ đáng tin cậy."
+    },
+    {
+      "position": 5,
+      "title": "Chăm sóc nhỏ nhưng đều đặn đáng được trân trọng",
+      "interpretation": "Một khoảng nghỉ được bảo vệ, bữa ăn không vội hay lời hỏi han chân thành có thể thiết thực hơn một kế hoạch lớn khó giữ. Sự chăm sóc không cần phô trương mới có ý nghĩa. Điều vừa sức và đúng nhu cầu thường nói rõ thành ý hơn mức cầu kỳ."
+    },
+    {
+      "position": 6,
+      "title": "Thành thật với giới hạn là cách giữ sức",
+      "interpretation": "Khi không còn cần chứng minh mình luôn ổn, bạn dễ nói rõ hơn về mức tải, nhu cầu nghỉ và điều chưa thể gánh. Sự chân thực ấy giúp nếp sống bớt phần trình diễn. Nó cũng mở đường cho việc tìm hỗ trợ thích hợp thay vì che giấu khó khăn bằng vẻ ngoài mạnh mẽ."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cách trình bày không thay thế giá trị thật",
+    "coreMeaning": "Một sản phẩm dễ hiểu, lời chào bán rõ ràng hay cách ghi nhận khoản tiền minh bạch có thể giúp giá trị thật được nhìn thấy. Hình thức tốt làm giao dịch sáng rõ hơn, chứ không tự tạo ra giá trị. Điều đáng giữ là công dụng, mức trao đổi hợp lý và nghĩa vụ mà mỗi bên thực sự gánh.",
+    "shadow": "Vẻ ngoài sang trọng, lời hứa hấp dẫn hoặc cảm giác thành đạt dễ làm lu mờ chi phí và nghĩa vụ. Khi muốn gây ấn tượng bằng tiền, bạn có thể trả cho hình ảnh nhiều hơn giá trị nhận được hoặc che đi điều người khác cần biết.",
+    "distilledWisdom": "Tiền bạc sáng rõ khi vẻ ngoài không che khuất giá trị và nghĩa vụ thật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ưu tiên công dụng trước vẻ ngoài đắt giá",
+      "interpretation": "Khi nguồn lực còn cần dành cho phần thiết yếu, trả thêm chỉ để tạo ấn tượng dễ làm mất khả năng xoay xở. Một lựa chọn giản dị nhưng đúng nhu cầu có thể có giá trị hơn. Giá tiền và mức phô bày không tự chứng minh chất lượng hay sự phù hợp."
+    },
+    {
+      "position": 2,
+      "title": "Lời chào bán phải dựa trên giá trị có thật",
+      "interpretation": "Bao bì, câu chuyện hay cách giới thiệu chỉ hữu ích khi giúp người mua hiểu đúng điều họ nhận được. Nếu công dụng, chi phí hoặc điều kiện còn mơ hồ, hình thức hấp dẫn đang làm sai lệch quyết định. Trình bày rõ không có nghĩa thổi phồng phần chưa được chứng minh."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng tiền để duy trì hình ảnh thành công",
+      "interpretation": "Khi lời khen gắn với những gì bạn sở hữu hoặc thể hiện, chi tiêu dễ trở thành cách giữ sự công nhận. Cái giá không chỉ nằm ở khoản đã trả mà còn ở nghĩa vụ kéo dài phía sau. Hình ảnh sung túc không nên quyết định điều bạn phải gánh."
+    },
+    {
+      "position": 4,
+      "title": "Một đề nghị giản dị vẫn cần được xem kỹ",
+      "interpretation": "Điều kiện không hào nhoáng chưa chắc kém giá trị, cũng như cách trình bày bóng bẩy chưa chắc đáng tin. Hãy nhìn vào công dụng, khoản phải trả, quyền lợi và trách nhiệm của các bên. Đừng để phong cách quen thuộc thay cho việc hiểu bản chất trao đổi."
+    },
+    {
+      "position": 5,
+      "title": "Giá trị của món quà nằm ở thành ý",
+      "interpretation": "Một khoản hỗ trợ vừa sức hoặc món quà giản dị có thể thể hiện sự trân trọng đầy đủ. Phô trương vượt khả năng dễ biến thiện ý thành áp lực hoặc món nợ ngầm. Khi cho và nhận, sự rõ ràng cùng lòng thành quan trọng hơn giá trị dùng để gây ấn tượng."
+    },
+    {
+      "position": 6,
+      "title": "Minh bạch là cách trình bày thuyết phục nhất",
+      "interpretation": "Khi giá trị, chi phí và nghĩa vụ đã rõ, giao dịch không cần lời lẽ cầu kỳ để trở nên đáng tin. Nêu đúng điều có thể cung cấp và phần mỗi bên phải chịu. Sự đơn giản ở đây không phải sơ sài, mà là không dùng trang sức để che thông tin quan trọng."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.json",
+    "reflectionQuestionId": 22,
+    "editorialVersion": "2.0"
+  }
+}
