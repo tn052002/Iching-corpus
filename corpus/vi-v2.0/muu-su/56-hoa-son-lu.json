@@ -1,0 +1,23 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ dự định gọn khi nền triển khai chưa chắc",
+    "coreMeaning": "Một dự định mới có thể phải bắt đầu trong điều kiện tạm thời, với nguồn lực mượn, quyền quyết định giới hạn hoặc người cùng làm chưa hiểu nhau. Đừng lấy khí thế thay cho nền triển khai. Làm rõ phạm vi, giữ cách ứng xử đúng mực và bảo toàn những điểm tựa thiết yếu giúp kế hoạch đi qua giai đoạn xa lạ mà không đánh mất mục tiêu ban đầu.",
+    "shadow": "Nóng lòng tạo tiến triển dễ khiến bạn sa vào tranh chấp phụ, thay mọi thứ cùng lúc hoặc coi sự hỗ trợ hiện có là đương nhiên. Một thắng lợi sớm cũng có thể làm rủi ro bị xem nhẹ. Nếu dự định phá quan hệ và nguồn lực đang nâng nó lên, sự quyết liệt chỉ khiến nền triển khai mong manh hơn.",
+    "distilledWisdom": "Kế hoạch chưa có nền vững nên tiến bằng phạm vi rõ và thái độ đúng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng để tranh chấp phụ nuốt mất dự định chính", "interpretation": "Một khác biệt về cách gọi, phần việc nhỏ hoặc sự bất tiện ban đầu có thể kéo cả nhóm khỏi mục tiêu cần kiểm chứng. Nếu mọi va chạm đều biến thành cuộc đấu quyền quyết định, kế hoạch sẽ hao nguồn lực trước khi tạo giá trị. Việc nhỏ chỉ đáng theo đuổi khi nó thật sự đe dọa nguyên tắc cốt lõi."},
+    {"position": 2, "title": "Dựng điểm tựa trước khi mở rộng kế hoạch", "interpretation": "Một phạm vi đủ làm, nguồn lực đã xác nhận và người cộng tác giữ lời tạo ra chỗ đứng cho dự định mới. Điểm tựa không cần lớn, nhưng phải rõ ai quyết gì và điều gì đang sẵn có. Kế hoạch ổn định nhờ những cam kết kiểm chứng được, không nhờ cảm giác mọi người đều hào hứng."},
+    {"position": 3, "title": "Đừng phá hệ thống đang cho kế hoạch chỗ dựa", "interpretation": "Muốn làm nhanh có thể khiến bạn bỏ qua quy trình, quan hệ hoặc điều kiện của nơi đang cho dự định nguồn lực. Thay đổi mạnh trước khi hiểu giới hạn sẽ làm mất cả quyền triển khai lẫn người hỗ trợ. Một kế hoạch không thể gọi là độc lập nếu nó phủ nhận mọi thứ đang âm thầm nuôi mình."},
+    {"position": 4, "title": "Có công cụ rồi vẫn cần rõ vì sao làm", "interpretation": "Ngân sách, người tham gia hoặc phương tiện đầy đủ chưa bảo đảm dự định có mục tiêu chung và quyền quyết định phù hợp. Cảm giác bất an không tự kết luận rằng kế hoạch sai; nó đòi hỏi làm rõ khoảng cách giữa nguồn lực đang có và điều cần tạo ra. Thêm công cụ không chữa được một mục đích mơ hồ."},
+    {"position": 5, "title": "Chấp nhận hao tổn nhỏ để kiểm chứng điều lớn", "interpretation": "Một thử nghiệm giới hạn có thể tốn thời gian, công sức hoặc một phần nguồn lực để làm lộ giả định quan trọng. Cái giá ấy có ý nghĩa khi được giới hạn trước và giúp quyết định tiến, đổi hay dừng. Tiếp tục mất nguồn lực chỉ để chứng minh kế hoạch đúng không còn là kiểm chứng."},
+    {"position": 6, "title": "Đừng để thắng lợi sớm đốt mất đường lui", "interpretation": "Kết quả đầu tiên dễ khiến bạn mở rộng quá nhanh, xem nhẹ người hỗ trợ hoặc bỏ phương án dự phòng. Nếu sự tự tin làm mọi nguồn lực dồn vào một hướng chưa vững, kế hoạch sẽ không còn chỗ điều chỉnh khi điều kiện đổi. Một dự định trưởng thành giữ được cả tham vọng lẫn khả năng quay lại xem xét."}
+  ],
+  "source": {"file": "56-hoa-son-lu.json", "reflectionQuestionId": 56, "editorialVersion": "2.0"}
+}

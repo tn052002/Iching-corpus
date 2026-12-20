@@ -1,0 +1,23 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học như người mới khi nền hiểu biết chưa vững",
+    "coreMeaning": "Bước vào môn học, cách thi hoặc kỹ năng mới khiến những gì từng giúp bạn tự tin không còn đủ. Thay vì vội chứng tỏ mình bắt nhịp nhanh, hãy hiểu tiêu chuẩn, giữ phương pháp học căn bản và tìm người có thể phản hồi trung thực. Khi kiến thức chưa thành nền, sự khiêm nhường giúp bạn thích nghi mà không đánh mất khả năng tự suy xét.",
+    "shadow": "Sợ bị xem là kém dễ khiến bạn tranh luận vì lỗi nhỏ, giấu điều chưa hiểu hoặc bỏ phương pháp trước khi luyện đủ lâu. Một kết quả tốt ban đầu cũng có thể làm bạn ngừng lắng nghe. Nếu coi phản hồi và người hướng dẫn là vật cản, bạn sẽ tự phá điểm tựa đang giúp năng lực hình thành.",
+    "distilledWisdom": "Ở vùng kiến thức lạ, biết mình chưa vững là một lợi thế."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng để một lỗi nhỏ làm lệch mục tiêu học", "interpretation": "Một nhận xét khó nghe, bài làm chưa tốt hoặc quy tắc lạ dễ khiến bạn tập trung vào việc bảo vệ hình ảnh. Tranh hơn thua quanh từng lỗi làm mất thời gian dành cho điều cần hiểu. Hãy phân biệt lỗi chỉ cần sửa với khoảng kiến thức nền phải được học lại một cách nghiêm túc."},
+    {"position": 2, "title": "Giữ nếp học và người phản hồi đáng tin", "interpretation": "Tài liệu cốt lõi, thời gian học tương đối đều và người có thể chỉ đúng phần chưa hiểu tạo ra chỗ dựa trong một lĩnh vực mới. Người hướng dẫn đáng tin không học thay bạn, cũng không chỉ khen để giữ động lực. Họ giúp năng lực được kiểm chứng thay vì chỉ tạo cảm giác tiến bộ."},
+    {"position": 3, "title": "Đừng bỏ nền tảng trước khi hiểu tác dụng", "interpretation": "Nóng lòng tìm lối tắt có thể khiến bạn gạt bỏ bài tập căn bản, phương pháp hoặc phản hồi của người đã có kinh nghiệm. Đổi cách học là cần thiết khi có bằng chứng, nhưng khước từ mọi khuôn khổ chỉ để tỏ ra độc lập sẽ làm mất nền rèn luyện. Sáng tạo không thay thế được phần chưa học."},
+    {"position": 4, "title": "Có đủ tài liệu chưa chắc đã thật sự hiểu", "interpretation": "Sở hữu khóa học, công cụ hoặc kết quả tạm ổn có thể tạo vẻ đầy đủ, trong khi khả năng giải thích và vận dụng vẫn chưa chắc chắn. Cảm giác chưa yên không nhất thiết là thất bại; nó có thể chỉ đúng khoảng cách giữa tiếp cận kiến thức và làm chủ nó. Thêm tài liệu không tự lấp được khoảng cách ấy."},
+    {"position": 5, "title": "Chấp nhận sai nhỏ để đổi lấy hiểu biết thật", "interpretation": "Học điều mới thường cần làm bài chưa đẹp, nhận sửa và dành thời gian cho phần mình từng xem là cơ bản. Cái giá ấy có ích khi mỗi lần sai làm rõ cách nghĩ và giới hạn hiện tại. Chịu mọi áp lực hoặc hạ thấp bản thân không phải điều kiện bắt buộc để tiến bộ."},
+    {"position": 6, "title": "Đừng để kết quả sớm đốt mất tinh thần học", "interpretation": "Một lời khen hoặc thành tích ban đầu dễ khiến bạn cho rằng mình không còn cần hướng dẫn và phản biện. Nếu dùng hiểu biết mới để xem thường người học cùng, bạn sẽ mất nguồn trao đổi giúp kiến thức được thử thách. Năng lực non trẻ dễ đứng yên nhất khi nó được bảo vệ bằng sự tự mãn."}
+  ],
+  "source": {"file": "56-hoa-son-lu.json", "reflectionQuestionId": 56, "editorialVersion": "2.0"}
+}

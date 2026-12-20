@@ -1,0 +1,23 @@
+{
+  "number": 56,
+  "name": "Hỏa Sơn Lữ",
+  "shortName": "Lữ",
+  "chineseName": "旅",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nguồn lực khi dòng tiền còn thiếu ổn định",
+    "coreMeaning": "Khi nguồn thu, cách làm ăn hoặc nghĩa vụ tiền bạc đang đổi, bạn chưa có đủ nền để xem điều thuận trước mắt là lâu dài. Giữ rõ khoản mình có thể dùng, điều phải thanh toán và ai đang góp phần tạo ra thu nhập giúp bạn không đánh mất phương hướng. Trong giai đoạn tạm thời, sự minh bạch và khả năng xoay xở có giá trị hơn vẻ dư dả.",
+    "shadow": "Muốn nhanh chóng chứng tỏ mình đang làm tốt dễ khiến bạn tranh cãi vì khoản nhỏ, chi cho hình ảnh hoặc cam kết vượt quá nguồn lực thực. Một đợt thu thuận lợi không xóa những nghĩa vụ còn đó. Nếu xem nhẹ người hỗ trợ và điều kiện tạo thu nhập, bạn có thể tự làm yếu chính điểm tựa của mình.",
+    "distilledWisdom": "Tiền chưa thành nền vững thì càng cần rõ giới hạn và nghĩa vụ."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đừng để khoản nhỏ che mất nghĩa vụ lớn", "interpretation": "Một khoản chênh lệch, chi phí bất tiện hoặc tranh cãi vụn có thể chiếm hết sự chú ý khi nguồn lực đang hạn chế. Theo đuổi từng phần nhỏ bằng mọi giá dễ làm bạn bỏ quên thời điểm thanh toán và cam kết quan trọng hơn. Giá trị của một khoản tiền phải được nhìn trong toàn bộ nghĩa vụ đang gánh."},
+    {"position": 2, "title": "Giữ tiền rõ ràng và người cộng tác đáng tin", "interpretation": "Trong giai đoạn nguồn thu còn thay đổi, điều cần thiết là biết khoản nào thực sự sẵn dùng, giấy tờ nào cần giữ và ai có thể cùng chịu trách nhiệm minh bạch. Một người đáng tin không thay bạn quyết định, nhưng giúp thông tin không bị giấu hoặc hiểu sai. Nền tài chính tạm thời cần điểm tựa đơn giản và kiểm chứng được."},
+    {"position": 3, "title": "Đừng làm mất người đang tạo ra giá trị", "interpretation": "Ép điều kiện, coi nhẹ công sức hoặc thay thỏa thuận khi bên kia đã làm việc có thể phá hỏng nguồn thu đang nuôi kế hoạch. Lợi thế ngắn hạn không bù được lòng tin đã mất. Khi cách tạo tiền còn phụ thuộc vào nhiều người, tôn trọng đóng góp và cam kết là một phần của việc giữ nguồn lực."},
+    {"position": 4, "title": "Có tiền trong tay chưa đồng nghĩa đã vững", "interpretation": "Một khoản đang có có thể tạo cảm giác yên tâm, trong khi nguồn thu tiếp theo, chi phí hoặc nghĩa vụ vẫn chưa rõ. Sự chưa yên không nhất thiết là dấu hiệu phải bỏ hướng hiện tại; nó nhắc bạn phân biệt số dư trước mắt với khả năng gánh cam kết. Vẻ đủ đầy không thay thế được nền ổn định."},
+    {"position": 5, "title": "Một chi phí nhỏ phải phục vụ giá trị thật", "interpretation": "Học một cách làm mới, thử một nguồn thu hoặc xây quan hệ làm ăn thường cần thời gian và một phần nguồn lực. Sự đánh đổi chỉ hợp lý khi mục đích, mức chịu đựng và giá trị cần kiểm chứng đều rõ. Gọi mọi khoản mất đi là bước đệm cho tương lai chỉ làm ranh giới tài chính trở nên mơ hồ."},
+    {"position": 6, "title": "Đừng lấy khoản thu sớm làm bằng chứng chắc chắn", "interpretation": "Một giai đoạn kiếm tiền thuận lợi dễ khiến bạn tăng cam kết, xem nhẹ chi phí hoặc đối xử bất công với người đã góp sức. Niềm vui ban đầu có thể che việc nền tạo thu nhập vẫn còn tạm. Tự tin quá mức làm nguồn lực mong manh hơn khi nó khiến bạn bỏ mất giới hạn và quan hệ cần thiết."}
+  ],
+  "source": {"file": "56-hoa-son-lu.json", "reflectionQuestionId": 56, "editorialVersion": "2.0"}
+}
