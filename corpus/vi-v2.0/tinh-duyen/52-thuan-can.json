@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng phản ứng để tình cảm trở lại đúng vị trí",
+    "coreMeaning": "Sự gần gũi không buộc bạn phải trả lời mọi cảm xúc ngay khi nó xuất hiện. Dừng lại giúp phân biệt nhu cầu thật với nỗi sợ mất nhau, lời cần nói với phản ứng muốn thắng và cam kết tự nguyện với sức ép. Khoảng lặng có ích khi mở đường cho đối thoại rõ hơn, không phải khi nó được dùng để trừng phạt hoặc né lựa chọn.",
+    "shadow": "Im lặng kéo dài có thể biến tự chủ thành lạnh nhạt, để người kia phải đoán hoặc giữ một mối quan hệ trong trạng thái không tên. Ngược lại, đòi câu trả lời ngay chỉ để xoa dịu bất an khiến ranh giới và sự tự nguyện bị lấn át. Cả hai đều làm tin cậy suy yếu.",
+    "distilledWisdom": "Tình cảm chín chắn cho phép cảm xúc được lắng nghe mà không để nó quyết thay cả hai người."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng sớm trước khi vượt qua một ranh giới",
+      "interpretation": "Sự hấp dẫn hoặc nỗi sợ bỏ lỡ dễ khiến một bước gần gũi diễn ra trước khi ý định và mức sẵn sàng được nói rõ. Dừng lại ở bước đầu bảo vệ quyền lựa chọn của cả hai. Điều đó không phủ nhận tình cảm; nó ngăn mong muốn nhất thời tạo ra một cam kết chưa tự nguyện."
+    },
+    {
+      "position": 2,
+      "title": "Bạn không thể chọn thay người mình thương",
+      "interpretation": "Bạn có thể thấy một quyết định của người kia sẽ ảnh hưởng đến sự gắn bó, nhưng quan tâm không trao quyền điều khiển cuộc đời họ. Nói rõ tác động và giới hạn của mình tốt hơn cố kéo họ về lựa chọn bạn muốn. Một mối quan hệ không thể vững bằng trách nhiệm bị nhận thay."
+    },
+    {
+      "position": 3,
+      "title": "Kìm cảm xúc không làm mâu thuẫn biến mất",
+      "interpretation": "Nén giận, buồn hay nhu cầu được tôn trọng để giữ vẻ yên ổn chỉ chuyển căng thẳng xuống dưới bề mặt. Đến lúc bùng ra, phản ứng thường lớn hơn vấn đề ban đầu. Tự chủ không đòi triệt tiêu cảm xúc; nó đòi hiểu điều cảm xúc đang chỉ ra trước khi nói và chọn."
+    },
+    {
+      "position": 4,
+      "title": "Giữ phản ứng của mình trước khi sửa người kia",
+      "interpretation": "Khi bất đồng, bạn dễ tập trung vào điều người kia phải thay đổi để mình thấy an toàn hơn. Nhưng lời buộc tội, suy diễn và nhu cầu thắng vẫn thuộc phần bạn có thể dừng. Giữ được phần ấy giúp cuộc đối thoại xoay quanh hành vi, ranh giới và lựa chọn thật thay vì cuộc chiến tính cách."
+    },
+    {
+      "position": 5,
+      "title": "Lời thật cần được nói theo cách không gây thương tổn",
+      "interpretation": "Một điều đúng về nhu cầu, cam kết hay khoảng cách vẫn có thể làm tổn thương nếu được nói để trút giận hoặc ép câu trả lời. Im lặng cũng không bảo vệ ai khi vấn đề vẫn tồn tại. Chọn đúng nội dung, cách nói và thời điểm là một phần của sự trung thực giữa hai người."
+    },
+    {
+      "position": 6,
+      "title": "Gần gũi mà không bị ham muốn kéo đi",
+      "interpretation": "Bạn có thể yêu, mong được đáp lại và vẫn giữ khả năng nghe một ý khác mà không lập tức níu kéo hay rút lui. Sự tĩnh tại trưởng thành không làm tình cảm nguội đi. Nó cho phép cam kết được hình thành từ hiểu biết và tự nguyện thay vì từ mỗi làn sóng cảm xúc."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "2.0"
+  }
+}

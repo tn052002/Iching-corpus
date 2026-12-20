@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dừng phản ứng để nhìn rõ nghĩa vụ tiền bạc",
+    "coreMeaning": "Một khoản thu, chi hay cam kết tài chính dễ tạo cảm giác phải quyết ngay, nhất là khi sợ mất cơ hội hoặc muốn thoát áp lực. Khoảng dừng có giá trị khi giúp bạn nhìn rõ số tiền, nguồn tạo ra nó và nghĩa vụ sẽ đi kèm. Sau khi điều kiện đã đủ, quyết định vẫn cần được thực hiện thay vì treo mãi vì sợ mất.",
+    "shadow": "Vội vàng khiến bạn nhận nghĩa vụ chưa hiểu hoặc dùng tiền để xoa dịu một áp lực nhất thời. Nhưng giữ chặt mọi thứ chỉ vì bất an cũng có thể làm chậm khoản cần thanh toán, công việc tạo thu nhập hoặc cuộc trao đổi cần minh bạch. Cả hai đều trao quyền cho nỗi sợ.",
+    "distilledWisdom": "Dừng đúng lúc để hiểu nghĩa vụ, rồi quyết theo khả năng thật thay vì theo sức ép."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chặn khoản chi trước khi nó thành nghĩa vụ dài",
+      "interpretation": "Một khoản tiền nhỏ lúc đầu có thể kéo theo phí, cam kết hoặc mức chi lặp lại mà bạn chưa tính đến. Dừng từ bước đầu để hiểu tổng nghĩa vụ dễ hơn tìm cách sửa sau khi đã nhận. Thận trọng ở đây là nhìn hết cái giá, không phải sợ mọi khoản chi."
+    },
+    {
+      "position": 2,
+      "title": "Bạn không thể quản tiền thay cho người khác",
+      "interpretation": "Bạn có thể cảnh báo người thân hoặc người cùng làm về một quyết định tiền bạc thiếu rõ ràng, nhưng lời khuyên không trao cho bạn quyền kiểm soát lựa chọn của họ. Hãy phân định phần tiền, nghĩa vụ và rủi ro thuộc về mình. Quan tâm không nên biến thành gánh trách nhiệm tài chính thay người khác."
+    },
+    {
+      "position": 3,
+      "title": "Kìm mọi nhu cầu dễ dẫn tới quyết định bù trừ",
+      "interpretation": "Thắt chặt mọi khoản chi mà không phân biệt thiết yếu, mong muốn và nghĩa vụ có thể tạo vẻ kiểm soát nhưng không giải quyết nguyên nhân bất an. Sự dồn nén kéo dài dễ dẫn tới một lần chi tiêu hoặc cam kết thiếu cân nhắc. Kỷ luật tiền bạc cần giới hạn có lý do, không phải phủ nhận mọi nhu cầu."
+    },
+    {
+      "position": 4,
+      "title": "Giữ phần mình trước khi trách hoàn cảnh bên ngoài",
+      "interpretation": "Giá cả, đối tác hay nguồn thu có thể nằm ngoài quyền quyết của bạn, nhưng cách nhận nghĩa vụ, ghi nhận khoản chi và giữ lời hứa vẫn thuộc phần mình. Khi thôi phản ứng theo từng biến động, bạn nhìn rõ điều gì thật sự cần điều chỉnh. Tự chủ bắt đầu từ những cam kết do mình tạo ra."
+    },
+    {
+      "position": 5,
+      "title": "Lời hứa về tiền phải đủ rõ để kiểm chứng",
+      "interpretation": "Một câu nói mơ hồ về giá, thời hạn hay phần trách nhiệm dễ trở thành nguồn bất đồng kéo dài. Đừng dùng sự thân quen hoặc nóng vội để thay cho điều kiện rõ ràng. Nói đúng số, đúng phạm vi và đúng thời điểm giúp các bên hiểu họ đang nhận gì và phải gánh gì."
+    },
+    {
+      "position": 6,
+      "title": "Sức hút của lợi ích không thay được phán đoán",
+      "interpretation": "Một khoản thu hấp dẫn hoặc cơ hội làm ăn dễ khiến mong muốn đi trước khả năng kiểm chứng. Người trưởng thành về tiền không phủ nhận mong muốn, cũng không biến nó thành mệnh lệnh phải hành động. Họ giữ được khoảng cách để xem lợi ích có đi cùng nghĩa vụ mà mình thật sự gánh nổi hay không."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "2.0"
+  }
+}

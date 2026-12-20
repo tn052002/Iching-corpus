@@ -1,0 +1,51 @@
+{
+  "number": 52,
+  "name": "Thuần Cấn",
+  "shortName": "Cấn",
+  "chineseName": "艮",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết dừng để nhịp sống không bị sức ép kéo đi",
+    "coreMeaning": "Nhịp sống liên tục dễ khiến nghỉ ngơi bị xem như thất bại hoặc phần thưởng chỉ có sau khi mọi việc xong. Dừng lại giúp bạn nhận ra mức gắng sức, nhu cầu hồi sức và giới hạn có thể duy trì trước khi lịch sống bị sức ép quyết định hoàn toàn. Sự nghỉ ngơi có ích khi nâng đỡ một nhịp sống thực tế, không phải khi dùng để né mọi vận động.",
+    "shadow": "Ép mình tiếp tục bất chấp giới hạn làm khả năng tự nhận biết suy yếu, nhưng bất động vì sợ khó chịu cũng có thể thu hẹp đời sống. Kìm nén mệt mỏi, căng thẳng hoặc nhu cầu hỗ trợ không tạo ra tự chủ. Nó chỉ khiến quyết định về nhịp sống ngày càng thiếu căn cứ.",
+    "distilledWisdom": "Dừng đúng lúc là tôn trọng giới hạn để còn giữ được một nhịp sống có thể duy trì."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Dừng sớm khi nhịp hiện tại không còn bền",
+      "interpretation": "Khi lịch nghỉ, mức gắng sức và khả năng tập trung bắt đầu lệch khỏi điều bạn có thể duy trì, đẩy thêm chỉ làm tín hiệu khó đọc hơn. Điều chỉnh từ sớm thường đơn giản hơn sửa cả một nếp sống đã quá tải. Dừng không phải sợ vận động; đó là nhận giới hạn trước khi mất quyền lựa chọn."
+    },
+    {
+      "position": 2,
+      "title": "Bạn không thể sống điều độ thay cho người khác",
+      "interpretation": "Lo cho nhịp sinh hoạt của người thân có thể khiến bạn muốn theo dõi, nhắc nhở hoặc quyết thay họ. Nhưng hỗ trợ chỉ bền khi tôn trọng quyền tự chủ và giới hạn trách nhiệm của mỗi người. Bạn có thể nói điều mình quan sát, không thể biến sự quan tâm thành quyền điều khiển cơ thể và lịch sống của họ."
+    },
+    {
+      "position": 3,
+      "title": "Kiềm chế không có nghĩa phủ nhận mọi nhu cầu",
+      "interpretation": "Một lịch sống quá cứng có thể buộc bạn bỏ qua nhu cầu nghỉ, vận động, kết nối hoặc thay đổi nhịp. Vẻ kỷ luật ấy dễ tạo căng thẳng vì nó chống lại mọi tín hiệu thay vì giúp hiểu chúng. Tự chủ là điều hòa nhu cầu trong giới hạn thực, không phải triệt tiêu chúng để giữ một khuôn cố định."
+    },
+    {
+      "position": 4,
+      "title": "Giữ nhịp của mình trước khi đòi hoàn cảnh đổi",
+      "interpretation": "Công việc, gia đình và môi trường có thể tạo sức ép mà bạn chưa thay đổi ngay được. Tuy vậy, cách phân bố thời gian, nhận thêm nghĩa vụ và bảo vệ khoảng hồi sức vẫn có phần thuộc quyền mình. Khi giữ được phần ấy, bạn nhìn rõ đâu là giới hạn cá nhân và đâu là điều cần được trao đổi với người khác."
+    },
+    {
+      "position": 5,
+      "title": "Nói rõ giới hạn trước khi nhận thêm sức ép",
+      "interpretation": "Một lời đồng ý vội về lịch, trách nhiệm hoặc mức gắng sức dễ khiến nhịp sống bị đẩy quá xa. Nói rõ điều mình có thể làm và phần cần thời gian không phải than phiền. Lời nói được cân nhắc giúp người khác hiểu giới hạn mà không buộc bạn phải im lặng rồi âm thầm chịu đựng."
+    },
+    {
+      "position": 6,
+      "title": "Tĩnh lại mà không rời bỏ đời sống",
+      "interpretation": "Sự trưởng thành nằm ở khả năng nghỉ khi cần, lắng nghe phản hồi và trở lại hoạt động theo mức phù hợp thay vì chạy theo từng đợt hứng hay ép buộc. Bạn không cần phản ứng với mọi cảm giác bằng một kết luận lớn. Một nhịp ổn định được xây từ quan sát, giới hạn và điều chỉnh có căn cứ."
+    }
+  ],
+  "source": {
+    "file": "52-thuan-can.json",
+    "reflectionQuestionId": 52,
+    "editorialVersion": "2.0"
+  }
+}
