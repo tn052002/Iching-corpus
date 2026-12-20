@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Được yêu thương nhiều không có nghĩa được quyền sở hữu",
+    "coreMeaning": "Sự quan tâm, tin cậy và tình cảm chân thành là những điều quý giá một mối quan hệ có thể trao. Khi nhận được nhiều, bạn càng có trách nhiệm đáp lại bằng sự hiện diện, tôn trọng và lựa chọn rõ ràng. Tình yêu không trở nên sâu hơn vì một người nắm ưu thế; nó lớn lên khi điều tốt đẹp giữa hai người được dùng để nuôi tự do và cam kết của cả hai.",
+    "shadow": "Được yêu dễ tạo cảm giác người kia sẽ luôn ở đó, khiến bạn đòi hỏi, thử lòng hoặc dùng tình cảm như quyền kiểm soát. Khi sự quan tâm bị biến thành bằng chứng rằng mình có giá hơn, mối quan hệ mất dần tính tự nguyện dù bề ngoài vẫn còn nhiều gắn bó.",
+    "distilledWisdom": "Tình cảm phong phú nhất khi không ai dùng điều mình được nhận để sở hữu người kia."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Được chú ý, đừng vội xem đó là quyền ưu tiên",
+      "interpretation": "Sự quan tâm ban đầu dễ khiến bạn đẩy nhanh thân mật, đòi một lời hứa hoặc mặc định người kia phải đáp lại theo ý mình. Nóng lòng biến thiện cảm thành sự sở hữu sẽ tạo áp lực không cần thiết. Điều đang có cần được hiểu đúng trước khi được gọi tên lớn hơn."
+    },
+    {
+      "position": 2,
+      "title": "Tình cảm lớn cần khả năng gánh cam kết",
+      "interpretation": "Yêu nhiều không tự động khiến một người đủ sức giữ một mối quan hệ. Thời gian, sự nhất quán, khả năng đối thoại và tinh thần chịu trách nhiệm mới là nền để tình cảm đi đường dài. Một lời cam kết chỉ vững khi đời sống thật có chỗ để hai người cùng mang nó."
+    },
+    {
+      "position": 3,
+      "title": "Dùng tình yêu để nâng đỡ, không củng cố cái tôi",
+      "interpretation": "Sự tin cậy của người khác không phải huy chương chứng minh bạn đáng giá hơn. Nó trao cho bạn cơ hội chăm sóc điều chung, chia sẻ niềm vui và đứng cạnh người kia khi trách nhiệm xuất hiện. Tình cảm chỉ phục vụ cái tôi sẽ sớm biến người được yêu thành người phải ngưỡng mộ."
+    },
+    {
+      "position": 4,
+      "title": "Không cần phô bày để chứng minh mình được yêu",
+      "interpretation": "Một mối quan hệ có giá trị không cần liên tục được trưng ra, so sánh hay dùng làm bằng chứng về sức hấp dẫn. Tiết chế giúp hai người phân biệt điều thật sự nuôi dưỡng tình cảm với nhu cầu được người ngoài công nhận. Sự kín đáo đúng mức bảo vệ giá trị, không phủ nhận nó."
+    },
+    {
+      "position": 5,
+      "title": "Chân thành phải đứng cạnh lòng tự trọng",
+      "interpretation": "Cởi mở tạo gần gũi, nhưng chỉ chiều theo để giữ tình cảm sẽ làm ranh giới bị xóa. Ngược lại, dùng lạnh lùng để giữ thế mạnh sẽ tạo sợ hãi thay vì tin cậy. Một mối quan hệ trưởng thành cần sự mềm mại đủ để nói thật và sự vững vàng đủ để không chấp nhận điều sai."
+    },
+    {
+      "position": 6,
+      "title": "Tình yêu tốt đẹp không do một người tạo nên",
+      "interpretation": "Sự gắn bó có phần của lựa chọn từ hai phía, những lần được nâng đỡ và cả hoàn cảnh giúp hai người có thể gặp nhau. Nhìn nhận điều đó không làm tình cảm kém đặc biệt. Nó ngăn một người nhận hết công lao, đồng thời giữ lòng biết ơn đối với phần tự nguyện của người kia."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "2.0"
+  }
+}

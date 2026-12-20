@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Biết nhiều đi cùng trách nhiệm hiểu cho đúng",
+    "coreMeaning": "Năng lực, kiến thức và điều kiện học tập cho phép bạn đi xa hơn, nhưng càng biết nhiều càng phải cẩn trọng với cách mình sử dụng điều đã biết. Hiểu biết có giá trị khi giúp bạn phân định rõ hơn, chia sẻ đúng mức và tiếp tục kiểm chứng, không phải khi nó chỉ tạo vị thế trước người khác. Nguồn học dồi dào vẫn cần một người học đủ kỷ luật để biến thành năng lực thật.",
+    "shadow": "Tiến bộ dễ nuôi ảo tưởng rằng mình đã hiểu hết, khiến bạn bỏ qua nền tảng, coi nhẹ phản hồi hoặc dùng kiến thức để áp đảo. Khi việc học trở thành cách chứng minh mình hơn người, câu hỏi khó bị né tránh còn những điều chưa biết bị che bằng sự tự tin.",
+    "distilledWisdom": "Hiểu biết lớn nhất vẫn chừa chỗ cho kiểm chứng, trách nhiệm và điều mình chưa biết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Học nhanh lúc đầu, đừng vội xem mình đã giỏi",
+      "interpretation": "Một kết quả tốt hoặc khả năng nắm bài nhanh dễ khiến bạn bỏ bước căn bản, nhận phần quá sức hoặc tranh luận khi chưa hiểu đủ. Sự nóng lòng biến lợi thế ban đầu thành lỗ hổng khó thấy. Học được nhanh là điều đáng quý, nhưng chưa thay thế được độ sâu và sự luyện tập."
+    },
+    {
+      "position": 2,
+      "title": "Tài liệu nhiều cần một cách học đủ chắc",
+      "interpretation": "Nguồn học phong phú chỉ trở thành năng lực khi bạn có thời gian, phương pháp và thực hành để tiêu hóa nó. Thu thập thêm mà không kiểm tra mức hiểu sẽ làm khối lượng vượt quá khả năng mang. Nền học vững giúp kiến thức được dùng đúng lúc, không chỉ được lưu giữ."
+    },
+    {
+      "position": 3,
+      "title": "Dùng điều đã biết để mở hiểu biết chung",
+      "interpretation": "Kiến thức có thể giúp bạn giải thích điều khó, đóng góp cho cuộc trao đổi và nâng người đang học cùng. Nếu hiểu biết chỉ được dùng để giữ ưu thế hoặc làm người khác im tiếng, nó đã thành công cụ của địa vị. Cách chia sẻ cho thấy bạn thật sự làm chủ điều đã học đến đâu."
+    },
+    {
+      "position": 4,
+      "title": "Không cần khoe kiến thức để giữ giá trị",
+      "interpretation": "Liên tục nêu thuật ngữ, thành tích hay bằng cấp không làm một lập luận đúng hơn. Biết giới hạn của điều mình hiểu cho phép bạn nói rõ phần có căn cứ và thừa nhận phần chưa chắc. Tiết chế như vậy không hạ thấp năng lực; nó bảo vệ độ tin cậy của người học."
+    },
+    {
+      "position": 5,
+      "title": "Cởi mở học hỏi vẫn cần tiêu chuẩn nghiêm",
+      "interpretation": "Thân thiện với mọi ý kiến giúp bạn nghe được điều mới, nhưng chấp nhận tất cả mà không kiểm chứng sẽ làm hiểu biết lỏng đi. Ngược lại, dùng tiêu chuẩn như vũ khí khiến đối thoại đóng lại. Việc học trưởng thành kết hợp thái độ chân thành với yêu cầu rõ về bằng chứng và lập luận."
+    },
+    {
+      "position": 6,
+      "title": "Thành tựu học tập luôn có nhiều nguồn nâng đỡ",
+      "interpretation": "Điều bạn hiểu hôm nay có phần của người dạy, tài liệu, phản hồi, những lần sai và điều kiện cho phép mình tiếp tục học. Ghi nhận các nguồn ấy không phủ nhận nỗ lực cá nhân. Nó ngăn sự tự mãn và giữ bạn sẵn sàng trao lại điều có ích cho người khác."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "2.0"
+  }
+}

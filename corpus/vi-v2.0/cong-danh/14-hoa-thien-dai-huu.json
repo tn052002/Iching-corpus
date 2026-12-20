@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có nhiều năng lực thì trách nhiệm nghề nghiệp càng lớn",
+    "coreMeaning": "Tài năng, vị thế và sự tín nhiệm mở ra khả năng làm những việc có ảnh hưởng rộng hơn. Giá trị của lợi thế nghề nghiệp không nằm ở việc bạn đứng cao hơn ai, mà ở chất lượng công việc và trách nhiệm bạn đủ sức gánh. Khi quyền quyết định tăng lên, cách phân công, ghi nhận đóng góp và bảo vệ tiêu chuẩn chung cho thấy bạn thực sự làm chủ nguồn lực hay chỉ đang sở hữu danh vị.",
+    "shadow": "Thành tựu dễ nuôi cảm giác mình luôn đúng, khiến bạn giữ cơ hội, phô quyền hoặc xem đồng nghiệp như người phải phục vụ vị thế của mình. Khi uy tín trở thành tấm khiên chống phản biện, năng lực từng tạo nên thành công sẽ dần tách bạn khỏi thực tế công việc.",
+    "distilledWisdom": "Vị thế có giá trị khi giúp bạn gánh việc lớn mà không biến mình thành trung tâm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Có lợi thế ban đầu, đừng vội lấn quá phần mình",
+      "interpretation": "Một kết quả tốt hoặc cơ hội mới dễ khiến bạn nhận thêm quyền, hứa quá mức hoặc can thiệp vào việc chưa hiểu rõ. Sự nóng lòng ấy tạo ràng buộc và xung đột không cần thiết. Giữ đúng phạm vi trách nhiệm giúp lợi thế mới không biến thành kiêu ngạo nghề nghiệp."
+    },
+    {
+      "position": 2,
+      "title": "Nền tảng vững mới gánh nổi trách nhiệm lớn",
+      "interpretation": "Năng lực thật được nhận ra ở khả năng mang một phần việc quan trọng đến cùng, không chỉ ở việc nhận nó. Kinh nghiệm, thời gian, quyền hạn và sự hỗ trợ phải đủ tương xứng với trách nhiệm. Nhận việc lớn trên một nền tảng mỏng chỉ làm danh vị vượt xa khả năng thực hiện."
+    },
+    {
+      "position": 3,
+      "title": "Dùng ảnh hưởng để nâng việc chung, không nâng riêng mình",
+      "interpretation": "Quyền quyết định và uy tín cho phép bạn mở đường cho người phù hợp, bảo vệ tiêu chuẩn và tháo trở ngại cho tập thể. Nếu mọi nguồn lực chỉ củng cố tên tuổi cá nhân, thành tựu chung sẽ bị thu nhỏ thành sân khấu riêng. Cách dùng ảnh hưởng nói rõ phẩm chất hơn chức danh."
+    },
+    {
+      "position": 4,
+      "title": "Không cần phô quyền để chứng minh năng lực",
+      "interpretation": "Người làm được việc không cần chiếm mọi quyết định, nhắc liên tục về thành tích hay khiến người khác thấy mình nhỏ hơn. Tiết chế không phải từ bỏ thẩm quyền; đó là dùng đúng mức quyền cần thiết để công việc tiến lên mà không bị nhu cầu thể hiện làm lệch hướng."
+    },
+    {
+      "position": 5,
+      "title": "Chân thành phải đi cùng tiêu chuẩn rõ ràng",
+      "interpretation": "Sự cởi mở tạo lòng tin, nhưng lãnh đạo chỉ bằng mong muốn được yêu mến sẽ khiến sai lệch khó được xử lý. Ngược lại, chỉ dựa vào quyền lực sẽ tạo im lặng thay vì trách nhiệm. Uy tín bền khi bạn đối đãi thật lòng và vẫn giữ ranh giới công việc nhất quán."
+    },
+    {
+      "position": 6,
+      "title": "Thành công không phải công lao của một mình bạn",
+      "interpretation": "Một bước tiến nghề nghiệp luôn có phần của người đã chỉ dẫn, đồng đội đã gánh việc và hoàn cảnh đã mở cơ hội. Nhìn nhận những điều kiện ấy không làm nhỏ thành tựu cá nhân. Nó giữ bạn tỉnh táo, biết chia công xứng đáng và tiếp tục dùng vị thế theo cách chính đáng."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "2.0"
+  }
+}

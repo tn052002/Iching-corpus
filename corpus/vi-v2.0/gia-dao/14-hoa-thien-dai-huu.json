@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Người có nhiều khả năng càng phải biết nâng đỡ gia đình",
+    "coreMeaning": "Trong một gia đình, người có nhiều thời gian, kinh nghiệm, tiếng nói hoặc điều kiện hơn thường có khả năng gánh phần lớn hơn. Điều đó chỉ có ý nghĩa khi nguồn lực được dùng để giữ nếp nhà, chia sẻ trách nhiệm và giúp các thành viên đứng vững, không phải để thiết lập quyền sở hữu đối với mọi quyết định. Chỗ dựa thật đem lại sự an tâm mà không làm người khác mất tiếng nói.",
+    "shadow": "Đóng góp nhiều dễ biến thành lý do để quyết thay, nhắc công hoặc đòi người nhà phục tùng. Khi nguồn lực được dùng như món nợ tình cảm, sự giúp đỡ vẫn hiện diện nhưng hòa khí dần mất. Một người càng có sức ảnh hưởng càng cần nhận ra ranh giới ấy.",
+    "distilledWisdom": "Gánh vác làm gia đình vững hơn khi không biến đóng góp thành quyền kiểm soát."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Có tiếng nói hơn, đừng vội quyết thay cả nhà",
+      "interpretation": "Một thành công mới hoặc lợi thế về điều kiện dễ khiến bạn cho rằng mình biết điều tốt nhất cho mọi người. Quyết quá nhanh sẽ tạo ràng buộc và phản ứng không cần thiết. Đóng góp nhiều không xóa quyền được biết, được nói và được tham gia của các thành viên liên quan."
+    },
+    {
+      "position": 2,
+      "title": "Gánh việc nhà cần sức bền và phần chia rõ",
+      "interpretation": "Một người có khả năng có thể nhận trách nhiệm lớn, nhưng không nên để cả gia đình phụ thuộc vào sự cố gắng vô hạn của họ. Thời gian, điều kiện và phần việc của từng người cần tương xứng. Nền nếp vững giúp việc chung được mang lâu dài mà không biến chăm lo thành kiệt sức hay oán trách."
+    },
+    {
+      "position": 3,
+      "title": "Dùng điều mình có để vun việc chung",
+      "interpretation": "Kinh nghiệm, điều kiện hay uy tín trong nhà có thể giúp người thân vượt khó và giữ những trách nhiệm chung. Nếu những gì bạn cho đi chỉ nhằm củng cố vai vế, sự hỗ trợ sẽ đi kèm cảm giác mắc nợ. Phẩm chất của người gánh vác nằm ở cách cả nhà được nâng lên."
+    },
+    {
+      "position": 4,
+      "title": "Không cần nhắc công để giữ vị trí trong nhà",
+      "interpretation": "Bạn không phải liên tục kể mình đã hy sinh bao nhiêu hoặc dùng đóng góp để làm người khác nhỏ lại. Biết mình có vai trò quan trọng mà vẫn để chỗ cho người khác trưởng thành là một dạng tiết chế. Sự tôn trọng bền hơn quyền lực được duy trì bằng món nợ."
+    },
+    {
+      "position": 5,
+      "title": "Tình thân cần ấm áp và giới hạn công bằng",
+      "interpretation": "Chỉ nghiêm khắc khiến người nhà sợ nói thật, nhưng chỉ chiều theo để giữ hòa khí lại làm trách nhiệm bị buông lỏng. Nếp nhà đáng tin có cả sự chân thành lẫn nguyên tắc: mọi người được lắng nghe, đồng thời điều gây tổn hại hoặc đẩy gánh nặng sang người khác vẫn được nói rõ."
+    },
+    {
+      "position": 6,
+      "title": "Nếp nhà tốt là công sức của nhiều người",
+      "interpretation": "Sự yên ổn trong gia đình không chỉ do người đóng góp nhiều nhất tạo ra. Nó còn đến từ những phần việc âm thầm, sự nhường nhịn có giới hạn và hoàn cảnh đã nâng đỡ cả nhà. Nhìn nhận công sức ấy giúp vai trò lớn không biến thành độc quyền về công lao hay quyết định."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "2.0"
+  }
+}

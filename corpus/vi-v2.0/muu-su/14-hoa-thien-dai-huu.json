@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nguồn lực lớn đòi hỏi một dự định xứng đáng",
+    "coreMeaning": "Khi một dự định có người ủng hộ, đủ phương tiện và nhiều khả năng lựa chọn, bạn đang có cơ hội tạo ra ảnh hưởng rộng. Phần khó không còn là kiếm thêm mọi thứ, mà là dùng những gì đang có cho một mục tiêu đủ rõ và có trách nhiệm. Nguồn lực chỉ thành sức mạnh triển khai khi quyền quyết định, phần việc và cái giá phải gánh được nhìn thẳng từ đầu.",
+    "shadow": "Sự hậu thuẫn dễ làm quy mô phình ra, mục tiêu phụ lấn mục tiêu chính hoặc người khởi xướng xem mọi nguồn lực là phần kéo dài của cái tôi. Một dự định có vẻ lớn vẫn có thể rỗng nếu sự phô trương vượt quá giá trị nó thực sự tạo ra.",
+    "distilledWisdom": "Có nhiều điều kiện không buộc bạn làm lớn; nó buộc bạn chọn việc đáng làm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đang có lợi thế, đừng vội mở rộng cam kết",
+      "interpretation": "Sự ủng hộ ban đầu dễ khiến bạn thêm mục tiêu, hứa nhiều hoặc kéo người khác vào trước khi phạm vi được hiểu rõ. Nóng lòng tận dụng mọi lợi thế sẽ tạo ràng buộc và xung đột không cần thiết. Giữ dự định gọn ở bước đầu giúp nguồn lực phục vụ mục tiêu thay vì phân tán nó."
+    },
+    {
+      "position": 2,
+      "title": "Dự định lớn cần nền triển khai đủ sức mang",
+      "interpretation": "Có ý tưởng và nguồn lực chưa đủ; người thực hiện, thời gian, quyền quyết định và khả năng xử lý trách nhiệm phải khớp với quy mô. Một cấu trúc vững có thể mang việc nặng mà không phụ thuộc vào cố gắng ngẫu hứng. Nếu nền chưa đủ, quy mô lớn chỉ làm điểm yếu lan rộng."
+    },
+    {
+      "position": 3,
+      "title": "Dồn nguồn lực vào giá trị chung của dự định",
+      "interpretation": "Người có quyền và phương tiện có thể tháo nút thắt, bảo vệ phần cốt lõi và giúp các bên cùng tạo giá trị. Nếu nguồn lực chủ yếu nuôi tên tuổi người khởi xướng, dự định sẽ mất lý do tồn tại ngoài cái tôi. Cách phân bổ cho thấy mục tiêu chung có thật hay không."
+    },
+    {
+      "position": 4,
+      "title": "Không cần làm quá lớn để chứng minh tầm vóc",
+      "interpretation": "Thêm tính năng, nghi thức hay quy mô chỉ để gây ấn tượng sẽ làm dự định nặng hơn mà không mạnh hơn. Tiết chế là giữ phần thực sự phục vụ mục tiêu và bỏ phần chỉ phục vụ hình ảnh. Biết giới hạn nguồn lực giúp kế hoạch có hình dáng phù hợp với giá trị cần tạo."
+    },
+    {
+      "position": 5,
+      "title": "Tin người cùng làm nhưng giữ nguyên tắc vận hành",
+      "interpretation": "Thiện chí giúp cộng sự dám nhận trách nhiệm, nhưng nếu quyền quyết định và tiêu chuẩn đều mơ hồ, lòng tin sẽ sớm bị thử thách. Ngược lại, kiểm soát mọi phần việc làm sáng kiến cạn đi. Một dự định vững kết hợp sự chân thành với giới hạn trách nhiệm có thể kiểm chứng."
+    },
+    {
+      "position": 6,
+      "title": "Tiến triển thuận lợi là công của nhiều điều kiện",
+      "interpretation": "Một dự định đi xa nhờ nỗ lực của người khởi xướng cùng đóng góp của cộng sự, thời cơ và những thuận lợi không ai sở hữu riêng. Ghi nhận đúng các phần ấy giữ quyết định khỏi tự mãn. Nó cũng giúp nguồn lực tiếp tục được phân bổ theo giá trị tạo ra, không theo nhu cầu nhận công."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "2.0"
+  }
+}

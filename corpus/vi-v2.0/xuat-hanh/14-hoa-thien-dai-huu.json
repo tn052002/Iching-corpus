@@ -1,0 +1,51 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Có nhiều điều kiện đi xa càng phải biết dùng đúng",
+    "coreMeaning": "Phương tiện, thời gian, sự hỗ trợ và kinh nghiệm cho bạn nhiều khả năng khi rời nơi quen hoặc bắt đầu ở một nơi mới. Những thuận lợi ấy không chỉ để chuyến đi đầy hơn, mà để bạn chuẩn bị có trách nhiệm, giảm gánh cho người cùng đi và bước vào nơi đến với sự tôn trọng. Có nhiều lựa chọn là một lợi thế; biết lựa chọn điều phù hợp mới là năng lực.",
+    "shadow": "Điều kiện thuận lợi dễ tạo cảm giác mình có thể đi đâu cũng được, không cần thích nghi hoặc được quyền đòi nơi đến phục vụ thói quen của mình. Khi hành trình trở thành màn phô vị thế, bạn có thể mang theo nhiều phương tiện mà vẫn không thật sự gặp được vùng đất mới.",
+    "distilledWisdom": "Đi xa có trách nhiệm là dùng thuận lợi để thích nghi, không để thuận lợi sinh đặc quyền."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhiều lựa chọn, đừng vội chất đầy hành trình",
+      "interpretation": "Khi có đủ thời gian hoặc phương tiện, bạn dễ thêm điểm đến, nhận lịch dày hay hứa quá nhiều với người cùng đi. Sự nóng lòng tận dụng mọi cơ hội sẽ tạo ràng buộc trước khi hành trình bắt đầu. Một chuyến đi tốt không cần dùng hết mọi khả năng đang có."
+    },
+    {
+      "position": 2,
+      "title": "Đi xa thuận lợi vẫn cần nền chuẩn bị chắc",
+      "interpretation": "Phương tiện tốt chỉ phát huy giá trị khi giấy tờ, thời gian, chỗ ở, phần việc và nhu cầu thiết yếu được tính đến. Chuẩn bị đủ giúp bạn mang trách nhiệm của mình thay vì chuyển nó sang người khác. Điều kiện dồi dào không thay thế được sự sẵn sàng trước một nơi sống hoặc hành trình mới."
+    },
+    {
+      "position": 3,
+      "title": "Dùng thuận lợi để hành trình tốt cho nhiều người",
+      "interpretation": "Kinh nghiệm và điều kiện của bạn có thể giúp người cùng đi bớt gánh, hỗ trợ sự phối hợp và giữ cách ứng xử tôn trọng nơi đến. Nếu mọi nguồn lực chỉ phục vụ đặc quyền cá nhân, hành trình chung sẽ bị thu nhỏ quanh một người. Cách chia sẻ cho thấy bạn hiểu giá trị của lợi thế đến đâu."
+    },
+    {
+      "position": 4,
+      "title": "Không cần phô điều kiện để chứng minh mình từng trải",
+      "interpretation": "Nơi ở, phương tiện hay số địa điểm đã qua không tự nói lên độ sâu của một hành trình. Khi mọi lựa chọn nhằm gây ấn tượng, bạn dễ bỏ qua nhịp đi và trải nghiệm thật. Tiết chế giúp điều kiện phục vụ việc di chuyển, cư trú và hòa nhập thay vì phục vụ hình ảnh."
+    },
+    {
+      "position": 5,
+      "title": "Cởi mở với nơi mới nhưng giữ nguyên tắc cần thiết",
+      "interpretation": "Thiện chí giúp bạn học tập quán và tạo lòng tin với người ở nơi đến, nhưng hòa nhập không đòi xóa mọi giới hạn cá nhân. Ngược lại, giữ thái độ bề trên sẽ khiến khoảng cách lớn thêm. Sự chân thành cần đi cùng tôn trọng quy tắc và trách nhiệm đã nhận trong hành trình."
+    },
+    {
+      "position": 6,
+      "title": "Hành trình thuận còn nhờ nhiều người nâng đỡ",
+      "interpretation": "Khả năng đến nơi và thích nghi có phần của người chỉ đường, người cùng đi, người ở nơi mới và những điều kiện thuận lợi khác. Ghi nhận sự nâng đỡ ấy không làm giảm năng lực tự lập. Nó giữ bạn khỏi xem trải nghiệm của mình là chiến công riêng hoặc coi sự đón nhận là điều hiển nhiên."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.json",
+    "reflectionQuestionId": 14,
+    "editorialVersion": "2.0"
+  }
+}
