@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bồi đắp sức bền bằng một nhịp sống tăng dần",
+    "coreMeaning": "Thể lực, sự thư thái và khả năng chịu sức ép được nuôi từ những nếp nhỏ có thể duy trì, không từ một lần cố hết sức. Tiến bộ bên ngoài chỉ có ý nghĩa khi thời gian nghỉ và mức năng lượng vẫn theo kịp. Mỗi thay đổi nên giúp bạn hiểu rõ hơn nhịp phù hợp với đời sống thật, thay vì biến việc chăm sóc mình thành cuộc chạy đua.",
+    "shadow": "Tăng cường độ, kéo dài lịch hoạt động hoặc đạt một mốc mới dễ bị xem là bằng chứng khỏe hơn. Nếu giấc nghỉ, sự hồi sức và giới hạn cá nhân bị bỏ qua, vẻ ngoài tiến bộ chỉ che một nhịp sống đang mất khả năng duy trì.",
+    "distilledWisdom": "Sức bền lớn lên khi cường độ và hồi phục cùng đi từng bước."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự khích lệ giúp bắt đầu, nhưng nhịp phải là của bạn",
+      "interpretation": "Một người đồng hành hoặc nhóm sinh hoạt có thể giúp bạn tin rằng mình đủ sức thay đổi. Động lực ấy đáng quý nhưng không thay cho việc nhận biết giới hạn riêng. Học cách điều chỉnh cường độ và nói rõ nhu cầu nghỉ biến sự cổ vũ ban đầu thành nếp có thể duy trì."
+    },
+    {
+      "position": 2,
+      "title": "Sự đều đặn đáng tin hơn màn cố sức",
+      "interpretation": "Một nếp vận động, nghỉ ngơi hoặc giải tỏa sức ép vừa sức có giá trị hơn biểu hiện quyết liệt nhưng ngắn ngủi. Thành thật với mức năng lượng giúp bạn không phải che sự quá tải để theo kịp người khác. Điều nhỏ làm được lâu mới tạo nền cho thay đổi lớn."
+    },
+    {
+      "position": 3,
+      "title": "Khoảng trống trong lịch không cần được lấp kín",
+      "interpretation": "Khi có thêm thời gian hoặc cảm thấy sung sức hơn, bạn dễ tăng hoạt động vì con đường đang thuận. Năng lượng mới cũng tạo trách nhiệm giữ khoảng nghỉ và khả năng hồi phục. Dùng hết mọi khoảng trống có thể khiến một nhịp tốt nhanh chóng trở thành sức ép mới."
+    },
+    {
+      "position": 4,
+      "title": "Tiến bộ được nuôi bởi cả môi trường quanh bạn",
+      "interpretation": "Một lịch sống phù hợp thường nhờ không gian, người đồng hành và những điều kiện giúp bạn nghỉ hoặc vận động đều. Nhận ra phần nâng đỡ ấy giúp bạn bảo vệ điều đang có và không tự quy mọi thay đổi cho ý chí. Môi trường tốt là một phần của sức bền."
+    },
+    {
+      "position": 5,
+      "title": "Tăng từng bậc để cơ thể và đời sống cùng thích nghi",
+      "interpretation": "Thay đổi cường độ, thời lượng hoặc nếp sinh hoạt quá nhanh dễ làm lịch sống mất cân bằng. Mỗi bước cần đủ lâu để bạn nhận ra mức năng lượng, giấc nghỉ và khả năng duy trì thực tế. Đi chậm có căn cứ giúp điều mới hòa vào đời sống thay vì lấn át nó."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tự cải thiện mãi khi đã quên điều cần gìn giữ",
+      "interpretation": "Bạn có thể liên tục đặt mục tiêu cao hơn chỉ vì dừng lại tạo cảm giác thụt lùi. Khi mọi nỗ lực đều phục vụ con số hoặc hình ảnh mà không làm đời sống dễ chịu và bền hơn, sự kiên trì đã mất hướng. Cần xét lại mục đích trước khi tiếp tục tăng sức ép."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "2.0"
+  }
+}

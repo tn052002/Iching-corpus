@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bén rễ từng bước khi đi tới một nơi mới",
+    "coreMeaning": "Một hành trình dài hoặc cuộc chuyển chỗ ở trở nên vững khi việc chuẩn bị, khả năng tự xoay xở và sự hiểu nơi đến được gây dựng từng phần. Đi xa hơn không tự đồng nghĩa với sống tốt hơn. Mỗi bước cần giúp bạn rõ thêm lịch trình, chỗ ở, nghĩa vụ và cách hòa nhập, để sự dịch chuyển bên ngoài đi cùng năng lực đứng vững ở nơi mới.",
+    "shadow": "Điểm đến xa hơn, mới hơn hoặc được đánh giá cao hơn dễ tạo cảm giác đời sống đang đi lên. Nếu điều kiện ở, khả năng thích nghi và lý do ra đi còn mơ hồ, hành trình lớn chỉ làm sự chông chênh khó quay lại sửa hơn.",
+    "distilledWisdom": "Đi xa bền vững khi mỗi chặng làm bạn hiểu và đứng vững hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự chào đón mở cửa, nhưng bạn vẫn phải học nơi đến",
+      "interpretation": "Một người quen, chủ nhà hoặc cộng đồng mới có thể giúp bạn bớt e ngại khi bắt đầu hành trình. Sự đón nhận ấy là thuận lợi đầu tiên, không phải bảo đảm mọi việc đã ổn. Bạn vẫn cần hiểu quy ước, tự lo phần của mình và thích nghi qua trải nghiệm thật."
+    },
+    {
+      "position": 2,
+      "title": "Giữ đúng hẹn đáng tin hơn hành trang phô trương",
+      "interpretation": "Khi đi cùng người khác hoặc mới đến một nơi, sự chân thành hiện ra trong cách bạn giữ lịch, chia sẻ thông tin và thực hiện phần đã nhận. Không cần tạo ấn tượng bằng kế hoạch lớn hay vẻ sành sỏi. Một người bạn đường đáng tin giúp hành trình nhẹ hơn từ việc nhỏ."
+    },
+    {
+      "position": 3,
+      "title": "Đường thông vẫn đòi hỏi chuẩn bị cho nơi đến",
+      "interpretation": "Vé, lịch trình, chỗ ở hoặc thủ tục có thể được thu xếp thuận lợi khiến chuyến đi tưởng như không còn trở ngại. Nhưng đến được nơi chưa phải đã sống được ở đó. Cần nhìn cả chi phí, nghĩa vụ, đầu mối hỗ trợ và những việc phải tự đảm nhận sau khi tới."
+    },
+    {
+      "position": 4,
+      "title": "Một chỗ đứng mới được nâng bởi nhiều người",
+      "interpretation": "Khả năng chuyển đi hoặc ổn định nơi mới thường nhờ người chỉ đường, người đón tiếp và những điều kiện đã được chuẩn bị trước. Ghi nhận sự nâng đỡ giúp bạn tôn trọng thỏa thuận và không xem hỗ trợ là đương nhiên. Hòa nhập bắt đầu từ cách đáp lại điều mình đã nhận."
+    },
+    {
+      "position": 5,
+      "title": "Ổn định từng bậc trước khi đi xa hơn",
+      "interpretation": "Từ chỗ ở tạm đến nếp sinh hoạt, từ biết đường đến có quan hệ hỗ trợ, mỗi bậc cần thời gian để kiểm chứng. Vội chuyển tiếp khi phần căn bản chưa ổn làm hành trình phụ thuộc vào may mắn. Tiến từng chặng cho phép bạn điều chỉnh trước khi khoảng cách lớn hơn."
+    },
+    {
+      "position": 6,
+      "title": "Đừng tiếp tục dịch chuyển khi đã quên mình tìm gì",
+      "interpretation": "Bạn có thể liên tục chọn nơi xa hơn hoặc mới hơn vì ở lại tạo cảm giác không tiến bộ. Khi mỗi lần đi chỉ kéo dài sự bất định và không đưa mình gần hơn với đời sống mong muốn, bền bỉ đã thành trốn tránh. Cần nhìn lại lý do trước hành trình kế tiếp."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "2.0"
+  }
+}

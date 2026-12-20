@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gây dựng năng lực trước khi bước lên vai trò lớn",
+    "coreMeaning": "Sự tiến lên trong công việc bắt đầu từ năng lực được bồi đắp, trách nhiệm được làm trọn và lòng tin tích lũy qua thời gian. Chức vị có thể đến sau, nhưng khả năng gánh việc phải lớn lên từ trước. Khi một cơ hội mở ra, điều đáng xét không chỉ là bạn được trao quyền gì mà còn là mình đã sẵn sàng chịu phần trách nhiệm nào.",
+    "shadow": "Một chức danh mới hoặc sự chú ý từ cấp trên dễ tạo cảm giác bạn đã trưởng thành tương xứng. Nếu tay nghề, khả năng phối hợp và sức chịu trách nhiệm chưa theo kịp, bước tiến bên ngoài sẽ làm lộ nền móng còn yếu.",
+    "distilledWisdom": "Vai trò bền vững được nâng bởi năng lực đã rèn, không bởi danh xưng đi trước."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Được tin tưởng là điểm mở đầu, không phải bằng chứng cuối",
+      "interpretation": "Một người có kinh nghiệm hoặc một tập thể có thể nhìn thấy khả năng của bạn trước khi bạn hoàn toàn tự tin. Sự nâng đỡ ấy mở cánh cửa đầu tiên, nhưng uy tín chỉ hình thành khi bạn tiếp nhận phản hồi, học phần còn thiếu và làm được việc đã nhận."
+    },
+    {
+      "position": 2,
+      "title": "Sự đáng tin có giá trị hơn màn thể hiện lớn",
+      "interpretation": "Trong quan hệ nghề nghiệp lâu dài, một cam kết được giữ và một khó khăn được báo sớm có trọng lượng hơn lời nói hào nhoáng. Bạn không cần phô đủ thành tích để được nhìn nhận. Sự chân thành phải đi cùng cách làm khiến đồng nghiệp có thể dựa vào."
+    },
+    {
+      "position": 3,
+      "title": "Cơ hội rộng hơn luôn kéo theo trách nhiệm mới",
+      "interpretation": "Một vị trí trống, dự án mới hoặc phạm vi quyền hạn rộng hơn có thể khiến con đường trước mắt trở nên thông thoáng. Đừng nhầm ít trở ngại với ít đòi hỏi. Cần nhìn rõ tiêu chuẩn, người bị ảnh hưởng và kết quả bạn sẽ phải chịu trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Bước tiến của bạn không chỉ do một mình bạn tạo ra",
+      "interpretation": "Khi công việc đi lên, hãy nhận ra phần đóng góp của người hướng dẫn, đồng nghiệp và hệ thống đã trao cơ hội. Ghi nhận đúng không làm giảm năng lực cá nhân. Nó giúp bạn sử dụng vị thế mới công bằng hơn và không biến thành quả chung thành câu chuyện riêng mình."
+    },
+    {
+      "position": 5,
+      "title": "Đi từng bậc để trách nhiệm theo kịp quyền hạn",
+      "interpretation": "Muốn dẫn dắt cần biết cộng tác; muốn quyết định cần hiểu hậu quả; muốn được tín nhiệm cần làm trọn điều đã nhận. Bỏ qua các bậc này có thể đưa bạn lên nhanh nhưng không giúp đứng vững. Mỗi bước nghề nghiệp cần tạo thêm năng lực cho bước kế tiếp."
+    },
+    {
+      "position": 6,
+      "title": "Đừng theo đuổi chức vị khi đã mất lý do tiến lên",
+      "interpretation": "Bạn có thể tiếp tục nhận thêm việc, quyền hạn và danh tiếng chỉ vì không muốn dừng lại. Khi sự tiến lên không còn phục vụ công việc có ích hoặc phẩm chất bạn muốn giữ, bền bỉ sẽ thành mù quáng. Cần xét lại hướng đi trước khi cố nhiều hơn."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "2.0"
+  }
+}

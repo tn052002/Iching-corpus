@@ -1,0 +1,51 @@
+{
+  "number": 46,
+  "name": "Địa Phong Thăng",
+  "shortName": "Thăng",
+  "chineseName": "升",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để mỗi người lớn lên qua trách nhiệm vừa sức",
+    "coreMeaning": "Một gia đình trưởng thành khi từng người dần biết tự lo, chia sẻ việc chung và chịu trách nhiệm phù hợp với khả năng. Nếp nhà bền không được tạo bởi một người luôn gánh thay, mà bởi những bước nhỏ giúp người khác lớn lên. Vai vế có thể trao quyền lên tiếng, nhưng sự tin cậy chỉ đến khi quyền ấy đi cùng công bằng và khả năng nâng đỡ.",
+    "shadow": "Tuổi tác, vai vế hoặc việc hy sinh nhiều dễ khiến một người tin rằng mình đã đủ quyền quyết mọi chuyện. Nếu khả năng lắng nghe và chia trách nhiệm không theo kịp, vị trí cao hơn trong nhà chỉ làm người khác khó trưởng thành và khó nói thật.",
+    "distilledWisdom": "Nếp nhà đi lên khi trách nhiệm được trao dần, không bị giữ trong một tay."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Được người nhà tin là cơ hội để tập gánh việc",
+      "interpretation": "Khi gia đình trao cho bạn một phần trách nhiệm mới, sự tin cậy ấy có thể giúp bạn bước qua thiếu tự tin. Đón nhận không có nghĩa phải biết làm mọi thứ ngay. Hỏi kinh nghiệm, báo điều chưa rõ và hoàn tất phần đã nhận là cách biến sự nâng đỡ thành năng lực thật."
+    },
+    {
+      "position": 2,
+      "title": "Việc nhỏ làm thật giữ nếp nhà tốt hơn lời lớn",
+      "interpretation": "Gia đình không cần lời tuyên bố sẽ lo tất cả; điều cần hơn là những đóng góp đều đặn và đáng tin. Làm phần việc đã nhận, giữ lời hẹn và nói thật khi quá sức tạo nền hợp tác. Hình thức long trọng không bù được việc trách nhiệm thường ngày bị bỏ trống."
+    },
+    {
+      "position": 3,
+      "title": "Quyền tự chủ mới luôn đi cùng phần phải gánh",
+      "interpretation": "Khi một người được tự quyết nhiều hơn hoặc đảm nhận vai trò lớn hơn trong nhà, khoảng rộng mới có thể đem lại hào hứng. Nhưng tự chủ không chỉ là bớt bị can thiệp. Nó còn là hiểu ảnh hưởng lên người khác và chịu trách nhiệm cho lựa chọn của mình."
+    },
+    {
+      "position": 4,
+      "title": "Sự trưởng thành mang dấu tay của nhiều thế hệ",
+      "interpretation": "Khả năng đứng vững của một người thường được nuôi bởi công sức, kinh nghiệm và cơ hội từ người thân đi trước. Nhìn nhận điều ấy không buộc bạn sống theo mọi kỳ vọng cũ. Nó giúp bạn tiếp nhận phần hữu ích, biết ơn đúng chỗ và trao lại sự nâng đỡ mà không kiểm soát."
+    },
+    {
+      "position": 5,
+      "title": "Trao trách nhiệm từng bậc để người thân đứng vững",
+      "interpretation": "Một người cần được làm phần vừa sức trước khi gánh việc lớn hơn. Làm thay mãi khiến họ thiếu cơ hội học, còn giao quá nhiều một lúc dễ biến trưởng thành thành trừng phạt. Nếp nhà vững khi quyền tự quyết và nghĩa vụ được mở rộng theo năng lực thực."
+    },
+    {
+      "position": 6,
+      "title": "Đừng nâng vị thế gia đình bằng một hướng mù quáng",
+      "interpretation": "Theo đuổi danh tiếng, thành tích hoặc quyền quyết trong nhà có thể trở thành mục tiêu tự thân. Khi mọi người phải hy sinh sự gần gũi và tiếng nói để giữ hình ảnh đi lên, nỗ lực ấy đã lệch hướng. Cần trở lại điều gia đình thực sự muốn bảo vệ trước khi đòi thêm."
+    }
+  ],
+  "source": {
+    "file": "46-dia-phong-thang.json",
+    "reflectionQuestionId": 46,
+    "editorialVersion": "2.0"
+  }
+}
