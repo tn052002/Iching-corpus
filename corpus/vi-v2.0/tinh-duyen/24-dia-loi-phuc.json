@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trở về với sự chân thành giữa hai người",
+    "coreMeaning": "Khi tình cảm đã xa khỏi sự tin cậy, một bước trở lại có thể bắt đầu bằng việc nói thật điều mình đã né tránh, nhận phần trách nhiệm thuộc về mình và lắng nghe câu trả lời. Trở về không nhất thiết là nối lại một mối quan hệ cũ. Đó là khôi phục cách yêu có tôn trọng, để lựa chọn tiếp tục hay rời đi đều không phản bội điều chân thực.",
+    "shadow": "Nỗi nhớ dễ làm quá khứ trở nên đẹp hơn điều hai người từng thực sự sống. Quay lại chỉ vì cô đơn, tiếc nuối hoặc sợ mất một mối duyên có thể tái lập đúng tổn thương cũ. Sự tái hợp không có giá trị nếu cách đối xử giữa hai người không đổi.",
+    "distilledWisdom": "Trở lại với một người chỉ có nghĩa khi sự tôn trọng cũng trở lại."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa một lời làm tổn thương ngay khi nhận ra",
+      "interpretation": "Một câu nói thiếu cân nhắc hoặc phản ứng khiến người kia bị xem nhẹ chưa cần trở thành khoảng cách dài. Nhận lỗi sớm, không biện hộ và để người kia nói rõ tác động giúp hai người quay lại đối thoại. Sửa khi sai lệch còn nhỏ là cách bảo vệ lòng tin."
+    },
+    {
+      "position": 2,
+      "title": "Tìm lại cách yêu khiến cả hai được tôn trọng",
+      "interpretation": "Sự trở lại lành mạnh không đến từ xấu hổ hay tự trừng phạt. Nó đến khi bạn nhớ rằng tình cảm tốt cần trung thực, tự nguyện và ranh giới rõ. Một người đáng tin hoặc một hình mẫu quan hệ lành mạnh có thể giúp bạn nhận ra điều gì giữa hai người cần được khôi phục."
+    },
+    {
+      "position": 3,
+      "title": "Quay lại nhiều lần vẫn phải hiểu vòng lặp",
+      "interpretation": "Hai người có thể xa rồi gần nhiều lần, nhưng mỗi lần trở lại chỉ có giá trị nếu làm rõ điều đã đẩy nhau ra xa. Lời hứa mới không đủ khi cách tranh luận, giữ lời hoặc tôn trọng ranh giới vẫn cũ. Nhìn thẳng vòng lặp quan trọng hơn đếm số lần đã tha thứ."
+    },
+    {
+      "position": 4,
+      "title": "Giữ điều đúng dù người khác không đồng tình",
+      "interpretation": "Bạn có thể bị thúc ép quay lại, tiến nhanh hoặc chấp nhận một cách yêu mà mọi người xem là bình thường. Nhưng số đông không sống thay hậu quả của lựa chọn ấy. Trung thành với sự tự nguyện và tôn trọng có thể khiến bạn đi một mình trong một đoạn, nhưng không khiến bạn sai."
+    },
+    {
+      "position": 5,
+      "title": "Lời xin lỗi cần được tiếp nối bằng cách sống",
+      "interpretation": "Sự chân thành không nằm ở lời hứa sẽ yêu khác đi, mà ở cách hai người cư xử sau cuộc nói chuyện. Giữ lời, tôn trọng câu trả lời và chịu trách nhiệm khi làm tổn thương mới cho thấy một sự trở lại thật. Người kia không có nghĩa vụ tin ngay chỉ vì bạn đã nhận ra điều cần sửa."
+    },
+    {
+      "position": 6,
+      "title": "Đừng gọi sự cố chấp là chung thủy",
+      "interpretation": "Khi sự từ chối, mất tin cậy hoặc ranh giới đã được nói rõ, tiếp tục theo đuổi chỉ vì đã dành nhiều tình cảm không mở ra đường trở lại. Nó phủ nhận thực tế giữa hai người. Chung thủy với điều chân thực đôi khi là ngừng bảo vệ một hình dung không còn được cả hai cùng chọn."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "2.0"
+  }
+}

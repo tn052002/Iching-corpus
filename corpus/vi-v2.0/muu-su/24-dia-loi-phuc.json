@@ -1,0 +1,51 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Trở lại nhu cầu thật trước khi làm tiếp",
+    "coreMeaning": "Một dự định chệch hướng vẫn có thể tìm lại sức sống khi bạn quay về câu hỏi nó cần giải quyết điều gì, cho ai và bằng nguồn lực nào. Bước trở lại nên đủ nhỏ để kiểm chứng một giả định, khôi phục trách nhiệm hoặc nối lại việc còn giá trị. Không cần cứu nguyên kế hoạch cũ; cần giữ đúng mục đích và thay cách triển khai đã dẫn mình đi xa.",
+    "shadow": "Công sức đã bỏ ra dễ khiến người khởi xướng xem việc quay lại kế hoạch ban đầu là trung thành. Nhưng nếu nhu cầu, điều kiện hoặc người chịu tác động đã đổi, giữ nguyên chỉ là lặp lại sai lệch. Khởi động lại mà không học từ lần trước sẽ tiêu hao thêm nguồn lực.",
+    "distilledWisdom": "Quay về đúng mục đích để tìm một cách làm phù hợp hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa một giả định sai trước khi triển khai rộng",
+      "interpretation": "Khi vừa thấy nhu cầu không như dự tính, nguồn lực thiếu hoặc trách nhiệm chưa rõ, quay lại ngay sẽ tránh nhiều cam kết không cần thiết. Một thử nghiệm nhỏ được điều chỉnh sớm có giá trị hơn việc bảo vệ kế hoạch cho đẹp. Nhận ra lệch hướng là một phần của triển khai có trách nhiệm."
+    },
+    {
+      "position": 2,
+      "title": "Tìm lại mục đích nhờ người giữ điều đúng",
+      "interpretation": "Một người cùng làm chính trực hoặc người thực sự chịu tác động có thể nhắc bạn điều dự định vốn muốn giải quyết. Trở lại tốt không đến từ xấu hổ vì kế hoạch đã lệch, mà từ việc lắng nghe giá trị và nhu cầu thật. Khi mục đích rõ, cách làm mới có chỗ để thay đổi."
+    },
+    {
+      "position": 3,
+      "title": "Nhiều lần đổi hướng vẫn phải hiểu nguyên nhân",
+      "interpretation": "Một dự định có thể cần điều chỉnh nhiều lần trước khi đứng vững. Điều đáng ngại không phải số lần quay lại, mà là mỗi vòng vẫn mắc đúng lỗi vì không xem lại giả định, quyền quyết định hoặc khả năng giữ lời. Mỗi lần sửa phải tạo thêm hiểu biết, không chỉ tạo một lịch triển khai mới."
+    },
+    {
+      "position": 4,
+      "title": "Giữ mục đích đúng dù tập thể muốn làm tiếp",
+      "interpretation": "Khi mọi người đã quen với kế hoạch, người đề nghị quay lại nhu cầu ban đầu có thể bị xem là cản trở. Nhưng đồng thuận không thay thế bằng chứng. Bạn không cần chống lại cả nhóm; cần đủ rõ để không tiếp tục phần việc đã rời khỏi mục đích hoặc gây hệ quả không ai nhận trách nhiệm."
+    },
+    {
+      "position": 5,
+      "title": "Nhận trách nhiệm bằng cách sửa cách triển khai",
+      "interpretation": "Một lời thừa nhận kế hoạch có vấn đề chưa phải là sự trở lại. Sự chân thành nằm ở việc cập nhật giả định, phân lại trách nhiệm và để quyết định sau dựa trên dữ kiện mới. Người khởi xướng không cần chứng minh mình luôn đúng; cần cho thấy mình sửa được điều đã dẫn cả việc đi sai."
+    },
+    {
+      "position": 6,
+      "title": "Đừng cứu kế hoạch đã mất lý do tồn tại",
+      "interpretation": "Khi nhu cầu không còn, điều kiện cốt lõi đã đổi hoặc hậu quả liên tục bác bỏ dự tính, đổ thêm nguồn lực chỉ vì đã đi quá xa sẽ khóa đường quay lại. Công sức cũ là dữ liệu để học, không phải nghĩa vụ phải làm tiếp. Thừa nhận dự định hết cơ sở cũng là một quyết định."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.json",
+    "reflectionQuestionId": 24,
+    "editorialVersion": "2.0"
+  }
+}
