@@ -1,0 +1,52 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giải quyết việc nhà mà không chia người thân thành phe",
+    "coreMeaning": "Bất đồng trong gia đình thường trộn lẫn việc đang xảy ra với những tổn thương cũ và vai vế lâu năm. Hãy đưa cuộc nói chuyện về nhu cầu, trách nhiệm và ảnh hưởng thật lên người trong nhà. Điều đúng cần được giữ, nhưng một nếp nhà bền không được xây bằng việc một người luôn phải thua.",
+    "shadow": "Khi muốn chứng minh mình là người hy sinh nhiều nhất hoặc hiểu chuyện nhất, bạn dễ gọi thêm người đứng về phía mình và biến việc chung thành cuộc xét công tội. Người ít quyền hơn có thể im lặng nhưng bất mãn vẫn còn. Hòa khí bề mặt không chữa được một cách phân xử thiên lệch.",
+    "distilledWisdom": "Việc nhà được giải quyết khi trách nhiệm rõ hơn, không phải khi phe mình đông hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói việc nhỏ trước khi nó kéo theo chuyện cũ",
+      "interpretation": "Một phần việc bị bỏ quên, lời hứa không được giữ hay cách sinh hoạt gây phiền nên được gọi đúng tên từ sớm. Nếu tích lại, chuyện hiện tại dễ thành cái cớ kể hết lỗi cũ. Giải quyết điều cụ thể giúp người thân sửa việc mà không bị phủ định cả con người."
+    },
+    {
+      "position": 2,
+      "title": "Lùi khỏi thế đối đầu để bảo vệ người trong nhà",
+      "interpretation": "Khi vai vế, số đông hoặc cơn giận khiến một người không còn khả năng lên tiếng, tranh luận tiếp chỉ làm tổn thương lan rộng. Tạm dừng giúp nhu cầu thiết yếu và phẩm giá được giữ lại. Rút khỏi lúc nóng không xóa việc cần bàn, nhưng ngăn cả nhà phải trả giá thay."
+    },
+    {
+      "position": 3,
+      "title": "Giữ nếp công bằng, đừng kể công để đòi quyền",
+      "interpretation": "Người gánh nhiều việc có quyền yêu cầu trách nhiệm được chia lại. Nhưng dùng hy sinh cũ để nắm quyền quyết định mọi chuyện sẽ làm đóng góp mất ý nghĩa. Hãy nói rõ phần đã làm, phần không thể tiếp tục gánh và điều mỗi người cần tự chịu trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Biết mình không đúng thì sửa cách trong nhà",
+      "interpretation": "Một nguyên tắc từng phù hợp có thể trở nên bất công khi hoàn cảnh và khả năng của các thành viên thay đổi. Thừa nhận điều đó không làm vai trò của bạn suy yếu. Nó cho thấy nếp nhà có thể học, thay vì buộc người thân sống mãi dưới một quyết định cũ."
+    },
+    {
+      "position": 5,
+      "title": "Phân xử việc chung bằng nguyên tắc áp dụng cho mọi người",
+      "interpretation": "Khi mâu thuẫn không tự lắng, cần làm rõ ai chịu ảnh hưởng, ai có trách nhiệm và tiêu chí nào được dùng để quyết định. Người có tiếng nói lớn phải chịu cùng nguyên tắc với người khác. Công bằng trong nhà không phải chia đều mọi thứ, mà là không tùy tiện theo tình cảm hay vai vế."
+    },
+    {
+      "position": 6,
+      "title": "Ép người thân nhận thua sẽ để lại bất mãn",
+      "interpretation": "Bạn có thể giành được quyền quyết định bằng tuổi tác, tiền bạc hoặc sự ủng hộ của số đông. Nhưng một người tuân theo vì không còn đường nói chưa thật sự đồng thuận. Chiến thắng như vậy giữ được trật tự trước mắt nhưng làm lòng tin và sự chủ động trong nhà yếu đi."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "2.0"
+  }
+}
+

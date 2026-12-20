@@ -1,0 +1,52 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ quyền lợi tiền bạc nhưng tính cả giá của tranh chấp",
+    "coreMeaning": "Bất đồng về tiền thường kéo theo cảm giác bị xem thường hoặc lợi dụng. Hãy tách số tiền, nghĩa vụ và bằng chứng khỏi cơn giận để nhìn đúng điều cần bảo vệ. Một quyền lợi chính đáng vẫn cần được theo đuổi bằng cách tương xứng, vì chi phí, thời gian và quan hệ mất đi cũng là phần của cái giá.",
+    "shadow": "Khi chuyện tiền trở thành chuyện danh dự, bạn dễ tiêu thêm công sức chỉ để buộc bên kia nhận thua. Một khoản nhỏ có thể kéo theo chi phí lớn, còn mong muốn lấy đủ từng phần dễ che khuất dòng tiền và trách nhiệm đang cần giữ. Thắng trên giấy chưa chắc làm nền tài chính vững hơn.",
+    "distilledWisdom": "Đòi điều thuộc về mình không có nghĩa phải trả bất kỳ giá nào để thắng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đối chiếu khoản lệch trước khi nghi ngờ ý đồ",
+      "interpretation": "Một khoản thanh toán thiếu, chi phí chưa rõ hoặc cách hiểu khác nhau về nghĩa vụ nên được xác minh sớm. Khi con số và thỏa thuận còn có thể đối chiếu, đừng vội biến sai sót thành cáo buộc. Làm rõ từ đầu thường giữ được cả tiền lẫn khả năng hợp tác."
+    },
+    {
+      "position": 2,
+      "title": "Đừng theo tranh chấp vượt quá sức gánh tài chính",
+      "interpretation": "Có lúc quyền lợi là thật nhưng cách đòi lại khiến thời gian, chi phí và dòng tiền bị bào mòn hơn giá trị đang tranh. Rút khỏi một con đường không tương xứng không đồng nghĩa từ bỏ mọi quyền lợi. Nó giúp bạn giữ nguồn lực để chọn cách giải quyết khả thi hơn."
+    },
+    {
+      "position": 3,
+      "title": "Giữ phần chính đáng, đừng nhận lợi ích không thuộc mình",
+      "interpretation": "Bảo vệ tiền và công sức đã tạo ra là cần thiết, nhưng tranh chấp không trao quyền phóng đại thiệt hại hay chiếm phần của người khác. Khi bạn chỉ yêu cầu điều có căn cứ, lập trường trở nên vững hơn. Lợi ích giành thêm bằng mập mờ thường mang theo nghĩa vụ và mất lòng tin."
+    },
+    {
+      "position": 4,
+      "title": "Sai cách tính thì sửa trước khi thiệt hại lớn hơn",
+      "interpretation": "Một giả định về khoản thu, chi phí hoặc nghĩa vụ có thể không còn đúng khi dữ kiện mới xuất hiện. Cố giữ cách tính cũ vì đã từng bảo vệ nó chỉ kéo dài sai lệch. Điều chỉnh thỏa thuận hoặc kỳ vọng theo điều đã rõ giúp tiền bạc trở lại đúng vai trò của nó."
+    },
+    {
+      "position": 5,
+      "title": "Dựa vào chứng từ và nguyên tắc rõ ràng để phân định",
+      "interpretation": "Khi lời nói không còn đủ, sổ sách, cam kết và cách tính nhất quán giúp các bên thấy điều gì thực sự đã xảy ra. Người phân xử cần độc lập với lợi ích đang tranh và nghe đủ thông tin. Sự minh bạch không bảo đảm ai cũng hài lòng, nhưng ngăn quyền lực thay thế sự thật."
+    },
+    {
+      "position": 6,
+      "title": "Khoản tiền thắng được có thể làm mất nguồn thu",
+      "interpretation": "Bạn có thể thu đủ phần đang tranh nhưng đồng thời phá hỏng một quan hệ làm ăn hoặc danh tiếng đã tạo ra thu nhập lâu dài. Điều đó không có nghĩa phải chịu thiệt để giữ hòa khí. Nó nhắc bạn cân cả hậu quả sau tranh chấp, không chỉ số tiền trước mắt."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "2.0"
+  }
+}
+

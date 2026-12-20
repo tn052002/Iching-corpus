@@ -1,0 +1,52 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tranh luận để hiểu đúng, không để bảo vệ hình ảnh giỏi",
+    "coreMeaning": "Bất đồng về một lời giải, cách hiểu hay mức tiến bộ là cơ hội kiểm chứng kiến thức nếu mọi người cùng dựa vào lý lẽ và bằng chứng. Hãy bảo vệ điều mình tin là đúng, nhưng giữ khả năng sửa khi dữ kiện khác xuất hiện. Người học trưởng thành cần sự thật hơn cảm giác thắng một cuộc tranh luận.",
+    "shadow": "Nỗi sợ bị xem là kém dễ khiến bạn bám vào câu trả lời cũ, bắt lỗi người khác và dùng kiến thức để giữ vị thế. Bạn có thể nói thắng nhưng không học thêm được gì. Khi danh tiếng quan trọng hơn việc hiểu đúng, phản hồi nào cũng bị cảm nhận như một cuộc tấn công.",
+    "distilledWisdom": "Một lập luận tốt phải chịu được kiểm chứng và cho phép người nói sửa mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ chỗ hiểu khác trước khi tranh luận dài",
+      "interpretation": "Hai người có thể dùng cùng một từ nhưng đang nói về hai khái niệm khác nhau. Xác định đề bài, tiêu chí và điểm bất đồng cụ thể giúp tránh một cuộc tranh cãi không gặp nhau. Khi sai lệch còn nhỏ, một câu hỏi đúng thường hữu ích hơn nhiều lượt phản bác."
+    },
+    {
+      "position": 2,
+      "title": "Dừng bảo vệ câu trả lời đã mất căn cứ",
+      "interpretation": "Khi bằng chứng liên tục bác bỏ cách hiểu của bạn, tiếp tục tranh chỉ để không mất mặt làm việc học mắc kẹt. Rút khỏi lập trường cũ cho phép bạn quay lại nền tảng, hỏi người hiểu rõ hơn và xây lời giải khác. Thừa nhận chưa biết là giữ năng lực học tiếp."
+    },
+    {
+      "position": 3,
+      "title": "Giữ sự trung thực, đừng giành công trong học tập",
+      "interpretation": "Kết quả học tập chỉ có giá trị khi phản ánh điều bạn thực sự hiểu và làm được. Nhận ý tưởng của người khác, che phần chưa biết hoặc tranh phần ghi nhận có thể đem lợi thế ngắn hạn nhưng làm năng lực thật bị bỏ đói. Giữ liêm chính bảo vệ nền tảng lâu dài hơn một thành tích."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu ra điều đúng thì đổi cách học",
+      "interpretation": "Một phương pháp, tài liệu hay cách giải từng được tin tưởng vẫn có thể bộc lộ giới hạn. Khi phản hồi cho thấy nguyên nhân sai nằm ở cách tiếp cận, đừng chỉ luyện nhiều hơn theo lối cũ. Thay đổi dựa trên hiểu biết mới là dấu hiệu của tiến bộ, không phải phủ nhận công sức trước đây."
+    },
+    {
+      "position": 5,
+      "title": "Dùng bằng chứng công bằng để đánh giá năng lực",
+      "interpretation": "Khi có bất đồng về kết quả, cần quay về yêu cầu đã nêu, bài làm cụ thể và tiêu chí áp dụng nhất quán. Người hướng dẫn phải nghe cách người học lập luận, không chỉ nhìn đáp án cuối. Một đánh giá công tâm chỉ ra được phần đã hiểu, phần còn thiếu và cơ sở của nhận định."
+    },
+    {
+      "position": 6,
+      "title": "Thắng cuộc tranh luận có thể làm việc học dừng lại",
+      "interpretation": "Bạn có thể khiến người khác không còn muốn phản biện nhờ nói nhanh, biết nhiều hoặc giữ vị thế cao hơn. Nhưng khi không ai chỉ ra điểm mù, hiểu biết dễ trở nên khép kín. Giá trị của trao đổi nằm ở điều được làm rõ, không ở số lần người khác phải nhường lời."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "2.0"
+  }
+}
+

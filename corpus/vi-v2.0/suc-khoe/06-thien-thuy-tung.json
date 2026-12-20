@@ -1,0 +1,52 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đừng biến chăm sóc bản thân thành cuộc đấu với giới hạn",
+    "coreMeaning": "Có lúc bạn phải bảo vệ thời gian nghỉ, nhịp sinh hoạt và giới hạn dùng sức trước những đòi hỏi bên ngoài. Nhưng chăm sóc bản thân không phải cuộc chứng minh rằng ý chí luôn thắng mọi dấu hiệu mệt mỏi. Hãy dựa vào điều quan sát được trong đời sống để phân định lúc cần kiên trì và lúc cần đổi nhịp.",
+    "shadow": "Khi sức khỏe trở thành thước đo bản lĩnh, bạn dễ tranh cãi với chính nhu cầu của mình, xem nghỉ ngơi là thua cuộc hoặc cố đạt một chuẩn chỉ để chứng minh người khác sai. Cuộc đấu ấy có thể giữ hình ảnh kỷ luật trước mắt nhưng làm khả năng hồi phục và đời sống cân bằng yếu đi.",
+    "distilledWisdom": "Bảo vệ sức khỏe không cần bạn phải chiến thắng chính cơ thể mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Điều chỉnh lệch nhịp nhỏ trước khi thành quá tải",
+      "interpretation": "Một chuỗi ngày thiếu nghỉ, giờ giấc đảo lộn hoặc sức ép liên tục nên được nhìn lại khi nó còn có thể điều chỉnh. Chờ đến lúc mọi thứ xáo trộn mới phản ứng thường khiến thay đổi khó hơn. Sửa sớm một nếp nhỏ giúp đời sống không biến thành cuộc chống chịu kéo dài."
+    },
+    {
+      "position": 2,
+      "title": "Rời nhịp sống mà bạn không thể duy trì",
+      "interpretation": "Khi một cường độ liên tục vượt quá khả năng nghỉ và hồi phục, cố theo chỉ để không bị xem là yếu sẽ kéo nhiều phần đời sống vào thế căng thẳng. Giảm tải hoặc đổi nhịp không phải nhận thua. Đó là giữ sức cho những trách nhiệm thật sự cần bạn."
+    },
+    {
+      "position": 3,
+      "title": "Giữ nếp có ích, đừng lấy thành tích làm phần thưởng",
+      "interpretation": "Một nếp ăn, nghỉ hay vận động giúp bạn ổn định đáng được giữ vì tác động thực tế của nó. Nếu nó trở thành cách hơn thua, bạn dễ tăng yêu cầu chỉ để có con số đẹp hơn. Chăm sóc bản thân bền khi không cần tranh công với người khác hoặc với chính mình hôm qua."
+    },
+    {
+      "position": 4,
+      "title": "Dữ kiện đời sống đổi thì cách chăm sóc cũng phải đổi",
+      "interpretation": "Một nhịp sinh hoạt từng phù hợp có thể không còn đáp ứng khi công việc, tuổi sống hay trách nhiệm thay đổi. Bám vào cách cũ chỉ vì từng tin nó đúng làm bạn bỏ qua điều đang quan sát được. Điều chỉnh theo giới hạn hiện tại là tỉnh táo, không phải thiếu kỷ luật."
+    },
+    {
+      "position": 5,
+      "title": "Phân định bằng quan sát rõ ràng và hỗ trợ phù hợp",
+      "interpretation": "Khi những lời khuyên trái chiều làm bạn bối rối, hãy tách điều mình thật sự quan sát được khỏi suy đoán và áp lực so sánh. Một nguồn hỗ trợ phù hợp cần lắng nghe đầy đủ, giải thích giới hạn hiểu biết và tôn trọng quyết định của bạn. Sự công tâm giúp nỗi sợ không thay thế dữ kiện."
+    },
+    {
+      "position": 6,
+      "title": "Thắng mục tiêu trước mắt có thể làm mất sức bền",
+      "interpretation": "Bạn có thể hoàn thành thêm việc, giữ chuỗi kỷ luật hoặc đạt một mốc mình muốn bằng cách liên tục ép sức. Nhưng nếu sau đó đời sống không còn chỗ cho nghỉ ngơi và quan hệ, thành tích ấy mang cái giá quá lớn. Sức bền đáng giữ hơn một lần chứng minh mình chịu được."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "2.0"
+  }
+}
+

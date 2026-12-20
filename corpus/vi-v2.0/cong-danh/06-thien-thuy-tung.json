@@ -1,0 +1,52 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bảo vệ tiêu chuẩn công việc mà không biến đồng nghiệp thành đối thủ",
+    "coreMeaning": "Bất đồng về cách làm, trách nhiệm hay sự ghi nhận cần được nói rõ trước khi nó thành cuộc đấu vị thế. Hãy dựa vào kết quả, tiêu chuẩn và phạm vi đã thống nhất để bảo vệ điều đúng. Mục tiêu là sửa công việc và giữ khả năng hợp tác, không phải buộc người khác thừa nhận bạn hơn họ.",
+    "shadow": "Nhu cầu chứng minh mình đúng dễ khiến bạn theo đuổi từng lời phản bác, gom đồng minh và biến một sai lệch nhỏ thành cuộc chiến danh tiếng. Bạn có thể thắng cuộc họp nhưng mất lòng tin, bị nhìn như người khó hợp tác và làm vấn đề thật chìm dưới chuyện hơn thua.",
+    "distilledWisdom": "Uy tín lớn lên khi bạn giải quyết được bất đồng mà không cần hạ thấp người khác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nói rõ bất đồng trước khi nó thành chuyện vị thế",
+      "interpretation": "Một hiểu lầm về phần việc, tiêu chuẩn hay lời hứa nên được làm rõ khi người liên quan còn sẵn sàng nghe nhau. Im lặng để tích bằng chứng hoặc kể lại với nhiều người chỉ làm vấn đề lan rộng. Giải quyết sớm giữ trọng tâm ở công việc thay vì danh dự cá nhân."
+    },
+    {
+      "position": 2,
+      "title": "Rời cuộc đối đầu không còn bảo vệ được công việc",
+      "interpretation": "Khi quyền quyết định quá chênh lệch và tranh luận chỉ làm đồng nghiệp khác bị cuốn vào, tiếp tục đẩy căng chưa chắc là can đảm. Lùi khỏi cuộc đấu trực diện giúp bạn bảo toàn trách nhiệm, tìm kênh phù hợp hơn hoặc chọn phần việc còn có thể làm tốt."
+    },
+    {
+      "position": 3,
+      "title": "Giữ phẩm chất nghề nghiệp, đừng giành công để thắng",
+      "interpretation": "Khi đóng góp bị nhìn nhận thiếu công bằng, bạn vẫn cần nêu rõ phần việc và quyền lợi chính đáng. Nhưng phóng đại vai trò hoặc phủ nhận công sức người khác sẽ làm chính lập luận của bạn yếu đi. Uy tín bền đến từ bằng chứng và cách cư xử nhất quán."
+    },
+    {
+      "position": 4,
+      "title": "Nhận ra mình sai thì đổi cách trước tập thể",
+      "interpretation": "Một quyết định đã công bố không buộc bạn phải bảo vệ nó đến cùng. Khi dữ kiện hoặc phản hồi cho thấy cách làm khác hợp lý hơn, thừa nhận và điều chỉnh sớm giúp giảm thiệt hại. Giữ thể diện bằng cố chấp thường làm năng lực phán đoán bị nghi ngờ lâu hơn."
+    },
+    {
+      "position": 5,
+      "title": "Dùng tiêu chuẩn công bằng để phân xử bất đồng",
+      "interpretation": "Khi các bên không tự thống nhất được, cần quay về phạm vi trách nhiệm, tiêu chí đánh giá và bằng chứng công việc. Người có quyền phân xử phải nghe đủ các phía và tránh ưu ái người có tiếng nói lớn hơn. Công bằng làm quyết định có thể được tôn trọng dù không ai được toàn ý."
+    },
+    {
+      "position": 6,
+      "title": "Thắng cuộc tranh công vẫn có thể mất uy tín",
+      "interpretation": "Bạn có thể giành được chức danh, phần ghi nhận hoặc quyền quyết định sau một cuộc đấu kéo dài. Nhưng nếu đồng nghiệp không còn tin cách bạn dùng quyền lực, chiến thắng ấy rất khó bền. Trước khi đẩy tranh chấp đến cùng, cần nhìn cả môi trường làm việc còn lại sau đó."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.json",
+    "reflectionQuestionId": 6,
+    "editorialVersion": "2.0"
+  }
+}
+
