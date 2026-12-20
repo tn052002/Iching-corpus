@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Để lòng tin lớn lên qua những va chạm ban đầu",
+    "coreMeaning": "Một mối quan hệ vừa bắt đầu hoặc vừa bước sang giai đoạn mới thường làm lộ khác biệt về nhu cầu, nhịp gần gũi và cách giữ lời. Va chạm đầu tiên chưa đủ để kết luận hai người sai đường. Điều cần nhìn là cả hai có thể nói thật, tôn trọng giới hạn và cùng xây lòng tin qua những việc thực tế hay không.",
+    "shadow": "Nỗi sợ mất nhau có thể khiến bạn cam kết trước khi hiểu lòng mình, còn nỗi sợ bị tổn thương dễ biến một khó khăn ban đầu thành lý do rút lui. Nguy hiểm hơn là dùng thời gian đã gắn bó để biện minh cho sự thiếu tôn trọng kéo dài. Tình cảm chỉ có nền khi nỗ lực đến từ hai phía.",
+    "distilledWisdom": "Đừng hỏi tình yêu có khó; hãy nhìn cách hai người cùng đi qua khó khăn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cho nhau thời gian trước khi đòi một cam kết lớn",
+      "interpretation": "Sự hấp dẫn ban đầu chưa cho thấy cách một người giữ lời, xử lý bất đồng hay tôn trọng ranh giới. Tiến chậm giúp hai bên quan sát điều đang hình thành thay vì lấp khoảng trống bằng kỳ vọng. Lòng tin có nền từ những trải nghiệm nhất quán, không từ tốc độ gọi tên mối quan hệ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng nhận lời chỉ vì đang cần một chỗ dựa",
+      "interpretation": "Sự quan tâm dễ được hiểu thành tình yêu khi bạn đang cô đơn hoặc mất phương hướng. Một lời cam kết trong lúc ấy có thể buộc cả hai vào điều chưa thật sự được lựa chọn. Phân biệt lòng biết ơn, nhu cầu được an ủi và mong muốn gắn bó giúp bạn đối xử công bằng với cả hai người."
+    },
+    {
+      "position": 3,
+      "title": "Đừng theo đuổi điều chỉ tồn tại trong suy đoán",
+      "interpretation": "Khi ý định và mức độ sẵn sàng của đối phương chưa rõ, những dấu hiệu rời rạc rất dễ được ghép thành câu chuyện bạn mong muốn. Tìm sự rõ ràng trước khi đặt tình cảm sâu thêm. Kiên trì một mình không biến một mối liên hệ thiếu đáp lại thành quan hệ có nền tảng."
+    },
+    {
+      "position": 4,
+      "title": "Thiện chí cần được mở đường bằng một cuộc nói thật",
+      "interpretation": "Nếu cả hai cùng muốn tiến gần nhưng đều giữ khoảng cách vì ngại ngần, một cuộc trao đổi thẳng thắn có thể tháo nút thắt. Sự chủ động chỉ có ý nghĩa khi tôn trọng quyền lựa chọn của người kia. Kết nối không phải ép câu trả lời, mà tạo đủ an toàn để mỗi người nói thật."
+    },
+    {
+      "position": 5,
+      "title": "Xây lòng tin từ những điều nhỏ có thể giữ",
+      "interpretation": "Lời hứa xa thường dễ hơn việc có mặt đúng lúc, nói rõ khi thay đổi và giữ sự tôn trọng trong bất đồng. Những hành động nhỏ lặp lại cho thấy mối quan hệ có khả năng nâng đỡ đời sống thật hay không. Đừng mở rộng cam kết nhanh hơn khả năng hai người thực hiện chúng."
+    },
+    {
+      "position": 6,
+      "title": "Thời gian đã gắn bó không bảo đảm đường phía trước",
+      "interpretation": "Nếu tổn thương, thiếu tôn trọng hoặc nỗ lực một chiều cứ lặp lại mà không có thay đổi thực chất, quá khứ chung không đủ làm lý do tiếp tục. Hãy nhìn vào điều mối quan hệ đang là, không chỉ điều hai người từng hy vọng. Đổi hướng không xóa giá trị của những gì đã trải qua."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "2.0"
+  }
+}

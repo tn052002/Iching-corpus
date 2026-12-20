@@ -1,0 +1,51 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dựng lại nếp nhà khi hoàn cảnh vừa đổi khác",
+    "coreMeaning": "Một thay đổi về người, việc hay nơi ở có thể khiến cách sinh hoạt cũ không còn phù hợp. Giai đoạn đầu thường lộn xộn vì trách nhiệm chưa chia lại, nhu cầu chưa được nói rõ và mỗi người thích nghi theo một nhịp khác nhau. Khó khăn ấy cần được dùng để dựng nếp mới, không phải để tìm một người gánh hết hoặc chịu lỗi.",
+    "shadow": "Khi nhà chưa ổn, người ta dễ giữ im lặng để tránh xung đột, quyết việc dài hạn vì tiện trước mắt hoặc đổ áp lực chung lên người tận tâm nhất. Cách xoay xở tạm thời kéo dài sẽ thành nếp bất công. Hòa khí bền cần trách nhiệm được chia và giới hạn của từng người được tôn trọng.",
+    "distilledWisdom": "Hoàn cảnh mới cần một nếp nhà mới, không cần một người hy sinh mãi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sắp lại việc căn bản trước khi trách nhau",
+      "interpretation": "Khi giờ giấc, việc chăm sóc, chi tiêu chung hoặc không gian sống cùng thay đổi, lúng túng là điều dễ xảy ra. Làm rõ nhu cầu thiết yếu và phần trách nhiệm của mỗi người giúp cả nhà có điểm tựa. Nền nếp chưa rõ mà đã quy lỗi chỉ khiến khó khăn ban đầu thành mâu thuẫn lâu dài."
+    },
+    {
+      "position": 2,
+      "title": "Đừng quyết việc dài hạn vì một tiện lợi trước mắt",
+      "interpretation": "Một phương án có thể làm nhẹ áp lực ngay lúc này nhưng buộc người trong nhà gánh nghĩa vụ nhiều năm. Trước khi cam kết, cần nhìn đủ tiếng nói, khả năng và điều mỗi người phải từ bỏ. Sự thuận tiện của một người không tự động trở thành lựa chọn tốt cho cả gia đình."
+    },
+    {
+      "position": 3,
+      "title": "Chuyện phức tạp không nên chỉ dựa vào kinh nghiệm nhà mình",
+      "interpretation": "Có việc vượt quá hiểu biết của người trong cuộc, nhất là khi cảm xúc và quan hệ thế hệ cùng chen vào. Cố giải quyết bằng thói quen cũ dễ làm vấn đề sâu thêm. Tìm thông tin đáng tin hoặc sự hỗ trợ phù hợp là cách bảo vệ gia đình, không phải giao trách nhiệm cho người ngoài."
+    },
+    {
+      "position": 4,
+      "title": "Đã đến lúc chia phần gánh nặng đang dồn một chỗ",
+      "interpretation": "Nếu một người liên tục xoay xở mọi việc, sự yên ổn của cả nhà đang dựa trên nền quá mỏng. Chủ động gọi thêm người cùng chịu trách nhiệm giúp công việc bớt phụ thuộc và người đang gánh có chỗ thở. Hỗ trợ đúng nghĩa phải làm gia đình tự vận hành tốt hơn."
+    },
+    {
+      "position": 5,
+      "title": "Ổn định từng nhu cầu thiết yếu rồi mới tính xa",
+      "interpretation": "Khi nhiều chuyện cùng rối, cố giải quyết tất cả một lúc thường làm nguồn lực và sự chú ý bị phân tán. Chọn việc đang ảnh hưởng trực tiếp đến đời sống chung, xử lý trong khả năng rồi mới mở rộng. Một thay đổi nhỏ nhưng giữ được sẽ tạo nền tốt hơn một kế hoạch lớn không ai theo nổi."
+    },
+    {
+      "position": 6,
+      "title": "Nếp sống làm cả nhà cạn sức phải được đổi",
+      "interpretation": "Nếu áp lực cứ tăng dù mọi người đã cố thích nghi, tiếp tục giữ cách phân việc và kỳ vọng cũ chỉ vì quen thuộc sẽ làm tổn thương sâu hơn. Hãy nhìn lại cấu trúc đang gây bế tắc. Thay đổi nếp nhà không phủ nhận công sức trước đây; nó ngăn sự chịu đựng thành điều bình thường."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.json",
+    "reflectionQuestionId": 3,
+    "editorialVersion": "2.0"
+  }
+}
