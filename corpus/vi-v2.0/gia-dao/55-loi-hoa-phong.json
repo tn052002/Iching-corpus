@@ -1,0 +1,23 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhà đang đủ đầy càng cần chia phần trách nhiệm",
+    "coreMeaning": "Khi trong nhà có nhiều nguồn lực, niềm vui hoặc người sẵn lòng góp sức, gia đình có điều kiện chăm nhau tốt hơn và giải quyết việc chung rộng hơn. Sự đủ đầy chỉ thật sự có nền khi tiếng nói được lắng nghe và phần việc không dồn vào một người. Hoàn cảnh sẽ đổi, còn nếp cùng gánh mới giúp cả nhà thích nghi.",
+    "shadow": "Bề ngoài yên ấm dễ che việc một người đang quyết thay, gánh thay hoặc không còn được nghe sự thật. Nếu mọi người chỉ giữ hình ảnh hòa thuận, những giới hạn mới xuất hiện sẽ bị bỏ qua. Một mái nhà có nhiều thứ vẫn có thể thiếu đối thoại và sự hiện diện.",
+    "distilledWisdom": "Nếp nhà thịnh vượng khi nguồn lực đi cùng tiếng nói chung."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đúng người cùng gánh, việc nhà bớt lệch", "interpretation": "Khi hai người có khả năng bổ sung và cùng hiểu mục đích, việc chăm nom hoặc thu xếp chung trở nên nhẹ hơn cho cả nhà. Hợp tác không có nghĩa một người ra lệnh còn người kia làm theo. Phần việc rõ và sự tôn trọng lẫn nhau giúp thiện ý trở thành nếp có thể duy trì."},
+    {"position": 2, "title": "Đừng để vẻ yên ấm che mất điều cần nói", "interpretation": "Có chuyện trong nhà khó được nhắc tới vì mọi người sợ làm mất không khí đang tốt. Nói gay gắt chưa chắc làm sự thật dễ nghe hơn. Giữ thái độ chân thành, nêu việc cụ thể và không dùng vai vế để ép lời giúp vấn đề được nhìn thấy mà hòa khí không biến thành im lặng."},
+    {"position": 3, "title": "Nhận rõ khi cả nhà đã vượt quá sức thu xếp", "interpretation": "Một giai đoạn quá nhiều việc có thể làm khả năng chăm nom, trò chuyện hoặc phân trách nhiệm bị thu hẹp. Cố giữ hình ảnh mọi thứ vẫn ổn dễ khiến phần thiết yếu tiếp tục bị bỏ trống. Thừa nhận giới hạn giúp gia đình ưu tiên điều cần giữ và tìm lại cách cùng nhau hành động."},
+    {"position": 4, "title": "Một người thân thẳng thắn giúp nhà mình nhìn rõ", "interpretation": "Khi nếp cũ đang được xem là ổn, ý kiến khác biệt dễ bị hiểu thành gây rối. Người dám nói điều mọi người né tránh có thể chỉ ra sự bất công hoặc khoảng cách đang lớn lên. Lắng nghe không buộc bạn đồng ý hết, nhưng giúp quyết định chung không chỉ dựa vào người có tiếng nói mạnh nhất."},
+    {"position": 5, "title": "Cho mỗi người cơ hội góp phần vào nếp chung", "interpretation": "Gia đình vững hơn khi người có khả năng được tin cậy và phần đóng góp của họ được thừa nhận. Một người ôm hết việc vì muốn bảo vệ cả nhà có thể vô tình làm người khác mất cơ hội trưởng thành. Chia việc đúng sức giúp sự đủ đầy trở thành năng lực chung, không thành phụ thuộc."},
+    {"position": 6, "title": "Nhiều tiện nghi không bù được một ngôi nhà khép kín", "interpretation": "Khi ai đó chỉ giữ phòng riêng, quyền quyết định hoặc thành quả cho mình, khoảng cách có thể tăng dù cả nhà không thiếu vật chất. Vai vế và điều kiện tốt không tự tạo ra sự gần gũi. Gia đạo trở nên trống khi người thân sống cạnh nhau mà không còn bước vào đời sống thật của nhau."}
+  ],
+  "source": {"file": "55-loi-hoa-phong.json", "reflectionQuestionId": 55, "editorialVersion": "2.0"}
+}

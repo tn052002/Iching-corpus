@@ -1,0 +1,23 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nơi đến đang thuận lợi vẫn có những điều đang đổi",
+    "coreMeaning": "Một chuyến đi hoặc giai đoạn bắt đầu ở nơi mới có thể được nâng đỡ bởi nguồn lực, quan hệ và nhiều cơ hội cùng lúc. Hãy dùng sự thuận lợi ấy để hiểu nếp nơi đến, tạo chỗ đứng thực và giữ khả năng đổi lộ trình. Quang cảnh rực rỡ ban đầu không cho biết mọi điều kiện sẽ giữ nguyên.",
+    "shadow": "Khi điểm đến đáp ứng nhiều mong đợi, bạn dễ xem nhẹ khác biệt, nghĩa vụ mới hoặc dấu hiệu hoàn cảnh đang chuyển. Tiện nghi cũng có thể tạo một vùng khép kín khiến bạn chỉ tiếp xúc với điều quen thuộc. Đi xa mà không thực sự nhìn nơi mình sống vẫn là một dạng cô lập.",
+    "distilledWisdom": "Đến nơi thuận lợi vẫn cần nhìn rõ điều kiện để tiếp tục thích nghi."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đúng người đồng hành làm hành trình vững hơn", "interpretation": "Một người có khả năng bổ sung và cùng tôn trọng mục đích chuyến đi giúp hai bên xử lý thay đổi tốt hơn. Đồng hành chỉ vì tiện lợi trước mắt dễ sinh lệch kỳ vọng. Nói rõ lịch trình, phần tự lo và quyết định chung giúp sự phối hợp không trở thành phụ thuộc."},
+    {"position": 2, "title": "Giữ đánh giá trung thực khi nơi đến quá hấp dẫn", "interpretation": "Ấn tượng tốt, lời giới thiệu hoặc vẻ ngoài thuận tiện có thể che những điều bạn chưa hiểu về nơi mới. Khẳng định mạnh mẽ không làm thông tin đáng tin hơn. Đối chiếu trải nghiệm thực, nghĩa vụ và điều kiện sinh hoạt giúp bức tranh dần rõ mà không cần phủ nhận niềm vui đang có."},
+    {"position": 3, "title": "Nhận rõ lúc hoàn cảnh mới hạn chế khả năng xoay xở", "interpretation": "Có khi lịch trình, nguồn lực hoặc sự lạ nước lạ cái khiến bạn chưa thể hành động như ở nơi quen. Cố giữ mọi kế hoạch ban đầu dễ làm phần thiết yếu bị bỏ quên. Thừa nhận giới hạn giúp bảo toàn khả năng tự lo và tìm lại điều kiện cần trước khi tiếp tục di chuyển."},
+    {"position": 4, "title": "Người hiểu nơi đến giúp bạn thấy điều bị bỏ qua", "interpretation": "Một người địa phương hoặc bạn đồng hành thẳng thắn có thể chỉ ra nếp sống, ràng buộc và lựa chọn mà góc nhìn ban đầu chưa thấy. Lắng nghe không có nghĩa giao toàn bộ quyết định cho họ. Góc nhìn đáng tin giúp bạn phân biệt sự thuận tiện bề mặt với khả năng thực sự hòa nhập."},
+    {"position": 5, "title": "Khi đã ổn định, hãy để nhiều người cùng góp sức", "interpretation": "Một chỗ đứng mới bền hơn khi bạn tôn trọng hiểu biết của người tại chỗ và chia trách nhiệm với người đi cùng. Tự mình quyết mọi việc vì đang có nhiều nguồn lực có thể làm quan hệ trở nên một chiều. Sự hòa nhập lớn lên khi đóng góp của các bên được nhìn nhận."},
+    {"position": 6, "title": "Tiện nghi khép kín có thể tách bạn khỏi nơi đến", "interpretation": "Một chỗ ở đủ đầy hoặc lịch trình được bảo vệ quá kỹ có thể khiến bạn chỉ sống trong phần quen thuộc mình mang theo. Bạn hiện diện ở nơi mới nhưng ít hiểu con người và nếp sống quanh mình. Hành trình trở nên nghèo khi sự an toàn bề mặt được đổi bằng khoảng cách với thực tế."}
+  ],
+  "source": {"file": "55-loi-hoa-phong.json", "reflectionQuestionId": 55, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,23 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm đầy đặn vẫn cần chỗ cho sự thật",
+    "coreMeaning": "Có giai đoạn hai người dành cho nhau nhiều chú ý, trải nghiệm và hy vọng về tương lai. Sự phong phú ấy cho quan hệ cơ hội đi sâu hơn nếu cả hai dùng nó để hiểu nhau, chia trách nhiệm và nói được điều không thuận ý. Cảm xúc đang sáng rõ không miễn cho tình yêu khỏi những thay đổi mà mỗi người sẽ đi qua.",
+    "shadow": "Niềm vui và sự gần gũi dễ tạo cảm giác rằng mọi khác biệt đã được giải quyết. Khi chỉ giữ những biểu hiện đẹp, một người có thể né cuộc trò chuyện khó hoặc giữ người kia quá chặt vì sợ mất điều đang có. Tình cảm nhiều không tự thay thế được sự thật giữa hai người.",
+    "distilledWisdom": "Gắn bó trưởng thành khi niềm vui và sự thật cùng có chỗ."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Gặp nhau đúng lúc vẫn cần cùng một hướng", "interpretation": "Sự hòa hợp trở nên có nền khi hai người vừa quý nhau vừa có mức sẵn sàng tương xứng. Một người không thể dùng nhiệt tình để gánh thay phần lựa chọn của người kia. Cùng nói rõ mong muốn và giới hạn giúp mối quan hệ đi tiếp bằng sự tự nguyện, không chỉ bằng cảm xúc đang dâng cao."},
+    {"position": 2, "title": "Giữ chân thành khi lời nói chưa được tin", "interpretation": "Có lúc nghi ngại hoặc hình ảnh bên ngoài khiến điều bạn muốn nói khó được nhìn nhận đúng. Ép người kia tin ngay chỉ làm khoảng cách lớn hơn. Sự nhất quán giữa lời nói, hành động và cách tôn trọng ranh giới giúp sự thật dần hiện ra mà không biến tình yêu thành cuộc biện hộ."},
+    {"position": 3, "title": "Khi hoàn cảnh khiến hai người chưa thể đến gần", "interpretation": "Một mối quan hệ có thể gặp giới hạn khiến việc trò chuyện, chăm sóc hoặc cùng quyết định tạm thời không phát huy như mong muốn. Cố cưỡng lại mọi rào cản dễ làm tổn thương thêm. Nhìn nhận điều chưa thể làm và giữ ranh giới cần thiết giúp hai người không dùng bất lực để gây áp lực lên nhau."},
+    {"position": 4, "title": "Người dám nói thật giúp tình yêu sáng rõ", "interpretation": "Một người yêu trưởng thành không chỉ làm bạn dễ chịu mà còn phản ánh điều đang gây xa cách. Lắng nghe góc nhìn không thuận ý giúp phân biệt cảm giác bị chạm tự ái với vấn đề thật cần đối diện. Sự đồng hành đáng tin làm hai người nhìn rõ hơn, không làm một người luôn đúng."},
+    {"position": 5, "title": "Để người mình yêu được phát huy phần tốt nhất", "interpretation": "Khi quan hệ đang vững, tình yêu không cần giữ người kia nhỏ lại để mình thấy an toàn. Trao không gian cho lựa chọn, đón nhận năng lực riêng và chia phần trách nhiệm giúp cả hai cùng lớn lên. Một mối gắn bó giàu có là nơi đóng góp của mỗi người được nhìn thấy và tôn trọng."},
+    {"position": 6, "title": "Giữ khư khư hạnh phúc sẽ tạo thành cô lập", "interpretation": "Nỗi sợ mất điều quý giá có thể khiến bạn kiểm soát giao tiếp, thu hẹp thế giới của hai người hoặc chỉ chấp nhận phiên bản đẹp của quan hệ. Càng bảo vệ bằng cách khép kín, sự gần gũi thật càng ít chỗ thở. Tình yêu trở nên nghèo khi sở hữu quan trọng hơn kết nối."}
+  ],
+  "source": {"file": "55-loi-hoa-phong.json", "reflectionQuestionId": 55, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,23 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dự định đang đủ thế càng cần nhìn trước biến đổi",
+    "coreMeaning": "Khi thời cơ, người cùng làm và nguồn lực hội tụ, một dự định có thể đảm nhận phạm vi lớn hơn. Sự thuận lợi ấy nên được dùng để tạo giá trị rõ, làm sáng trách nhiệm và chuẩn bị khả năng điều chỉnh khi điều kiện đổi. Đang có đủ thế không có nghĩa mọi giả định ban đầu sẽ tiếp tục đúng.",
+    "shadow": "Đà tiến mạnh dễ khiến nhóm xem quy mô là bằng chứng thành công và coi phản biện là làm chậm việc. Khi quyền quyết định tập trung, thông tin bất lợi có thể không đến được nơi cần nghe. Một kế hoạch trông đầy đủ vẫn có thể đang mất liên hệ với vấn đề thật.",
+    "distilledWisdom": "Thế mạnh hiện tại nên tạo thêm khả năng thích nghi, không tạo thêm mù quáng."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Đúng người cùng hướng giúp dự định mở rộng", "interpretation": "Một kế hoạch lớn cần người có năng lực bổ sung, cùng hiểu mục tiêu và dám chịu trách nhiệm cho phần của mình. Hợp tác chỉ vì cơ hội trước mắt dễ tan khi lợi ích thay đổi. Khi cách quyết định và tiêu chuẩn kết quả rõ, sức của nhiều người mới thực sự cộng lại."},
+    {"position": 2, "title": "Khi sự hào hứng đang che dữ kiện bất lợi", "interpretation": "Một dự định được chú ý có thể khiến vấn đề bị làm nhẹ để giữ khí thế. Phản đối gay gắt chưa chắc mở được đối thoại. Đưa ra căn cứ có thể kiểm chứng, giữ mục tiêu chung và không bóp méo điều chưa chắc giúp sự thật dần được nhìn nhận trong chính tiến trình làm việc."},
+    {"position": 3, "title": "Nhận rõ lúc điều kiện đã khóa khả năng triển khai", "interpretation": "Có giai đoạn nguồn lực tưởng như nhiều nhưng một ràng buộc cốt lõi khiến phần quan trọng chưa thể làm. Cố giữ tiến độ bề ngoài chỉ làm công sức tản vào việc phụ. Thừa nhận điều đang chặn hành động giúp bảo toàn nguồn lực và khôi phục điều kiện tối thiểu trước khi đi tiếp."},
+    {"position": 4, "title": "Giữ trong nhóm người dám phá cảm giác chắc chắn", "interpretation": "Khi dự định đang có đà, một ý kiến khác biệt có thể làm lộ giả định mà cả nhóm đã quen coi là sự thật. Người đồng hành đáng tin không chỉ mang thêm năng lực mà còn giúp bạn nhìn điều mình bỏ qua. Phản biện hữu ích làm kế hoạch sáng hơn, không nhằm giành quyền đứng đầu."},
+    {"position": 5, "title": "Trao quyền để người giỏi cùng làm kế hoạch lớn lên", "interpretation": "Một dự định không thể tiếp tục mở rộng nếu mọi quyết định và công nhận đều phải quay về người khởi xướng. Mời đúng người, giao phạm vi rõ và để đóng góp của họ có dấu ấn giúp kế hoạch đổi mới. Nguồn lực phong phú nhất là nhiều người thực sự có quyền làm tốt phần của mình."},
+    {"position": 6, "title": "Bảo vệ thành quả quá chặt sẽ cô lập dự định", "interpretation": "Giữ kín thông tin, khép quyền quyết định hoặc tránh mọi tiếp xúc có thể làm xáo trộn kế hoạch khiến dự định xa dần người nó cần phục vụ. Bên trong vẫn bận rộn nhưng phản hồi thật không còn đi vào. Thành quả trở nên trống khi chỉ còn được bảo vệ, không còn được sử dụng để tạo giá trị."}
+  ],
+  "source": {"file": "55-loi-hoa-phong.json", "reflectionQuestionId": 55, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,23 @@
+{
+  "number": 55,
+  "name": "Lôi Hỏa Phong",
+  "shortName": "Phong",
+  "chineseName": "豐",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tiền vào nhiều càng cần nhìn rõ phần phải gánh",
+    "coreMeaning": "Khi thu nhập, cơ hội làm ăn hoặc nguồn lực cùng dồi dào, bạn có thêm khả năng thực hiện nghĩa vụ và củng cố cách mình tạo ra giá trị. Sự đầy đủ này cần được nhìn cùng chi phí, thời hạn và mức phụ thuộc vào điều kiện hiện tại. Dùng giai đoạn thuận để tăng quyền xoay xở có ý nghĩa hơn xem nó như trạng thái sẽ kéo dài mãi.",
+    "shadow": "Dòng tiền đang tốt dễ khiến khoản chi, nghĩa vụ và điều kiện thanh toán bị xem nhẹ. Bạn có thể mở rộng cam kết chỉ vì hiện tại còn đủ sức gánh, rồi nhầm quy mô lớn với nền tài chính vững. Con số nổi bật nhất thường không cho thấy toàn bộ điều đang đổi.",
+    "distilledWisdom": "Sự dư dả có giá trị khi nó làm khả năng xoay xở vững hơn."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Cùng người đáng tin tạo ra giá trị bền vững", "interpretation": "Một cơ hội thu nhập tốt hơn khi các bên có năng lực bổ sung và hiểu rõ điều kiện trao đổi. Sự hợp tác chỉ vì khoản lợi trước mắt dễ vỡ khi hoàn cảnh thay đổi. Thỏa thuận rõ về phần đóng góp, nghĩa vụ và cách thanh toán giúp giá trị được tạo ra mà không đẩy rủi ro về một phía."},
+    {"position": 2, "title": "Khi con số đẹp đang che phần chưa rõ", "interpretation": "Khoản thu nổi bật có thể làm chi phí, thời điểm nhận tiền hoặc nghĩa vụ kèm theo ít được chú ý. Tranh luận bằng sự lạc quan không thay được thông tin có thể kiểm chứng. Giữ ghi nhận trung thực và nhìn đủ tiền vào lẫn phần phải trả giúp sự thật tự có sức nặng."},
+    {"position": 3, "title": "Nhận rõ lúc nguồn lực chưa thể dùng như dự tính", "interpretation": "Có tiền hoặc có đơn hàng không đồng nghĩa toàn bộ nguồn lực đều sẵn để xoay xở. Một phần có thể đã gắn với chi phí, nghĩa vụ hoặc điều kiện ngoài quyền quyết định của bạn. Thừa nhận giới hạn đó giúp bảo vệ phần thiết yếu và tránh cam kết thêm trên một khả năng chưa có thật."},
+    {"position": 4, "title": "Một góc nhìn độc lập làm lộ chi phí bị quên", "interpretation": "Khi đang thuận lợi, người chỉ ra điều khoản mơ hồ hoặc khoản phải gánh dễ bị xem là quá thận trọng. Một người hiểu việc và không hưởng lợi từ sự vội vàng có thể giúp bạn thấy phần con số chưa kể hết. Lời nói thật đáng giá nhất khi cảm giác dư dả đang lấn át việc kiểm chứng."},
+    {"position": 5, "title": "Nguồn lực mạnh lên khi người tạo giá trị được ghi nhận", "interpretation": "Khi việc làm ăn đang tốt, giữ hết lợi ích và quyền quyết định có thể làm những người góp sức dần rút lui. Điều kiện công bằng, trách nhiệm rõ và sự ghi nhận tương xứng giúp năng lực tạo thu nhập không phụ thuộc vào một mối quan hệ mong manh. Sự đầy đủ bền hơn khi giá trị được nuôi ở nhiều nơi."},
+    {"position": 6, "title": "Giữ chặt mọi đồng tiền có thể làm mất tầm nhìn", "interpretation": "Nếu chỉ một người được biết, được quyết và được hưởng từ nguồn lực chung, thông tin dễ nghèo đi dù con số vẫn lớn. Khoảng cách với người tạo ra giá trị khiến quyết định tiền bạc ngày càng dựa trên giả định. Có nhiều hơn không còn ý nghĩa nếu bạn mất khả năng hiểu tiền đến và đi vì đâu."}
+  ],
+  "source": {"file": "55-loi-hoa-phong.json", "reflectionQuestionId": 55, "editorialVersion": "2.0"}
+}
