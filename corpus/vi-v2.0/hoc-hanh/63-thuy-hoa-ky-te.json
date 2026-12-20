@@ -1,0 +1,23 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học xong một chặng vẫn cần giữ kiến thức sống",
+    "coreMeaning": "Hoàn tất một khóa học, bài thi hoặc kỹ năng nền tạo cảm giác đã nắm được điều cần biết. Nhưng hiểu biết chỉ bền khi còn được vận dụng, sửa sai và nối với yêu cầu mới. Ký Tế nhắc bạn xem kết quả là điểm chuyển từ hoàn thành sang củng cố: giữ phần đã hiểu, nhận ra lỗ hổng nhỏ và đổi phương pháp khi trình độ hiện tại đòi cách học khác.",
+    "shadow": "Điểm số, chứng chỉ hoặc một lần làm tốt dễ khiến bạn đánh đồng hoàn tất với thành thạo. Bạn có thể nhảy ngay sang phần cao hơn, xem nhẹ lỗi lặp hoặc giữ cách học cũ vì nó từng cho kết quả. Kiến thức bắt đầu phai khi bằng chứng cũ được dùng để né việc kiểm chứng mới.",
+    "distilledWisdom": "Hoàn thành chỉ có ý nghĩa khi điều đã học tiếp tục dùng được."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vừa học xong, đừng vội nhảy lên phần khó", "interpretation": "Một kết quả tốt dễ tạo đà chọn ngay mục tiêu cao hơn trước khi lỗi cũ được hiểu và kiến thức được vận dụng. Chậm lại để ôn phần cốt lõi, xem phản hồi và thử trong bài mới. Tự hãm lúc đang tự tin giúp trình độ tiến bằng nền thật, không bằng cảm giác vừa hoàn tất."},
+    {"position": 2, "title": "Mất nhịp học, đừng cố lấy lại bằng nhồi nhét", "interpretation": "Khi sự tập trung, tự tin hoặc tiến độ từng có tạm thời giảm đi, tăng khối lượng đột ngột thường làm việc học thêm rối. Trở về một phần vừa sức và giữ nhịp luyện đều cho khả năng có thời gian quay lại. Một quãng chậm không nói rằng kiến thức đã mất hết."},
+    {"position": 3, "title": "Thành tích đạt được vẫn có thể che lỗ hổng", "interpretation": "Bạn có thể hoàn thành bài thi hoặc khóa học nhưng chỉ nhớ ngắn hạn, thiếu khả năng vận dụng hoặc đã kiệt sức vì chạy theo tiến độ. Đừng để kết quả cuối cùng xóa dữ liệu từ cả quá trình. Nhìn đúng cái giá và phần còn yếu giúp bước học sau không phải gánh nền kiến thức rỗng."},
+    {"position": 4, "title": "Một lỗi nhỏ lặp lại đang chỉ chỗ cần củng cố", "interpretation": "Khái niệm thường nhầm, bước giải hay bỏ hoặc phản hồi xuất hiện nhiều lần không nên bị bỏ qua vì tổng thể vẫn tốt. Những vết rò nhỏ ấy sẽ rộng ra khi bài học phức tạp hơn. Sửa sớm nguyên nhân giữ chuỗi hiểu biết không bị lệch từ một điểm căn bản."},
+    {"position": 5, "title": "Một lần vận dụng đúng hơn nhiều lời khoe thành tích", "interpretation": "Chứng chỉ và lời khen không thay thế khả năng dùng điều đã học trong một tình huống thật. Giải thích rõ một ý, sửa đúng một lỗi hoặc hoàn thành bài tập vừa sức tạo bằng chứng đáng tin hơn mục tiêu hoành tráng. Học vấn có giá trị ở độ chính xác và hữu dụng, không ở màn trình bày."},
+    {"position": 6, "title": "Phương pháp cũ có thể hết hợp với trình độ mới", "interpretation": "Cách ghi nhớ hoặc luyện tập từng đưa bạn qua giai đoạn đầu chưa chắc còn giúp hiểu sâu và tự giải quyết vấn đề. Lặp lại vì quen thuộc biến chăm chỉ thành trì trệ. Khi yêu cầu học đã đổi, cần đổi cách nhận phản hồi, thực hành hoặc tổ chức kiến thức để tiếp tục tiến."}
+  ],
+  "source": {"file": "63-thuy-hoa-ky-te.json", "reflectionQuestionId": 63, "editorialVersion": "2.0"}
+}

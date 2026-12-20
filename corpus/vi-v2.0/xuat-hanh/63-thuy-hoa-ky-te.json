@@ -1,0 +1,23 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đến nơi rồi mới bắt đầu việc ổn định cuộc sống",
+    "coreMeaning": "Hoàn tất chuyến đi, chuyển được chỗ ở hoặc bước vào nơi mới chưa có nghĩa mọi việc đã an bài. Lịch trình, chỗ ở, nghĩa vụ để lại và nếp sinh hoạt tại điểm đến vẫn cần được chăm sóc khi thực tế khác dự tính. Ký Tế nhắc bạn chuyển từ mục tiêu đến nơi sang khả năng sống được ở đó, đồng thời giữ quyền điều chỉnh hành trình khi hoàn cảnh đổi.",
+    "shadow": "Cảm giác đã đi được chặng khó dễ khiến bạn xem nhẹ bất tiện nhỏ, thêm lịch quá sớm hoặc bám vào điểm đến chỉ để chứng minh lựa chọn đúng. Kế hoạch cũ có thể được bảo vệ ngay cả khi đời sống mới không còn phù hợp. Quãng đường đã đi không bảo đảm phần còn lại tự ổn định.",
+    "distilledWisdom": "Đến nơi chỉ là một mốc; thích nghi mới giữ hành trình có ý nghĩa."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vừa đến nơi, đừng vội thêm một chặng mới", "interpretation": "Sau chuyến đi dài hoặc lần chuyển chỗ ở, hứng khởi dễ khiến bạn lấp kín lịch trước khi chỗ ở, việc phải làm và nhịp sinh hoạt được ổn định. Chậm lại để kiểm tra phần còn dang dở và khả năng xoay xở. Một nhịp hãm giúp nơi đến trở thành chỗ sống, không chỉ một dấu mốc."},
+    {"position": 2, "title": "Mất chỗ dựa quen, đừng đổi lộ trình trong hoảng hốt", "interpretation": "Khi người đón, phương án di chuyển hoặc điều kiện lưu trú không còn như dự tính, phản ứng vội dễ tạo thêm ràng buộc. Giữ liên lạc rõ, ưu tiên lựa chọn đáng tin và cho tình hình thời gian sáng tỏ. Một thay đổi tạm thời không buộc bạn phải đảo toàn bộ hành trình ngay lập tức."},
+    {"position": 3, "title": "Đến được đích vẫn phải nhìn cái giá của chuyến đi", "interpretation": "Một hành trình hoàn tất có thể để lại sự mệt mỏi, nghĩa vụ ở nơi cũ hoặc người đi cùng chưa kịp thích nghi. Chỉ nhìn việc đã đến nơi khiến phần hao tổn tiếp tục bị đẩy sang những ngày sau. Thu xếp phần còn lại giúp chặng mới không đứng trên một nền đời sống bị bỏ quên."},
+    {"position": 4, "title": "Bất tiện nhỏ ở nơi mới cần được xử lý sớm", "interpretation": "Một tuyến đi thường trễ, chỗ ở có điều chưa rõ hoặc lịch sinh hoạt liên tục xung đột với nơi đến đều là dữ liệu quan trọng. Vì tổng thể vẫn dùng được, chúng dễ bị gạt sang bên. Làm rõ sớm giúp bạn điều chỉnh trước khi nhiều bất tiện nhỏ cùng làm mất khả năng thích nghi."},
+    {"position": 5, "title": "Một thu xếp đúng lúc hơn lịch trình phô trương", "interpretation": "Một lời báo tin đúng hẹn, chỗ nghỉ được xác nhận hoặc khoảng trống đủ để thích nghi có giá trị hơn việc nhồi thêm nhiều điểm đến. Chuyến đi không sâu hơn chỉ vì lịch dài hơn. Điều nhỏ phù hợp với người liên quan và hoàn cảnh thật giữ hành trình có trật tự."},
+    {"position": 6, "title": "Đích đến cũ hết hợp thì được quyền đổi hướng", "interpretation": "Một nơi từng là mục tiêu có thể không còn phù hợp khi điều kiện sống, nghĩa vụ hoặc mong muốn đã thay đổi. Cố ở lại hay kéo dài chuyến đi chỉ vì đã bỏ nhiều công sức biến kiên trì thành mắc kẹt. Đổi lộ trình, thu ngắn chặng hoặc trở về đều là lựa chọn cần được nhìn bằng thực tế."}
+  ],
+  "source": {"file": "63-thuy-hoa-ky-te.json", "reflectionQuestionId": 63, "editorialVersion": "2.0"}
+}

@@ -1,0 +1,23 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nếp nhà yên vẫn cần được điều chỉnh theo người",
+    "coreMeaning": "Một việc lớn trong nhà vừa thu xếp xong, trách nhiệm đã phân hoặc đời sống đã vào nếp có thể đem lại cảm giác mọi chuyện ổn định. Nhưng nhu cầu, khả năng và vai trò của người thân luôn thay đổi. Ký Tế nhắc gia đình giữ hòa khí bằng cách chăm phần việc hằng ngày, nhận ra lệch nhỏ và sửa nếp cũ trước khi nó trở thành gánh nặng.",
+    "shadow": "Sự yên ổn dễ khiến những đóng góp thầm lặng bị xem là bổn phận cố định. Người có tiếng nói cũng có thể bảo vệ cách sắp xếp cũ vì nó từng giải quyết được khó khăn. Khi trật tự quan trọng hơn công bằng và khả năng thực tế, bất mãn sẽ lớn lên ngay trong vẻ ngoài êm ấm.",
+    "distilledWisdom": "Nếp nhà bền khi trách nhiệm được xem lại cùng hoàn cảnh mới."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Việc vừa yên, đừng vội đặt thêm thay đổi lớn", "interpretation": "Sau khi chuyển nhà, phân lại trách nhiệm hoặc giải quyết một bất đồng, mọi người cần thời gian sống thử với nếp mới. Thêm ngay nhiều quy tắc và kỳ vọng dễ làm sự ổn định vừa có bị quá tải. Quan sát phần nào đang vận hành thật giúp gia đình điều chỉnh bằng thực tế thay vì hứng khởi."},
+    {"position": 2, "title": "Mất vai trò quen thuộc, đừng giành lại bằng áp đặt", "interpretation": "Khi người khác đã đủ sức tự lo hoặc cách phân việc đổi khác, cảm giác mình không còn cần thiết dễ dẫn đến can thiệp. Hãy để trách nhiệm trở về đúng người và giữ sự quan tâm trong giới hạn được đón nhận. Giá trị của bạn trong gia đình không phụ thuộc vào việc luôn nắm phần quyết định."},
+    {"position": 3, "title": "Qua được giai đoạn khó vẫn cần nhìn phần kiệt sức", "interpretation": "Gia đình có thể vượt một thời kỳ xáo trộn nhưng để lại một người gánh quá nhiều, việc chung bị trì hoãn hoặc mối quan hệ chưa hồi lại. Chỉ mừng kết quả mà bỏ qua cái giá ấy khiến bất công thành nếp. Nhìn nhận đóng góp và phân lại trách nhiệm giúp thành quả không dựa trên sự chịu đựng."},
+    {"position": 4, "title": "Bất tiện nhỏ lặp lại đang báo nếp nhà lệch", "interpretation": "Một việc luôn phải nhắc, một người thường xuyên bị bỏ ngoài quyết định hoặc giờ giấc liên tục gây căng thẳng đều đáng được xem lại. Vì nhà vẫn vận hành, dấu hiệu ấy dễ bị coi nhẹ. Sửa sớm cách phân việc và trao đổi ngăn mệt mỏi tích thành oán trách."},
+    {"position": 5, "title": "Giữ lời trong việc nhỏ hơn một màn chu toàn", "interpretation": "Một bữa ăn có mặt đúng hẹn, phần việc được làm đủ hoặc lời xin lỗi đúng lúc thường có giá trị hơn dịp phô bày mình hy sinh cho cả nhà. Gia đạo được nuôi bằng sự đáng tin trong ngày thường. Việc lớn không bù được những trách nhiệm nhỏ liên tục bị bỏ quên."},
+    {"position": 6, "title": "Nếp cũ hết hợp thì đừng giữ chỉ vì quen", "interpretation": "Cách chăm sóc, phân vai hoặc ra quyết định từng giúp gia đình ổn định có thể trở nên bất công khi tuổi tác và khả năng đổi khác. Kiên trì giữ nguyên dễ biến trật tự thành quyền kiểm soát. Điều chỉnh nếp không phủ nhận công sức cũ; nó giữ sự tôn trọng tiếp tục tồn tại."}
+  ],
+  "source": {"file": "63-thuy-hoa-ky-te.json", "reflectionQuestionId": 63, "editorialVersion": "2.0"}
+}

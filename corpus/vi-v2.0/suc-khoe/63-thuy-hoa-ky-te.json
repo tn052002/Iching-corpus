@@ -1,0 +1,23 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhịp sống đã ổn vẫn cần được chăm mỗi ngày",
+    "coreMeaning": "Khi ăn, ngủ, nghỉ và vận động đã trở lại một nhịp dễ chịu, điều quan trọng là giữ khả năng điều chỉnh thay vì biến nếp ấy thành thành tích cố định. Công việc, trách nhiệm và sức lực sẽ thay đổi theo thời gian. Ký Tế hướng bạn tiếp tục quan sát mức gắng sức, khoảng hồi phục và những lệch nhỏ trong sinh hoạt dù hiện tại mọi thứ đang vận hành tốt.",
+    "shadow": "Một giai đoạn đều đặn dễ khiến bạn tin rằng mình có thể tăng cường độ mà không trả giá, hoặc phán xét bản thân khi lỡ nhịp. Cố giữ kế hoạch cũ bằng kỷ luật cứng nhắc có thể làm bạn bỏ qua nhu cầu nghỉ thực tế. Sự ổn định mất đi khi nếp sống phục vụ hình ảnh nhiều hơn đời sống.",
+    "distilledWisdom": "Nhịp sống bền là nhịp còn điều chỉnh được khi hoàn cảnh đổi."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vừa vào nếp, đừng vội tăng mức gắng sức", "interpretation": "Một thời gian ngủ đủ, vận động đều hoặc bớt căng thẳng chưa có nghĩa nền sinh hoạt đã chịu được mọi mục tiêu mới. Tăng quá nhanh dễ kéo bạn trở lại vòng cố sức rồi bỏ dở. Giữ nhịp đủ lâu để hiểu khả năng duy trì giúp sự ổn định trở thành đời sống thật."},
+    {"position": 2, "title": "Một lần lỡ nhịp không cần được bù bằng ép sức", "interpretation": "Khi bỏ một buổi nghỉ, thay đổi giờ ăn hoặc không giữ được mức vận động quen, tự phạt bằng cường độ cao chỉ làm nhịp thêm chao đảo. Trở lại từ lựa chọn căn bản và vừa sức tốt hơn cố giành lại cảm giác kiểm soát. Sự đều đặn được xây qua nhiều ngày, không qua một lần bù đắp."},
+    {"position": 3, "title": "Một giai đoạn hiệu quả có thể để lại mệt mỏi", "interpretation": "Bạn có thể hoàn thành nhiều việc hoặc giữ được kỷ luật nhưng đã dùng hết giờ nghỉ, khoảng yên và khả năng hồi phục. Kết quả tốt không xóa phần hao tổn trong nhịp sống. Nhìn lại mức căng thẳng và thời gian phục hồi giúp thành quả không tiếp tục dựa trên việc gắng quá sức."},
+    {"position": 4, "title": "Những lệch nhỏ trong sinh hoạt cần được nhận ra", "interpretation": "Giờ nghỉ liên tục bị lấn, bữa ăn ngày càng thất thường hoặc khoảng vận động biến mất dần là dữ liệu về một nhịp sống đang đổi. Đừng đợi mọi thứ rối hẳn mới xem lại. Điều chỉnh sớm lịch và mức đòi hỏi giúp phần căn bản còn chỗ trong ngày thường."},
+    {"position": 5, "title": "Một nếp nhỏ đều đặn hơn kế hoạch phô trương", "interpretation": "Không cần một chương trình thật lớn để chứng minh mình đang chăm sóc bản thân. Một giờ nghỉ được giữ, một bữa ăn không bị bỏ hoặc một khoảng yên đúng lúc có giá trị vì nó sống được trong hoàn cảnh thật. Điều vừa sức lặp lại đáng tin hơn mục tiêu đẹp nhưng không duy trì nổi."},
+    {"position": 6, "title": "Thói quen từng hữu ích cũng cần được thay đổi", "interpretation": "Một lịch sinh hoạt hay mức vận động từng phù hợp có thể trở nên quá sức hoặc quá cứng khi trách nhiệm và khả năng hiện tại đã khác. Bám vào nó chỉ vì từng thành công biến kỷ luật thành áp lực. Giữ mục đích chăm sóc mình, nhưng cho phép cách thực hiện bước sang một nhịp mới."}
+  ],
+  "source": {"file": "63-thuy-hoa-ky-te.json", "reflectionQuestionId": 63, "editorialVersion": "2.0"}
+}

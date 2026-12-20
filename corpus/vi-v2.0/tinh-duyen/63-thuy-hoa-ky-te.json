@@ -1,0 +1,23 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cam kết đã có vẫn cần được sống mỗi ngày",
+    "coreMeaning": "Khi hai người vừa xác lập mối quan hệ, vượt qua bất đồng hoặc bước vào một cam kết rõ ràng, cảm giác đã đến nơi rất dễ xuất hiện. Nhưng lòng tin chỉ bền khi lời hứa tiếp tục được thực hiện và cách gắn bó thay đổi theo thực tế của cả hai. Ký Tế nhắc rằng hoàn tất một cột mốc không bảo đảm tình yêu tự vận hành về sau.",
+    "shadow": "Thành công của mối quan hệ có thể khiến một người xem sự hiện diện của người kia là điều hiển nhiên. Những dấu hiệu xa cách nhỏ bị bỏ qua, còn cách yêu cũ được giữ chỉ vì từng hiệu quả. Cam kết mất sức sống khi danh nghĩa được bảo vệ kỹ hơn sự tự nguyện và tôn trọng giữa hai người.",
+    "distilledWisdom": "Một cam kết bền nhờ cách hai người tiếp tục đáp lại nhau."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vừa đến gần, đừng vội thúc thêm cam kết", "interpretation": "Sau một lời tỏ bày, hòa giải hoặc cột mốc quan trọng, mong muốn tiến nhanh dễ thay thế việc hiểu trải nghiệm thật của nhau. Hãy để lời hứa được kiểm chứng qua cách hai người cư xử trong đời thường. Chậm một nhịp giúp tình cảm ổn định trước khi nhận thêm trách nhiệm chung."},
+    {"position": 2, "title": "Khoảng cách tạm thời không cần được kéo lại bằng ép buộc", "interpretation": "Khi sự chú ý hoặc gần gũi từng có bỗng giảm đi, níu kéo bằng đòi hỏi dễ làm cả hai xa hơn. Giữ giao tiếp rõ, tôn trọng khoảng riêng và nhìn vào sự nhất quán theo thời gian. Cảm giác an toàn không trở lại nhờ một người buộc người kia trấn an mình."},
+    {"position": 3, "title": "Vượt qua khủng hoảng chưa có nghĩa tổn thương đã hết", "interpretation": "Hai người có thể giữ được mối quan hệ nhưng vẫn mang theo mệt mỏi, bất công hoặc điều chưa được nói rõ. Dùng kết quả hòa giải để phủ lên cái giá ấy chỉ khiến vết cũ tiếp tục chi phối. Sự gắn bó trưởng thành nhìn nhận phần hao tổn và trách nhiệm sửa chữa từ cả hai phía."},
+    {"position": 4, "title": "Dấu hiệu xa cách nhỏ cần được gọi đúng tên", "interpretation": "Lời hứa thường bị quên, cuộc trò chuyện liên tục bị né hoặc ranh giới bắt đầu bị xem nhẹ là những thay đổi đáng chú ý. Chờ đến khi thành xung đột lớn làm việc sửa chữa khó hơn. Nói rõ từ sớm giúp hai người phân biệt một giai đoạn bận rộn với một nếp đối xử đang lệch."},
+    {"position": 5, "title": "Một việc đúng lúc quý hơn cử chỉ phô trương", "interpretation": "Tình yêu không được đo bằng độ lớn của quà tặng hay tuyên bố trước người khác. Có mặt khi đã hứa, lắng nghe lúc cần và tôn trọng một giới hạn nhỏ thường nói nhiều hơn. Hành động phù hợp với nhu cầu thật tạo lòng tin; sự hoành tráng không thể thay thế việc ấy."},
+    {"position": 6, "title": "Cách yêu từng đúng cũng có thể không còn hợp", "interpretation": "Một nhịp gắn bó, cách giải quyết bất đồng hoặc cột mốc từng giữ hai người gần nhau có thể trở thành khuôn cứng. Nếu hoàn cảnh và nhu cầu đã đổi, kiên trì y nguyên chỉ nuôi xa cách. Đổi cách, xác lập lại cam kết hoặc khép một chặng trong tôn trọng đều cần sự trung thực."}
+  ],
+  "source": {"file": "63-thuy-hoa-ky-te.json", "reflectionQuestionId": 63, "editorialVersion": "2.0"}
+}

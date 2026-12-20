@@ -1,0 +1,23 @@
+{
+  "number": 63,
+  "name": "Thủy Hỏa Ký Tế",
+  "shortName": "Ký Tế",
+  "chineseName": "既濟",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đạt cột mốc rồi phải chuyển sang giữ hệ vận hành",
+    "coreMeaning": "Một dự định vừa ra mắt, đạt thỏa thuận hoặc hoàn thành phần khó nhất thường tạo cảm giác việc lớn đã xong. Thực ra đây là lúc chuyển từ chạy đến đích sang duy trì kết quả: làm rõ người chịu trách nhiệm, theo dõi điểm yếu và điều chỉnh phương án theo dữ kiện mới. Ký Tế cảnh báo rằng thành công ban đầu không bảo đảm kế hoạch tiếp tục tự đứng vững.",
+    "shadow": "Người khởi xướng dễ dùng kết quả đầu tiên để mở rộng quá sớm, bỏ qua phần vận hành hoặc bảo vệ phương án cũ bằng danh dự. Những vướng mắc nhỏ bị xem là không đáng kể vì mục tiêu lớn đã đạt. Dự định bắt đầu suy yếu khi đà thắng thay thế cho việc kiểm tra điều đang thực sự diễn ra.",
+    "distilledWisdom": "Một dự định hoàn tất bước đầu chỉ bền khi vận hành chịu được thực tế."
+  },
+  "lineReadings": [
+    {"position": 1, "title": "Vừa đạt mốc, đừng vội mở rộng kế hoạch", "interpretation": "Sau một lần triển khai tốt hoặc thỏa thuận thành công, thêm ngay mục tiêu và người tham gia dễ kéo hệ vận hành vượt sức. Chậm lại để kiểm tra kết quả, phần bàn giao và điều kiện còn thiếu. Một bước hãm có chủ ý giúp dự định giữ được thành quả trước khi nhận thêm độ phức tạp."},
+    {"position": 2, "title": "Mất một lợi thế, đừng vội thay thế bằng mọi giá", "interpretation": "Khi người hỗ trợ, điều kiện thuận lợi hoặc quyền tiếp cận từng có không còn, phản ứng gấp dễ kéo kế hoạch vào một cam kết kém phù hợp. Giữ phần cốt lõi và chờ dữ kiện rõ hơn giúp bạn phân biệt mất mát tạm thời với thay đổi thật. Không phải khoảng trống nào cũng cần lấp ngay."},
+    {"position": 3, "title": "Thắng một chặng vẫn phải tính phần lực đã hao", "interpretation": "Dự định có thể đạt mục tiêu nhưng đã dùng gần hết thời gian, thiện chí hoặc khả năng phối hợp của người tham gia. Chỉ nhìn kết quả cuối làm bạn đánh giá sai năng lực cho chặng sau. Ghi nhận cái giá đã trả giúp kế hoạch phục hồi nền thực hiện trước khi lại đặt ra một cuộc chinh phục mới."},
+    {"position": 4, "title": "Điểm nghẽn nhỏ cần sửa trước khi lan rộng", "interpretation": "Một đầu mối thường trễ, tiêu chí hay bị hiểu lệch hoặc phần việc không rõ người chịu trách nhiệm là dấu hiệu hệ vận hành có chỗ rò. Vì kế hoạch vẫn chạy, chúng dễ bị bỏ qua. Sửa sớm bảo vệ tiến độ và lòng tin trước khi một sai lệch nhỏ kéo nhiều phần cùng chậm lại."},
+    {"position": 5, "title": "Một kết quả đúng hẹn hơn một màn ra mắt lớn", "interpretation": "Sau khi dự định được chú ý, người khởi xướng dễ dành sức cho tuyên bố và quy mô nhìn thấy được. Nhưng một phần việc hoàn tất đúng cam kết hoặc một quyết định giải đúng điểm nghẽn mới chứng minh khả năng thực hiện. Điều nhỏ đúng lúc tạo nền tốt hơn hình ảnh lớn thiếu vận hành."},
+    {"position": 6, "title": "Phương án hoàn thành sứ mệnh thì cần được thay đổi", "interpretation": "Một cách triển khai từng đưa dự định đến đích có thể trở thành gánh nặng nếu mục tiêu và điều kiện đã đổi. Kéo dài chỉ để bảo vệ lựa chọn ban đầu khiến kế hoạch phục vụ quá khứ. Biết chuyển sang cách vận hành mới, thu hẹp hoặc khép một phần đúng lúc là trách nhiệm, không phải thất bại."}
+  ],
+  "source": {"file": "63-thuy-hoa-ky-te.json", "reflectionQuestionId": 63, "editorialVersion": "2.0"}
+}
