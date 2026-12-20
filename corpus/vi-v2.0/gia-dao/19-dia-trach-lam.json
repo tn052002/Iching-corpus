@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Lo cho người thân mà không sống thay phần họ",
+    "coreMeaning": "Người thường đứng ra lo việc nhà cần đến gần để hiểu điều mỗi người thực sự cần, thay vì mặc định ai cũng muốn được giúp theo cùng một cách. Hỗ trợ đúng chỗ, chia trách nhiệm theo khả năng và giữ đường đối thoại giúp gia đình cùng trưởng thành. Sự chăm nom tốt không gom mọi quyền quyết định vào người gánh vác nhiều nhất.",
+    "shadow": "Trong nhà, yêu thương rất dễ được dùng để biện minh cho can thiệp quá sâu. Một người có thể lo hết, nhắc hết rồi thất vọng vì không ai chủ động; người khác lại quen chờ chỉ dẫn. Khi hòa khí dựa trên chiều ý hoặc tránh nói thật, sự lệ thuộc sẽ lớn lên sau vẻ yên ổn.",
+    "distilledWisdom": "Lúc nhà yên, hãy chia trách nhiệm để mỗi người vững khi hoàn cảnh đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nghe người trong cuộc trước khi đứng ra thu xếp",
+      "interpretation": "Điều bạn thấy là cần giúp chưa chắc là điều người thân đang cần. Trước khi phân việc, khuyên bảo hoặc can thiệp vào một bất đồng, hãy nghe hoàn cảnh và mong muốn của những người liên quan. Sự chân thành bắt đầu từ việc hiểu đúng, không phải từ việc nhận hết phần giải quyết về mình."
+    },
+    {
+      "position": 2,
+      "title": "Tin nhau để các thế hệ cùng học",
+      "interpretation": "Người nhiều kinh nghiệm không phải lúc nào cũng hiểu rõ điều kiện mới, còn người ít kinh nghiệm vẫn có điều cần học từ nếp cũ. Khi hai phía được nói thật và cùng chịu phần việc, sự dẫn dắt trở thành trao đổi. Lòng tin giúp gia đình đổi cách mà không phủ nhận giá trị của nhau."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng chiều chuộng để giữ hòa khí",
+      "interpretation": "Khen cho yên chuyện, hứa thay phần người khác hoặc luôn nhượng bộ có thể khiến không khí trước mắt dễ chịu. Nhưng điều bị né vẫn còn đó và trách nhiệm ngày càng lệch. Hòa thuận bền hơn khi lời nói thành thật, giới hạn rõ và mỗi người biết điều mình phải gánh."
+    },
+    {
+      "position": 4,
+      "title": "Quan tâm đúng lúc, để người thân có khoảng riêng",
+      "interpretation": "Không phải chuyện nào trong nhà cũng cần một người đứng ra giải quyết. Có lúc lời hỏi han là đủ; có lúc nên để người liên quan tự nói và tự lựa chọn. Can thiệp liên tục khiến họ cảm thấy bị giám sát, còn bạn kiệt sức vì gánh việc không thực sự thuộc về mình."
+    },
+    {
+      "position": 5,
+      "title": "Chia quyền quyết định cùng với trách nhiệm",
+      "interpretation": "Giao việc nhưng vẫn tự quyết mọi chi tiết chỉ làm người khác trở thành người thi hành. Hãy làm rõ việc chung, giới hạn cần giữ và phần mỗi người được tự thu xếp. Người có ảnh hưởng trong nhà dùng kinh nghiệm để nâng khả năng tự lo của cả nhà, không để ai mãi phụ thuộc."
+    },
+    {
+      "position": 6,
+      "title": "Giúp người thân đứng vững rồi buông phần gánh thay",
+      "interpretation": "Rộng lượng không có nghĩa tiếp tục làm hộ khi người thân đã đủ khả năng tự đảm đương. Trao lại phần việc, quyền lựa chọn và hệ quả giúp họ trưởng thành, đồng thời đưa bạn về đúng trách nhiệm của mình. Tình thân không yếu đi khi mỗi người tự đứng; nó bớt bị ràng buộc bởi món nợ hy sinh."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "2.0"
+  }
+}

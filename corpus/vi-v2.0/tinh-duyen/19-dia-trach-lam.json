@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đến gần để hiểu, không để uốn người kia theo mình",
+    "coreMeaning": "Tình cảm sâu lên khi hai người đủ gần để nghe điều thật, kể cả điều không vừa ý. Quan tâm không phải đoán rồi quyết thay, mà là hỏi, lắng nghe và để người kia giữ quyền lựa chọn của họ. Một mối gắn kết trưởng thành giúp cả hai tự hiểu mình hơn và cùng lớn lên, thay vì biến một người thành người dẫn đường duy nhất.",
+    "shadow": "Sự chăm sóc dễ trượt thành theo sát, khuyên bảo hoặc sắp đặt mọi việc dưới danh nghĩa yêu thương. Lời ngọt ngào và sự chiều chuộng cũng có thể được dùng để né một cuộc trò chuyện thật. Khi gần gũi làm một người mất không gian riêng, tình cảm đã đi sang kiểm soát.",
+    "distilledWisdom": "Lúc tình cảm thuận, hãy xây tin cậy và tự chủ cho những đổi thay về sau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Muốn đến gần, trước hết hãy nghe thật lòng",
+      "interpretation": "Bạn không thể hiểu một người chỉ bằng điều mình muốn dành cho họ. Hãy lắng nghe mong muốn, giới hạn và nhịp sẵn sàng của người kia trước khi thúc tình cảm tiến xa. Sự chân thành không nằm ở cường độ theo đuổi, mà ở khả năng tôn trọng câu trả lời khác với mong đợi."
+    },
+    {
+      "position": 2,
+      "title": "Tin nhau để cả hai cùng trưởng thành",
+      "interpretation": "Khi hai người dám nói điều chưa biết và nhận góp ý mà không phòng thủ, tình cảm trở thành nơi cả hai cùng học. Không ai phải giữ vai người luôn đúng hoặc luôn được cứu. Lòng tin lớn lên qua sự trao đổi hai chiều, nơi mỗi người vừa nâng đỡ vừa tự chịu trách nhiệm."
+    },
+    {
+      "position": 3,
+      "title": "Lời ngọt không bù được sự thiếu nhất quán",
+      "interpretation": "Khen ngợi, chiều chuộng hoặc hứa hẹn tương lai dễ tạo cảm giác được yêu, nhưng không thay thế được hành vi đáng tin. Nếu lời nói chỉ xuất hiện để giữ người kia ở lại hoặc xoa dịu sau mỗi lần thất hứa, tình cảm sẽ mất nền. Sự chân thành được nhận ra qua điều lặp lại."
+    },
+    {
+      "position": 4,
+      "title": "Gần gũi vẫn cần một khoảng riêng",
+      "interpretation": "Có lúc người kia cần được chia sẻ, có lúc họ cần tự sắp xếp cảm xúc và lựa chọn. Có mặt đúng mức không phải lạnh nhạt; đó là tôn trọng khả năng tự đứng của nhau. Theo sát, hỏi dồn hoặc quyết thay dễ biến quan tâm thành sức ép và làm sự tin cậy thu hẹp."
+    },
+    {
+      "position": 5,
+      "title": "Đừng biến yêu thương thành quyền quyết định thay",
+      "interpretation": "Bạn có thể nhìn thấy một lựa chọn chưa sáng suốt mà vẫn không có quyền điều khiển người kia. Hãy nói rõ điều mình thấy, giới hạn của mình và hậu quả liên quan đến hai người, rồi để họ chịu phần trách nhiệm thuộc về họ. Tình yêu có trí tuệ nâng khả năng phán đoán, không tước nó đi."
+    },
+    {
+      "position": 6,
+      "title": "Nâng đỡ nhau đến khi không còn phải níu giữ",
+      "interpretation": "Một mối gắn kết tốt không đo bằng mức hai người phụ thuộc vào sự trấn an của nhau. Khi mỗi người có thể tự quyết, tự chịu trách nhiệm và vẫn chọn đồng hành, tình cảm mới có chỗ để thở. Rộng lượng trong tình yêu là giúp nhau vững hơn, không làm nhau mắc nợ."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "2.0"
+  }
+}

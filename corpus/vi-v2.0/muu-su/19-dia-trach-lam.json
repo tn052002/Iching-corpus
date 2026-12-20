@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đưa dự định đến gần người sẽ làm nó thành thật",
+    "coreMeaning": "Khi một dự định có thời thế thuận lợi, người khởi xướng cần đến gần người liên quan và điều kiện thực tế trước khi mở rộng. Lắng nghe giúp mục tiêu, vai trò và cách làm bớt lệch khỏi nhu cầu thật. Dẫn dắt tốt không bắt mọi quyết định đi qua một người; nó tạo đủ rõ ràng để những người cùng làm có thể tự chịu trách nhiệm.",
+    "shadow": "Sự hưởng ứng ban đầu dễ khiến bạn tưởng rằng mọi người đã hiểu và đồng thuận. Lời hứa hấp dẫn, cách chiều ý từng phía hoặc việc can thiệp vào mọi phần có thể giữ dự định chạy trong ngắn hạn nhưng làm trách nhiệm mờ đi. Một kế hoạch phụ thuộc hoàn toàn vào người khởi xướng chưa có nền tự vận hành.",
+    "distilledWisdom": "Lúc thời thế thuận, hãy xây năng lực chung để dự định chịu được thay đổi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Hiểu nhu cầu thật trước khi dẫn dắt dự định",
+      "interpretation": "Đừng vội triển khai điều bạn cho là hữu ích khi chưa nghe người sẽ dùng, làm hoặc chịu tác động. Một dự định có thiện ý vẫn có thể giải sai vấn đề. Đến gần bằng sự chân thành nghĩa là để dữ kiện và nhu cầu thực tế sửa lại giả định ban đầu trước khi cam kết lớn hơn."
+    },
+    {
+      "position": 2,
+      "title": "Tin nhau để kế hoạch được sửa từ nhiều phía",
+      "interpretation": "Khi người cùng làm có thể nêu vướng mắc mà không sợ bị xem là cản trở, dự định sẽ học nhanh hơn. Người khởi xướng không cần bảo vệ mọi ý tưởng của mình; họ cần giữ mục tiêu và đón nhận thông tin tốt hơn. Lòng tin biến phản hồi thành năng lực chung thay vì cuộc tranh quyền."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng lời hứa đẹp để kéo người tham gia",
+      "interpretation": "Lợi ích được tô đậm, khó khăn bị nói nhẹ hoặc cam kết mơ hồ có thể thu hút người khác trong lúc đầu. Nhưng khi thực tế xuất hiện, sự hưởng ứng sẽ đổi thành thất vọng. Một dự định đáng tin cần nói rõ cái giá, giới hạn và trách nhiệm, không chỉ kể phần khiến người nghe hào hứng."
+    },
+    {
+      "position": 4,
+      "title": "Can thiệp đúng điểm, để người cùng làm tự chủ",
+      "interpretation": "Không phải mọi vướng mắc đều cần người đứng đầu nhảy vào xử lý. Có lúc chỉ cần làm rõ mục tiêu hoặc tháo một quyền hạn bị kẹt để người phụ trách tự giải quyết. Chạm vào mọi chi tiết khiến trách nhiệm chồng lấn và biến năng lực của người khác thành sự chờ đợi."
+    },
+    {
+      "position": 5,
+      "title": "Thiết kế quyền quyết định cùng với vai trò",
+      "interpretation": "Giao đầu việc mà không giao quyền phán đoán khiến kế hoạch vẫn mắc ở một trung tâm. Hãy xác định kết quả, giới hạn và tiêu chí để mỗi người có thể tự chọn cách làm trong phần mình nhận. Dẫn dắt sáng suốt xây một cấu trúc biết vận hành, không xây một hàng người chờ xin ý kiến."
+    },
+    {
+      "position": 6,
+      "title": "Trao dự định cho người đủ sức tiếp nối",
+      "interpretation": "Người khởi xướng không cần giữ mọi dấu ấn để chứng minh công lao. Khi người khác đã hiểu mục tiêu và có năng lực gánh trách nhiệm, hãy chia sẻ quyền sở hữu, kinh nghiệm và khoảng trống để họ phát triển cách làm. Một dự định có sức sống sẽ lớn hơn sự hiện diện của người bắt đầu nó."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "2.0"
+  }
+}

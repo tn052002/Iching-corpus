@@ -1,14 +1,14 @@
-# vi-v2.0 · Bàn giao sau quẻ 18
+# vi-v2.0 · Bàn giao sau quẻ 19
 
-Đã hoàn thành Sơn Phong Cổ ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=18`; tiến độ 18/64. Hàng đợi vẫn bật, không có `pauseAfter`.
+Đã hoàn thành Địa Trạch Lâm ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=19`; tiến độ 19/64. Hàng đợi vẫn bật, không có `pauseAfter`.
 
-Rà G1–G10 đạt. Trục chung là đối diện điều đã xuống cấp, sửa nguyên nhân thay vì chỉ vá hậu quả và giữ lại phần giá trị của quá khứ. Sáu hào giữ riêng nhận trách nhiệm với điều được truyền lại, sửa rõ mà mềm, quyết đoán không quá tay, dừng dung túng, khôi phục giá trị bằng điều kiện mới và rời danh vị hoặc môi trường mà không né phần trách nhiệm còn lại.
+Rà G1–G10 đạt. Trục chung là đến gần để hiểu, chăm sóc và dẫn dắt theo cách làm người khác trưởng thành thay vì lệ thuộc. Sáu hào giữ riêng chân thành tìm hiểu nhu cầu, cùng học trên nền tin cậy, không thu phục bằng lời dễ nghe, hỗ trợ đúng mức, xây năng lực tự quyết và trao lại trách nhiệm để người được nâng đỡ tự đứng vững.
 
-Các cặp dễ lẫn đã được tách theo tiêu chuẩn nghề/dòng tiền và nghĩa vụ, tin cậy đôi bên/vai vế và gánh việc gia đình, cấu trúc triển khai/lộ trình và đời sống tại nơi mới. Sức khỏe chỉ nói nếp sinh hoạt, mức gắng sức, căng thẳng, mệt mỏi và hồi phục có thể quan sát; không suy bệnh hay hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
+Các cặp dễ lẫn đã được tách theo quyền hạn nghề/nghĩa vụ và quyền quyết định về tiền, tự nguyện đôi bên/phân việc và vai vế trong nhà, cấu trúc triển khai/đời sống và khả năng hòa nhập tại nơi mới. Sức khỏe chỉ nói nhịp sinh hoạt, giấc ngủ, vận động, căng thẳng, khả năng hồi phục và tính duy trì có thể quan sát; không suy bệnh hay hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
 
-Cổ được tách khỏi Tùy, Bĩ, Truân và Cách: Tùy xét thích ứng mà không mất trục; Bĩ xét bế tắc chưa thể cưỡng ép; Truân xây nền cho khởi đầu thiếu thốn; Cách đổi sâu khi hình thức cũ hết phù hợp. Cổ tập trung vào điều đã hỏng, trách nhiệm sửa tận điều kiện sinh lỗi và khả năng giữ phần cũ vẫn còn giá trị.
+Lâm được tách khỏi Sư, Tỷ, Khôn và Quan: Sư xét kỷ luật điều phối sức mạnh chung; Tỷ xét nền tin cậy của sự gắn kết; Khôn xét khả năng tiếp nhận và nâng đỡ; Quan xét quan sát trước phán đoán. Lâm tập trung vào cách phía có ảnh hưởng tiến đến, hiểu nhu cầu, tạo điều kiện phát triển và chuẩn bị trao lại quyền tự chủ. Tám bản đều giữ ý tận dụng lúc thuận lợi để xây năng lực cho thay đổi về sau.
 
-Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, 128 đoạn không trùng nguyên văn và 21 kiểm thử của repo. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=19`.
+Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, 128 đoạn không trùng nguyên văn và 21 kiểm thử của repo. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=20`.
 
-Tiếp theo: quẻ 19 · Địa Trạch Lâm. Đọc nguồn và câu hỏi nền tại HEAD mới; không mang trục sửa hỏng của Cổ sang ý tiến đến, dẫn dắt hoặc thời thế của Lâm. Không tự đặt mốc dừng và không sửa `corpus/vi`.
+Tiếp theo: quẻ 20 · Phong Địa Quan. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; không mang trục tiến đến và trao quyền của Lâm sang ý quan sát, chiêm nghiệm hoặc làm gương của Quan. Không tự đặt mốc dừng và không sửa `corpus/vi`.
 

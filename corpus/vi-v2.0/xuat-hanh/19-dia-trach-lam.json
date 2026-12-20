@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đến nơi mới để tìm hiểu, không để áp đặt",
+    "coreMeaning": "Đi xa hoặc bắt đầu sống ở nơi mới đòi hỏi bạn đến gần con người, nếp sống và điều kiện tại chỗ bằng sự tôn trọng. Hỏi người am hiểu, lắng nghe người đi cùng và trao cho mỗi người phần tự chủ phù hợp giúp hành trình bớt phụ thuộc vào một người quyết định. Hòa nhập tốt không phải biến nơi đến thành bản sao của nơi quen.",
+    "shadow": "Người đứng ra thu xếp dễ cho rằng mình hiểu điều tốt nhất cho cả đoàn hoặc cho người mới đến. Lịch trình hấp dẫn, lời hứa về nơi đến hay sự chăm lo quá mức đều có thể che thông tin thiếu và làm người khác mất quyền lựa chọn. Càng đi cùng nhau, ranh giới càng cần rõ.",
+    "distilledWisdom": "Lúc hành trình thuận, hãy giúp mỗi người tự chủ trước những đổi thay nơi đến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tìm hiểu nơi đến trước khi thu xếp cho người khác",
+      "interpretation": "Một hành trình hoặc việc chuyển chỗ ở không nên dựa chỉ trên điều bạn nghĩ mọi người sẽ thích. Hãy hiểu điều kiện tại nơi đến, nhu cầu của người đi cùng và phần mỗi người phải tự lo. Sự chuẩn bị chân thành bắt đầu bằng lắng nghe, không bằng quyết định hộ thật nhanh."
+    },
+    {
+      "position": 2,
+      "title": "Tin người đồng hành để cùng hiểu nơi mới",
+      "interpretation": "Không ai nhìn thấy hết một hành trình từ một vị trí. Khi người đi cùng được nêu nhu cầu, cảnh báo vướng mắc và góp cách thu xếp, cả nhóm thích nghi tốt hơn. Bạn cũng có thể học từ người địa phương hoặc người đã trải qua việc chuyển nơi. Dẫn đường không đồng nghĩa biết hết."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tô đẹp điểm đến để thuyết phục người đi",
+      "interpretation": "Một lịch trình hấp dẫn hoặc lời hứa rằng mọi việc sẽ ổn dễ làm người khác đồng ý trước khi hiểu cái giá. Nếu khó khăn, chi phí sinh hoạt hoặc trách nhiệm bị nói nhẹ, lòng tin sẽ vỡ khi đến nơi. Chuyến đi đáng tin cần thông tin thật, không cần lời mời quá ngọt."
+    },
+    {
+      "position": 4,
+      "title": "Hỗ trợ đúng lúc, đừng điều khiển cả hành trình",
+      "interpretation": "Người đi cùng có thể cần chỉ dẫn ở một chặng nhưng vẫn đủ sức tự chọn nhịp, chỗ ở hoặc cách hòa nhập trong phần của họ. Kiểm soát từng bước làm hành trình nặng nề và khiến trách nhiệm bị dồn vào một người. Giúp đúng mức là để mỗi người tự xoay xở tốt hơn."
+    },
+    {
+      "position": 5,
+      "title": "Chia quyền quyết định khi cùng đi xa",
+      "interpretation": "Nếu mọi thay đổi về lộ trình và sinh hoạt đều phải chờ một người, cả nhóm sẽ chậm thích nghi với nơi đến. Hãy làm rõ điều không thể thay đổi, điều ai phụ trách và phần nào được tự quyết. Người tổ chức sáng suốt tạo khả năng ứng biến chung, không giữ mọi câu trả lời."
+    },
+    {
+      "position": 6,
+      "title": "Giúp người mới đến tự đứng vững tại chỗ",
+      "interpretation": "Đón tiếp rộng lượng không phải làm thay mọi việc mãi mãi. Chia sẻ thông tin, kết nối cần thiết và cách tự xoay xở giúp người mới dần làm chủ đời sống tại nơi đến. Khi họ không còn phải dựa vào bạn cho từng lựa chọn, sự nâng đỡ đã đạt đúng mục đích."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.json",
+    "reflectionQuestionId": 19,
+    "editorialVersion": "2.0"
+  }
+}
