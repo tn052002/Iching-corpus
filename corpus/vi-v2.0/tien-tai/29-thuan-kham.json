@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Khi tiền bạc eo hẹp, giữ quyền xoay xở",
+    "coreMeaning": "Thu nhập biến động hoặc nghĩa vụ nối tiếp có thể khiến một lần cân đối chưa đủ đưa tiền bạc về trạng thái ổn định. Lúc ấy cần giữ phần thiết yếu, nhìn rõ khoản mình phải gánh và điều chỉnh cách tạo tiền theo thực tế. Giải quyết từng điểm căng giúp bạn giữ quyền lựa chọn, thay vì để một thiếu hụt trước mắt quyết định mọi cam kết về sau.",
+    "shadow": "Nỗi sợ thiếu tiền dễ biến thành quyết định chỉ nhằm nhẹ gánh ngay lập tức: nhận một nghĩa vụ chưa hiểu, chi để giữ thể diện hoặc chạy theo khoản thu không có nền. Trốn tránh sổ sách cũng nguy hiểm như hành động hấp tấp. Cả hai đều che mất cái giá thật cho đến khi khả năng xoay xở bị thu hẹp.",
+    "distilledWisdom": "Trong lúc thiếu hụt, lựa chọn sáng suốt là lựa chọn còn giữ được đường lui."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vá thiếu hụt bằng nghĩa vụ chưa rõ",
+      "interpretation": "Khi tiền đang thiếu, một khoản mới có thể tạo cảm giác vấn đề đã lùi lại. Nếu chi phí, thời hạn hoặc trách nhiệm chưa được hiểu rõ, bạn chỉ chuyển khó khăn sang một hình thức sâu hơn. Trước hết cần ngừng những cam kết làm mất thêm quyền xoay xở và gọi đúng phần thiếu hụt hiện có."
+    },
+    {
+      "position": 2,
+      "title": "Giữ được phần thiết yếu đã là tiến bộ",
+      "interpretation": "Trong giai đoạn nhiều khoản phải lo, mục tiêu lớn dễ kéo sự chú ý khỏi điều cấp thiết. Bảo đảm một nghĩa vụ vừa sức, duy trì một nguồn thu có thật hoặc cắt được một chỗ thất thoát đều tạo khoảng thở có giá trị. Bước nhỏ đáng tin quan trọng hơn kế hoạch lớn chưa có nguồn lực."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dịch chuyển tiền chỉ để bớt lo",
+      "interpretation": "Khi giữ cũng bất an mà chi cũng sợ hãi, quyết định nào xuất phát từ nhu cầu thoát cảm giác căng thẳng đều dễ thiếu căn cứ. Đừng vội nhận thêm cam kết, bỏ nguồn thu đang có hoặc dồn toàn bộ nguồn lực sang một hướng chưa rõ. Tạm dừng giúp bạn nhìn lại nghĩa vụ và giới hạn thật."
+    },
+    {
+      "position": 4,
+      "title": "Minh bạch điều kiện tạo ra lòng tin tiền bạc",
+      "interpretation": "Khi nguồn lực hạn chế, thỏa thuận đơn giản và rõ ràng đáng tin hơn một lời hứa hào nhoáng. Nói đúng số tiền, trách nhiệm và giới hạn giúp các bên biết họ đang cùng gánh điều gì. Sự thành thật không tự tạo thêm tiền, nhưng mở đường cho hợp tác mà mập mờ thường làm mất."
+    },
+    {
+      "position": 5,
+      "title": "Gỡ áp lực tài chính theo từng phần",
+      "interpretation": "Một khoản thu lớn không phải con đường duy nhất để tình hình bớt căng. Dòng tiền có thể dần dễ quản lý hơn khi từng nghĩa vụ được làm rõ, chi phí lặp lại được nhận diện và khả năng tạo thu được củng cố. Thước đo tiến bộ là quyền xoay xở tăng lên, không phải cảm giác đổi đời tức thì."
+    },
+    {
+      "position": 6,
+      "title": "Cam kết bất cẩn sẽ khóa lựa chọn tương lai",
+      "interpretation": "Những nghĩa vụ nhận vội có thể nối nhau thành một cấu trúc khiến phần lớn thu nhập về sau đã có nơi phải đi. Khi đó, cố kiếm thêm chưa chắc trả lại quyền lựa chọn. Hiểu trách nhiệm trước khi nhận và không dùng tiền tương lai để che mọi khó khăn hiện tại là cách ngăn vòng ràng buộc hình thành."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "2.0"
+  }
+}

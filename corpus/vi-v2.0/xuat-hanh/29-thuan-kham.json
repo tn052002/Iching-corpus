@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi qua hành trình bất định mà không mất phương hướng",
+    "coreMeaning": "Một chuyến đi, lần chuyển chỗ hoặc giai đoạn bắt đầu ở nơi mới có thể liên tiếp phát sinh điều ngoài dự tính. Không phải mọi vướng mắc đều được giải quyết bằng cách đi nhanh hơn. Điều quan trọng là giữ mục đích của việc rời đi, xem lại điều kiện thực tế và đổi lộ trình khi cần. Từng chặng được thu xếp rõ giúp bạn còn khả năng tiến, dừng hoặc quay lại.",
+    "shadow": "Sợ mắc kẹt dễ khiến bạn khởi hành vội, cố đi tiếp để chứng minh lựa chọn hoặc bỏ cuộc trước khi hiểu nơi đến. Chuyển động và đứng yên đều có thể là phản ứng thiếu sáng suốt. Khi nỗi lo dẫn đường, một thay đổi nơi chốn dễ kéo theo thêm nghĩa vụ mà bạn chưa có khả năng xoay xở.",
+    "distilledWisdom": "Đi xa sáng suốt là còn nhận ra lúc nên tiến, dừng và đổi đường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng xử lý một trục trặc bằng bước đi vội",
+      "interpretation": "Khi hành trình đã lệch kế hoạch, tiếp tục di chuyển, đổi chỗ ở hoặc nhận lời với nơi đến mà chưa hiểu điều kiện có thể làm tình thế rối sâu hơn. Việc cần dừng trước tiên là chuỗi quyết định chỉ nhằm thoát khỏi bất tiện trước mắt. Nhìn lại nguồn lực và nghĩa vụ giúp giữ những lựa chọn còn lại."
+    },
+    {
+      "position": 2,
+      "title": "Thu xếp chặng kế tiếp trong khả năng",
+      "interpretation": "Giữa một hành trình nhiều bất định, giải quyết được chỗ dừng, việc di chuyển hoặc một nhu cầu thiết yếu cho chặng gần đã là tiến bộ thực tế. Đừng để hình dung về toàn bộ quãng đường làm bạn xem nhẹ bước vừa sức. Một chặng được làm rõ giữ khả năng ứng phó tốt hơn lịch trình lớn nhưng thiếu căn cứ."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đi tiếp hay quay về chỉ vì hoảng",
+      "interpretation": "Khi nơi cũ không còn thuận mà nơi mới cũng chưa rõ, cả lao về phía trước lẫn quay lại ngay đều có thể chỉ là cách thoát căng thẳng. Tạm dừng để xem điều kiện di chuyển, chỗ ở và nghĩa vụ liên quan. Lựa chọn sáng suốt cần dựa trên thực tế, không trên cảm giác phải rời khỏi tình thế thật nhanh."
+    },
+    {
+      "position": 4,
+      "title": "Lời nhờ cậy rõ ràng dễ nhận được hồi đáp",
+      "interpretation": "Ở nơi lạ hoặc khi điều kiện thiếu thốn, nói cụ thể bạn cần thông tin, chỗ hỗ trợ hay thời gian để thu xếp đáng tin hơn việc tỏ ra mình tự lo được hết. Sự chân thành giúp người khác biết họ có thể giúp đến đâu. Một kết nối giản dị đôi khi mở được đoạn đường mà hình thức cầu kỳ làm xa cách."
+    },
+    {
+      "position": 5,
+      "title": "Ổn định nơi mới theo từng phần",
+      "interpretation": "Bắt đầu ở một nơi khác hiếm khi trở nên quen thuộc sau một quyết định lớn. Chỗ ở, nhịp sinh hoạt, quan hệ và cách tự xoay xở thường được gây dựng từng phần. Đừng vội xem vài ngày thuận lợi là đã ổn định; hãy nhìn xem đời sống mới có bớt phụ thuộc vào việc ứng biến khẩn cấp hay không."
+    },
+    {
+      "position": 6,
+      "title": "Lựa chọn bất cẩn có thể khóa đường trở lại",
+      "interpretation": "Khi nghĩa vụ ở nơi đến, cam kết trên đường và phần bỏ lại cùng chồng lên nhau, bạn dễ mất quyền đổi lộ trình hoặc quay về. Cố gắng không tự tháo được mọi ràng buộc ấy. Hiểu điều mình đang nhận trách nhiệm trước mỗi bước lớn giúp hành trình không bị khóa bởi một chuỗi quyết định chỉ nhìn trước mắt."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "2.0"
+  }
+}

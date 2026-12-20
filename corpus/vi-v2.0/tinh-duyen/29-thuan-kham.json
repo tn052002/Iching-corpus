@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ sáng suốt khi tình cảm liên tiếp chạm điểm khó",
+    "coreMeaning": "Có những mối quan hệ phải đi qua nhiều lần hiểu lầm, bất an hoặc thử thách lòng tin chứ không thể ổn lại sau một cuộc nói chuyện. Điều cần giữ là sự thành thật, tôn trọng quyền lựa chọn của nhau và khả năng đổi cách ứng xử theo điều đang thật sự xảy ra. Mỗi bước rõ ràng giúp hai người nhận ra tình cảm còn có nền để đi tiếp hay không.",
+    "shadow": "Sợ mất một người dễ khiến bạn thúc ép lời hứa, kiểm tra tình cảm hoặc rút lui trước khi nghe câu trả lời. Tiến tới vì hoảng sợ và lạnh lùng để tự vệ đều làm mối quan hệ mất chỗ cho tự nguyện. Khi nỗi sợ dẫn đường, bạn có thể lặp lại chính cách cư xử đang làm lòng tin suy yếu.",
+    "distilledWisdom": "Tình cảm qua được khó khăn khi nỗi sợ không thay thế sự tôn trọng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng dùng dối trá để giữ một người",
+      "interpretation": "Khi quan hệ đã bất an, che một sự thật, tạo ghen tuông hoặc hứa điều mình không thể giữ chỉ làm lòng tin lún sâu hơn. Việc cần dừng trước tiên là cách cư xử khiến người kia càng khó biết điều gì là thật. Thừa nhận phần sai không bảo đảm kết quả, nhưng ngăn tổn thương tiếp tục lan rộng."
+    },
+    {
+      "position": 2,
+      "title": "Một cuộc nói thật cũng là bước tiến",
+      "interpretation": "Giữa nhiều điều chưa thể giải quyết, không cần ép mối quan hệ phải có câu trả lời trọn vẹn ngay. Nói rõ một nhu cầu, lắng nghe một giới hạn hoặc giữ đúng một lời đã hứa đều tạo nền cho sự tin cậy. Bước nhỏ có giá trị khi nó là điều cả hai thực sự có thể cùng làm."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiến gần rồi rời xa vì hoảng sợ",
+      "interpretation": "Khi ở gần thì sợ tổn thương, còn xa nhau lại sợ mất, bạn dễ liên tục kéo người kia vào rồi đẩy họ ra. Chuyển động ấy không làm tình cảm rõ hơn. Tạm dừng để nhận ra mình muốn cam kết, cần khoảng cách hay đang chỉ phản ứng với nỗi sợ là một lựa chọn có trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Sự chân thành không cần cử chỉ lớn",
+      "interpretation": "Lúc lòng tin còn mong manh, một lời nói giản dị đúng với hành động đáng giá hơn quà tặng, lời thề hoặc màn thể hiện gây xúc động. Sự thành thật cho người kia biết bạn đang đứng ở đâu mà không buộc họ đáp lại. Chính sự rõ ràng ấy mới mở được đường cho hai bên hợp tác."
+    },
+    {
+      "position": 5,
+      "title": "Lòng tin trở lại qua những việc nhất quán",
+      "interpretation": "Một cuộc hòa giải mạnh mẽ chưa xóa được những gì đã lặp lại. Lòng tin thường được bồi lại khi lời nói, ranh giới và trách nhiệm khớp nhau qua nhiều tình huống nhỏ. Đừng đòi người kia tin ngay để chứng minh tình yêu. Hãy nhìn xem cách ứng xử giữa hai người có thực sự bớt bất an dần không."
+    },
+    {
+      "position": 6,
+      "title": "Kiểm soát lâu ngày làm mất quyền lựa chọn",
+      "interpretation": "Khi ghen tuông, đe dọa, cô lập hoặc gây áp lực trở thành nếp, mối quan hệ không còn được giữ bằng sự tự nguyện. Ý chí yêu nhau không tự tháo được mọi ràng buộc đã hình thành. Tôn trọng lời từ chối, giới hạn và phẩm giá ngay từ đầu là cách ngăn tình cảm biến thành nơi một người bị giữ lại."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "2.0"
+  }
+}

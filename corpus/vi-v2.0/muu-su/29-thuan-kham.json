@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gặp trở ngại liên tiếp, giữ dự định trong tầm kiểm soát",
+    "coreMeaning": "Một dự định có thể gặp nhiều lớp trở ngại, nên xử lý xong việc đầu tiên chưa có nghĩa con đường phía trước đã thông. Điều cần giữ là mục đích cốt lõi, giới hạn tổn thất và khả năng đổi cách triển khai theo dữ kiện mới. Mỗi bước nhỏ được kiểm chứng giúp kế hoạch tiếp tục mà không biến mong muốn hoàn thành thành lý do phải lao qua mọi cảnh báo.",
+    "shadow": "Sợ dự định thất bại dễ khiến bạn mở thêm phạm vi, thay hướng liên tục hoặc đứng yên vì muốn chắc chắn tuyệt đối. Cả chạy khỏi trở ngại lẫn đâm thẳng qua nó đều làm kế hoạch mất căn cứ. Một quyết định chỉ để giảm áp lực hôm nay có thể tạo ra cam kết lớn hơn khả năng rút lui ngày mai.",
+    "distilledWisdom": "Giữ mục đích, đổi cách đi và đừng trao hết quyền lựa chọn cho sự cấp bách."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng chữa kế hoạch hỏng bằng cam kết mới",
+      "interpretation": "Khi một phần dự định đã sai, đổ thêm nguồn lực, hứa thêm kết quả hoặc kéo thêm người vào trước khi hiểu nguyên nhân chỉ làm rủi ro sâu hơn. Việc cần dừng đầu tiên là cơ chế đang nhân rộng sai lệch. Nhận rõ phần nào không còn cơ sở giúp bạn bảo toàn những lựa chọn vẫn còn giá trị."
+    },
+    {
+      "position": 2,
+      "title": "Chốt một kết quả nhỏ có thể kiểm chứng",
+      "interpretation": "Giữa nhiều điều chưa chắc, chọn một phần việc vừa sức và tạo ra kết quả quan sát được giúp kế hoạch có thêm căn cứ. Bước nhỏ cho thấy nhu cầu, cách phối hợp hoặc nguồn lực có thật đến đâu. Nó hữu ích hơn một lần triển khai lớn chỉ nhằm chứng minh dự định vẫn đang tiến."
+    },
+    {
+      "position": 3,
+      "title": "Đừng mở rộng hay bỏ cuộc vì bế tắc",
+      "interpretation": "Khi tiếp tục theo cách cũ không ổn mà hướng mới chưa được kiểm chứng, cả tăng quy mô lẫn dừng toàn bộ đều dễ là phản ứng cảm tính. Tạm dừng để xem lại giả định, dấu hiệu và điều kiện tối thiểu. Quyết định có trách nhiệm phải dựa trên điều đã biết, không chỉ trên nhu cầu thoát áp lực."
+    },
+    {
+      "position": 4,
+      "title": "Trình bày giản dị để tìm người cùng làm",
+      "interpretation": "Khi nguồn lực hạn chế, một đề nghị nói rõ mục tiêu, phần đã có và điều cần hỗ trợ đáng tin hơn bản trình bày phô trương. Sự chân thành giúp người khác đánh giá họ có thể góp gì mà không bị kéo vào kỳ vọng mơ hồ. Hợp tác tốt thường bắt đầu từ điều kiện nhỏ nhưng được nói đúng."
+    },
+    {
+      "position": 5,
+      "title": "Tháo từng nút thắt thay vì chờ đột phá",
+      "interpretation": "Một dự định mắc nhiều trở ngại không nhất thiết cần một ý tưởng lớn hơn. Làm rõ một quyết định, sửa một điểm phụ thuộc và kiểm chứng lại một giả định có thể khiến đường triển khai dần bớt hiểm. Tiến bộ thật được nhận ra khi kế hoạch ngày càng ít dựa vào may mắn hoặc nỗ lực cứu nguy."
+    },
+    {
+      "position": 6,
+      "title": "Cam kết thiếu trách nhiệm sẽ khóa đường đổi hướng",
+      "interpretation": "Khi lời hứa, chi phí và nghĩa vụ đã chồng lên nhau, bạn có thể không còn tự do thu hẹp hay dừng một dự định đã mất cơ sở. Ý chí hoàn thành không xóa được cấu trúc ràng buộc ấy. Đặt giới hạn trước khi nhận thêm trách nhiệm giúp một sai lầm không biến thành con đường duy nhất buộc phải đi."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "2.0"
+  }
+}

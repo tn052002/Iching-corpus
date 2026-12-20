@@ -1,0 +1,51 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Không để một lần vấp kéo theo chuỗi học sai",
+    "coreMeaning": "Có những phần kiến thức khó xuất hiện hết lần này đến lần khác, nên một buổi học chăm chỉ chưa đủ lấp chỗ hổng. Điều quan trọng là giữ sự trung thực với điều mình chưa hiểu, chọn cách luyện phù hợp và điều chỉnh theo phản hồi thật. Mỗi khái niệm nắm chắc giúp bạn đi qua bài khó tiếp theo mà không phải dựa mãi vào đoán mò hoặc ghi nhớ máy móc.",
+    "shadow": "Sợ thua kém dễ khiến bạn giấu chỗ chưa hiểu, chép cách làm hoặc đổi tài liệu liên tục để tìm cảm giác tiến bộ nhanh. Trái lại, tự kết luận mình không có khả năng cũng là cách trốn khỏi phản hồi. Cả hấp tấp lẫn buông xuôi đều khiến lỗ hổng cũ đi theo sang phần học mới.",
+    "distilledWisdom": "Người học vững không né chỗ khó và cũng không lao qua khi chưa hiểu."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng dùng ghi nhớ để che chỗ chưa hiểu",
+      "interpretation": "Khi nền kiến thức đã hổng, học thuộc thêm đáp án hoặc chạy sang bài khó hơn chỉ làm sai lầm khó nhận ra. Điều cần dừng trước tiên là cách học tạo vẻ quen thuộc nhưng không giúp bạn tự giải thích. Gọi đúng khái niệm chưa hiểu giúp việc luyện tập quay về điểm có thể sửa được."
+    },
+    {
+      "position": 2,
+      "title": "Nắm chắc một phần nhỏ trước khi đi tiếp",
+      "interpretation": "Giữa một khối kiến thức lớn, tự giải được một dạng bài, giải thích được một ý hoặc sửa được một lỗi lặp lại đã là tiến bộ thật. Mục tiêu vừa sức bảo vệ sự tập trung và cho bạn bằng chứng về điều đã hiểu. Thành quả nhỏ có nền đáng giá hơn việc lướt hết tài liệu mà không tự làm được."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đổi cách học chỉ vì đang nản",
+      "interpretation": "Khi tiếp tục thì khó mà bắt đầu lại cũng mơ hồ, đổi khóa học, đổi tài liệu hoặc bỏ mục tiêu chỉ để thoát cảm giác thất bại dễ lặp lại bế tắc. Tạm dừng để đối chiếu lỗi, phản hồi và cách luyện hiện tại. Chỉ nên đổi hướng khi biết rõ phương pháp nào đang không tạo hiểu biết."
+    },
+    {
+      "position": 4,
+      "title": "Một câu hỏi thật mở được đường học",
+      "interpretation": "Khi chưa hiểu, trình bày ngắn gọn điều mình đã thử và điểm đang vướng giúp người hướng dẫn phản hồi đúng hơn. Không cần dùng thuật ngữ cầu kỳ để che sự lúng túng. Sự trung thực với quá trình học tạo ra hợp tác, còn giả vờ đã biết chỉ giữ bạn ở lại cùng lỗi cũ."
+    },
+    {
+      "position": 5,
+      "title": "Lấp chỗ hổng theo đúng thứ tự",
+      "interpretation": "Một bước đột phá hiếm khi thay thế được chuỗi khái niệm còn thiếu. Học lại nền, luyện từng dạng và kiểm tra khả năng tự giải thích giúp khó khăn giảm dần theo cách có thể quan sát. Đừng vội đo tiến bộ bằng tốc độ hoàn thành; hãy nhìn xem lỗi cũ có bớt lặp lại trong bài mới hay không."
+    },
+    {
+      "position": 6,
+      "title": "Gian dối lâu ngày làm hẹp khả năng học",
+      "interpretation": "Chép bài, né kiểm tra thực lực hoặc luôn nhờ người khác làm phần khó có thể tạo kết quả bề ngoài nhưng lấy mất cơ hội xây năng lực tự thân. Khi thói quen ấy kéo dài, nội dung mới càng phụ thuộc vào điều chưa từng nắm. Trung thực với giới hạn từ sớm ngăn một sai lệch khóa chặt đường tiến bộ."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.json",
+    "reflectionQuestionId": 29,
+    "editorialVersion": "2.0"
+  }
+}
