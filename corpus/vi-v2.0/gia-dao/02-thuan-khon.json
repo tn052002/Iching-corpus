@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Vun vén nếp nhà để mỗi người cùng đứng vững",
+    "coreMeaning": "Gia đình được nâng đỡ bởi những việc lặp lại mỗi ngày: lắng nghe, chăm sóc, giữ lời và chia nhau trách nhiệm. Hãy tạo một nếp sống trong đó người gặp khó được giúp, người có khả năng được trao việc và tiếng nói của mỗi thế hệ được tôn trọng. Một mái nhà vững không cần một người hy sinh mãi; nó cần mọi người dần biết gánh phần thuộc về mình.",
+    "shadow": "Khi một người quen lo liệu tất cả, sự hy sinh của họ dễ bị xem là bổn phận đương nhiên. Người gánh việc dần kiệt sức và bất mãn, còn những người được làm thay mất cơ hội trưởng thành. Hòa khí dựa trên một người nhường mãi không phải hòa khí bền.",
+    "distilledWisdom": "Chăm lo đúng cách giúp người thân biết cùng nhau gánh vác."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra sớm khi khoảng cách đang thành nếp",
+      "interpretation": "Những bữa ăn ngày càng im lặng, việc chung liên tục bị né hay một người thường xuyên đứng ngoài câu chuyện gia đình đều là dấu hiệu đáng quan tâm. Đừng chờ mâu thuẫn lớn mới hỏi điều gì đã đổi. Sự chú ý sớm mở ra đối thoại khi mọi người còn muốn gần nhau."
+    },
+    {
+      "position": 2,
+      "title": "Giữ sự công bằng trong cách đối xử với người thân",
+      "interpretation": "Bạn có thể chăm sóc mỗi người theo nhu cầu khác nhau, nhưng trách nhiệm, lời hứa và giới hạn cần được áp dụng nhất quán. Thương một người không có nghĩa để người khác chịu phần thiệt thay họ. Công bằng tạo cảm giác an toàn sâu hơn việc luôn cố làm mọi người vui."
+    },
+    {
+      "position": 3,
+      "title": "Đóng góp thầm lặng trong nhà cần được chia sẻ",
+      "interpretation": "Nấu nướng, chăm sóc, thu xếp việc chung hay giữ liên lạc giữa các thế hệ đều làm nếp nhà đứng vững dù ít được gọi tên. Trân trọng là cần, nhưng chưa đủ. Khi phần việc ấy dồn mãi lên một người, cả nhà cần phân chia lại trách nhiệm thay vì chỉ khen sự hy sinh."
+    },
+    {
+      "position": 4,
+      "title": "Chuyện chưa rõ trong nhà cần lời nói thận trọng",
+      "interpretation": "Khi một bất đồng còn nhiều phía hoặc người thân chưa sẵn sàng chia sẻ, kể lại theo suy đoán dễ làm mất lòng tin. Hãy giữ sự riêng tư và chỉ nói điều mình biết chắc. Thận trọng không có nghĩa che giấu tổn hại; điều cần được giải quyết vẫn phải được đưa đến đúng người."
+    },
+    {
+      "position": 5,
+      "title": "Người có tiếng nói càng cần biết lắng nghe",
+      "interpretation": "Tuổi tác, kinh nghiệm hoặc khả năng gánh việc thường khiến lời bạn có trọng lượng hơn. Hãy dùng ảnh hưởng ấy để người ít tiếng nói được bày tỏ và trách nhiệm được chia công bằng. Sự khiêm nhường trong nhà không xóa vai trò dẫn dắt; nó ngăn dẫn dắt biến thành áp đặt."
+    },
+    {
+      "position": 6,
+      "title": "Một người nhường mãi sẽ không giữ được hòa khí",
+      "interpretation": "Khi bất đồng nào cũng kết thúc bằng sự hy sinh của cùng một người, yên ổn chỉ tồn tại trên bề mặt. Oán giận sẽ lớn dần cho đến khi một chuyện nhỏ làm mọi thứ vỡ ra. Nói lại trách nhiệm và giới hạn từ sớm giúp gia đình sửa nếp trước khi phải chịu một cuộc đối đầu."
+    }
+  ],
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "2.0"
+  }
+}

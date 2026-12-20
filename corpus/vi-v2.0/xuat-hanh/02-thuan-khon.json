@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Thích nghi với nơi mới mà không đánh mất phương hướng",
+    "coreMeaning": "Đi xa hoặc bắt đầu sống ở một nơi mới đòi hỏi bạn biết quan sát, tiếp nhận chỉ dẫn và điều chỉnh những thói quen vốn chỉ phù hợp ở chỗ cũ. Hãy để người am hiểu nơi đến giúp mình học cách sống và cùng người đi chung chia sẻ việc phải lo. Thích nghi không phải thuận theo mọi thứ; bạn vẫn cần giữ những giới hạn và giá trị giúp mình biết đâu là nơi phù hợp.",
+    "shadow": "Mong muốn hòa nhập hoặc làm hành trình thuận lợi dễ khiến bạn luôn nhường kế hoạch, nhận phần bất tiện và im lặng trước điều mình không chấp nhận. Nếu kéo dài, sự mềm dẻo biến thành mất quyền lựa chọn, còn chuyến đi phụ thuộc vào sức chịu đựng của một người.",
+    "distilledWisdom": "Hòa nhập với nơi đến không đòi hỏi bạn bỏ lại chính mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ qua những bất tiện đang lặp lại",
+      "interpretation": "Một chặng đi thường xuyên thiếu thời gian, nơi ở liên tục phát sinh vấn đề hay việc thiết yếu cứ phải ứng biến đều cho thấy khâu chuẩn bị đang lệch. Đừng xem mỗi lần là chuyện riêng lẻ. Nhận ra chiều hướng sớm giúp bạn đổi lịch trình hoặc điều kiện trước khi đã đi quá xa."
+    },
+    {
+      "position": 2,
+      "title": "Thay thói quen, đừng bỏ nguyên tắc của mình",
+      "interpretation": "Ở nơi mới, bạn cần học cách giao tiếp, sinh hoạt và ứng xử phù hợp với hoàn cảnh. Nhưng những giới hạn về sự tôn trọng, trách nhiệm và điều mình chấp nhận không nên đổi chỉ vì muốn hòa nhập nhanh. Linh hoạt bên ngoài giúp bạn thích nghi; nền tảng bên trong giữ bạn khỏi bị cuốn đi."
+    },
+    {
+      "position": 3,
+      "title": "Góp sức cho hành trình mà không gánh thay tất cả",
+      "interpretation": "Bạn có thể âm thầm thu xếp, hỗ trợ người đi cùng và để chuyến đi chung quan trọng hơn sự tiện lợi của mình. Nhưng khi mọi việc mặc nhiên dồn vào một người, sự tận tâm sẽ thành lệ thuộc. Chia việc rõ giúp mỗi người hiện diện như một người đồng hành thực sự."
+    },
+    {
+      "position": 4,
+      "title": "Chưa hiểu nơi đến, đừng vội buộc mình ở lại",
+      "interpretation": "Khi thông tin về điều kiện sống, nghĩa vụ hoặc khả năng thích nghi còn thiếu, một quyết định dài hạn dễ dựa nhiều hơn vào tưởng tượng. Hãy giữ quyền quan sát và tìm hiểu trước khi khóa các lựa chọn khác. Thận trọng không ngăn bạn đi; nó tránh biến chuyến đi thành cam kết mù mờ."
+    },
+    {
+      "position": 5,
+      "title": "Ổn định ở nơi mới mà không cần phô trương",
+      "interpretation": "Khi đã có chỗ đứng, hãy tôn trọng nếp sống địa phương, xây quan hệ có qua có lại và giúp người mới hơn mình thích nghi. Bạn không cần chứng minh mình hòa nhập bằng cách xóa hết khác biệt. Sự khiêm nhường cho phép bạn thuộc về một nơi mà vẫn giữ căn tính riêng."
+    },
+    {
+      "position": 6,
+      "title": "Nhường nhịn suốt hành trình sẽ thành đối đầu",
+      "interpretation": "Nếu lịch trình, nơi ở và mọi quyết định đều theo ý người khác, bất mãn sẽ lớn sau mỗi lần bạn nói mình không sao. Đến lúc quá sức, một thay đổi nhỏ cũng có thể làm hành trình đổ vỡ. Nói rõ nhu cầu và phần trách nhiệm từ sớm giúp người đi cùng điều chỉnh công bằng hơn."
+    }
+  ],
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "2.0"
+  }
+}

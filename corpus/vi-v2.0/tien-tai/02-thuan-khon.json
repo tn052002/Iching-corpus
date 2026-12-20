@@ -1,0 +1,51 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ nền tài chính trước khi nâng đỡ người khác",
+    "coreMeaning": "Sự vững vàng về tiền bạc thường đến từ những việc không phô trương: duy trì nguồn thu, hiểu các khoản phải trả và giữ mức chi phù hợp với khả năng. Khi nền tảng ấy đủ chắc, bạn mới có khoảng để giúp người thân hoặc cùng người khác làm ăn. Nâng đỡ đúng nghĩa là giúp họ tự gánh được phần của mình, không biến tiền của bạn thành lời giải cho mọi hậu quả.",
+    "shadow": "Lòng thương, sự cả nể hoặc cảm giác phải chịu trách nhiệm thay người khác dễ khiến bạn nhận nghĩa vụ vượt quá sức. Những lần hỗ trợ không có giới hạn có thể làm hao hụt nền tảng của bạn, đồng thời khiến người được giúp tiếp tục lệ thuộc vào sự cứu nguy ấy.",
+    "distilledWisdom": "Chỉ giúp trong giới hạn không làm suy yếu khả năng tự đứng vững của bạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoản thất thoát nhỏ cũng cần được nhìn sớm",
+      "interpretation": "Một chi phí đều đặn tăng lên, một khoản phải trả thường xuyên bị lùi hay thói quen dùng tiền mà không biết phần còn lại đều có thể kéo nền tài chính lệch dần. Nhìn ra chiều hướng từ sớm cho bạn cơ hội điều chỉnh trước khi nghĩa vụ nhỏ trở thành gánh nặng khó xoay xở."
+    },
+    {
+      "position": 2,
+      "title": "Giữ nguyên tắc rõ ràng trong chuyện tiền bạc",
+      "interpretation": "Bạn có thể linh hoạt về thời điểm và cách chia sẻ chi phí, nhưng số tiền, trách nhiệm và điều kiện hoàn trả cần được nói rõ. Sự minh bạch không làm một mối quan hệ trở nên lạnh lùng. Nó ngăn lòng tốt bị hiểu thành nghĩa vụ vô hạn hoặc lời hứa bị nhớ theo hai cách khác nhau."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để công sức tạo ra tiền bị xem nhẹ",
+      "interpretation": "Không phải đóng góp nào cũng xuất hiện trực tiếp thành thu nhập. Việc duy trì công việc chung, chăm lo phần hậu cần hoặc tạo điều kiện để người khác kiếm tiền vẫn có giá trị kinh tế. Khi phân chia thành quả và nghĩa vụ, cần nhìn đủ những công sức ấy thay vì chỉ nhìn người cầm tiền về."
+    },
+    {
+      "position": 4,
+      "title": "Chưa hiểu nghĩa vụ, chưa nhận cam kết tiền bạc",
+      "interpretation": "Khi một đề nghị còn thiếu thông tin về số tiền, thời hạn hoặc phần trách nhiệm của bạn, lời đồng ý sớm dễ khóa lại quyền xoay xở. Giữ tiền chưa phải là từ chối giúp đỡ. Đó là khoảng cần thiết để hiểu mình đang gánh điều gì trước khi quyết định."
+    },
+    {
+      "position": 5,
+      "title": "Có điều kiện hơn vẫn giữ cách sống chừng mực",
+      "interpretation": "Khi nguồn lực đã khá hơn, bạn không cần chứng minh sự dư dả bằng mức chi hay những lần đứng ra trả thay. Dùng tiền để giữ nghĩa vụ, nuôi khả năng tạo thu nhập và hỗ trợ có giới hạn tạo ra sự vững vàng lâu dài. Sự kín đáo ở đây là tự chủ, không phải keo kiệt."
+    },
+    {
+      "position": 6,
+      "title": "Cả nể kéo dài dễ dẫn đến tranh chấp tiền bạc",
+      "interpretation": "Nếu bạn nhiều lần cho qua khoản chưa trả, gánh chi phí thay hoặc tiếp tục giúp dù đã quá sức, bất mãn sẽ tích vào từng lần chuyển tiền. Đến lúc không chịu nổi, xung đột dễ làm hỏng cả tiền lẫn tình. Giới hạn rõ từ sớm bảo vệ hai phía tốt hơn sự nhượng bộ miễn cưỡng."
+    }
+  ],
+  "source": {
+    "file": "02-thuan-khon.json",
+    "reflectionQuestionId": 2,
+    "editorialVersion": "2.0"
+  }
+}
