@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Cùng giữ nhịp lành mạnh mà không phải sống giống nhau",
+    "coreMeaning": "Một môi trường nâng đỡ sức khỏe không bắt mọi người ăn, nghỉ hay vận động theo cùng một khuôn. Điều chung cần giữ là sự tôn trọng giới hạn, khả năng nói thật về mức sức và trách nhiệm không gây áp lực lên người khác. Bạn có thể nhận hỗ trợ từ người có nhịp sống khác mình nếu hai bên không biến thói quen cá nhân thành tiêu chuẩn buộc tất cả phải theo.",
+    "shadow": "Sinh hoạt tập thể dễ tạo ảo tưởng rằng điều nhiều người làm thì phù hợp với mọi người. Áp lực theo nhóm, so sánh sức chịu đựng hoặc nghi ngờ nhu cầu nghỉ của người khác làm giới hạn thật bị che khuất. Một nhóm rất kỷ luật vẫn có thể đang cùng nhau duy trì nhịp sống thiếu tôn trọng cơ thể.",
+    "distilledWisdom": "Sự nâng đỡ tốt tôn trọng giới hạn khác nhau trong một trách nhiệm chung với sức khỏe."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đón nhận hỗ trợ ngoài thói quen quen thuộc",
+      "interpretation": "Một người có lịch sinh hoạt khác vẫn có thể giúp bạn nhìn ra cách giữ nhịp phù hợp hơn. Cởi mở không đồng nghĩa làm theo mọi kinh nghiệm được kể. Giá trị nằm ở việc quan sát phản ứng của mình, nói rõ giới hạn và chỉ nhận điều có thể đặt vào đời sống mà không phủ nhận nhu cầu căn bản."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để nếp của nhóm thành khuôn cho cơ thể",
+      "interpretation": "Khi mọi người cùng thức khuya, gắng sức hoặc bỏ nghỉ, việc đó vẫn không tự trở nên phù hợp với bạn. Thuộc về một nhóm không đòi đánh đổi tín hiệu quan sát được của cơ thể. Sự đồng hành có ích cho phép mỗi người điều chỉnh nhịp mà không bị chê yếu hay thiếu kỷ luật."
+    },
+    {
+      "position": 3,
+      "title": "So sánh sức chịu đựng làm mất khả năng nâng đỡ",
+      "interpretation": "Nếu bạn xem nhu cầu nghỉ của người khác là né tránh, hoặc xem nhịp của họ là lời phán xét mình, sinh hoạt chung sẽ thành cuộc phòng thủ. Mỗi người bắt đầu che giấu giới hạn và cố chứng minh mình ổn. Sự nâng đỡ trở lại khi dấu hiệu cụ thể được tôn trọng hơn suy đoán về ý chí."
+    },
+    {
+      "position": 4,
+      "title": "Dừng cuộc thi gắng sức không đem lại ích lợi",
+      "interpretation": "Bạn có thể theo kịp một lịch hoạt động nặng chỉ để chứng minh mình không thua kém, nhưng chiến thắng ấy không nói lịch đó phù hợp. Khi cạnh tranh làm mất nghỉ ngơi hoặc khiến giới hạn bị coi thường, biết dừng là bảo vệ nhịp sống. Đây không phải dự báo hay đánh giá tình trạng sức khỏe."
+    },
+    {
+      "position": 5,
+      "title": "Tìm lại nhịp chung bằng cách nói thật nhu cầu",
+      "interpretation": "Những người sống cùng hoặc sinh hoạt cùng có thể lệch nhịp vì lịch, sức ép và nhu cầu khác nhau. Sự phối hợp chỉ trở lại khi mỗi bên nói rõ điều mình chịu được và cùng bảo vệ những khoảng nghỉ cần thiết. Thiện chí không đủ nếu một người vẫn phải che giấu giới hạn để hòa theo số đông."
+    },
+    {
+      "position": 6,
+      "title": "Nhận hỗ trợ mà không phải theo cùng một nhịp",
+      "interpretation": "Bạn không cần tham gia mọi hoạt động hoặc chia sẻ mọi thói quen mới giữ được quan hệ tốt với người xung quanh. Một khoảng cách phù hợp cho phép bạn tự điều chỉnh lịch sinh hoạt, còn sự hỗ trợ tập trung vào điều hai bên thật sự làm được. Hòa hợp không đòi cơ thể vận hành giống nhau."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "2.0"
+  }
+}

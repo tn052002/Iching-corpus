@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học cùng người khác mình quanh một chuẩn hiểu chung",
+    "coreMeaning": "Việc học sâu hơn khi nhiều cách hiểu cùng được đặt trước một câu hỏi có thể kiểm chứng. Bạn không cần đồng ý với người hướng dẫn hay bạn học về mọi điều, nhưng cần chia sẻ chuẩn trung thực với bằng chứng, sẵn sàng giải thích và sửa điều chưa hiểu. Một nhóm học có giá trị không tạo ra những câu trả lời giống nhau; nó giúp mỗi người thấy được điểm mù của mình.",
+    "shadow": "Nhóm học dễ trở thành nơi bảo vệ một nguồn, một người hoặc một đáp án quen thuộc. Khi bất đồng bị xem là phá hoại, người học sẽ lặp lại ngôn ngữ của nhóm thay vì tự hiểu. Ở phía khác, nghi ngờ mọi góp ý cũng khiến năng lực được dùng để tự vệ thay vì học thêm.",
+    "distilledWisdom": "Khác biệt làm việc học sáng hơn khi mọi người cùng chịu sự kiểm chứng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mở việc học cho những cách hiểu khác",
+      "interpretation": "Một nguồn mới hoặc người học khác nền có thể làm lộ điều bạn đang mặc định. Đón nhận không có nghĩa tin ngay. Hãy đối chiếu lập luận, ví dụ và kết quả kiểm chứng; sự cởi mở có giá trị khi nó mở rộng hiểu biết mà vẫn giữ khả năng phân biệt điều có căn cứ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để nhóm học khép kín quanh một đáp án",
+      "interpretation": "Khi chỉ người cùng quan điểm được lắng nghe, nhóm học bắt đầu bảo vệ sự thuộc về hơn là hiểu biết. Một đáp án được nhiều người lặp lại vẫn có thể sai hoặc hời hợt. Chuẩn chung phải là khả năng giải thích và kiểm chứng, không phải lòng trung thành với người nói."
+    },
+    {
+      "position": 3,
+      "title": "Phòng thủ trước phản biện làm tri thức đứng yên",
+      "interpretation": "Nếu câu hỏi nào cũng bị xem là công kích, bạn sẽ giấu chỗ chưa hiểu và tích lũy lý lẽ để bảo vệ đáp án cũ. Năng lực khi ấy phục vụ thể diện, không phục vụ việc học. Phân biệt phản biện có căn cứ với lời phủ nhận vô cớ giúp bạn tiếp nhận điều đáng sửa mà không mất phương hướng."
+    },
+    {
+      "position": 4,
+      "title": "Dừng cuộc tranh luận chỉ để giành phần đúng",
+      "interpretation": "Bạn có thể tiếp tục tìm dẫn chứng để thắng một cuộc tranh luận, nhưng điều đó không bảo đảm mình hiểu sâu hơn. Khi trao đổi chỉ còn là cuộc xếp hạng trí tuệ, biết dừng giúp đưa câu hỏi về điều có thể kiểm chứng. Mục tiêu của học hành là làm rõ, không phải buộc người khác nhận thua."
+    },
+    {
+      "position": 5,
+      "title": "Vượt hiểu lầm bằng cách cùng kiểm tra điều đã học",
+      "interpretation": "Hai cách giải thích tưởng như đối lập có thể gặp nhau khi thuật ngữ, giả định và bằng chứng được đặt ra rõ ràng. Sự thống nhất có giá trị không đến từ nhường cho xong. Nó đến khi mọi bên cùng sửa phần chưa chính xác và cùng nhận một kết luận mà quá trình kiểm chứng cho phép."
+    },
+    {
+      "position": 6,
+      "title": "Trao đổi hữu ích không đòi hỏi đồng ý hoàn toàn",
+      "interpretation": "Có người bạn chỉ học cùng trong một chủ đề hoặc một giai đoạn, và như vậy đã đủ. Giữ bất đồng ở đúng phạm vi giúp hai bên tiếp tục chia sẻ điều có ích mà không cưỡng cầu cùng trường phái. Khoảng cách trí tuệ không cần biến thành sự phủ nhận lẫn nhau."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "2.0"
+  }
+}

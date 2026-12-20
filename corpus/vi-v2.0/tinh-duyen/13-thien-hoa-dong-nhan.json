@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Gần nhau nhờ giá trị chung, không nhờ xóa khác biệt",
+    "coreMeaning": "Hai người không cần cùng sở thích, xuất thân hay cách biểu đạt mới có thể đồng hành. Điều quyết định là họ có cùng tôn trọng sự tự nguyện, lòng chân thật và dạng cam kết đang xây dựng hay không. Khác biệt được nói rõ giúp mỗi người đến gần bằng con người thật. Một mối gắn kết chỉ có ý nghĩa khi cả hai cùng hướng về điều chung mà không buộc phía kia thu nhỏ chính mình.",
+    "shadow": "Nhu cầu được thuộc về dễ khiến một người chỉ chọn người được nhóm quen chấp nhận, hoặc đòi đối phương phải nghĩ và sống giống mình. Khi đồng thuận trở thành phép thử tình cảm, khác biệt sẽ bị đọc thành phản bội. Sự gần gũi bề ngoài khi ấy che một mối quan hệ thiếu tự do và thiếu đối thoại.",
+    "distilledWisdom": "Tình cảm trưởng thành cho phép hai người khác nhau cùng giữ một cam kết chân thật."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cho người khác mình một cơ hội được nhìn thấy",
+      "interpretation": "Nếu chỉ chú ý người hợp mẫu quen thuộc, bạn dễ bỏ qua một kết nối có giá trị. Cởi mở không có nghĩa trao lòng tin không điều kiện. Hãy nhìn cách người kia tôn trọng ranh giới, nói thật về mong muốn và chịu trách nhiệm cho lựa chọn trước khi quyết định có đi gần hơn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để vòng quen biết quyết định người được yêu",
+      "interpretation": "Một mối gắn kết trở nên hạn hẹp khi giá trị của nó phụ thuộc vào việc người kia có thuộc đúng nhóm, đúng kiểu hoặc được người quen chấp nhận. Ý kiến bên ngoài đáng nghe nhưng không thay thế lựa chọn của hai người. Điều cần xét là sự tự nguyện, tôn trọng và khả năng cam kết thực tế."
+    },
+    {
+      "position": 3,
+      "title": "Nghi ngờ kéo tình cảm vào cuộc phòng thủ",
+      "interpretation": "Khi bạn xem mọi khoảng riêng hay bất đồng là dấu hiệu chống lại mình, tình cảm bị dùng vào việc dò xét và tự vệ. Kiểm soát nhiều hơn không tạo ra tin cậy. Điều đáng nhìn là hành vi có nhất quán không, còn điều chưa rõ cần được hỏi thẳng thay vì bồi thêm bằng suy đoán."
+    },
+    {
+      "position": 4,
+      "title": "Dừng cuộc hơn thua trước khi làm tổn thương nhau",
+      "interpretation": "Bạn có thể đủ lý lẽ để thắng một cuộc tranh cãi nhưng vẫn làm mối gắn kết mất chỗ thở. Không phải bất đồng nào cũng cần phân định người đúng tuyệt đối. Khi mục tiêu chỉ còn là buộc phía kia nhận thua, biết dừng giúp hai người trở lại điều thật sự cần được hiểu."
+    },
+    {
+      "position": 5,
+      "title": "Gặp lại nhau bằng nỗ lực từ cả hai phía",
+      "interpretation": "Hiểu lầm, khoảng cách hoặc hoàn cảnh có thể khiến hai người khó tìm tiếng nói chung. Sự nối lại chỉ có giá trị khi cả hai cùng bước qua trở ngại và cùng giữ điều chính đáng trong mối quan hệ. Một phía cố đủ nhiều không thể thay thế sự tự nguyện và trách nhiệm của phía còn lại."
+    },
+    {
+      "position": 6,
+      "title": "Giữ thiện ý mà không cưỡng cầu gần gũi",
+      "interpretation": "Không phải mọi kết nối tốt đều phải trở thành tình yêu hay một cam kết sâu hơn. Có người phù hợp để giữ sự tôn trọng ở một khoảng cách nhất định. Chấp nhận giới hạn ấy giúp khác biệt không biến thành xung đột, đồng thời không dùng hy vọng để kéo dài một sự gần gũi không được hai bên cùng chọn."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "2.0"
+  }
+}

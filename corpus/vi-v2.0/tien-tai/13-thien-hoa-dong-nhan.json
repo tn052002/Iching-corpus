@@ -1,0 +1,51 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hợp tác tiền bạc trên điều khoản chung, không trên phe thân",
+    "coreMeaning": "Tiền bạc kết nối những người có lợi ích khác nhau, nên hợp tác bền không đòi họ giống nhau mà đòi nghĩa vụ được hiểu như nhau. Khi số liệu, phần đóng góp và cách chịu trách nhiệm đủ rõ, những người khác cách làm vẫn có thể tạo thu nhập hoặc giải quyết một gánh nặng chung. Quan hệ quen biết không thay thế được điều khoản minh bạch, còn sự dè chừng cũng không nên xóa mọi khả năng hợp tác.",
+    "shadow": "Lợi ích chung dễ bị nhầm với lợi ích của nhóm thân. Ưu tiên người quen, giấu thông tin với người ngoài hoặc bảo vệ một thỏa thuận chỉ vì nể nang sẽ làm nghĩa vụ trở nên bất công. Ngược lại, coi mọi bên là đối thủ khiến nguồn lực bị giữ chặt và cơ hội phối hợp chết trước khi được kiểm chứng.",
+    "distilledWisdom": "Tiền bạc chỉ kết nối lâu dài khi mọi bên cùng nhìn thấy nghĩa vụ và giới hạn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mở khả năng hợp tác nhưng phải làm rõ nghĩa vụ",
+      "interpretation": "Một nguồn thu, đối tác hoặc cách chia sẻ chi phí mới không nên bị loại chỉ vì chưa quen thuộc. Tuy vậy, thiện chí không thay thế được số liệu và trách nhiệm. Hợp tác tài chính nên bắt đầu khi mỗi bên hiểu mình đóng góp gì, được nhận gì và phải gánh phần nào nếu điều kiện thay đổi."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để người thân quen đứng trên điều khoản",
+      "interpretation": "Khi giá, khoản phải trả hoặc quyền tiếp cận tiền bạc thay đổi theo mức độ thân quen, sự hợp tác đã bị phe nhóm chi phối. Một người được ưu ái hôm nay có thể tạo nghĩa vụ cho tất cả ngày mai. Điều khoản công bằng bảo vệ cả quan hệ lẫn khả năng chịu trách nhiệm."
+    },
+    {
+      "position": 3,
+      "title": "Nghi kỵ kéo tiền bạc vào thế phòng thủ",
+      "interpretation": "Nếu các bên giấu số liệu, giữ nguồn lực để đề phòng nhau hoặc đọc mọi đề nghị như một cách chiếm lợi, thỏa thuận sẽ không thể vận hành. Cẩn trọng cần dựa trên thông tin có thể kiểm chứng. Nỗi nghi ngờ không căn cứ chỉ làm chi phí phối hợp tăng lên mà chưa giải quyết rủi ro thật."
+    },
+    {
+      "position": 4,
+      "title": "Không phải tranh chấp tiền nào cũng đáng đẩy tới cùng",
+      "interpretation": "Bạn có thể có căn cứ để đòi phần lợi của mình, nhưng cách đối đầu đôi khi làm chi phí, thời gian và quan hệ vượt quá điều đang tranh chấp. Biết dừng không phải bỏ qua nghĩa vụ. Đó là chọn cách giải quyết giữ được phần chính đáng mà không biến tiền bạc thành cuộc trả đũa."
+    },
+    {
+      "position": 5,
+      "title": "Khôi phục niềm tin bằng con số và trách nhiệm rõ",
+      "interpretation": "Một hợp tác từng gián đoạn chỉ nối lại có ý nghĩa khi hiểu lầm về tiền, phần đóng góp và nghĩa vụ được làm sáng tỏ. Thiện chí giúp các bên ngồi lại, nhưng số liệu nhất quán và cam kết có thể thực hiện mới giúp họ cùng đi tiếp. Không nên dùng cảm xúc hòa giải để che điều khoản còn mơ hồ."
+    },
+    {
+      "position": 6,
+      "title": "Giao dịch công bằng không đòi hỏi thân thiết",
+      "interpretation": "Có những người bạn không cần chia sẻ mọi mục tiêu nhưng vẫn có thể trao đổi tiền bạc minh bạch trong một phạm vi rõ. Khoảng cách phù hợp giúp mỗi bên tự chịu trách nhiệm và giảm kỳ vọng ngoài thỏa thuận. Không cần cưỡng cầu lòng tin sâu khi điều cần thiết là giữ đúng cam kết."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.json",
+    "reflectionQuestionId": 13,
+    "editorialVersion": "2.0"
+  }
+}
