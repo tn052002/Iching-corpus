@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn thẳng khi sự tin cậy đang bị bào mòn",
+    "coreMeaning": "Một mối quan hệ thường không mất nền chỉ sau một biến cố. Sự tôn trọng, nhất quán và tự nguyện có thể suy giảm qua nhiều điều nhỏ bị bỏ qua. Khi nhận ra quá trình ấy, bạn cần phân biệt hình thức gắn bó với phần thật sự còn đáng giữ: sự thành thật, phẩm giá và khả năng đối xử tử tế với nhau.",
+    "shadow": "Nỗi sợ mất một người dễ khiến bạn bảo vệ tên gọi của quan hệ hơn trải nghiệm thực giữa hai bên. Phủ nhận thất vọng, nhượng bộ ranh giới hoặc níu kéo bằng áp lực không giữ được tình cảm; nó chỉ làm phần tin cậy còn lại tiếp tục hao mòn.",
+    "distilledWisdom": "Giữ phẩm giá và sự thật trước khi cố giữ nguyên hình thức gắn bó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sự tôn trọng là nền của mọi gắn bó",
+      "interpretation": "Lời hứa lớn khó đứng vững nếu cách lắng nghe, giữ lời và tôn trọng giới hạn hằng ngày liên tục bị xem nhẹ. Những điều nhỏ ấy là phần âm thầm nâng đỡ sự tin cậy. Đừng chờ cảm xúc nguội hẳn mới nhìn lại cách hai người đang đối xử với nhau."
+    },
+    {
+      "position": 2,
+      "title": "Thất vọng lặp lại sẽ trở thành kiểu quan hệ",
+      "interpretation": "Một lần vô tâm có thể được nhận ra và sửa. Nhưng khi cùng một tổn thương cứ tái diễn mà không ai chịu trách nhiệm, nó không còn là ngoại lệ. Sự im lặng để giữ yên bề mặt khiến điều lệch lạc dần trở thành cách hai người mặc nhiên chấp nhận."
+    },
+    {
+      "position": 3,
+      "title": "Đừng xem tổn thương là chuyện ai cũng chịu",
+      "interpretation": "Bạn không phải chấp nhận kiểm soát, coi thường hay thiếu thành thật chỉ vì người khác gọi đó là bình thường trong tình yêu. Tách mình khỏi cách đối xử làm mất phẩm giá là giữ phần lành mạnh còn lại. Số đông hay thời gian gắn bó không biến điều sai thành đúng."
+    },
+    {
+      "position": 4,
+      "title": "Khi niềm tin đã tổn hại, lời trấn an chưa đủ",
+      "interpretation": "Nếu sự an tâm, quyền tự quyết hoặc khả năng nói thật đã bị ảnh hưởng, giả vờ mọi chuyện vẫn ổn chỉ làm khoảng cách sâu hơn. Điều cần đối diện là hành vi nào đã xảy ra và hai bên còn sẵn lòng chịu trách nhiệm đến đâu. Không ai phải chịu thêm tổn hại để giữ quan hệ."
+    },
+    {
+      "position": 5,
+      "title": "Khôi phục trật tự phải dựa trên tự nguyện đôi bên",
+      "interpretation": "Một quan hệ đang suy giảm cần lại ranh giới, trách nhiệm và cách trao đổi rõ ràng. Việc sắp xếp ấy không thể chỉ làm một người yên tâm trong khi người kia tiếp tục nhường hết. Sự ổn định chỉ có nghĩa khi nhu cầu và tiếng nói của cả hai được tôn trọng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ khả năng yêu thương dù hình thức thay đổi",
+      "interpretation": "Không phải mọi mối quan hệ đều cần được giữ nguyên để chứng minh tình cảm từng có là thật. Khi một hình thức gắn bó không còn nền, điều đáng giữ là lòng tự trọng, sự thành thật và khả năng tin cậy có phân định. Đó là hạt giống cho một cách yêu lành mạnh hơn."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "2.0"
+  }
+}

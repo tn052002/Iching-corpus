@@ -1,13 +1,13 @@
-# vi-v2.0 · Bàn giao sau quẻ 22
+# vi-v2.0 · Bàn giao sau quẻ 23
 
-Đã hoàn thành Sơn Hỏa Bí ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=22`; tiến độ 22/64. Hàng đợi vẫn bật, không có `pauseAfter`.
+Đã hoàn thành Sơn Địa Bác ở lượt đầu, đủ 8 JSON và 48 hào. Kết quả `TOKA_V2_EDITORIAL_ROUND_DONE hex=23`; tiến độ 23/64. Hàng đợi vẫn bật, không có `pauseAfter`.
 
-Rà G1–G10 đạt. Trục chung là hình thức có giá trị khi giúp phẩm chất và sự thật được biểu hiện rõ hơn, nhưng không thể thay thế nội dung thực chất. Sáu hào giữ riêng lựa chọn giản dị phù hợp; hình thức phụ thuộc nội dung; không đổi nguyên tắc lấy tán thưởng; nhận ra thành ý dưới vẻ ngoài không quen; quý biểu hiện khiêm nhường; và trở về sự chân thực khi giá trị đã rõ.
+Rà G1–G10 đạt. Trục chung là nhận ra cấu trúc đang mất nền, buông phần không còn đứng vững và bảo vệ giá trị còn khả năng tạo nên chặng mới. Sáu hào giữ riêng hao mòn từ nền móng; sai lệch lan thành cách vận hành; tách khỏi điều suy đồi; đối diện khi tổn thất chạm cốt lõi; tổ chức lại vì ổn định chung; và giữ hạt giống khi hình thức cũ kết thúc.
 
-Các cặp dễ lẫn đã được tách theo năng lực nghề/giá trị trao đổi, biểu lộ giữa hai người/nếp sống chung trong nhà, cơ chế triển khai/điều kiện thật tại nơi đến. Sức khỏe chỉ nói dữ kiện sinh hoạt có thể quan sát và khả năng duy trì; không suy bệnh hoặc hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
+Các cặp dễ lẫn đã được tách theo vị thế nghề/nghĩa vụ tiền, tin cậy đôi bên/luật ngầm trong nhà, cơ chế kế hoạch/điều kiện hành trình và nơi đến. Sức khỏe chỉ nói ngủ, nghỉ, mức tải, hồi sức và sinh hoạt quan sát được; không suy bệnh hoặc hướng dẫn điều trị. Tiền tài không chỉ dẫn đầu tư.
 
-Bí được tách khỏi Càn, Quan và Đại Hữu: Càn nhấn chủ động tạo dựng năng lực; Quan nhấn quan sát sâu trước khi phán xét; Đại Hữu xét cách dùng thành quả lớn. Bí tập trung vào quan hệ giữa hình thức và giá trị thật, không phủ nhận vẻ đẹp hoặc nghi thức khi chúng phục vụ nội dung.
+Bác được tách khỏi Cổ, Bĩ và Bí: Cổ đặt trọng tâm vào sửa phần hư để phục hồi cấu trúc; Bĩ nhấn bế tắc giao thông giữa các phía; Bí xét hình thức giúp biểu lộ giá trị. Bác tập trung vào sự bào mòn từng lớp, phân định phần mất nền và hạt giống còn đáng giữ; không biến quẻ thành lời báo mất mát hoặc khuyên buông bỏ tất cả.
 
-Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, nội dung không trùng nguyên văn và toàn bộ kiểm thử repo. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=23`.
+Đã kiểm tra schema bằng `jsonschema 4.23.0`, `locale=vi`, `source.editorialVersion=2.0`, thứ tự 1–6, nội dung không trùng nguyên văn và 21 kiểm thử repo. Signal sau khi hoàn tất là `TOKA_V2_EDITORIAL_NEXT hex=24`.
 
-Tiếp theo: quẻ 23 · Sơn Địa Bác. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; không kéo trục hình thức–thực chất của Bí sang quẻ mới. Không tự đặt mốc dừng và không sửa `corpus/vi`.
+Tiếp theo: quẻ 24 · Địa Lôi Phục. Đọc nguồn theo đúng tên JSON và câu hỏi nền tại HEAD mới; không kéo trục suy giảm và giữ hạt giống của Bác sang quẻ mới. Không tự đặt mốc dừng và không sửa `corpus/vi`.

@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ đường lui khi điều kiện nơi đến đang xấu đi",
+    "coreMeaning": "Một hành trình, chỗ ở hay nơi mới từng phù hợp có thể dần mất những điều kiện nâng đỡ bạn. Khi lịch trình, nguồn lực hoặc khả năng hòa nhập suy giảm, cần phân biệt ý nghĩa của chuyến đi với kế hoạch đã định. Giữ giấy tờ, liên hệ cần thiết và quyền đổi hướng quan trọng hơn việc cố đến hoặc ở lại bằng mọi giá.",
+    "shadow": "Sợ thừa nhận lựa chọn nơi đến không còn phù hợp dễ khiến bạn bỏ qua cảnh báo thực tế, kéo dài chỗ ở thiếu nền hoặc tiêu hết nguồn lực để giữ lịch trình. Quãng đường đã đi không bảo đảm phần còn lại đáng tiếp tục, và vẻ kiên định không thay thế sự chuẩn bị.",
+    "distilledWisdom": "Giữ khả năng đổi hướng trước khi cố giữ nguyên một hành trình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kiểm tra điều kiện nâng đỡ hành trình từ đầu",
+      "interpretation": "Giấy tờ, nguồn lực, chỗ ở và người có thể liên hệ thường ít được chú ý khi chuyến đi còn thuận. Nếu những phần nền ấy chưa chắc hoặc đang mất hiệu lực, lịch trình phía trên cũng khó đứng vững. Củng cố điều thiết yếu trước khi rời nơi quen hoặc đi xa hơn."
+    },
+    {
+      "position": 2,
+      "title": "Trục trặc lặp lại không còn là chuyện ngẫu nhiên",
+      "interpretation": "Một lần lệch lịch hay khó hòa nhập có thể chỉ là ngoại lệ. Nhưng khi cùng một vấn đề liên tục xuất hiện mà không có cách xử lý, nó đã trở thành điều kiện của hành trình. Xem nhẹ dấu hiệu nhỏ khiến chỗ ở hoặc lộ trình suy yếu từng bước."
+    },
+    {
+      "position": 3,
+      "title": "Đừng làm theo đám đông ở một nơi xa lạ",
+      "interpretation": "Nhiều người cùng xem nhẹ quy tắc, văn hóa địa phương hoặc quyền lợi của người khác không làm cách ấy trở nên phù hợp. Bạn vẫn cần giữ giới hạn và trách nhiệm của mình. Tách khỏi hành vi chung sai lệch giúp bảo vệ khả năng hòa nhập và tự chủ nơi mới."
+    },
+    {
+      "position": 4,
+      "title": "Điều kiện sống đã bị ảnh hưởng thì phải tính lại",
+      "interpretation": "Khi chỗ ở, nguồn lực hoặc khả năng tự xoay xở tại nơi đến đã suy giảm rõ, tiếp tục như lịch cũ chỉ đưa tổn thất đến gần hơn. Cần nhìn thẳng điều gì còn bảo đảm và điều gì không. Không có hành trình nào đáng để bạn bỏ hết quyền lựa chọn."
+    },
+    {
+      "position": 5,
+      "title": "Sắp xếp lại lộ trình vì cả người đi cùng",
+      "interpretation": "Khi điều kiện thay đổi, lịch trình, nơi ở và phần trách nhiệm cần được phân lại theo nguồn lực thật. Quyết định mới không nên chỉ giữ mong muốn của người dẫn đường. Một trật tự hợp lý phải tính đến tiếng nói và khả năng thích nghi của mọi người liên quan."
+    },
+    {
+      "position": 6,
+      "title": "Giữ kinh nghiệm, để một điểm đến khép lại",
+      "interpretation": "Một nơi ở hoặc lộ trình có thể không còn phù hợp dù chuyến đi từng mang nhiều ý nghĩa. Điều đáng giữ là kinh nghiệm, quan hệ tốt và khả năng tự chủ đã gây dựng. Rời đi, quay về hoặc chọn nơi khác không làm quãng đường trước đó trở nên vô ích."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "2.0"
+  }
+}

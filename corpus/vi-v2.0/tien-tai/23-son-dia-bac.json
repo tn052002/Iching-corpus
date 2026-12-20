@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Bảo vệ phần thiết yếu khi nguồn lực đang hao hụt",
+    "coreMeaning": "Thu nhập, nguồn việc hoặc khả năng xoay xở từng ổn định có thể suy giảm từng bước. Lúc này, điều cần giữ không phải mọi khoản chi và cam kết cũ, mà là nhu cầu thiết yếu, nghĩa vụ rõ ràng và năng lực tiếp tục tạo thu nhập. Nhìn thẳng phần đang hao hụt giúp bạn thu hẹp đúng chỗ trước khi mất quyền lựa chọn.",
+    "shadow": "Sợ thừa nhận khó khăn dễ khiến bạn duy trì vẻ đủ đầy, vay mượn sự yên ổn từ tương lai hoặc đổ thêm tiền vào một cách kiếm tiền đã mất cơ sở. Cố bảo vệ mọi thứ như cũ có thể làm phần thực sự cần thiết cũng bị kéo vào vòng suy giảm.",
+    "distilledWisdom": "Khi tiền bạc co lại, giữ phần thiết yếu quan trọng hơn giữ vẻ nguyên vẹn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kiểm tra nền tài chính trước khi thiếu hụt lan rộng",
+      "interpretation": "Các khoản thiết yếu, nghĩa vụ phải trả và khả năng tạo tiền là phần nền thường bị che bởi cảm giác vẫn còn xoay xở được. Khi một trong các phần ấy liên tục suy yếu, những lựa chọn phía trên cũng mất chỗ dựa. Nhận diện sớm giúp bạn bảo vệ điều căn bản trước."
+    },
+    {
+      "position": 2,
+      "title": "Khoản thất thoát nhỏ lặp lại sẽ thành gánh nặng",
+      "interpretation": "Một chi phí lệch dự tính hoặc một lần chậm thực hiện nghĩa vụ chưa quyết định toàn bộ tình hình. Nhưng nếu cứ được bỏ qua, nó sẽ thành nếp dùng tiền khó sửa. Sự hao hụt thường lan rộng vì điều bất thường đã được xem là bình thường."
+    },
+    {
+      "position": 3,
+      "title": "Rời khỏi cách kiếm tiền làm xói mòn nguyên tắc",
+      "interpretation": "Một nguồn thu không trở nên chính đáng chỉ vì nhiều người cùng làm hoặc vì bạn đang cần tiền. Nếu nó đòi hỏi che giấu nghĩa vụ, gây thiệt cho người khác hay đổi chữ tín lấy lợi ích trước mắt, tách ra là cách giữ năng lực kiếm tiền lâu dài."
+    },
+    {
+      "position": 4,
+      "title": "Thiếu hụt đã chạm phần thiết yếu thì đừng phủ nhận",
+      "interpretation": "Khi sinh hoạt căn bản hoặc nghĩa vụ đến hạn đã bị ảnh hưởng, tiếp tục cư xử như mọi thứ vẫn ổn chỉ thu hẹp thêm đường xoay xở. Cần nhìn rõ số tiền thực có, phần phải gánh và khoản nào không còn duy trì được. Sự thật khó chịu vẫn tốt hơn một cam kết không có nền."
+    },
+    {
+      "position": 5,
+      "title": "Sắp xếp lại nguồn lực theo trách nhiệm thực",
+      "interpretation": "Trong lúc tiền bạc co hẹp, thứ tự ưu tiên cần dựa trên nhu cầu thiết yếu và nghĩa vụ đã nhận, không dựa vào mong muốn giữ thể diện của một người. Phân bổ rõ ràng giúp giảm tổn thất chung. Sự công bằng quan trọng không kém việc cân đối con số."
+    },
+    {
+      "position": 6,
+      "title": "Giữ khả năng tạo thu nhập cho chặng sau",
+      "interpretation": "Một khoản chi, mô hình làm ăn hoặc nguồn thu cũ có thể không còn đáng duy trì. Điều cần giữ là tay nghề, quan hệ có chữ tín, hồ sơ rõ ràng và phần nguồn lực thiết yếu để tiếp tục làm việc. Buông cấu trúc cũ đúng lúc bảo vệ cơ hội gây dựng lại."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "2.0"
+  }
+}

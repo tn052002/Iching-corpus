@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ phần nâng đỡ nhau khi nếp nhà đang rạn",
+    "coreMeaning": "Nếp sống chung có thể suy yếu khi trách nhiệm bị bỏ ngỏ, sự công bằng mất dần hoặc mọi người chỉ còn giữ vẻ yên ổn. Lúc ấy, không thể bảo vệ gia đạo bằng cách giữ nguyên mọi vai cũ. Điều đáng gìn giữ là sự tôn trọng, phần việc thiết yếu và khả năng để người trong nhà được lên tiếng.",
+    "shadow": "Sợ gia đình thay đổi dễ khiến một người gánh hết, ép mọi người im lặng hoặc bảo vệ truyền thống đã không còn nâng đỡ ai. Cố giữ bề ngoài nguyên vẹn có thể làm bất công và xa cách ăn sâu hơn, đến mức phần tình thân còn lại cũng bị tiêu hao.",
+    "distilledWisdom": "Nếp nhà đáng giữ là nếp còn nâng đỡ được người trong nhà."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Việc chung bị bỏ quên sẽ làm nếp nhà yếu đi",
+      "interpretation": "Bữa ăn, sự chăm nom, khoản phải lo hay những cuộc trao đổi cần thiết thường chỉ được thấy khi không còn ai đảm nhận. Nếu phần nền ấy liên tục dồn lên một người hoặc bị bỏ mặc, hòa khí phía trên khó bền. Nhìn lại trách nhiệm căn bản trước khi nói đến giữ nếp."
+    },
+    {
+      "position": 2,
+      "title": "Một sự bất công lặp lại sẽ thành luật ngầm",
+      "interpretation": "Một lần phân việc lệch có thể sửa được. Nhưng khi cùng một người luôn phải nhường, lo thay hoặc không được nghe, ngoại lệ sẽ thành trật tự mặc định. Nếp nhà xuống cấp khi mọi người quen với điều bất công chỉ vì nó giúp sinh hoạt trước mắt bớt xáo trộn."
+    },
+    {
+      "position": 3,
+      "title": "Giữ nguyên tắc dù cả nhà đã quen điều sai",
+      "interpretation": "Một cách đối xử không trở nên đúng chỉ vì đã tồn tại lâu hoặc nhiều người cùng làm. Bạn có thể từ chối lời nói hạ thấp, sự thiên vị hay việc đẩy trách nhiệm mà không cần phủ nhận tình thân. Tách khỏi điều sai giúp bảo vệ phẩm chất của nếp nhà."
+    },
+    {
+      "position": 4,
+      "title": "Rạn nứt đã chạm người trong nhà thì phải đối diện",
+      "interpretation": "Khi một người không còn cảm thấy được tôn trọng, an tâm hay có chỗ nói thật, giữ vẻ hòa thuận chỉ che tổn thất đang gần. Cần gọi đúng điều đã xảy ra và giới hạn không được vượt qua. Không ai phải tiếp tục chịu tổn hại để bảo vệ thể diện gia đình."
+    },
+    {
+      "position": 5,
+      "title": "Sắp xếp lại trách nhiệm để cả nhà cùng vững",
+      "interpretation": "Khi nguồn lực hoặc khả năng của các thành viên thay đổi, phần việc và quyền quyết định cũng cần được xem lại. Một trật tự tốt không chỉ làm người có tiếng nói mạnh nhất bớt lo. Nó phân trách nhiệm theo khả năng và bảo vệ người dễ bị bỏ quên."
+    },
+    {
+      "position": 6,
+      "title": "Giữ tình thân, không nhất thiết giữ mọi vai cũ",
+      "interpretation": "Một nghi thức, cách phân vai hoặc kiểu sống chung có thể đã hết khả năng nâng đỡ gia đình. Buông nó không đồng nghĩa buông tình thân. Sự quan tâm, công bằng và ký ức tốt vẫn có thể trở thành nền cho một nếp sống mới phù hợp hơn."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "2.0"
+  }
+}

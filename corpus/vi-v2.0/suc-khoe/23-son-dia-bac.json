@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhận ra nhịp sống đang làm nền sức lực suy giảm",
+    "coreMeaning": "Khả năng ngủ, nghỉ, vận động và lấy lại sự thư thái có thể bị bào mòn trước khi đời sống buộc bạn dừng lại. Khi những nền ấy liên tục thiếu hụt, điều cần giữ không phải toàn bộ lịch cũ mà là phần thiết yếu giúp bạn duy trì ngày sống. Quan sát dữ kiện thực giúp bạn biết điều gì cần giảm hoặc tìm hỗ trợ phù hợp.",
+    "shadow": "Cố giữ hình ảnh vẫn ổn dễ khiến bạn xem mệt mỏi kéo dài là chuyện phải chịu, tiếp tục nhận quá nhiều hoặc dùng ý chí để che nhu cầu nghỉ ngơi. Phủ nhận giới hạn không làm sức lực trở lại; nó chỉ để phần nền tiếp tục hao mòn mà không được chú ý.",
+    "distilledWisdom": "Giữ nhịp sống căn bản trước khi cố duy trì mọi đòi hỏi cũ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giấc ngủ và khoảng nghỉ là phần nền dễ bị quên",
+      "interpretation": "Khi công việc và nghĩa vụ vẫn đang chạy, thiếu ngủ hoặc thiếu thời gian hồi sức dễ bị xem là chuyện nhỏ. Nhưng nếu phần nền ấy liên tục bị lấy mất, khả năng duy trì ngày sống cũng yếu dần. Nhìn lại nhịp căn bản trước khi tăng thêm sức ép."
+    },
+    {
+      "position": 2,
+      "title": "Một nếp quá tải lặp lại sẽ thành bình thường giả",
+      "interpretation": "Một ngày mệt hoặc một lần bỏ quên nhu cầu của mình chưa nói lên toàn bộ nhịp sống. Nhưng khi điều ấy lặp lại mà không được điều chỉnh, bạn dễ quen với mức tải không còn phù hợp. Sự hao mòn thường lan rộng vì dấu hiệu đã bị xem nhẹ quá lâu."
+    },
+    {
+      "position": 3,
+      "title": "Đừng lấy sức chịu đựng của người khác làm chuẩn",
+      "interpretation": "Một môi trường coi kiệt sức là tận tâm không quyết định giới hạn phù hợp với bạn. Tách khỏi nhịp ép buộc, lời so sánh và thói quen xem nhẹ nghỉ ngơi là cách giữ khả năng tự chăm sóc. Số đông chịu đựng không biến quá tải thành nền sống lành mạnh."
+    },
+    {
+      "position": 4,
+      "title": "Sinh hoạt đã bị ảnh hưởng thì cần nhìn thẳng",
+      "interpretation": "Khi mức mệt, sức ép hoặc khả năng nghỉ ngơi đã làm xáo trộn công việc và đời sống thường ngày, tiếp tục giả vờ không có gì chỉ kéo dài vấn đề. Ghi nhận điều đang xảy ra và tìm hỗ trợ phù hợp khi cần giúp bạn có căn cứ, không phải tự chẩn đoán hay cố chịu thêm."
+    },
+    {
+      "position": 5,
+      "title": "Sắp xếp lại nhịp sống quanh điều thiết yếu",
+      "interpretation": "Khi sức lực có hạn, lịch làm việc, việc nhà và khoảng nghỉ cần được tổ chức lại theo khả năng thực. Sự sắp xếp tốt không bắt một người hy sinh để mọi thứ khác giữ nguyên. Nó bảo vệ nhu cầu căn bản và phân lại gánh nặng một cách công bằng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ nếp giúp bạn hồi sức cho chặng sau",
+      "interpretation": "Một mục tiêu, lịch trình hay cách chứng minh kỷ luật có thể không còn đáng duy trì. Điều cần giữ là khả năng nhận biết giới hạn, nghỉ ngơi và tìm hỗ trợ có căn cứ. Buông một khuôn cũ đúng lúc tạo khoảng cho nhịp sống phù hợp hơn hình thành."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "2.0"
+  }
+}

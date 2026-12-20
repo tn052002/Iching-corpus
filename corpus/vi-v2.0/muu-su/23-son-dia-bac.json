@@ -1,0 +1,51 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Giữ hạt nhân có giá trị khi kế hoạch mất nền",
+    "coreMeaning": "Một dự định có thể dần mất người cùng làm, nguồn lực hoặc bằng chứng từng nâng đỡ nó. Khi các lớp hỗ trợ rơi đi, cần tách hình thức đã dựng khỏi nhu cầu thật và phần giải pháp còn giá trị. Thu hẹp hoặc bỏ cấu trúc không đứng vững giúp bảo vệ hạt nhân có thể phát triển thành một hướng mới.",
+    "shadow": "Công sức đã bỏ ra dễ khiến bạn bảo vệ toàn bộ kế hoạch, phủ nhận dữ kiện xấu hoặc tiếp tục lấy nguồn lực từ phần thiết yếu để cứu một quy mô cũ. Cố giữ nguyên mọi cam kết có thể làm cả ý tưởng tốt bên trong cũng mất cơ hội tồn tại.",
+    "distilledWisdom": "Khi kế hoạch rệu rã, giữ nhu cầu thật và bỏ phần không còn cơ sở."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kiểm tra nền kế hoạch trước khi mở rộng thêm",
+      "interpretation": "Nhu cầu thật, người chịu trách nhiệm và nguồn lực tối thiểu là phần âm thầm nâng một dự định. Nếu một trong các nền ấy đang mất đi, thêm tính năng hoặc lời hứa chỉ làm phần trên nặng hơn. Nhìn lại điều kiện căn bản trước khi cố tạo thêm đà."
+    },
+    {
+      "position": 2,
+      "title": "Sai lệch nhỏ không sửa sẽ thành cơ chế vận hành",
+      "interpretation": "Một lần trễ, một giả định sai hay trách nhiệm chưa rõ có thể còn khắc phục được. Nhưng khi chúng lặp lại mà kế hoạch vẫn chạy như cũ, điểm yếu sẽ lan sang toàn bộ cách làm. Dự định xuống cấp khi ngoại lệ liên tục được dùng để né sửa nền."
+    },
+    {
+      "position": 3,
+      "title": "Tách khỏi cách làm sai dù nhiều người ủng hộ",
+      "interpretation": "Một nhóm đồng thuận không bảo đảm kế hoạch đang đúng. Nếu cách triển khai che giấu dữ kiện, đẩy hệ quả cho người khác hoặc hạ tiêu chuẩn chỉ để tiếp tục, bạn cần giữ quyền từ chối. Tách khỏi quán tính chung bảo vệ phần mục đích còn chính đáng."
+    },
+    {
+      "position": 4,
+      "title": "Tổn thất đã chạm phần cốt lõi thì phải dừng né tránh",
+      "interpretation": "Khi nguồn lực thiết yếu, người liên quan hoặc khả năng hoàn thành lời hứa đã bị ảnh hưởng, sửa câu chuyện trình bày không còn đủ. Cần xác định điều gì thực sự đã mất và phạm vi nào còn làm được. Phủ nhận chỉ khiến kế hoạch tiêu thêm phần nền còn lại."
+    },
+    {
+      "position": 5,
+      "title": "Tổ chức lại nguồn lực vì kết quả chung",
+      "interpretation": "Một dự định đang co lại cần thứ tự ưu tiên, vai trò và quyền quyết định mới. Việc sắp xếp phải phục vụ mục tiêu đã kiểm chứng và đối xử công bằng với người chịu tác động, không chỉ giữ quyền cho người khởi xướng. Trật tự rõ giúp giảm tổn thất lan rộng."
+    },
+    {
+      "position": 6,
+      "title": "Giữ hạt nhân tốt, để hình thức cũ kết thúc",
+      "interpretation": "Một tên gọi, quy mô hoặc cơ chế triển khai có thể đã hết vai trò dù nhu cầu ban đầu vẫn còn thật. Hãy giữ hiểu biết, bằng chứng và quan hệ còn tạo giá trị. Khi không cố cứu cả cấu trúc, phần có sức sống mới có cơ hội trở thành dự định khác."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.json",
+    "reflectionQuestionId": 23,
+    "editorialVersion": "2.0"
+  }
+}
