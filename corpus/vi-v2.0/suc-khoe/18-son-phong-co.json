@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sửa nhịp sống đã âm thầm bào mòn sức mình",
+    "coreMeaning": "Thiếu ngủ, căng thẳng kéo dài hoặc một nếp sinh hoạt liên tục nhường chỗ cho nghĩa vụ có thể tích tụ trước khi bạn chịu nhìn lại. Điều cần sửa không chỉ là một ngày mệt, mà là cách sắp xếp khiến cơ thể và tinh thần thường xuyên không có khoảng hồi phục. Giữ kỷ luật đáng quý không đồng nghĩa giữ nguyên lịch sống đã không còn nâng đỡ bạn.",
+    "shadow": "Bạn dễ quen với mệt mỏi, gọi việc chịu đựng là trách nhiệm hoặc chỉ nghỉ ngắn rồi quay lại đúng nhịp cũ. Ngược lại, thay toàn bộ ăn, ngủ, vận động và công việc cùng lúc có thể tạo thêm sức ép, khiến một quyết tâm mạnh nhanh chóng mất khả năng duy trì.",
+    "distilledWisdom": "Muốn lấy lại sức, hãy sửa nếp tạo quá tải chứ không chỉ vá một ngày kiệt mỏi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhìn lại nếp sống mình đã tiếp nhận",
+      "interpretation": "Cách ăn, nghỉ, làm việc hay đối phó căng thẳng thường được hình thành từ gia đình và môi trường sống. Quen thuộc không có nghĩa phù hợp với sức bạn hiện tại. Giữ điều giúp mình ổn định, đồng thời sửa thói quen đang lặp lại mệt mỏi hoặc lấy mất thời gian hồi phục."
+    },
+    {
+      "position": 2,
+      "title": "Điều chỉnh nhẹ nhưng không né vấn đề thật",
+      "interpretation": "Một nhịp sống đã kéo dài khó đổi bằng cách ép mình trong vài ngày. Chọn thay đổi đủ rõ để tác động vào giờ nghỉ, mức gắng sức hoặc nguồn căng thẳng, rồi để cơ thể có thời gian thích nghi. Mềm với mình không phải tiếp tục chiều thói quen đang bào mòn sức lực."
+    },
+    {
+      "position": 3,
+      "title": "Dứt khoát giảm quá tải nhưng đừng cực đoan",
+      "interpretation": "Khi lịch sống liên tục lấn vào giấc ngủ và khoảng nghỉ, một thay đổi thực sự là cần thiết. Tuy vậy, biến chăm sóc bản thân thành chế độ khắt khe mới chỉ đổi loại áp lực. Giảm điều gây quá tải trước, giữ những nếp đang có ích và quan sát khả năng duy trì trong ngày thường."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiếp tục bình thường hóa sự kiệt sức",
+      "interpretation": "Mệt mỏi, căng thẳng hoặc giấc ngủ bị xáo trộn kéo dài không trở nên vô hại chỉ vì bạn đã quen. Nếu mọi lần nghỉ đều bị công việc và nghĩa vụ lấy mất, vấn đề nằm ở nếp sắp xếp chứ không chỉ ý chí. Tiếp tục chịu đựng sẽ làm khoảng hồi phục càng hẹp."
+    },
+    {
+      "position": 5,
+      "title": "Khôi phục nền nếp có chỗ cho hồi phục",
+      "interpretation": "Một thay đổi tốt giúp giờ ngủ, bữa ăn, vận động và khoảng thư giãn có chỗ ổn định hơn trong đời sống thật. Giá trị nằm ở nhịp có thể duy trì, không ở vài ngày hoàn hảo. Khi điều kiện gây quá tải được chỉnh lại, cơ thể và tinh thần mới có khoảng để đáp ứng theo cách riêng."
+    },
+    {
+      "position": 6,
+      "title": "Rời nhịp sống cũ mà không né trách nhiệm",
+      "interpretation": "Bạn không phải giữ một lịch sống bào mòn mình chỉ để chứng minh tận tụy hay kỷ luật. Có thể cần bớt vai, đổi nhịp hoặc tạo khoảng cách với sức ép cũ. Nhưng thay đổi bền vẫn đòi sắp xếp nghĩa vụ rõ ràng, thay vì bỏ ngang rồi để hỗn loạn kéo mình trở lại."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "2.0"
+  }
+}

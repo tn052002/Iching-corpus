@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sửa lỗ hổng nền tảng trước khi học thêm điều mới",
+    "coreMeaning": "Một khái niệm hiểu sai, kỹ năng căn bản bị bỏ qua hoặc cách học chỉ dựa vào ghi nhớ có thể nằm im cho đến khi phần khó hơn làm nó lộ ra. Tiến bộ lúc này không đến từ nhồi thêm kiến thức, mà từ việc tìm đúng lỗ hổng và thay cách khiến lỗi cũ tiếp tục lặp. Tôn trọng điều từng được dạy không buộc bạn giữ một lời giải đã không còn đứng vững.",
+    "shadow": "Sợ thừa nhận mình chưa hiểu dễ khiến bạn học tiếp trên nền yếu hoặc bảo vệ một cách làm chỉ vì đã tốn nhiều công. Nhưng phủ nhận sạch kiến thức cũ và bắt đầu lại mọi thứ cũng có thể che mất phần nền tảng vẫn đúng và làm việc học thêm rối.",
+    "distilledWisdom": "Học sâu bắt đầu khi bạn dám sửa điều đã hiểu sai, không chỉ gom thêm điều mới."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Xem lại điều đã học trước khi tiếp tục",
+      "interpretation": "Bạn có thể nhận một phương pháp, đáp án hoặc cách giải thích từ người đi trước cùng với những điểm chưa chính xác. Tôn trọng người dạy không đồng nghĩa ngừng kiểm chứng. Giữ phần có căn cứ, sửa chỗ sai và tự chịu trách nhiệm với hiểu biết mình dùng từ đây."
+    },
+    {
+      "position": 2,
+      "title": "Sửa hiểu sai mà không biến phản hồi thành hạ nhục",
+      "interpretation": "Chỉ ra một lỗ hổng có thể chạm vào sự tự tin của người học hoặc công sức của người dạy. Phản hồi cần đủ rõ về bằng chứng và cách hiểu sai, nhưng không gắn lỗi với giá trị con người. Sự tinh tế giúp người nghe còn khả năng nhìn lại thay vì chỉ lo tự vệ."
+    },
+    {
+      "position": 3,
+      "title": "Sửa nền tảng quyết liệt nhưng đừng học lại tất cả",
+      "interpretation": "Khi một kỹ năng căn bản đã thiếu, né nó sẽ làm phần sau ngày càng khó. Dành công sức sửa đúng mắt xích yếu, nhưng đừng vì một lỗi mà coi mọi điều từng học là vô dụng. Kiểm tra từng phần giúp quyết tâm đi cùng độ chính xác, không cùng tâm lý làm lại cho sạch."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiếp tục che lỗ hổng bằng thành tích bề mặt",
+      "interpretation": "Ghi nhớ đáp án, né dạng bài yếu hoặc chỉ chọn việc mình đã làm tốt có thể giữ cảm giác tiến bộ trong một thời gian. Lỗ hổng vẫn lớn dần khi kiến thức mới phụ thuộc vào phần cũ. Thừa nhận điều chưa hiểu sớm sẽ nhẹ hơn bảo vệ hình ảnh rồi mất khả năng tự học."
+    },
+    {
+      "position": 5,
+      "title": "Sửa cách hiểu để kiến thức lấy lại giá trị",
+      "interpretation": "Một lần học lại tốt không chỉ cho đáp án đúng mà còn thay cách kiểm chứng, luyện tập và nhận phản hồi. Khi nguyên nhân tạo lỗi đã được xử lý, kiến thức cũ trở thành nền dùng được thay vì gánh nặng phải che giấu. Giá trị của việc học nằm ở năng lực hiểu và sửa."
+    },
+    {
+      "position": 6,
+      "title": "Đổi hướng học nhưng đừng chạy khỏi phần thiếu",
+      "interpretation": "Bạn không phải theo mãi một môn, phương pháp hay danh vị học tập đã hết phù hợp. Tuy vậy, đổi hướng chỉ để tránh điều mình chưa làm được sẽ mang lỗ hổng sang chặng mới. Khép lại phần cần thiết, rút kinh nghiệm và chọn hướng khác bằng hiểu biết rõ hơn về mình."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "2.0"
+  }
+}

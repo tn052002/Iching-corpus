@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sửa điều bất ổn trước khi tiếp tục hành trình",
+    "coreMeaning": "Một chuyến đi hoặc việc bắt đầu ở nơi mới có thể mang theo thông tin cũ, thu xếp dang dở và những vấn đề đã bị bỏ qua từ trước khi rời đi. Tiếp tục di chuyển không tự sửa chúng. Cần nhìn lại lộ trình, chỗ ở, nghĩa vụ và khả năng thích nghi, rồi thay điều kiện khiến bất ổn tái diễn. Giữ mục đích chuyến đi không buộc bạn bám cách đi ban đầu.",
+    "shadow": "Sợ mất công đã đi dễ khiến bạn chịu đựng một nơi ở hoặc lộ trình không còn phù hợp và gọi đó là kiên trì. Nhưng đổi mọi thứ trong hoảng hốt cũng có thể tạo thêm hỗn loạn, bỏ qua phần chuẩn bị và quan hệ vẫn còn giúp hành trình đứng vững.",
+    "distilledWisdom": "Đi tiếp chỉ có ý nghĩa sau khi điều làm hành trình bất ổn đã được sửa."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận hành trình cũ cùng phần thu xếp còn thiếu",
+      "interpretation": "Bạn có thể tiếp quản kế hoạch đi xa, chỗ ở hoặc trách nhiệm tại nơi đến do người khác chuẩn bị. Đừng mặc định mọi sắp xếp cũ vẫn đúng với mình. Giữ thông tin và hỗ trợ còn giá trị, đồng thời kiểm tra phần bỏ ngỏ trước khi tự chịu trách nhiệm cho chặng tiếp theo."
+    },
+    {
+      "position": 2,
+      "title": "Sửa bất đồng mà vẫn giữ đường cùng đi",
+      "interpretation": "Vấn đề về lộ trình, chỗ ở hoặc cách hòa nhập dễ chạm vào công sức và thể diện của người đồng hành. Nói rõ điều không còn ổn nhưng tránh biến khác biệt thành công kích. Mềm mỏng có ích khi nó giúp cả hai điều chỉnh thật, không khi nó buộc một người tiếp tục chịu đựng."
+    },
+    {
+      "position": 3,
+      "title": "Đổi lộ trình dứt khoát nhưng đừng bỏ mọi chuẩn bị",
+      "interpretation": "Khi cách đi hoặc nơi ở liên tục tạo cùng một bất ổn, chỉ cố thích nghi thêm có thể không đủ. Thay phần cần thay, nhưng giữ thông tin, quan hệ và nguồn lực vẫn hữu ích. Một quyết định mạnh không cần biến toàn bộ hành trình trước đó thành sai lầm."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiếp tục dung túng bất ổn ở nơi đến",
+      "interpretation": "Một vấn đề sinh hoạt, phối hợp hoặc thích nghi kéo dài sẽ không nhỏ đi chỉ vì bạn đã quen né nó. Nếu mỗi ngày ở nơi mới đều bị cùng một điểm nghẽn chi phối, trì hoãn chỉ làm lựa chọn ít dần. Gọi đúng điều cần sửa trước khi nó định hình cả trải nghiệm sống."
+    },
+    {
+      "position": 5,
+      "title": "Sửa nền sinh hoạt để nơi mới đáng sống hơn",
+      "interpretation": "Khôi phục hành trình không chỉ là đổi lịch mà còn làm rõ cách bạn sống, gánh trách nhiệm và xây quan hệ tại nơi đến. Khi điều kiện cơ bản được sắp lại, kinh nghiệm cũ có thể trở thành hiểu biết thay vì gánh nặng. Nơi mới chỉ ổn định khi đời sống thật bắt đầu lưu thông."
+    },
+    {
+      "position": 6,
+      "title": "Rời nơi không hợp nhưng đừng bỏ việc cần khép",
+      "interpretation": "Bạn không phải ở lại một nơi chỉ vì đã đi xa hoặc mang danh người dám thay đổi. Chuyển đi hay quay về có thể đúng, nhưng cần thu xếp trách nhiệm và quan hệ còn thuộc về mình. Rời đi có ý thức khác với biến mất để khỏi đối diện hậu quả."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "2.0"
+  }
+}

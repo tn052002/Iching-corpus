@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sửa điều đã xuống cấp trước khi nó thành chuẩn chung",
+    "coreMeaning": "Một cách làm sai, trách nhiệm bỏ trống hoặc tiêu chuẩn bị hạ thấp sẽ không tự biến mất chỉ vì công việc vẫn chạy. Muốn lấy lại uy tín và hiệu quả, bạn cần nhìn thẳng điều đã tích tụ, xác định phần mình có thể sửa và thay cả điều kiện khiến lỗi cũ dễ lặp lại. Tôn trọng thành quả trước đây không buộc bạn giữ nguyên một hệ thống đang xuống cấp.",
+    "shadow": "Nể người đi trước, sợ xáo trộn hoặc muốn giữ hình ảnh ổn định dễ khiến bạn chỉ vá hậu quả rồi tiếp tục cùng cách làm cũ. Ngược lại, phủ nhận sạch mọi công sức trước đây cũng tạo thêm chống đối và làm mất phần giá trị vẫn còn dùng được.",
+    "distilledWisdom": "Sửa công việc tận gốc, nhưng giữ lại con người và giá trị vẫn xứng đáng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận phần việc cũ cùng trách nhiệm sửa sai",
+      "interpretation": "Bạn có thể tiếp quản một vai trò, quy trình hoặc uy tín đã mang sẵn thiếu sót. Kính trọng người làm trước không có nghĩa lặp lại mọi quyết định của họ. Điều đáng tiếp nối là giá trị còn tốt; phần gây lỗi cần được gọi đúng tên và sửa bằng trách nhiệm hiện tại."
+    },
+    {
+      "position": 2,
+      "title": "Sửa cách làm mà không làm nhục người liên quan",
+      "interpretation": "Một sai sót nghề nghiệp thường gắn với công sức, thể diện và quan hệ giữa nhiều người. Nói thẳng nguyên tắc nhưng chọn cách trao đổi khiến người liên quan còn khả năng hợp tác. Mềm mỏng không phải che lỗi; đó là giữ cuộc sửa chữa khỏi biến thành cuộc công kích cá nhân."
+    },
+    {
+      "position": 3,
+      "title": "Quyết sửa nhưng đừng phá cả phần đang tốt",
+      "interpretation": "Khi vấn đề đã rõ, trì hoãn chỉ làm tiêu chuẩn tiếp tục trượt xuống. Tuy vậy, thay sạch đội ngũ hoặc quy trình chỉ để chứng tỏ quyết tâm có thể xóa luôn kinh nghiệm còn hữu ích. Hành động đủ mạnh vào nguyên nhân, rồi giữ phần vẫn tạo ra kết quả đáng tin."
+    },
+    {
+      "position": 4,
+      "title": "Đừng gọi sự dung túng là giữ ổn định",
+      "interpretation": "Một lỗi lặp lại, trách nhiệm không ai nhận hoặc quy trình gây hại cho chất lượng sẽ nặng hơn khi mọi người quen né tránh. Hòa khí bề mặt không bù được uy tín đang mất. Bao dung với người mắc lỗi vẫn phải đi cùng việc chấm dứt cách làm cho phép lỗi tiếp diễn."
+    },
+    {
+      "position": 5,
+      "title": "Khôi phục tiêu chuẩn để công việc lấy lại giá trị",
+      "interpretation": "Sửa sai tốt không chỉ hoàn thành phần tồn đọng mà còn làm rõ trách nhiệm, tiêu chuẩn và cách kiểm tra về sau. Khi người khác thấy lỗi được thừa nhận và điều kiện sinh lỗi đã đổi, lòng tin mới có cơ sở trở lại. Uy tín được phục hồi bằng thực chất, không bằng tuyên bố."
+    },
+    {
+      "position": 6,
+      "title": "Rời một vị trí không xóa trách nhiệm còn lại",
+      "interpretation": "Có lúc vai trò hoặc môi trường không còn đáng để bạn tiếp tục gắn bó. Rút lui có thể đúng, miễn là không dùng nó để bỏ lại sai sót thuộc phần mình. Bàn giao rõ, sửa điều còn trong khả năng và tách danh vị khỏi phẩm giá nghề nghiệp của chính bạn."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "2.0"
+  }
+}

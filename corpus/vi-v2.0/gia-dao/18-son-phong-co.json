@@ -1,0 +1,51 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Sửa nếp cũ để gánh nặng không truyền thêm",
+    "coreMeaning": "Một nếp nhà bất công, chuyện cũ luôn bị né hoặc trách nhiệm truyền từ người này sang người khác có thể tồn tại lâu chỉ vì ai cũng quen chịu. Sửa chữa không đòi phủ nhận nguồn cội; nó đòi phân biệt điều gì đáng giữ với điều đang tiếp tục gây tổn hại. Khi cách phân việc và cách nói chuyện thay đổi, thế hệ sau không phải nhận nguyên vẹn gánh nặng trước đây.",
+    "shadow": "Nể vai vế và sợ mất hòa khí dễ biến im lặng thành luật nhà. Chiều ngược lại, quy mọi vấn đề hiện tại cho người đi trước khiến cuộc sửa chữa chỉ còn là kết tội. Cả hai cách đều né trách nhiệm của những người đang sống trong nếp ấy hôm nay.",
+    "distilledWisdom": "Hiếu nghĩa giữ phần tốt của gia đình, không giữ nguyên điều đang làm nhau tổn thương."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Tiếp nhận nếp nhà cùng quyền sửa điều sai",
+      "interpretation": "Bạn có thể thừa hưởng tình thương, bổn phận và cả những cách đối xử đã lệch từ lâu. Tôn trọng người đi trước không buộc người sau lặp lại mọi khuôn mẫu. Giữ phần nuôi dưỡng gia đình, đồng thời nhận trách nhiệm sửa điều đang đẩy gánh nặng sang người khác."
+    },
+    {
+      "position": 2,
+      "title": "Nói chuyện cũ mà không hạ nhục người thân",
+      "interpretation": "Điều cần sửa có thể chạm vào công lao, vai vế và ký ức của nhiều người. Nói vòng vo sẽ giữ nguyên vấn đề, còn công kích chỉ khiến cả nhà phòng thủ. Tách hành vi khỏi con người, giữ nguyên tắc rõ và chọn cách nói để cuộc đối thoại còn tiếp tục được."
+    },
+    {
+      "position": 3,
+      "title": "Đổi nếp quyết liệt nhưng đừng xóa sạch nguồn cội",
+      "interpretation": "Có thói quen gia đình cần dừng ngay vì tiếp tục tạo bất công hoặc tổn thương. Tuy vậy, phủ nhận toàn bộ truyền thống dễ làm mất luôn sự gắn bó và kinh nghiệm đáng quý. Sửa đúng chỗ sai, giữ phần còn nuôi dưỡng và chấp nhận rằng thay đổi có thể gây khó chịu ban đầu."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiếp tục dung túng để giữ vẻ yên nhà",
+      "interpretation": "Một người luôn gánh thay, một tiếng nói luôn bị bỏ qua hoặc chuyện gây tổn thương luôn bị cấm nhắc sẽ không tự lành vì cả nhà im lặng. Hòa khí giả chỉ đẩy hậu quả sang lần sau. Bao dung với người thân phải đi cùng giới hạn cho hành vi gây hại."
+    },
+    {
+      "position": 5,
+      "title": "Sửa nếp nhà để người sau được nhẹ hơn",
+      "interpretation": "Khi trách nhiệm được chia lại công bằng và chuyện cũ được nhìn nhận trung thực, gia đình không mất quá khứ mà lấy lại khả năng sống cùng nhau. Sự sửa chữa tốt tạo một nếp mới đủ rõ để lỗi cũ khó lặp lại. Đó là cách biến kinh nghiệm đau thành giá trị cho người sau."
+    },
+    {
+      "position": 6,
+      "title": "Vai vế không buộc bạn giữ mãi một nếp sai",
+      "interpretation": "Bạn có thể từ chối một vai gánh thay hoặc tạo khoảng cách với nếp sống không còn phù hợp. Nhưng rút khỏi vai cũ không có nghĩa bỏ mặc phần trách nhiệm thật của mình. Nói rõ giới hạn, bàn giao điều cần thiết và giữ sự tôn trọng mà không tiếp tục phục tùng điều sai."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.json",
+    "reflectionQuestionId": 18,
+    "editorialVersion": "2.0"
+  }
+}
