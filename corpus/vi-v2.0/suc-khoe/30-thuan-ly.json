@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "suc-khoe",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu nhịp sống bằng điều mình thực sự duy trì được",
+    "coreMeaning": "Hiểu biết về chăm sóc bản thân chỉ có giá trị khi nương vào nhịp ngủ, nghỉ, ăn uống, vận động và làm việc có thể duy trì trong đời sống thật. Một phương pháp nghe thuyết phục chưa chắc phù hợp với điều kiện của bạn. Sự sáng rõ đến từ việc nhận đúng giới hạn, quan sát tác động của nếp sống và không để niềm tin thay thế phản hồi có căn cứ.",
+    "shadow": "Khi đã tin một cách sống là đúng, bạn dễ diễn giải mọi phản hồi theo niềm tin ấy. Cảm giác kỷ luật có thể che việc lịch sinh hoạt quá căng, còn một giai đoạn nhiều năng lượng có thể bị xem là bằng chứng rằng mình luôn chịu được. Sự tự tin thiếu điều kiện nuôi dưỡng sẽ nhanh chóng thành tự ép buộc.",
+    "distilledWisdom": "Nếp sống sáng suốt được nuôi bằng khả năng duy trì, không bằng niềm tin mạnh hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nếp mới bắt đầu cần được điều chỉnh khiêm nhường",
+      "interpretation": "Khi vừa đổi giờ ngủ, cách ăn, mức vận động hoặc nhịp làm việc, phản ứng ban đầu chưa đủ cho biết nếp mới có bền hay không. Tăng thêm yêu cầu quá sớm dễ tạo vòng cố sức rồi bỏ dở. Cần quan sát khả năng duy trì và để điều kiện thực tế sửa lại kế hoạch."
+    },
+    {
+      "position": 2,
+      "title": "Chọn nhịp sống giúp nhu cầu trở nên rõ ràng",
+      "interpretation": "Một nền nếp tốt giúp bạn nhận ra lúc nào cần nghỉ, khi nào còn đủ sức làm việc và điều gì thường phá vỡ cân bằng. Nó không cần biến thành tiêu chuẩn để chứng minh mình kỷ luật hơn người khác. Sự đều đặn có giá trị vì làm đời sống dễ hiểu và dễ điều chỉnh hơn."
+    },
+    {
+      "position": 3,
+      "title": "Chấp nhận sức mình thay đổi theo từng giai đoạn",
+      "interpretation": "Mức năng lượng, thời gian và khả năng duy trì thói quen không phải lúc nào cũng giống trước. Chỉ tiếc nhịp sống cũ dễ khiến bạn cố tái tạo thành tích đã qua hoặc bỏ mặc phần còn làm được. Nhìn đúng giới hạn hiện tại giúp nếp ăn, nghỉ, vận động và làm việc tiếp tục có ý nghĩa."
+    },
+    {
+      "position": 4,
+      "title": "Thay đổi quá gắt dễ đốt hết sức duy trì",
+      "interpretation": "Một đợt quyết tâm có thể kéo theo lịch tập, làm việc hoặc kiêng khem dày đặc hơn khả năng thích nghi. Cường độ cao ban đầu thường tạo cảm giác rõ rệt nhưng chưa chứng minh nếp ấy bền. Chăm sóc bản thân cần phần nuôi dưỡng đều đặn; sức nóng của ý chí không thể thay thế nó."
+    },
+    {
+      "position": 5,
+      "title": "Lo đúng cách dẫn đến bảo vệ thời gian hồi phục",
+      "interpretation": "Băn khoăn về nhịp sống có ích khi giúp bạn nhìn lại giấc ngủ, khoảng nghỉ, mức vận động và những nghĩa vụ đang lấn nhau. Nó không hữu ích nếu biến mọi cảm giác thành kết luận đáng sợ hoặc khiến bạn tự đặt thêm kiểm soát. Trách nhiệm nằm ở điều chỉnh có căn cứ, không ở lo nhiều hơn."
+    },
+    {
+      "position": 6,
+      "title": "Giảm đúng nguồn gây quá tải, đừng trách cơ thể",
+      "interpretation": "Khi đời sống liên tục mất cân bằng, cần xem lịch làm việc, kỳ vọng và cách phân bổ thời gian nào đang lấy mất chỗ nghỉ. Ép bản thân mạnh hơn hoặc cắt bỏ mọi hoạt động dễ chịu không chạm tới nguyên nhân. Sự sáng rõ giúp bạn đặt giới hạn vào nguồn sức ép thay vì xem nhu cầu hồi phục là lỗi."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "2.0"
+  }
+}

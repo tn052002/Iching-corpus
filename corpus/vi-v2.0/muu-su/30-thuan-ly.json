@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Soi lại giả định trước khi bảo vệ dự định",
+    "coreMeaning": "Một dự định sáng rõ cần nương vào nhu cầu thật, điều kiện triển khai và bằng chứng có thể làm thay đổi kế hoạch. Hiểu biết giúp bạn thấy quan hệ giữa các phần, nhưng cũng dễ bị dùng để giải thích vì sao ý tưởng của mình nhất định đúng. Kế hoạch trưởng thành khi dữ kiện không thuận được xem xét nghiêm túc như dữ kiện đang ủng hộ nó.",
+    "shadow": "Càng đầu tư công sức vào một ý tưởng, bạn càng dễ dùng lý lẽ để bảo vệ giả định ban đầu. Phản hồi trái ý bị gọi là thiếu tầm nhìn, còn dấu hiệu thuận lợi nhỏ được phóng thành xác nhận lớn. Khi danh tính gắn với kế hoạch, hiểu biết không còn soi đường mà chỉ canh giữ một niềm tin.",
+    "distilledWisdom": "Dự định đáng theo đuổi cho phép thực tế sửa cách nó được thực hiện."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mới bắt đầu, đừng ghép dữ kiện thành câu chuyện đẹp",
+      "interpretation": "Ở bước đầu, vài phản hồi thuận hoặc một cơ hội xuất hiện chưa đủ chứng minh toàn bộ dự định có cơ sở. Vội nối các dấu hiệu theo điều mình muốn dễ làm mục tiêu, phạm vi và người chịu tác động bị hiểu sai. Cần giữ giả định mở và kiểm chứng phần quan trọng trước khi cam kết lớn hơn."
+    },
+    {
+      "position": 2,
+      "title": "Làm kế hoạch rõ để người khác cùng kiểm chứng",
+      "interpretation": "Một dự định vững có thể nói rõ vấn đề, điều kiện, trách nhiệm và dấu hiệu cho biết nó đang tạo giá trị. Cách trình bày ấy mời người liên quan góp dữ kiện thay vì buộc họ tin vào sự tự tin của người khởi xướng. Sáng rõ giúp phối hợp tốt hơn và làm điểm yếu xuất hiện trước khi thành tổn thất."
+    },
+    {
+      "position": 3,
+      "title": "Chấp nhận khi thời của một dự định đã khác",
+      "interpretation": "Một ý tưởng từng phù hợp có thể mất điều kiện vì nhu cầu, nguồn lực hoặc người cùng làm thay đổi. Tiếc công đã bỏ ra dễ khiến bạn tiếp tục chỉ để chứng minh lựa chọn trước đây không sai. Nhìn thẳng giới hạn hiện tại cho phép giữ phần còn giá trị và kết thúc phần không còn lý do tồn tại."
+    },
+    {
+      "position": 4,
+      "title": "Ý tưởng bùng sáng dễ bị triển khai quá nóng",
+      "interpretation": "Một cơ hội lớn hoặc phản hồi phấn khích có thể kéo kế hoạch từ thử nghiệm sang mở rộng trước khi cơ chế vận hành ổn định. Phạm vi tăng nhanh làm sai lệch nhỏ khó sửa và trách nhiệm khó thu lại. Nuôi dự định bằng kết quả lặp lại đáng tin hơn dùng một khoảnh khắc nổi bật để biện minh cho mọi bước tiếp theo."
+    },
+    {
+      "position": 5,
+      "title": "Lo trước điều kế hoạch có thể gây ra",
+      "interpretation": "Băn khoăn có trách nhiệm khiến bạn xem ai sẽ chịu tác động, điều gì phải đánh đổi và dấu hiệu nào buộc kế hoạch cần đổi. Nó không đồng nghĩa kéo dài phân tích để khỏi quyết định. Khi nỗi lo được chuyển thành điều kiện rõ, người thực hiện biết phần nào phải bảo vệ trước khi tiến."
+    },
+    {
+      "position": 6,
+      "title": "Loại đúng nguyên nhân làm kế hoạch sai lệch",
+      "interpretation": "Khi dự định gặp vấn đề, cần phân biệt giả định sai, cách thực hiện yếu và phần vẫn đang tạo giá trị. Cắt toàn bộ có thể bỏ phí điều hữu ích, còn đổ lỗi cho một người dễ che cơ chế đã dẫn đến sai lệch. Sự sáng rõ sửa đúng nguồn gây hại và bảo vệ phần có căn cứ."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "2.0"
+  }
+}

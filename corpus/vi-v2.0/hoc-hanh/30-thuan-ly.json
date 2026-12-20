@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dùng hiểu biết để kiểm tra niềm tin của mình",
+    "coreMeaning": "Học sâu không chỉ là tích lũy thêm điều củng cố cách hiểu sẵn có. Kiến thức cần nương vào khả năng tự giải thích, vận dụng, đối chiếu nguồn và sửa sai trước phản hồi. Khi một bằng chứng làm kết luận cũ lung lay, đó không phải thất bại của việc học mà là lúc hiểu biết bắt đầu soi rõ điều trước đây bạn chưa thấy.",
+    "shadow": "Biết nhiều về một chủ đề dễ khiến bạn chỉ tìm tài liệu hợp với kết luận của mình và dùng thuật ngữ để che phần chưa chắc. Thành tích hoặc lời khen có thể biến sự tự tin thành miễn nhiễm với phản biện. Khi việc học chỉ bảo vệ điều đã tin, kiến thức mới làm điểm mù khó nhận ra hơn.",
+    "distilledWisdom": "Bạn hiểu sâu hơn khi bằng chứng được quyền thay đổi kết luận của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mới học, khoan ghép mọi điều thành kết luận",
+      "interpretation": "Những khái niệm đầu tiên thường rời rạc và dễ bị nối theo điều bạn đã quen nghĩ. Vội giải thích toàn bộ chủ đề có thể làm sai lệch bám vào nền học. Sự cẩn trọng nằm ở việc phân biệt điều đã hiểu, điều chỉ đang suy đoán và câu hỏi cần được kiểm chứng thêm."
+    },
+    {
+      "position": 2,
+      "title": "Giải thích rõ mà không cần tỏ ra hơn người",
+      "interpretation": "Hiểu biết vững giúp bạn trình bày một ý bằng dữ kiện, mối liên hệ và giới hạn của nó để người khác có thể kiểm tra. Dùng kiến thức để thắng tranh luận chỉ làm việc học phụ thuộc vào thể diện. Sự sáng rõ nhất xuất hiện khi cả người nói lẫn người nghe đều nhìn vấn đề chính xác hơn."
+    },
+    {
+      "position": 3,
+      "title": "Chấp nhận khi một chặng học đã khép lại",
+      "interpretation": "Một môn học, phương pháp hoặc mức thành tích từng quan trọng có thể không còn phù hợp với mục tiêu hiện tại. Tiếc công đã bỏ ra dễ khiến bạn học tiếp chỉ để giữ hình ảnh cũ. Nhìn nhận giới hạn của giai đoạn giúp phần kiến thức đã có được dùng đúng chỗ và mở đường cho hướng học khác."
+    },
+    {
+      "position": 4,
+      "title": "Hứng thú bùng mạnh không thay được nền học",
+      "interpretation": "Một ý tưởng hấp dẫn hoặc lần tiến bộ nhanh dễ khiến bạn lao vào nội dung khó, gom quá nhiều tài liệu hoặc đặt mục tiêu vượt nền. Cường độ ấy có thể tạo cảm giác hiểu rất nhanh nhưng khó tồn tại khi gặp phần phức tạp. Học bền cần luyện tập và phản hồi đều, không chỉ cần say mê."
+    },
+    {
+      "position": 5,
+      "title": "Biết nghi ngờ trước điều mình sắp kết luận",
+      "interpretation": "Trước một bài làm hoặc nhận định quan trọng, chút bất an có trách nhiệm giúp bạn kiểm tra nguồn, logic và chỗ mình có thể đã bỏ sót. Nó khác với lo sợ đến mức không dám trả lời. Người học trưởng thành dùng sự chưa chắc để rà lại lập luận, rồi chấp nhận mức kết luận mà bằng chứng cho phép."
+    },
+    {
+      "position": 6,
+      "title": "Sửa đúng lỗi gốc, đừng phủ nhận toàn bộ năng lực",
+      "interpretation": "Khi kết quả sai, cần xác định lỗi nằm ở khái niệm, dữ kiện, cách suy luận hay việc thực hiện. Kết luận rằng mình kém toàn diện không cho biết điều gì phải học lại, còn đổ cho hoàn cảnh làm lỗi tiếp tục. Sự sáng rõ tách đúng phần cần sửa và giữ phần hiểu biết vẫn có giá trị."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "2.0"
+  }
+}

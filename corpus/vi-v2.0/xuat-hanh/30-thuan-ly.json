@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn nơi đến qua thực tế, không qua hình dung",
+    "coreMeaning": "Đi xa hoặc bắt đầu ở nơi mới cần hiểu biết nương vào thông tin đáng tin, điều kiện hành trình và đời sống thực tế sau khi đến. Một hình dung rõ ràng vẫn có thể sai nếu chỉ được nuôi bằng điều bạn muốn thấy. Sự sáng suốt là để nơi chốn, người am hiểu và trải nghiệm thật sửa lại kỳ vọng trước khi lựa chọn trở thành ràng buộc lớn.",
+    "shadow": "Khi đã tin một nơi sẽ giải quyết khó khăn hiện tại, bạn dễ chỉ nhìn thông tin làm điểm đến hấp dẫn hơn. Những khác biệt về chi phí, nếp sống và khả năng hòa nhập bị xem là chi tiết có thể xử lý sau. Hình ảnh càng sáng, bạn càng khó nhận ra mình đang bảo vệ một kỳ vọng chưa được kiểm chứng.",
+    "distilledWisdom": "Nơi đến cần được nhìn bằng điều kiện sống thật, không chỉ bằng lý do muốn rời đi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lộ trình mới cần được tìm hiểu trước khi tin",
+      "interpretation": "Khi vừa nghĩ đến chuyến đi hoặc nơi ở mới, thông tin rời rạc dễ được ghép thành một viễn cảnh thuận lợi. Vội chốt hành trình có thể làm nghĩa vụ ở nơi cũ, điều kiện di chuyển và nhu cầu tại nơi đến bị bỏ sót. Cần phân biệt điều đã xác minh với điều chỉ đang mong đợi."
+    },
+    {
+      "position": 2,
+      "title": "Dùng thông tin rõ để người đi cùng hiểu",
+      "interpretation": "Kế hoạch xuất hành nên cho người liên quan thấy lịch trình, chỗ dừng, phần phải tự lo và điều có thể thay đổi. Sự minh bạch giúp mọi người góp ý và chuẩn bị theo cùng một thực tế, không phải chạy theo sự tự tin của người quyết định. Một hành trình sáng rõ vẫn chừa chỗ cho dữ kiện mới."
+    },
+    {
+      "position": 3,
+      "title": "Chấp nhận khi một nơi không còn phù hợp",
+      "interpretation": "Nơi từng cho bạn cơ hội hoặc cảm giác thuộc về có thể thay đổi, cũng như nhu cầu sống của bạn. Chỉ tiếc giai đoạn đã qua dễ khiến bạn bám lại hoặc quay về theo ký ức. Nhìn đúng giới hạn hiện tại giúp quyết định đi, ở hay chuyển tiếp dựa trên đời sống thật."
+    },
+    {
+      "position": 4,
+      "title": "Đừng biến một hứng khởi thành cuộc chuyển đi vội",
+      "interpretation": "Một chuyến trải nghiệm thuận lợi hoặc cơ hội bất ngờ có thể khiến bạn muốn đổi nơi ở, kéo dài hành trình hay nhận cam kết mới ngay lập tức. Sức nóng ban đầu chưa cho biết nhịp sống ấy có bền. Chuyển nơi thật sự cần được nuôi bằng khả năng tự lo và thích nghi qua thời gian."
+    },
+    {
+      "position": 5,
+      "title": "Lo trước những gì hành trình sẽ đòi hỏi",
+      "interpretation": "Băn khoăn trước khi đi có trách nhiệm khi giúp bạn làm rõ chỗ ở, nghĩa vụ, người bị ảnh hưởng và khả năng đổi lộ trình. Nó không cần biến thành tưởng tượng mọi rủi ro hoặc trì hoãn vô hạn. Khi điều đáng lo đã có tên, bạn biết phần nào phải chuẩn bị và phần nào còn chưa thể chắc."
+    },
+    {
+      "position": 6,
+      "title": "Sửa đúng điểm nguy hiểm, đừng phá cả hành trình",
+      "interpretation": "Khi kế hoạch di chuyển trục trặc, cần xác định vấn đề nằm ở lộ trình, chỗ dừng, nguồn lực hay một cam kết cụ thể. Hủy mọi phần hoặc đổ lỗi cho người đi cùng có thể che nguyên nhân thật. Sự sáng rõ cho phép thay đúng mắt xích và bảo vệ những người không tạo ra rủi ro."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn người kia như họ đang là, không như mình tin",
+    "coreMeaning": "Hiểu một mối quan hệ không chỉ là giải thích được cảm xúc của mình. Sự sáng rõ phải nương vào lời nói thành thật, hành động lặp lại và quyền lựa chọn của cả hai người. Khi điều bạn tin về tình yêu mâu thuẫn với điều đang diễn ra, lòng chân thành đòi hỏi nhìn lại niềm tin ấy thay vì bẻ câu chuyện cho vừa mong muốn.",
+    "shadow": "Cảm giác hiểu người kia rất rõ dễ biến thành việc đoán thay, giải thích thay và bỏ qua lời họ thực sự nói. Bạn có thể dùng ký ức đẹp, lời hứa hoặc lý lẽ về tình yêu để bảo vệ một hình dung đã cũ. Khi ấy, sự tự tin vào trực giác làm khoảng cách lớn hơn thay vì tạo gần gũi.",
+    "distilledWisdom": "Tình cảm sáng rõ khi điều bạn tin vẫn chừa chỗ cho sự thật của người kia."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mới gần nhau, đừng vội gọi tên tất cả",
+      "interpretation": "Ở giai đoạn đầu, vài cử chỉ ấm áp hoặc một cuộc trò chuyện sâu chưa đủ cho biết hai người mong muốn điều giống nhau. Gán ý nghĩa quá sớm dễ khiến bạn nghe mọi tín hiệu theo điều mình hy vọng. Sự cẩn trọng là cho nhau thời gian, hỏi rõ và tôn trọng điều chưa thể kết luận."
+    },
+    {
+      "position": 2,
+      "title": "Nói thật để cả hai cùng hiểu mối quan hệ",
+      "interpretation": "Một cuộc nói chuyện sáng rõ không nhằm buộc người kia thừa nhận bạn đúng. Nó gọi đúng mong đợi, ranh giới và điều mỗi người sẵn lòng cam kết, rồi để lời đáp có giá trị thật. Hiểu biết giúp hai người lựa chọn tự nguyện; nó không phải công cụ để một bên dẫn câu chuyện đến kết quả đã muốn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng giữ một giai đoạn tình cảm đã qua",
+      "interpretation": "Sự gần gũi, cách quan tâm hoặc mức cam kết có thể đổi theo thời gian. Chỉ tiếc những ngày tốt đẹp dễ khiến bạn gây áp lực để người kia trở lại như trước, hoặc bỏ qua giá trị vẫn còn giữa hai người. Nhìn nhận sự thay đổi giúp mối quan hệ được hiểu trong hiện tại, không bị xét bằng ký ức."
+    },
+    {
+      "position": 4,
+      "title": "Cảm xúc bùng mạnh chưa phải nền cam kết",
+      "interpretation": "Một lần rung động dữ dội, tái hợp bất ngờ hoặc lời hứa lớn có thể khiến hai người tiến nhanh hơn mức hiểu biết thật. Nếu cường độ thay cho sự tin cậy, sức nóng ban đầu dễ làm ranh giới bị bỏ qua. Tình cảm cần được nuôi bằng hành động nhất quán, không bằng việc giữ mãi một khoảnh khắc bùng sáng."
+    },
+    {
+      "position": 5,
+      "title": "Biết lo cho điều mình đang cùng xây",
+      "interpretation": "Băn khoăn về một mối quan hệ có thể là dấu hiệu bạn nhận ra lời nói và lựa chọn của mình tác động đến người khác. Nỗi lo trở nên có trách nhiệm khi dẫn đến đối thoại, tự xét và điều chỉnh điều đã cam kết. Nó trở thành kiểm soát khi bạn dùng sợ mất nhau để quyết định thay phần của người kia."
+    },
+    {
+      "position": 6,
+      "title": "Gọi đúng hành vi gây hại, đừng kết tội cả con người",
+      "interpretation": "Khi lòng tin bị tổn hại, cần nói rõ lời nói, hành động hoặc kiểu ứng xử nào phải chấm dứt và ranh giới nào cần được bảo vệ. Quy lỗi cho bạn bè, người thân hoặc hoàn cảnh có thể che nguyên nhân thực. Sự sáng suốt phân biệt điều cần ngăn với điều không nên bị kéo vào xung đột."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "2.0"
+  }
+}

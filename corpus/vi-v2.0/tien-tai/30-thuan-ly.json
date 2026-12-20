@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhìn rõ tiền bạc bằng nghĩa vụ và giá trị thật",
+    "coreMeaning": "Hiểu biết về tiền chỉ có giá trị khi bám vào thu nhập thật, nghĩa vụ rõ và công sức tạo ra giá trị có người cần. Một con số sáng sủa hoặc lời giải thích thuyết phục chưa đủ chứng minh nền tài chính vững. Sự sáng suốt nằm ở khả năng nhìn cả điều đang nuôi nguồn thu lẫn phần đang âm thầm làm quyền xoay xở hẹp lại.",
+    "shadow": "Khi tin mình đã hiểu cách tiền vận hành, bạn dễ chỉ chú ý dữ kiện củng cố kỳ vọng. Thu nhập tốt trong một giai đoạn có thể bị dùng để hợp thức hóa chi phí, nghĩa vụ hoặc quy mô vượt sức. Lý lẽ càng sắc bén càng nguy hiểm nếu nó chỉ giúp bạn bảo vệ một niềm tin chưa được kiểm chứng.",
+    "distilledWisdom": "Một lựa chọn tiền bạc sáng rõ phải đứng vững trước cả dữ kiện không thuận ý."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nguồn thu mới cần được hiểu trước khi dựa vào",
+      "interpretation": "Khi mới có một cách kiếm tiền hoặc thỏa thuận tài chính, số tiền dự kiến chưa nói hết chi phí, thời điểm nhận và nghĩa vụ kèm theo. Vội xem nó là nền ổn định dễ làm những cam kết khác chạy trước thực tế. Cần đọc rõ điều kiện và giữ sự khiêm nhường với phần mình chưa biết."
+    },
+    {
+      "position": 2,
+      "title": "Làm rõ con số để cùng quyết định đúng",
+      "interpretation": "Thông tin tiền bạc hữu ích khi người cùng chịu trách nhiệm có thể hiểu nguồn thu, khoản phải trả và giới hạn hiện có. Dùng con số để gây ấn tượng hoặc giành phần đúng chỉ che thêm điểm mù. Sự minh bạch tạo căn cứ phân chia nghĩa vụ và bảo vệ khả năng xoay xở tốt hơn lời khẳng định tự tin."
+    },
+    {
+      "position": 3,
+      "title": "Chấp nhận khi một nguồn thu đã đổi thời",
+      "interpretation": "Một cách tạo thu nhập từng hiệu quả có thể giảm giá trị khi nhu cầu, năng lực hoặc hoàn cảnh thay đổi. Tiếc thời kỳ thuận lợi dễ khiến bạn tiếp tục gánh chi phí chỉ để giữ hình ảnh cũ. Nhìn đúng giới hạn hiện tại giúp phần nguồn lực còn lại được dùng cho nghĩa vụ thiết yếu và hướng tạo giá trị phù hợp hơn."
+    },
+    {
+      "position": 4,
+      "title": "Tiền đến nhanh không nuôi được mở rộng nóng",
+      "interpretation": "Một đợt thu nhập tăng mạnh dễ khiến chi tiêu, quy mô làm ăn hoặc nghĩa vụ dài hạn cùng phình lên. Nếu nền tạo thu chưa được kiểm chứng qua thời gian, sức nóng ấy có thể lấy mất phần đệm cần thiết. Thành quả bền cần nhịp sử dụng tiền tương xứng, không phải phản ứng lập tức trước một con số đẹp."
+    },
+    {
+      "position": 5,
+      "title": "Nỗi lo đúng chỗ bảo vệ khả năng xoay xở",
+      "interpretation": "Lo về một nghĩa vụ sắp tới có ích khi nó dẫn bạn đến việc đối chiếu số tiền, thời hạn, người cùng gánh và phần thiết yếu phải giữ. Nó không có ích nếu chỉ khiến bạn né xem con số hoặc cắt bỏ mọi khoản trong hoảng sợ. Trách nhiệm bắt đầu từ việc làm điều đáng lo trở nên cụ thể."
+    },
+    {
+      "position": 6,
+      "title": "Chặn đúng nguồn thất thoát, giữ phần thiết yếu",
+      "interpretation": "Khi tiền đang mất đi vì một cách vận hành sai, cần xác định khoản nào, quyết định nào và trách nhiệm nào tạo ra vấn đề. Cắt đồng loạt có thể làm suy yếu chính phần đang tạo thu hoặc thực hiện nghĩa vụ cần thiết. Sự sáng rõ nằm ở việc loại bỏ nguyên nhân gây hại mà không trừng phạt mọi nhu cầu còn lại."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "2.0"
+  }
+}

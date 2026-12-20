@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dùng hiểu biết để làm rõ công việc, không giữ thể diện",
+    "coreMeaning": "Năng lực nghề nghiệp chỉ phát huy lâu dài khi được đặt trên sự thật, tiêu chuẩn rõ và trách nhiệm có thể kiểm chứng. Hiểu sâu một vấn đề giúp bạn soi ra điều cần sửa, nhưng không trao quyền xem ý kiến của mình là kết luận cuối cùng. Uy tín được giữ khi hiểu biết làm công việc sáng rõ hơn và giúp người liên quan cùng hành động đúng.",
+    "shadow": "Biết nhiều dễ khiến bạn bảo vệ cách nhìn đã đem lại vị thế cho mình. Bạn có thể chọn dữ kiện có lợi, dùng thuật ngữ để lấn át phản biện hoặc coi người chưa đồng ý là thiếu năng lực. Khi tri thức phục vụ thể diện, sai lệch trong công việc càng khó được gọi đúng tên.",
+    "distilledWisdom": "Hiểu biết đáng tin làm sự thật rõ hơn, kể cả khi sự thật buộc bạn sửa mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mới nhận việc, đừng vội tỏ ra đã hiểu",
+      "interpretation": "Một vai trò mới thường có những quan hệ, tiêu chuẩn và lịch sử mà kết quả bề mặt chưa nói hết. Khẳng định giải pháp quá sớm dễ làm bạn bỏ qua người nắm thông tin quan trọng. Sự cẩn trọng ban đầu nằm ở việc hỏi rõ, quan sát cách công việc vận hành và để bằng chứng sửa lại nhận định đầu tiên."
+    },
+    {
+      "position": 2,
+      "title": "Dùng chuyên môn để mọi người cùng thấy rõ",
+      "interpretation": "Khi đã hiểu vấn đề, hãy trình bày dữ kiện, tiêu chuẩn và hệ quả theo cách người liên quan có thể kiểm tra. Chuyên môn có giá trị khi giúp quyết định chung bớt mơ hồ, không phải khi khiến người nói luôn thắng tranh luận. Sự sáng rõ tạo tín nhiệm bền hơn việc liên tục chứng minh mình đúng."
+    },
+    {
+      "position": 3,
+      "title": "Chấp nhận khi một chặng nghề đã đổi khác",
+      "interpretation": "Một vai trò, vị thế hoặc cách làm từng phù hợp có thể không còn giữ nguyên giá trị khi hoàn cảnh đổi. Chỉ tiếc thời kỳ mình được trọng dụng dễ khiến bạn xem nhẹ năng lực và đóng góp vẫn còn. Nhìn thẳng giới hạn của chặng hiện tại giúp bạn chọn cách làm có ý nghĩa thay vì sống bằng thành tựu cũ."
+    },
+    {
+      "position": 4,
+      "title": "Nổi bật quá nhanh dễ làm hỏng cơ hội",
+      "interpretation": "Một sáng kiến tốt hoặc lần được chú ý bất ngờ dễ kéo bạn vào lời hứa lớn hơn khả năng thực hiện. Nếu thúc tiến độ, mở phạm vi hoặc giành quyền quyết định chỉ để giữ đà, cơ hội có thể biến thành mất tín nhiệm. Giá trị nghề nghiệp cần được nuôi bằng kết quả đều, không bằng một lần bùng sáng."
+    },
+    {
+      "position": 5,
+      "title": "Biết lo trước khi nhận trách nhiệm lớn",
+      "interpretation": "Trước một quyết định ảnh hưởng đến công việc của nhiều người, sự lo lắng có trách nhiệm giúp bạn xem lại dữ kiện, năng lực và phần hậu quả mình phải gánh. Nó khác với sợ hãi làm tê liệt quyết định. Người đáng tin không giả vờ chắc chắn; họ dùng điều còn băn khoăn để chuẩn bị kỹ hơn."
+    },
+    {
+      "position": 6,
+      "title": "Xử lý đúng sai phạm, đừng tìm người chịu thay",
+      "interpretation": "Khi công việc có sai phạm, cần tách nguyên nhân gốc, quyết định liên quan và phần trách nhiệm thực tế của từng người. Kỷ luật rộng tay hoặc quy lỗi theo vị trí dễ làm người không liên quan chịu hậu quả, trong khi cơ chế gây hại vẫn còn. Sự sáng suốt bảo vệ cả tiêu chuẩn chung lẫn người làm đúng."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "2.0"
+  }
+}

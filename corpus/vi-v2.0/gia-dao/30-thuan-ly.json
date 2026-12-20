@@ -1,0 +1,51 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Làm rõ việc nhà mà không áp đặt cách nhìn",
+    "coreMeaning": "Hiểu chuyện trong nhà cần dựa vào tiếng nói của người chịu ảnh hưởng, trách nhiệm được thực hiện và nếp sống thực tế. Một người nhìn ra vấn đề chưa có nghĩa đã hiểu hết mọi phía. Sự sáng rõ có ích khi giúp gia đình gọi đúng việc cần giải quyết, chia lại phần phải gánh và bảo vệ điều chung mà không tước quyền tự quyết của nhau.",
+    "shadow": "Người thường đứng ra lo việc dễ tin rằng mình hiểu điều tốt nhất cho cả nhà. Từ đó, lời khuyên thành phán xét, quan tâm thành quyết định thay và một câu chuyện quen thuộc được dùng để giải thích mọi người. Gia đình mất khả năng nói thật khi chỉ một cách nhìn được phép gọi là đúng.",
+    "distilledWisdom": "Nhìn rõ việc nhà là để trách nhiệm đúng chỗ, không để một người đúng hết."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chuyện mới phát sinh, khoan đứng về một phía",
+      "interpretation": "Khi trong nhà vừa có xáo trộn, lời kể đầu tiên thường chưa chứa đủ lịch sử, tác động và phần trách nhiệm của mọi người. Vội phân xử dễ làm người chưa được nghe thấy bị đẩy xa hơn. Cần hỏi rõ điều đã xảy ra, ai chịu ảnh hưởng và việc gì thực sự cần xử lý trước."
+    },
+    {
+      "position": 2,
+      "title": "Nói rõ trách nhiệm để cả nhà cùng hiểu",
+      "interpretation": "Một việc chung trở nên dễ giải quyết hơn khi thời gian, phần việc và giới hạn của từng người được nói bằng điều cụ thể. Dùng lý lẽ để thắng cuộc tranh luận chỉ làm nếp cũ tiếp tục dưới vẻ hợp lý. Sự sáng rõ giúp người thân biết mình phải làm gì và có quyền góp tiếng nói ở đâu."
+    },
+    {
+      "position": 3,
+      "title": "Chấp nhận khi vai trò trong nhà đã đổi",
+      "interpretation": "Người từng cần được chăm sóc có thể đã đủ sức tự quyết, còn người từng gánh chính có thể không giữ được nhịp cũ. Tiếc nếp nhà trước đây dễ khiến sự bảo bọc thành cản trở hoặc trách nhiệm thành mặc định. Nhìn đúng giai đoạn hiện tại giúp tình thân tiếp tục mà vai trò không bị đóng cứng."
+    },
+    {
+      "position": 4,
+      "title": "Đừng thay cả nếp nhà trong một cơn nóng",
+      "interpretation": "Một cuộc tranh cãi hoặc phát hiện bất ngờ dễ kéo theo quyết định đổi quy tắc, chuyển trách nhiệm hay cắt liên hệ ngay lập tức. Sức ép có thể làm ý định đúng được thực hiện theo cách gây thêm tổn thương. Thay đổi bền cần thời gian để người liên quan hiểu tác động và cùng tạo nếp mới."
+    },
+    {
+      "position": 5,
+      "title": "Lo trước để không dồn gánh nặng cho nhau",
+      "interpretation": "Băn khoăn về một việc lớn trong nhà là có trách nhiệm khi nó dẫn đến việc tính trước thời gian, công sức và người sẽ chịu ảnh hưởng. Nó không còn sáng suốt nếu một người giữ hết quyền quyết định vì sợ người khác làm không đúng. Biết lo phải đi cùng chia sẻ thông tin và trách nhiệm."
+    },
+    {
+      "position": 6,
+      "title": "Sửa đúng nếp gây hại, bảo vệ người không liên quan",
+      "interpretation": "Khi một vấn đề kéo dài, cần nhận diện hành vi, quy ước hoặc cách phân việc nào đang tạo bất công. Trừng phạt cả nhà, kéo chuyện cũ của người khác vào hoặc chọn một người làm nơi nhận lỗi không chữa được gốc. Sự sáng rõ đặt giới hạn đúng chỗ và giữ người vô can khỏi hậu quả lan rộng."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.json",
+    "reflectionQuestionId": 30,
+    "editorialVersion": "2.0"
+  }
+}
