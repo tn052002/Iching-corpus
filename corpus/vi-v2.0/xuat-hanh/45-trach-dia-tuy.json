@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đi cùng nhau trên một hành trình có trách nhiệm",
+    "coreMeaning": "Một chuyến đi, lần chuyển chỗ ở hoặc khởi đầu tại nơi mới thường dễ hơn khi có người cùng đi, đầu mối tại điểm đến và nguồn lực được chia sẻ. Cùng một lộ trình chưa đủ tạo thành đồng hành; mọi người còn cần hiểu ai lo phần nào và giới hạn của nhau ở đâu. Kế hoạch dự phòng giữ lòng tin khi lịch trình, chỗ ở hoặc điều kiện tại nơi đến thay đổi.",
+    "shadow": "Một nhóm đông, người dẫn đường tự tin hoặc điểm đến hấp dẫn có thể tạo cảm giác mọi việc đã được bảo đảm. Nếu thông tin chỉ nằm ở một người và trách nhiệm chưa được chia, sự tụ hội khiến người đi theo lệ thuộc hơn thay vì chủ động ở nơi mới.",
+    "distilledWisdom": "Bạn đồng hành đáng tin chia sẻ cả thông tin, trách nhiệm và quyền thay đổi kế hoạch."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để lời truyền miệng làm chuyến đi chao đảo",
+      "interpretation": "Bạn có thể muốn nhập nhóm hoặc đến một nơi mới nhưng dao động trước thông tin trái chiều và điều chưa được xác nhận. Hãy hỏi người chịu trách nhiệm về lịch trình, chỗ ở và phần mình phải lo. Trao đổi trực tiếp giúp phân biệt hiểu lầm nhỏ với điều kiện thật sự không phù hợp."
+    },
+    {
+      "position": 2,
+      "title": "Giữ hẹn nhỏ tạo nên người bạn đường tin cậy",
+      "interpretation": "Đến đúng lúc, chia sẻ thông tin cần thiết và hoàn thành phần chuẩn bị đã nhận là những dấu hiệu đơn giản của một người đồng hành tốt. Không cần lời cam kết lớn để tạo lòng tin. Cách xử lý các việc nhỏ cho thấy nhóm có thể phối hợp ra sao khi hành trình phát sinh thay đổi."
+    },
+    {
+      "position": 3,
+      "title": "Đi trong nhóm mà vẫn lạc lõng ở nơi mới",
+      "interpretation": "Bạn có thể cùng lịch trình với nhiều người nhưng nhu cầu, giới hạn hoặc tiếng nói của mình không đi vào bất kỳ quyết định nào. Đừng nhầm việc không đi một mình với việc được đồng hành. Cần làm rõ cách nhóm quyết định hoặc tìm một sắp xếp giúp bạn chủ động hơn."
+    },
+    {
+      "position": 4,
+      "title": "Người dẫn đường phải chịu trách nhiệm về hướng đi",
+      "interpretation": "Một người có thể thu hút cả nhóm bằng kinh nghiệm, sự tự tin hoặc lời hứa về điểm đến. Điều đáng xét là họ có chia sẻ thông tin, tính đến giới hạn của người đi cùng và chịu trách nhiệm cho quyết định chung hay không. Sự nhiệt tình của số đông không bảo đảm một sắp xếp phù hợp."
+    },
+    {
+      "position": 5,
+      "title": "Vai trò trưởng nhóm không tự tạo tin tưởng",
+      "interpretation": "Người giữ vé, lịch trình hoặc liên hệ tại nơi đến thường được làm theo vì nắm nhiều thông tin. Lòng tin chỉ đến khi họ minh bạch, giữ nguyên tắc và chấp nhận bất tiện để tôn trọng thỏa thuận chung. Quyền điều phối cần giúp mọi người chủ động hơn, không giữ họ trong phụ thuộc."
+    },
+    {
+      "position": 6,
+      "title": "Rời một nơi từng thuộc về mình vẫn gây buồn",
+      "interpretation": "Chia tay nơi ở, nhóm đồng hành hoặc cộng đồng tại điểm đến có thể đem lại mất mát thật. Bạn không cần hạ thấp gắn bó ấy để tiếp tục hành trình. Nói lời tạm biệt, hoàn tất nghĩa vụ và giữ điều đáng nhớ giúp nỗi buồn có chỗ mà không biến thành lý do phải ở lại."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "2.0"
+  }
+}

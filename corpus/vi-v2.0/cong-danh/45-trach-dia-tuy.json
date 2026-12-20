@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Quy tụ năng lực quanh một trách nhiệm chung",
+    "coreMeaning": "Một tập thể mạnh không chỉ có nhiều người giỏi mà còn biết mình đang cùng giải quyết việc gì, ai chịu trách nhiệm và tiêu chuẩn nào không được hạ thấp. Khi vai trò rõ và đóng góp được nhìn nhận công bằng, những năng lực khác nhau có thể bổ sung cho nhau. Lòng tin nghề nghiệp lớn lên từ cách mọi người cùng gánh kết quả, không từ số cuộc họp hay lời kêu gọi đồng lòng.",
+    "shadow": "Một người có sức hút, một chức danh lớn hoặc một mục tiêu được nhắc nhiều có thể tạo cảm giác cả đội đang cùng hướng. Nhưng nếu quyền quyết, nghĩa vụ và cách xử lý bất đồng vẫn mơ hồ, sự hưởng ứng chỉ che đi một tập thể chưa thật sự hình thành.",
+    "distilledWisdom": "Vai trò rõ và sự chuẩn bị giữ lòng tin không tan khi công việc đổi chiều."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng để lời bàn tán quyết định nơi bạn thuộc về",
+      "interpretation": "Bạn có thể muốn gia nhập một đội ngũ nhưng lại dao động trước lời đồn, tín hiệu trái chiều hoặc điều chưa hiểu. Hãy nhìn vào cách trách nhiệm được nói rõ và cách người trong cuộc đối xử với nhau. Một cuộc trao đổi chân thành đáng tin hơn sự phấn khích lẫn nghi ngờ từ bên ngoài."
+    },
+    {
+      "position": 2,
+      "title": "Uy tín bắt đầu từ những cam kết nhỏ được giữ",
+      "interpretation": "Không cần một màn thể hiện lớn để trở thành người đáng tin trong công việc. Giao đúng phần đã nhận, báo sớm khi có vướng mắc và có mặt lúc trách nhiệm cần được gánh tạo ra tín nhiệm thật. Những việc nhỏ lặp lại cho đồng nghiệp căn cứ để cùng bạn nhận việc lớn hơn."
+    },
+    {
+      "position": 3,
+      "title": "Có mặt trong đội chưa chắc đã có chỗ đứng",
+      "interpretation": "Bạn có thể dự đủ cuộc họp và làm nhiều phần việc nhưng vẫn không được nghe thấy hoặc không biết đóng góp của mình đi vào quyết định nào. Đừng nhầm sự hiện diện với sự thuộc về. Cần làm rõ vai trò, quyền lên tiếng và tiêu chí ghi nhận trước khi tiếp tục dồn sức."
+    },
+    {
+      "position": 4,
+      "title": "Khả năng quy tụ phải phục vụ công việc chính đáng",
+      "interpretation": "Một người có thể khiến đồng nghiệp đi theo nhờ quyền hạn, tài ăn nói hoặc lời hứa thăng tiến. Điều đáng xét là các quyết định sau đó có làm chất lượng chung tốt hơn và phân trách nhiệm công bằng hay không. Sự hưởng ứng đông không miễn cho người dẫn dắt khỏi trách nhiệm về hướng đi."
+    },
+    {
+      "position": 5,
+      "title": "Chức danh tạo quyền hạn, không tự tạo lòng tin",
+      "interpretation": "Người giữ vị trí cao thường nhận được sự đồng ý trước khi biết đó là tin tưởng hay chỉ là tuân lệnh. Lòng tin hình thành khi tiêu chuẩn được áp dụng nhất quán, kể cả lúc người có quyền phải nhận phần khó hoặc từ bỏ lợi thế riêng. Vị thế chỉ mở cơ hội để chứng minh điều ấy."
+    },
+    {
+      "position": 6,
+      "title": "Rời một tập thể vẫn cần một cuộc chia tay tử tế",
+      "interpretation": "Kết thúc một vai trò hoặc rời đội ngũ từng gắn bó có thể để lại hụt hẫng thật. Không cần phủ nhận cảm xúc để tỏ ra chuyên nghiệp. Hãy nói điều cần nói, hoàn tất bàn giao và giữ sự tôn trọng với phần đường đã chung, thay vì biến nỗi buồn thành trách móc."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "2.0"
+  }
+}

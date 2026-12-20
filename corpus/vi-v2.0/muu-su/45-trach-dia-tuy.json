@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "muu-su",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tập hợp người và nguồn lực quanh mục đích thật",
+    "coreMeaning": "Một dự định lớn lên khi đúng người, thông tin và nguồn lực được tập hợp quanh vấn đề cần giải quyết. Số người hưởng ứng chỉ trở thành sức mạnh khi vai trò, quyền quyết và phần trách nhiệm nối được với mục tiêu chung. Cần chuẩn bị cả cách xử lý bất đồng và phương án khi điều kiện đổi, để lòng tin không phụ thuộc hoàn toàn vào khí thế hoặc một cá nhân.",
+    "shadow": "Một người thuyết phục hoặc lời hứa hấp dẫn có thể kéo nhiều người vào kế hoạch trước khi mục tiêu thật sự thống nhất. Nếu mọi người chỉ đồng ý với người dẫn đầu mà không cùng gánh việc và hậu quả, đám đông sẽ làm dự định nặng hơn chứ không mạnh hơn.",
+    "distilledWisdom": "Kế hoạch chung chỉ mạnh khi quyền quyết đi cùng trách nhiệm và phương án dự phòng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Làm rõ mục đích trước khi lời bàn chia hướng",
+      "interpretation": "Những người mới tập hợp dễ vừa hào hứng vừa dao động theo ý kiến ngoài cuộc hoặc điều chưa được giải thích. Cần nói rõ vấn đề, điều kiện tham gia và giới hạn cam kết với chính người liên quan. Sự chân thành ở đầu dự định ngăn hiểu lầm nhỏ biến thành các nhóm kéo ngược nhau."
+    },
+    {
+      "position": 2,
+      "title": "Việc nhỏ hoàn thành tạo niềm tin để cùng làm",
+      "interpretation": "Không cần khởi đầu bằng kế hoạch đồ sộ để chứng minh khả năng phối hợp. Một phần việc rõ, được giao đúng người và hoàn tất như đã hứa cho thấy cách cả nhóm chịu trách nhiệm. Kết quả nhỏ nhưng thật tạo nền tốt hơn những buổi kêu gọi lớn chưa đi qua thực hiện."
+    },
+    {
+      "position": 3,
+      "title": "Tham gia dự định nhưng không có vai trò thật",
+      "interpretation": "Bạn có thể dành nhiều công sức cho một kế hoạch mà vẫn không biết ý kiến của mình ảnh hưởng tới đâu hoặc phần đóng góp được dùng thế nào. Cảm giác đứng ngoài giữa nhóm là dấu hiệu cấu trúc chưa rõ. Hãy xác định vai trò, quyền lên tiếng và tiêu chí ghi nhận trước khi cam kết thêm."
+    },
+    {
+      "position": 4,
+      "title": "Người quy tụ phải chịu trách nhiệm về hướng đi",
+      "interpretation": "Một người có thể tập hợp cộng sự bằng uy tín, quyền lực hoặc lợi ích được hứa hẹn. Khả năng ấy chỉ chính đáng khi kế hoạch phục vụ mục tiêu đã nói và không đẩy hậu quả sang người ít quyền hơn. Số người đi theo không tự chứng minh rằng người dẫn dắt đang chọn đúng."
+    },
+    {
+      "position": 5,
+      "title": "Quyền quyết định không thay được lòng tin",
+      "interpretation": "Người đứng đầu thường nhận được sự đồng ý vì họ có quyền phân việc và nguồn lực. Lòng tin chỉ hình thành khi tiêu chí được áp dụng nhất quán, kể cả lúc họ phải cắt bỏ ý tưởng mình thích hoặc nhận phần trách nhiệm bất lợi. Một kế hoạch không bền nếu mọi người chỉ dám thuận theo."
+    },
+    {
+      "position": 6,
+      "title": "Một dự định tan đi vẫn đáng được tiếc nuối",
+      "interpretation": "Khi nhóm giải tán hoặc kế hoạch không còn tiếp tục, nỗi buồn không có nghĩa mọi công sức đều vô ích. Hãy thừa nhận điều đã mất, chốt trách nhiệm và lưu lại phần học được mà không dùng cảm xúc để níu người khác. Một kết thúc tử tế bảo toàn lòng tin cho những lần hợp tác sau."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "2.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "number": 45,
+  "name": "Trạch Địa Tụy",
+  "shortName": "Tụy",
+  "chineseName": "萃",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Góp nguồn lực chỉ khi trách nhiệm cũng được góp",
+    "coreMeaning": "Nhiều người có thể cùng tạo thu nhập, chia chi phí hoặc gom nguồn lực cho một việc lớn hơn khả năng riêng lẻ. Sức mạnh ấy chỉ bền khi số liệu được nhìn thấy, phần hưởng đi cùng phần gánh và quyền quyết không tập trung mơ hồ vào một người. Lòng tin về tiền bạc cần quy tắc đủ rõ để còn đứng vững khi nguồn tiền, nhu cầu hoặc hoàn cảnh thay đổi.",
+    "shadow": "Tiền và lời hứa lợi ích có thể kéo nhiều người lại rất nhanh. Nhưng số người tham gia không chứng minh rằng nghĩa vụ đã công bằng hay mục đích đã thật sự chung. Khi chỉ một người hiểu dòng tiền, sự tụ hội dễ biến thành phụ thuộc.",
+    "distilledWisdom": "Sổ sách, giới hạn và phương án dự phòng giữ lòng tin khi tiền bạc đổi nhịp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng góp tiền theo sự tin tưởng đang dao động",
+      "interpretation": "Một thỏa thuận chung dễ làm bạn vừa muốn tham gia vừa lo lắng khi nghe các lời giải thích trái chiều. Trước khi nhận nghĩa vụ, cần biết tiền đi đâu, ai được quyền quyết và cách rút khỏi cam kết. Sự minh bạch trực tiếp đáng tin hơn lời trấn an hoặc bàn tán quanh cuộc."
+    },
+    {
+      "position": 2,
+      "title": "Giao dịch nhỏ cho thấy ai thật sự giữ lời",
+      "interpretation": "Lòng tin tiền bạc không cần bắt đầu bằng một khoản lớn. Việc ghi nhận đầy đủ, thanh toán đúng phần, báo rõ thay đổi và thực hiện nghĩa vụ nhỏ cho thấy cách một người xử lý lợi ích chung. Sự nhất quán ấy có giá trị hơn một lời hứa hào phóng chưa từng được kiểm chứng."
+    },
+    {
+      "position": 3,
+      "title": "Có phần đóng góp nhưng không có tiếng nói",
+      "interpretation": "Bạn có thể bỏ tiền, công sức hoặc nguồn thu vào việc chung nhưng vẫn không được tiếp cận số liệu hay tham gia quyết định liên quan đến phần mình gánh. Cảm giác lạc lõng ấy báo rằng cơ chế chia sẻ đang thiếu. Cần làm rõ quyền lợi, nghĩa vụ và quyền quyết trước khi đóng góp thêm."
+    },
+    {
+      "position": 4,
+      "title": "Người quy tụ tiền phải chịu trách nhiệm về cách dùng",
+      "interpretation": "Uy tín, quyền hạn hoặc lời hứa lợi ích có thể khiến nhiều người giao nguồn lực cho một người tổ chức. Điều cần xem không phải đám đông lớn đến đâu, mà tiền được phân bổ có đúng mục đích, số liệu có kiểm chứng được và người quyết định có cùng gánh hậu quả hay không."
+    },
+    {
+      "position": 5,
+      "title": "Quyền giữ tiền không đồng nghĩa được tin cậy",
+      "interpretation": "Người đứng tên, giữ sổ hoặc có tiếng nói cuối cùng dễ nhận được sự thuận theo vì vị trí của họ. Lòng tin thật chỉ đến khi cùng một quy tắc được áp dụng cho mọi người, kể cả lúc người có quyền phải chịu phần thiệt. Đặc quyền âm thầm sẽ làm việc chung rạn từ bên trong."
+    },
+    {
+      "position": 6,
+      "title": "Khép việc tiền chung mà không phủ nhận gắn bó",
+      "interpretation": "Kết thúc một nguồn thu chung hoặc chia tay người từng cùng gây dựng có thể để lại buồn tiếc. Cảm xúc ấy cần được thừa nhận, nhưng không thay cho việc chốt số liệu, nghĩa vụ và phần còn lại. Một kết thúc minh bạch giữ được phẩm giá của quan hệ dù cách kiếm tiền chung không còn."
+    }
+  ],
+  "source": {
+    "file": "45-trach-dia-tuy.json",
+    "reflectionQuestionId": 45,
+    "editorialVersion": "2.0"
+  }
+}
