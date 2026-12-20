@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đường nghề bị chặn, xem lại cách tiến trước khi cố thêm",
+    "coreMeaning": "Khi một vai trò, dự án hoặc hướng nghề liên tục vướng ở cùng một điểm, điều cần xem lại không chỉ là mức cố gắng. Quyền hạn, năng lực, cách phối hợp hoặc sự hỗ trợ có thể chưa đủ cho bước tiếp theo. Lùi về củng cố phần nền và chọn lại đường đi vẫn là tiến, nếu nó giúp bạn giữ uy tín và trở lại với sự chuẩn bị chắc hơn.",
+    "shadow": "Nhu cầu chứng minh năng lực dễ khiến bạn ôm một công việc đã mất điều kiện thành công, giấu phần mình chưa biết hoặc từ chối phản biện. Càng dồn sức để bảo vệ lựa chọn cũ, bạn càng tiêu hao thời gian và lòng tin mà không tháo được điểm nghẽn.",
+    "distilledWisdom": "Kiên trì có giá trị khi cách đi còn cơ sở, không phải khi chỉ còn thể diện."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Rủi ro đã rõ, đừng nhận việc để chứng minh mình",
+      "interpretation": "Một trách nhiệm thiếu quyền quyết định, nguồn lực hoặc tiêu chuẩn rõ ràng dễ biến tham vọng thành cái bẫy uy tín. Dừng trước khi nhận lời không phải nhút nhát. Đó là phân biệt cơ hội phát triển với một vị trí buộc bạn chịu trách nhiệm cho điều mình không thể kiểm soát."
+    },
+    {
+      "position": 2,
+      "title": "Việc khó đáng gánh vẫn cần giới hạn trách nhiệm",
+      "interpretation": "Có lúc bạn phải đi qua một giai đoạn nặng nề vì trách nhiệm với tập thể hoặc người mình phục vụ. Sự tận tâm không đòi bạn nhận hết mọi phần việc. Làm rõ quyền hạn, nguồn lực và điều không thuộc trách nhiệm của mình giúp nỗ lực phục vụ công việc thay vì nuôi một hệ thống lệch lạc."
+    },
+    {
+      "position": 3,
+      "title": "Quay về làm chắc phần việc cốt lõi",
+      "interpretation": "Khi tiến xa hơn chỉ làm lộ thêm thiếu sót, trở lại với tay nghề, cam kết và trách nhiệm đang bỏ ngỏ là lựa chọn thực tế. Hoàn tất điều căn bản giúp bạn lấy lại độ tin cậy và nhận ra mình cần bồi đắp gì trước khi theo đuổi vai trò lớn hơn."
+    },
+    {
+      "position": 4,
+      "title": "Vướng giữa nhiều vai trò, cần kết nối đúng đầu mối",
+      "interpretation": "Nếu công việc mắc kẹt vì nhiều bộ phận giữ các phần quyết định khác nhau, tự làm thêm phần của mình không đủ. Kết nối người có thẩm quyền, nói rõ điểm phụ thuộc và thống nhất trách nhiệm bàn giao. Phối hợp nghề nghiệp tháo nghẽn bằng sự rõ ràng; đi vòng qua người liên quan chỉ làm uy tín suy giảm."
+    },
+    {
+      "position": 5,
+      "title": "Giữa việc khó, chữ tín gọi được người đồng hành",
+      "interpretation": "Khi trở ngại lớn xuất hiện, chức danh không đủ khiến người khác cùng gánh trách nhiệm. Họ nhìn vào việc bạn nói thật về khó khăn, chia quyền công bằng và giữ cam kết dưới áp lực. Phẩm chất ấy tạo ra sự hợp tác tự nguyện mà mệnh lệnh đơn thuần không thể thay thế."
+    },
+    {
+      "position": 6,
+      "title": "Đổi đường nghề khi hướng cũ đã hết cơ sở",
+      "interpretation": "Một hướng đi từng hợp lý có thể không còn phù hợp với năng lực, giá trị hoặc hoàn cảnh hiện tại. Quay lại mục tiêu cốt lõi và tìm góc nhìn từ người có kinh nghiệm giúp bạn tách điều đáng giữ khỏi cách làm đã bế tắc. Đổi hướng không xóa bỏ công sức đã có."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "2.0"
+  }
+}

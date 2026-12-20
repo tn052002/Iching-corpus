@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Đường đi bị chặn, đổi lộ trình trước khi cố vượt",
+    "coreMeaning": "Khi một chuyến đi, việc chuyển chỗ ở hoặc quá trình hòa nhập liên tục gặp trở ngại, cần xem lại lộ trình, nguồn lực, nghĩa vụ ở nơi cũ và sự hỗ trợ tại nơi đến. Trì hoãn, quay lại hoặc chọn một điểm đến khác vẫn có thể phục vụ mục tiêu ban đầu. Tiến xa không quan trọng bằng còn đủ khả năng tự chủ khi hoàn cảnh đổi khác.",
+    "shadow": "Đã chuẩn bị nhiều dễ khiến bạn bám vào hành trình chỉ để chứng minh lựa chọn của mình đúng. Bạn có thể xem nhẹ thông tin mới, bỏ qua giới hạn của người đi cùng hoặc tiếp tục tới một nơi không còn phù hợp. Quãng đường đã đi không bảo đảm phần đường phía trước đáng đi tiếp.",
+    "distilledWisdom": "Đích đến đáng giữ không buộc bạn cố chấp với một lộ trình đã bị chặn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở ngại đã rõ, khoan khởi hành để chứng minh mình",
+      "interpretation": "Khi lộ trình, chỗ ở, nghĩa vụ hoặc khả năng tự xoay xở còn một lỗ hổng rõ ràng, lên đường sớm chỉ chuyển rắc rối sang nơi xa hơn. Dừng để thu xếp điều thiết yếu là sáng suốt. Can đảm không nằm ở việc đi bằng mọi giá."
+    },
+    {
+      "position": 2,
+      "title": "Chuyến đi vì trách nhiệm vẫn cần giới hạn rõ",
+      "interpretation": "Có hành trình không thể né vì công việc chung, người thân hoặc cam kết đã nhận. Nhưng trách nhiệm không đòi bạn xem nhẹ khả năng của mình và người đi cùng. Làm rõ phần phải thực hiện, sự hỗ trợ và điều kiện có thể thay đổi giúp chuyến đi không biến thành hy sinh thiếu giới hạn."
+    },
+    {
+      "position": 3,
+      "title": "Quay lại thu xếp điều còn bỏ ngỏ",
+      "interpretation": "Khi đi tiếp chỉ làm nghĩa vụ, chỗ ở hoặc nguồn lực thêm rối, trở lại nơi xuất phát có thể là lựa chọn đúng. Hoàn tất điều còn dang dở và chuẩn bị lại giúp bạn lấy lại khả năng tự chủ. Quay về đúng lúc không phủ nhận mục tiêu đi xa."
+    },
+    {
+      "position": 4,
+      "title": "Ở nơi lạ, tìm người hiểu đường và nếp sống",
+      "interpretation": "Một trở ngại về lộ trình hoặc hòa nhập không phải lúc nào cũng giải được bằng kinh nghiệm từ nơi cũ. Người am hiểu địa phương, người cùng hành trình hoặc cộng đồng phù hợp có thể cho bạn thông tin còn thiếu. Hỗ trợ tốt giúp bạn tự quyết sáng hơn, không khiến bạn lệ thuộc thêm."
+    },
+    {
+      "position": 5,
+      "title": "Hành trình khó thử rõ người biết đồng hành",
+      "interpretation": "Khi việc di chuyển hoặc ổn định nơi mới trở nên khó khăn, người đáng tin là người chia đúng phần trách nhiệm, báo thật điều họ biết và giữ lời dưới áp lực. Sự đồng hành ấy giúp cả nhóm phối hợp mà không cần một người kéo tất cả. Hoàn cảnh khó làm lộ chất lượng của cam kết."
+    },
+    {
+      "position": 6,
+      "title": "Đổi điểm đến khi đường cũ không còn phù hợp",
+      "interpretation": "Một nơi từng được chọn có thể không còn đáp ứng mục tiêu và điều kiện hiện tại. Quay lại xác định lý do mình rời đi, đồng thời hỏi người có hiểu biết thực tế, giúp bạn cân nhắc lộ trình khác. Thay điểm đến hoặc trở về không làm mất giá trị của phần đường đã trải qua."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "2.0"
+  }
+}

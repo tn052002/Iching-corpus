@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Học mãi không thông, quay lại tìm đúng chỗ hổng",
+    "coreMeaning": "Khi tiến bộ bị chặn, tăng số giờ học chưa chắc giải quyết được vấn đề. Kiến thức nền, phương pháp, mức thử thách hoặc phản hồi có thể chưa phù hợp với phần bạn đang muốn vượt qua. Quay lại củng cố khái niệm cốt lõi và nhờ người có năng lực chỉ ra điểm mù là một bước tiến thật, miễn là bạn dùng nó để đổi cách học.",
+    "shadow": "Sợ bị xem là kém dễ khiến bạn lặp mãi một phương pháp, giấu chỗ chưa hiểu hoặc lao vào bài khó để chứng minh khả năng. Càng dùng sự chăm chỉ bảo vệ hình ảnh, bạn càng dễ luyện sâu một lỗi cũ mà không tiến gần hơn tới hiểu biết.",
+    "distilledWisdom": "Bế tắc trong học tập thường cần đổi cách nhìn, không chỉ tăng thời gian."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa hiểu đề, đừng vội lao vào giải",
+      "interpretation": "Khi yêu cầu, khái niệm hoặc tiêu chuẩn đánh giá còn mơ hồ, bắt tay thật nhanh chỉ làm bạn quen với việc đoán. Dừng để xác định điều mình biết và phần chưa hiểu là hành động có trách nhiệm. Sự can đảm trong học tập không nằm ở việc luôn có câu trả lời ngay."
+    },
+    {
+      "position": 2,
+      "title": "Bài khó đáng làm vẫn cần giới hạn hợp lý",
+      "interpretation": "Có những phần học gian nan nhưng cần thiết cho mục tiêu bạn đã chọn. Kiên trì với chúng không có nghĩa học đến cạn sức hoặc từ chối mọi hỗ trợ. Chia độ khó, giữ nhịp luyện tập và nhận phản hồi giúp nỗ lực tạo ra hiểu biết thay vì chỉ tạo cảm giác mình đã chịu khó."
+    },
+    {
+      "position": 3,
+      "title": "Quay lại học chắc phần nền bị hổng",
+      "interpretation": "Nếu bài mới liên tục mắc ở cùng một điểm, vấn đề có thể nằm ở kiến thức trước đó chưa vững. Trở lại khái niệm căn bản, tự giải thích và luyện lại phần sai giúp bạn xây cầu cho bước tiếp. Học lại không xóa tiến bộ; nó sửa nền để tiến bộ không còn dựa vào may mắn."
+    },
+    {
+      "position": 4,
+      "title": "Chỗ không tự thấy cần phản hồi từ người khác",
+      "interpretation": "Tự học có giới hạn khi bạn không nhận ra mình đang hiểu sai ở đâu. Một người hướng dẫn, bạn học hoặc tiêu chuẩn kiểm tra rõ ràng có thể làm lộ điểm mù. Sự hỗ trợ tốt không làm thay bài; nó giúp bạn biết chính xác phần nào cần tự sửa."
+    },
+    {
+      "position": 5,
+      "title": "Người học đáng tin thu hút được bạn đồng hành",
+      "interpretation": "Khi đối diện một mục tiêu khó, người biết thừa nhận thiếu sót, chia sẻ điều đã hiểu và giữ cam kết học tập thường tìm được người muốn cùng tiến. Năng lực hợp tác không nằm ở việc tỏ ra giỏi nhất. Nó nằm ở cách bạn góp công và tôn trọng công sức của người học cùng."
+    },
+    {
+      "position": 6,
+      "title": "Đổi lộ trình học nhưng giữ mục tiêu cốt lõi",
+      "interpretation": "Một khóa học, phương pháp hoặc nhịp luyện tập không còn phù hợp không đồng nghĩa mục tiêu của bạn sai. Quay lại xác định năng lực cần đạt và hỏi ý kiến người hiểu con đường ấy giúp bạn chọn lại cách học. Từ bỏ phương tiện kém hiệu quả là bảo vệ mục tiêu, không phải bỏ cuộc."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "2.0"
+  }
+}

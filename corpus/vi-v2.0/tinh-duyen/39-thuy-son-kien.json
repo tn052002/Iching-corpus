@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "tinh-duyen",
+  "locale": "vi",
+  "editorial": {
+    "title": "Tình cảm bị ngăn trở, đừng dùng cố gắng thay cho đồng thuận",
+    "coreMeaning": "Khi hai người không thể tiến gần hơn bằng cách hiện tại, cần nhìn lại sự tự nguyện, mức tin cậy, điều mỗi người sẵn sàng gánh và sự hỗ trợ phù hợp. Lùi khỏi một cuộc giằng co có thể giúp cả hai nghe rõ nhu cầu thật. Quay về với ranh giới và sự thành thật không phá hỏng tình cảm; nó cho thấy mối quan hệ còn nền để tiếp tục hay không.",
+    "shadow": "Mong muốn giữ một người dễ biến kiên trì thành theo đuổi không ngừng, giải thích thay họ hoặc nhượng bộ đến mức bỏ mất chính mình. Càng cố làm mối quan hệ tiến theo ý muốn, bạn càng khó nhìn thấy khoảng cách đang đòi được tôn trọng.",
+    "distilledWisdom": "Tình cảm chỉ vượt được trở ngại khi cả hai còn tự nguyện cùng tìm đường."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khoảng cách đã rõ, đừng ép người kia tiến tới",
+      "interpretation": "Khi một người liên tục né tránh, chưa sẵn sàng hoặc đã nói rõ giới hạn, cố thêm không chứng minh tình cảm sâu sắc. Dừng gây sức ép bảo vệ phẩm giá của cả hai và giúp bạn nhìn vào điều đang thật sự xảy ra, thay vì chỉ nhìn vào điều mình mong muốn."
+    },
+    {
+      "position": 2,
+      "title": "Khó khăn chung không đòi một người chịu hết",
+      "interpretation": "Một mối gắn bó có lúc phải đi qua áp lực vì cam kết và trách nhiệm giữa hai người. Nhưng đồng hành khác với việc một người liên tục nhịn, cứu hoặc gánh hậu quả thay người kia. Khó khăn đáng cùng vượt phải có sự thành thật, đóng góp và giới hạn được tôn trọng từ cả hai phía."
+    },
+    {
+      "position": 3,
+      "title": "Quay về với điều hai người từng cam kết",
+      "interpretation": "Khi tranh cãi hoặc kỳ vọng kéo hai người quá xa, trở lại với lời đã nói, nhu cầu cốt lõi và trách nhiệm chưa làm có thể mở lại cuộc đối thoại. Quay về không phải giả vờ chưa từng tổn thương. Đó là xác định phần nền nào còn thật để quyết định bước tiếp theo."
+    },
+    {
+      "position": 4,
+      "title": "Bế tắc kéo dài cần một cách đối thoại khác",
+      "interpretation": "Nếu cùng một cuộc nói chuyện luôn kết thúc bằng im lặng hoặc công kích, chỉ nói nhiều hơn thường không đủ. Một không gian bình tĩnh hoặc người trung lập phù hợp có thể giúp hai bên nghe điều đã bị phòng vệ che lấp. Sự hỗ trợ không thay hai người quyết định, nhưng có thể làm rõ điều cần quyết định."
+    },
+    {
+      "position": 5,
+      "title": "Khó khăn cho thấy ai thực sự biết đồng hành",
+      "interpretation": "Sự gắn bó được nhận ra rõ nhất khi hoàn cảnh không thuận lợi. Người đáng tin không chỉ hứa ở lại, mà còn nói thật, giữ cam kết và chia phần trách nhiệm của mình. Chính cách hai người cư xử dưới áp lực cho biết tình cảm có đang trở thành chỗ dựa hai chiều hay không."
+    },
+    {
+      "position": 6,
+      "title": "Đổi cách yêu mà không phản bội điều chân thành",
+      "interpretation": "Có lúc giữ mãi cách tiếp cận cũ chỉ kéo dài giằng co. Trở lại với giá trị và giới hạn của mình, đồng thời lắng nghe góc nhìn sáng suốt bên ngoài, giúp bạn tách tình cảm chân thành khỏi nhu cầu phải đạt một kết cục nhất định. Đổi hướng vẫn có thể là cách giữ sự tôn trọng."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "2.0"
+  }
+}

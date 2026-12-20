@@ -1,0 +1,51 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "domain": "gia-dao",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nhà đang bế tắc, trở về phân lại trách nhiệm",
+    "coreMeaning": "Khi một việc trong nhà càng xử lý càng căng, cần nhìn lại nếp chung, vai trò, khả năng của từng người và nguồn hỗ trợ đang thiếu. Tạm dừng một quyết định hoặc quay về giải quyết trách nhiệm bị bỏ ngỏ có thể làm nền gia đình vững lại. Hòa khí không đến từ việc một người cố gánh hết, mà từ cách cả nhà cùng nhận phần của mình.",
+    "shadow": "Sợ gia đình rạn nứt dễ khiến bạn tiếp tục bao che, làm thay hoặc ép mọi người theo một cách duy nhất. Nỗ lực giữ yên bề mặt có thể nuôi sự phụ thuộc và bất mãn bên dưới. Một nếp nhà không được sửa bằng việc người có trách nhiệm nhất chịu thêm mãi.",
+    "distilledWisdom": "Quay về sửa phần trách nhiệm chung thường hữu ích hơn cố thắng một cuộc căng thẳng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chưa có tiếng nói chung, đừng ép quyết định lớn",
+      "interpretation": "Khi người liên quan chưa hiểu tác động hoặc chưa được nói phần mình, thúc một thay đổi chỉ làm sự chống đối sâu hơn. Dừng lại để làm rõ trách nhiệm và giới hạn không phải né việc. Đó là ngăn một quyết định gia đình trở thành mệnh lệnh của người mạnh tiếng nhất."
+    },
+    {
+      "position": 2,
+      "title": "Lo việc nhà không có nghĩa gánh thay mọi người",
+      "interpretation": "Có những giai đoạn bạn phải nhận phần khó vì trách nhiệm với người thân và nếp sống chung. Nhưng nếu sự tận tâm luôn che hậu quả cho người khác, họ không còn lý do trưởng thành. Giúp đúng mức vừa giữ việc thiết yếu, vừa để mỗi người đối diện phần mình đủ sức đảm đương."
+    },
+    {
+      "position": 3,
+      "title": "Quay lại chăm phần nền đang bị bỏ quên",
+      "interpretation": "Một xung đột lớn đôi khi bắt đầu từ những điều căn bản không ai còn giữ: lời hứa, việc chung, giờ giấc hoặc cách nói chuyện. Trở lại sửa các phần ấy giúp cả nhà có chỗ đứng chung trước khi bàn chuyện xa hơn. Nề nếp nhỏ không giải quyết mọi vấn đề, nhưng thiếu nó thì căng thẳng dễ lặp lại."
+    },
+    {
+      "position": 4,
+      "title": "Việc vượt sức một người cần cả nhà cùng góp",
+      "interpretation": "Khi chăm sóc, sắp xếp hoặc giải quyết mâu thuẫn đã vượt khả năng của một người, im lặng gánh tiếp chỉ làm mọi thứ mong manh hơn. Gọi đúng người vào đúng phần việc và thống nhất cách phối hợp. Sự hỗ trợ có giá trị khi nó chia trách nhiệm rõ, không dựng thêm phe trong nhà."
+    },
+    {
+      "position": 5,
+      "title": "Sự công bằng khiến người thân tự nguyện chung sức",
+      "interpretation": "Giữa một khó khăn lớn, người có ảnh hưởng trong nhà cần nói thật, lắng nghe và phân việc theo khả năng thay vì theo quyền lực. Khi mọi người thấy mình được tôn trọng và trách nhiệm được chia công bằng, họ có lý do để cùng gánh. Uy tín gia đình được thử rõ nhất trong lúc bất tiện."
+    },
+    {
+      "position": 6,
+      "title": "Bỏ cách xử lý cũ để giữ điều quan trọng",
+      "interpretation": "Nếu một cách khuyên bảo, phân việc hoặc giải quyết bất đồng chỉ làm quan hệ căng thêm, tiếp tục vì thói quen không còn là kiên định. Trở lại mục tiêu giữ tôn trọng và trách nhiệm, rồi tìm góc nhìn từ người hiểu nếp nhà mà không thiên vị. Đổi cách có thể giữ được điều phương pháp cũ đang làm hỏng."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.json",
+    "reflectionQuestionId": 39,
+    "editorialVersion": "2.0"
+  }
+}
