@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "hoc-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Hiểu biết lớn lên từ nguồn học và cách luyện",
+    "coreMeaning": "Việc học được nuôi bằng tài liệu, câu hỏi, phản hồi và thời gian thực hành bạn tiếp nhận mỗi ngày. Nguồn nhiều chưa chắc làm hiểu biết sâu; điều quan trọng là chúng có giúp bạn tự giải thích, vận dụng và sửa sai hay không. Khi hướng dẫn người khác, bạn càng phải biết giới hạn hiểu biết và tìm thêm nguồn đáng tin.",
+    "shadow": "So tiến độ với người khác, lệ thuộc vào lời giải sẵn hoặc liên tục tiêu thụ nội dung có thể tạo cảm giác đang học nhưng làm khả năng tự nghĩ yếu đi. Cố trở thành nguồn giải đáp cho mọi người khi mình chưa hiểu đủ cũng lan truyền khoảng trống thay vì nuôi năng lực.",
+    "distilledWisdom": "Học đúng là chọn nguồn giúp bạn hiểu, tự làm và sửa được sai lầm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ cách học hợp mình vì nhìn người khác",
+      "interpretation": "Tốc độ, nền tảng và mục tiêu của người khác không phải thước đo đầy đủ cho bạn. Chạy theo tài liệu, phương pháp hay thành tích bên ngoài dễ làm bạn bỏ phần kiến thức và cách luyện đang thực sự có ích. Điều cần giữ là khả năng hiểu và vận dụng, không phải vẻ ngoài tiến nhanh."
+    },
+    {
+      "position": 2,
+      "title": "Lời giải sẵn không thay được phần tự hiểu",
+      "interpretation": "Khi liên tục dựa vào tóm tắt, công cụ hoặc người hướng dẫn để đi qua chỗ khó, bạn dễ nhầm hoàn thành với hiểu bài. Phần thiếu có thể là kiến thức nền, phản hồi hoặc thời gian tự làm. Xác định đúng chỗ thiếu giúp bạn chọn hỗ trợ nuôi năng lực thay vì thay thế năng lực."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nuôi cảm giác học bằng việc chỉ tiếp nhận",
+      "interpretation": "Đọc thêm, xem thêm và ghi chép thêm có thể đem lại cảm giác tiến bộ mà chưa tạo ra khả năng sử dụng kiến thức. Nếu bạn né thực hành vì sợ lộ phần chưa hiểu, lượng thông tin càng nhiều càng che khoảng trống. Việc học chỉ mạnh lên khi điều tiếp nhận được kiểm chứng bằng tự làm và sửa sai."
+    },
+    {
+      "position": 4,
+      "title": "Muốn hướng dẫn tốt, hãy tìm thêm nguồn đáng tin",
+      "interpretation": "Giúp người khác học không đòi hỏi bạn phải tự biết mọi câu trả lời. Đối chiếu tài liệu, hỏi người có kinh nghiệm hoặc thừa nhận phần chưa chắc là cách giữ chất lượng hướng dẫn. Người học được nâng đỡ khi bạn mở đường tới nguồn phù hợp, không phải khi bạn cố bảo vệ hình ảnh hiểu biết."
+    },
+    {
+      "position": 5,
+      "title": "Giữ nền học ổn định trong giới hạn hiện có",
+      "interpretation": "Khi thời gian hoặc khả năng tập trung còn mỏng, ôm quá nhiều mục tiêu chỉ làm việc học rời rạc. Giữ một trọng tâm, duy trì phần luyện cốt lõi và tìm hỗ trợ cho điểm mắc giúp nền hiểu biết không bị đứt. Biết giới hạn là điều kiện để tiếp tục học, không phải lý do bỏ cuộc."
+    },
+    {
+      "position": 6,
+      "title": "Người khác càng tin, lời dạy càng phải cẩn trọng",
+      "interpretation": "Khi người học dựa vào cách giải thích và tiêu chuẩn của bạn, một điều nói thiếu căn cứ có thể định hướng cả quá trình của họ. Trách nhiệm của người hướng dẫn là phân biệt điều đã biết, điều còn phải kiểm chứng và phần người học cần tự làm. Ảnh hưởng lớn đòi hỏi sự chính xác lẫn khiêm tốn."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "2.0"
+  }
+}

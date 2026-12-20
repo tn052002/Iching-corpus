@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "xuat-hanh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Một nơi mới cần đúng nguồn để trở thành chốn sống",
+    "coreMeaning": "Rời nơi quen không chỉ cần đến được điểm mới; bạn còn phải nuôi đời sống ở đó bằng thông tin, nguồn lực, quan hệ và nếp sinh hoạt phù hợp. Chuẩn bị đúng giúp bạn thích nghi mà không đánh mất khả năng tự lo. Nếu đang dẫn người khác đi cùng, trách nhiệm còn nằm ở cách mỗi quyết định ảnh hưởng đến họ.",
+    "shadow": "Chạy theo hành trình của người khác, dựa hoàn toàn vào một người ở nơi đến hoặc nhồi lịch trình bằng trải nghiệm nhất thời đều dễ làm bạn bỏ quên nhu cầu sống thực. Tự nhận hết việc thu xếp cũng khiến cả chuyến đi phụ thuộc vào một người và làm người đồng hành bị động.",
+    "distilledWisdom": "Xuất hành vững khi nơi đến nuôi được đời sống thật, không chỉ tạo cảm giác mới lạ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng rời nền đang có chỉ vì ngưỡng mộ nơi khác",
+      "interpretation": "Một hành trình hay chỗ ở mới nhìn từ xa thường chỉ lộ phần hấp dẫn. Nếu quyết định bằng sự so sánh, bạn dễ coi nhẹ nguồn lực, quan hệ và nếp sống đang nâng đỡ mình. Trước khi rời nơi quen, cần nhìn rõ điều nào ở nơi đến thực sự phù hợp với nhu cầu sống của bạn."
+    },
+    {
+      "position": 2,
+      "title": "Đừng đặt cả hành trình vào tay một nguồn hỗ trợ",
+      "interpretation": "Dựa hoàn toàn vào một người, một lời hứa hay một điều kiện ở nơi đến khiến khả năng tự lo của bạn rất mỏng. Điều còn thiếu có thể là thông tin, phương tiện, chỗ ở hoặc cách xử lý khi kế hoạch đổi. Xác định đúng phần thiếu giúp bạn tìm hỗ trợ phù hợp mà không trở thành lệ thuộc."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng sự mới lạ làm đời sống thêm kiệt quệ",
+      "interpretation": "Nhồi đầy chặng đi, hoạt động và giao tiếp có thể làm hành trình hấp dẫn trước mắt nhưng không để bạn ăn, nghỉ và thích nghi theo một nhịp có thể giữ. Nếu liên tục bỏ qua nhu cầu nền chỉ để không bỏ lỡ, chính trải nghiệm đang được nuôi bằng phần sức cần cho những ngày sau."
+    },
+    {
+      "position": 4,
+      "title": "Ở nơi mới, biết nhờ người hiểu địa phương",
+      "interpretation": "Bạn không cần tự biết mọi quy tắc, tuyến đường hay cách sinh hoạt tại nơi đến. Tìm người có kinh nghiệm và đối chiếu nguồn đáng tin giúp mình lẫn người đi cùng thích nghi tốt hơn. Năng lực xuất hành nằm cả ở việc nhận ra lúc hiểu biết cá nhân chưa đủ để dẫn đường."
+    },
+    {
+      "position": 5,
+      "title": "Giữ hành trình vừa sức khi nguồn lực còn mỏng",
+      "interpretation": "Khi thời gian, tiền bạc hoặc khả năng thu xếp còn giới hạn, một lộ trình đơn giản và đời sống ổn định tại nơi đến quan trọng hơn cố ôm mọi điểm dừng. Nhận hỗ trợ cho phần chưa tự lo được giúp chuyến đi không đổ dồn lên một người. Biết giới hạn là một phần của chuẩn bị."
+    },
+    {
+      "position": 6,
+      "title": "Dẫn người khác đi đòi hỏi trách nhiệm lớn hơn",
+      "interpretation": "Khi người đồng hành dựa vào lựa chọn của bạn, lịch trình, nơi ở và cách xử lý thay đổi đều ảnh hưởng trực tiếp đến họ. Người dẫn cần chia sẻ thông tin, nghe nhu cầu và không dùng vai trò tổ chức để quyết định thay tất cả. Khả năng đưa người khác đi chỉ đáng quý khi giữ được quyền chủ động của họ."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "2.0"
+  }
+}

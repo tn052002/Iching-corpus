@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "tien-tai",
+  "locale": "vi",
+  "editorial": {
+    "title": "Dòng tiền được nuôi bởi những lựa chọn lặp lại",
+    "coreMeaning": "Tiền bạc không chỉ phụ thuộc vào số tiền đang có, mà còn vào cách bạn tạo thu nhập, sử dụng nguồn lực, tiếp nhận thông tin và thực hiện nghĩa vụ. Những lựa chọn nhỏ lặp lại sẽ định hình sức gánh tài chính. Nuôi đúng là ưu tiên điều cần thiết, hiểu rõ trách nhiệm và không để một nguồn tạm thời che đi phần thiếu hụt thật.",
+    "shadow": "So mức sống với người khác hoặc tìm sự dễ chịu tức thời dễ làm bạn bỏ quên nguồn lực và nghĩa vụ của chính mình. Khi nhiều người trông vào quyết định tiền bạc của bạn, việc cho đi quá sức hay giữ thông tin mập mờ đều có thể biến hỗ trợ thành lệ thuộc.",
+    "distilledWisdom": "Tiền được nuôi đúng khi mỗi lựa chọn phù hợp với nguồn lực và nghĩa vụ thực tế."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng dùng mức sống người khác làm thước đo",
+      "interpretation": "Thu nhập, nhu cầu và trách nhiệm của mỗi người khác nhau. Nhìn vào cách người khác kiếm hoặc tiêu tiền có thể khiến bạn coi nhẹ nguồn lực mình đã có và chạy theo một mức sống không phục vụ nhu cầu thật. Nền tài chính vững bắt đầu từ việc nhìn đúng điều mình có thể tạo ra và gánh chịu."
+    },
+    {
+      "position": 2,
+      "title": "Khoản bù tạm thời không thay được nguồn bền vững",
+      "interpretation": "Một nguồn tiền đến đúng lúc có thể giải quyết áp lực trước mắt, nhưng lệ thuộc vào nó sẽ che mất nguyên nhân của thiếu hụt. Điều cần phân định là bạn thiếu thu nhập, thiếu giới hạn sử dụng hay đang gánh một nghĩa vụ không rõ. Chỉ khi gọi đúng phần thiếu, bạn mới tìm được nguồn nuôi phù hợp."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nuôi sự dễ chịu bằng nghĩa vụ tương lai",
+      "interpretation": "Một lựa chọn đem lại tiện lợi hoặc cảm giác đủ đầy ngay hôm nay vẫn có thể làm sức gánh ngày mai mỏng đi. Dấu hiệu đáng ngại là bạn liên tục tránh nhìn tổng nghĩa vụ, quyền sử dụng tiền hoặc cái giá phải trả. Sự dễ chịu ngắn hạn không đáng để đổi lấy khả năng giữ cam kết."
+    },
+    {
+      "position": 4,
+      "title": "Quản tiền chung cần thêm thông tin và hỗ trợ",
+      "interpretation": "Khi tiền của người khác hoặc nhu cầu chung đi qua quyết định của bạn, không biết đủ mà vẫn tự quyết là một rủi ro. Tìm người hiểu vấn đề, làm rõ dữ kiện và mở quyết định cho người có quyền liên quan không làm bạn kém năng lực. Đó là cách bảo vệ nguồn lực mình đang được giao trông coi."
+    },
+    {
+      "position": 5,
+      "title": "Biết giới hạn trước khi nhận thêm nghĩa vụ",
+      "interpretation": "Không phải nhu cầu chính đáng nào bạn cũng đủ nguồn lực để đáp ứng. Khi sức gánh còn hạn chế, giữ những nghĩa vụ thiết yếu ổn định quan trọng hơn việc nhận hết vì áy náy hoặc sĩ diện. Nói rõ giới hạn và tìm cách chia trách nhiệm giúp sự hỗ trợ không phá vỡ nền tài chính hiện có."
+    },
+    {
+      "position": 6,
+      "title": "Người khác càng phụ thuộc, quyết định càng phải rõ",
+      "interpretation": "Khi thu nhập hoặc quyền quản lý tiền của bạn đang nâng đỡ nhiều người, mỗi lựa chọn đều tạo hệ quả rộng hơn lợi ích cá nhân. Minh bạch về nguồn lực, nghĩa vụ và giới hạn là phần không thể thiếu của trách nhiệm. Khả năng chu cấp chỉ đáng quý khi không biến người nhận thành người bị động."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "2.0"
+  }
+}

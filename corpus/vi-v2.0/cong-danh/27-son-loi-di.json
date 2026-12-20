@@ -1,0 +1,51 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "domain": "cong-danh",
+  "locale": "vi",
+  "editorial": {
+    "title": "Nuôi năng lực bằng điều công việc thực sự đòi hỏi",
+    "coreMeaning": "Năng lực nghề nghiệp được tạo nên từ việc bạn tiếp nhận mỗi ngày: cách làm, phản hồi, tiêu chuẩn và những người mình học cùng. Chọn đúng nguồn giúp tay nghề lẫn uy tín trưởng thành. Khi nhận trách nhiệm hoặc nâng đỡ người khác, bạn cũng cần biết phần nào mình đủ sức đảm đương và phần nào phải tìm thêm hỗ trợ.",
+    "shadow": "Chạy theo vị thế của người khác, lệ thuộc vào lời khen hoặc giữ những thói quen làm việc dễ chịu trước mắt có thể khiến bạn bỏ đói năng lực thật. Gánh hết phần việc của tập thể cũng không phải trách nhiệm; nó làm người khác lệ thuộc và che khuất giới hạn cần được xử lý.",
+    "distilledWisdom": "Công danh bền khi năng lực được nuôi đúng và trách nhiệm được trao đúng chỗ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng bỏ quên nền tảng vì nhìn sang người khác",
+      "interpretation": "So sánh chức danh, cơ hội hay mức ảnh hưởng dễ khiến bạn coi nhẹ phần việc mình đang có. Chính những nhiệm vụ hiện tại đang cho thấy tay nghề, độ tin cậy và khoảng trống cần bù. Bỏ chúng để chạy theo con đường của người khác sẽ làm nền công danh vốn có bị hao hụt."
+    },
+    {
+      "position": 2,
+      "title": "Đừng lấy sự công nhận thay cho năng lực",
+      "interpretation": "Nếu chỉ thấy mình có giá trị khi được cấp trên hoặc đồng nghiệp tán thành, bạn sẽ chọn việc gây chú ý thay vì việc giúp mình trưởng thành. Điều đang thiếu có thể là kỹ năng, quyền hạn hoặc phản hồi thực chất. Tìm đúng nguồn cho phần thiếu ấy tốt hơn việc tiếp tục xin một lời xác nhận."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nuôi thói quen làm uy tín suy yếu",
+      "interpretation": "Né việc khó, chỉ nghe người đồng tình hoặc dùng bận rộn để che chất lượng thấp đều đem lại cảm giác dễ chịu nhất thời. Lặp lại đủ lâu, chúng trở thành cách làm việc của bạn. Uy tín suy yếu không vì một lần vấp, mà vì bạn tiếp tục nuôi điều khiến mình không còn tiến bộ."
+    },
+    {
+      "position": 4,
+      "title": "Muốn nâng người khác, hãy tìm đúng nguồn lực",
+      "interpretation": "Khi phải hướng dẫn, giao việc hoặc bảo vệ chất lượng chung, bạn không cần biết mọi thứ. Biết tìm người có kinh nghiệm, tài liệu đáng tin hay một góc nhìn phản biện là một phần của năng lực dẫn dắt. Người khác được nâng đỡ tốt hơn khi bạn không biến giới hạn của mình thành giới hạn của họ."
+    },
+    {
+      "position": 5,
+      "title": "Trách nhiệm không đồng nghĩa tự mình làm hết",
+      "interpretation": "Nguồn lực và thẩm quyền có giới hạn thì trước hết cần giữ phần việc cốt lõi ổn định. Ôm thêm để chứng tỏ trách nhiệm chỉ làm chất lượng phân tán và đồng đội khó trưởng thành. Nhìn rõ giới hạn, trao đúng phần việc và tìm người bổ sung năng lực là cách giữ trách nhiệm không biến thành kiểm soát."
+    },
+    {
+      "position": 6,
+      "title": "Vị thế càng lớn, lựa chọn càng phải sáng suốt",
+      "interpretation": "Khi quyết định của bạn ảnh hưởng đến công việc, cơ hội và sự trưởng thành của nhiều người, tài giỏi thôi chưa đủ. Cách bạn đặt tiêu chuẩn, phân bổ nguồn lực và dùng quyền hạn sẽ nuôi cả một môi trường làm việc. Vị thế chỉ đáng tin khi quyền quyết định đi cùng sự cân nhắc và trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.json",
+    "reflectionQuestionId": 27,
+    "editorialVersion": "2.0"
+  }
+}
