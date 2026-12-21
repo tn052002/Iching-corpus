@@ -13,6 +13,7 @@ Trước mọi claim, đọc root AGENTS.md, tài liệu này và toàn bộ cá
 | [worker-runbook.md](worker-runbook.md) | Nhận việc, xác minh event, claim, an toàn, trạng thái, rework, handoff, vận hành và quyền owner. |
 | [editorial-standard.md](editorial-standard.md) | Tám bước biên tập bắt buộc và tiêu chí chất lượng nội dung. |
 | [language-guide.md](language-guide.md) | Chuẩn diễn giải tiếng Việt đời thường cho người chưa biết Kinh Dịch, ví dụ đối chiếu và gate L1–L5. |
+| [approved-reference.md](approved-reference.md) | Bản Càn v1.1 đã được owner chấp nhận làm mẫu giọng văn. Đọc trước mọi quẻ 02–64. |
 | [audit-contract.md](audit-contract.md) | Hợp đồng dữ liệu audit và bằng chứng. |
 | [hexagram-index.json](hexagram-index.json) | Danh tính, tên file và bit sáu hào; dùng để tính quẻ biến. |
 | [../../scripts/round_source.py](../../scripts/round_source.py) | Máy trạng thái và validator, không sửa mã. |
@@ -33,4 +34,4 @@ Nghiên cứu sâu như người am hiểu Kinh Dịch, viết như đang nói c
 
 ## Quyền và điểm dừng
 
-Worker chỉ được thực thi một round hợp lệ và ghi đúng các đầu ra trong runbook. Không tự chỉnh sửa AGENTS, tài liệu quy định, script, tests, relay, trạng thái owner-controlled hoặc cấu hình automation; không reset, resume, merge, hoặc tự gửi tín hiệu NEXT/REWORK. Mọi phiên phải tôn trọng pauseAfter. Quẻ đã PASS không phải golden và không tự mở lại. Owner duyệt pilot 01 và cấp quyền riêng trước khi 02 được xử lý. Nếu mất claim hoặc HEAD thay đổi, dừng và báo có căn cứ.
+Worker chỉ được thực thi một round hợp lệ và ghi đúng các đầu ra trong runbook. Không tự chỉnh sửa AGENTS, tài liệu quy định, script, tests, relay, trạng thái owner-controlled hoặc cấu hình automation; không reset, resume, merge, hoặc tự gửi tín hiệu NEXT/REWORK. Mọi phiên phải tôn trọng pauseAfter. Quẻ đã PASS không phải golden và không tự mở lại. Owner đã duyệt hướng biên tập pilot 01 v1.1 và cấp quyền chạy tự động 02–64 (xem approved-reference.md và handoff). Không chờ duyệt giữa các quẻ khi PASS; relay tiếp tục cho quẻ kế tiếp. Khi BLOCKED, lỗi hạ tầng mất claim, owner pause hoặc DONE, dừng đúng runbook. Không merge tự động. Nếu mất claim hoặc HEAD thay đổi, dừng và báo có căn cứ.

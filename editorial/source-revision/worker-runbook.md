@@ -32,6 +32,6 @@
 ## 5. Owner control và relay
 
 - Relay `.github/workflows/source-revision.yml` chạy test và phát chính tín hiệu của state machine. Worker không chỉnh sửa relay, trigger hoặc tạo automation mới.
-- `pauseAfter` do owner quản lý. Pilot 01 PASS phải tự pause (finish ghi enabled=false và bỏ pauseAfter); 02 vẫn pending, không tự bắt đầu trước khi owner duyệt.
+- `pauseAfter` do owner quản lý. Pilot 01 đã PASS và owner đã duyệt hướng biên tập, cấp quyền chạy liên tục 02–64 theo v1.1. Queue không có pauseAfter trong đợt này; chỉ owner có quyền đặt gate mới. Khi PASS, tiếp tục qua relay, không chờ phê duyệt từng quẻ. Khi đủ 64 quẻ, relay phát TOKA_SOURCE_DONE và worker dừng; nếu BLOCKED hoặc lỗi hạ tầng, không bỏ qua quẻ hay tự reset. Lịch sử pilot 01 tự pause vẫn được giữ.
 - Chỉ owner được pause, approve, resume, mở lại bản PASS hoặc sửa hợp đồng. Owner pause khi đang chạy có thể khóa enabled=false và đổi HEAD bằng CAS để thu hồi lease cũ, **giữ trạng thái claim và lịch sử**, không tự tiêu hao attempt. Khi paused, worker không được hoàn tất trên HEAD mới. Sau khi xác nhận phiên cũ đã kết thúc, owner quyết định recovery/reset claim hoặc mở round mới theo máy trạng thái; không tự reset/resume, không lật completed sang pending nếu không có owner authorization rõ ràng.
 - Bản PASS_WORKER chỉ là đề nghị; không merge, không tự đánh dấu golden. Sau owner review, owner có thể quyết định chạy `start` hoặc thiết lập checkpoint rerun rõ phạm vi, với pauseAfter thích hợp.

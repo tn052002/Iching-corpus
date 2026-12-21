@@ -34,6 +34,10 @@ Các ví dụ minh họa cách chuyển lớp nghiên cứu sang lớp người 
 
 Đối chiếu lại từng ví dụ với Kinh/Truyện/chú giải trong audit trước khi sử dụng. Câu văn chỉ minh họa giọng văn, không thay thế đủ bộ nghĩa hoặc tự coi là phương án đã được owner chấp nhận.
 
+## Mẫu đã duyệt cho đợt full autonomous
+
+Đọc [approved-reference.md](approved-reference.md) và bản Càn v1.1 được dẫn chiếu trước mỗi quẻ. Mẫu này chỉ chuẩn hóa giọng văn và mức độ hiểu ngay. Không lấy nội dung Càn làm căn cứ nghĩa của các quẻ khác hoặc dùng cùng một công thức câu văn cho toàn bộ corpus.
+
 ## Language Acceptance Gate (bắt buộc bên cạnh Faithfulness Review)
 
 Kiểm tra bằng mắt và đọc thành tiếng tất cả trường văn bản hiển thị (kể cả 6 hào, biệt từ); đọc như người không biết Kinh Dịch. Không chỉ chạy danh sách từ khóa.
