@@ -1,0 +1,525 @@
+{
+  "number": 10,
+  "sourceFile": "10-thien-trach-ly.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch – Lý, quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/履",
+      "accessed": "2026-12-21 UTC (2026-12-20 Pacific); mở trực tiếp và đọc Hán văn đoạn được chỉ định trên Wikisource"
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch – Lý, Thoán, Đại Tượng và Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/履",
+      "accessed": "2026-12-21 UTC (2026-12-20 Pacific); mở trực tiếp và đọc Hán văn đoạn được chỉ định trên Wikisource"
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa, quyển 2, Lý – Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/02履",
+      "accessed": "2026-12-21 UTC (2026-12-20 Pacific); mở trực tiếp và đọc Hán văn đoạn được chỉ định trên Wikisource"
+    },
+    {
+      "id": "C",
+      "title": "Chu Dịch Bản Nghĩa, quyển 1, Lý – Chu Hy (trang cũng dẫn Trình Truyện cho Đại Tượng)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-21 UTC (2026-12-20 Pacific); mở trực tiếp và đọc Hán văn đoạn được chỉ định trên Wikisource"
+    },
+    {
+      "id": "R",
+      "title": "Chu Dịch Chú Sớ bản Nguyễn Nguyên hiệu khắc, quyển 2, Lý – đối chiếu văn tự",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易註疏_(阮元校刻本)/卷二",
+      "accessed": "2026-12-21 UTC (2026-12-20 Pacific); mở trực tiếp và đọc Hán văn đoạn được chỉ định trên Wikisource"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ, dòng 121",
+      "gloss": "Giẫm đuôi hổ, không bị cắn, hanh thông. Tình thế nguy hiểm có thể đi qua mà không tổn hại; quái từ không bảo mọi bước đều an toàn."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu, dòng 122",
+      "gloss": "Đi bằng chất phác, giữ lối đi giản dị; tiến thì không lỗi trong điều kiện ấy."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu Nhị, dòng 123",
+      "gloss": "Đường đi bằng phẳng; người ở chỗ thanh vắng giữ chính thì tốt."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục Tam, dòng 124",
+      "gloss": "Mắt nhìn hạn chế, chân đi hạn chế; giẫm đuôi hổ bị cắn, hung; người cậy sức mạnh làm bậc chủ lớn. Cảnh báo bất tương xứng giữa khả năng và tham vọng."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Cửu Tứ, dòng 125",
+      "gloss": "Cũng giẫm đuôi hổ nhưng biết sợ, thận trọng, cuối cùng tốt."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Cửu Ngũ, dòng 126",
+      "gloss": "Quả quyết trong hành xử; dù chính vẫn có nguy (trinh lệ), không đồng nhất với hung."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Cửu, dòng 127",
+      "gloss": "Xem lại cách mình đã đi, khảo xét tường tận/dấu hiệu tốt xấu; sự trở về/trọn vòng đúng đắn đưa tới đại cát. Trang này chép 詳; Chính Nghĩa, Bản Nghĩa chép 祥."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Thoán, dòng 129",
+      "gloss": "Mềm bước lên cứng; vui hòa mà ứng với cương kiện, cho nên có thể vào nguy mà không tổn hại. Vị cứng rắn, trung chính ở ngôi cai quản, sáng rõ không lỗi. Trang này thêm lợi trinh cuối vế đầu; bản Nguyễn Nguyên, Bản Nghĩa không có."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng, dòng 132",
+      "gloss": "Trời trên, đầm dưới; phân biệt trên dưới để ổn định ý hướng dân chúng. Nghĩa lễ và trật tự xã hội, không chỉ là an toàn cá nhân."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Sơ, dòng 133",
+      "gloss": "Tự đi theo ý hướng của mình, không do người ngoài làm đổi."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Nhị, dòng 134",
+      "gloss": "Sự đúng đắn ở chỗ vắng vẻ gắn với lòng không tự rối loạn."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tam, dòng 135",
+      "gloss": "Cái nhìn không đủ sáng, bước chân không đủ đi; vị không thỏa đáng nên bị hại; chí cứng mạnh."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tứ, dòng 136",
+      "gloss": "Thận trọng trong tình thế đáng sợ, kết cục tốt vì chí được thực hiện."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Ngũ, dòng 137",
+      "gloss": "Nguy gắn với chính vị: là người có quyền quyết, nhưng địa vị đúng không xóa được rủi ro."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Thượng, dòng 138",
+      "gloss": "Đại cát ở chặng cuối có ý vui mừng lớn."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Quái từ và Thoán, dòng 128–135",
+      "gloss": "Vương/Khổng lấy Tam làm chủ quẻ: âm ở trên Nhị dương, có ứng Thượng thuộc Càn; hòa nhã hợp ngay thẳng, khác nịnh bợ tà vạy. Quẻ có thể hanh trong hiểm; công bằng/đúng đắn của người ở ngôi Ngũ là lớp nghĩa khác."
+    },
+    {
+      "id": "WI",
+      "witnessId": "W",
+      "locator": "Đại Tượng, dòng 137–139",
+      "gloss": "Hai chiều nghĩa: theo hào, ở trên bước lên dưới; theo hai quái, ở dưới dùng lễ với trên. Trật tự vai trò làm ý hướng xã hội ổn định; không quy tất cả vào một cơ chế."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Sơ Cửu chú/sớ, dòng 141–147",
+      "gloss": "Bắt đầu bằng chất phác thay cho chuộng hoa mỹ; giữ ý nguyện của mình, không xâm phạm vật/người nên tránh lỗi."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Cửu Nhị chú/sớ, dòng 148–154",
+      "gloss": "Khiêm nhường, thành thật, không ưa đầy; ẩn và hiện giữ cùng tấm lòng; ở chỗ không nổi bật vẫn giữ chính nên tốt, không tự rối loạn."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Lục Tam chú/sớ, dòng 155–160",
+      "gloss": "Vị không thích đáng, năng lực không đủ nhưng tự cho mình mạnh; dùng uy vũ lấn người, muốn làm bậc chủ lớn; sự cứng cỏi ấy không tránh được hung."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Cửu Tứ chú/sớ, dòng 162–168",
+      "gloss": "Gần Ngũ tôn vị, ở chỗ đáng e sợ; dương ở vị âm có thể lấy khiêm nhường làm gốc, cuối cùng đạt chí."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Cửu Ngũ chú/sớ, dòng 170–175",
+      "gloss": "Quyết là chức trách của người đắc vị; nhưng đạo Lý ghét sự đầy, ngôi cao có nguy ngay khi quyết đúng. Không chỉ lên án bạo quyền; trách nhiệm phải quyết cũng có rủi ro."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Thượng Cửu chú/sớ, dòng 177–183",
+      "gloss": "Xem hành vi thiện ác, được mất và dấu hiệu họa phúc, quay trở lại giữ đạo không suy; cao mà không nguy. Kết quả tốt do cách đã hành xử, không do thời điểm tự động."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Quái từ/Thoán, dòng 492–497",
+      "gloss": "Chu Hy giải Lý là theo dấu mà tiến; Đoài hòa nhã đi theo sau Càn mạnh, giữ đúng cách thì tuy ở hiểm không bị thương. Ngôi Ngũ trung chính là nghĩa của Thoán."
+    },
+    {
+      "id": "CI",
+      "witnessId": "C",
+      "locator": "Đại Tượng, dòng 498–503, dẫn Trình Truyện",
+      "gloss": "Trình Di được trích về phân định vai trò vị-thực đức, để ý hướng ổn định và không chạy đua danh lợi. Áp dụng hiện đại là rõ vai trò/trách nhiệm, không biến đẳng cấp cổ thành quy phạm bất biến."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Sơ Cửu, dòng 504–505",
+      "gloss": "Ở đầu Lý chưa bị ngoại vật làm đổi; đi đúng chất ban đầu, giữ được điều ấy mới không lỗi."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Cửu Nhị, dòng 505–507",
+      "gloss": "Dương ở giữa dưới, không ứng trên, tượng người sống lặng lẽ, giữ chính; đường bằng, thuận lợi có điều kiện."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Lục Tam, dòng 507–511",
+      "gloss": "Không trung không chính, mềm mà chí cứng; đi như vậy gặp tổn hại. Chu Hy còn thấy hình tượng người cậy sức khi đắc chí dùng bạo lực."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Cửu Tứ, dòng 511–513",
+      "gloss": "Cũng không trung chính và gần Ngũ mạnh, nhưng cứng ở vị mềm có thể dè dặt e sợ, nên cuối cùng cát."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Cửu Ngũ, dòng 513–515",
+      "gloss": "Ở ngôi chính cao, dưới ứng vui thuận nên việc gì cũng quyết không gặp cản trở; dù chính cũng nguy. Chu Hy nhấn việc ỷ thế, tự tin quá vào chỗ dựa."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Thượng Cửu, dòng 515–517",
+      "gloss": "Xét toàn bộ cách đã đi; trước sau không khuyết thì đại cát. Họa/phúc tùy cách đã bước và chưa định sẵn."
+    },
+    {
+      "id": "R0",
+      "witnessId": "R",
+      "locator": "Lý quái, quái từ và Thoán, dòng 420–429",
+      "gloss": "Bản hiệu khắc chép lời hổ không cắn và hanh; Thoán không thêm lợi trinh ở đây. Đối chiếu xác nhận nghĩa trung chính thuộc về phần giải."
+    },
+    {
+      "id": "R6",
+      "witnessId": "R",
+      "locator": "Thượng Cửu chú/sớ, dòng 471–477",
+      "gloss": "Chép 祥, giải dấu hiệu họa phúc từ hành vi đã làm; xoay trở/giữ trọn đạo dẫn tới đại cát."
+    }
+  ],
+  "meaning": {
+    "nature": "Lý (履) đồng thời là bước/giẫm theo và, ở lớp Đại Tượng, cách hành xử đúng lễ trong sự chênh lệch vị thế. Quái từ nói bước vào nguy rất gần mà không bị thương, có thể hanh, không phải quẻ đảm bảo an toàn hay chỉ dạy lễ phép. Hình đuôi hổ làm rõ sự chênh lệch sức mạnh.",
+    "movement": "Thoán lấy hòa duyệt (Đoài) ứng Càn cương kiện, mềm đi cùng cứng, hòa mà không nịnh tà. Vương–Khổng phân biệt nghĩa ở trên bước lên dưới theo hào với nghĩa dưới dùng lễ ứng trên theo hai quái. Chu Hy nói đi theo sau sức mạnh. Nhờ cách ứng xử hòa nhã đúng đắn, có thể vượt nguy; người ở vị quyền lực cần trung chính sáng rõ. Đại Tượng mở rộng thành phân vai, trật tự ứng xử để cộng đồng ổn định, không đồng nhất với phục tùng vô điều kiện.",
+    "timeAndPosition": "Nội Đoài [1,1,0] dưới ngoại Càn [1,1,1]. Sơ mới bước, chất phác; Nhị cương trung ở dưới, không ứng Ngũ theo Chu Hy, có khiêm và không tự rối; Tam âm cư dương, bất trung bất chính, chí cương, lấy phần thấy/đi làm đủ và muốn quyền cao, khác quái từ chung; Tứ dương cư âm, sát Ngũ, biết nguy và khiêm nên cuối cát; Ngũ dương chính trung ở ngôi cao, quyền quyết mạnh nhưng nguy, nên phân biệt đức của Thoán và cảnh báo riêng; Thượng xét lại hành vi trọn chặng, cát tùy cách đã đi. Sáu hào là tình thế khác nhau, không suy thành sáu bước tất định.",
+    "limits": "Quái hanh trong điều kiện hòa nhã đúng đắn. Sơ vô cữu (không lỗi nếu giữ giản dị), Nhị trinh cát (giữ đúng trong chỗ vắng), Tam hung thực sự (bị hại do quá sức và vị bất tương xứng), Tứ chung cát (thận trọng khi đang sát nguy), Ngũ trinh lệ (nguy dù chính; không phải kết luận hung), Thượng nguyên cát nếu kiểm xét trước sau đầy đủ/không khuyết. Không lấy kết quả chung xóa cảnh báo hào, cũng không cấm mọi hành động.",
+    "uncertainty": "Trang Chu Dịch/履 có thêm lợi trinh trong lời Thoán sau hanh, và 詳 ở hào Thượng; Bản Nghĩa và Chính Nghĩa bản Nguyễn Nguyên không thêm lợi trinh tại đoạn đó, chép 祥. Dù xét tường tận hay khảo điềm họa phúc, đều xem lại cách đã đi; không dự đoán chắc chắn. Vương–Khổng coi Tam là chủ quẻ và diễn hai chiều 履, Chu Hy giải hòa thuận đi theo sau sức mạnh; đều khác với việc dùng sự mềm mỏng để xu nịnh. Ở Tam, Vương–Khổng hiểu muốn làm bậc chủ lớn khi chưa đủ sức, Chu Hy còn thấy người mạnh đắc chí dùng bạo lực; không mặc định mọi hành vi quyết đoán là xấu. Ở Ngũ, Chính Nghĩa nhấn chức trách phải quyết của vị chính, Chu Hy thêm nguy vì tự ỷ quyền và không gặp nghi ngại; bản hiển thị tổng hợp cảnh giác có quyền nhưng không phủ nhận quyền quyết. Ở Thượng, Chính Nghĩa nhấn xoay trở trở lại giữ đúng, Chu Hy nhấn chu toàn cả chặng, kết cục chưa định. Phân cấp xã hội cổ ở Đại Tượng không được chuyển thành quy phạm địa vị bẩm sinh hiện đại; chỉ diễn nghĩa ứng xử phù hợp vai trò và trách nhiệm."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "rewrite",
+      "reason": "Tên cũ nói trí tuệ bước đi chung chung; mới nêu đúng cơ chế xử sự trong hiểm nguy.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "W0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Đúng nguyên hình trời trên đầm dưới, ngắn và sáng.",
+      "anchorIds": [
+        "ZI",
+        "WI",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Giữ ảnh và vị trí riêng; bổ sung hệ quả phân vai/trách nhiệm để cộng đồng ổn định, thay vì chỉ nói một bước cá nhân.",
+      "anchorIds": [
+        "ZI",
+        "WI",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Giữ ý đối diện nguy và quyền lực nhưng phục hồi đuôi hổ, khả năng không bị hại nhờ hòa nhã đúng đắn, trách nhiệm hành xử của người nắm quyền.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "W0",
+        "C0",
+        "R0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Bỏ cảnh báo hình thức/thủ tục không phải trọng tâm; thay bằng quá khả năng và nguy của quyết đúng mà không có chừng mực, phân biệt Tam với Ngũ.",
+      "anchorIds": [
+        "J3",
+        "J5",
+        "Z3",
+        "Z5",
+        "W3",
+        "W5",
+        "C3",
+        "C5"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Bỏ phủ định phục tùng như nghĩa chính, kết tinh mức hành động tương xứng khả năng, vị trí, cảnh huống.",
+      "anchorIds": [
+        "Z0",
+        "ZI",
+        "Z3",
+        "Z5",
+        "W0",
+        "WI",
+        "W4",
+        "W5"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Nói rõ giản dị, không cầu danh; hợp chất phác và không bị vật làm đổi.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ chân thật, bớt giảng về hành trình lớn; khôi phục giữ ý nguyện ban đầu, tiến không lỗi có điều kiện.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Bình thản trên đường bằng/rộng thể hiện hai ý gốc.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục đường bằng, người sống lặng lẽ và giữ chính mà thuận lợi; bỏ suy diễn về chí tiến thủ.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Tự tin vượt năng lực chuyển tự cho mình thấy/đi đủ sang ngôn ngữ thường.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ giới hạn nhưng thêm hai hình ảnh mức thấy và mức đi; ham quyền/ỷ sức ép người cùng nguy cơ tổn hại nghiêm trọng. Không dùng khuyết tật thân thể làm định kiến hiện đại.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Phân biệt dè dặt nhưng tiến được với liều lĩnh Tam; dễ hiểu.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ lời khuyên cân bằng sợ hãi chung chung; nói nguy gần sức mạnh, khiêm dè dặt, cuối cát có điều kiện.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Đổi trọng tâm từ độc đoán thành nguy dù quyết đúng, tôn trọng nghĩa trinh lệ.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ ý người quyết có quyền; loại lời kết công việc tiến lên, phục hồi nguy ngay cả khi đúng, không lẫn hung Tam hay phủ nhận chức trách phải quyết.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Đúng việc nhìn lại cách đã hành xử, gọn.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "C6",
+        "R6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Từ bài học trưởng thành chung chuyển sang xét thiện/ác hiệu quả cả chặng; đại thuận tùy trước sau đúng mực, không tự hứa.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "C6",
+        "R6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Chất phác ngay lúc khởi đầu, độc hành ý nguyện, không lỗi có điều kiện; không phải lời bảo đứng yên."
+    },
+    {
+      "position": 2,
+      "observation": "Đường bằng, giữ chính trong chỗ vắng, nội tâm không loạn; khác Sơ là khả năng an ở đường đã bằng."
+    },
+    {
+      "position": 3,
+      "observation": "Có phần năng lực nhưng không đủ cho việc nguy; ỷ sức và muốn đứng trên người khác dẫn đến tổn hại, hung rõ hơn cảnh giác Ngũ."
+    },
+    {
+      "position": 4,
+      "observation": "Ở sát sức mạnh như Tam nhưng biết nguy, khiêm và thận trọng nên có thể cuối tốt; không nói nguy đã biến mất."
+    },
+    {
+      "position": 5,
+      "observation": "Quyền quyết chính đáng và có thể không bị cản, vẫn có nguy nếu quá cứng/ỷ quyền; không biến trinh lệ thành hung hoặc chắc thắng."
+    },
+    {
+      "position": 6,
+      "observation": "Kết chặng, nhìn lại cả cách đi và hệ quả, trước sau đúng mực thì rất thuận; kết cục không có sẵn."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu đủ J0–J6, Z0/ZI/Z1–Z6, W0–W6 và C0–C6. Sửa draft: core nói rõ khả năng không bị tổn hại và trách nhiệm công bằng của người nắm quyền; Sơ chuyển từ tránh lỗi tuyệt đối sang có thể tránh lỗi khi giản dị; Tứ sửa đối lập với thách thức thành khiêm, cẩn trọng trước sức mạnh; Thượng bỏ điều kiện máy móc phải không có gì sửa, nhấn cả chặng đúng mực. Ngũ giữ nguy dù chính, không đồng nhất hung của Tam. Giữ dị giải trong meaning. Không biến trật tự cổ thành tôn ti bất biến hoặc khuyết tật thể chất thành đánh giá nhân phẩm.",
+    "editorial": "L1 PASS: title nêu tình thế; hòa nhã, nguyên tắc, biết giới hạn là từ đời thường; sáu hào tự đọc được. L2 PASS: không rò tên nhà chú giải, Hán văn, tên Truyện hay luật vị hào vào trường hiển thị, hình hổ hữu ích. L3 PASS: giữ đuôi hổ, khả năng vượt nguy có điều kiện, Tam nguy do quá sức, Tứ dè dặt, Ngũ nguy dù đúng, Thượng luận theo cả chặng. L4 PASS: sau review sửa symbolic từ vị trí/giới hạn thành vai trò/trách nhiệm, rút hào 2 và hào 5, bỏ lặp câu kết; kiểm lại các điều kiện gốc. L5 PASS: core/hào độc lập, không thêm quẻ biến, dự đoán chắc chắn hay lĩnh vực. Ba đối chiếu: editorial.coreMeaning gốc nói can đảm/hiểu hoàn cảnh → ảnh đuôi hổ và hòa nhã đúng đắn (J0 Z0); lineReadings.4.title gốc quyết đoán không độc đoán → ngay cả quyết định đúng cũng nguy (J5 C5); editorial.naturalImage giữ nguyên đúng Đại Tượng (ZI); lineReadings.5.interpretation từ trưởng thành qua kinh nghiệm → xét cả chặng, kết quả tốt có điều kiện (J6 C6). Đọc trực tiếp toàn bộ bản hiển thị và rà từng câu bằng mắt, không xác minh được đọc thành tiếng."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 10,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ core: đi qua sức mạnh nguy hiểm bằng ứng xử hòa nhã có nguyên tắc; shadow giữ giới hạn quyền/năng lực. Không thêm hào hay quẻ biến tự động."
+    },
+    {
+      "kind": "main",
+      "main": 10,
+      "changingPositions": [
+        3,
+        5
+      ],
+      "emerging": 14,
+      "observation": "Đảo Tam 0→1, Ngũ 1→0 tạo [1,1,1,1,0,1] = Đại Hữu. Core Lý vẫn độc lập; Tam cảnh báo chưa đủ năng lực mà cậy quyền, Ngũ cảnh báo quyền chính đáng vẫn nguy; không nhập kết luận Đại Hữu vào core."
+    },
+    {
+      "kind": "changing-line",
+      "main": 10,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 61,
+      "observation": "Đảo Tứ 1→0 tạo [1,1,0,0,1,1] = Trung Phu. Đọc riêng Tứ: rất gần nguy nhưng khiêm và cẩn trọng, cuối có thể thuận; không suy từ một hào thành chắc thắng, không lẫn Tam bị hại."
+    },
+    {
+      "kind": "emerging",
+      "main": 1,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 10,
+      "observation": "Càn [1,1,1,1,1,1] đổi Tam tạo [1,1,0,1,1,1] = Lý. Core Lý ở vị trí xu hướng: có thể chuyển tới hoàn cảnh phải điều tiết sức mạnh và ứng xử đúng mực; không cam kết nguy sẽ qua hoặc xét cả sáu hào mới."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
