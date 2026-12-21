@@ -1,0 +1,61 @@
+{
+  "number": 37,
+  "name": "Phong Hỏa Gia Nhân",
+  "shortName": "Gia Nhân",
+  "chineseName": "家人",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi gia đình là nơi đạo đức bắt đầu",
+    "artwork": "37.webp",
+    "naturalImage": "Gió sinh từ lửa, lan tỏa hơi ấm ra bên ngoài.",
+    "symbolicInterpretation": "Gió và lửa làm nhau mạnh lên. Lời nói có căn cứ và việc làm nhất quán từ những chuyện gần gũi nhất có thể tạo ảnh hưởng tốt ra đời sống rộng hơn.",
+    "coreMeaning": "Gia Nhân nói về việc xây dựng nề nếp từ bên trong gia đình, đặc biệt coi trọng sự ngay thẳng, bền lòng của người phụ nữ trong việc vun vén mái ấm. Khi cha mẹ biết làm gương và mỗi thành viên làm tròn trách nhiệm của mình, cả nhà có nền tảng để sống hòa thuận.",
+    "shadow": "Vì nể tình thân, ta dễ bỏ qua điều sai hoặc đòi hỏi người khác giữ nguyên tắc mà bản thân không thực hiện. Cả hai đều làm suy yếu nề nếp gia đình.",
+    "distilledWisdom": "Gia đình bền vững không chỉ nhờ tình thương, mà còn nhờ sự nhất quán giữa điều mỗi người nói và cách họ sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đặt nguyên tắc từ đầu",
+      "interpretation": "Đặt nguyên tắc từ sớm, trước khi thói quen xấu hình thành, có thể giúp tránh những điều phải hối tiếc. Đợi đến khi mọi việc đã rối mới uốn nắn sẽ khó hơn và dễ làm tổn thương tình thân."
+    },
+    {
+      "position": 2,
+      "title": "Giữ trách nhiệm trong công việc thường ngày",
+      "interpretation": "Không nên tự ý quyết định ngoài phần trách nhiệm của mình. Điều thuận lợi lúc này là chăm lo tốt những việc thiết yếu trong nhà, như bữa ăn, biết phối hợp với người thân và bền bỉ làm đúng phần việc ấy."
+    },
+    {
+      "position": 3,
+      "title": "Nghiêm khắc mà không hà khắc",
+      "interpretation": "Quá nghiêm khắc có thể làm tổn thương người thân, gây căng thẳng đáng lo và khiến chính mình hối tiếc. Dù vậy, nếu vẫn giữ được nề nếp thì tình thế còn có thể chuyển tốt. Trái lại, nếu vì chiều nhau mà buông bỏ mọi nguyên tắc, sự vui vẻ trước mắt dễ kết thúc bằng hổ thẹn."
+    },
+    {
+      "position": 4,
+      "title": "Gây dựng sự sung túc cho gia đình",
+      "interpretation": "Làm cho gia đình thêm sung túc và giữ được những gì đã gây dựng là một điều rất thuận lợi. Điều ấy đến từ việc biết chăm lo đời sống vật chất, giữ đúng trách nhiệm và phối hợp với người thân."
+    },
+    {
+      "position": 5,
+      "title": "Khi gia đình thật sự đồng lòng",
+      "interpretation": "Khi người dẫn dắt làm tròn trách nhiệm và mọi người thật lòng yêu thương, nâng đỡ nhau, gia đình không cần dựa vào việc buộc nhau nghe lời. Có được sự hòa thuận ấy thì không cần quá lo lắng; đây là tình thế thuận lợi."
+    },
+    {
+      "position": 6,
+      "title": "Muốn được kính trọng, hãy làm gương",
+      "interpretation": "Muốn giữ được nề nếp lâu dài, cần chân thành để người khác tin cậy và nghiêm túc để họ kính trọng. Người đặt ra nguyên tắc phải tự mình thực hiện trước. Khi giữ được cả lòng tin và sự kính trọng ấy, về lâu dài có thể đạt kết quả tốt."
+    }
+  ],
+  "source": {
+    "file": "37-phong-hoa-gia-nhan.md",
+    "sha256": "c2fe62064f7a3f7fcea9604daae1f47a82e615db32543bcddb2151d5e40dcd6a"
+  }
+}
