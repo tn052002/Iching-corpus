@@ -26,3 +26,12 @@
 - In-flight claim for rerun 01: `56fe31ac55ea2a7c2c70cafbf7f511c2c10e4cf4`, status in_progress, attempt=0. This owner-authorized pause changes HEAD and revokes that claim's write lease. Do not publish from it, reset it, or consume a rework. The earlier PASS proposal remains in Git history and current output until a valid new round.
 - Read AGENTS.md, editorial/source-revision/AGENTS.md, worker-runbook.md, editorial-standard.md and audit-contract.md at verified HEAD; no source-specific execution rules remain in the task prompt.
 - Next action: wait for owner direction and confirm the old run has ended before owner-controlled claim recovery/rerun. Keep the automation and repository queue paused; do not start 02.
+
+## Owner-authorized claim recovery — 2026-12-21
+
+- Owner explicitly authorized recovery and an independent rerun of **01 Thuần Càn only** under the consolidated GitHub-only instructions.
+- The revoked claim `56fe31ac55ea2a7c2c70cafbf7f511c2c10e4cf4` has terminated. Automation run `b5dc9b8f-fe30-832a-bd7e-47c2d542e975` ended at 2026-12-21T03:56:27Z and reported STOPPED (owner pause); no publish occurred. Its unpublished candidate is not evidence of a new accepted proposal.
+- The prior published PASS at `936cf41430f61ef282bad131922919cee73274e6` is preserved. Review must independently derive from classical sources and compare the new proposed output with the prior published candidate; append review history.
+- Restored checkpoint with state machine `start` → `reset 01` → `pause`, all locally before publishing. The recovery does not consume editorial reworks. All seven tests passed. Status: 01 pending, reworks=0, enabled=false, pauseAfter=1; all other entries unchanged.
+- Owner authorizes starting this recovered checkpoint after reenabling the same generic repository-driven automation. Read all required docs from the exact signal HEAD. GPT-6.2/high is the requested preference; report actual runtime verification limits. Do not use prior prompt instructions or unpublished candidate as authority.
+- After Càn's PASS, finish must pause the queue automatically. Do not begin Khôn until separate manual approval. Do not mark golden or merge.
