@@ -1,0 +1,614 @@
+{
+  "number": 25,
+  "sourceFile": "25-thien-loi-vo-vong.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch – quẻ 25 無妄, Kinh",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/无妄",
+      "accessed": "2026-12-20 PT (2026-12-21 UTC), mở trang Hán văn trực tiếp qua web; đọc các đoạn được chỉ rõ."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch – Thoán và Đại/Tiểu Tượng, 無妄",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/无妄",
+      "accessed": "2026-12-20 PT (2026-12-21 UTC), mở trang Hán văn trực tiếp qua web; đọc các đoạn được chỉ rõ."
+    },
+    {
+      "id": "WK",
+      "title": "Chu Dịch Chính Nghĩa – Vương Bật chú, Khổng Dĩnh Đạt sớ, quyển 3 無妄",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03無妄",
+      "accessed": "2026-12-20 PT (2026-12-21 UTC), mở trang Hán văn trực tiếp qua web; đọc các đoạn được chỉ rõ."
+    },
+    {
+      "id": "ZH",
+      "title": "Chu Hy, Chu Dịch Bản Nghĩa, dẫn trong Bản Nghĩa Thông Thích quyển 1 và Truyền Nghĩa Phụ Lục quyển 5 thượng",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-20 PT (2026-12-21 UTC), mở trang Hán văn trực tiếp qua web; đọc các đoạn được chỉ rõ. Đối chiếu thêm bản https://zh.wikisource.org/zh-hant/周易傳義附録_(四庫全書本)/卷05上 phần 本義 và 朱氏附録."
+    },
+    {
+      "id": "HB",
+      "title": "Hồ Bính Văn, Chu Dịch Bản Nghĩa Thông Thích, quyển 1, các đoạn 通曰",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-20 PT (2026-12-21 UTC), mở trang Hán văn trực tiếp qua web; đọc các đoạn được chỉ rõ."
+    },
+    {
+      "id": "CD",
+      "title": "Trình Di, Y Xuyên Dịch Truyện, Truyền Nghĩa Phụ Lục quyển 5 thượng, phần 傳",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義附録_(四庫全書本)/卷05上",
+      "accessed": "2026-12-20 PT (2026-12-21 UTC), mở trang Hán văn trực tiếp qua web; đọc các đoạn được chỉ rõ."
+    },
+    {
+      "id": "LD",
+      "title": "Lý Đỉnh Tộ, Chu Dịch Tập Giải quyển 6: Ngu Phiên, Hầu Quả, Cửu Gia Dịch và Thôi Cận theo tên ghi tại từng đoạn",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解_(李鼎祚)/卷六",
+      "accessed": "2026-12-20 PT (2026-12-21 UTC), mở trang Hán văn trực tiếp qua web; đọc các đoạn được chỉ rõ. Đọc phần 無妄 từ Đại Tượng đến Thượng Cửu; không dùng đoạn Nhị bị thiếu trước dòng 263."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ (l.121)",
+      "gloss": "元亨利貞: có triển vọng thông đạt lớn, lợi ở sự đúng đắn và bền giữ; trái chính sinh lỗi/họa, không lợi tiến đi."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu (l.122)",
+      "gloss": "無妄往吉: không vọng mà đi thì tốt."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục Nhị (l.123)",
+      "gloss": "不耕穫、不菑畬: hình ảnh cày/gặt và khai/thuần hóa ruộng, hai vế có dị giải; kết quả là lợi đi tiếp, không phải lời hứa hưởng mà không làm."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục Tam (l.124)",
+      "gloss": "Con bò bị buộc, người qua đường được bò, người trong làng gặp họa; nêu chênh lệch lợi/hại bất ngờ."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Cửu Tứ (l.125)",
+      "gloss": "可貞無咎: có thể giữ vững, không lỗi; không nói tiến sẽ cát."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Cửu Ngũ (l.126)",
+      "gloss": "Hình ảnh bất ổn/bệnh vô vọng; không dùng thuốc mà có vui; ẩn dụ không phải chỉ dẫn y tế hiện đại."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Cửu (l.127)",
+      "gloss": "行有眚無攸利: đi tiếp có sai họa, không có lợi; không tuyên bố đại hung."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Thoán (l.129)",
+      "gloss": "Cương từ ngoài vào làm chủ bên trong, động và kiện, cương trung có ứng. Thông lớn nhờ chính, thuận lẽ trời; nếu trái chính, tiến không có chỗ đến."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng (l.132)",
+      "gloss": "Sấm vận hành dưới trời, vạn vật được vô vọng; bậc trị vì thuận thời, nuôi dưỡng muôn vật."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Sơ (l.133)",
+      "gloss": "Đi không vọng thì đạt chí."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Nhị (l.134)",
+      "gloss": "未富: không lấy giàu/lợi làm mục tiêu tất yếu theo Trình/Chu; các chú giải khác giải khác."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tam (l.135)",
+      "gloss": "Người qua đường được bò, làng chịu họa; giữ mối tương phản được/mất."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tứ (l.136)",
+      "gloss": "固有之: giữ chắc điều vốn có/đang giữ; nhấn giữ chứ không thúc tiến."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Ngũ (l.137)",
+      "gloss": "Thuốc cho tình thế vô vọng không thể đem ra thử tùy tiện; lập luận về hành động sai đối tượng."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Thượng (l.138)",
+      "gloss": "Họa khi tiến ở chỗ cùng cực của thời thế."
+    },
+    {
+      "id": "WK0",
+      "witnessId": "WK",
+      "locator": "Quái từ, Thoán (l.126–142)",
+      "gloss": "Vương/Khổng xem cương làm chủ, sự ngay chính làm mất giả trá; đi trái chính mà không sửa thì không được trợ lực."
+    },
+    {
+      "id": "WKI",
+      "witnessId": "WK",
+      "locator": "Đại Tượng (l.144–149)",
+      "gloss": "Sấm làm muôn vật nghiêm chỉnh; đến khi không vọng, vật được trọn tính, thuận thời mà nuôi dưỡng."
+    },
+    {
+      "id": "WK1",
+      "witnessId": "WK",
+      "locator": "Sơ (l.151–155)",
+      "gloss": "Cương tại dưới, biết hạ mình và hành động không sai lệch nên đi đạt chí."
+    },
+    {
+      "id": "WK2",
+      "witnessId": "WK",
+      "locator": "Nhị (l.157–162)",
+      "gloss": "Đọc là không cày mà gặt, không khai mà được ruộng đã thuần; nhận/trọn việc người khác khởi đầu, không giành cái hay về mình, không tự chuyên."
+    },
+    {
+      "id": "WK3",
+      "witnessId": "WK",
+      "locator": "Tam (l.164–170)",
+      "gloss": "Đọc hành nhân là người thi hành việc công, giữ bò của người vượt phận; tai họa là chế tài cho hành vi không đúng. Khác đọc tai họa ngoài lỗi của Chu Hy."
+    },
+    {
+      "id": "WK4",
+      "witnessId": "WK",
+      "locator": "Tứ (l.171–177)",
+      "gloss": "Dương ở vị âm làm sức mạnh khiêm thuận, có thể giữ chính mà khỏi lỗi."
+    },
+    {
+      "id": "WK5",
+      "witnessId": "WK",
+      "locator": "Ngũ (l.179–184)",
+      "gloss": "Dùng hình ảnh bệnh để nói việc người: nếu nguyên do không ở sai lệch của chủ thể, cải sửa chính cái đang đúng hoặc gây phiền cho người khác có thể gia tăng hại; không phải cấm đáp ứng cần thiết."
+    },
+    {
+      "id": "WK6",
+      "witnessId": "WK",
+      "locator": "Thượng (l.186–189)",
+      "gloss": "Ở cực điểm không còn hợp để động, chỉ nên giữ yên; tiến gây họa."
+    },
+    {
+      "id": "ZH0",
+      "witnessId": "ZH",
+      "locator": "本義 quái từ, Thông Thích l.2168–2173; Phụ Lục l.545–550",
+      "gloss": "Vô vọng là lẽ thực tự nhiên; ghi cách viết 無望 (không mong mà có) cũng thông. Biến từ Tụng theo thuyết riêng; cương trung ở Ngũ và ứng Nhị; đại hanh tùy chính."
+    },
+    {
+      "id": "ZHI",
+      "witnessId": "ZH",
+      "locator": "本義 Đại Tượng, Phụ Lục l.630–632",
+      "gloss": "Sấm phát động sức sống, mỗi vật được đúng tính của nó; thuận thời nuôi dưỡng mà không vì tư ý."
+    },
+    {
+      "id": "ZH1",
+      "witnessId": "ZH",
+      "locator": "本義 Sơ, Thông Thích l.2182–2184",
+      "gloss": "Cương ở trong là chủ của thành thật; hành động như vậy thuận lợi."
+    },
+    {
+      "id": "ZH2",
+      "witnessId": "ZH",
+      "locator": "本義 Nhị, Thông Thích l.2189–2192; Phụ Lục l.665–693",
+      "gloss": "Mềm thuận trung chính, theo thời và lẽ mà không có tư ý cầu lợi; không chủ tâm tạo ra ở đầu hay trông mong ở cuối, sự đến tự nhiên; không phải cứ không lao động mà đợi giàu."
+    },
+    {
+      "id": "ZH3",
+      "witnessId": "ZH",
+      "locator": "本義 Tam, Thông Thích l.2203–2206; Phụ Lục l.712–717",
+      "gloss": "Vẫn gọi sáu hào là không vọng; Tam không đắc vị, gặp họa vô cớ như khách qua lấy bò, dân cư lại bị tra hỏi."
+    },
+    {
+      "id": "ZH4",
+      "witnessId": "ZH",
+      "locator": "本義 Tứ, Thông Thích l.2215–2217",
+      "gloss": "Cương ở thể Càn, dưới không có ứng; có thể giữ vững mà không lỗi, không phải lúc mở việc."
+    },
+    {
+      "id": "ZH5",
+      "witnessId": "ZH",
+      "locator": "本義 Ngũ, Thông Thích l.2222–2224; Phụ Lục l.744–756",
+      "gloss": "Ngũ trung chính và ứng Nhị; tình thế bất ngờ có thể tự lắng, không tùy tiện sửa cái vốn đúng."
+    },
+    {
+      "id": "ZH6",
+      "witnessId": "ZH",
+      "locator": "本義 Thượng, Thông Thích l.2229–2231",
+      "gloss": "Thượng không tất có vọng tâm; chỉ vì đã cùng cực nên không thể tiếp tục đi."
+    },
+    {
+      "id": "HB2",
+      "witnessId": "HB",
+      "locator": "通曰 Nhị, l.2192–2202",
+      "gloss": "Cày/gặt, khai/thuần ruộng là đầu/cuối. Phân tích dị biệt có hay không chữ 而; theo thời mà làm khác với cố tạo tác vì lợi."
+    },
+    {
+      "id": "HB3",
+      "witnessId": "HB",
+      "locator": "通曰 Tam, l.2206–2214",
+      "gloss": "Phân biệt tự gây lỗi với họa đến từ ngoài; cái được trái lẽ của người khác và cái mất không đáng có của người cư."
+    },
+    {
+      "id": "HB6",
+      "witnessId": "HB",
+      "locator": "通曰 Thượng, l.2231–2236",
+      "gloss": "Sơ và Nhị thuận động, Tứ giữ, Ngũ không sửa bừa, Thượng không đi. Đây là phân biệt thời, không phải mọi hào đều đứng yên."
+    },
+    {
+      "id": "CD0",
+      "witnessId": "CD",
+      "locator": "傳 quái từ và Thoán, Phụ Lục l.542–544, 588–603",
+      "gloss": "Chính là cốt của vô vọng; dù không có tà tâm nhưng trái lẽ vẫn là vọng. Khi đã đúng, thêm hành vi quá mức có thể thành sai; Sơ là chủ động thuận thời."
+    },
+    {
+      "id": "CDI",
+      "witnessId": "CD",
+      "locator": "傳 Đại Tượng, l.613–621",
+      "gloss": "Sấm đánh thức mầm sống; nuôi người và vật theo thời, để mỗi vật được điều thích hợp."
+    },
+    {
+      "id": "CD2",
+      "witnessId": "CD",
+      "locator": "傳 Nhị và Tiểu Tượng, l.650–664, 687–692",
+      "gloss": "Không khởi việc vì ham lợi, làm thuận sự lý, hành động theo thời vẫn hợp; chưa chắc vì giàu mà làm."
+    },
+    {
+      "id": "CD3",
+      "witnessId": "CD",
+      "locator": "傳 Tam và Tiểu Tượng, l.698–720",
+      "gloss": "Tam có vọng, động vì ham muốn; lợi người này đi với mất người kia, không nên coi cái được sai lẽ là lợi thực."
+    },
+    {
+      "id": "CD4",
+      "witnessId": "CD",
+      "locator": "傳 Tứ, l.721–731",
+      "gloss": "Mạnh nhưng không thái quá, không tư lợi; giữ chắc điều đang đúng thì tránh lỗi."
+    },
+    {
+      "id": "CD5",
+      "witnessId": "CD",
+      "locator": "傳 Ngũ, l.732–754",
+      "gloss": "Người vốn đúng mà gặp sự không thuận từ bên ngoài không nên tự biến đổi cái đúng để khắc phục bằng mọi giá; cái cần sửa thì vẫn phải sửa."
+    },
+    {
+      "id": "CD6",
+      "witnessId": "CD",
+      "locator": "傳 Thượng, l.757–765",
+      "gloss": "Tiến thêm khi đã cực là vượt lẽ và có lỗi, khác cách Chu Hy vẫn xem không vọng mà thời đã hết."
+    },
+    {
+      "id": "LDI",
+      "witnessId": "LD",
+      "locator": "Đại Tượng l.244–252, Cửu Gia Dịch/Ngu Phiên/Hầu Quả",
+      "gloss": "Sấm và khí động làm vật sinh; nuôi vật theo thời; phương thức ứng xử khác tùy thời."
+    },
+    {
+      "id": "LD5",
+      "witnessId": "LD",
+      "locator": "Ngũ l.283–288, Ngu Phiên và Hầu Quả",
+      "gloss": "Không thử phương thuốc không rõ thích hợp; Hầu Quả giải bằng quan hệ người đứng đầu với phía dưới."
+    },
+    {
+      "id": "LD6",
+      "witnessId": "LD",
+      "locator": "Thượng l.290–296, Ngu Phiên/Thôi Cận",
+      "gloss": "Tiến thêm trái thời; Thôi Cận đọc cùng cực chuyển sang vọng."
+    }
+  ],
+  "meaning": {
+    "nature": "Kinh vừa có triển vọng đại hanh khi lợi trinh vừa cảnh báo phi chính; 無妄 trong Truyện/chú giải là không sai lệch, giả trá hay cưỡng làm, đồng thời có lớp 無望: chuyện lợi/hại ngoài dự tính. Không thu hẹp thành chân thật với cảm xúc mình hoặc lời khuyên bỏ kỳ vọng.",
+    "movement": "Chấn động ở trong, Càn kiện ở ngoài; Thoán lấy cương vào trong làm chủ, động mà kiện và Ngũ cương trung ứng Nhị. Sức động có thể phát huy khi hợp lý; Đại Tượng chuyển sang thuận thời nuôi vật đúng bản tính. Chủ động Sơ/Nhị, giữ Tứ, không sửa sai đối tượng Ngũ, ngừng Thượng; không chống mọi hành động.",
+    "timeAndPosition": "Sơ dương đắc vị là chủ Chấn; Nhị âm trung chính chính ứng Ngũ dương trung chính; Tam âm cư dương, cuối nội quái, khác diễn giải về có vọng và họa ngoài ý; Tứ dương cư âm, không chính ứng Sơ (cùng dương), có cách đọc khiêm thuận/giữ vững; Ngũ đủ phẩm chất và hỗ trợ nhưng vẫn gặp bất trắc, Thượng dương ở vị âm cuối Càn, thời đã cực. Các quan hệ này là cách giải của Truyện và chú giải, không biến thành sáu giai đoạn bắt buộc.",
+    "limits": "Nguyên hanh có điều kiện chính, phi chính tự sinh眚 và bất lợi đi. Sơ 往吉; Nhị 利有攸往 không bảo đảm lợi nhuận; Tam 災 không tự thêm kết cục hay lời phán đạo đức; Tứ chỉ 無咎 có điều kiện giữ; Ngũ 有喜 không thử chữa tùy tiện trong hình tượng, không là lời y tế; Thượng 有眚無攸利 khi hành, không tự thêm đại hung.",
+    "uncertainty": "無妄/無望: Chu Hy thừa nhận hai lớp; không đồng nhất tất cả hậu quả với nhân quả đạo đức. Quái từ/Thoán: Vương–Khổng và Chu đọc không lợi đi khi phi chính, Trình nhấn kể cả đã đúng nếu thêm điều vượt mức sẽ thành vọng. Quái biến: Chu Hy từ Tụng, Trình dùng Khôn đổi Sơ để thành Chấn; giữ riêng, không khẳng định một quy tắc bắt buộc. Nhị Vương–Khổng đọc thành việc người trước không kể công, Trình thuận sự lý và không khởi sớm vì lợi, Chu không tự tạo hay cầu kết quả, dị biệt về 而/未富. Tam Vương–Khổng có chế tài, Trình nói vọng động được/mất, Chu nhấn nạn vô cớ; bản hiển thị theo hình ảnh trong Kinh và hướng Chu, giữ bất trắc và bất đối xứng lợi hại, không cho rằng mọi trường hợp đều vô lỗi. Ngũ ẩn dụ bệnh dùng ở nhân sự, truyền thống có cách đọc tự khỏi nhưng không được dùng như tri thức y học. Thượng Chu vẫn vô vọng mà thời cùng; Trình/Thôi xem vượt cực mới thành vọng; cùng kết luận không tiến thêm."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề quen thuộc: tính chân thực và không cưỡng tạo, khi core làm rõ đúng lẽ và bất trắc.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "ZH0",
+        "CD0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "revise",
+      "reason": "Giữ đúng hình ảnh trời và sấm; bỏ phần giải thích trừu tượng 'sức động xuất hiện thuận theo quy luật tự nhiên' và để hàm ý trong symbolicInterpretation.",
+      "anchorIds": [
+        "ZI",
+        "WKI",
+        "ZHI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Bổ sung phần nuôi dưỡng đúng thời của Đại Tượng mà original bỏ thiếu; không diễn thành chống mọi chuyển động.",
+      "anchorIds": [
+        "ZI",
+        "WKI",
+        "ZHI",
+        "CDI",
+        "LDI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Khôi phục đại hanh lợi trinh, phi chính và điều kiện, phân biệt điều chủ quan thấy đúng với đúng thực tế.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "WK0",
+        "ZH0",
+        "CD0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Giữ nỗi bất trắc độc lập với lỗi cá nhân, bổ sung mặt tự tạo họa do can thiệp vào chính điều không sai; không quy trách nhiệm cho nạn nhân.",
+      "anchorIds": [
+        "J0",
+        "J3",
+        "Z3",
+        "ZH3",
+        "HB3",
+        "J5",
+        "Z5",
+        "WK5",
+        "CD5"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Lời kết nguyên gốc giữ đúng trọng tâm hành động vì điều đúng, không biến nhu cầu kết quả thành động cơ làm sai.",
+      "anchorIds": [
+        "J0",
+        "J2",
+        "Z0",
+        "Z2",
+        "ZH2",
+        "CD2"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Tiêu đề đã nói rõ hướng động chân chính, không dùng ảnh tượng bí hiểm.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "ZH1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "revise",
+      "reason": "Original có ý chần chừ, giữ ý không tính thừa nhưng trả lại 往吉 và điều kiện thực tế thay vì chỉ động cơ.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "WK1",
+        "ZH1",
+        "J0"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ cách nói không chỉ vì thành quả, hào văn mới làm rõ không tính cầu lợi trước.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "ZH2",
+        "CD2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thành lời dạy kiên nhẫn/học tập chung chung, không có nét không cầu mà được, cũng mất điều kiện lợi tiến. Dùng phần gặp nhau của Chu/Trình và nghĩa không kể công của Vương–Khổng; không hứa hưởng lợi vô công.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "WK2",
+        "ZH2",
+        "HB2",
+        "CD2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Tiêu đề đúng với nghĩa vô cố ở Chu Hy và hình tượng lợi hại lệch; nghiên cứu giữ dị giải chế tài.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "ZH3",
+        "HB3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục hình ảnh cụ thể và tương phản; chọn lớp Chu/Hồ phù hợp ngôn ngữ quẻ, không tự cam kết hóa giải; ghi cách đọc quan chế của Vương–Khổng và Trình là dị giải.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "ZH3",
+        "HB3",
+        "WK3",
+        "CD3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ chính đáng gần 可貞, đủ dễ hiểu.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "WK4",
+        "ZH4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Original giữ giá trị chung nhưng thiếu giới hạn không mở việc và kết quả vô cữu có điều kiện.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "WK4",
+        "ZH4",
+        "CD4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Tiêu đề tự nhiên và riêng với Tiểu Tượng Ngũ: không thử thuốc không đáng thử.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "WK5",
+        "CD5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original đã có phân biệt can thiệp/y tế nhưng quá rộng, thiếu khả năng tình thế tự lắng và điều kiện cái đang đúng; chỉ dùng ẩn dụ nhân sự, không đánh đồng theo dõi bệnh với bói.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "WK5",
+        "ZH5",
+        "CD5",
+        "LD5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề phân biệt chân thành và cưỡng cầu, thân hào bổ sung hết thời và hệ quả.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "ZH6",
+        "CD6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original đúng hướng nhưng bị chìm trong ví dụ; trả lại hành hữu眚, vô sở lợi và sự cùng cực.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "WK6",
+        "ZH6",
+        "HB6",
+        "CD6",
+        "LD6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: động ngay thẳng, hợp thời có triển vọng tốt. Không mở rộng thành cứ tin động cơ thì làm."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: không bày việc vì lợi, lợi đi tiếp khi theo thời; không mặc định hễ nỗ lực sẽ có thưởng hoặc không làm cũng được giàu."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: được/mất lệch nhau, họa có thể không do người chịu thiệt gây nên. Để riêng dị giải có chế tài, không gán cả sáu hào là lỗi cá nhân."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: nền đang đúng, giữ vững và không mở thêm việc có thể tránh lỗi; không nâng thành cát hay thành công."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: bất ổn không đồng nghĩa cái đang đúng cần bị sửa, không thử can thiệp tùy tiện; triển vọng tự lắng là có điều kiện; không chỉ dẫn điều trị."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: khi đã đến cùng, tiến nữa bất lợi và có thể gây họa cả khi tâm ngay; không lẫn với lỗi chủ ý hay đại hung."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Rà từng câu theo J/Z và đối chiếu chú giải. Core sửa nguyên gốc 'điều mình thấy đúng' thành điều đúng, hợp thực tế, có triển vọng thuận lợi có điều kiện, không nhầm thành ý định đủ. Nhị sửa từ công sức/thành quả sang kết quả ngoài dự tính, không mưu lợi/giành công và lợi đi. Tam khôi phục bò và hai bên được/mất; giữ 'đôi khi' trước khác biệt WK3/CD3; không mặc định nạn nhân vô lỗi trong mọi trường hợp. Rà draft mới, Tứ bỏ câu thêm 'cố chứng minh sức mình' vì chứng cứ trọng tâm là giữ chứ không mở việc; Ngũ đưa lại hình thuốc bằng so sánh, giới hạn rõ điều chưa cần sửa, không dùng làm lời y tế. Thượng trả lại không lợi và có眚 khi đi tiếp, không thêm hung. Sáu hào có điều kiện/hệ quả riêng, không tuyến tính hóa.",
+    "editorial": "L1 PASS: 18 trường đọc hiểu riêng, tiêu đề nêu ý; rút naturalImage về tiếng sấm dưới trời. L2 PASS: không có Hán tự, tên tác giả, mô hình hào/quẻ trong text; sấm, bò và thuốc dùng để làm sáng nghĩa, không phải hướng dẫn điều trị. L3 PASS: core giữ chính/phi chính; Nhị có thiện quả ngoài kỳ vọng, Tam bất trắc, Tứ giữ, Ngũ không sửa điều vốn đúng, Thượng ngừng. L4 PASS: thay core 'điều mình thấy đúng'→'phù hợp với điều kiện thực tế' và 'ý định tốt chưa đủ'; bỏ ví dụ học tập/quan hệ ở Nhị, dùng câu về kết quả/mưu lợi; sửa cụm gượng ở draft Tam, đổi 'Ngược lại' ở shadow thành 'Nhưng chính mình'; Thượng gom điều kiện và hậu quả. L5 PASS: văn từng hào đứng riêng, không gắn lĩnh vực, không hứa kết quả, Ngũ giữ ranh giới ẩn dụ. Giữ nguyên editorial.title/distilledWisdom và sáu tiêu đề hào do sát anchor và dễ đọc. Đọc trực tiếp bằng mắt toàn bộ, không xác minh được đọc thành tiếng bằng âm thanh."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 25,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Quẻ tĩnh: đọc core về chủ động chính đáng và giới hạn, cùng sự bất định ở shadow. Không tự xem Sơ hay Ngũ là tín hiệu biến và không nói có kết quả bất ngờ chắc chắn."
+    },
+    {
+      "kind": "main",
+      "main": 25,
+      "changingPositions": [
+        1,
+        6
+      ],
+      "emerging": 45,
+      "observation": "Quẻ chính 25 có Sơ và Thượng cùng đổi sang 45. Core giữ nghĩa hành động theo lẽ và điều kiện; hào Sơ mở, hào Thượng chặn tiến khi đã hết điều kiện. Không nhập hai cảnh thành lời phán phải tiến hay dừng tuyệt đối, cũng không suy diễn về Tụy."
+    },
+    {
+      "kind": "changing-line",
+      "main": 25,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 13,
+      "observation": "Riêng Lục Tam chuyển 25→13; hào nói cái được của người này và tai họa người khác, giữ bất định về lỗi, không dựa vào quẻ Đồng Nhân để tiên đoán sẽ được cứu giúp."
+    },
+    {
+      "kind": "emerging",
+      "main": 12,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 25,
+      "observation": "Từ 12 đổi Sơ sang 25: nhìn Vô Vọng như xu hướng đưa hành động trở về thực tế, không cầu ép kết quả và tôn trọng điều kiện; không cam kết trở ngại chấm dứt hay dùng sáu hào của quẻ biến như các lời riêng."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
