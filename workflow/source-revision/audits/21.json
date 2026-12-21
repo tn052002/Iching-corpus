@@ -1,0 +1,570 @@
+{
+  "number": 21,
+  "sourceFile": "21-hoa-loi-phe-hap.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 噬嗑 · 易經",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/噬嗑",
+      "accessed": "2026-12-21 UTC; mở trực tiếp văn bản Hán tại phần quái từ và sáu hào qua công cụ web."
+    },
+    {
+      "id": "Z",
+      "title": "周易 · 噬嗑 · 彖、象",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/噬嗑",
+      "accessed": "2026-12-21 UTC; mở trực tiếp văn bản Hán tại phần Thoán, Đại Tượng và sáu Tiểu Tượng qua công cụ web."
+    },
+    {
+      "id": "X",
+      "title": "繫辭下 · 卷八之四（周易正義 chép Kinh Truyện kèm sớ）",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/08.4",
+      "accessed": "2026-12-21 UTC; mở trực tiếp văn bản Hán tại phần hai đoạn luận Sơ Cửu và Thượng Cửu Phệ Hạp qua công cụ web."
+    },
+    {
+      "id": "W",
+      "title": "王弼注、孔穎達疏 · 周易正義 · 03噬嗑",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03噬嗑",
+      "accessed": "2026-12-21 UTC; mở trực tiếp văn bản Hán tại phần toàn mục Phệ Hạp qua công cụ web."
+    },
+    {
+      "id": "B",
+      "title": "朱熹 · 周易本義（四庫全書本）卷1",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-21 UTC; mở trực tiếp văn bản Hán tại phần mục ䷔, từ quái từ đến Thượng Cửu qua công cụ web."
+    },
+    {
+      "id": "C",
+      "title": "程頤 · 伊川易傳（程傳 trích trong 古今圖書集成·祥刑典卷006）",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/經濟彙編/祥刑典/第006卷",
+      "accessed": "2026-12-21 UTC; mở trực tiếp văn bản Hán tại phần mục 噬嗑卦, đoạn ghi nhãn 程傳: quái từ, Sơ, Nhị, Tứ, Thượng qua công cụ web."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "卦辭 亨，利用獄",
+      "gloss": "Có đường thông; có lợi cho việc xét xử vụ việc, không chỉ cưỡng chế."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初九 屨校滅趾，无咎",
+      "gloss": "Gông ở chân che ngón chân, không lỗi; hạn chế ban đầu."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 噬膚滅鼻，无咎",
+      "gloss": "Cắn phần mềm mà ngập mũi; có ảnh tượng xử sâu/tổn thương nhưng vô cữu."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "六三 噬昔（臘）肉，遇毒；小吝，无咎",
+      "gloss": "Cắn thịt khô gặp độc; chút khó xử, không lỗi."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "九四 噬乾胏，得金矢，利艱貞，吉",
+      "gloss": "Cắn miếng thịt khô cứng có xương, được kim tiễn; lợi khi gian nan mà giữ đúng, tốt."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "六五 噬乾肉，得黃金，貞厲，无咎",
+      "gloss": "Cắn thịt khô được vàng; giữ đúng trong nguy, không lỗi."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九 何校滅耳，凶",
+      "gloss": "Mang gông che tai; hung, hậu quả nặng."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "彖 頤中有物；噬嗑而亨",
+      "gloss": "Cắn vật ngăn trong miệng rồi khép lại, thông do bỏ vật cản."
+    },
+    {
+      "id": "Z01",
+      "witnessId": "Z",
+      "locator": "彖 剛柔分，動而明，雷電合而章",
+      "gloss": "Cương nhu phân rõ, động đi cùng minh; sấm sét phối hợp làm rõ sự việc."
+    },
+    {
+      "id": "Z02",
+      "witnessId": "Z",
+      "locator": "彖 柔得中而上行，雖不當位",
+      "gloss": "Mềm mà đắc trung ở trên, dù chưa đúng vị vẫn thích hợp xét kiện."
+    },
+    {
+      "id": "ZT",
+      "witnessId": "Z",
+      "locator": "大象 雷電噬嗑；明罰敕法",
+      "gloss": "Sấm chớp; người đứng đầu làm rõ chế tài, chỉnh đốn luật lệ."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初九 小象 不行也",
+      "gloss": "Lỗi dừng lại, không tiến thêm."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "六二 小象 乘剛也",
+      "gloss": "Ở trên hào cứng; gặp đối tượng/điều kiện cứng, khiến xử lý sâu."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "六三 小象 位不當也",
+      "gloss": "Vị trí không thích hợp; nguồn của gặp độc, tức phản ứng bất lợi."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "九四 小象 未光也",
+      "gloss": "Chưa đạt trọn điều sáng rõ; tốt có điều kiện, không tự mãn."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "六五 小象 得當也",
+      "gloss": "Xử lý thích đáng, cho nên có thể vô cữu."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上九 小象 聰不明也",
+      "gloss": "Không biết nghe và nhận thức, dẫn đến hậu quả."
+    },
+    {
+      "id": "X1",
+      "witnessId": "X",
+      "locator": "繫辭下 卷八之四 đoạn 小懲而大誡",
+      "gloss": "Sự ngăn ngừa/chấn chỉnh khi lỗi còn nhỏ có thể giúp tránh sai lầm lớn."
+    },
+    {
+      "id": "X6",
+      "witnessId": "X",
+      "locator": "繫辭下 卷八之四 đoạn 善不積、惡不積",
+      "gloss": "Coi lỗi nhỏ là vô hại nên không bỏ, tích thành lỗi lớn khó cứu."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "卦辭、彖 疏",
+      "gloss": "Có khoảng ngăn nên trên dưới không thông; giải quyết bằng hình luật. Phân biệt minh và động, cần cả hai; Vương Bật giải 上行 là hướng tiến, không nhất thiết phép đổi quẻ."
+    },
+    {
+      "id": "WT",
+      "witnessId": "W",
+      "locator": "大象 疏",
+      "gloss": "Sấm chớp là tượng ngoài, lấy sự minh xét và uy nghiêm của chế tài."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "初九 注疏",
+      "gloss": "Người chịu xử lý, không phải chủ thể xử phạt. Lỗi nhỏ, chế tài nhẹ; chặn hành vi và sửa lỗi."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "六二 注疏",
+      "gloss": "Trung chính, đối tượng chịu xử đúng lý; vì cưỡi cương mà xử sâu/quá phần, vẫn không lỗi vì xử trúng lý trong diễn giải cổ."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "六三 注疏",
+      "gloss": "Không chính vị, người bị xét không phục, sinh oán; nhưng việc xử không trái thuận lý nên có tiểu lận mà không lỗi."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "九四 注疏",
+      "gloss": "Việc không dễ phục; kim là cương, tiễn là trực. Cương trực, kiên định khi khó khăn có lợi; đạo chưa hoàn toàn thông."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "六五 注疏",
+      "gloss": "Vị tôn đắc trung dù không chính, nhu cưỡi cương; vàng tượng trung và cương. Xử đúng đáng, vẫn phải giữ đúng và biết nguy."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "上九 注疏",
+      "gloss": "Ác tích không sửa, chế tài không còn chỉ để khuyên sửa; đến cực hình, hung."
+    },
+    {
+      "id": "B0",
+      "witnessId": "B",
+      "locator": "卦辭、彖",
+      "gloss": "Cửu Tứ là vật cứng chắn trong miệng. Uy và minh cần đắc trung; phẩm chất tương ứng mới ứng lời thuận. 上行 được giải theo biến từ Ích."
+    },
+    {
+      "id": "BT",
+      "witnessId": "B",
+      "locator": "大象",
+      "gloss": "Chu Hy ghi 雷電當作電雷, dị thứ tự không thay nghĩa kết hợp sấm và chớp."
+    },
+    {
+      "id": "B1",
+      "witnessId": "B",
+      "locator": "初九",
+      "gloss": "Sơ/Thượng tượng người chịu xử; bốn hào giữa tượng dùng hình. Lỗi nhỏ, bị hạn chế, dừng ác từ đầu; chút tổn thương mà vô cữu."
+    },
+    {
+      "id": "B2",
+      "witnessId": "B",
+      "locator": "六二",
+      "gloss": "Việc dễ như cắn thịt mềm nhờ trung chính; cưỡi cương vẫn có thương tổn, cuối không lỗi."
+    },
+    {
+      "id": "B3",
+      "witnessId": "B",
+      "locator": "六三",
+      "gloss": "Nhu bất trung chính, người bị xét không phục; gặp độc/thẹn nhưng thời đòi hỏi xử lý, nghĩa không lỗi."
+    },
+    {
+      "id": "B4",
+      "witnessId": "B",
+      "locator": "九四",
+      "gloss": "Thịt khô có xương. Dẫn cổ chế nộp kim và tên khi xét kiện; được điều kiện thích hợp nhưng cần gian nan chính cố mới cát."
+    },
+    {
+      "id": "B5",
+      "witnessId": "B",
+      "locator": "六五",
+      "gloss": "Thịt khô khó hơn thịt mềm nhưng dễ hơn thịt có xương. Vàng: sắc trung, kim theo cổ chế; người ở vị cao có khả năng xử, phải trinh lệ mới vô cữu."
+    },
+    {
+      "id": "B6",
+      "witnessId": "B",
+      "locator": "上九",
+      "gloss": "Vác gông, tội lớn ở cực; không nghe rõ. Biết nghe và lo sớm thì đã có thể tránh hung, không hứa đảo ngược khi đã đến cực."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "卦辭 程傳",
+      "gloss": "獄 khác 刑: xét tình thực giả trước, hiểu nguyên nhân ngăn cách rồi mới phòng ngừa và xử phạt."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "初九、小象 程傳",
+      "gloss": "Gông chân ngăn người lỗi nhỏ tiến vào sai phạm nặng."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "六二 程傳",
+      "gloss": "Xét đúng lý nên dễ phục, song người cứng khó xử cần xử sâu; không đồng nghĩa lỗi của đối tượng là nhỏ."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "九四 程傳",
+      "gloss": "Vật ngăn ngày càng cứng; kim cương tiễn trực, nhận khó khăn và giữ đúng thì tốt, cương minh quá quyết có thể thiếu thận trọng."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "上九、小象 程傳",
+      "gloss": "Không tỉnh ngộ/không nghe, tội tích đến cực; 何 là vác ở cổ."
+    }
+  ],
+  "meaning": {
+    "nature": "Quái từ 亨，利用獄: có vật ngăn hai hàm khép lại, phải cắn gỡ thì mới thông. Đây là quẻ xử lý sự ngăn cách và sai phạm bằng phân xét công minh, không phải chỉ khuyên quyết đoán chung chung. Trình Di phân biệt xét rõ thực hư (獄) với áp dụng hình phạt (刑).",
+    "movement": "Chấn dưới, Ly trên: động mà minh, cương và nhu phân minh nhưng cùng tác dụng; sấm sét phối hợp. Cửu tứ là nét cứng chen trong miệng theo Chu Hy, phải xử lý vật cản mới thông. Đại Tượng thêm yêu cầu làm rõ chế tài và chỉnh đốn luật trước khi áp dụng. Đây là chỉnh lại quan hệ và trật tự bằng hành động có căn cứ, không phải cứ mạnh tay.",
+    "timeAndPosition": "Sơ và Thượng ở ngoài bốn hào giữa, tượng người chịu sự sửa phạt: ban đầu lỗi nhẹ có thể dừng; cuối lỗi tích tụ thành nặng. Nhị âm trung chính nhưng cưỡi cương; xử lý tương đối dễ song có giá phải trả. Tam âm bất trung bất chính, sát Tứ, gặp chống đối. Tứ dương cư âm, không trung, việc cứng khó, có cương trực nhưng chưa quang. Ngũ âm cư dương, đắc trung ở vị cao; cần vừa cứng rắn vừa biết sợ nguy; xử lý đúng chứ không suy từ vị trí ra vô lỗi. Hai đầu là hai tình thế đối chiếu, bốn giữa là các dạng xét xử chứ không sáu bước bắt buộc.",
+    "limits": "Sơ vô cữu khi chặn được sai phạm; Nhị có thương tổn hoặc xử lý sâu mà vẫn vô cữu trong điều kiện đúng lý; Tam tiểu lận vô cữu vì việc phải xử lý dù người làm không hoàn hảo; Tứ lợi gian trinh, cát có điều kiện; Ngũ trinh lệ vô cữu, nguy vẫn thật; Thượng hung do không nghe và tích lỗi. Không suy vô cữu là vô hại, không biến cát thành chắc chắn, không cổ vũ hình phạt thân thể hoặc tự ý trừng trị.",
+    "uncertainty": "Bản Kinh có 昔/臘 ở Tam; Chính Nghĩa dùng 臘. 滅 có nghĩa che/lấp/mất; Sơ là gông che ngón chân, không mặc định chặt ngón. Nhị Vương Bật đọc xử sâu/quá phần mà trúng lý, Trình Di đọc phải xử sâu người cứng chống, Chu Hy nhấn mạnh tổn thương người xem; không đồng nhất diễn giải. Tứ 金矢: Vương/Trình đọc cương trực, Chu Hy viện quy định nộp kim và tên trong xét kiện thời cổ; không gán nghĩa chứng cứ vật chất chắc chắn. Ngũ 黃金 Vương: trung và cương, Chu: sắc trung và kim liên hệ cổ chế; khác nhau về việc người bị xét chịu phục hay không. Thoán 上行 Vương nói hướng tiến, Chu Hy đề xuất chuyển từ Ích; không coi thiết thuyết quẻ biến ấy là quẻ biến thực tế. Thượng 何 đọc như vác gông. Diễn giải hiện đại bảo toàn khác biệt về mức độ rủi ro và tính chính đáng, không tái lập hình luật cổ."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tên gốc trực tiếp và đúng cơ chế tháo vật cản.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "W0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Sấm và chớp đúng Đại Tượng, không cần diễn giải ở trường ảnh.",
+      "anchorIds": [
+        "ZT",
+        "BT"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Giữ hai ảnh tượng; chỉ rõ sấm gợi sự nghiêm minh và chớp là soi sáng, không chỉ phát hiện điều khuất.",
+      "anchorIds": [
+        "Z0",
+        "Z01",
+        "ZT",
+        "WT"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Giữ câu mở đầu tốt. Bổ sung xét rõ thực hư, nguyên tắc minh bạch, khả năng thông có điều kiện; tránh biến quẻ thành sức mạnh thuần túy.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "Z01",
+        "Z02",
+        "ZT",
+        "C0",
+        "B0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "keep",
+      "reason": "Nhận diện sai hoặc xử thiếu công bằng là nguy đúng minh/cương/trung; câu đã rõ, không cần viết lại.",
+      "anchorIds": [
+        "Z01",
+        "Z02",
+        "J5",
+        "C0",
+        "C4"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Kết tinh minh và động, xét nguyên nhân và đúng mức, không lặp cổ tự.",
+      "anchorIds": [
+        "Z01",
+        "Z02",
+        "C0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Tên đúng dừng lỗi ở đầu.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "X1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Chuyển trọng tâm về người chịu hậu quả/sửa lỗi; giữ tổn thương nhỏ và ý ngăn lỗi, bỏ lặp câu cuối.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "B1",
+        "X1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Hào không phải chỉ khuyên tránh xử quá mức: xử đúng mà gặp sức cản và giá phải trả.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "B2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ gán lỗi nhỏ, vì ảnh thịt mềm nói tính tương đối dễ xử, không nói độ nghiêm trọng tội. Giữ tổn thương/xử sâu lẫn vô cữu có căn cứ, không khuyến khích bạo lực.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "B2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Diễn đạt độc là phản ứng/oán khi xử việc khó, không chỉ bất ngờ.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "B3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bổ sung chủ thể vị/khả năng không phù hợp, sự không phục, tiểu lận nhưng vô cữu trong trường hợp việc đúng lý.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "B3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Kiên định trước việc khó đã tóm đúng gian trinh.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay khẳng định phải có chứng cứ bằng cương trực và gian trinh; cổ chế Chu Hy và biểu tượng Vương/Trình được phân tầng, giữ cát có điều kiện.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "B4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Phù hợp đắc trung và vị tôn.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "B5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục độ khó, trung/cương, trinh lệ vô cữu; không biến công tâm thành bảo đảm quyết định vô hại.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "B5",
+        "Z02"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Đúng không nghe ở Tiểu Tượng.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "X6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Nêu rõ lỗi tích tụ và hậu quả nặng (hung), không thêm lời hứa cứu vãn khi đến cực.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "X6",
+        "W6",
+        "B6",
+        "C6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Người được chấn chỉnh ở đầu, dừng lỗi nhỏ; hậu quả nhẹ không đồng nghĩa hại lâu dài."
+    },
+    {
+      "position": 2,
+      "observation": "Người xử có căn cứ, tương đối dễ nhưng vấp sức cản và có thương tổn/xử sâu; vẫn có thể vô cữu nếu đúng lý, không đồng nhất với Sơ."
+    },
+    {
+      "position": 3,
+      "observation": "Việc khó và người xử chưa tương xứng nên gặp chống đối; tiểu lận, vô cữu nếu việc đáng xử; không phải hung."
+    },
+    {
+      "position": 4,
+      "observation": "Cản trở cứng khó hơn, lợi thế cương trực; tốt khi nhận khó và bền giữ đúng; chưa sáng trọn."
+    },
+    {
+      "position": 5,
+      "observation": "Vị trí/quyền phân xử và sự trung dung không bảo đảm an toàn; trinh lệ mới vô cữu, không tuyên cát như Tứ."
+    },
+    {
+      "position": 6,
+      "observation": "Người không chịu nghe và sửa lỗi, tích đến cực; hung, cơ hội sửa chữa thu hẹp, không đồng nhất với Sơ."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu J/Z từng hào với W/B/C và X cho hai đầu. Bản thảo ban đầu Nhị nói lỗi nhỏ nên sửa để không lẫn Sơ; bỏ cách nói chứng cứ chắc chắn ở Tứ vì 金矢 có dị giải, giữ cương trực và gian trinh; bổ sung Ngũ nguy dù đúng và Tam tiểu lận vô cữu. Thượng giữ mức hung, không thêm lời giải cứu. Core thêm xét sự thật và nguyên tắc rõ, tránh coi quyền xử lý là quyền trừng phạt tùy tiện. Tách cổ chế khỏi lời dùng hiện đại. Trên bản viết lần một, sửa Nhị từ “dễ gây tổn thương” sang “ngay cả khi việc giải quyết có vẻ dễ ... vẫn có thể gây tổn thất” và ràng buộc mức cần thiết, để không đánh mất ảnh tượng thịt mềm cũng như không cổ vũ nghiêm khắc vô hạn.",
+    "editorial": "L1 PASS: title dễ hiểu và mỗi đoạn diễn sự việc ngay; Nhị làm rõ xử đúng vẫn chịu hệ quả. L2 PASS: không cổ tự, nguồn, thuật ngữ hay lời quẻ biến trong trường hiển thị. L3 PASS: minh xét và xử vật cản, hai vai chịu/xử rõ; Tam/L4/L5 giữ hệ quả khác nhau. L4 PASS: cắt lặp Sơ, thay văn chung chung Tam, đơn giản hóa hình ảnh. L5 PASS: từng hào độc lập, không dự đoán tất định, không tư vấn lĩnh vực cụ thể. Ví dụ: editorial.coreMeaning từ quyết đoán chung bổ sung xét sự thật + luật rõ (J0/C0/ZT); lineReadings.1.interpretation từ lỗi nhỏ thành việc tương đối rõ nhưng xử gặp sức cản/tổn thương có điều kiện vô cữu (J2/Z2/W2/B2); lineReadings.3.interpretation bỏ chứng cứ như nghĩa duy nhất của kim tiễn, giữ cương trực và gian trinh (W4/B4/C4); editorial.distilledWisdom giữ câu sáng rõ và xử đúng mức (Z01/C0). Đã đọc bằng mắt toàn bộ, không thể xác minh đọc thành tiếng bằng âm thanh. Vòng đọc thứ hai tách nhịp ảnh tượng ở symbolicInterpretation (bỏ phần lặp “khôi phục trật tự”), rút Tam từ “người xử lý ... khiến người khác tin phục” thành cách gọi trực tiếp người đọc và điều kiện năng lực/vị trí chưa phù hợp; không xóa tiểu lận hoặc vô cữu có điều kiện."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 21,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Trong quẻ tĩnh, chỉ đọc bế tắc vì vật cản/sai phạm và nhu cầu minh xét rồi xử lý đúng mức; không tự suy người đọc có tội hoặc tự chọn hào hình phạt."
+    },
+    {
+      "kind": "main",
+      "main": 21,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 23,
+      "observation": "21 đổi hào 1 và 4 ra 23 Sơn Địa Bác. Core Phệ Hạp vẫn diễn tả nhu cầu bỏ vật cản có căn cứ; hào 1 và 4 là hai góc riêng (người được sửa lỗi, người xử việc khó), không ghép thành trình tự tất định và không suy chắc chắn Bác sẽ đến."
+    },
+    {
+      "kind": "changing-line",
+      "main": 21,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 30,
+      "observation": "21 đổi hào 3 ra 30 Thuần Ly. Chỉ tín hiệu Tam: gặp phản ứng trong hoàn cảnh chưa tương xứng, tiểu lận nhưng việc chính đáng chưa hẳn sai; không phán người đọc sẽ gặp độc hay kết luận toàn quẻ hung."
+    },
+    {
+      "kind": "emerging",
+      "main": 27,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 21,
+      "observation": "27 Sơn Lôi Di đổi hào 4 ra 21. Dùng core 21 làm góc nhìn về nhu cầu xử lý vật cản và quy tắc minh bạch nếu hoàn cảnh chuyển hướng; không tự đưa sáu hào 21 vào đọc như hào biến, không hứa đạt kết quả."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
