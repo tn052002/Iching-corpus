@@ -1,0 +1,61 @@
+{
+  "number": 23,
+  "name": "Sơn Địa Bác",
+  "shortName": "Bác",
+  "chineseName": "剝",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi những điều không còn vững chắc bắt đầu rơi rụng",
+    "artwork": "23.webp",
+    "naturalImage": "Núi đứng trên đất.",
+    "symbolicInterpretation": "Núi dù cao đến đâu vẫn cần mặt đất nâng đỡ. Khi phần đất bên dưới bị bào mòn, ngay cả những gì tưởng vững chắc cũng có thể lung lay.",
+    "coreMeaning": "Có những thời kỳ những cách hành xử gây hại dần lấn át điều đúng đắn, khiến các nền tảng vốn vững chắc bắt đầu suy yếu. Hoàn cảnh lúc này không thuận cho việc cố tiến lên hay mở rộng. Cần biết dừng đúng lúc và chăm lo cho những người cùng những điều kiện đang nâng đỡ sự ổn định chung.",
+    "shadow": "Càng thấy tình thế suy yếu, ta càng dễ cố dùng sức để giữ thế mạnh hoặc giành lại những gì đang mất. Khi chỗ dựa đã lung lay, sự đối đầu bất chấp hoàn cảnh có thể vừa làm hại mình vừa không cứu được việc.",
+    "distilledWisdom": "Muốn giữ cho phần trên đứng vững, trước hết cần chăm lo những gì đang nâng đỡ nó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra sự hao mòn từ nền móng",
+      "interpretation": "Sự xuống cấp bắt đầu từ những điều âm thầm nâng đỡ sự ổn định, giống như một chiếc giường bị phá mất chân. Nếu những nguyên tắc đúng đắn và chỗ dựa căn bản tiếp tục bị xem nhẹ, tình thế sẽ trở nên nguy hiểm. Cần nhận ra điều đó ngay từ đầu."
+    },
+    {
+      "position": 2,
+      "title": "Khi sự xuống cấp đã lan sâu hơn",
+      "interpretation": "Sự hư hại đã lan từ chân giường lên đến khung giường, khiến chỗ dựa ngày càng kém vững chắc. Càng tiếp tục gạt bỏ điều đúng đắn, những người gây ra sự xuống cấp càng khó có được sự ủng hộ thực sự. Đây là tình thế nguy hiểm, không nên tiếp tục đi theo hướng đó."
+    },
+    {
+      "position": 3,
+      "title": "Biết tách mình khỏi điều đang suy đồi",
+      "interpretation": "Khi nhiều người xung quanh cùng đi theo một hướng sai, ta vẫn có thể từ chối làm theo họ. Dù lựa chọn ấy có thể khiến mình mất sự đồng tình của những người quen thuộc, đứng về phía điều đúng đắn là cách để tránh sai lầm trong tình thế này."
+    },
+    {
+      "position": 4,
+      "title": "Khi tổn hại đã chạm đến chính mình",
+      "interpretation": "Những gì từng che chở cho mình đã suy yếu đến mức tổn hại không còn ở bên ngoài mà đã chạm đến chính mình. Đây là tình thế nguy hiểm thật sự, không phải một lời cảnh báo xa xôi nữa."
+    },
+    {
+      "position": 5,
+      "title": "Đưa người khác trở về đúng hướng",
+      "interpretation": "Ngay cả khi những người góp phần làm tình thế xấu đi đang có ảnh hưởng, vẫn còn cơ hội đưa họ trở lại với điều đúng đắn. Người có trách nhiệm cần dẫn dắt họ, không để sự ưu ái dành cho bất kỳ ai làm hại việc chung. Nếu giữ được giới hạn ấy, sự phối hợp giữa họ có thể trở thành điều có lợi, tránh thêm sai lầm do thiên vị."
+    },
+    {
+      "position": 6,
+      "title": "Giữ lại hạt giống cho tương lai",
+      "interpretation": "Giữa lúc nhiều thứ đã mất đi, vẫn còn phần tốt đẹp có thể gìn giữ làm nền cho sự phát triển về sau, như một quả chín còn nguyên. Người còn có vị thế, nếu biết dùng nó để che chở người khác, có thể được chính những người ấy nâng đỡ. Nếu chỉ biết lợi dụng phần còn lại để trục lợi, họ cũng có thể làm mất nốt chỗ mình nương tựa."
+    }
+  ],
+  "source": {
+    "file": "23-son-dia-bac.md",
+    "sha256": "44d871a2425f8463370cb052db6292b1c8e99670fc6b74f7d2df221cd20fa072"
+  }
+}
