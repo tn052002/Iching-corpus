@@ -1,0 +1,61 @@
+{
+  "number": 7,
+  "name": "Địa Thủy Sư",
+  "shortName": "Sư",
+  "chineseName": "師",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người biết dẫn dắt",
+    "artwork": "07.webp",
+    "naturalImage": "Nước nằm trong lòng đất.",
+    "symbolicInterpretation": "Đất chứa nước như người đứng đầu biết đón nhận và chăm lo cho mọi người. Sức mạnh của tập thể được nuôi dưỡng từ trước, không phải chỉ đến lúc gặp khó khăn mới tìm cách huy động.",
+    "coreMeaning": "Khi phải huy động nhiều người cùng vượt qua một tình thế khó khăn, mục tiêu đúng đắn thôi chưa đủ. Cần có người từng trải, có năng lực và đáng tin để dẫn dắt, cùng những nguyên tắc giúp mọi người phối hợp. Khi sức mạnh chung được dùng vào việc chính đáng và mọi người sẵn lòng góp sức, việc lớn có thể thành mà tránh được sai lầm trong cách dẫn dắt.",
+    "shadow": "Nhưng đông người không đồng nghĩa với mạnh. Sức mạnh tập thể thiếu nguyên tắc và trách nhiệm có thể gây ra tổn thất nghiêm trọng.",
+    "distilledWisdom": "Lãnh đạo chân chính không phải là khiến nhiều người làm theo ý mình, mà là quy tụ sức mạnh chung để thực hiện điều chính đáng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Kỷ luật phải được thiết lập từ đầu",
+      "interpretation": "Ngay từ khi tập hợp mọi người để hành động, cần có nguyên tắc rõ ràng và được tuân thủ. Nếu mỗi người hành động tùy ý, cả tập thể có thể rơi vào tình trạng hỗn loạn. Ngay cả một kết quả tốt trước mắt cũng không xóa được nguy cơ do phá vỡ nguyên tắc chung."
+    },
+    {
+      "position": 2,
+      "title": "Người dẫn dắt phải giữ được lòng tin",
+      "interpretation": "Người có năng lực được giao trách nhiệm trực tiếp dẫn dắt tập thể, có được sự tin tưởng của cả người giao việc lẫn người cùng làm. Khi đủ vững vàng để dẫn dắt mọi người đi đúng hướng và tạo ra kết quả vì lợi ích chung, họ có thể hoàn thành trọng trách và tiếp tục được tin dùng, ghi nhận."
+    },
+    {
+      "position": 3,
+      "title": "Gánh việc quá sức khiến cả tập thể trả giá",
+      "interpretation": "Khi người chưa đủ năng lực vẫn cố nắm quyền dẫn dắt một việc lớn, cả tập thể có thể phải chịu tổn thất nặng nề mà không đạt được mục tiêu. Nguy cơ ấy cũng xuất hiện khi nhiều người cùng tranh quyền chỉ đạo, không có một người đủ năng lực thực sự chịu trách nhiệm."
+    },
+    {
+      "position": 4,
+      "title": "Rút lui đúng lúc không phải thất bại",
+      "interpretation": "Khi chưa đủ điều kiện hoặc không có sự hỗ trợ cần thiết để tiến lên, biết dừng lại và lui về là lựa chọn đúng. Có thể chưa đạt được điều mong muốn, nhưng giữ được sức lực của cả tập thể thay vì đưa mọi người vào nguy hiểm là cách tránh sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Có lý do chính đáng vẫn phải chọn đúng người",
+      "interpretation": "Khi có mối đe dọa thực sự đối với điều cần bảo vệ, hành động để ngăn chặn nó là có lý do chính đáng. Hãy giao trọng trách cho người có kinh nghiệm và đủ năng lực, trao cho họ quyền hạn rõ ràng. Nếu để người thiếu năng lực xen vào chỉ đạo, ngay cả khi mục đích ban đầu đúng đắn, cả tập thể vẫn có thể chịu thất bại nghiêm trọng."
+    },
+    {
+      "position": 6,
+      "title": "Có công không đồng nghĩa với xứng đáng nắm quyền",
+      "interpretation": "Khi công việc lớn đã hoàn tất, cần ghi nhận và tưởng thưởng công lao một cách công bằng, đồng thời chọn người phù hợp để gìn giữ thành quả. Một người có công không nhất thiết là người đáng tin để nắm quyền lâu dài. Giao quyền cho người thiếu phẩm chất có thể làm rối loạn chính tập thể vừa giành được thành quả."
+    }
+  ],
+  "source": {
+    "file": "07-dia-thuy-su.md",
+    "sha256": "a10161fa269ad7d51296974afb886a50ec9f8d42f4344f58b3496a71007ab7c0"
+  }
+}

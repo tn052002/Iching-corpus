@@ -1,0 +1,533 @@
+{
+  "number": 7,
+  "sourceFile": "07-dia-thuy-su.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易/師 — Kinh, quẻ 07",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%B8%AB",
+      "accessed": "2026-12-21 (UTC), mở trực tiếp trang văn bản Hán cổ trên Wikisource và đọc đoạn được định vị."
+    },
+    {
+      "id": "T",
+      "title": "周易/師 — Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%B8%AB",
+      "accessed": "2026-12-21 (UTC), mở trực tiếp trang văn bản Hán cổ trên Wikisource và đọc đoạn được định vị."
+    },
+    {
+      "id": "W",
+      "title": "周易正義 · 上經需傳卷二 師 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E6%AD%A3%E7%BE%A9/02%E5%B8%AB",
+      "accessed": "2026-12-21 (UTC), mở trực tiếp trang văn bản Hán cổ trên Wikisource và đọc đoạn được định vị."
+    },
+    {
+      "id": "B",
+      "title": "周易本義 (Chu Hy), in 周易本義通釋 quyển 01 (Hồ Bính Văn), phần 師; phân biệt Bản Nghĩa và lời 通曰",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%E6%9C%AC%E7%BE%A9%E9%80%9A%E9%87%8B_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701",
+      "accessed": "2026-12-21 (UTC), mở trực tiếp trang văn bản Hán cổ trên Wikisource và đọc đoạn được định vị. Đọc đoạn dòng 748–832."
+    },
+    {
+      "id": "S",
+      "title": "東坡易傳 (Tô Thức), quẻ 07, bản đáy không rõ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E6%9D%B1%E5%9D%A1%E6%98%93%E5%82%B3_(%E5%BA%95%E6%9C%AC%E4%B8%8D%E8%A9%B3)/07",
+      "accessed": "2026-12-21 (UTC), mở trực tiếp trang văn bản Hán cổ trên Wikisource và đọc đoạn được định vị. Đọc đủ quái từ và sáu hào."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ",
+      "gloss": "Sư là việc có đoàn quân; điều đúng đắn, người trưởng thành đáng trọng, tốt và không lỗi là những nội dung gắn liền trong lời quẻ."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ lục",
+      "gloss": "Khi phát động đoàn quân phải có luật; thiếu sự đúng tốt thì hung."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu nhị",
+      "gloss": "Ở giữa đoàn quân, tốt, không lỗi, được vua nhiều lần ban mệnh."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục tam",
+      "gloss": "Đoàn quân có thể chở xác trở về, hung; chữ hoặc giữ mức khả năng nhưng cảnh báo rất nặng."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục tứ",
+      "gloss": "Đoàn quân lui đóng lại, không lỗi; không nói thắng lợi."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục ngũ",
+      "gloss": "Hình tượng thú trên ruộng cho phép bắt/đáp lại, không lỗi; trưởng tử dẫn quân, đệ tử chở xác, trinh hung."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng lục",
+      "gloss": "Mệnh của vua, mở nước nối nhà; không dùng người thiếu phẩm chất."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán",
+      "gloss": "Sư là số đông; trinh là chính; tập hợp số đông theo điều đúng, đi trong hiểm mà thuận, có người đi theo. Cương trung có ứng là cấu trúc hỗ trợ."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "Đại Tượng",
+      "gloss": "Nước ở trong đất, người quân tử dung nạp và nuôi dưỡng dân chúng."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ",
+      "gloss": "Mất luật là hung."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Nhị",
+      "gloss": "Được sự tin dùng của bề trên và có khả năng thu phục nhiều cộng đồng."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tam",
+      "gloss": "Chở xác, không có công lớn; không phải chỉ thiếu hiệu quả nhỏ."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tứ",
+      "gloss": "Lui đóng không lỗi vì không trái phép thường."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Ngũ",
+      "gloss": "Trưởng tử hành theo trung; đệ tử chở xác do dùng người không phù hợp."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng",
+      "gloss": "Ghi nhận công đúng; dùng tiểu nhân sẽ làm rối nước."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Chú/sớ quái từ và Thoán",
+      "gloss": "Trượng nhân là người nghiêm trang đáng trọng có khả năng thống lĩnh; huy động dân là trọng trách, vô công có tội. Cửu nhị cương trung, ứng lục ngũ; hiểm và thuận phải cùng có."
+    },
+    {
+      "id": "WI",
+      "witnessId": "W",
+      "locator": "Sớ Đại Tượng",
+      "gloss": "Đất chứa nước là dung nạp, nuôi dưỡng dân, giúp họ yên ổn; tuy có kỷ luật không chỉ dựa uy lực, biết lượng thứ lỗi nhỏ."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Chú/sớ Sơ lục",
+      "gloss": "Phá luật mà có công cũng không làm hành vi đó trở thành đúng; sớ phân biệt tùy nghi hợp lý với cố ý làm trái phép vì tư lợi."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Chú/sớ Cửu nhị",
+      "gloss": "Người ở trung tâm việc dùng quân được cấp trên tín nhiệm, trách nhiệm nặng; có công, thu phục được nhiều người, được trọng thưởng."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Chú/sớ Lục tam",
+      "gloss": "Âm ở dương, lấn cương, tiến không có ứng, lui không giữ được; nguy cơ thất trận và chở xác."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Chú/sớ Lục tứ",
+      "gloss": "Đắc vị mà không ứng, không hợp tiến, có thể trú lại; không được công cũng không trái đạo thường."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Chú/sớ Lục ngũ",
+      "gloss": "Không gây hấn trước; khi bị xâm phạm mới đáp lại có lý do chính đáng. Giao quân cho người có đức và năng lực phù hợp, chọn sai gây thất bại."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Chú/sớ Thượng lục",
+      "gloss": "Kết thúc, phong thưởng tương xứng công lao để ổn định đất nước; tránh đưa tiểu nhân vào việc trị nước."
+    },
+    {
+      "id": "B0",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa quái từ, từ 師兵衆也 đến trước 通曰",
+      "gloss": "Chỉ một dương ở trung vị hạ quái tượng tướng, năm âm hướng về; lục ngũ là người trao quyền. Trượng nhân là người lão thành; chính đáng và người từng trải đều là điều kiện."
+    },
+    {
+      "id": "B1",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa Sơ lục, trước 通曰",
+      "gloss": "Giữ phép ngay khi bắt đầu; bất thiện thì hung. Lời Thông giải thêm giữ luật là thường, chưa bảo đảm thắng."
+    },
+    {
+      "id": "B2",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa Cửu nhị, trước 通曰",
+      "gloss": "Cửu nhị được các âm quy về, có đức cương trung, ứng và được ngũ tin giao việc."
+    },
+    {
+      "id": "B3",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa Lục tam, trước 通曰",
+      "gloss": "Chở xác là đội quân đại bại; người tài yếu mà chí cứng, bất trung bất chính, làm việc vượt phận."
+    },
+    {
+      "id": "B4",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa Lục tứ, trước 通曰",
+      "gloss": "Lui về giữ toàn lực; tuy mềm yếu không trung nhưng đắc chính, hơn xa việc tiến mà bại ở tam."
+    },
+    {
+      "id": "B5",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa Lục ngũ, trước 通曰",
+      "gloss": "Đáp lại mối nguy chứ không khởi chiến; phải chuyên nhất ủy nhiệm, không để người không phù hợp tham dự quyền chỉ đạo, dù chính vẫn hung."
+    },
+    {
+      "id": "B6",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa Thượng lục, trước 通曰",
+      "gloss": "Khi luận công hành thưởng, người thiếu phẩm chất có công có thể thưởng vật chất nhưng không cấp quyền cai quản."
+    },
+    {
+      "id": "S0",
+      "witnessId": "S",
+      "locator": "Quái từ và Thoán",
+      "gloss": "Trượng nhân như người lão thành, có thể dùng số đông đúng đắn để tạo công mà không để họa về sau; dùng quân là biện pháp không nhẹ."
+    },
+    {
+      "id": "S1",
+      "witnessId": "S",
+      "locator": "Sơ lục",
+      "gloss": "Phá kỷ luật mà thắng chỉ có lợi gần, hại xa; không thể vì kết quả nhất thời mà coi là đúng."
+    },
+    {
+      "id": "S2",
+      "witnessId": "S",
+      "locator": "Cửu nhị",
+      "gloss": "Nhận vị trí và sự ủy nhiệm đúng thì có công không kèm hệ lụy."
+    },
+    {
+      "id": "S3",
+      "witnessId": "S",
+      "locator": "Lục tam",
+      "gloss": "Tô Thức diễn giải quyền chủ trì phân tán cho nhiều người, không có người đủ uy tín độc lập nên thất bại."
+    },
+    {
+      "id": "S5",
+      "witnessId": "S",
+      "locator": "Lục ngũ",
+      "gloss": "Có cớ đáp lại việc xâm phạm; giao người giỏi rồi lại để nhiều người khác cùng chủ trì là sự đa nghi làm hỏng việc."
+    },
+    {
+      "id": "S6",
+      "witnessId": "S",
+      "locator": "Thượng lục",
+      "gloss": "Coi trọng cả kỷ luật từ đầu lẫn xét công khi kết thúc; không dùng chiến thắng nhất thời làm lý do trao quyền lâu dài cho người thiếu phẩm chất."
+    }
+  ],
+  "meaning": {
+    "nature": "Sư là huy động và tổ chức số đông để ứng phó việc khó, nguy hiểm (bối cảnh quân lữ). Cốt lõi không phải có nhiều người hay mở rộng quyền lực cho riêng một cá nhân mà là có chính nghĩa, người chỉ huy lão thành, kỷ luật và sự tin theo. Đại Tượng bổ sung nền tảng dung dân, nuôi dưỡng tập thể; không đồng nhất với huy động vô điều kiện.",
+    "movement": "Khảm hiểm ở trong, Khôn thuận ở ngoài: sức mạnh chung tiềm tàng nhưng việc huy động là nguy hiểm; sự phối hợp và thuận theo người xứng đáng là cơ chế vượt hiểm. Đáp lại điều thực sự gây hại, không chủ động gây chuyện; không nhầm thắng nhất thời với đúng phép. Khi điều kiện không đủ, lui để bảo toàn lực lượng; khi kết thúc, xét công và trao quyền riêng biệt.",
+    "timeAndPosition": "Chỉ cửu nhị dương ở trung hạ quái, không ở ngôi quân chủ; lục ngũ trung trên, chính ứng nhị và có vai trò giao quyền. Sơ lục là lúc phát động và giữ luật. Lục tam âm cư dương, không trung không chính, không ứng và có ý vượt phận; nguy cơ lấn quyền hoặc nhiều chủ. Tứ âm cư âm đắc vị nhưng không ứng nên có thể dừng/lui, không lỗi. Ngũ quyết định lý do hành động và người chỉ huy; thượng là kết thúc, ban thưởng và định quyền. Các hào là tình thế độc lập, chỉ sơ/thượng có dấu hiệu đầu/cuối rõ, không phải 6 bước tất yếu.",
+    "limits": "Quái từ cát/vô cữu gắn với chính và trượng nhân, không bảo đảm thành công cho mọi tập thể. Sơ thất luật hung dù có kết quả trước mắt; nhị tốt/vô cữu và nhận tín nhiệm, không phải quyền vô hạn; tam hoặc đại bại, hung; tứ vô cữu nhưng không nói cát hay có công; ngũ có lý do đáp lại và vô cữu, nhưng sai người thì trinh hung; thượng cấm dùng tiểu nhân ở việc gìn giữ thành quả, không xóa công lao đã có. Không biến nguyên lý thành sự ủng hộ gây hấn, áp đặt hoặc lời tiên đoán.",
+    "uncertainty": "Trượng nhân theo Vương/Khổng là nghiêm trang đáng trọng, Chu Hy và Tô Thức thiên về người lão thành; không giới hạn tuổi hay giới tính trong cách áp dụng đời thường. Phủ tang ở sơ: Vương/Khổng đọc phá luật dù thắng cũng hung, Chu Hy giải bất thiện và giữ luật; bản người dùng giữ cảnh báo chung chứ không suy rằng giữ luật chắc thắng. Dư thi ở tam: Vương/Khổng và Chu Hy dùng nghĩa quân bại chở xác; Tô Thức nhấn nhiều người cùng chủ việc; giữ cả vượt năng lực và phân tán quyền như nguy cơ, không phán chắc xảy ra. Tả thứ: Vương giải trú dừng do không ứng, Chu Hy đọc lui trú; giữ lui/dừng chứ không dựng phương hướng cụ thể. Ngũ lợi chấp ngôn: Vương/Khổng nhấn lý lẽ chính đáng khi bị phạm, Chu Hy đọc bắt giữ (ngôn là lời đệm), Tô Thức ngắt khác nhưng đều là có cớ đáp lại; không cần định nghĩa bắt thú theo nghĩa đen. Trưởng/đệ tử là ẩn dụ người phù hợp/thiếu năng lực và quyền thống nhất, không chỉ thứ bậc gia đình. Hình tượng quân lữ và phong kiến không phải hướng dẫn chiến thuật hiện đại."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tiêu đề dễ hiểu và đúng vai trò của người đủ khả năng quy tụ số đông; core sẽ làm rõ điều kiện chính đáng, không tuyệt đối hóa cá nhân.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "W0",
+        "B0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Hình ảnh nước nằm trong đất khớp trực tiếp Đại Tượng, không cần thêm giải thích kỹ thuật.",
+      "anchorIds": [
+        "TI",
+        "WI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Original nhấn tích tụ nguồn lực nhưng bỏ dung nạp và chăm lo con người là ứng dụng trực tiếp của Đại Tượng; khôi phục nền tảng nuôi dưỡng từ trước.",
+      "anchorIds": [
+        "TI",
+        "WI",
+        "B0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original có kỷ luật và người dẫn dắt nhưng chưa nêu nguy cơ của việc huy động, lý do chính đáng, phẩm chất từng trải và sự tự nguyện theo; bổ sung điều kiện tốt/tránh lỗi, không chắc thắng.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "W0",
+        "B0",
+        "S0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "keep",
+      "reason": "Câu ngắn, nêu đúng nguy cơ dùng số đông thiếu nguyên tắc và trách nhiệm; có hậu quả nghiêm trọng ở sơ/tam/ngũ, không phán chắc.",
+      "anchorIds": [
+        "J1",
+        "J3",
+        "J5",
+        "T1",
+        "T5"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Kết tinh đúng sự quy tụ vì điều chính đáng thay vì ý chí cá nhân; khác core mô tả điều kiện vận hành.",
+      "anchorIds": [
+        "T0",
+        "W0",
+        "B0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Nói trực tiếp luật phải có ở khởi đầu, khớp sơ lục.",
+      "anchorIds": [
+        "J1",
+        "T1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chuyển sang quyền hạn tổ chức và sự áp đặt, chưa có hậu quả hung do mất luật; khôi phục nguy cơ hỗn loạn và kể cả thành công nhất thời không biện minh phá luật.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "B1",
+        "S1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Lòng tin đúng với người trung tâm được giao quyền và số đông quy phục, giải thích làm rõ sự tín nhiệm hai phía.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "B2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original nói chung về lắng nghe, phân công, thiếu vị trí trong tập thể, sự ủy nhiệm và được ghi nhận. Bản mới phục hồi trách nhiệm, sự công nhận/trọng dụng và điều kiện phẩm chất, không hứa thưởng chắc chắn.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "B2",
+        "S2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Original hướng về người giao sai việc, làm trùng hào ngũ; tam là nguy cơ tự vượt vị hoặc phân tán quyền chủ trì.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "B3",
+        "S3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Thêm nguy cơ thất bại nặng nề, khả năng chứ không tất yếu, và quyền chủ trì bị chia cho người không đủ năng lực theo Tô Thức; bỏ ví dụ doanh nghiệp hẹp.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "B3",
+        "S3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Lui đúng lúc không phải sai lầm, không hứa thắng; tiêu đề gần gũi.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "B4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Original giới hạn vào dự án và sợ mất uy tín không có trực tiếp trong chứng cứ; thay bằng điều kiện thiếu trợ lực, lui bảo toàn tập thể dù không đạt công.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "B4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Original đúng về dùng đúng người nhưng thiếu mấu chốt chính đáng vẫn có thể thất bại khi dùng sai người; thêm tương phản trọng yếu.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "B5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục hình tượng bị xâm phạm cần bảo vệ, không gây hấn, ủy nhiệm người có năng lực và quyền rõ ràng; sai người xen quyền thì dù chính vẫn thất bại nghiêm trọng.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "B5",
+        "S5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Original dễ bị hiểu thành không cho hưởng thành quả dù có công; tiêu đề mới tách ghi nhận công lao khỏi quyền cai quản lâu dài, đúng với cảnh báo Thượng lục.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "B6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original có phân biệt năng lực khủng hoảng và quản lý lâu dài nhưng thiếu luận công, ban thưởng và hậu quả rối loạn. Thêm công bằng trong ghi nhận và giữ gìn thành quả; bỏ câu kết dở.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "B6",
+        "S6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Khởi sự: kỷ luật ngay khi huy động; phá luật có nguy cơ dù thành tích nhất thời. Không suy từ giữ luật ra chắc thắng."
+    },
+    {
+      "position": 2,
+      "observation": "Người trực tiếp dẫn dắt có năng lực, được giao quyền và được tập thể tin theo; sự công nhận đi với trách nhiệm và kết quả, khác quyền cai trị lâu dài ở thượng."
+    },
+    {
+      "position": 3,
+      "observation": "Nguy cơ nghiêm trọng của người vượt khả năng/nhiều chủ; khả năng thất bại nặng chứ không nói chắc. Khác Ngũ: không tập trung vào quyết định bổ nhiệm hay lý do chính đáng."
+    },
+    {
+      "position": 4,
+      "observation": "Lui/dừng khi không thể tiến, bảo toàn lực lượng; vô cữu không đồng nghĩa đạt công hay thắng lợi."
+    },
+    {
+      "position": 5,
+      "observation": "Cớ đáp lại mối nguy thực, không chủ động gây chuyện; trách nhiệm của người trao quyền là trao đúng và rõ; ngay cả cớ đúng vẫn hung khi dùng sai."
+    },
+    {
+      "position": 6,
+      "observation": "Kết thúc, ghi công thưởng xứng đáng; quyền lâu dài không đi tự động theo công, tránh người thiếu phẩm chất gây loạn."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu độc lập Kinh/Thoán/Tượng và ba truyền thống chú giải. Chỉnh core từ công thức làm việc nhóm sang huy động để vượt hiểm, có chính đáng + người từng trải + thuận lòng; bổ sung dung dân dưỡng chúng. Hào 1 thêm nguy cơ phá luật dù có kết quả trước mắt, hào 2 khôi phục ủy nhiệm hai chiều và ban mệnh, hào 3 không viết thất bại chắc chắn, hào 4 phân biệt vô cữu với cát, hào 5 phục hồi lý do đáp lại và trinh hung khi sai người, hào 6 giữ luận công và không trao quyền cho người thiếu phẩm chất. Cảnh báo các dị giải được lưu trong meaning.uncertainty, không dùng nguồn đời sống. Rà lại tiêu đề thượng: thay “Đừng giao thành quả” bằng phân biệt có công và xứng đáng nắm quyền, tránh hiểu sai rằng không được tưởng thưởng. Hào 3 chỉnh “nhiều người thiếu năng lực cùng can thiệp” thành nhiều người tranh quyền, không có người đủ năng lực thực sự chịu trách nhiệm; không gán phẩm chất xấu cho tất cả.",
+    "editorial": "L1 PASS: mọi tiêu đề và đoạn văn hiểu được không cần tra Kinh Dịch (đọc từng trường); L2 PASS: không Hán tự, tên nhà chú giải, thời vị/cấu trúc quẻ trong trường hiển thị; L3 PASS: phục hồi mâu thuẫn chính đáng-vẫn có thể thất bại, sáu hào khác biệt, vô cữu không thành thắng chắc; L4 PASS: giữ 7 trường nguyên văn phù hợp, bỏ ví dụ dự án và câu kết thừa, câu 2–3 câu mỗi hào; L5 PASS: từng hào đứng độc lập, không suy quẻ biến hay lĩnh vực. Ví dụ editorial.symbolicInterpretation từ tích tụ nguồn lực sang đón nhận/chăm lo cho mọi người (TI,WI); lineReadings.3.interpretation từ dự án/sợ uy tín sang thiếu trợ lực, lui bảo toàn dù chưa đạt công (J4,T4,W4,B4); lineReadings.4.interpretation từ chọn người chung chung sang cớ bảo vệ + trao quyền đúng, dù chính vẫn có thể thất bại (J5,T5,W5,B5); editorial.naturalImage giữ nguyên vì sát Đại Tượng. Đọc từng trường trực tiếp bằng mắt, rà nhịp câu và cách hiểu khi đứng riêng; không thể xác minh đọc thành tiếng qua môi trường văn bản."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 7,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ đọc quẻ tĩnh: sức mạnh chung cần chính đáng, người từng trải, nguyên tắc, thuận theo và nền tảng chăm lo. Không giả định phải hành động hay áp dụng cảnh báo một hào cụ thể."
+    },
+    {
+      "kind": "main",
+      "main": 7,
+      "changingPositions": [
+        2,
+        5
+      ],
+      "emerging": 8,
+      "observation": "Đảo nhị và ngũ từ [0,1,0,0,0,0] thành [0,0,0,0,1,0] = Tỷ. Core của Sư vẫn nêu điều kiện huy động, không tự đổi thành ý nghĩa liên kết của Tỷ; hai tín hiệu hội tụ vào người dẫn dắt và người giao quyền, không trộn thành luận tổng hợp."
+    },
+    {
+      "kind": "changing-line",
+      "main": 7,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 46,
+      "observation": "Đảo tam thành [0,1,1,0,0,0] = Thăng; đọc riêng tam là nguy cơ lấn quyền/vượt khả năng, không suy rằng toàn bộ việc huy động chắc chắn thất bại hay Thăng bảo đảm thăng tiến."
+    },
+    {
+      "kind": "emerging",
+      "main": 40,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 7,
+      "observation": "Giải [0,1,0,1,0,0] đổi tứ thành Sư. Ở vị trí quẻ biến, Sư là gợi ý xu hướng cần quy tụ và tổ chức sức mạnh hợp lý khi hoàn cảnh thay đổi; không khẳng định sẽ xảy ra chiến tranh, có người lãnh đạo hay chắc chắn thắng."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
