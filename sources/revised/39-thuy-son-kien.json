@@ -1,0 +1,61 @@
+{
+  "number": 39,
+  "name": "Thủy Sơn Kiển",
+  "shortName": "Kiển",
+  "chineseName": "蹇",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết dừng trước hiểm trở",
+    "artwork": "39.webp",
+    "naturalImage": "Nước ở trên núi.",
+    "symbolicInterpretation": "Nước trên núi gợi hình ảnh dòng chảy bị cản trở. Khi chưa thể bước tiếp, hãy nhìn lại cách mình đã hành xử và rèn thêm những phẩm chất cần thiết để đối diện khó khăn.",
+    "coreMeaning": "Có trở ngại thực sự ở phía trước; càng cố xông tới càng dễ bế tắc. Chọn đường ít hiểm trở hơn và tìm người có năng lực, đáng tin để cùng giải quyết khó khăn là hướng có lợi. Nhưng đừng vì muốn thoát khỏi khó khăn mà đánh mất điều đúng đắn.",
+    "shadow": "Cố gắng nhiều hơn không giải quyết được mọi trở ngại. Bám lấy một hướng đi đã bị chặn có thể khiến ta tiêu hao sức lực mà không tiến gần mục tiêu.",
+    "distilledWisdom": "Biết dừng trước nguy hiểm không phải là từ bỏ; hãy dùng khoảng dừng ấy để sửa mình và tìm cách vượt khó."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết dừng đúng lúc",
+      "interpretation": "Khi phía trước đã thấy rõ nguy hiểm, cố tiến chỉ làm mình gặp thêm khó khăn. Biết dừng lại và chờ lúc thích hợp là biểu hiện của sự sáng suốt, đáng được ghi nhận."
+    },
+    {
+      "position": 2,
+      "title": "Chấp nhận khó khăn vì trách nhiệm",
+      "interpretation": "Khi đã nhận trách nhiệm trước một khó khăn chung, có lúc không thể chỉ chọn cách giúp mình tránh vất vả. Dốc sức vì điều chính đáng, không vì lợi riêng, thì dù chưa vượt qua được trở ngại cũng không đáng trách."
+    },
+    {
+      "position": 3,
+      "title": "Quay lại để giữ điều quan trọng",
+      "interpretation": "Tiến thêm lúc này sẽ gặp nguy hiểm. Quay về nơi mình có chỗ dựa và cũng là chỗ dựa cho những người khác là lựa chọn phù hợp hơn. Đó là điều những người ấy mong đợi."
+    },
+    {
+      "position": 4,
+      "title": "Tìm sự gắn kết để vượt khó",
+      "interpretation": "Tiến sâu hơn chỉ gặp thêm trở ngại; quay lại cũng chưa chắc hết khó. Hãy giữ đúng trách nhiệm của mình và tìm sự hợp tác với những người có thể cùng gánh vác khó khăn."
+    },
+    {
+      "position": 5,
+      "title": "Khó khăn lớn cần những người đồng hành",
+      "interpretation": "Khi đang gánh một khó khăn lớn, người dẫn dắt không thể chỉ dựa vào sức riêng. Giữ sự công bằng và nguyên tắc trong lúc khó khăn có thể khiến những người cùng chí hướng đến giúp. Có người giúp chưa có nghĩa là trở ngại đã được giải quyết."
+    },
+    {
+      "position": 6,
+      "title": "Biết trở về và tìm người sáng suốt",
+      "interpretation": "Khi đã đến giới hạn của một con đường, tiếp tục tiến chỉ kéo dài khó khăn. Quay lại, cùng người sáng suốt và có năng lực giải quyết trở ngại, là hướng có lợi; có thể đem lại kết quả đáng kể."
+    }
+  ],
+  "source": {
+    "file": "39-thuy-son-kien.md",
+    "sha256": "b14997e8b2b272b86ab36fbae748707b40a3e1da29d8360e4dea8f93a93ecc02"
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "number": 39,
+  "sourceFile": "39-thuy-son-kien.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 蹇 — Kinh",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/蹇",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán trên Wikisource qua web open và đọc quái từ và sáu hào, dòng 120–127."
+    },
+    {
+      "id": "Z",
+      "title": "周易 · 蹇 — Thoán, Đại Tượng, sáu Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/蹇",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán trên Wikisource qua web open và đọc dòng 128–138."
+    },
+    {
+      "id": "X",
+      "title": "周易正義 · 下經咸傳卷四·蹇 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/04蹇",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán trên Wikisource qua web open và đọc dòng 126–195; chú và sớ từng đoạn."
+    },
+    {
+      "id": "B",
+      "title": "Chu Hy · 本義, được ghi rõ trong 御纂周易折中 quyển 05",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/御纂周易折中_(四庫全書本)/卷05",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán trên Wikisource qua web open và đọc dòng 849–853, 869–922 theo nhãn 本義."
+    },
+    {
+      "id": "C",
+      "title": "Trình Di · 程傳, được ghi rõ trong 御纂周易折中 quyển 05",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/御纂周易折中_(四庫全書本)/卷05",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán trên Wikisource qua web open và đọc dòng 846–856, 869–930 theo nhãn 程傳."
+    },
+    {
+      "id": "Q",
+      "title": "御纂周易折中 quyển 05 — án ngữ và tập thuyết",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/御纂周易折中_(四庫全書本)/卷05",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán trên Wikisource qua web open và đọc dòng 861–867, 871–875, 883–888, 894–902, 912–920, 932–938."
+    },
+    {
+      "id": "L",
+      "title": "Lý Đỉnh Tộ · 周易集解 quyển 8, các chú giải có tên",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解_(李鼎祚)/卷八",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán trên Wikisource qua web open và đọc dòng 312–413 (đọc riêng Ngu Phiên, Tuân Sảng, Hầu Quả và lời tập giải)."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ",
+      "gloss": "Kiển: thuận Tây Nam, bất lợi Đông Bắc; có lợi gặp người lớn có tài đức; giữ chính thì tốt. Lời quẻ phân biệt đường đi, người hỗ trợ và điều kiện đạo lý."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ lục",
+      "gloss": "Tiến thì gặp trở ngại; không tiến/trở lại được khen."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục nhị",
+      "gloss": "Người có trách nhiệm với vua gặp khó nối khó, không vì lợi ích riêng. Kinh không ghi cát hay hung cho hào này."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Cửu tam",
+      "gloss": "Đi tới gặp khó; trở về nơi mình thuộc về."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục tứ",
+      "gloss": "Tiến gặp khó, trở lại là liên; chữ liên có nhiều cách giải, không có lời cát/hung kèm theo."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Cửu ngũ",
+      "gloss": "Gian khó lớn; bạn bè/người cùng chí hướng đến."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng lục",
+      "gloss": "Cố tiến gặp khó; trở về đạt điều lớn, tốt; có lợi gặp người có tài đức."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Thoán",
+      "gloss": "Hiểm ở phía trước và biết dừng khi thấy hiểm là trí. Hướng phù hợp giúp đạt sự cân bằng; hướng hiểm làm cùng đường. Gặp người có tài đức giúp có thể lập công; ở đúng vị và giữ chính để chỉnh đốn việc chung."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng",
+      "gloss": "Nước trên núi: người có phẩm chất quay lại xét bản thân và tu dưỡng đức hạnh."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Sơ",
+      "gloss": "Được khen vì nên chờ đợi."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Nhị",
+      "gloss": "Gánh khó vì trách nhiệm thì cuối cùng không có lỗi đáng trách (không phải cam kết thành công)."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tam",
+      "gloss": "Người bên trong vui vì hào này trở về."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tứ",
+      "gloss": "Đúng vị và thực chất; khó khăn không đơn giản đồng nghĩa với xử sự sai."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Ngũ",
+      "gloss": "Người đồng chí hướng đến vì giữ được chừng mực và nguyên tắc."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Thượng",
+      "gloss": "Ý hướng về bên trong; gặp người có đức/tài đáng theo là điều có lợi."
+    },
+    {
+      "id": "X0",
+      "witnessId": "X",
+      "locator": "Quái từ và Thoán, dòng 126–139",
+      "gloss": "Tây Nam tượng đất dễ đi, Đông Bắc tượng núi cản đường. Chọn phương dễ giải khó; tránh làm ách tắc hơn. Trong khó khăn giữ đúng điều chính đáng; nếu dùng tà đạo dù gặp người giỏi vẫn không tốt."
+    },
+    {
+      "id": "XI",
+      "witnessId": "X",
+      "locator": "Đại Tượng, dòng 141–146",
+      "gloss": "Núi và nước làm hiểm trở chồng thêm; Lục Tích được dẫn tại đây giải nước khó lưu thông. Chú sớ nhấn mạnh phản tỉnh, sửa đức trong lúc chưa thể tiến."
+    },
+    {
+      "id": "X1",
+      "witnessId": "X",
+      "locator": "Sơ, dòng 148–154",
+      "gloss": "Mới bắt đầu, thấy hiểm từ xa và biết không tiến để đợi thời; ý khen nằm chính ở khả năng nhận ra sớm."
+    },
+    {
+      "id": "X2",
+      "witnessId": "X",
+      "locator": "Nhị, dòng 156–161",
+      "gloss": "Nhị trung chính ứng Ngũ đang trong hiểm; không trốn trách nhiệm chỉ để bản thân tránh tổn hại. Sớ nói người hành xử như vậy không có lỗi đáng trách."
+    },
+    {
+      "id": "X3",
+      "witnessId": "X",
+      "locator": "Tam, dòng 163–169",
+      "gloss": "Tam ở sát hiểm, tiến là nhập hiểm; về được đúng chỗ và là nơi hai hào âm bên trong trông cậy."
+    },
+    {
+      "id": "X4",
+      "witnessId": "X",
+      "locator": "Tứ, dòng 171–177",
+      "gloss": "Vương Bật/Khổng Dĩnh Đạt hiểu đi không có ứng, về cưỡi cương nên cả hai hướng đều khó; dẫn Mã giải liên cũng là khó, Trịnh giải kéo dài. Đúng vị nên không quy khó khăn cho tà vọng."
+    },
+    {
+      "id": "X5",
+      "witnessId": "X",
+      "locator": "Ngũ, dòng 178–184",
+      "gloss": "Ở trung tâm hiểm và có khó lớn, vẫn ở đúng vị, giữ trung và tiết; như vậy những người cùng chí hướng đến. Chưa có lời cát riêng."
+    },
+    {
+      "id": "X6",
+      "witnessId": "X",
+      "locator": "Thượng, dòng 186–195",
+      "gloss": "Đã ở cuối thời khó, tiến kéo dài khó; trở lại hướng ứng ở Tam và gặp người đáng theo có thể kết thúc khó và đạt điều lớn. Chữ thạc được sớ giải là lớn."
+    },
+    {
+      "id": "B0",
+      "witnessId": "B",
+      "locator": "Quái từ, dòng 849–853",
+      "gloss": "Thấy hiểm quý ở dừng nhưng không dừng mãi; ở trong hiểm có lúc phải tiến, không được đánh mất chính. Chu Hy liên hệ Tiểu Quá và Ngũ trung chính, giữ nghĩa thuận đường dễ."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Quái từ, dòng 846–856",
+      "gloss": "Trình Di giải địa hình phía trước nguy phía sau trở. Chọn nơi thuận dễ để giảm khó; cần người tài đức và giữ chính dù khó chưa giải, không xem thoát nạn bằng hành vi sai trái là tốt."
+    },
+    {
+      "id": "Q0",
+      "witnessId": "Q",
+      "locator": "Án ngữ, dòng 861–867",
+      "gloss": "Người biên soạn Chiết Trung phản biện cách giải đơn thuần địa hình: Tây Nam/Đông Bắc liên quan lui sau/tiến trước, được/mất bạn. Hai cách đọc cùng bác bỏ xông sâu vào khó."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Sơ, dòng 869–871",
+      "gloss": "Lai đối với vãng: ở vị thấp nhất, không nhất thiết di chuyển lùi; không tiến tức lai, thấy thời cơ và biết chờ thì đáng khen."
+    },
+    {
+      "id": "Q1",
+      "witnessId": "Q",
+      "locator": "Tập thuyết, dòng 871–875 (Chu Tử Ngữ Loại và Hà Khải)",
+      "gloss": "Chu Hy tán thành cách đọc vãng/lai của Trình Di trong Sơ, không bắt buộc lai là chuyển về một hào; dừng sớm khi hiểm còn xa."
+    },
+    {
+      "id": "B2",
+      "witnessId": "B",
+      "locator": "Nhị, dòng 877–878",
+      "gloss": "Lặp khó khăn do trách nhiệm và chính ứng; không nói cát/hung vì đang luận dốc sức, còn thành bại không phải điều được phán."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Nhị, dòng 878–882",
+      "gloss": "Nhị có phẩm chất trung chính nhưng năng lực có thể không đủ cho nhiệm vụ. Dù chưa thắng khó, chí nghĩa vẫn đáng ghi nhận."
+    },
+    {
+      "id": "Q2",
+      "witnessId": "Q",
+      "locator": "Tập thuyết/án ngữ Nhị, dòng 883–888 và 915–920",
+      "gloss": "Tô Thức và Dương Vạn Lý phân biệt người giữ trách nhiệm Nhị/Ngũ với những người còn lại có thể dừng; trách nhiệm hợp vị, không phải mọi người phải gặp khó như nhau."
+    },
+    {
+      "id": "B3",
+      "witnessId": "B",
+      "locator": "Tam, dòng 889–890",
+      "gloss": "Trở về hai hào âm ở dưới, được nơi an ổn."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Tam, dòng 890–894",
+      "gloss": "Tam được cấp dưới nương cậy; ứng ở trên không đủ sức hỗ trợ; về chỗ họ vui, có phần an ổn. Chiết Trung so sánh cách hiểu trở về người dưới với ở đúng chỗ."
+    },
+    {
+      "id": "B4",
+      "witnessId": "B",
+      "locator": "Tứ, dòng 896–899",
+      "gloss": "Liên kết với Cửu Tam, hợp sức để vượt khó."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Tứ, dòng 897–899",
+      "gloss": "Trở về kết nối với người cùng cảnh và cùng chí; trong khó khăn biết cùng mọi người hợp lực là cách xử sự phù hợp."
+    },
+    {
+      "id": "Q4",
+      "witnessId": "Q",
+      "locator": "Tứ, dòng 899–902 (Tuân Sảng và án ngữ)",
+      "gloss": "Tuân Sảng và án ngữ chú trọng liên kết với Ngũ có thẩm quyền, không nhất thiết với Tam; vì thế không gán cứng người cần liên kết."
+    },
+    {
+      "id": "L4",
+      "witnessId": "L",
+      "locator": "Tứ, dòng 386–392",
+      "gloss": "Ngu Phiên nhắc dị giải liên/xe, Tuân Sảng nói trở lại nối với Ngũ; corroborates uncertainty about return and recipient."
+    },
+    {
+      "id": "B5",
+      "witnessId": "B",
+      "locator": "Ngũ, dòng 903–904",
+      "gloss": "Khó khăn phi thường ở vị cao; tài đức chính đáng là điều kiện để có bạn đến giúp."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Ngũ, dòng 905–912",
+      "gloss": "Nhị với phẩm chất tương ứng là nguồn giúp nhưng sức có thể chưa đủ; Trình Di nêu lý do hào không phán cát: có giúp chưa chắc giải xong quốc nạn."
+    },
+    {
+      "id": "Q5",
+      "witnessId": "Q",
+      "locator": "Ngũ, dòng 912–920",
+      "gloss": "Chu Tử Ngữ Loại nói người đứng đầu phải dùng sức và trí chung; án ngữ coi quan hệ Nhị/Ngũ là trách nhiệm hai bên cùng giải khó."
+    },
+    {
+      "id": "B6",
+      "witnessId": "B",
+      "locator": "Thượng, dòng 921–922",
+      "gloss": "Ở cuối quẻ, không còn hướng tiến có lợi; về hợp sức với Ngũ để giải khó thì có công lớn; đại nhân chỉ Ngũ."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Thượng, dòng 923–930",
+      "gloss": "Thạc là rộng rãi, khó có thể được nới; nhờ người cương kiện có tài đức mới có thể giải, liên hệ Tam và Ngũ. Khác với các hào trước, ở đây có lời tốt."
+    },
+    {
+      "id": "L6",
+      "witnessId": "L",
+      "locator": "Thượng, dòng 402–410",
+      "gloss": "Ngu Phiên giải thạc chỉ Tam; Hầu Quả cũng nói Tam là chủ trong, Ngũ là người có tài đức. Giữ ý trở về bên trong và tìm đúng người, không khẳng định chỉ một đối tượng."
+    }
+  ],
+  "meaning": {
+    "nature": "蹇 là gian trở thực sự, không chỉ tâm trạng sợ hãi. Cấn dưới (dừng), Khảm trên (hiểm trước mặt) tạo hoàn cảnh chưa thể tiến bằng sức mạnh. Kinh xác lập hướng thuận/bất thuận, lợi gặp người tài đức, cát có điều kiện giữ chính; Thoán tôn sự sáng suốt trong việc thấy hiểm mà dừng; Đại Tượng thêm tự xét và tu dưỡng đức. Đời thường: thấy vật cản thật, đổi đường, tìm người đáng tin, xét lại cách hành xử.",
+    "movement": "Động lực là đổi cách đi chứ không đầu hàng: tránh tiến sâu vào khó, trở lại nền tảng hoặc tìm hỗ trợ; người Nhị và Ngũ có trách nhiệm cùng gánh khó, không thể viện cớ dừng để bỏ phần việc chính đáng. Chọn con đường thuận tiện và hợp chính, không trông chờ khó tự biến mất. Đại Tượng khuyên sửa mình trong lúc chưa tiến; không đồng nhất quẻ với tự lực hay nội quan đơn thuần.",
+    "timeAndPosition": "Sơ còn xa hiểm, chưa có chỗ hỗ trợ phù hợp, biết chờ. Nhị âm ở giữa và đúng vị, ứng Ngũ đang trong hiểm, trách nhiệm không vì tư lợi. Tam dương đúng vị ở trên nội quái sát hiểm; hai hào dưới nương cậy nên trở về. Tứ âm đúng vị, đã vào ngoại quái, vãng vô ứng, lai có thể khó hoặc có thể liên kết tùy chú giải. Ngũ dương trung chính, ở giữa hiểm và gánh khó lớn; bạn đến vì giữ tiết/chính. Thượng ở lúc khó đến cực, hướng nội (ứng Tam) hoặc gần Ngũ, có khả năng nới trở ngại bằng hợp lực; lời cát và lợi gặp người lớn. Đây là sáu tình thế biệt lập, không phải lịch sáu bước.",
+    "limits": "Quái từ có lợi hướng thuận, bất lợi hướng hiểm, lợi gặp đại nhân, cát nếu trinh. Không chọn gian trá để thoát khó; không diễn thành chỉ dẫn la bàn hoặc bảo đảm thành công. Hào 1 có dự (được khen); 2 không có lời cát/hung riêng, Tiểu Tượng vô vưu; 3 có sự vui nhận bên trong; 4 không cát/hung và có dị giải; 5 có bạn nhưng không cát riêng; 6 mới có cát và lợi gặp đại nhân. Không khuyên hy sinh vô giới hạn, không coi bất cứ hành động tiến/lùi là tốt cho tất cả.",
+    "uncertainty": "Chính Nghĩa giải phương vị theo đất bằng/núi hiểm, Chu Hy thêm quẻ biến từ Tiểu Quá; Chiết Trung nghiêng về trước/sau, Tập Giải có tượng lịch và được/mất bạn. Lưu biểu tượng cổ ở đây, product diễn nghĩa chung có điều kiện. Lai ở Sơ là không tiến chứ không nhất thiết chuyển chỗ; Tam là về chỗ/cộng đồng nương cậy. Tứ là dị giải làm đổi thực tế: Vương/Khổng (Mã, Trịnh) cả tiến và về đều khó, còn Chu/Trình/Tuân Sảng là liên kết theo những đối tượng khác nhau; Ngu Phiên có gloss liên/xe. Giữ cả bất định và động thái hợp sức trong lời hiện đại, không nói lùi chắc an toàn. Ngũ có bạn đến nhưng Trình Di lưu ý chưa đủ lực giải nạn. Thượng: Chính Nghĩa nói về ứng Tam đạt điều lớn, Chu Hy về Ngũ lập công, Trình Di rộng và nới khó, Ngu Phiên coi Tam là thạc; chung là không tiến sâu, trở về tìm đúng người và có lợi. Không áp đặt danh phận quân thần cổ lên đời sống hiện đại."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Trục chính nhận biết hiểm và biết dừng rất rõ; giữ tiêu đề, không đồng nhất với dừng mãi.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "B0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Hình đúng Đại Tượng, ngắn và không thêm cơ chế.",
+      "anchorIds": [
+        "ZI",
+        "XI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Nguồn cũ giải địa hình nhưng bỏ phản thân tu đức; thêm tự xét cách hành xử/chỉnh phẩm chất, dùng hình nước bị cản theo chú sớ.",
+      "anchorIds": [
+        "ZI",
+        "XI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Nguồn cũ mới nói xem lại và tìm hỗ trợ; bổ sung hướng thuận/hướng hiểm, phẩm chất người hỗ trợ và nguyên tắc trinh, tránh hiểu cứ lùi là tốt.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "X0",
+        "B0",
+        "C0",
+        "Q0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "keep",
+      "reason": "Cảnh báo cố tiến đường đã nghẽn phù hợp hiểm tại tiền và bất lợi Đông Bắc; vẫn tự nhiên.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "X0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Nguồn cũ chỉ nói nhìn điều còn thiếu; kết tinh dừng trước hiểm để sửa mình và chuẩn bị giải khó, không dừng vĩnh viễn.",
+      "anchorIds": [
+        "Z0",
+        "ZI",
+        "XI",
+        "B0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Đúng lời Thoán và Tiểu Tượng riêng Sơ: dừng sớm, đợi lúc thích hợp.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "X1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ động cơ sợ bị đánh giá do người viết thêm; đưa trở ngại khi tiến, chờ và ý được khen vào câu đời thường.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "X1",
+        "C1",
+        "Q1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Trách nhiệm là khác biệt chính của Nhị, giữ tiêu đề.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "X2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Nguồn cũ nhấn hy sinh thiếu giới hạn nhưng thiếu kết luận vô vưu và bất định thành bại; phục hồi ý trách nhiệm chính đáng không vì lợi riêng, dốc sức không đáng trách dù chưa giải được.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "X2",
+        "B2",
+        "C2",
+        "Q2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Quay lại giữ điều quan trọng là ý tự nhiên sát chữ phản; giữ.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "X3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Không thu hẹp về gia đình hoặc đặt lời hứa chuẩn bị tiến; nêu nguy khi tiến, chỗ nương cậy qua lại và sự vui nhận của người bên trong.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "X3",
+        "B3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Tìm hợp sức phù hợp Trình/Chu; giữ ngôn ngữ đời thường; thân hào thêm dị giải để không khẳng định quay lại hết khó.",
+      "anchorIds": [
+        "J4",
+        "B4",
+        "C4",
+        "Q4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Nguồn cũ chỉ nói lợi hợp tác, làm yếu tình thế vãng kiển và dị giải liên. Bổ sung khó có thể tiếp tục khi về, đúng trách nhiệm, liên kết không xác định cứng đối tượng.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "X4",
+        "B4",
+        "C4",
+        "Q4",
+        "L4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Khó lớn cần bạn đến diễn đúng ý hào, không đồng nhất với quẻ đã được giải; giữ.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "B5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Nguồn cũ thiên về lòng tin chung, cần trung tiết trong hiểm và cảnh báo bạn đến không đảm bảo hết khó; bổ sung gánh trách nhiệm chính, công bằng và giữ nguyên tắc.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "X5",
+        "B5",
+        "C5",
+        "Q5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ ý trở về và lợi gặp người sáng suốt; đoạn thân làm rõ thời hạn của hướng đi và kết quả khả dĩ.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "B6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Nguồn cũ nói đổi hướng để giữ mục tiêu nhưng không có thạc/cát rõ ràng. Nêu ở giới hạn, cố đi kéo dài khó; về cùng người tài đức có thể tạo kết quả đáng kể, là hướng có lợi.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "X6",
+        "B6",
+        "C6",
+        "L6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Thấy hiểm sớm và chờ; lợi ở biết không tiến, đáng khen, không phải chọn trốn trách nhiệm. J1 Z1 X1 C1."
+    },
+    {
+      "position": 2,
+      "observation": "Vai đang gánh trách nhiệm, khó nối khó không vì lợi riêng; không đáng trách nhưng không có cát/hung riêng, không đồng nhất với thành công. J2 Z2 B2 C2."
+    },
+    {
+      "position": 3,
+      "observation": "Sát hiểm; trở về nơi có chỗ dựa và những người nương cậy vào mình, được bên trong vui nhận. J3 Z3 B3 C3."
+    },
+    {
+      "position": 4,
+      "observation": "Ở trong hiểm, bước tới khó; lui cũng có thể còn khó, hành xử đúng trách nhiệm và hợp sức; không chắc kết quả và không ấn định đối tượng liên kết. J4 Z4 X4 B4 C4 Q4."
+    },
+    {
+      "position": 5,
+      "observation": "Gánh khó lớn, trung tiết, bạn cùng chí hướng đến; trợ lực không đồng nghĩa hết khó. J5 Z5 X5 C5."
+    },
+    {
+      "position": 6,
+      "observation": "Tới giới hạn, không tiến sâu; quay về và ở với người có tài đức để có cơ hội giải khó và thành quả lớn; khác Ngũ ở lời cát rõ, vẫn không tiên đoán chắc. J6 Z6 X6 B6 C6."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Rà riêng quái từ, Đại Tượng và từng hào theo J/Z/X/B/C/Q/L. Bản đầu chỉ nói tìm lối ra, chưa làm rõ chính kể cả khi chưa giải khó; core bổ sung không đánh mất điều đúng. Tứ ban đầu chỉ nói liên kết, sửa thành 'quay lại cũng chưa chắc hết khó' để giữ dị giải X4 đồng thời giữ B4/C4. Ngũ ban đầu giữ đoạn nói lòng tin chung, sửa thành có bạn đến vì giữ nguyên tắc và công bằng, chưa chắc giải xong, theo Z5/C5. Tam thêm quan hệ dựa vào nhau và vui đón, Thượng thêm mức thành quả đáng kể. Không thêm kết quả cho Hào 2/4/5.",
+    "editorial": "L1 PASS: toàn bộ title và đoạn đọc được không cần thuật ngữ; từ hiểm trở quen thuộc. L2 PASS: không tên chú giải/truyện, chữ Hán hay kỹ thuật bit trong trường hiển thị; ảnh nước núi được giữ. L3 PASS: quẻ khác biệt ở hiểm trước, dừng, tự xét, chọn lối ít hiểm, trợ lực, giữ đúng; Nhị/Ngũ không chỉ dừng; Tứ có dị giải, Thượng có cơ hội đáng kể. L4 PASS: bỏ đoạn lặp về lòng tin, giới hạn câu, thay 'bồi đắp phẩm chất' bằng 'rèn thêm những phẩm chất'; cắt lời kết trùng core. L5 PASS: mỗi hào độc lập, không đưa quẻ biến vào văn bản, không phán chắc và không thu hẹp đời sống. Ví dụ field: editorial.coreMeaning phục hồi lựa chọn hướng và điều đúng (J0 X0 C0); lineReadings.3.interpretation giữ cả còn khó và liên kết (X4 B4 C4); lineReadings.4.interpretation phân biệt trợ lực và kết quả (Z5 C5); editorial.naturalImage giữ nguyên sát ZI. Đã rà lại sau sửa; đọc trực quan, không xác minh được đọc thành tiếng."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 39,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Kiển tĩnh: dùng core và tinh thần Đại Tượng: nguy phía trước, chọn đường ít hiểm, gặp trợ lực đáng tin, giữ điều đúng; dừng và tự xét không phải lời phán thất bại hay tự phát sinh hào."
+    },
+    {
+      "kind": "main",
+      "main": 39,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 49,
+      "observation": "39 [0,0,1,0,1,0] đổi 1 và 4 thành [1,0,1,1,1,0] là 49 Cách. Core của Kiển vẫn mô tả trạng thái bị cản; Sơ và Tứ có hai tín hiệu riêng, không suy ra đổi mới chắc thành công."
+    },
+    {
+      "kind": "changing-line",
+      "main": 39,
+      "changingPositions": [
+        2
+      ],
+      "emerging": 48,
+      "observation": "39 đổi 2 thành [0,1,1,0,1,0] là 48 Tỉnh. Hào Nhị nói chịu khó vì trách nhiệm chính đáng, không phải lợi riêng, cuối cùng không đáng trách; không biến thành mệnh lệnh hy sinh hoặc lời đảm bảo trở ngại được giải."
+    },
+    {
+      "kind": "emerging",
+      "main": 63,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 39,
+      "observation": "63 Ký Tế [1,0,1,0,1,0] đổi 1 thành Kiển. Đọc Kiển như xu hướng có trở ngại thật phía trước, phải xét lại đường đi, trợ lực và nguyên tắc. Không coi là kết cục chắc chắn, không tự đọc hào Sơ của Kiển."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
