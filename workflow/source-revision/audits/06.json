@@ -1,0 +1,514 @@
+{
+  "number": 6,
+  "sourceFile": "06-thien-thuy-tung.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch · 訟 — quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/訟",
+      "accessed": "2026-12-21 UTC — mở trực tiếp trang (rev 10645409), đọc dòng 119–126, đầy đủ quái từ/sáu hào."
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch · 訟 — Thoán, Đại Tượng và Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/訟",
+      "accessed": "2026-12-21 UTC — mở trực tiếp cùng trang (rev 10645409), đọc dòng 128–138; tách lớp Truyện khỏi Kinh."
+    },
+    {
+      "id": "K",
+      "title": "Chu Dịch Chính Nghĩa · quyển 2 · 訟 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/02訟",
+      "accessed": "2026-12-21 UTC — mở trực tiếp và mở lại tại đoạn cuối (rev 2404945), đọc dòng 126–184, đủ toàn quẻ, Thoán, Tượng và các chú/sớ hào."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Hy · Chu Dịch Bản Nghĩa, Tứ Khố Toàn Thư bản, quyển 1 · 訟",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hans/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-21 UTC — mở trực tiếp quyển 1, mở lại tại dòng 402, đọc trọn mục Tụng dòng 388–413."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ, phần đầu",
+      "gloss": "Có tín thực mà bị ngăn trở; cần lo sợ/cảnh tỉnh; dừng ở chừng mực giữa chừng thì tốt, tranh đến tận cùng thì bất lợi nghiêm trọng."
+    },
+    {
+      "id": "J0b",
+      "witnessId": "J",
+      "locator": "Quái từ, phần sau",
+      "gloss": "Gặp người có phẩm chất và khả năng phân xử là có lợi; vượt sông lớn (việc hiểm/lớn) không có lợi trong tình thế tranh tụng."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Lục",
+      "gloss": "Không kéo dài việc đang tranh; có lời bàn/trách nhỏ; cuối cùng tốt."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu Nhị",
+      "gloss": "Không thắng kiện, trở về ẩn lánh tại ấp nhỏ ba trăm hộ; tránh tai họa gắn với việc lui thật sự."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục Tam",
+      "gloss": "Hưởng phần cũ (食舊德); giữ đúng vẫn ở thế nguy, về cuối tốt. Nếu dự vào việc của vua/người trên thì không có thành tựu riêng (dị giải về 無成 ở K/Z)."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Cửu Tứ",
+      "gloss": "Không thắng tranh tụng; quay lại lẽ phải, thay đổi, an tâm giữ đúng thì tốt."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Cửu Ngũ",
+      "gloss": "Việc xử tranh tụng có điềm rất tốt; điều kiện nằm ở Tiểu Tượng và chú giải."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Cửu",
+      "gloss": "Có thể được thưởng dải đai biểu thị chức vị/danh dự; ngay trong một buổi sáng bị tước lặp lại. Hình tượng thắng mà khó giữ."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán, căn nguyên và giới hạn",
+      "gloss": "Trên cương dưới hiểm; cứng rắn mà gặp hiểm gây tranh. Tín thực, bị ngăn và biết lo, giữ chừng mực có lợi; kéo đến cùng là xấu vì tranh không nên thành đến cực."
+    },
+    {
+      "id": "T0b",
+      "witnessId": "T",
+      "locator": "Thoán, người phân xử và vượt sông",
+      "gloss": "Đề cao người trung chính (không quá, không thiên) để phân xử. Dấn thân vào việc hiểm khi đang tranh chấp là đi vào vực sâu."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "Đại Tượng",
+      "gloss": "Trời và nước đi trái hướng. Người có phẩm chất suy tính ngay từ khi bắt đầu việc để phòng căn nguyên tranh chấp."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ Lục",
+      "gloss": "Tranh tụng không thể kéo dài; tuy có lời nhỏ, điều tranh luận được làm sáng tỏ."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Cửu Nhị",
+      "gloss": "Không thắng thì trở về ẩn; từ dưới tranh với trên, tai họa tự rước đến."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Lục Tam",
+      "gloss": "Hưởng phần cũ, thuận theo người trên trong vị thế này thì tốt; không phải đẩy tranh chấp đi xa hơn."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Cửu Tứ",
+      "gloss": "Trở về, thay đổi và an giữ đúng không làm mất đạo xử sự."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Cửu Ngũ",
+      "gloss": "Tranh tụng rất tốt bởi người quyết việc giữ được trung chính."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng Cửu",
+      "gloss": "Danh phục do tranh được không đáng để kính trọng."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "Quái từ và Thoán, chú/sớ",
+      "gloss": "Không vì tùy tiện mà khởi tranh; có lý thực, gặp trở ngại và thận trọng dừng giữa chừng mới có đường tốt; đúng lý mà kiện đến tận cùng vẫn hung. Vương Bật tìm người biết lắng nghe ở Nhị; người trung chính phân xử ở Ngũ."
+    },
+    {
+      "id": "K0b",
+      "witnessId": "K",
+      "locator": "Quái từ/Thoán, lợi gặp đại nhân và bất lợi vượt sông",
+      "gloss": "Tranh tụng cần có người đủ khả năng quyết định. Đang bất hòa mà dấn thân vào khó hiểm làm tăng tai họa."
+    },
+    {
+      "id": "KI",
+      "witnessId": "K",
+      "locator": "Đại Tượng chú/sớ",
+      "gloss": "Hình trời vận hành và nước chảy hướng đối nghịch; chú xác định gốc tranh ở giao ước không rõ. Suy tính từ đầu, phân định hợp đồng/trách nhiệm để tránh chồng lấn; đây là giải thích truyền thống."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "Sơ Lục chú/sớ",
+      "gloss": "Khởi tranh còn nhỏ, âm mềm không phải bên khởi sự; đáp ứng Tứ gây phạm, có thể biện rõ điều đúng nhưng chấm dứt sớm thì tốt."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "Cửu Nhị chú/sớ",
+      "gloss": "Cứng ở dưới đối địch Ngũ có vị cao, không thắng. Lui thật sự về ấp nhỏ, không chiếm cứ thế mạnh khác để tái tranh; sự khiêm hạ bảo toàn mình/ấp, tránh họa. Sớ phân tích 300 hộ là quy mô nhỏ theo thể chế cổ, không là dự báo con số."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "Lục Tam chú/sớ",
+      "gloss": "Âm mềm giữa hai cương cận không hòa; giữ chính vẫn cần dè chừng. Giữ được đức/lộc/vị đã có nhờ không tranh phần với trên; nếu theo việc trên giao thì không dám tự thành trước hoặc đối nghịch."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "Cửu Tứ chú/sớ",
+      "gloss": "Tứ có thế trên, gây tranh với Sơ mà bị biện rõ, không thắng. Quay lại lẽ phải ban đầu, đổi ý/việc đã định gây tranh, không tái lấn phạm, an chính thì tốt."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "Cửu Ngũ chú/sớ",
+      "gloss": "Người ở ngôi có quyền xét xử; nghe với trung, quyết theo đúng, không mắc thiên tư; phân định cong thẳng. Sớ phân biệt Nhị là chủ ở nghĩa quẻ và Ngũ là chủ vị tôn."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "Thượng Cửu chú/sớ",
+      "gloss": "Cương ở cực, có khả năng thắng và được ban thưởng; danh dự ấy do tranh thắng không do đức nên không bền, bị tước lại nhiều lần."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa · quái từ/Thoán",
+      "gloss": "Tranh biện có thể do trên cứng chế dưới, dưới hiểm đối trên hoặc người trong hiểm ngoài cứng. Nhị có tín mà bị chặn biết lo giữ trung; Thượng quá cứng tranh đến cực; Ngũ là hình đại nhân. Vượt việc hiểm không thuận."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa · Đại Tượng",
+      "gloss": "Trời lên, nước xuống, đi ngược nhau. Mưu xét buổi đầu để dứt mầm tranh."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa · Sơ Lục",
+      "gloss": "Âm mềm ở thấp không thể kéo dài tranh; hình và lời chiêm là dừng, còn lời nhỏ nhưng cuối tốt."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa · Cửu Nhị",
+      "gloss": "Nhị dương chủ hiểm muốn tranh, ở vị trung thấp không địch nổi Ngũ tôn; ấp 300 hộ tượng nhỏ, tự xử ở chỗ thấp và hạn chế thế lực thì có thể miễn họa."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa · Lục Tam",
+      "gloss": "食舊德 là hưởng phần đã có/được hưởng; không có khả năng tranh, giữ cũ/chính tuy nguy nhưng cuối tốt. Theo việc trên thì bản nghĩa đọc 無成 là không có thành công, không chủ việc; thiên về thủ thường hơn là đi ra làm chủ."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa · Cửu Tứ",
+      "gloss": "Cương không trung nên có tranh; ở vị mềm biết đổi tâm, quay về chính lý, an cư nơi chính, có thể tốt."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa · Cửu Ngũ",
+      "gloss": "Dương cương trung chính ở vị tôn, nghe tranh được công bằng; người có lý có cơ hội được minh oan/được công nhận (Chu Hy mô tả chiêm tốt có điều kiện)."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa · Thượng Cửu",
+      "gloss": "Dải đai thuộc đồ phục được phong; cứng ở cực tuy thắng nhưng thứ lấy bằng tranh không an lâu. Chu Hy nhấn mạnh tranh đến cực mà vô lý vẫn có thể thắng nhất thời, cuối cùng mất, là lời cảnh tỉnh."
+    }
+  ],
+  "meaning": {
+    "nature": "訟 là tranh biện/tranh tụng, sinh từ quan hệ trái hướng, cương đối hiểm, không chỉ từ bất đồng quan điểm vô hại. Quái từ có một trường hợp chính đáng: 有孚 mà 窒, phải biết 惕 và dừng ở giữa (中吉); nếu đẩy tranh đến cực (終凶), ngay cả người có lý cũng chịu hại theo Vương/Khổng. Lợi gặp đại nhân vì cần phán xét trung chính, không lợi vượt sông lớn trong thế đang tranh. Đại Tượng dạy phòng căn nguyên ngay từ lúc khởi sự.",
+    "movement": "Ngăn mầm xung đột ngay từ đầu bằng suy xét, phân định rõ; khi đã có tranh, làm rõ điều đúng rồi dừng sớm hoặc tìm người có khả năng phân xử; tránh dùng thắng bại để đo thành công, không đưa tình thế đang tranh đi vào việc lớn hiểm trở. Có các phản ứng khác biệt: Sơ không kéo dài; Nhị lui khỏi thế đối địch bất lợi; Tam giữ phần đã có và không tranh công; Tứ tự đổi ý quay về lẽ phải; Ngũ phân xử công bằng; Thượng thắng nhất thời mà mất phần thưởng. Không phải trình tự bắt buộc của một cuộc kiện.",
+    "timeAndPosition": "Khảm hạ/ Càn thượng tượng hiểm trong và cương ngoài hoặc hai bên cương-hiểm đối nghịch. Sơ âm ở dưới ứng Tứ dương; Chính Nghĩa lấy Sơ là bên bị xâm phạm mà lên tiếng, Tứ gây tranh. Nhị dương trung ở hạ nhưng gặp Ngũ dương ở vị tôn, lực không đối địch nổi (không phải chính ứng âm dương). Tam âm giữa các cương, ứng Thượng dương, nên giữ phần cũ. Tứ dương ở vị âm, không trung; có thể đổi. Ngũ dương trung chính ở vị chủ tôn, nghe quyết việc, Thượng ở cực cương. Vương Bật coi Nhị là chủ nghe tranh trong giải Thoán, Khổng Dĩnh Đạt giải cả Nhị (chủ theo nghĩa) và Ngũ (chủ tôn vị); Chu Hy dùng quẻ biến từ Độn để giải cương đến vị Nhị. Không đồng nhất người tranh ở hào Nhị với duy nhất người phân xử toàn quẻ.",
+    "limits": "Có tín thực không bảo đảm thắng; cần dè dặt, không kéo dài và không đi vào việc hiểm. Sơ có lời nhỏ nhưng cuối cát nếu không kéo dài; Nhị bất thắng, ẩn ở nơi nhỏ mới tránh tai họa, không lấy lui làm bước chuẩn bị trả đũa; Tam trinh lệ (giữ chính vẫn nguy), chung cát nếu giữ phần được hưởng/không tranh thêm, 無成 trong việc phụ thuộc; Tứ bất thắng nhưng đổi ý, an giữ chính thì cát; Ngũ nguyên cát vì phán xét trung chính, không bảo đảm mọi bên đều thắng; Thượng không có chữ hung riêng, có hình phần thưởng mau mất và bất túc kính. Không khuyên từ bỏ mọi quyền chính đáng, phục tùng bất công hay tiên đoán kết quả kiện tụng.",
+    "uncertainty": "窒惕 được hiểu là bị bế tắc rồi cảnh tỉnh/lo sợ, cách chấm câu khác giữa các bản. 中吉 có chiều nghĩa giữ chừng mực và dừng giữa chừng; Khổng giải rõ trung đạo nhi chỉ. Hai lớp hình tượng khác nhau: Đại Tượng là hướng trái, không cần xác quyết thiên văn; KI chú thêm giao ước/trách nhiệm. 300 hộ là ảnh tượng ấp nhỏ, sớ thảo về quy mô cổ; không hiểu như số liệu hiện đại. 食舊德: Vương/Khổng nói đức lộc/vị cũ, Chu Hy nhấn phần được hưởng theo lệ; 無成: K thiên không dám tự thành/tranh làm chủ, Z nêu không thành công riêng khi theo việc trên, giữ cả giới hạn vai trò và không trông chờ thành tích cá nhân. 復即命渝: K đổi mệnh/ý định gây tranh trở về lý ban đầu, Z đổi tâm theo chính lý. Thượng: bản Kinh Wikisource ghi dị tự 褫/拕; bản Chính Nghĩa và Bản Nghĩa đọc 褫 là tước đai; ba lần là hình mất đi lặp lại nhanh, không dự báo đúng số lần. Chu Hy nhấn vô lý ở Thượng, Vương/Khổng nhấn được thưởng vì thắng tranh thay vì vì đức; phần người dùng giữ điểm chung là phần thắng khó bền và không đáng kính."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề dễ hiểu về biết dừng; quái từ phân biệt dừng giữa chừng với tranh đến cực, không phải né mọi bất đồng.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "K0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Giữ tương phản trời lên/nước xuống, đúng hình Đại Tượng và lời Chu Hy, không cần giải thiên văn.",
+      "anchorIds": [
+        "TI",
+        "ZI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Bản gốc chỉ nêu hai hướng khác nhau, thiếu hành động mưu sự từ đầu. Bổ sung thỏa thuận/trách nhiệm rõ để ngăn nguồn cơn tranh như chú Vương Bật.",
+      "anchorIds": [
+        "TI",
+        "KI",
+        "ZI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Bản cũ nêu giải quyết bất đồng nhưng thiếu toàn bộ chuỗi có lý mà bị ngăn, dè dặt, dừng tốt/tranh đến cùng hung, tìm người công tâm và tránh việc lớn hiểm trở; khôi phục đủ điều kiện và mức cảnh báo.",
+      "anchorIds": [
+        "J0",
+        "J0b",
+        "T0",
+        "T0b",
+        "K0",
+        "K0b",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Giữ mối nguy quá chú trọng thắng thua; đổi ví dụ mất lòng tin thành điều đặc thù có căn cứ: tranh đúng đến cực vẫn bất lợi, danh lợi thắng bằng tranh giành dễ mất.",
+      "anchorIds": [
+        "J0",
+        "J6",
+        "T0",
+        "T6",
+        "K0",
+        "K6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Giữ nguyên vì nói rõ không cần kéo dài tranh đến cùng dù có lẽ phải; không phủ nhận mọi tranh biện chính đáng.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "K0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Giữ vì Sơ ở đầu tranh, sự còn nhỏ, không nên kéo dài.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ ví dụ công việc/gia đình, khôi phục lời trách nhỏ, làm rõ sự việc và kết tốt nhờ dừng sớm.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ ý không thắng nên lui, phù hợp hào Nhị.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay ví dụ người lãnh đạo bằng chênh lệch thế lực thật, lui về phần nhỏ và không tái tranh, có thể tránh họa lan đến người cùng mình; không biến 300 hộ thành con số tiên đoán.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ hai ý hưởng phần đã có, không tự nhận công; giải trong hào để phản ánh cả dị giải về vô thành.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ lời chung chung về uy tín/hòa khí; khôi phục phần cũ được hưởng, nguy dù giữ đúng, cuối có thể tốt, không tranh làm chủ hoặc kỳ vọng thành tựu riêng khi theo việc của người khác.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề về tự đổi lập trường khi nhận ra điều đúng; đây là khác biệt với Nhị phải lui vì thế lực.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Bổ sung không thắng, đổi ý định tranh, không tiếp tục xâm phạm và an giữ điều đúng; không chỉ lắng nghe rồi chọn phương án hợp lý chung chung.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Giữ: trung chính, phân xử công bằng là hàm ý riêng của Ngũ.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Đưa vai người thực sự có quyền phân xử vào trung tâm và việc người có lý được nghe, làm sáng tỏ; bỏ chi tiết thủ tục bằng chứng hiện đại không có trong nguồn.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Bản gốc nói không đáng quý; nêu thêm dấu hiệu phần thắng khó giữ, đặc trưng của hình đai bị tước lại.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay hai ví dụ mất quan hệ bằng hình tương đương được ban phần thưởng/danh dự rồi nhanh chóng bị lấy lại, không đáng kính vì chỉ có nhờ tranh đến cùng.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "Z6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "1 — Tranh còn nhỏ; có lời trách và cần biện sáng tỏ, biết dừng là điều kiện cuối tốt. Không cần im lặng khi có điều phải nói."
+    },
+    {
+      "position": 2,
+      "observation": "2 — Thế không cân sức, bất thắng; tự rút thật sự khỏi đối đầu, thu nhỏ thế lực để tránh họa cho mình và những người liên quan. Không phải thay đổi quan điểm vì nhận ra sai."
+    },
+    {
+      "position": 3,
+      "observation": "3 — Ở giữa tranh chấp, giữ phần cũ chính đáng dù vẫn nguy; có thể theo việc người khác nhưng không làm chủ hay trông chờ thành quả riêng. Không phải tranh cho thắng."
+    },
+    {
+      "position": 4,
+      "observation": "4 — Đã tranh không thắng nhưng tự có khả năng đổi ý, trở về điều đúng, dừng việc xâm phạm và an giữ chính. Không chỉ lui vì yếu."
+    },
+    {
+      "position": 5,
+      "observation": "5 — Vị trí phân xử có thẩm quyền, nghe công bằng và quyết theo lẽ phải; người có lý được sáng tỏ, rất tốt có điều kiện trung chính."
+    },
+    {
+      "position": 6,
+      "observation": "6 — Có thể thắng và được danh phục, nhanh chóng mất lại; phần thưởng do tranh không đáng kính; không khẳng định một kết quả hung tất yếu cho tất cả người tranh."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "So từng lời với Kinh/Truyện/chú K/Z; bản nháp đầu core còn dễ đánh đồng có lý với nguyên nhân tranh và thiếu rõ thế trên/dưới ở Nhị. Sửa core có lý mà bị chặn, cảnh báo dừng và không đi vào việc hiểm; Nhị nhấn rút hẳn không lấy thế mạnh khác; Tam giữ nguy dù chính và giới hạn tự chủ/thành tựu (hai dị giải), Ngũ nêu người có quyền xử và người có lý. So lại Tứ khác Nhị, Thượng là phần thưởng mau mất chứ không chỉ mất quan hệ. Không nhập nguyên văn, không thay đổi bất biến.",
+    "editorial": "L1 PASS: title giữ được giọng đời thường, nói rõ gặp người công tâm và rút khỏi thế bất lợi. L2 PASS: toàn 18 trường không trích Hán văn, tên Truyện/chú giải hay kỹ thuật hào; ảnh trời/nước giữ tự nhiên. L3 PASS: core giữ điều kiện có lý bị ngăn, dừng có lợi/tranh tận cùng hại, người công tâm và tránh việc hiểm; 6 hào độc lập không quy về nhượng bộ. L4 PASS: sửa đoạn shadow thôi lặp core, Sơ bỏ vòng giải thích, Tứ câu gọn, Thượng title phần thắng mau mất. L5 PASS: từng đoạn đứng riêng, không luận quẻ biến, không phán chắc kết quả; không sinh lifeAreas. Đối chiếu editorial.symbolicInterpretation (gốc thiếu phòng từ đầu → thỏa thuận và trách nhiệm), lineReadings.1.interpretation (gốc ví dụ lãnh đạo → lui vì không cân sức, không tái tranh, tránh họa), lineReadings.5.interpretation (gốc mất quan hệ → phần thưởng mau bị lấy lại vì tranh), editorial.distilledWisdom (giữ nguyên có căn cứ). Đọc trực tiếp bằng mắt như người mới, không thể xác minh đọc thành tiếng trong runtime; đánh giá thủ công không do validator chứng nhận."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 6,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Quẻ tĩnh: chỉ dùng core — có lý vẫn cần thận trọng, dừng đúng lúc, người công tâm và tránh việc hiểm. Không suy diễn một hào hay thêm quẻ biến."
+    },
+    {
+      "kind": "main",
+      "main": 6,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 61,
+      "observation": "Quẻ chính 6 vẫn đứng độc lập; Sơ làm rõ rồi dừng, Tứ tự đổi ý quay về đúng, khác vai nhau. 61 được tính bằng bit, không phát sinh luận tổng hợp hay hứa hẹn hòa giải."
+    },
+    {
+      "kind": "changing-line",
+      "main": 6,
+      "changingPositions": [
+        2
+      ],
+      "emerging": 12,
+      "observation": "Hào 2 riêng nói thế không cân sức và rút lui thực sự tránh họa, không biến hào thành phán quyết rằng mọi tranh chấp đều thua; không viết lời cho 12."
+    },
+    {
+      "kind": "emerging",
+      "main": 12,
+      "changingPositions": [
+        2
+      ],
+      "emerging": 6,
+      "observation": "Tụng ở vai quẻ biến có thể dùng như góc nhìn về khả năng bất đồng dẫn tới đối đầu, nhu cầu phân xử/thận trọng; không cam kết sẽ có kiện tụng hay kết cục nào."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
