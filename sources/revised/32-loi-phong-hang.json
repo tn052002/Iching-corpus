@@ -1,0 +1,61 @@
+{
+  "number": 32,
+  "name": "Lôi Phong Hằng",
+  "shortName": "Hằng",
+  "chineseName": "恆",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Giữ điều không đổi giữa cuộc đời luôn biến đổi",
+    "artwork": "32.webp",
+    "naturalImage": "Sấm và gió cùng chuyển động, tạo nên một nhịp vận hành liên tục.",
+    "symbolicInterpretation": "Sấm và gió tác động qua lại, hỗ trợ nhau. Như bốn mùa nối tiếp không ngừng, sự bền lâu được tạo nên bởi vận động hài hòa và việc giữ đúng phương hướng, chứ không phải đứng yên.",
+    "coreMeaning": "Hằng nói về khả năng duy trì điều đúng đắn qua thời gian. Khi biết giữ phương hướng, phối hợp với nhau và điều chỉnh cách hành động theo hoàn cảnh, ta có thể tiếp tục phát triển thuận lợi mà không mắc sai lầm. Sự ổn định ấy cũng là nền tảng để bắt đầu những việc tiếp theo.",
+    "shadow": "Không phải cứ lặp lại một việc đủ lâu là có kết quả. Bám vào một con đường không còn phù hợp, đòi hỏi quá nhiều khi điều kiện chưa chín muồi hoặc liên tục thay đổi vì nóng vội đều có thể làm hỏng sự bền lâu.",
+    "distilledWisdom": "Điều bền vững nhất không phải là hình thức không bao giờ đổi, mà là giá trị có thể tiếp tục sống qua những cách thể hiện khác nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đòi hỏi sự bền vững ngay từ đầu",
+      "interpretation": "Một mối quan hệ mới không thể lập tức có lòng tin của nhiều năm. Ngay cả khi mong muốn gắn bó là chính đáng, đòi hỏi sự đáp lại sâu sắc khi điều kiện chưa đủ có thể làm tổn hại điều đang hình thành. Càng cố ép, càng khó có kết quả tốt."
+    },
+    {
+      "position": 2,
+      "title": "Giữ sự đúng mực để không còn hối tiếc",
+      "interpretation": "Hoàn cảnh có thể chưa thật thuận với vị trí của mình, nhưng không nhất thiết phải dẫn đến sai lầm đáng tiếc. Việc bền bỉ giữ cách ứng xử vừa phải, không thiên lệch hay quá mức, có thể hóa giải điều đáng hối tiếc."
+    },
+    {
+      "position": 3,
+      "title": "Thiếu nhất quán sẽ đánh mất lòng tin",
+      "interpretation": "Nếu lời nói và cách cư xử cứ thay đổi, người khác sẽ khó tin và đón nhận mình. Dù từng có ý định đúng đắn, việc không giữ được phẩm chất và cam kết có thể khiến mình phải chịu sự chê trách, mất mặt."
+    },
+    {
+      "position": 4,
+      "title": "Kiên trì sai hướng không mang lại kết quả",
+      "interpretation": "Giống như đi săn mãi ở nơi không có thú, dù bỏ nhiều công sức vẫn khó đạt điều mình tìm kiếm. Khi hoàn cảnh hoặc vị trí không thích hợp, tiếp tục cố gắng theo cách cũ không đem lại kết quả."
+    },
+    {
+      "position": 5,
+      "title": "Sự bền bỉ cần phù hợp vai trò",
+      "interpretation": "Giữ lòng trung thành và nhất quán với một cam kết có thể là điều tốt. Nhưng khi mình là người có trách nhiệm phân định đúng sai và đưa ra quyết định, chỉ biết làm theo người khác một cách cố định có thể dẫn đến hậu quả nghiêm trọng. Điều cần giữ là nguyên tắc đúng đắn, không phải thói quen phục tùng."
+    },
+    {
+      "position": 6,
+      "title": "Liên tục xáo động không tạo nên sự bền lâu",
+      "interpretation": "Nếu lúc nào cũng nóng vội thay đổi, chưa việc nào kịp ổn định thì đã chuyển sang việc khác, sẽ khó tạo ra thành quả. Đặc biệt khi mình có trách nhiệm dẫn dắt người khác, sự xáo động không ngừng có thể gây hậu quả nghiêm trọng."
+    }
+  ],
+  "source": {
+    "file": "32-loi-phong-hang.md",
+    "sha256": "fa3240b1fefe5e708942bead9925771b7c0dbe823f48492d742acf2a710f9715"
+  }
+}
