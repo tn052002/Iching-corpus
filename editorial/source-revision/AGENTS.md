@@ -4,6 +4,12 @@
 
 Khôi phục nền nghĩa 64 quẻ theo Chu Dịch, đủ 384 hào và Dụng Cửu/Dụng Lục khi có. Đây là biên tập bản diễn giải tiếng Việt, không sửa nguyên văn lịch sử. Mỗi phiên một quẻ theo thứ tự Văn Vương. Pilot 01 Thuần Càn, sau khi PASS phải PAUSE để chủ dự án duyệt thủ công. Chỉ chủ dự án được resume, sửa tiêu chuẩn hoặc chấp nhận bản golden. Không đụng corpus theo lĩnh vực, reflection questions, sources/original, các worker cũ. Không thêm lifeAreas.
 
+## Mô hình và mức suy luận
+
+- Cấu hình thực thi do owner yêu cầu: **GPT-6.2**, reasoning effort **high**. Ưu tiên thực thi toàn bộ một round bằng cấu hình này nếu runtime hỗ trợ lựa chọn model và reasoning effort.
+- Chỉ dẫn này không tự thay đổi model hoặc reasoning effort của nền tảng. Nếu runtime không cho phép lựa chọn hoặc xác minh cấu hình, ghi rõ giới hạn đó trong handoff; không tự nhận đã chạy GPT-6.2/high khi chưa có bằng chứng.
+- Dù cấu hình runtime có được xác minh hay không, thực hiện nghiên cứu, phân tích từng hào, kiểm chứng chứng cứ và hai vòng review với độ sâu suy luận cao; không rút gọn hoặc bỏ bước để đổi lấy tốc độ.
+
 ## Nhận việc và an toàn
 
 - Chỉ nhận comment mới của github-actions[bot] trên draft PR cùng repo tn052002/Iching-corpus từ editorial/source-revision vào main, đúng toàn bộ mẫu `^TOKA_SOURCE_(NEXT hex=[0-9]{2}|REWORK hex=[0-9]{2} retry=[1-3]) sha=[0-9a-f]{40}$`. Bỏ qua sự kiện khác, comment sửa, SHA cũ, trùng lặp, PR đóng. Không tự gửi NEXT/REWORK.
