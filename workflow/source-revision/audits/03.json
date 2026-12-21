@@ -1,0 +1,486 @@
+{
+  "number": 3,
+  "sourceFile": "03-thuy-loi-truan.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 屯 — Chu Dịch, quái từ và hào từ",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/屯",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; trực tiếp mở và đọc văn bản qua web; mục 易經, dòng 120–127"
+    },
+    {
+      "id": "T",
+      "title": "周易 · 屯 — Thoán, Đại Tượng và Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/屯",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; trực tiếp mở và đọc văn bản qua web; dòng 129–139"
+    },
+    {
+      "id": "K",
+      "title": "周易正義 · 屯 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/01屯",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; trực tiếp mở và đọc văn bản qua web; quyển thượng kinh Càn truyện 1, dòng 128–191"
+    },
+    {
+      "id": "Z",
+      "title": "朱熹 · 原本周易本義 · 卷一 — Chu Hy, mục Truân",
+      "layer": "commentary",
+      "url": "https://www.wenlinshe.com/tw/chapter/skqs_jingbu/yuan-ben-zhou-yi-ben-yi/juan-01.html",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; trực tiếp mở và đọc văn bản qua web; dòng 36, đọc đủ quái từ và sáu chú hào"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "屯卦辭, L121",
+      "gloss": "元亨，利貞: có khả năng hanh thông lớn, lợi ở giữ chính bền; 勿用有攸往: không nên có việc đi tới ngay; 利建侯: lợi lập người giữ vai trò cai quản, không phải khoanh tay."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初九, L122",
+      "gloss": "磐桓 (dị chữ 盤): chần chừ, khó tiến; lợi ở giữ vị trí và điều chính đáng, lợi lập hầu."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二, L123",
+      "gloss": "Khó khăn, xoay trở, cưỡi ngựa không tiến; hình ảnh kẻ tưởng là cướp và việc cầu hôn; người nữ giữ chính không nhận lời, mười năm mới nhận lời. Không chuyển mười năm thành hạn lịch bắt buộc."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "六三, L124",
+      "gloss": "Theo hươu không có người coi rừng/dẫn đường, chỉ vào rừng; người quân tử nên bỏ, đi tiếp có lận."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "六四, L125",
+      "gloss": "Cưỡi ngựa chưa tiến, chủ động cầu hôn phối; đi thì tốt, không gì bất lợi trong điều kiện ấy."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "九五, L126",
+      "gloss": "屯其膏: sự béo tốt/ân trạch bị dồn giữ, không lưu thông; 小貞吉，大貞凶: điều chính trong phạm vi nhỏ thì tốt, phạm vi lớn thì hung; không đơn giản vì thiếu nguồn lực."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上六, L127",
+      "gloss": "Ngựa vẫn không tiến, nước mắt như máu không ngừng, cảnh cùng quẫn rất nặng; không có phán từ cát/hung tường minh."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖, L130",
+      "gloss": "Cương nhu mới giao mà khó sinh; động trong hiểm, có đường đến hanh thông chính bền. Sấm mưa chuyển động nuôi đầy sự vật; thuở mới tạo lập còn mờ tối, cần lập hầu và chưa thể an nhàn."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "大象, L133",
+      "gloss": "Mây và sấm; quân tử dùng kinh luân — sắp xếp, tổ chức, gây dựng trật tự."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "小象 初九, L134",
+      "gloss": "Tuy chưa tiến nhưng ý chí hướng chính; người ở thế có năng lực hạ mình gần gũi người dưới thì được lòng dân."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "小象 六二, L135",
+      "gloss": "Khó khăn vì cưỡi lên hào cương; mười năm mới nhận lời là trở về trạng thái bình thường."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 六三, L136",
+      "gloss": "Chỉ mải theo con vật mà thiếu người dẫn, nên bỏ việc theo đuổi; đi tiếp dẫn đến lận và cùng đường."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 六四, L137",
+      "gloss": "Biết cầu rồi đi là sáng suốt; không phải mọi lời hợp tác đều tốt."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 九五, L138",
+      "gloss": "施未光: người có ân trạch nhưng sự ban bố/chuyển ích lợi chưa rộng."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 上六, L139",
+      "gloss": "Khóc máu kéo dài: tình thế này sao có thể kéo dài được?"
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "quái từ, Thoán, L128–143",
+      "gloss": "Truân là gian khó khi mới giao nhau; cũng có mặt đầy sinh lực. Vương Bật nói đi tới ngay làm tăng khó; lập người lãnh trách để định; Khổng Dĩnh Đạt giải thời mới dựng trật tự, không được an nhàn bỏ việc."
+    },
+    {
+      "id": "KI",
+      "witnessId": "K",
+      "locator": "Đại Tượng chú/sớ, L145–147",
+      "gloss": "Kinh luân là lý kinh/vĩ, giềng mối để tổ chức thiên hạ, không chỉ rèn tính cá nhân."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "初九 chú/sớ và Tượng, L149–158",
+      "gloss": "Dừng vì tiến làm thêm khó, lấy tĩnh ổn định rối ren; giữ chính và nhún nhường thu phục lòng người, không phải ham an nhàn bỏ việc."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "六二 chú/sớ và Tượng, L159–164",
+      "gloss": "Nhị muốn ứng Ngũ, bị Sơ mạnh gần cản trở. Vương/Khổng hiểu nếu không có Sơ gây trở ngại thì có thể hôn phối với Ngũ; Nhị giữ đúng chí, không theo Sơ; 十 là số cực, đến lúc khó qua trở về thường và gặp mối tương hợp. Sớ nói hình hôn phối cũng chỉ quan hệ người nói chung."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "六三 chú/sớ và Tượng, L166–170",
+      "gloss": "虞 là người coi rừng biết thế địa hình; Tam theo Ngũ nhưng Ngũ ứng Nhị, không xét người kia có tiếp nhận mình; Đường tưởng dễ không đủ căn cứ. Vương/Khổng coi 幾 là ngữ từ (khác Chu Hy). Đi tiếp lận và cùng khốn; tốt hơn bỏ."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "六四 chú/sớ và Tượng, L172–178",
+      "gloss": "Tứ ứng Sơ, lo Nhị cản nhưng Nhị không theo Sơ; hiểu rõ tình trạng và sự đón nhận của người phù hợp rồi cầu và đi, nên có lợi."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "九五 chú/sớ, Tiểu Tượng, L180–183",
+      "gloss": "Ngũ ở tôn vị nhưng chỉ gắn Nhị, ân trạch không phân bố rộng; giữ đúng hạn mức là tốt cho việc nhỏ/tiểu chức, người gánh việc lớn mà không mở rộng giúp đỡ thì hung."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "上六 chú/sớ và Tượng, L185–191",
+      "gloss": "Cực hiểm, dưới không có ứng viện, gần Ngũ nhưng Ngũ giữ ân trạch, ở không yên, đi không nơi tới, không chỗ nương; đau đớn/tuyệt cảnh không thể kéo dài."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "卦辭 chú, L36, mục 屯",
+      "gloss": "Chu Hy giải chữ Truân là vật mới sinh chưa thông, hình mầm xuyên đất chưa duỗi; Chấn động dưới Khảm hiểm; có thể thông lớn nhưng trong hiểm nên giữ chính chưa tiến vội; Sơ có tài mà ở dưới được lòng người, lợi lập người cai quản."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初九 chú, L36",
+      "gloss": "Sơ dương ở dưới, trong động ứng một hào mềm ở hiểm; khó tiến nhưng vị chính, lợi ở giữ chính; hạ mình để thu hút dân, có hình lập hầu."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "六二 chú, L36",
+      "gloss": "班 như phân tán chậm không tiến, 字 là nhận lời hôn phối. Chu Hy coi Sơ đến không phải cướp mà cầu kết hôn; Nhị trung chính đã ứng Ngũ nên không chấp nhận; 十 năm đến lúc số cùng thế đổi, người cầu sai đi, mối ứng đúng hợp."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "六三 chú, L36",
+      "gloss": "Tam nhu ở dưới bất trung bất chính, không có chính ứng; vọng hành tự chuốc khó, theo hươu không người dẫn mà mắc rừng. Chu Hy coi 幾 là nhận ra dấu hiệu, nên bỏ; đi tiếp có nhục/lận."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "六四 chú, L36",
+      "gloss": "Tứ nhu trong Truân, chưa thể tiến lên; Sơ giữ chính ở dưới ứng với Tứ, cầu người phù hợp thì tốt."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "九五 chú, L36",
+      "gloss": "Ngũ dương cương trung chính, ở vị cao nhưng mắc hiểm; Nhị ứng mà yếu không cứu được, Sơ thu lòng người dưới. Có ân trạch mà không phát ra được; giữ đúng ở việc nhỏ có thể tốt, ở việc lớn dù chính cũng không tránh hung."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上六 chú, L36",
+      "gloss": "Nhu, không có ứng, nơi cuối Truân, tiến không chỗ đến chỉ còn lo sợ."
+    }
+  ],
+  "meaning": {
+    "nature": "Truân (屯) là cái khó của lúc mới hình thành, cương nhu bắt đầu giao mà chưa thông. Chấn động ở dưới Khảm hiểm: có động lực/sức sinh, không phải chỉ trì trệ vì thiếu kinh nghiệm. Kinh cho triển vọng nguyên hanh/lợi trinh chứ không đảm bảo; Truyện gọi động trong hiểm và mưa sấm làm đầy sự vật.",
+    "movement": "Dừng tiến vội trong hiểm, tạo trật tự, tìm/chọn sự liên kết đúng và gây dựng chỗ gánh vác (lợi kiến hầu, Đại Tượng kinh luân). Sơ chủ động ổn định; Nhị chờ qua trở ngại; Tam bỏ việc theo đuổi vô căn cứ; Tứ cầu người phù hợp có thể tiến; Ngũ ân trạch không lưu thông; Thượng cùng quẫn. Không coi là sáu bước tất yếu; dừng ở quái từ không phủ định lời tiến có điều kiện của Tứ.",
+    "timeAndPosition": "Bit dưới lên [1,0,0,0,1,0]: Sơ dương ở vị chính, chủ Chấn, ứng Tứ, ở dưới các nhu, có năng lực và hạ mình được lòng người. Nhị âm trung chính ứng Ngũ nhưng cưỡi Sơ cương gây áp lực. Tam âm vị lẻ, cuối nội quái, không trung chính, trên không chính ứng, muốn theo Ngũ mà Ngũ ứng Nhị. Tứ âm đúng vị, đầu ngoại quái, chính ứng Sơ, chưa tự tiến được nhưng biết tìm người phù hợp. Ngũ dương trung chính ở giữa hiểm, tôn vị, Nhị ứng mà yếu (Chu Hy), Vương/Khổng nhấn sự ban bố hẹp vào mối riêng. Thượng cuối Khảm, không chính ứng với Tam (đều âm), không chỗ hỗ trợ. Vị trí khác nhau, không suy thành một lịch diễn tiến.",
+    "limits": "Quái từ 勿用有攸往 đi cùng 利建侯: không tiến vội, cũng không bỏ việc ổn định/gây dựng người gánh vác. Sơ 利居貞; Nhị giữ điều đúng không thuận mối sai, phải đợi trở lại thường; Tam 往吝 (lận, cùng); Tứ 求而往明, 往吉无不利 chỉ đúng trong việc tìm được mối tương ứng; Ngũ 小貞吉大貞凶 nhấn mức trách nhiệm và ân trạch hẹp, nguy nghiêm trọng không chỉ bất tiện. Thượng khóc máu, không có phán hung riêng; cảnh không chịu nổi lâu, không bịa giải pháp hoặc kết cục.",
+    "uncertainty": "Kinh và Truyện cho nghĩa nền, các chú giải tổ chức khác nhau: Chu Hy giải chữ như mầm xuyên đất (không phải hình Đại Tượng; mây/sấm mới là ảnh chính); Vương/Khổng thấy khó và đầy sinh trưởng tùy nghĩa lấy tượng. Nhị 匪寇婚媾: Chu Hy coi Sơ không phải cướp mà cầu kết hôn, Vương/Khổng hiểu nếu Sơ không cản mới thành hôn với Ngũ. Giữ sự phân biệt giữa sức ép/gắn kết trước mắt và mối phù hợp, không quy cố ý xấu hay đảm bảo thiện chí; hôn phối là ảnh cổ không chỉ tình yêu. 十年 đọc số cực/thời gian dài không ấn định lịch. Tam 幾 ngữ từ (Vương/Khổng) hay thấy dấu hiệu (Chu Hy); đều đồng ý thiếu căn cứ thì nên bỏ, đi tiếp lận. Ngũ Vương/Khổng nhấn tiểu chức vs trách nhiệm lớn không ban bố rộng, Chu Hy nhấn việc nhỏ/lớn dù giữ chính; giữ cả phạm vi ân trạch và rủi ro việc lớn, không quy thành khuyến nghị tài chính. Không gán lời mệnh lệnh cụ thể về thể chế phong kiến cho người đọc hiện đại."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Original tự nhiên và xác định chính xác khó khăn của buổi đầu, vẫn phân biệt Truân với chờ đợi thuần túy.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Sấm giữa tầng mây sát Đại Tượng, hình dung ngay; không đổi hình ảnh mây thành mưa đã tới hay dùng mầm cây thay Đại Tượng.",
+      "anchorIds": [
+        "TI",
+        "T0"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Original ví mầm cây có hậu thuẫn trong chữ nghĩa Chu Hy nhưng không trực tiếp làm rõ Đại Tượng; nối mây/sấm, động lực đang thành hình và nhu cầu sắp xếp trật tự.",
+      "anchorIds": [
+        "TI",
+        "T0",
+        "KI",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original quy thiếu nguồn lực/kinh nghiệm/cách làm, bỏ nguyên hanh/lợi trinh và hai vế chớ tiến vội/lợi lập hầu; phục hồi triển vọng có điều kiện và nhiệm vụ ổn định cùng người gánh vác.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "TI",
+        "K0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original đúng dừng không thụ động nhưng là một vế tích cực; đưa cảnh báo riêng về tiến thiếu căn cứ và mối gắn kết chưa phù hợp, không biến khó thành lý do phải cố lao tới.",
+      "anchorIds": [
+        "J0",
+        "J2",
+        "J3",
+        "K0",
+        "K2",
+        "K3"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Câu nguyên bản kết tinh xây dựng nền tảng chứ không né khó, bổ sung core; dễ hiểu, không thêm nguyên nhân hay kết cục không có căn cứ.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "TI",
+        "K0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Đúng tình thế Sơ chần chừ để định và lập chỗ dựa, không phải tận dụng cơ hội tiến ngay.",
+      "anchorIds": [
+        "J1",
+        "K1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thiên kế hoạch/nguyên tắc vận hành; phục hồi giữ chính, chưa tiến, lợi kiến hầu qua gây dựng chỗ dựa/người gánh vác, và ý hạ mình được ủng hộ.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ đúng tinh thần không nhận cam kết vội trong tình thế chưa thông; không giới hạn tình yêu.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original có ý mười năm dài nhưng mất ảnh cầu kết thân gây sức ép và phân biệt mối phù hợp. Nói không nhất thiết ý xấu (không tuyệt đối hóa dị giải), chưa thuận, giữ đúng và đợi trở ngại qua; không mốc mười năm lịch.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Ảnh thiếu người dẫn đường dễ hiểu và trúng nguyên nhân theo hươu mù quáng.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ ý biết dừng nhưng khôi phục ảnh săn hươu, thiếu căn cứ đường đi, lận/cùng, bỏ lặp câu về kiên trì; không bảo chỉ cần cố gắng tìm người dẫn mới có kết quả.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Phù hợp hành động cầu mối đúng với mình; không mâu thuẫn dừng tiến ở quái từ.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Original đúng hợp tác phải phù hợp nhưng thiên đối tác nghề và câu kết dư; phục hồi bước chưa tự tiến, chủ động cầu đúng người trên cơ sở hiểu tình thế, có lợi đi tới khác Nhị.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Việc nhỏ chỉ là một vế hào, tiêu đề cần nói rõ ân trạch bị nghẽn dù có vị/năng lực.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thu hẹp thành resource thiếu và làm nhỏ tích lũy để lớn; không có dự báo tích lũy đó trong hào. Khôi phục ân trạch chưa lan rộng, việc nhỏ giữ chính có thể tốt, việc lớn ngay cả giữ đúng vẫn có nguy cơ nặng.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Original tự thêm lời đổi phương pháp; hào nói cùng quẫn, đau đớn không thể kéo dài.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ phân tích sunk cost và giả định có lối khác; giữ không đường tiến, ở không yên, không hỗ trợ, độ đau khổ và giới hạn kéo dài; không thêm phán hung chắc chắn.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "Z6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ chưa tiến vì nguy thật, giữ đúng và quy tụ chỗ dựa khiêm nhường, chứ không thụ động như cuối quẻ."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị có sức ép và lời kết thân chưa phù hợp; giữ đúng, đợi rất lâu đến khi trở ngại qua. Khác Tứ chủ động đi cầu đúng mối; không gán hạn mười năm lịch."
+    },
+    {
+      "position": 3,
+      "observation": "Tam theo mục tiêu thấy được nhưng thiếu căn cứ/người am hiểu, nên bỏ; tiếp tục có thể hối tiếc cùng quẫn. Không lặp Nhị chờ."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ chưa đi được một mình nhưng biết chủ động cầu đúng người và tiến trong điều kiện hiểu tình thế; hàm ý có lợi rõ, không đồng nhất với cấm tiến quái từ."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ có ân trạch/nguồn lực nhưng không phát huy rộng, việc nhỏ giữ đúng có thể tốt, việc lớn nguy cả khi giữ chính. Không mô tả đơn thuần thiếu vốn hoặc hứa làm nhỏ rồi thành lớn."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng không nơi tiến, ở không yên, thiếu trợ giúp, nỗi đau cùng cực không chịu lâu; khác Sơ dừng có chủ đích, không bịa kết cục/giải pháp."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Vòng rà riêng theo Kinh → Truyện → Vương/Khổng và Chu Hy. Sửa core từ giữ hướng đi và chuẩn bị chung thành giữ điều đúng đắn, chưa tiến xa, gây dựng trật tự và quy tụ người gánh vác (J0/T0/K0/Z0). Nhị sửa đề nghị hợp tác chung thành kết thân chưa hẳn xấu nhưng chưa phù hợp, giữ chính trước sức ép và đợi trở ngại qua (J2/T2/K2/Z2). Tam phục hồi hươu vào rừng và cảnh đi tiếp lận/cùng, Tứ hiểu đúng người rồi tiến có lợi. Ngũ từ nguồn lực sử dụng hạn chế/rủi ro chung thành ân trạch không đến rộng, việc nhỏ giữ đúng có thể tốt và trách nhiệm lớn vẫn có nguy cơ nặng dù giữ chính (J5/T5/K5/Z5). Thượng bỏ lời tự thêm tiếp tục cố tiến làm khổ, phục hồi ở không yên và sự không thể kéo dài (T6/K6). Rà lại mọi path sau vòng văn phong.",
+    "editorial": "L1 PASS: giữ title nguyên bản dễ hiểu, ảnh mây sấm và hươu trong rừng minh họa tình thế; các title nói thẳng vấn đề. L2 PASS: 18 field không có Hán tự, tên chú giải, cấu tạo quẻ hay kỹ thuật chiêm; phân tích ở audit. L3 PASS: điều kiện chính bền/chưa tiến/lập chỗ dựa, Nhị chờ vs Tứ cầu, Tam lận, Ngũ tiểu cát/đại hung có điều kiện, Thượng cùng quẫn đều giữ. L4 PASS: sửa câu lửng và ví dụ nghề, bỏ lặp kết đoạn, dùng từ thông dụng, các đoạn 2–3 câu; giữ câu nguyên bản có căn cứ. L5 PASS: từng hào độc lập, không có biệt từ, không cam kết tương lai hoặc dùng riêng cho nghề nghiệp. So sánh editorial.coreMeaning từ cụm thiếu vốn/kinh nghiệm sang trở ngại mới hình thành, giữ đúng chưa đi xa và tạo trật tự; lineReadings.4.interpretation từ việc nhỏ làm nền thành việc lớn nguy dù chính khi ân trạch chưa rộng; lineReadings.5.interpretation từ đổi mục tiêu/phương pháp thành không đường tiến/ở không yên/không chỗ dựa; editorial.title và wisdom giữ nguyên có căn cứ. Rà bằng mắt và đọc theo nhịp văn, không xác nhận đọc to có âm thanh."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 3,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ dùng thông điệp quẻ: gian khó mới hình thành, triển vọng có điều kiện, giữ đúng, chưa tiến vội và tạo trật tự/quy tụ người gánh vác. Không gọi một hào hoặc giả định chuyển đổi."
+    },
+    {
+      "kind": "main",
+      "main": 3,
+      "changingPositions": [
+        2,
+        4
+      ],
+      "emerging": 58,
+      "observation": "Đảo 2 và 4 từ 100010 → 110110, 58 Thuần Đoài. Core Truân độc lập; Nhị đợi mối phù hợp, Tứ chủ động tìm đúng người, hai tín hiệu khác biệt, không viết synthesis hay tiên đoán quan hệ thành công."
+    },
+    {
+      "kind": "changing-line",
+      "main": 3,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 24,
+      "observation": "Đảo 5 từ 100010 → 100000, 24 Địa Lôi Phục. Ngũ chỉ tín hiệu về ích lợi chưa lan rộng và phạm vi trách nhiệm, không diễn giải thay toàn quẻ hay kết luận cứ làm việc nhỏ là luôn thành công."
+    },
+    {
+      "kind": "emerging",
+      "main": 24,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 3,
+      "observation": "Đảo 5 từ Phục 100000 → Truân 100010. Truân mô tả xu thế sự việc mới nảy sinh và cần ổn định trong khó, không phán kết quả định sẵn và không thêm hào Truân khi nó chỉ là quẻ biến."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
