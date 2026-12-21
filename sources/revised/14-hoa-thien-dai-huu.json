@@ -1,0 +1,61 @@
+{
+  "number": 14,
+  "name": "Hỏa Thiên Đại Hữu",
+  "shortName": "Đại Hữu",
+  "chineseName": "大有",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi sở hữu nhiều trở thành một trách nhiệm lớn",
+    "artwork": "14.webp",
+    "naturalImage": "Lửa ở trên trời, tỏa ánh sáng rộng khắp.",
+    "symbolicInterpretation": "Ánh sáng từ trên cao soi rõ mọi vật. Cũng vậy, khi có nhiều trong tay, càng cần nhìn rõ điều gì nên phát huy và điều gì cần ngăn lại.",
+    "coreMeaning": "Nhiều nguồn lực và sự ủng hộ mở ra triển vọng rất thuận lợi. Nhưng để làm được những việc lớn, không chỉ cần sức mạnh sẵn có mà còn phải biết quy tụ người khác, nhìn rõ việc cần làm và hành động đúng lúc.",
+    "shadow": "Khi có nhiều trong tay, con người dễ coi mọi nguồn lực là của riêng mình hoặc chủ quan vì mọi việc đang thuận lợi. Nếu người nắm giữ thiếu phẩm chất hay không biết tự kiềm chế, chính sự dồi dào ấy có thể trở thành nguồn gây hại.",
+    "distilledWisdom": "Có nhiều chưa đủ; biết dùng những gì mình có đúng chỗ và không để chúng chi phối mình mới là cách giữ được sự thuận lợi."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cẩn trọng ngay khi bắt đầu có lợi thế",
+      "interpretation": "Chưa gặp rắc rối không có nghĩa là có thể chủ quan. Khi mới có được lợi thế, hãy ý thức rằng việc giữ và sử dụng nó không dễ. Cẩn trọng từ đầu có thể giúp tránh sai lầm."
+    },
+    {
+      "position": 2,
+      "title": "Có nguồn lực phải biết gánh vác",
+      "interpretation": "Một chiếc xe chắc chắn có thể chở nặng đi xa. Khi có đủ năng lực để gánh vác và biết giữ chừng mực, ta có thể đảm nhận việc được giao và tiến tới mà không mắc sai lầm."
+    },
+    {
+      "position": 3,
+      "title": "Của cải cần phục vụ việc chung",
+      "interpretation": "Người có địa vị và nhiều nguồn lực có thể đem chúng phục vụ những trách nhiệm lớn hơn, thay vì giữ tất cả cho mình. Nếu chỉ dùng của cải và quyền thế vì lợi riêng, người ấy không đủ phẩm chất để gánh vai trò đó và có thể gây hại."
+    },
+    {
+      "position": 4,
+      "title": "Có thế mạnh mà không lấn quyền",
+      "interpretation": "Khi có nhiều ảnh hưởng và gần vị trí quyết định, cần hiểu rõ đâu là trách nhiệm và giới hạn của mình. Không vì người khác có thế lực mà bỏ trách nhiệm ấy, cũng không tự dùng sức mạnh để lấn quyền, là cách tránh sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Tạo lòng tin mà vẫn giữ được sự tôn trọng",
+      "interpretation": "Sự chân thành và cởi mở có thể khiến người khác tự nguyện đáp lại bằng lòng tin. Nhưng nếu quá dễ dãi, sự tôn trọng có thể mất đi. Khi sự chân thành đi cùng thái độ nghiêm chính, người khác có thể tin và kính trọng mình mà không cần bị đe dọa."
+    },
+    {
+      "position": 6,
+      "title": "Có nhiều mà không để thành quả ràng buộc",
+      "interpretation": "Khi đã có nhiều thành quả mà vẫn giữ lời, hành động hợp lẽ phải và coi trọng người có tài đức, ta có thể nhận được sự giúp đỡ từ nhiều phía. Không để của cải hay địa vị chi phối cách mình hành xử là nền tảng cho sự thuận lợi đó."
+    }
+  ],
+  "source": {
+    "file": "14-hoa-thien-dai-huu.md",
+    "sha256": "f04a6edb6bc6fcdbbec9ebe60831e3bd8ab8f5ba7c98caca5f5385db57b75aa1"
+  }
+}
