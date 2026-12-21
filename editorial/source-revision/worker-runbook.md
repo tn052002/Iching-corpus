@@ -1,4 +1,4 @@
-# TOKA — Source worker runbook v1.0
+# TOKA — Source worker runbook v1.1
 
 ## 1. Control PR và event
 
@@ -17,16 +17,16 @@
 
 ## 3. Round và rework
 
-- Thực hiện trọn tám bước trong editorial-standard.md cho một quẻ; không thực hiện nhiều quẻ/lĩnh vực. NEXT attempt=0. REWORK attempt=reworks (1–3); đọc tất cả lịch sử review, handoff và nháp attempt trước nếu có; nghiên cứu mới, sửa tận gốc, soát cả phần từng đạt. Nếu thiếu nháp, vẫn viết lại từ nguồn.
+- Thực hiện trọn tám bước trong editorial-standard.md và language-guide.md (bao gồm L1–L5) cho một quẻ; không thực hiện nhiều quẻ/lĩnh vực. NEXT attempt=0. REWORK attempt=reworks (1–3); đọc tất cả lịch sử review, handoff và nháp attempt trước nếu có; nghiên cứu mới, sửa tận gốc, soát cả phần từng đạt; nếu owner phản hồi giọng văn, rà toàn bộ các trường hiển thị chứ không chỉ thay vài thuật ngữ. Nếu thiếu nháp, vẫn viết lại từ nguồn.
 - Nếu owner cho phép rerun một quẻ đã PASS, chỉ nhận khi checkpoint mới đã được owner thiết lập và relay phát signal hợp lệ. Đọc yêu cầu cụ thể trong handoff, giữ bản PASS trước trong lịch sử và append review log; không tự mở lại quẻ đã hoàn thành.
 
 ## 4. Đầu ra, kiểm chứng và kết thúc
 
 - `sources/revised/NN-*.json`: quẻ hoàn chỉnh, tên file khớp nguồn; cấu trúc bất biến.
 - `workflow/source-revision/audits/NN.json`: theo audit-contract.md.
-- `workflow/source-revision/review-log/NN.md`: nghiên cứu, audit dễ đọc, sửa đổi, hai lượt review, scenario, kết luận, lệnh và kết quả kiểm chứng thực tế, model/reasoning xác minh được hoặc không. Nối tiếp lịch sử cũ; dòng cuối duy nhất `PASS` hoặc `FAIL attempt=K`.
+- `workflow/source-revision/review-log/NN.md`: nghiên cứu, audit dễ đọc, sửa đổi, hai lượt review, Language Acceptance Gate L1–L5 với bằng chứng và tối thiểu ba ví dụ trước/sau, scenario, kết luận, lệnh và kết quả kiểm chứng thực tế, model/reasoning xác minh được hoặc không. Nối tiếp lịch sử cũ; dòng cuối duy nhất `PASS` hoặc `FAIL attempt=K`.
 - `workflow/source-revision/handoff.md`: quẻ, attempt, signal SHA, claim SHA, kết quả, runtime/preflight giới hạn, evidence, next action.
-- Chạy `python3 -m unittest discover -s tests -p 'test_round_source.py'`. Nếu đạt đủ editorial và validator, chạy `python3 scripts/round_source.py finish NN`. Nếu lỗi biên tập/validation chưa khắc phục, chuyển bản nháp chưa đạt ra khỏi sources/revised vào `workflow/source-revision/drafts/NN/attempt-K/`, giữ lịch sử audit/review có căn cứ, kết log `FAIL attempt=K`, rồi chạy `python3 scripts/round_source.py fail NN` đúng một lần. Máy trạng thái tự chọn REWORK hoặc BLOCKED sau tối đa ba rework. Không tự bỏ quẻ.
+- Chạy `python3 -m unittest discover -s tests -p 'test_round_source.py'`. Nếu đạt đủ editorial, L1–L5 và validator, chạy `python3 scripts/round_source.py finish NN`. Nếu lỗi biên tập/validation chưa khắc phục, chuyển bản nháp chưa đạt ra khỏi sources/revised vào `workflow/source-revision/drafts/NN/attempt-K/`, giữ lịch sử audit/review có căn cứ, kết log `FAIL attempt=K`, rồi chạy `python3 scripts/round_source.py fail NN` đúng một lần. Máy trạng thái tự chọn REWORK hoặc BLOCKED sau tối đa ba rework. Không tự bỏ quẻ.
 - Chạy `python3 scripts/round_source.py signal` để xác nhận trạng thái cuối. Commit atomically output hoặc nháp, audit, log, handoff và progress; message theo finish/fail; CAS từ SHA claim. Verify HEAD và CI relay. Báo kết quả, commit, stage, bằng chứng và giới hạn, rồi dừng. Không tự đánh thức worker.
 
 ## 5. Owner control và relay

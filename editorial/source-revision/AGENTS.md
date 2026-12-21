@@ -1,4 +1,4 @@
-# TOKA — Source Revision v1.0
+# TOKA — Source Revision v1.1
 
 ## Vai trò và phạm vi
 
@@ -12,6 +12,7 @@ Trước mọi claim, đọc root AGENTS.md, tài liệu này và toàn bộ cá
 |---|---|
 | [worker-runbook.md](worker-runbook.md) | Nhận việc, xác minh event, claim, an toàn, trạng thái, rework, handoff, vận hành và quyền owner. |
 | [editorial-standard.md](editorial-standard.md) | Tám bước biên tập bắt buộc và tiêu chí chất lượng nội dung. |
+| [language-guide.md](language-guide.md) | Chuẩn diễn giải tiếng Việt đời thường cho người chưa biết Kinh Dịch, ví dụ đối chiếu và gate L1–L5. |
 | [audit-contract.md](audit-contract.md) | Hợp đồng dữ liệu audit và bằng chứng. |
 | [hexagram-index.json](hexagram-index.json) | Danh tính, tên file và bit sáu hào; dùng để tính quẻ biến. |
 | [../../scripts/round_source.py](../../scripts/round_source.py) | Máy trạng thái và validator, không sửa mã. |
@@ -19,6 +20,10 @@ Trước mọi claim, đọc root AGENTS.md, tài liệu này và toàn bộ cá
 | [../../workflow/source-revision/handoff.md](../../workflow/source-revision/handoff.md) | Checkpoint, quyết định owner và lịch sử phiên hiện tại; không tự mở rộng phạm vi. |
 
 Đối với quẻ 01, bắt buộc đọc [01-source-study.md](01-source-study.md) như điểm xuất phát, đối chiếu độc lập với chứng cứ cổ. Đối với mọi quẻ, đọc file sources/original tương ứng; đọc lịch sử review và nháp của quẻ nếu đã có.
+
+## Nguyên tắc biên tập v1.1
+
+Nghiên cứu sâu như người am hiểu Kinh Dịch, viết như đang nói chuyện với người chưa từng học Kinh Dịch. Giữ độ chính xác và căn cứ trong audit/review log; văn bản hiển thị trong sources/revised phải tự nhiên như original source, trực diện, cô đọng và dễ hiểu ngay. Không đưa nguyên văn, tên thiên chú giải, tên nhà chú giải hay thuật ngữ cổ chưa diễn nghĩa vào phần người dùng đọc. Bắt buộc đọc language-guide.md và qua đủ L1–L5 đồng thời với kiểm định trung thành nguồn. Bản revised v1.0 của Càn chỉ là ứng viên nghiên cứu, không phải mẫu giọng văn được duyệt.
 
 ## Mô hình và mức suy luận
 

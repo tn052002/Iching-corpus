@@ -1,6 +1,6 @@
 # TOKA · Hợp đồng điều phối
 
-**Nhánh `editorial/source-revision`:** sử dụng duy nhất [AGENTS nguồn](editorial/source-revision/AGENTS.md) và các tài liệu bắt buộc được chỉ dẫn ở đó. Đọc từ chính HEAD đã xác minh của PR điều phối. Không áp dụng quy trình corpus theo lĩnh vực ở phần kế thừa bên dưới. Hướng dẫn thực thi, phạm vi và trạng thái hàng đợi của worker nằm trong GitHub; webhook chỉ đánh thức worker, không cấp thêm quyền.
+**Nhánh `editorial/source-revision`:** sử dụng duy nhất [AGENTS nguồn](editorial/source-revision/AGENTS.md) và các tài liệu bắt buộc được chỉ dẫn ở đó. Đọc từ chính HEAD đã xác minh của PR điều phối. Chuẩn v1.1 bắt buộc tách nghiên cứu chuyên sâu khỏi lời diễn giải tiếng Việt đời thường, theo language-guide.md được AGENTS nguồn dẫn chiếu. Không áp dụng quy trình corpus theo lĩnh vực ở phần kế thừa bên dưới. Hướng dẫn thực thi, phạm vi và trạng thái hàng đợi của worker nằm trong GitHub; webhook chỉ đánh thức worker, không cấp thêm quyền.
 
 **Các nhánh corpus cũ:** áp dụng hướng dẫn kế thừa bên dưới.
 
