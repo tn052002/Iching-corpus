@@ -1,0 +1,583 @@
+{
+  "number": 35,
+  "sourceFile": "35-hoa-dia-tan.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 晉 — Kinh, quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/晉",
+      "accessed": "2026-12-21; mở và đọc trực tiếp văn bản qua web, L119–126"
+    },
+    {
+      "id": "T",
+      "title": "周易 · 晉 — Thoán và Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/晉",
+      "accessed": "2026-12-21; mở và đọc trực tiếp văn bản qua web, L128–138"
+    },
+    {
+      "id": "K",
+      "title": "周易正義 · 晉 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易正義/04晉",
+      "accessed": "2026-12-21; mở và đọc trực tiếp văn bản qua web, L126–178, cả quái và sáu hào"
+    },
+    {
+      "id": "Z",
+      "title": "朱熹 · 原本周易本義 — Chu Hy, bản Tứ Khố",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/原本周易本義_(四庫全書本)/全覽",
+      "accessed": "2026-12-21; mở và đọc trực tiếp văn bản qua web, L654–666, mục 晉"
+    },
+    {
+      "id": "L",
+      "title": "李鼎祚 · 周易集解 · 卷七 — Lý Đỉnh Tộ tập giải",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易集解_(李鼎祚)/卷七",
+      "accessed": "2026-12-21; mở và đọc trực tiếp văn bản qua web, L471–556, mục 晉; lời các nhà chú giải xác định bên dưới"
+    },
+    {
+      "id": "Y",
+      "title": "楊萬里 · 誠齋易傳 · 卷十 — Dương Vạn Lý",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/誠齋易傳_(四庫全書本)/卷10",
+      "accessed": "2026-12-21; mở và đọc trực tiếp văn bản qua web, L115–131"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "quái từ L120",
+      "gloss": "康侯, nhận/tặng nhiều ngựa và được tiếp kiến nhiều lần trong ngày: hình ảnh tiến lên được trọng đãi và có thêm phương tiện; không phải chỉ nổi tiếng."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初六 L121",
+      "gloss": "Muốn tiến nhưng gặp sự ngăn trở hoặc phải lùi; giữ chính thì tốt; chưa được tin, khoan rộng thì tránh lỗi."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 L122",
+      "gloss": "Tiến mà lo; giữ chính thì tốt; nhận phúc lớn từ 王母. Không có lời nói phải chờ hết nỗi lo mới tiến."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "六三 L123",
+      "gloss": "Được nhiều người tin/đồng tình, hối tiếc tiêu tan."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "九四 L124",
+      "gloss": "Tiến như chuột 鼫/碩; 貞厲: nguy ngay cả khi giữ đúng hoặc nếu cứ bám tình thế ấy, không giản lược thành bất an tâm lý."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "六五 L125",
+      "gloss": "Hối tiếc tiêu tan; đừng lo được mất theo bản 失得; đi tới thì tốt, không có gì bất lợi. Dị tự 矢 ghi ở audit."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九 L126",
+      "gloss": "Tiến ở cực/đầu sừng; chỉ dùng đánh ấp; nguy mà có thể tốt và vô cữu; nếu coi như đường chính và duy trì thì lận. Không phải lời cho phép tiến công vô hạn."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖 L129",
+      "gloss": "Tiến là lớn lên/đi lên; sáng trên mặt đất, thuận theo cái sáng và mềm mà tiến lên cao, được trọng đãi."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "大象 L132",
+      "gloss": "Ánh sáng trên đất; người quân tử tự làm sáng phẩm chất tốt đẹp của mình, không chỉ chờ người khác công nhận."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "小象 初六 L133",
+      "gloss": "Điều chính vẫn giữ khi một mình tiến/lui; khoan rộng tránh lỗi vì chưa nhận mệnh."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "小象 六二 L134",
+      "gloss": "Phúc lớn gắn với trung chính."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 六三 L135",
+      "gloss": "Đồng thuận gắn với cùng chí tiến lên."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 九四 L136",
+      "gloss": "Vị không thích đáng, nên tiến như chuột là nguy dù chính."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 六五 L137",
+      "gloss": "Lời không lo được mất được giải thích là đi tới có điều đáng mừng."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 上九 L138",
+      "gloss": "Phải đánh ấp là đạo chưa sáng rộng: thắng bằng áp lực vẫn có giới hạn."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "quái từ sớ; Thoán chú/sớ L128–135",
+      "gloss": "康 là đẹp/tốt; người có công được vua ban xe ngựa nhiều và tiếp đãi thường xuyên; tiến bằng nhu thuận, hướng sáng, được người trên ủng hộ (đối chiếu Tụng bị tước)."
+    },
+    {
+      "id": "KI",
+      "witnessId": "K",
+      "locator": "Đại Tượng chú/sớ L137–139",
+      "gloss": "Vương Bật thiên về tự hiển minh đức; sớ ghi Chu thị đọc việc tự soi mình, Khổng phân biệt với Vương; không đồng nhất phô trương và tự làm sáng đức."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "初六 chú/sớ L140–146",
+      "gloss": "Sự nghiệp chưa rõ, chưa có tín nhiệm, chưa nhận chức/mệnh; tiến và lui đều giữ chính. Khoan rộng, không tự mãn trước lúc phát triển đủ."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "六二 chú/sớ L147–151",
+      "gloss": "Không có ứng ở trên, đức chưa hiển nên lo; trung chính, thành thật ngay cả khi chưa thấy được mình. Cái phúc lớn đến từ nơi âm/ẩn theo Vương, không chỉ từ quan hệ xã giao sẵn có."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "六三 chú/sớ L153–158",
+      "gloss": "Vị chưa thích đáng lẽ có hối; chí hướng tiến phù hợp với số đông và nhận được niềm tin nên hối tiêu."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "九四 chú/sớ L160–164",
+      "gloss": "Dương ở ngôi âm, trên không chấp nhận, dưới không cho nương; Vương coi chuột nhiều tài nhỏ mà không thành nghề, không chỗ vững; Khổng ghi nhiều cách xác định loài, kể cả 碩鼠 của Trịnh."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "六五 chú/sớ L166–171",
+      "gloss": "Nhu ở vị tôn, dù vị không chính mà biết không ôm hết việc, tin cậy giao trách nhiệm cho dưới, không lo từng được mất; đi theo đạo ấy thuận lợi."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "上九 chú/sớ L173–178",
+      "gloss": "Vị cực Tấn, qua giữa sáng còn cố tiến; Vương/Khổng đọc góc nơi mặt trời đi quá mức, phải đánh mới khiến ấp phục; có nguy rồi mới tốt/không lỗi. Coi cưỡng lực là chính đạo là thấp kém, chưa đủ đạo sáng."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "quái từ L654–656",
+      "gloss": "康侯 là chư hầu làm yên nước; ban tặng nhiều, được trọng lễ; người có đủ điều kiện sáng, thuận và mềm mà tiến mới tương ứng lời chiêm. Mô hình từ Quán, lục tứ tiến lên ngũ là giải quái biến của Chu Hy."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初六 L656–658",
+      "gloss": "Âm ở dưới không trung chính, muốn tiến gặp dập lại; giữ chính tốt; nếu người chưa tin, khoan dung thì không lỗi."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "六二 L658–660",
+      "gloss": "Có trung chính mà thiếu ứng viện nên ưu sầu, giữ chính tốt. 王母 chỉ lục ngũ, gợi tế bà tổ mẫu/phi tần đã mất và tượng âm ở ngôi tôn; không bảo đảm người cụ thể sẽ xuất hiện."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "六三 L660–661",
+      "gloss": "Vị không trung chính vốn có hối; đồng chí tiến với hai âm ở dưới nên được số đông tin, hối tiêu tan."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "九四 L661–662",
+      "gloss": "Chiếm địa vị cao chưa thích hợp, tham mà sợ người; ngay cả chính cũng nguy."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "六五 L662–664",
+      "gloss": "Trên sáng lớn, dưới thuận; bỏ tâm tính toán công và lợi thì đi tốt; phải có đức ấy mới ứng lời chiêm."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上九 L664–666",
+      "gloss": "Sừng là cứng mà ở trên, tiến cứng đến cực. Chỉ dùng đánh ấp của mình, dù nguy mà tốt và không lỗi; lấy cực cứng trị ấp nhỏ dù có lẽ phải vẫn đáng tiếc."
+    },
+    {
+      "id": "L0",
+      "witnessId": "L",
+      "locator": "quái từ và Thoán, L471–492",
+      "gloss": "Tập giải ghi Ngu Phiên hiểu từ Quán và 康 là an; Hầu Quả đọc vua sáng thưởng công chư hầu khiêm thuận. Thứ tự quẻ cho thấy không thể chỉ mãi dùng sức mạnh, cần tiến mềm."
+    },
+    {
+      "id": "LI",
+      "witnessId": "L",
+      "locator": "Đại Tượng L494–498",
+      "gloss": "Trịnh Huyền thấy công của đất hiện rõ nhờ mặt trời; Ngu Phiên đọc ánh sáng tự soi. Hai cách không phủ nhận việc tự tu sửa và bộc lộ phẩm chất."
+    },
+    {
+      "id": "L4",
+      "witnessId": "L",
+      "locator": "九四 L531–536",
+      "gloss": "Cửu Gia Dịch kết hợp chuột tham và năm kỹ năng yếu; Địch Nguyên xem tham ở ngôi không chính lâu ngày là nguy."
+    },
+    {
+      "id": "L5",
+      "witnessId": "L",
+      "locator": "六五 L538–544",
+      "gloss": "Bản 矢得: Tuân Sảng gắn 矢 với bắn, Ngu Phiên đọc là thệ/tín. Không phải mọi truyền bản đều đọc được mất; bản 失得 được Tiểu Tượng và Chính Nghĩa hỗ trợ."
+    },
+    {
+      "id": "L6",
+      "witnessId": "L",
+      "locator": "上九 L546–556",
+      "gloss": "Ngu Phiên đọc sừng ở trên đầu; ấp là tượng Khôn; Tuân Sảng giải đạo chưa sáng. Không biến góc của Vương thành nguyên nghĩa duy nhất."
+    },
+    {
+      "id": "Y0",
+      "witnessId": "Y",
+      "locator": "quái từ/Thoán/Đại Tượng L116–119",
+      "gloss": "Dương Vạn Lý nhấn sự đáp ứng giữa trên sáng đức và dưới tiến thuận; tự làm sáng đức bằng cách dẹp cái che lấp, không chờ người khác."
+    },
+    {
+      "id": "Y1",
+      "witnessId": "Y",
+      "locator": "初六 L120–121",
+      "gloss": "Không nôn nóng khi tiến, không kích động khi lui, không nịnh hay oán vì chưa được tin; thái độ khoan rộng của lúc chưa nhận mệnh."
+    },
+    {
+      "id": "Y2",
+      "witnessId": "Y",
+      "locator": "六二 L122–123",
+      "gloss": "Lo về chính việc tiến thay vì vui vội; giữ chính trung hòa; 王母 là người trên nhu trung (lục ngũ)."
+    },
+    {
+      "id": "Y4",
+      "witnessId": "Y",
+      "locator": "九四 L126–127",
+      "gloss": "Tham ngôi sợ người dưới vượt, vượt phận tới gần trên; dù chính vẫn nguy."
+    },
+    {
+      "id": "Y5",
+      "witnessId": "Y",
+      "locator": "六五 L128–129",
+      "gloss": "Sáng mà nhu, dung người, không soi xét quá mức; cả được lẫn mất đều không cần bận lòng."
+    },
+    {
+      "id": "Y6",
+      "witnessId": "Y",
+      "locator": "上九 L130–131",
+      "gloss": "Cứng và sáng đến cực dễ công kích người; quay sức cứng và sáng để tự sửa, nhận ra nguy, còn có thể tốt không lỗi; cố chấp cho là chính thì lận."
+    }
+  ],
+  "meaning": {
+    "nature": "晉 là sự tiến triển/được nâng lên; lời Kinh lấy một vị hầu được trọng đãi, phương tiện dồi dào và nhiều lần tiếp kiến làm hình ảnh cụ thể của sự công nhận đi cùng hậu thuẫn. Đọc truyền thống: tiến không do tranh giành mà do phẩm chất sáng, nhu thuận thích nghi và gặp sự đáp ứng. Đại Tượng thêm nhiệm vụ chủ động làm rõ đức của chính mình, không biến quẻ thành quảng bá bản thân.",
+    "movement": "Khôn dưới, Ly trên: mặt trời lên khỏi đất, ánh sáng tăng và lan ra, tiến mềm theo sáng (T0). Sự tiến ở trong quan hệ: tín nhiệm chưa có (Sơ), lo vì không ứng (Nhị), lòng tin số đông (Tam), kẹt ở ngôi không thích đáng (Tứ), sáng mà mềm trong trách nhiệm cao (Ngũ), cứng quá cực chỉ còn phương cách hạn hẹp (Thượng). Không xem sáu vị là dự báo sáu bước bắt buộc. Lời Tự Quái/tập giải đối chiếu Đại Tráng để phân biệt tiến bằng mềm và dùng sức cưỡng ép.",
+    "timeAndPosition": "Bit từ dưới 000101. Sơ âm vị lẻ, ở đầu dưới, ứng hình thức với Tứ dương nhưng Tứ bất chính nên không bảo đảm được tin/trao mệnh. Nhị âm ngôi chẵn trung chính, Ngũ cũng âm nên không chính ứng; đức chưa rõ, phúc không buộc phải qua đường ứng. Tam âm ngôi lẻ không trung chính, ứng Thượng dương và cùng chí nhóm âm dưới; hối tiêu nhờ số đông tin. Tứ dương ngôi chẵn không trung/chính, trên Ngũ dưới đè ba âm nên chênh lệch vị và nền tảng. Ngũ âm ngôi lẻ, được trung không chính, chủ của sáng; nhu và biết dùng người khiến hối tiêu. Thượng dương ngôi chẵn, ở cực sáng và cực tiến, cố tiến phạm giới hạn. Các quan hệ là mô hình chú giải; không thay chữ Kinh hay áp bắt buộc lên hoàn cảnh hiện đại.",
+    "limits": "Quái từ nêu tượng được thưởng và trọng đãi, không hứa tiền/tước. Sơ tiến/lui đều cần giữ chính; chưa tin thì khoan rộng mới vô cữu. Nhị lo thật, trinh cát và phúc từ 王母. Tam chúng tín, hối vong; không bảo đảm tất cả kết quả. Tứ trinh lệ, nguy thực dù chủ ý đúng. Ngũ hối vong, không lo được mất, hướng đi thuận lợi có điều kiện về đức và cách dùng quyền. Thượng chỉ dùng quyết liệt trong phạm vi nhỏ/bên mình theo Chu Hy; nguy–cát–vô cữu có điều kiện, không nên lấy cứng rắn làm đường thường; Tượng phê đạo chưa rộng. Không đồng nhất hối/吝 với hung hoặc vô cữu với an toàn tuyệt đối.",
+    "uncertainty": "康侯: Vương/Khổng đọc 康 mỹ (người được khen), Chu Hy đọc an quốc chi hầu, Dương Vạn Lý đọc vua làm yên chư hầu; không xác định hầu lịch sử nào. 錫 và người ban/nhận không hoàn toàn rõ về cú pháp cổ; chọn trục trọng đãi theo các chú trực tiếp, không dựng sự kiện. 自昭明德: tự làm hiển đức hay tự soi; cả hai đưa về tự làm rõ phẩm chất, không phô trương. 王母 có nghĩa bà tổ mẫu/vị phụ nữ tôn kính, Vương nhìn phúc từ đức ẩn, Chu Hy vừa nêu hình tượng Ngũ vừa liên hệ tế bà tổ, Dương giải người trên nhu trung; giữ nguồn phúc từ bậc trưởng thượng, không tự hứa người mẹ/vua cụ thể. 鼫鼠/碩鼠: loài và ẩn dụ khác nhau (không chỗ vững, tham/sợ, tài tản mạn), cùng cảnh báo tiến không xứng vị. Ngũ dị tự 矢/失: chọn được-mất vì Tiểu Tượng, Chính Nghĩa và Chu Hy; L5 bảo lưu thệ/bắn. 角 có thể là sừng mạnh ở cực hoặc góc mặt trời, giữ ý quá cực. 伐邑 trong Vương/Khổng là dẹp ấp, Chu Hy giới hạn tư ấp, Dương chuyển thành tự sửa; bản người đọc ứng dụng việc cần chấn chỉnh trong phạm vi mình, không khuyến nghị bạo lực. 貞吝 có sắc thái dù đúng vẫn đáng tiếc hay cố giữ cách ấy sẽ lận; không biến thành cấm mọi quyết đoán."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "revise",
+      "reason": "Giữ sáng/được nhìn nhận, original hơi bí hiểm và thiếu điều tiến lên; title mới nêu tiến triển và tín nhiệm rõ hơn.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "K0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Đã diễn đạt sát ánh sáng vượt mặt đất và lan rộng, dễ hiểu; không thêm cấu tạo quẻ.",
+      "anchorIds": [
+        "TI",
+        "T0",
+        "K0"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Original chỉ lặp hình và nói được thấy; Đại Tượng chủ động làm sáng đức, ánh sáng lan ra làm công tốt rõ hơn.",
+      "anchorIds": [
+        "TI",
+        "KI",
+        "LI",
+        "Y0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original có phần công sức ghi nhận nhưng thiếu trọng đãi/hậu thuẫn thật, cách mềm hướng sáng; không chỉ nhận trách nhiệm mới.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "K0",
+        "Z0",
+        "L0",
+        "Y0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Không chỉ trưởng thành/trách nhiệm; nguy cụ thể là giành/bám địa vị thiếu nền và cưỡng ép lúc tiến quá cực.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "Z4",
+        "J6",
+        "T6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "revise",
+      "reason": "Giữ ý giá trị của việc bộc lộ điều tốt, nhưng tránh lặp công nhận và bổ sung phương thức tiến thuận thay tham giành.",
+      "anchorIds": [
+        "T0",
+        "TI",
+        "KI",
+        "Y0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Giọng đời thường, phù hợp chưa được tín nhiệm và cần khoan rộng khi bị dập.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Original còn thiếu bị chặn/lui, chưa nhận mệnh, khoan rộng là điều kiện vô cữu; không hứa công nhận đến sau.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "Z1",
+        "Y1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Đúng tâm thế ưu sầu và giữ chính; chưa nói trước kết quả.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chung chung, thiếu chưa ứng viện và phúc lớn từ 王母; giữ nỗi lo và sửa trọng tâm từ quan hệ tốt sang trung thực, ngay thẳng, nguồn nâng đỡ tôn kính.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "Z2",
+        "Y2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Sát ý chúng tín và hướng lên, không đóng vào lãnh đạo.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thu hẹp lãnh đạo/chức danh; lời hào là được nhiều người cùng chí tin, hối tiêu dù vị chưa thích đáng.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Tham là cách giải truyền thống xác thực; mở rộng ở đoạn dưới để bao quát nguy vì thiếu nền.",
+      "anchorIds": [
+        "J4",
+        "K4",
+        "Z4",
+        "L4",
+        "Y4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Original suy tâm lý tự do, không thấy bất xứng vị và trinh lệ. Kết hợp các dị giải có lõi nguy chung, không áp duy nhất hình con chuột.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "Z4",
+        "L4",
+        "Y4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Diễn đạt sát bản 失得 và không lệ thuộc chữ cổ.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original giảm được mất thành lời khen/chê và không nêu hối tiêu, đi thuận; khôi phục ở vị có trách nhiệm, không ôm việc và không tính lợi riêng.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "Z5",
+        "L5",
+        "Y5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Nói đúng nguy cơ cực tiến hiếu thắng, title tự hiểu.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "Z6",
+        "Y6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original có phạm vi trách nhiệm nhưng bỏ nguy, tốt/vô cữu có điều kiện và lận; giữ sự hạn chế dùng cứng rắn, không cổ vũ hành vi bạo lực.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "Z6",
+        "Y6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "1: Chưa được tin, gặp trở lực phải lùi cũng được; giữ đúng, khoan rộng do chưa nhận trách nhiệm, có thể tránh lỗi. Khác Nhị ở bị ngăn và chưa được tin."
+    },
+    {
+      "position": 2,
+      "observation": "2: Có lo vì chưa ứng viện dù giữ trung chính; giữ đúng là tốt, phúc lớn từ nguồn trợ giúp tôn kính không nhất thiết là người trực tiếp đang thiếu. Không tiên đoán người cụ thể."
+    },
+    {
+      "position": 3,
+      "observation": "3: Số đông cùng chí tin mình; hối vong, không đồng nhất niềm tin với chức danh hoặc hứa thắng."
+    },
+    {
+      "position": 4,
+      "observation": "4: Tham và sợ mất vị, tiến không xứng nền, nguy dù có ý đúng. Không tô đẹp lời cảnh báo hoặc chỉ kể nỗi bất an."
+    },
+    {
+      "position": 5,
+      "observation": "5: Hối vong, không lo được mất, đi có lợi khi có phẩm chất sáng, tin và trao trách nhiệm. Không bảo đảm kết quả hay bỏ trách nhiệm."
+    },
+    {
+      "position": 6,
+      "observation": "6: Quá cực, cứng rắn chỉ trong phạm vi mình, nguy nhưng có thể tốt/không lỗi, nếu chính cũng đáng tiếc khi duy trì; không cổ vũ chinh phục ngoại giới."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Rà riêng toàn bộ 18 trường theo J/T/K/Z/L/Y; sửa draft core, Sơ, Nhị, Tứ, Ngũ và Thượng để giữ hậu thuẫn thật, tiến/lui, nguồn phúc, trinh lệ, hối vong/thuận đi và giới hạn 伐邑. Ngũ dị tự 矢/失 và Thượng góc/sừng, Nhị 王母, Tứ 鼫/碩 được lưu tại meaning. Sau vòng văn phong kiểm lại đủ điều kiện, không đưa dự đoán.",
+    "editorial": "L1 PASS: title và đoạn dùng từ đời thường; L2 PASS: văn bản người đọc không có tên chú giải, nguyên văn hoặc kỹ thuật; L3 PASS: tiến mềm được nâng đỡ, sáu hào khác nhau, nguy/giới hạn giữ nguyên; L4 PASS: chỉnh những câu lặp và văn dịch, giữ image và sáu title tự nhiên; L5 PASS: core và từng hào đứng riêng, không thu hẹp lĩnh vực hay phán chắc. Ví dụ field-level: editorial.symbolicInterpretation từ lặp hình sang tự thể hiện phẩm chất (TI KI); lineReadings.0.interpretation từ kiên nhẫn chờ công nhận sang tiến/lui và khoan rộng có điều kiện tránh lỗi (J1 T1); lineReadings.3.interpretation từ tự do/tư tích sang nguy thực khi ngôi chưa xứng (J4 K4 Z4); lineReadings.5.interpretation nêu sức ép hạn hẹp/đáng tiếc cả khi có lý (J6 T6 Z6). Nhị vẫn giữ nguồn nâng đỡ lớn; Ngũ giữ hối vong và thuận đi có điều kiện. Đã đọc trực quan từng trường và kiểm tra nhịp tiếng Việt; không kiểm chứng âm thanh đọc thành tiếng."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 35,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "000101 giữ nguyên, chỉ nêu tiến triển được nâng đỡ, tự làm sáng điều tốt, không gán hào Ngũ hay báo chắc được thăng chức."
+    },
+    {
+      "kind": "main",
+      "main": 35,
+      "changingPositions": [
+        1,
+        5
+      ],
+      "emerging": 25,
+      "observation": "000101 → 100111 (25). Core Tấn vẫn tự đứng; Sơ chưa được tin khác Ngũ có vị và tin người. Không ghép thành dự báo tất yếu từ khó khăn đến thành công."
+    },
+    {
+      "kind": "changing-line",
+      "main": 35,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 23,
+      "observation": "000101 → 000001 (23). Đọc riêng cảnh báo thiếu nền, tham giữ vị và nguy dù ý đúng; không kết luận toàn bộ cơ hội tiến triển là xấu."
+    },
+    {
+      "kind": "emerging",
+      "main": 16,
+      "changingPositions": [
+        6
+      ],
+      "emerging": 35,
+      "observation": "000100 → 000101 (35). Tấn như hướng tiến tùy điều kiện, có cơ hội được nhìn nhận/hậu thuẫn; không hứa rằng Dự luôn đi tới trọng đãi."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

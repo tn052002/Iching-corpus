@@ -1,0 +1,61 @@
+{
+  "number": 35,
+  "name": "Hỏa Địa Tấn",
+  "shortName": "Tấn",
+  "chineseName": "晉",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Tiến lên nhờ sự công nhận",
+    "artwork": "35.webp",
+    "naturalImage": "Mặt trời mọc lên khỏi mặt đất, ánh sáng dần tỏa rộng.",
+    "symbolicInterpretation": "Ánh sáng lên khỏi mặt đất làm những gì còn khuất trở nên rõ ràng. Con người cũng cần làm sáng những phẩm chất tốt đẹp của mình qua cách sống và hành động.",
+    "coreMeaning": "Tấn là lúc sự tiến bộ được nhìn nhận, có thêm sự nâng đỡ và điều kiện để tiến xa hơn. Sự tiến triển ấy đến từ việc biết thích nghi, làm điều đúng và được người khác tin cậy, chứ không phải cố giành lấy vị trí bằng sức mạnh.",
+    "shadow": "Ham tiến có thể khiến ta giành lấy chỗ chưa xứng đáng hoặc sợ người khác vượt qua. Càng cố giữ vị trí bằng sức ép, càng dễ đánh mất nền tảng nâng đỡ mình.",
+    "distilledWisdom": "Điều đáng quý của sự tiến bộ là những gì tốt đẹp trong mình được phát huy, không phải giành được một vị trí cao hơn bằng mọi giá."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ bình tĩnh khi chưa được công nhận",
+      "interpretation": "Muốn tiến nhưng gặp trở ngại, trong khi người khác chưa thật sự tin mình. Dù tiến hay phải lùi, vẫn nên giữ điều đúng đắn. Khi chưa được trao trách nhiệm, biết kiên nhẫn và rộng lòng, không cố ép người khác công nhận, có thể giúp tránh sai lầm."
+    },
+    {
+      "position": 2,
+      "title": "Kiên định giữa nỗi lo",
+      "interpretation": "Muốn tiến nhưng chưa có người trực tiếp nâng đỡ nên lòng còn lo. Giữ mình ngay thẳng và vững vàng trong tình thế ấy là điều tốt. Sự nâng đỡ lớn vẫn có thể đến từ một người đi trước có vị thế đáng kính, dù hiện giờ chưa thấy ai đáp lại."
+    },
+    {
+      "position": 3,
+      "title": "Tiến bộ nhờ lòng tin chung",
+      "interpretation": "Khi nhiều người cùng chí hướng và tin tưởng vào việc ta đang làm, những hối tiếc trước đó có thể nguôi đi. Sự đồng lòng tạo điều kiện để tiến lên."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiến lên bằng lòng tham",
+      "interpretation": "Khi giữ một vị trí chưa tương xứng với năng lực hoặc sự tín nhiệm của mình, ta dễ rơi vào thế thiếu chỗ dựa. Càng tham giữ vị trí ấy, càng lo người khác vượt qua. Ngay cả khi mục đích là đúng đắn, cách tiến như vậy vẫn nguy hiểm."
+    },
+    {
+      "position": 5,
+      "title": "Đừng quá bận tâm được mất",
+      "interpretation": "Khi đủ sáng suốt và được người khác tin cậy, người có trách nhiệm không cần ôm hết việc hay tính toán từng phần được mất. Biết giao việc cho người phù hợp và không chỉ nghĩ đến lợi riêng có thể giúp gạt bỏ những hối tiếc trước đó. Tiến lên theo cách ấy có nhiều thuận lợi."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để sự tiến bộ biến thành hiếu thắng",
+      "interpretation": "Khi đã tiến quá xa và phải dùng đến sức ép, chỉ nên cứng rắn để chấn chỉnh những việc thuộc phạm vi của mình. Cách xử lý ấy vẫn có rủi ro thật sự, dù có thể đem lại kết quả tốt và giúp tránh sai lầm. Kể cả có lý do chính đáng, lấy cách cứng rắn làm thói quen vẫn là điều đáng tiếc."
+    }
+  ],
+  "source": {
+    "file": "35-hoa-dia-tan.md",
+    "sha256": "a7e7d1a35b63ec5a4f0b91bede18c0f9053ee4c379ae7a1e4bec35d3bce7f36e"
+  }
+}
