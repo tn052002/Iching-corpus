@@ -1,0 +1,834 @@
+[
+  {
+    "number": 1,
+    "name": "Thuần Càn",
+    "file": "01-thuan-can.json",
+    "lines": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 2,
+    "name": "Thuần Khôn",
+    "file": "02-thuan-khon.json",
+    "lines": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 3,
+    "name": "Thủy Lôi Truân",
+    "file": "03-thuy-loi-truan.json",
+    "lines": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 4,
+    "name": "Sơn Thủy Mông",
+    "file": "04-son-thuy-mong.json",
+    "lines": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 5,
+    "name": "Thủy Thiên Nhu",
+    "file": "05-thuy-thien-nhu.json",
+    "lines": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 6,
+    "name": "Thiên Thủy Tụng",
+    "file": "06-thien-thuy-tung.json",
+    "lines": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 7,
+    "name": "Địa Thủy Sư",
+    "file": "07-dia-thuy-su.json",
+    "lines": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 8,
+    "name": "Thủy Địa Tỷ",
+    "file": "08-thuy-dia-ty.json",
+    "lines": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 9,
+    "name": "Phong Thiên Tiểu Súc",
+    "file": "09-phong-thien-tieu-suc.json",
+    "lines": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 10,
+    "name": "Thiên Trạch Lý",
+    "file": "10-thien-trach-ly.json",
+    "lines": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 11,
+    "name": "Địa Thiên Thái",
+    "file": "11-dia-thien-thai.json",
+    "lines": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 12,
+    "name": "Thiên Địa Bĩ",
+    "file": "12-thien-dia-bi.json",
+    "lines": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 13,
+    "name": "Thiên Hỏa Đồng Nhân",
+    "file": "13-thien-hoa-dong-nhan.json",
+    "lines": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 14,
+    "name": "Hỏa Thiên Đại Hữu",
+    "file": "14-hoa-thien-dai-huu.json",
+    "lines": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 15,
+    "name": "Địa Sơn Khiêm",
+    "file": "15-dia-son-khiem.json",
+    "lines": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 16,
+    "name": "Lôi Địa Dự",
+    "file": "16-loi-dia-du.json",
+    "lines": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 17,
+    "name": "Trạch Lôi Tùy",
+    "file": "17-trach-loi-tuy.json",
+    "lines": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 18,
+    "name": "Sơn Phong Cổ",
+    "file": "18-son-phong-co.json",
+    "lines": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 19,
+    "name": "Địa Trạch Lâm",
+    "file": "19-dia-trach-lam.json",
+    "lines": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 20,
+    "name": "Phong Địa Quán",
+    "file": "20-phong-dia-quan.json",
+    "lines": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 21,
+    "name": "Hỏa Lôi Phệ Hạp",
+    "file": "21-hoa-loi-phe-hap.json",
+    "lines": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 22,
+    "name": "Sơn Hỏa Bí",
+    "file": "22-son-hoa-bi.json",
+    "lines": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 23,
+    "name": "Sơn Địa Bác",
+    "file": "23-son-dia-bac.json",
+    "lines": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 24,
+    "name": "Địa Lôi Phục",
+    "file": "24-dia-loi-phuc.json",
+    "lines": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 25,
+    "name": "Thiên Lôi Vô Vọng",
+    "file": "25-thien-loi-vo-vong.json",
+    "lines": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 26,
+    "name": "Sơn Thiên Đại Súc",
+    "file": "26-son-thien-dai-suc.json",
+    "lines": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 27,
+    "name": "Sơn Lôi Di",
+    "file": "27-son-loi-di.json",
+    "lines": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 28,
+    "name": "Trạch Phong Đại Quá",
+    "file": "28-trach-phong-dai-qua.json",
+    "lines": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 29,
+    "name": "Thuần Khảm",
+    "file": "29-thuan-kham.json",
+    "lines": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 30,
+    "name": "Thuần Ly",
+    "file": "30-thuan-ly.json",
+    "lines": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 31,
+    "name": "Trạch Sơn Hàm",
+    "file": "31-trach-son-ham.json",
+    "lines": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 32,
+    "name": "Lôi Phong Hằng",
+    "file": "32-loi-phong-hang.json",
+    "lines": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 33,
+    "name": "Thiên Sơn Độn",
+    "file": "33-thien-son-don.json",
+    "lines": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 34,
+    "name": "Lôi Thiên Đại Tráng",
+    "file": "34-loi-thien-dai-trang.json",
+    "lines": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 35,
+    "name": "Hỏa Địa Tấn",
+    "file": "35-hoa-dia-tan.json",
+    "lines": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 36,
+    "name": "Địa Hỏa Minh Di",
+    "file": "36-dia-hoa-minh-di.json",
+    "lines": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 37,
+    "name": "Phong Hỏa Gia Nhân",
+    "file": "37-phong-hoa-gia-nhan.json",
+    "lines": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 38,
+    "name": "Hỏa Trạch Khuê",
+    "file": "38-hoa-trach-khue.json",
+    "lines": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 39,
+    "name": "Thủy Sơn Kiển",
+    "file": "39-thuy-son-kien.json",
+    "lines": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 40,
+    "name": "Lôi Thủy Giải",
+    "file": "40-loi-thuy-giai.json",
+    "lines": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 41,
+    "name": "Sơn Trạch Tổn",
+    "file": "41-son-trach-ton.json",
+    "lines": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 42,
+    "name": "Phong Lôi Ích",
+    "file": "42-phong-loi-ich.json",
+    "lines": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 43,
+    "name": "Trạch Thiên Quải",
+    "file": "43-trach-thien-quai.json",
+    "lines": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 44,
+    "name": "Thiên Phong Cấu",
+    "file": "44-thien-phong-cau.json",
+    "lines": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 45,
+    "name": "Trạch Địa Tụy",
+    "file": "45-trach-dia-tuy.json",
+    "lines": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 46,
+    "name": "Địa Phong Thăng",
+    "file": "46-dia-phong-thang.json",
+    "lines": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 47,
+    "name": "Trạch Thủy Khốn",
+    "file": "47-trach-thuy-khon.json",
+    "lines": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 48,
+    "name": "Thủy Phong Tỉnh",
+    "file": "48-thuy-phong-tinh.json",
+    "lines": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 49,
+    "name": "Trạch Hỏa Cách",
+    "file": "49-trach-hoa-cach.json",
+    "lines": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 50,
+    "name": "Hỏa Phong Đỉnh",
+    "file": "50-hoa-phong-dinh.json",
+    "lines": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 51,
+    "name": "Thuần Chấn",
+    "file": "51-thuan-chan.json",
+    "lines": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 52,
+    "name": "Thuần Cấn",
+    "file": "52-thuan-can.json",
+    "lines": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 53,
+    "name": "Phong Sơn Tiệm",
+    "file": "53-phong-son-tiem.json",
+    "lines": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 54,
+    "name": "Lôi Trạch Quy Muội",
+    "file": "54-loi-trach-quy-muoi.json",
+    "lines": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 55,
+    "name": "Lôi Hỏa Phong",
+    "file": "55-loi-hoa-phong.json",
+    "lines": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 56,
+    "name": "Hỏa Sơn Lữ",
+    "file": "56-hoa-son-lu.json",
+    "lines": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "number": 57,
+    "name": "Thuần Tốn",
+    "file": "57-thuan-ton.json",
+    "lines": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 58,
+    "name": "Thuần Đoài",
+    "file": "58-thuan-doai.json",
+    "lines": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 59,
+    "name": "Phong Thủy Hoán",
+    "file": "59-phong-thuy-hoan.json",
+    "lines": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 60,
+    "name": "Thủy Trạch Tiết",
+    "file": "60-thuy-trach-tiet.json",
+    "lines": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 61,
+    "name": "Phong Trạch Trung Phu",
+    "file": "61-phong-trach-trung-phu.json",
+    "lines": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "number": 62,
+    "name": "Lôi Sơn Tiểu Quá",
+    "file": "62-loi-son-tieu-qua.json",
+    "lines": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "number": 63,
+    "name": "Thủy Hỏa Ký Tế",
+    "file": "63-thuy-hoa-ky-te.json",
+    "lines": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 64,
+    "name": "Hỏa Thủy Vị Tế",
+    "file": "64-hoa-thuy-vi-te.json",
+    "lines": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  }
+]
