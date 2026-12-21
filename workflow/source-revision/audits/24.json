@@ -1,0 +1,609 @@
+{
+  "number": 24,
+  "sourceFile": "24-dia-loi-phuc.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch · Phục, quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/復",
+      "accessed": "2026-12-20 (UTC-08; 2026-12-21 UTC), mở và đọc trực tiếp trang văn bản trên Wikisource bằng web research"
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch · Phục, Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/復",
+      "accessed": "2026-12-20 (UTC-08; 2026-12-21 UTC), mở và đọc trực tiếp trang văn bản trên Wikisource bằng web research"
+    },
+    {
+      "id": "WK",
+      "title": "Chu Dịch Chính Nghĩa · Thượng kinh quyển 3, Phục (Vương Bật chú, Khổng Dĩnh Đạt sớ)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03復",
+      "accessed": "2026-12-20 (UTC-08; 2026-12-21 UTC), mở và đọc trực tiếp trang văn bản trên Wikisource bằng web research"
+    },
+    {
+      "id": "LD",
+      "title": "Chu Dịch Tập Giải · Lý Đỉnh Tộ, quyển 6 Phục (các chú giải được ghi tên)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解/卷六",
+      "accessed": "2026-12-20 (UTC-08; 2026-12-21 UTC), mở và đọc trực tiếp trang văn bản trên Wikisource bằng web research"
+    },
+    {
+      "id": "CH",
+      "title": "Chu Hy · Bản Nghĩa, được chép trong Ngự toản Chu Dịch Chiết Trung quyển 4, Phục",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/御纂周易折中_(四庫全書本)/卷04",
+      "accessed": "2026-12-20 (UTC-08; 2026-12-21 UTC), mở và đọc trực tiếp trang văn bản trên Wikisource bằng web research"
+    },
+    {
+      "id": "TD",
+      "title": "Trình Di · Trình Truyện, được chép trong Ngự toản Chu Dịch Chiết Trung quyển 4, Phục",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/御纂周易折中_(四庫全書本)/卷04",
+      "accessed": "2026-12-20 (UTC-08; 2026-12-21 UTC), mở và đọc trực tiếp trang văn bản trên Wikisource bằng web research"
+    },
+    {
+      "id": "CT",
+      "title": "Chiết Trung quyển 11, Phục Đại/Tiểu Tượng (Bản Nghĩa, Trình Truyện, Tập Thuyết)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/御纂周易折中_(四庫全書本)/卷11",
+      "accessed": "2026-12-20 (UTC-08; 2026-12-21 UTC), mở và đọc trực tiếp trang văn bản trên Wikisource bằng web research"
+    },
+    {
+      "id": "HB",
+      "title": "Hồ Bính Văn · Tổng luận quẻ Phục được chép trong Chiết Trung quyển 4",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/御纂周易折中_(四庫全書本)/卷04",
+      "accessed": "2026-12-20 (UTC-08; 2026-12-21 UTC), mở và đọc trực tiếp trang văn bản trên Wikisource bằng web research"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "JQ",
+      "witnessId": "J",
+      "locator": "Quái từ",
+      "gloss": "Phục có hanh thông; ra vào không trở ngại, bạn đến không lỗi, trở lại theo chu kỳ bảy ngày, lợi có chỗ tiến tới."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu",
+      "gloss": "Trở lại khi chưa đi xa, không đến nỗi hối hoặc không hối lớn (dị giải); rất tốt."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục Nhị",
+      "gloss": "Sự trở lại tốt đẹp, cát."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục Tam",
+      "gloss": "Phục nhiều lần hoặc khó nhọc trở lại, nguy mà vô cữu."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục Tứ",
+      "gloss": "Đi trong số đông mà riêng mình trở lại; không ghi cát, hung hay vô cữu."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục Ngũ",
+      "gloss": "Trở lại một cách đôn hậu, vững chắc, không hối."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Lục",
+      "gloss": "Mê lối trở về, hung và có tai lỗi; đem sự mê lầm vào việc lớn như điều quân dẫn tới đại bại, gây họa cả người đứng đầu, rất lâu chưa thể tiến/chinh."
+    },
+    {
+      "id": "ZT",
+      "witnessId": "Z",
+      "locator": "Thoán",
+      "gloss": "Cái mạnh trở lại, động đi thuận theo hoàn cảnh; xuất nhập không hại, bạn đến không lỗi; chu kỳ phản phục là vận hành tự nhiên, có lợi tiến tới vì sức mạnh đang lớn dần."
+    },
+    {
+      "id": "ZH",
+      "witnessId": "Z",
+      "locator": "Thoán, thiên địa chi tâm",
+      "gloss": "Phục biểu lộ căn nguyên vận hành của trời đất; cách hiểu bản tĩnh và nguồn sinh trưởng khác nhau trong chú giải."
+    },
+    {
+      "id": "ZX",
+      "witnessId": "Z",
+      "locator": "Đại Tượng",
+      "gloss": "Sấm trong đất; vào tiết chí người xưa đóng cửa quan, thương khách không đi, vua không đi xem các địa phương/việc. Hình tượng nghỉ động ở điểm chuyển."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Sơ",
+      "gloss": "Sớm quay lại là cách sửa mình."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Nhị",
+      "gloss": "Tốt vì biết hạ mình trước người có lòng nhân, chứ không chỉ là tự trấn an."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tam",
+      "gloss": "Nguy khi phục khó hoặc lặp lại; xét theo đạo nghĩa, chính việc quay lại không lỗi."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tứ",
+      "gloss": "Riêng mình trở lại vì đi theo đạo đúng."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Ngũ",
+      "gloss": "Trở về đôn hậu thì không hối, do giữ mức trung và tự xét/tự thành."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Thượng",
+      "gloss": "Hung vì đi ngược đạo của người có trách nhiệm lãnh đạo."
+    },
+    {
+      "id": "WQ",
+      "witnessId": "WK",
+      "locator": "Quái từ và Thoán, chú/sớ trước Đại Tượng",
+      "gloss": "Sự hồi phục của dương làm thông; vận động đúng thời, bạn là các lực cùng loại; trở lại không nên quá xa, dương đang lớn thì có lợi tiến."
+    },
+    {
+      "id": "W7",
+      "witnessId": "WK",
+      "locator": "Thoán, sớ đoạn 七日",
+      "gloss": "Khổng Dĩnh Đạt phân biệt việc tính bảy tháng của Chử/Trang với cách suy diễn sáu ngày bảy phần từ lúc Bác tận qua Khôn; hai hệ tính khác nhau."
+    },
+    {
+      "id": "WH",
+      "witnessId": "WK",
+      "locator": "Thoán đoạn thiên địa chi tâm, chú Vương Bật và sớ",
+      "gloss": "Quay về gốc; Vương Bật nhấn mạnh tĩnh, vô như căn bản của động, Khổng giải sự trở về tĩnh, không phải trời đất có chủ ý như người."
+    },
+    {
+      "id": "WX",
+      "witnessId": "WK",
+      "locator": "Đại Tượng chú/sớ",
+      "gloss": "Lấy động trở về tĩnh, việc trở về dừng; giải phương là sự việc và hai chí theo nghĩa trở về bản tĩnh."
+    },
+    {
+      "id": "W1",
+      "witnessId": "WK",
+      "locator": "Sơ Cửu, chú/sớ",
+      "gloss": "Sớm về khi mới chớm lỗi có thể tránh họa; dẫn Hàn giải chữ 祗 là lớn, không hối lớn, rất tốt."
+    },
+    {
+      "id": "W2",
+      "witnessId": "WK",
+      "locator": "Lục Nhị, chú/sớ",
+      "gloss": "Nhị trung chính, gần và khiêm hạ theo Sơ có nhân; thân cận người nhân là vẻ tốt của phục."
+    },
+    {
+      "id": "W3",
+      "witnessId": "WK",
+      "locator": "Lục Tam, chú/sớ",
+      "gloss": "Tần được giải là dáng co ro, lo khó; đã đi hơi xa, quay lại khó nhọc nhưng còn giữ đạo nên vô cữu; không bảo đảm các sự việc khác."
+    },
+    {
+      "id": "W4",
+      "witnessId": "WK",
+      "locator": "Lục Tứ, chú/sớ",
+      "gloss": "Giữa bốn âm, đúng vị và ứng riêng với Sơ; trở về theo đạo, không phải vì số đông."
+    },
+    {
+      "id": "W5",
+      "witnessId": "WK",
+      "locator": "Lục Ngũ, chú/sớ",
+      "gloss": "Ở bề dày và giữ trung, tự xét thành hành vi; chỉ không hối, chưa sánh được cát của Nhị."
+    },
+    {
+      "id": "W6",
+      "witnessId": "WK",
+      "locator": "Thượng Lục, chú/sớ",
+      "gloss": "Mê ở cuối, dùng cách mê lầm ấy vào việc quân/quốc gia thì đại bại và trái đạo người đứng đầu; ngay nhiều năm sửa chữa chưa thể chinh."
+    },
+    {
+      "id": "D3",
+      "witnessId": "LD",
+      "locator": "Lục Tam, Ngu Phiên và Hầu Quả",
+      "gloss": "Giải tần theo co rút/lo sợ, trở lại đúng vị hoặc về với đạo dù hiểm nhờ đó vô cữu."
+    },
+    {
+      "id": "D4",
+      "witnessId": "LD",
+      "locator": "Lục Tứ, Ngu Phiên",
+      "gloss": "Giải trung chỉ Sơ, phản đối cách đọc giữa năm âm; vẫn lấy Tứ ứng Sơ là riêng trở về theo đạo."
+    },
+    {
+      "id": "D5",
+      "witnessId": "LD",
+      "locator": "Lục Ngũ, Hầu Quả",
+      "gloss": "Nặng nghĩa dày, tự xét tỉnh, động không mất trung nên không hối."
+    },
+    {
+      "id": "D7",
+      "witnessId": "LD",
+      "locator": "Quái từ và Thoán, án và Hầu Quả",
+      "gloss": "Án trình bày hệ quẻ khí, Hầu Quả giải bảy tháng; thừa nhận lịch gia dị giải, không có đồng thuận đơn nhất."
+    },
+    {
+      "id": "CQ",
+      "witnessId": "CH",
+      "locator": "Quái từ, mục 本義",
+      "gloss": "Một dương trở lại ở dưới, có đường hanh, động thuận; bản thân đi về không trở ngại, bạn cùng loại tới không lỗi, vận hành đi rồi lại, dương trưởng lợi tiến."
+    },
+    {
+      "id": "C1",
+      "witnessId": "CH",
+      "locator": "Sơ Cửu, mục 本義",
+      "gloss": "Việc còn ở đầu, lệch chưa xa, sớm về với thiện thì không đến hối, rất tốt; giải 祗 là đến."
+    },
+    {
+      "id": "C3",
+      "witnessId": "CH",
+      "locator": "Lục Tam, mục 本義",
+      "gloss": "Động cực nên phục mà không vững, nhiều lần thất rồi phục; thất nhiều gây nguy, phục thì không lỗi."
+    },
+    {
+      "id": "C4",
+      "witnessId": "CH",
+      "locator": "Lục Tứ, mục 本義",
+      "gloss": "Riêng theo thiện giữa đám đông; dương còn rất nhỏ, chưa đủ để làm việc, vì vậy không nói cát."
+    },
+    {
+      "id": "C5",
+      "witnessId": "CH",
+      "locator": "Lục Ngũ, mục 本義",
+      "gloss": "Ở giữa, thuận, ở vị tôn, đôn hậu trong phục là đạo không hối."
+    },
+    {
+      "id": "C6",
+      "witnessId": "CH",
+      "locator": "Thượng Lục, mục 本義",
+      "gloss": "Ở cuối, mê không trở lại, đường hung; chữ 以 có thể là tới/cả đến người đứng đầu."
+    },
+    {
+      "id": "TQ",
+      "witnessId": "TD",
+      "locator": "Quái từ, mục 程傳",
+      "gloss": "Sức mới sinh rất nhỏ, dễ bị cản; cần những lực cùng hướng đến mới làm nên công, tiến theo sự lớn dần. Phục là về thiện và nhịp tiêu trưởng."
+    },
+    {
+      "id": "T3",
+      "witnessId": "TD",
+      "locator": "Lục Tam, mục 程傳",
+      "gloss": "Nguy vì liên tục mất điều đúng, không nên vì mất nhiều mà ngăn việc sửa; lỗi là ở mất, không ở phục."
+    },
+    {
+      "id": "T4",
+      "witnessId": "TD",
+      "locator": "Lục Tứ, mục 程傳",
+      "gloss": "Tự giữ đúng, nhưng yếu và sự hỗ trợ chưa đủ; không hứa cát, cũng không tự gán vô cữu."
+    },
+    {
+      "id": "T5",
+      "witnessId": "TD",
+      "locator": "Lục Ngũ, mục 程傳",
+      "gloss": "Đôn đốc về thiện, không có trợ lực bên dưới; chưa tới hanh cát, chỉ không hối."
+    },
+    {
+      "id": "T6",
+      "witnessId": "TD",
+      "locator": "Thượng Lục, mục 程傳",
+      "gloss": "Tai từ ngoài, lỗi do mình; mê không về thì mọi việc dễ sai, điều quân đại bại, giữ nước thì họa cho vua, mười năm biểu số tận, khó hành lâu dài."
+    },
+    {
+      "id": "CX",
+      "witnessId": "CT",
+      "locator": "Đại Tượng, 本義/程傳/朱子語類",
+      "gloss": "An tĩnh sau khi sức sống mới manh nha để dưỡng nó; không đồng nhất việc ấy với bất động mãi."
+    },
+    {
+      "id": "CT5",
+      "witnessId": "CT",
+      "locator": "Tiểu Tượng Ngũ, 本義/程傳 và Tập thuyết",
+      "gloss": "考 được Chu giải là thành; Trình nói tự thành phẩm chất trung thuận. Lương Dần giải là tự xét thiện bất thiện; khác với Nhị/Tứ dựa Sơ."
+    },
+    {
+      "id": "CHD",
+      "witnessId": "CT",
+      "locator": "Đại Tượng, Tô Thuấn Khâm trong 集說",
+      "gloss": "Phản biện Vương Bật: tên Phục là một dương bắt đầu sinh, trong đất thực có động; không thể chỉ hiểu tĩnh/vô."
+    },
+    {
+      "id": "H6",
+      "witnessId": "HB",
+      "locator": "Tổng luận quẻ Phục, lời Hồ Bính Văn được Chiết Trung chép",
+      "gloss": "Mê đối với sớm quay lại; đôn hậu đối với phục đổi nhiều lần; mười năm không chinh đối với bảy ngày trở lại. Ghi như lời tổng luận được gắn tên, không gán Trình."
+    }
+  ],
+  "meaning": {
+    "nature": "Phục là sự quay về khi cái đang suy tiêu bắt đầu có lại, và trong lớp giải đạo đức là quay về điều thiện. Quái từ có hanh, khả năng vô trở/vô cữu, cộng lực và lợi hướng tới; không chỉ là hoài niệm hay khẩu hiệu sửa mình. Thoán nối cơ chế tự nhiên với hành động thuận theo thời.",
+    "movement": "Một dương ở dưới năm âm, Chấn động ở trong Khôn thuận ở ngoài. Sức mạnh trở lại từ nền và tăng trưởng dần; chu kỳ tiêu/trưởng tạo cơ hội, nhóm lực cùng hướng hỗ trợ. Đại Tượng đề cao tĩnh để nuôi sức mới, không mâu thuẫn lợi hữu du vãng: không thúc ép lúc còn yếu, tiến khi đúng đà.",
+    "timeAndPosition": "Sơ dương chủ phục tại điểm đầu; Nhị trung chính gần Sơ, hạ nhân; Tam cuối nội quái, bất trung bất chính, phục không ổn/khó; Tứ đúng vị ở giữa nhóm âm, riêng ứng Sơ nhưng trợ lực còn mỏng; Ngũ trung ở ngoại quái không ứng Sơ, tự thành; Thượng xa Sơ, cuối kỳ phục mà mê. Đây là sáu thế xử sự độc lập, không sáu bước bắt buộc.",
+    "limits": "Cát chung ở đầu và Nhị không chuyển sang các hào khác. Tam nguy mà vô cữu ở hành vi sửa; Tứ không phán cát/hung/vô cữu; Ngũ chỉ vô hối, chưa có hanh cát; Thượng hung, tai lỗi, thất bại nghiêm trọng khi dùng sai lầm làm nền hành động lớn, ảnh hưởng cả người điều hành và lâu khó hành. Không diễn xuất nhập vô tật thành đảm bảo sức khỏe; không định ngày phục hồi.",
+    "uncertainty": "七日: truyền thống quẻ khí qua Khôn (sáu ngày bảy phần) vs từ Cấu đến Phục qua bảy biến/tháng; Chu Hy cũng ghi thời hạn chiêm và Trình Di bảy đổi; giữ chu kỳ, không áp lịch cá nhân. Vương Bật giải thiên địa chi tâm bằng tĩnh/vô, Tô Thuấn Khâm phản biện đó là mầm động/sinh; bản hiển thị giữ cả sức mới và dưỡng tĩnh, không khẳng định siêu hình. 祗 Sơ: Hàn đại, Trình/Chu để đến hối; dùng tránh hối tiếc lớn. 頻 Tam: Vương/Ngu/Hầu có dáng co rút khó nhọc, Trình/Chu lặp mất rồi phục; giữ nguy và sửa không lỗi. 中行 Tứ: đa số giải giữa nhóm âm riêng ứng Sơ, Ngu chỉ Sơ; không biến thành thành công chắc chắn. 考 Ngũ: thành vs tự xét; diễn tự nhìn lại và bền giữ. 以 ở Thượng: Vương/Khổng giải sử dụng trong nước, Chu nói cả đến vua; hậu quả tới người gánh trách nhiệm, không đưa niên hạn mười năm thành lời tiên đoán."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Hình ảnh sự sống trở lại tự nhiên, sát dương trở lại; không hứa đã hồi phục.",
+      "anchorIds": [
+        "JQ",
+        "ZT",
+        "TQ"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Ảnh tượng sấm nằm sâu trong đất đúng Đại Tượng, ngắn và rõ.",
+      "anchorIds": [
+        "ZX"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Giữ hai câu dễ hiểu của gốc; thêm ý nghỉ động để nuôi sức vừa manh nha từ Đại Tượng, tránh xem hồi phục là phải lập tức tăng tốc.",
+      "anchorIds": [
+        "ZX",
+        "CX",
+        "TQ"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Gốc có sửa hướng và bước nhỏ nhưng thiếu hanh/thời thuận, cộng lực, ra vào bớt trở ngại và lợi tiến; diễn nhịp giảm rồi trở lại có điều kiện.",
+      "anchorIds": [
+        "JQ",
+        "ZT",
+        "WQ",
+        "CQ",
+        "TQ"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Gốc cảnh báo lặp sai nhưng chưa giữ giới hạn sức nhỏ và hung của mê phục; giữ hai nguy cơ cụ thể, không nhập lời Thượng thành định mệnh toàn quẻ.",
+      "anchorIds": [
+        "ZX",
+        "CX",
+        "TQ",
+        "J6",
+        "T6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Gốc thiên về quá khứ/tương lai; kết tinh về đúng và dưỡng mầm trở lại thay vì nhấn tương lai như đích.",
+      "anchorIds": [
+        "ZT",
+        "ZX",
+        "TQ",
+        "CX"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Nhận sai và trở lại sớm sát bất viễn phục, rõ cả người mới.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "revise",
+      "reason": "Giữ câu đầu gốc, rút ví dụ và thêm nguyên cát/vô hối lớn, không nói chắc không hề có hậu quả.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Gốc khái quát điều tốt; Tiểu Tượng chỉ cụ thể sự khiêm hạ thân cận người có nhân.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc chuyển thành tập thể, xấu hổ và tự phạt không có căn cứ trực tiếp; phục đẹp nhờ hạ mình học người tốt, giữ cát.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Tiêu đề nói rõ việc phục lặp lại vẫn có thể sửa; phù hợp Trình/Chu, khác Sơ.",
+      "anchorIds": [
+        "J3",
+        "C3",
+        "T3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc cho tiến bộ là điều kiện và bỏ nguy/vô cữu. Bản mới nhấn chưa vững gây nguy, việc quay lại đúng dù lặp; khó nhọc nằm trong audit.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "D3",
+        "C3",
+        "T3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Đọc được ngay sự tự giữ định hướng giữa số đông; khớp lối đọc chính.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc nhân cách hóa trưởng thành, không nhắc sự chưa đủ lực; diễn sự trở lại riêng theo đúng và không hứa lợi.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "D4",
+        "C4",
+        "T4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Chân thành gốc chưa đủ ý đôn hậu dày vững, đổi sang kiên định quay về.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ ví dụ xin lỗi/lời hứa không có căn cứ trực tiếp; tự xét/tự thành, bền hậu, giữ vô hối nhưng không nâng thành cát.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "D5",
+        "T5",
+        "CT5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Title rõ mê phục, khác vấp rồi quay lại của Tam.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc bỏ hung, tai lỗi, đại bại và lâu không hành; phục hồi mức cảnh báo nghiêm trọng, trách nhiệm tập thể, thời gian dài mà không phán mười năm.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "C6",
+        "T6",
+        "H6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ sửa khi mới lệch, rất có lợi, tránh hối lớn; khác Tam đã mất vững."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị thân cận người tốt và khiêm hạ, thuận lợi; không chỉ là tự sửa."
+    },
+    {
+      "position": 3,
+      "observation": "Tam nhiều lần lệch rồi trở lại, nguy nhưng việc sửa không lỗi; lưu cách đọc khó nhọc."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ riêng trở lại giữa số đông vì đúng, không bảo đảm kết quả thuận."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ tự xét/tự thành, quay lại vững, không hối chứ không hứa thành tựu lớn."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng mê và không quay lại, thiệt hại lớn có thể lan tới người lãnh trách nhiệm, lâu khó tiến; không gán ngược sang mọi lần phục."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đọc lại quái từ và từng hào độc lập theo J/Z rồi WK/CH/TD và dị giải LD/CT. Bản nháp core ban đầu nói trở ngại dần giảm bớt như kết quả đương nhiên, đã sửa thành có thể bớt khi nương theo chuyển biến, làm rõ nhịp suy rồi trở lại. Giữ tài liệu học thuật về bảy ngày, thiên địa chi tâm, tần, khảo, mười năm trong audit. Tam nguy và việc sửa đúng, Tứ không hứa cát/vô cữu, Ngũ vô hối không nâng thành thành tựu, Thượng cảnh báo đại bại và lâu khó tiến. Không dùng thuyết quẻ biến để quyết định nghĩa từng hào.",
+    "editorial": "L1 PASS: title và sáu hào dùng từ quen; L2 PASS: không thuật ngữ nghiên cứu/trích dẫn trong hiển thị; L3 PASS: core nêu nhịp phục, trợ lực và phát triển, shadow nêu sức nhỏ và mê; Tam/Tứ/Ngũ có giới hạn riêng; L4 PASS: đã bỏ lối ví von lặp và cụm cứng ở Nhị, Ngũ; L5 PASS: mỗi hào đứng riêng, không nhập vai quẻ hoặc phán số ngày. Ba ví dụ: editorial.coreMeaning từ chỉ sửa hướng/bước nhỏ sang sự hồi phục có cơ hội nhờ đúng đà và trợ lực; lineReadings.2.interpretation từ cần rút bài học sang nguy vì chưa vững nhưng trân trọng việc sửa; editorial.symbolicInterpretation giữ ảnh tượng gốc và thêm nghỉ động để dưỡng sức sống. Review bằng mắt, không xác minh được đọc thành tiếng. Sau khi đọc lại toàn bộ, bỏ 'ngay' ở Tứ để không hàm ý thành công chắc chắn sau đó; Tam nêu trực tiếp lỗi nằm ở việc lệch, không ở quay lại; Nhị giản lược 'đến gần' thành khiêm tốn học hỏi; Sơ rút câu trùng, Thượng giữ mức thất bại nặng nề."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 24,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ dùng core về mầm trở lại, tiến thuận thời, người cùng hướng và dưỡng sức mới; không gán hào Tam/Thượng hoặc báo thời hạn bảy ngày."
+    },
+    {
+      "kind": "main",
+      "main": 24,
+      "changingPositions": [
+        2,
+        4
+      ],
+      "emerging": 54,
+      "observation": "Phục là hoàn cảnh hồi phục độc lập; hào Nhị và Tứ khác nhau ở việc nương người tốt và tự chọn đường đúng giữa số đông. Đảo 2/4 được Quy Muội, không biến Phục thành kết luận hôn nhân hay tự tổng hợp."
+    },
+    {
+      "kind": "changing-line",
+      "main": 24,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 36,
+      "observation": "Riêng hào Tam báo sự quay lại không vững, nguy nhưng sửa là đúng. Đảo hào 3 thành Minh Di; không gán hung của Thượng hay cam kết an toàn từ vô cữu."
+    },
+    {
+      "kind": "emerging",
+      "main": 2,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 24,
+      "observation": "Khôn đảo hào 1 thành Phục. Đọc Phục như khả năng sức mới trở lại và cần dưỡng, không cam kết chắc chắn hồi phục hay nhập hào 1 của Phục."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
