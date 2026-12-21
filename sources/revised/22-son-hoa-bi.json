@@ -1,0 +1,61 @@
+{
+  "number": 22,
+  "name": "Sơn Hỏa Bí",
+  "shortName": "Bí",
+  "chineseName": "賁",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi vẻ đẹp cần có chiều sâu",
+    "artwork": "22.webp",
+    "naturalImage": "Lửa sáng dưới chân núi, soi rõ những đường nét vốn chìm trong bóng tối.",
+    "symbolicInterpretation": "Ánh lửa giúp những đường nét của núi hiện rõ hơn, nhưng chỉ soi được trong một phạm vi nhất định. Cách trình bày và cư xử cũng vậy: có thể làm giá trị thực được hiểu rõ, nhưng không thay thế được việc tìm hiểu bản chất sự việc.",
+    "coreMeaning": "Cách trình bày và cách cư xử phù hợp có thể giúp sự việc diễn ra thuận lợi hơn. Sự mềm mỏng bổ sung cho sự cứng rắn, cách ứng xử có chừng mực giúp con người hiểu nhau và sống hài hòa. Những điều ấy có thể hỗ trợ những bước tiến nhỏ, nhưng không thể thay thế nền tảng thực chất cần cho việc lớn.",
+    "shadow": "Hình thức có thể che giấu sự trống rỗng; trau chuốt vẻ ngoài không thay thế được việc xây dựng giá trị thực chất. Đặc biệt với những quyết định có hệ quả lớn, đừng để cách trình bày đẹp hoặc ấn tượng ban đầu thay cho việc xem xét kỹ sự thật.",
+    "distilledWisdom": "Cái đẹp có ý nghĩa sâu xa khi giúp phẩm chất và sự thật được biểu hiện rõ ràng hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ điều đúng hơn là giữ thể diện",
+      "interpretation": "Khi chưa có vị trí hay điều kiện thuận lợi, vẫn có thể giữ phẩm cách qua từng việc mình làm. Giống như người chọn đi bộ thay vì ngồi trên chiếc xe mình không nên sử dụng, thà chịu bất tiện còn hơn có được vẻ vang bằng cách không đúng đắn."
+    },
+    {
+      "position": 2,
+      "title": "Hình thức cần phụ thuộc vào nội dung",
+      "interpretation": "Bộ râu làm khuôn mặt thêm đẹp, nhưng không thể tách khỏi khuôn mặt mà tự phát huy tác dụng. Cách thể hiện cũng vậy: phải gắn với nội dung thật và giúp nội dung ấy hiện rõ. Khi góp sức cùng người khác, phần mình làm có ý nghĩa khi bổ sung cho điều có giá trị mà cả hai cùng theo đuổi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để vẻ đẹp làm mờ nguyên tắc",
+      "interpretation": "Khi nhận được sự hỗ trợ và mọi việc trở nên tốt đẹp, ta dễ đắm mình trong sự dễ chịu ấy. Cần giữ vững điều đúng đắn lâu dài để những thuận lợi đó tiếp tục nuôi dưỡng mình, thay vì để chúng chi phối mình."
+    },
+    {
+      "position": 4,
+      "title": "Khi thiện ý còn bị nghi ngờ",
+      "interpretation": "Muốn đến gần nhau nhưng còn vướng trở ngại, nên chưa biết có nên tiến tới hay không. Người mình đang nghi ngờ có thể đến với thiện ý chứ không phải để gây hại. Cần làm rõ ý định và trở ngại; khi có thể đến với nhau một cách chính đáng, sự nghi ngờ được giải tỏa và có thể tránh được điều đáng trách."
+    },
+    {
+      "position": 5,
+      "title": "Chọn điều thiết thực dù không sang trọng",
+      "interpretation": "Thay vì phô trương, hãy dành công sức cho điều thực sự có ích và giữ cách thể hiện giản dị. Một món lễ vật mộc mạc có thể khiến ta ngại vì không đủ sang trọng, hoặc bị người khác xem là quá dè sẻn. Nhưng nếu coi trọng giá trị thực và biết tiết chế, điều tưởng như thiếu thốn ban đầu vẫn có thể đem lại kết quả tốt về sau."
+    },
+    {
+      "position": 6,
+      "title": "Trở về với vẻ đẹp giản dị",
+      "interpretation": "Khi đã làm rõ được giá trị của một điều, không cần tiếp tục tô điểm để chứng minh nó. Trở lại với vẻ mộc mạc giúp ta giữ đúng điều mình thực sự muốn và tránh sai lầm do tô điểm quá mức."
+    }
+  ],
+  "source": {
+    "file": "22-son-hoa-bi.md",
+    "sha256": "a7fd0b4b7a81e7ac3c464b94d7efd33fb2f9b17394f5ca5ce4339eabb73e3506"
+  }
+}
