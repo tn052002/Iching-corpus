@@ -1,0 +1,61 @@
+{
+  "number": 18,
+  "name": "Sơn Phong Cổ",
+  "shortName": "Cổ",
+  "chineseName": "蠱",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Sửa những điều đã hư hỏng",
+    "artwork": "18.webp",
+    "naturalImage": "Gió thổi dưới chân núi.",
+    "symbolicInterpretation": "Gió bị giữ dưới chân núi, những điều lâu ngày không được chăm sóc có thể hư hỏng từ bên trong. Để khôi phục những gì đã xuống cấp, cần khơi dậy tinh thần của mọi người và vun bồi những phẩm chất tốt đẹp.",
+    "coreMeaning": "Sai sót không được sửa chữa có thể tích tụ thành vấn đề lớn. Đây là lúc có thể khôi phục những điều đã xuống cấp, ngay cả khi phải giải quyết việc rất khó. Trước khi thay đổi, cần hiểu vì sao vấn đề nảy sinh; sau khi thay đổi, cần theo dõi và giữ cho cách làm mới không lặp lại những sai lầm cũ.",
+    "shadow": "Vì nể người đi trước hoặc ngại xáo trộn, ta có thể cứ để nguyên điều đang gây hại. Nếu chỉ sửa hậu quả trước mắt mà không tính đến những gì sẽ xảy ra sau đó, vấn đề dễ quay lại.",
+    "distilledWisdom": "Sửa chữa đúng đắn không chỉ giải quyết hậu quả của quá khứ, mà còn thay đổi những điều kiện khiến sai lầm có thể tiếp tục xảy ra."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Sửa điều sai được kế thừa",
+      "interpretation": "Khi tiếp nhận trách nhiệm từ người đi trước, ta có thể phải sửa cả những sai sót họ để lại. Nếu đủ sức đảm nhận và biết thận trọng trước những rủi ro ban đầu, ta có thể đưa việc ấy đến kết quả tốt và giúp người đi trước không còn bị trách cứ vì sai sót ấy."
+    },
+    {
+      "position": 2,
+      "title": "Sửa chữa cần sự mềm mại",
+      "interpretation": "Khi sửa sai cho người thân hoặc người mình kính trọng, không nên cố ép họ theo cách của mình. Điều sai vẫn cần được sửa, nhưng bằng sự tế nhị và linh hoạt để người ấy có thể tiếp nhận."
+    },
+    {
+      "position": 3,
+      "title": "Quyết đoán nhưng đừng quá tay",
+      "interpretation": "Khi quyết tâm sửa những sai sót của người đi trước, ta có thể hơi quá cứng rắn và phải hối tiếc đôi chút. Nhưng nếu việc sửa sai vẫn đi đúng hướng, điều đó không nhất thiết dẫn đến sai lầm lớn."
+    },
+    {
+      "position": 4,
+      "title": "Đừng tiếp tục dung túng",
+      "interpretation": "Cứ nương tay với những sai sót đã có từ trước sẽ khiến vấn đề thêm sâu. Nếu tiếp tục như vậy, khó đạt được điều mong muốn và dễ rơi vào thế khó xử."
+    },
+    {
+      "position": 5,
+      "title": "Sửa sai bằng phẩm chất",
+      "interpretation": "Khi tiếp nối công việc của người đi trước, biết tin cậy người có năng lực và đối xử đúng đắn có thể giúp sửa những thiếu sót đã tồn tại. Làm được điều đó bằng phẩm chất thay vì uy quyền là cách gây dựng lại uy tín và nhận được sự trân trọng."
+    },
+    {
+      "position": 6,
+      "title": "Không bị ràng buộc bởi danh vị",
+      "interpretation": "Có những lúc ta không còn phải trực tiếp gánh vác việc chung, hoặc không thể góp sức mà vẫn giữ được điều đúng. Không nhất thiết phải phục vụ người có quyền thế để có địa vị. Giữ phẩm chất, chí hướng và tận tâm với điều đáng làm cũng là một lựa chọn đáng trọng."
+    }
+  ],
+  "source": {
+    "file": "18-son-phong-co.md",
+    "sha256": "8fd347bbae8326449006c01952b90a09f6a744cf90fe60b76be6f99d8d0c482a"
+  }
+}
