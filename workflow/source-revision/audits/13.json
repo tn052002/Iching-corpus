@@ -1,0 +1,559 @@
+{
+  "number": 13,
+  "sourceFile": "13-thien-hoa-dong-nhan.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch · 同人 — quái từ và sáu hào từ",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/同人",
+      "accessed": "2026-12-20 (Pacific; 2026-12-21 UTC) — mở trực tiếp văn bản số hóa, đọc đoạn 同人; không dùng snippet hay trí nhớ làm witness"
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch · 同人 — Thoán, Đại Tượng và sáu Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/同人",
+      "accessed": "2026-12-20 (Pacific; 2026-12-21 UTC) — mở trực tiếp văn bản số hóa, đọc đoạn 同人; không dùng snippet hay trí nhớ làm witness"
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa · Thượng kinh quyển 2, 同人 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易正義/02同人",
+      "accessed": "2026-12-20 (Pacific; 2026-12-21 UTC) — mở trực tiếp văn bản số hóa, đọc đoạn 同人; không dùng snippet hay trí nhớ làm witness"
+    },
+    {
+      "id": "H",
+      "title": "Chu Hy — Chu Dịch Bản Nghĩa (Tứ Khố Toàn Thư), quyển 1, 同人",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-20 (Pacific; 2026-12-21 UTC) — mở trực tiếp văn bản số hóa, đọc đoạn 同人; không dùng snippet hay trí nhớ làm witness"
+    },
+    {
+      "id": "C",
+      "title": "Trình Di — Y Xuyên Dịch Truyện (Tứ Khố Toàn Thư), quyển 1, 同人",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/伊川易傳_(四庫全書本)/卷1",
+      "accessed": "2026-12-20 (Pacific; 2026-12-21 UTC) — mở trực tiếp văn bản số hóa, đọc đoạn 同人; không dùng snippet hay trí nhớ làm witness"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "易經 卦辭 (l.121)",
+      "gloss": "Đồng với người nơi đồng rộng, thuận thông; có lợi vượt thử thách lớn và giữ sự đúng đắn của người quân tử."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初九 (l.122)",
+      "gloss": "Gặp gỡ hợp với người ở cửa, không có lỗi."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 (l.123)",
+      "gloss": "Hợp riêng với tông thân/nhóm mình; hẹp hòi, đáng tiếc."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "九三 (l.124)",
+      "gloss": "Hình ảnh che giấu ý đồ tranh đấu, nhìn từ nơi cao, ba năm không phát động; trạng thái kéo dài không tiến được."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "九四 (l.125)",
+      "gloss": "Đã lên tường ngăn nhưng không thể/không thực hiện cuộc tấn công; tốt. Văn bản có dị tự 庸/墉."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "九五 (l.126)",
+      "gloss": "Người cùng chí ban đầu khóc lớn rồi cười; hình ảnh cần lực lượng lớn thắng trở ngại mới gặp nhau."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九 (l.127)",
+      "gloss": "Hợp người ở vùng ven; không hối tiếc."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "彖 (l.130)",
+      "gloss": "Mềm ở vị và giữa thích hợp đáp với Càn; sự sáng rõ đi cùng mạnh mẽ, đáp nhau đúng mực; người có phẩm chất đúng mới thông được chí thiên hạ."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "大象 (l.133)",
+      "gloss": "Trời và lửa; người quân tử quy các nhóm theo loại, phân biệt sự vật."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初九 小象 (l.134)",
+      "gloss": "Ra cửa hợp người; ai trách được?"
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "六二 小象 (l.135)",
+      "gloss": "Hợp trong tông là lối đi hẹp hòi."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "九三 小象 (l.136)",
+      "gloss": "Gặp đối thủ mạnh nên ẩn ý đối đầu; lâu không thể hành động (安行, hiểu là sao có thể tiến)."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "九四 小象 (l.137)",
+      "gloss": "Không thể công vì lẽ phải; tốt vì gặp khó mà trở về phép tắc."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "九五 小象 (l.138)",
+      "gloss": "Khởi đầu trong sự trung thực, ngay thẳng; gặp nhau gắn với việc vượt được cản trở thật."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上九 小象 (l.139)",
+      "gloss": "Chí hợp với người còn chưa đạt."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "卦辭 疏 và 彖 chú-sớ (l.126–142)",
+      "gloss": "Đồng rộng và vô tư giúp vượt khó, còn đồng phải đúng đạo; phân biệt chủ quẻ Nhị với công năng Càn, sức mạnh phải đi cùng sáng rõ chứ không lấy uy lực làm chuẩn."
+    },
+    {
+      "id": "WI",
+      "witnessId": "W",
+      "locator": "大象 chú-sớ (l.144–150)",
+      "gloss": "Trời ở trên, lửa hướng lên; nhận ra các nhóm và phân biệt sự vật theo loại."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "初九 chú-sớ (l.152–158)",
+      "gloss": "Chưa có hệ thuộc riêng, hợp người ngoài cửa rộng rãi nên không có lỗi."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "六二 chú-sớ (l.159–163)",
+      "gloss": "Chỉ hợp với người mình hệ thuộc, vượt khỏi người đó thì không; hạn hẹp dù có chính ứng."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "九三 chú-sớ (l.165–170)",
+      "gloss": "Tranh đoạt quan hệ Nhị–Ngũ, đối phương mạnh, không thể khởi sự trong thời gian dài; sự tranh giành thay thế đại đồng."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "九四 chú-sớ (l.171–177)",
+      "gloss": "Tranh đoạt trái nghĩa nên không được ủng hộ, thất bại; tự xét lỗi rồi trở về phép tắc mới có điều tốt."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "九五 chú-sớ (l.178–184)",
+      "gloss": "Ngay thẳng nhưng bị hai hào cương ngăn cách; chỉ qua được cản trở lớn mới gặp nhau. Chú còn nói không làm người tự tìm đến nên phải dùng lực; không lấy cưỡng chế làm đức."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "上九 chú-sớ (l.186–190)",
+      "gloss": "Ở ngoài, xa tranh giành nội bộ nên không hối; không gặp người cùng chí, điều mong chưa đạt. Chú tổng kết hạn chế của đảng riêng."
+    },
+    {
+      "id": "H0",
+      "witnessId": "H",
+      "locator": "卦辭、彖 (l.563–571)",
+      "gloss": "Đồng nơi rộng là không tư lợi, có thể đi qua hiểm khó, chỉ có lợi khi điều cùng nhau theo đuổi phù hợp lẽ phải; sáng trong và mạnh ngoài. Chu coi 同人曰 là dư văn."
+    },
+    {
+      "id": "HI",
+      "witnessId": "H",
+      "locator": "大象 (l.572–573)",
+      "gloss": "Lửa hướng lên như trời; phân biệt khác nhau nhằm đạt cái chung, không hòa lẫn mọi thứ."
+    },
+    {
+      "id": "H1",
+      "witnessId": "H",
+      "locator": "初九 (l.573–574)",
+      "gloss": "Khởi đầu chưa có chủ riêng, không hệ ứng riêng nên có thể vô cữu."
+    },
+    {
+      "id": "H2",
+      "witnessId": "H",
+      "locator": "六二 (l.574–576)",
+      "gloss": "Tuy trung chính nhưng hệ vào người chính ứng riêng, không thể đại đồng, vì vậy lận."
+    },
+    {
+      "id": "H3",
+      "witnessId": "H",
+      "locator": "九三 (l.576–578)",
+      "gloss": "Cứng mà bất trung, muốn kết với Nhị không đúng lẽ, sợ Ngũ; không thể tiến."
+    },
+    {
+      "id": "H4",
+      "witnessId": "H",
+      "locator": "九四 (l.578–582)",
+      "gloss": "Đủ sức lên tường nhưng tự xét nhận điều trái nghĩa nên không công; sửa lỗi và quay về phép tắc được tốt."
+    },
+    {
+      "id": "H5",
+      "witnessId": "H",
+      "locator": "九五 (l.582–585)",
+      "gloss": "Hai người cùng lòng hợp lẽ phải, bị cản bởi Tam Tứ; cần vượt lực cản mạnh mới gặp nhau; trực là lẽ phải ngay thẳng."
+    },
+    {
+      "id": "H6",
+      "witnessId": "H",
+      "locator": "上九 (l.585–587)",
+      "gloss": "Ở ngoài không có ứng, không ai cùng; không hối, vùng ven chưa phải đồng rộng."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "卦辭、彖 (l.1658–1688)",
+      "gloss": "Vượt tư tình và sự thiên vị, giữ công chính; sáng rõ giúp phân biệt lẽ, sức mạnh giúp tự chế và hành động; không theo người thân cận kể cả khi họ sai."
+    },
+    {
+      "id": "CI",
+      "witnessId": "C",
+      "locator": "大象 (l.1689–1694)",
+      "gloss": "Phân biệt đồng và dị, đúng và sai, tình thế và sự vật, rồi xử lý thích hợp."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "初九 (l.1695–1702)",
+      "gloss": "Ra ngoài gặp người không thiên vị; vô cữu vì không phân thân sơ mà tạo lỗi."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "六二 (l.1703–1709)",
+      "gloss": "Trong Đồng Nhân, ngay cả chính ứng nếu chỉ chọn quan hệ riêng cũng trở thành hạn hẹp."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "九三 (l.1710–1720)",
+      "gloss": "Muốn chiếm sự gắn bó vốn thuộc về người khác, không ngay thẳng, sợ lực đối phương, không dám tiến lâu ngày; không dùng chữ hung vì chưa hành động."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "九四 (l.1721–1733)",
+      "gloss": "Đối đầu trái nghĩa, gặp khó; nếu hiểu mình sai và ngừng thì tốt, khác Tam cứng đầu không tự sửa."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "九五 (l.1734–1753)",
+      "gloss": "Đau buồn vì người cùng chí bị chia cách; phải vượt cản trở mạnh. Không lấy sự gắn riêng với một người làm mẫu đại đồng của người cầm quyền."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "上九 (l.1754–1761)",
+      "gloss": "Không tìm được người cùng mình; dù chí không đạt, vẫn không hối, không coi đây là hoàn thành mục tiêu."
+    }
+  ],
+  "meaning": {
+    "nature": "Đồng Nhân (同人): hợp với người ngoài phạm vi thân cận, theo điều công chính thay vì tư tình. Kinh đưa hình ảnh đồng nơi đồng rộng (野), hanh thông, lợi vượt sông lớn và lợi giữ điều chính của người quân tử. Thoán chỉ ra sự tương ứng mềm–cứng, sáng suốt–mạnh mẽ và trung chính. Đại Tượng không triệt tiêu sự phân biệt mà đòi nhận ra đồng/dị để quy tụ cho đúng.",
+    "movement": "Cùng chí hướng, mở rộng sự hợp tác công bằng, nhận rõ đúng sai và đủ sức hành động giúp vượt trở ngại lớn. Đối nghịch với vận động này là thu hẹp vào tông đảng, tranh giành người cùng mình và đối đầu dai dẳng. Không phải càng đông/càng thống nhất càng tốt. Cửu Tứ có thể sửa sai, Cửu Ngũ chỉ gặp nhau sau trở ngại lớn; Thượng Cửu tránh tranh chấp nhưng chí chưa thành. Không mặc định một chuỗi bắt buộc.",
+    "timeAndPosition": "Ly dưới/Càn trên; Lục Nhị âm duy nhất, đắc trung đắc chính, chính ứng Cửu Ngũ dương trung chính. Vương/Khổng phân biệt chủ quẻ Lục Nhị và năng lực đại đồng do Càn thực thi; Trình/Chu nhấn mạnh Nhị tuy trung chính lại giới hạn bởi ứng riêng nên lận. Sơ Cửu chưa có hệ thuộc riêng, đồng ngoài cửa; Tam dương cương bất trung kề Nhị, giữa Nhị–Ngũ, muốn đoạt sự gắn kết; Tứ dương ở vị âm có khả năng phản tỉnh; Ngũ chính ứng Nhị nhưng cách trở bởi Tam/Tứ. Thượng ngoài cùng, không ứng, nên không bị cuốn vào tranh chấp nhưng khó có người cùng chí. Đại Tượng lấy tính lửa bốc lên trời; Trình/Chu giải việc nhận biết khác biệt để có cái chung.",
+    "limits": "Quái từ lợi vượt gian khó khi cách đồng hợp chính; không bảo đảm chiến thắng hay đồng ý với mọi người. Sơ vô cữu, Nhị lận (hẹp hòi/đáng tiếc, không đại hung); Tam bế tắc kéo dài, không có chữ hung; Tứ cát vì biết trở lại phép tắc, không phải nhờ tấn công; Ngũ trước buồn khổ sau vui, cần sức đáng kể vượt cản trở, không khuyên cưỡng ép; Thượng vô hối nhưng chí chưa đạt. Việc hợp nhau không xóa nhu cầu phân biệt đúng sai.",
+    "uncertainty": "宗: tông tộc/nhóm thân cận (Khổng) hay tông đảng và hệ ứng riêng (Trình/Chu), không áp án cho mọi gắn kết gia đình. 庸/墉 là dị tự ghi tại bản Kinh; hiểu tường ngăn. Tam: ba năm là hình ảnh kéo dài, không định lịch, không phán hung khi chưa phát động (Trình). Tứ: Vương/Khổng giải không thắng vì tranh đoạt trái nghĩa rồi hồi phục phép tắc; Trình/Chu nhấn đủ sức nhưng nhận ra việc tấn công không chính đáng nên không công, đối tượng tranh chấp trong mô hình hào cũng khác (Khổng chủ yếu tranh Tam, Trình gần Ngũ). Ngũ: Kinh nêu đại sư thắng mới gặp; Vương/Khổng vừa nhận đúng thẳng vừa chỉ hạn chế không khiến người tự đến nên phải dùng lực; Trình không xem đó là mẫu người đứng đầu đại đồng, đọc là hai người cùng lòng bị cách trở; Chu nói có chung lẽ phải nhưng cản trở mạnh. Không diễn giải thành tự động thắng hoặc cho phép sử dụng bạo lực. Thượng: Vương/Khổng giải xa nội tranh; Trình/Chu nhấn không có người cùng chí, Chu phân biệt vùng ven 郊 chưa phải đồng rộng 野. Giữ cả vô hối và chí chưa được."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tiêu đề đời thường, đồng chí hướng trong khác biệt đúng trục nghĩa, không đồng hóa.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "ZI",
+        "HI"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Ảnh trời ở trên và lửa bốc lên đã đúng Đại Tượng; không cần kỹ thuật cấu tạo.",
+      "anchorIds": [
+        "ZI",
+        "WI",
+        "HI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Giữ quan hệ cùng hướng của trời/lửa, bổ sung việc biết đồng/dị và phân biệt đúng sai, vốn thiếu trong original.",
+      "anchorIds": [
+        "ZI",
+        "WI",
+        "HI",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original đúng về mở rộng hợp tác nhưng bỏ lợi vượt khó lớn, điều chính đáng và hai năng lực sáng–mạnh; bổ sung theo Kinh/Thoán.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "W0",
+        "H0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Giữ nguy cơ phe nhóm và việc không xóa khác biệt; bổ sung hậu quả bênh người mình bất kể đúng sai, biến người khác thành đối thủ.",
+      "anchorIds": [
+        "J2",
+        "J3",
+        "Z2",
+        "W6",
+        "C0",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Câu kết dùng độc lập, phân biệt đồng hành và đồng nhất; mục đích chính đáng thể hiện giới hạn.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "HI",
+        "CI"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Hình ảnh mở cửa gần gũi trực tiếp thể hiện việc kết giao ngoài nhóm riêng.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Original đưa nghi ngờ 'tin tưởng thiếu suy xét' vốn không phải trung tâm Sơ; phục hồi không hệ thuộc riêng, vô cữu và sự công bằng.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "H1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Bỏ từ đồng đạo, nêu phạm vi hẹp của phe nhóm bằng câu trực tiếp.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "H2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thu vào tổ chức và người tài; Nhị nói sự ràng buộc riêng, lận dù có mối gắn kết thật. Mở ra đời sống phổ quát, không kết tội tình thân.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "H2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Không chỉ nghi kỵ chung chung; hào nói tranh giành và bế tắc trước đối thủ mạnh.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bổ sung ý đồ giành người về phía mình, tương quan bất lợi và bế tắc lâu dài; không dự báo thời lượng theo lịch hoặc phán hung.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "H3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Tiêu đề tượng trưng ý dừng đúng lúc; không đồng nghĩa với sự bất lực kéo dài của Tam.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "H4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Original quy thành cân nhắc lời lỗ và không nêu lý do đạo nghĩa/hồi sửa. Bổ sung ngay cả khi đủ sức, hoặc bị bế tắc, nhận sai và quay lại điều đúng mới là cát.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "H4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Đúng trục cách trở rồi gặp nhau, không giản lược thành khác biệt ý kiến.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "H5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original có chia cách nhưng đánh đồng với hiểu lầm/khác biệt; phục hồi nỗi đau, thực sự cùng lòng, lực cản mạnh và điều kiện vượt qua mới có thể gặp, không biến lời cổ thành chỉ dẫn bạo lực.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "H5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Original coi là một chủ trương hòa hợp không cưỡng cầu; Thượng nói ở ngoài tranh chấp và không đạt chí.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "H6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Bổ sung giới hạn chí chưa đạt và vô hối; không biến xa cách thành thành tựu hay sự hòa hợp đã có.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "H6",
+        "C6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "1 · Ra khỏi cửa, gặp người không thiên vị, không hệ thuộc riêng; vô cữu có căn cứ. Không biến thành lời tin người mù quáng."
+    },
+    {
+      "position": 2,
+      "observation": "2 · Mối gắn kết riêng có thể thật nhưng chỉ giới hạn trong nhóm mình thì lận. Không kết luận mọi quan hệ thân thiết là sai."
+    },
+    {
+      "position": 3,
+      "observation": "3 · Tranh giành, đối phương mạnh, mắc kẹt lâu dài; khác bế tắc của Tứ vì Tam còn chưa nhận ra/sửa điều sai. Ba năm không dùng như thời hạn dự báo."
+    },
+    {
+      "position": 4,
+      "observation": "4 · Đã gần đối đầu nhưng trở về lẽ phải; tốt do dừng hoặc sửa sai, không do thắng đối thủ. Phân biệt với Tam và Ngũ."
+    },
+    {
+      "position": 5,
+      "observation": "5 · Thật lòng cùng chí mà cách trở, đau khổ rồi khả năng gặp lại sau vượt trở ngại lớn; không hứa thắng hoặc khuyên dùng sức ép."
+    },
+    {
+      "position": 6,
+      "observation": "6 · Đứng ngoài tranh giành, vô hối; vẫn thiếu người cùng chí, chí chưa đạt; không đồng nhất vị trí ngoại vi với đại đồng ở quái từ."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu 18 trường với 5 witness records thuộc 3 lớp và từng hào: sửa core để giữ lợi vượt khó và điều chính; Sơ thêm vô cữu; Nhị giảm nghĩa nghề nghiệp; Tam thêm tranh giành và bế tắc kéo dài, không phán hung; Tứ chuyển từ cân bằng lời lỗ sang biết sửa việc trái nghĩa theo cả hai lối chú; Ngũ phục hồi sức cản mạnh, đau trước vui sau, tránh khẳng định chắc chắn/khuyến khích cưỡng chế; Thượng thêm chí chưa đạt, vô hối. So lại Đại Tượng, biểu tượng phân biệt đồng/dị, giữ thuật ngữ và dị giải trong meaning. Không thêm biệt từ (original không có).",
+    "editorial": "Đọc trực tiếp từng trường riêng và toàn bộ, L1 PASS: Nhị thay ‘tình đồng đạo’ bằng ‘người cùng phe’, Sơ/Tứ từ quen thuộc; L2 PASS: không chữ Hán/chú giải/kỹ thuật trong 18 trường; L3 PASS: core giữ lợi vượt khó nếu mục đích đúng, Tứ cát nhờ nhận sai và Thượng chưa đạt chí; L4 PASS: bỏ các câu trùng ý Tam, bỏ ví dụ công việc ở Tứ, giữ tiêu đề và distilledWisdom gốc có giá trị; L5 PASS: mỗi hào có tình thế riêng, không cam kết kết quả. Đối chiếu cụ thể editorial.coreMeaning (thêm điều chính đáng/vượt khó lớn), lineReadings.3.interpretation (lợi ích cạnh tranh → nhận ra trái lẽ và sửa), lineReadings.5.interpretation (hòa hợp chung → không hối nhưng chí chưa đạt); editorial.distilledWisdom keep. Xem review-log/13.md. Đọc bằng mắt; không có xác minh đọc thành tiếng bằng âm thanh. Lượt rà bản nháp đã thay ‘những thứ khác nhau’ bằng ‘sự hòa hợp giữa những điều vốn khác nhau’, Sơ ‘là điều không có gì đáng trách’ bằng ‘Kết giao như vậy không có gì đáng trách’, Nhị ‘hợp với’ bằng ‘đứng về phía’, Tam làm rõ âm thầm tính chuyện đối đầu và dè chừng, Tứ sửa câu kết cho tự nhiên; kiểm lại các anchors ZI/J1/Z1/J2/J3/Z3/J4/Z4 sau sửa."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 13,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Đọc riêng quái từ và core: cởi mở ngoài nhóm riêng, cùng điều chính đáng để có sức qua khó; shadow giúp nhận diện thiên vị. Không thêm lời hào nào, không mặc định có đối thủ hoặc chắc chắn được kết quả."
+    },
+    {
+      "kind": "main",
+      "main": 13,
+      "changingPositions": [
+        3,
+        4
+      ],
+      "emerging": 42,
+      "observation": "101111 → 100011 (Ích) khi đảo hào 3 và 4. Core vẫn cho tình thế Đồng Nhân, không bị suy giảm thành tranh giành dù Tam/Tứ đang động; Tam là bế tắc, Tứ là sửa sai, chỉ đặt quẻ 42 ở vai xu hướng, không tự tổng hợp."
+    },
+    {
+      "kind": "changing-line",
+      "main": 13,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 37,
+      "observation": "101111 → 101011 (Gia Nhân). Hào Tứ dùng độc lập: nếu nhận ra đối đầu sai và dừng/sửa thì có thể chuyển tốt; không suy ra tất cả sáu hào, không kết luận gia đạo hoặc thành công vì quẻ đến."
+    },
+    {
+      "kind": "emerging",
+      "main": 33,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 13,
+      "observation": "001111 (Độn) → 101111 (Đồng Nhân) khi đảo hào 1. Đồng Nhân ở vai xu hướng nêu khả năng gặp gỡ ngoài phạm vi thiên vị theo điều chính đáng; không khẳng định người cụ thể sẽ quay lại hay đại đồng chắc chắn hình thành."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

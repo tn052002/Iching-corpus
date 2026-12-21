@@ -1,0 +1,61 @@
+{
+  "number": 13,
+  "name": "Thiên Hỏa Đồng Nhân",
+  "shortName": "Đồng Nhân",
+  "chineseName": "同人",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi những con người khác biệt cùng chung chí hướng",
+    "artwork": "13.webp",
+    "naturalImage": "Trời rộng lớn phía trên, ngọn lửa bốc lên từ mặt đất.",
+    "symbolicInterpretation": "Ngọn lửa bốc lên hướng về bầu trời rộng lớn. Hình ảnh ấy gợi sự hòa hợp giữa những điều vốn khác nhau. Để tìm được điểm chung, cần hiểu rõ những khác biệt và phân biệt điều đúng với điều sai.",
+    "coreMeaning": "Khi con người vượt khỏi lợi ích riêng và những nhóm quen thuộc để cùng theo đuổi điều chính đáng, họ có thể tạo nên sức mạnh đủ để vượt qua khó khăn lớn. Sự đồng lòng ấy cần cả sự sáng suốt để nhận ra điều đúng lẫn sự vững vàng khi hành động.",
+    "shadow": "Đồng lòng không có nghĩa là xóa bỏ khác biệt. Khi vì thân quen mà bênh vực nhau bất kể đúng sai, sự đoàn kết dễ trở thành phe nhóm và đẩy những người lẽ ra có thể hợp tác vào thế đối đầu.",
+    "distilledWisdom": "Đồng lòng không phải là tất cả cùng nghĩ một điều, mà là có thể cùng hành động vì điều chính đáng dù mỗi người nhìn cuộc đời từ một vị trí khác nhau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Mở cửa để gặp gỡ",
+      "interpretation": "Khi bắt đầu kết giao, hãy bước ra khỏi vòng quen thuộc và đối xử công bằng với người khác, không thiên vị vì thân quen. Kết giao như vậy không có gì đáng trách."
+    },
+    {
+      "position": 2,
+      "title": "Đừng chỉ đồng lòng với người cùng phe",
+      "interpretation": "Có những mối gắn bó rất thật, nhưng nếu chỉ biết đứng về phía người thân cận và gạt người ngoài sang một bên, sự đồng lòng sẽ trở nên hẹp hòi. Điều đáng tiếc là ta có thể vì tình riêng mà đánh mất cơ hội cùng làm điều đúng đắn với nhiều người hơn."
+    },
+    {
+      "position": 3,
+      "title": "Mắc kẹt trong sự tranh giành",
+      "interpretation": "Khi muốn kéo người khác về phía mình bằng cách tranh giành, ta dễ âm thầm tính chuyện đối đầu. Nếu đối phương mạnh và việc mình làm không có lý lẽ vững chắc, ta có thể mất rất nhiều thời gian dè chừng mà vẫn không tiến được bước nào."
+    },
+    {
+      "position": 4,
+      "title": "Biết dừng trước xung đột",
+      "interpretation": "Xung đột đã đến gần, nhưng có sức đối đầu không có nghĩa là mình có lý. Nếu nhận ra điều mình định làm là sai và biết dừng lại, hoặc sau khi gặp trở ngại biết sửa cách hành xử, tình thế có thể chuyển theo hướng tốt hơn."
+    },
+    {
+      "position": 5,
+      "title": "Vượt qua chia cách để gặp nhau",
+      "interpretation": "Có những người thật lòng cùng chí hướng nhưng bị ngăn cách đến mức đau khổ. Sự ngay thẳng và điều đúng đắn họ cùng theo đuổi giúp họ giữ được lòng tin ở nhau; chỉ khi có đủ sức vượt qua trở ngại lớn, họ mới có thể gặp lại nhau và tìm thấy niềm vui."
+    },
+    {
+      "position": 6,
+      "title": "Đứng ngoài cuộc tranh giành",
+      "interpretation": "Đứng ngoài những cuộc tranh giành có thể giúp mình không phải hối tiếc vì đã bị cuốn vào đó. Nhưng không vướng xung đột cũng chưa có nghĩa là đã tìm được người cùng chí hướng. Điều mong muốn có thể vẫn chưa thành."
+    }
+  ],
+  "source": {
+    "file": "13-thien-hoa-dong-nhan.md",
+    "sha256": "980753d3d77c741a6371e17307bb11081023ae6c6acc8b066b9aca3e2c216e09"
+  }
+}
