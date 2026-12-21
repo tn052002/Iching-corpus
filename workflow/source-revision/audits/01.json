@@ -1,0 +1,418 @@
+{
+  "number": 1,
+  "sourceFile": "01-thuan-can.json",
+  "witnesses": [
+    {
+      "id": "w-qian-jing",
+      "title": "Chu Dịch · Càn — quái từ, hào từ và Dụng Cửu",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E4%B9%BE",
+      "accessed": "2026-12-20; đọc trực tiếp toàn bộ quái từ, sáu hào và Dụng Cửu"
+    },
+    {
+      "id": "w-qian-zhuan",
+      "title": "Chu Dịch · Càn — Thoán và Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E4%B9%BE",
+      "accessed": "2026-12-20; đọc trực tiếp Thoán, Đại Tượng, Tiểu Tượng"
+    },
+    {
+      "id": "w-wenyan",
+      "title": "Chu Dịch · Văn Ngôn — phần Càn",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80",
+      "accessed": "2026-12-20; đọc trực tiếp các đoạn giải bốn đức, sáu hào và Dụng Cửu"
+    },
+    {
+      "id": "w-hengqu",
+      "title": "Trương Tải · Hoành Cừ Dịch Thuyết · Thượng kinh · Càn",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E6%A9%AB%E6%B8%A0%E6%98%93%E8%AA%AA/%E4%B8%8A%E7%B6%93",
+      "accessed": "2026-12-20; đọc trực tiếp mục Càn, nhất là thời/vị và sự khác nhau giữa Cửu Nhị với Cửu Ngũ"
+    },
+    {
+      "id": "w-zhengyi",
+      "title": "Chu Dịch Chính Nghĩa · 01 Càn",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%E6%AD%A3%E7%BE%A9/01%E4%B9%BE",
+      "accessed": "2026-12-20; đọc trực tiếp phần đầu mục Càn để kiểm nghĩa kiện và tượng trời"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "a-guaci",
+      "witnessId": "w-qian-jing",
+      "locator": "Quái từ",
+      "gloss": "乾：元亨，利貞 — Càn có sức khởi đầu và hanh thông; điều lợi gắn với chính bền."
+    },
+    {
+      "id": "a-line1",
+      "witnessId": "w-qian-jing",
+      "locator": "Sơ Cửu",
+      "gloss": "潛龍勿用 — rồng ẩn, chưa nên dùng; năng lực chưa đến thời thi triển."
+    },
+    {
+      "id": "a-line2",
+      "witnessId": "w-qian-jing",
+      "locator": "Cửu Nhị",
+      "gloss": "見龍在田，利見大人 — rồng hiện nơi ruộng, lợi gặp đại nhân."
+    },
+    {
+      "id": "a-line3",
+      "witnessId": "w-qian-jing",
+      "locator": "Cửu Tam",
+      "gloss": "終日乾乾，夕惕若；厲，无咎 — suốt ngày cương kiện, tối vẫn cảnh tỉnh; có nguy nhưng nhờ vậy tránh lỗi."
+    },
+    {
+      "id": "a-line4",
+      "witnessId": "w-qian-jing",
+      "locator": "Cửu Tứ",
+      "gloss": "或躍在淵，无咎 — chữ hoặc giữ khả năng tiến hay không tiến; vẫn ở vực, vô cữu."
+    },
+    {
+      "id": "a-line5",
+      "witnessId": "w-qian-jing",
+      "locator": "Cửu Ngũ",
+      "gloss": "飛龍在天，利見大人 — rồng bay trên trời, lợi gặp đại nhân."
+    },
+    {
+      "id": "a-line6",
+      "witnessId": "w-qian-jing",
+      "locator": "Thượng Cửu",
+      "gloss": "亢龍有悔 — rồng lên quá cao thì có hối."
+    },
+    {
+      "id": "a-yong9",
+      "witnessId": "w-qian-jing",
+      "locator": "Dụng Cửu",
+      "gloss": "見群龍无首，吉 — thấy đàn rồng không lấy ai làm đầu thì cát."
+    },
+    {
+      "id": "a-tuan",
+      "witnessId": "w-qian-zhuan",
+      "locator": "Thoán truyện",
+      "gloss": "乾元 khiến vạn vật nhờ đó bắt đầu; mây đi mưa xuống, vật thành hình; sáu vị thành theo thời, biến hóa khiến mỗi vật chính tính mệnh."
+    },
+    {
+      "id": "a-daxiang",
+      "witnessId": "w-qian-zhuan",
+      "locator": "Đại Tượng",
+      "gloss": "天行健，君子以自強不息 — trời vận hành mạnh mẽ; quân tử tự cường không ngừng."
+    },
+    {
+      "id": "a-xiaoxiang",
+      "witnessId": "w-qian-zhuan",
+      "locator": "Tiểu Tượng sáu hào và Dụng Cửu",
+      "gloss": "Hào đầu vì dương ở dưới; hào nhị đức lan rộng; hào tam trở lại theo đạo; hào tứ tiến thì vô cữu; hào ngũ đại nhân thành tựu; hào thượng đầy không thể lâu; thiên đức không thể đứng đầu."
+    },
+    {
+      "id": "a-wenyan-four",
+      "witnessId": "w-wenyan",
+      "locator": "Văn Ngôn, đoạn 元亨利貞",
+      "gloss": "Văn Ngôn triển khai 元亨利貞 thành bốn đức: trưởng của thiện, hội của đẹp, hòa của nghĩa và gốc của việc."
+    },
+    {
+      "id": "a-wenyan-1-4",
+      "witnessId": "w-wenyan",
+      "locator": "Văn Ngôn, các đoạn Sơ Cửu đến Cửu Tứ",
+      "gloss": "Sơ là long đức còn ẩn; Nhị là đức trung chính, lời việc thường ngày đáng tin; Tam tiến đức tu nghiệp mà cảnh tỉnh; Tứ tiến lui không cố định, cốt kịp thời và không tà."
+    },
+    {
+      "id": "a-wenyan-5-6",
+      "witnessId": "w-wenyan",
+      "locator": "Văn Ngôn, các đoạn Cửu Ngũ và Thượng Cửu",
+      "gloss": "Ngũ nói những gì đồng thanh đồng khí tìm đến nhau; Thượng là cao mà không vị, không dân, không người giúp, biết tiến mà không biết lui."
+    },
+    {
+      "id": "a-hengqu-time",
+      "witnessId": "w-hengqu",
+      "locator": "Mục Càn, lời giải Thoán và sáu hào",
+      "gloss": "Trương Tải nhấn sáu vị đều tùy thời mà tự chính; Tam, Tứ gặp thời nguy; Nhị có đức trung ở nội quái, Ngũ ở vị thiên đức nên không thể nhập hai hào làm một."
+    },
+    {
+      "id": "a-zhengyi-jian",
+      "witnessId": "w-zhengyi",
+      "locator": "Đầu mục 乾下乾上",
+      "gloss": "Chính Nghĩa giải Càn là tên của thể dụng, lấy kiện làm nghĩa, sáu hào dương tượng trời."
+    }
+  ],
+  "meaning": {
+    "nature": "Càn biểu thị sức kiện và sức khởi sinh: không phải ý chí cá nhân đơn thuần mà là động lực làm cho sự vật bắt đầu, lưu hành và thành hình. Lớp Truyện triển khai điều này thành tự cường và bốn đức.",
+    "movement": "Càn vận động liên tục nhưng không đồng nghĩa cứ tiến thẳng. Sáu hào cho thấy cùng một sức cương kiện phải đổi cách biểu hiện theo thời: ẩn, hiện, cảnh tỉnh, có thể tiến hoặc lui, thi triển, rồi tránh quá cực.",
+    "timeAndPosition": "Vị trí quyết định cách dùng sức. Sơ ở dưới nên ẩn; Nhị trung ở nội quái nên đức bắt đầu lan; Tam và Tứ ở khoảng chuyển tiếp nên nguy và chưa định; Ngũ trung chính ở ngôi cao nên đức và vị tương hợp; Thượng đến cực nên có hối. Đây là các tình thế phân biệt, không phải sáu bậc thành công tuyến tính bắt buộc.",
+    "limits": "元亨 không phải bảo đảm thành công vô điều kiện: 利貞 đặt điều lợi trong chính bền; Tam chỉ vô cữu khi cảnh tỉnh; Tứ vô cữu trong lựa chọn hợp thời và không tà; Thượng có hối khi cương đến cực; Dụng Cửu cát khi không tranh làm đầu.",
+    "uncertainty": "Cú pháp quái từ có lịch sử giải thích khác nhau: có thể đọc như lời chiêm cổ hoặc, theo Văn Ngôn, như bốn đức. Bản biên tập giữ cả hạt nhân khởi sinh/hanh thông và điều kiện chính bền, nhưng không tuyên bố lớp bốn đức là nghĩa duy nhất của câu kinh. “Đại nhân” không bị thu hẹp thành một chức danh hay người đỡ đầu cụ thể."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "rewrite",
+      "reason": "Tiêu đề cũ thu Càn về người biết tự cường; tiêu đề mới giữ sức sáng tạo, tính cương kiện và điều kiện đúng thời.",
+      "anchorIds": [
+        "a-tuan",
+        "a-daxiang",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "revise",
+      "reason": "Giữ hình tượng trời nhưng bổ sung trực tiếp chữ kiện và vận hành trong Đại Tượng.",
+      "anchorIds": [
+        "a-daxiang",
+        "a-zhengyi-jian"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ suy diễn ngày đêm, bốn mùa không nằm trong Đại Tượng; giải rõ hai Càn, tự cường và sự ứng thời.",
+      "anchorIds": [
+        "a-daxiang",
+        "a-tuan",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Bản cũ thiên về chủ động cá nhân và tự làm mới, thiếu sức khởi sinh, 利貞, thời và vị.",
+      "anchorIds": [
+        "a-guaci",
+        "a-tuan",
+        "a-wenyan-four",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Thay cảnh báo chung về làm việc bằng giới hạn nội tại của Càn: quá cực, không biết lui và tranh đứng đầu.",
+      "anchorIds": [
+        "a-line6",
+        "a-yong9",
+        "a-wenyan-5-6",
+        "a-xiaoxiang"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Kết tinh đồng thời tự cường, ứng thời và chính bền, thay cho câu tổng quát về sức mạnh.",
+      "anchorIds": [
+        "a-guaci",
+        "a-daxiang",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "rewrite",
+      "reason": "Khôi phục trực tiếp ảnh tượng rồng ẩn và mệnh đề chưa dùng.",
+      "anchorIds": [
+        "a-line1",
+        "a-wenyan-1-4"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ ví dụ người mới vào nghề; nhấn năng lực có thật nhưng chưa gặp thời, giữ đức không chạy theo danh.",
+      "anchorIds": [
+        "a-line1",
+        "a-wenyan-1-4",
+        "a-xiaoxiang"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Khôi phục rồng hiện nơi đồng nội thay cho thông điệp học hỏi chung.",
+      "anchorIds": [
+        "a-line2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ biến lợi gặp đại nhân thành cần người chỉ dạy; bản mới giữ đức xuất hiện, lan rộng và phân biệt Nhị với Ngũ.",
+      "anchorIds": [
+        "a-line2",
+        "a-wenyan-1-4",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "revise",
+      "reason": "Giữ nỗ lực và tự xét nhưng đưa chữ cương kiện/cảnh tỉnh lên tiêu đề.",
+      "anchorIds": [
+        "a-line3",
+        "a-wenyan-1-4"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Nêu đúng vị trí nguy, điều kiện cảnh tỉnh mới vô cữu và bỏ câu kết rời rạc.",
+      "anchorIds": [
+        "a-line3",
+        "a-wenyan-1-4",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Tiêu đề cũ ép hào thành bước chuyển lớn; bản mới giữ chữ hoặc và hình tượng vực.",
+      "anchorIds": [
+        "a-line4",
+        "a-wenyan-1-4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục tính chưa quyết, khả năng tiến/lui và điều kiện không tà, đúng thời.",
+      "anchorIds": [
+        "a-line4",
+        "a-wenyan-1-4",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Khôi phục ảnh tượng rồng bay trên trời thay cho khung quyền lực hiện đại.",
+      "anchorIds": [
+        "a-line5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Mở nghĩa từ quyền lực sang đức-vị đúng thời và sự tương ứng giữa những người đồng đức.",
+      "anchorIds": [
+        "a-line5",
+        "a-wenyan-5-6",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Khôi phục trực tiếp rồng quá cao và hệ quả có hối.",
+      "anchorIds": [
+        "a-line6",
+        "a-xiaoxiang"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ có ý lui nhưng thiếu cấu trúc cao-không-vị và câu cuối dang dở; bản mới giữ cảnh báo quá cực.",
+      "anchorIds": [
+        "a-line6",
+        "a-wenyan-5-6",
+        "a-xiaoxiang"
+      ]
+    },
+    {
+      "path": "specialReading.title",
+      "decision": "rewrite",
+      "reason": "Đưa nguyên ảnh tượng đàn rồng không đầu lên tiêu đề, không chỉ diễn giải thành khiêm nhường cá nhân.",
+      "anchorIds": [
+        "a-yong9",
+        "a-xiaoxiang"
+      ]
+    },
+    {
+      "path": "specialReading.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ điều kiện sáu hào dương cùng biến, ý không tranh thủ lĩnh và nói rõ đây không phải hào thứ bảy.",
+      "anchorIds": [
+        "a-yong9",
+        "a-xiaoxiang",
+        "a-hengqu-time"
+      ]
+    },
+    {
+      "path": "specialReading.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Kết tinh cương biết biến và không đứng đầu, sát Dụng Cửu hơn câu tạo giá trị chung chung.",
+      "anchorIds": [
+        "a-yong9",
+        "a-xiaoxiang"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Đã giữ riêng năng lực còn ẩn và mệnh lệnh chưa dùng; không biến thành thiếu năng lực hay người mới vào nghề."
+    },
+    {
+      "position": 2,
+      "observation": "Đã giữ đức hiện ra ở đồng nội, lan tới người khác và lợi gặp đại nhân; chưa gán ngôi chủ trị."
+    },
+    {
+      "position": 3,
+      "observation": "Đã giữ cả ba vế: cương kiện suốt ngày, tối cảnh tỉnh, có nguy nên nhờ cảnh tỉnh mới vô cữu."
+    },
+    {
+      "position": 4,
+      "observation": "Đã bảo toàn chữ hoặc và vực: tiến/lui chưa định, không biến thành lời bắt buộc phải nhảy."
+    },
+    {
+      "position": 5,
+      "observation": "Đã phân biệt với Cửu Nhị bằng đức-vị ở tầm thiên đức và sự tương ứng của người đồng đức."
+    },
+    {
+      "position": 6,
+      "observation": "Đã giữ quá cao, đầy khó bền và có hối; không suy thành mọi thành công đều xấu."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu từng câu với quái/hào từ, Thoán, Tượng, Văn Ngôn và Trương Tải. Đã loại khung nghề nghiệp ở Sơ, khung cố vấn ở Nhị, bước nhảy bắt buộc ở Tứ và quyền lực thuần túy ở Ngũ. Đã bổ sung điều kiện nguy-vô cữu ở Tam, quá cực-có hối ở Thượng và ảnh tượng riêng của Dụng Cửu. Không còn câu nào tuyên bố kết quả chắc chắn hoặc biến sáu hào thành thang thành công.",
+    "editorial": "Đọc lại như văn bản TOKA: đã bỏ các câu kết rời rạc ở Nhị, Tam, Thượng; giảm lặp ý tiến bộ; làm cho core, shadow và wisdom lần lượt nói bản chất, độ lệch và nguyên tắc kết tinh. Sáu tiêu đề nay có ảnh tượng/tình thế riêng, hai hào lợi gặp đại nhân không còn trùng nhau. Dụng Cửu được tách rõ khỏi sáu hào."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 1,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Khi Càn là quẻ tĩnh, dùng core để nói sức khởi sinh/cương kiện có điều kiện đúng thời và chính bền; không tự thêm một hào, quẻ biến hay lời hứa thành công."
+    },
+    {
+      "kind": "main",
+      "main": 1,
+      "changingPositions": [
+        1,
+        3
+      ],
+      "emerging": 6,
+      "observation": "Khi Càn là quẻ chính và hào 1, 3 biến thành quẻ 06 Tụng, core vẫn đứng độc lập làm nền; phần hào mới chỉ ra hai tín hiệu ẩn mình và cảnh tỉnh, không thay thế phép tổng hợp quẻ biến."
+    },
+    {
+      "kind": "changing-line",
+      "main": 1,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 9,
+      "observation": "Khi riêng Cửu Tứ biến, lời hào cung cấp tín hiệu độc lập về thế có thể tiến hoặc lui ở nơi vực; không biến nó thành phán quyết chắc chắn cho toàn bộ tình huống. Đảo hào 4 từ dưới lên tạo quẻ 09 Tiểu Súc."
+    },
+    {
+      "kind": "emerging",
+      "main": 44,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 1,
+      "observation": "Khi Thiên Phong Cấu đổi hào đầu để thành Càn, văn Càn chỉ mô tả xu hướng tiến tới sức cương kiện/sáng tạo; không cam kết kết cục thành công và không lấn át nghĩa quẻ chính."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
+
