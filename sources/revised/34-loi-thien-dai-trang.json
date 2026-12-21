@@ -1,0 +1,61 @@
+{
+  "number": 34,
+  "name": "Lôi Thiên Đại Tráng",
+  "shortName": "Đại Tráng",
+  "chineseName": "大壯",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi sức mạnh cần biết giới hạn",
+    "artwork": "34.webp",
+    "naturalImage": "Sấm vang trên trời, sức mạnh phát triển đến mức lớn lao.",
+    "symbolicInterpretation": "Tiếng sấm vang trên trời gợi sức mạnh đã đủ lớn để tạo ra chuyển động rõ rệt. Người thực sự có bản lĩnh cũng cần đủ quyết tâm để ngăn chính mình làm những điều sai trái.",
+    "coreMeaning": "Sức mạnh đang lớn lên và đã có thể chuyển thành hành động. Đây là lúc có thể làm được nhiều hơn, miễn là vẫn giữ vững điều đúng đắn, không vì có ưu thế mà lấn ép người khác.",
+    "shadow": "Khi có đủ sức làm một việc, ta dễ quên hỏi liệu việc đó có nên làm hay không. Sức mạnh thiếu giới hạn có thể trở thành nguyên nhân của tổn thất.",
+    "distilledWisdom": "Sức mạnh trưởng thành không nằm ở việc có thể vượt qua mọi giới hạn, mà ở khả năng tự giữ mình trong những giới hạn chính đáng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng vội dùng sức khi chưa đúng thời",
+      "interpretation": "Sức mạnh đã có, nhưng vị trí và hoàn cảnh hiện tại chưa cho phép tiến xa. Nếu cứ dùng sức để lấn tới, nguy cơ gặp thất bại và rơi vào bế tắc rất rõ. Đừng vội biến khả năng của mình thành lý do phải hành động ngay."
+    },
+    {
+      "position": 2,
+      "title": "Giữ sức mạnh ở mức vừa phải",
+      "interpretation": "Lúc có đủ sức, không nhất thiết phải tiến thêm. Giữ chừng mực, không tự cho mình hơn người và tiếp tục làm điều đúng đắn là cách có lợi trong tình thế này."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để sức mạnh biến thành liều lĩnh",
+      "interpretation": "Người chỉ tin vào sức mạnh muốn phá mọi trở ngại bằng lực. Ngay cả người có ý tốt cũng có thể quá tự tin, coi thường chướng ngại và tự đẩy mình vào nguy hiểm. Như con dê húc hàng rào rồi mắc sừng, càng cố dùng sức ở đây càng dễ tự làm mình khốn đốn."
+    },
+    {
+      "position": 4,
+      "title": "Sức mạnh đúng hướng có thể mở đường",
+      "interpretation": "Hàng rào đã mở, chiếc xe lớn cũng đủ chắc để đi tiếp. Khi vẫn biết chừng mực và giữ điều đúng đắn, ta có thể tiến thuận lợi mà không còn phải hối tiếc."
+    },
+    {
+      "position": 5,
+      "title": "Không nhất thiết phải giữ thế mạnh",
+      "interpretation": "Có lúc vị thế không còn thích hợp để giữ sự cứng rắn như trước. Mất đi một phần sức mạnh hoặc chủ động nhường bớt khi chưa bị dồn vào thế khó không nhất thiết là điều phải hối tiếc. Không phải lúc nào giữ phần hơn cũng là cách xử lý đúng."
+    },
+    {
+      "position": 6,
+      "title": "Khi càng húc mạnh càng mắc kẹt",
+      "interpretation": "Đã dùng sức đến mức không tiến được mà cũng không lùi được. Trong tình thế này, cố tiến hay cố lùi đều không đem lại lợi ích. Chỉ khi thừa nhận việc đang thực sự khó, bình tĩnh xem xét kỹ và kiên nhẫn xử lý từng vướng mắc, ta mới có cơ hội thoát khỏi bế tắc."
+    }
+  ],
+  "source": {
+    "file": "34-loi-thien-dai-trang.md",
+    "sha256": "95d2e44f2afe6832a5e0f8c41eebc93bad602ea27a72bba76178631c33cc6d03"
+  }
+}
