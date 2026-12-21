@@ -1,0 +1,551 @@
+{
+  "number": 19,
+  "sourceFile": "19-dia-trach-lam.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch · Lâm (周易/臨), Kinh",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/臨",
+      "accessed": "2026-12-21 UTC (2026-12-20 tại America/Los_Angeles); mở trực tiếp trang văn bản Hán trên Wikisource, đọc đoạn ghi ở locator."
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch · Lâm, Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/臨",
+      "accessed": "2026-12-21 UTC (2026-12-20 tại America/Los_Angeles); mở trực tiếp trang văn bản Hán trên Wikisource, đọc đoạn ghi ở locator."
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa · quyển 3 Lâm, chú Vương Bật và sớ Khổng Dĩnh Đạt",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易正義/03臨",
+      "accessed": "2026-12-21 UTC (2026-12-20 tại America/Los_Angeles); mở trực tiếp trang văn bản Hán trên Wikisource, đọc đoạn ghi ở locator."
+    },
+    {
+      "id": "C",
+      "title": "Y Xuyên Dịch Truyện · quyển 2, Lâm · Trình Di (bản Tứ Khố Toàn Thư)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/伊川易傳_(四庫全書本)/卷2",
+      "accessed": "2026-12-21 UTC (2026-12-20 tại America/Los_Angeles); mở trực tiếp trang văn bản Hán trên Wikisource, đọc đoạn ghi ở locator."
+    },
+    {
+      "id": "B",
+      "title": "Chu Hy · Bản Nghĩa, hai đoạn được ghi rõ 本義 tại Lâm trong Chu Dịch Truyền Nghĩa Hợp Đính, quyển 04 (Tứ Khố)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義合訂_(四庫全書本)/卷04",
+      "accessed": "2026-12-21 UTC (2026-12-20 tại America/Los_Angeles); mở trực tiếp trang văn bản Hán trên Wikisource, đọc đoạn ghi ở locator."
+    },
+    {
+      "id": "H",
+      "title": "Chu Dịch Truyền Nghĩa Hợp Đính · quyển 04, Lâm, lời khảo 謹按 của người biên tập",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義合訂_(四庫全書本)/卷04",
+      "accessed": "2026-12-21 UTC (2026-12-20 tại America/Los_Angeles); mở trực tiếp trang văn bản Hán trên Wikisource, đọc đoạn ghi ở locator."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Lâm, quái từ (dòng 121)",
+      "gloss": "元亨利貞: triển vọng hanh thông lớn kèm điều kiện giữ điều đúng; đến 八月 thì có hung, báo thời thuận có thể đảo chiều."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu (dòng 122)",
+      "gloss": "咸臨，貞吉: tiếp cận có cảm thông/đáp ứng, giữ điều đúng thì tốt."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu Nhị (dòng 123)",
+      "gloss": "咸臨，吉无不利: hiện có thế tiếp cận thuận và làm việc có lợi, mạnh hơn lời Sơ."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục Tam (dòng 124)",
+      "gloss": "甘臨，无攸利。既憂之，无咎: lấy ngọt ngào mà tiếp cận thì không lợi; biết lo về việc đó thì tránh lỗi."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục Tứ (dòng 125)",
+      "gloss": "至臨，无咎: đến gần hết lòng, đúng với vai trò thì không lỗi (điều kiện sáng tỏ nhờ Tiểu Tượng)."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục Ngũ (dòng 126)",
+      "gloss": "知臨，大君之宜，吉: biết cách dẫn dắt, thích hợp người có trách nhiệm lớn, tốt."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Lục (dòng 127)",
+      "gloss": "敦臨，吉无咎: đến gần với sự chân hậu, dày dặn; tốt và không lỗi."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán, nửa đầu (dòng 129)",
+      "gloss": "剛浸而長: sức cương lớn dần; vui hòa và thuận, cương ở giữa có đáp ứng, nên hanh thông lớn theo điều đúng."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Thoán, nửa cuối (dòng 129)",
+      "gloss": "消不久也: thế đang tăng rồi sẽ suy, lời cảnh báo không xa."
+    },
+    {
+      "id": "TA",
+      "witnessId": "T",
+      "locator": "Đại Tượng (dòng 132)",
+      "gloss": "澤上有地: đất ở trên đầm, sát bên đầm. Quân tử không ngừng quan tâm dạy dỗ, rộng lòng dung chứa và bảo vệ dân chúng."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ (dòng 133)",
+      "gloss": "志行正也: ý chí thi hành điều đúng là cơ sở của tốt lành."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Nhị (dòng 134)",
+      "gloss": "未順命也: không chỉ thuận theo mệnh lệnh; các chú giải phân biệt cách hiểu 未 và 命."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tam (dòng 135)",
+      "gloss": "位不當也; 咎不長也: vị trí không thích hợp với cách làm; khi biết lo thì sai sót không kéo dài."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tứ (dòng 136)",
+      "gloss": "位當也: không lỗi do ở vị trí thích hợp, làm đúng vai trò."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Ngũ (dòng 137)",
+      "gloss": "行中之謂也: hành xử thỏa đáng, không cực đoan là cách dẫn dắt đúng."
+    },
+    {
+      "id": "T7",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng (dòng 138)",
+      "gloss": "志在內也: tâm chí hướng về bên trong (hai hào dương ở dưới theo Chính Nghĩa và Trình Di), không cố giữ riêng mình ở trên."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Quái từ và Thoán (dòng 126–135)",
+      "gloss": "Theo sớ, 臨 có nghĩa lớn và trông nom bên dưới; hai dương đang lớn. Hưng thịnh không giữ được mãi; Khổng chọn đếm tám tháng từ Lâm (Kiến Sửu) đến Bĩ (Kiến Thân), nêu thêm các cách đếm khác."
+    },
+    {
+      "id": "WA",
+      "witnessId": "W",
+      "locator": "Đại Tượng (dòng 137–138)",
+      "gloss": "Không cậy thế uy để ép phục, mà có được thành tâm và hòa thuận; dạy không ngừng, dung nạp/bảo an không giới hạn."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Sơ Cửu chú/sớ (dòng 140–146)",
+      "gloss": "咸 hiểu là cảm và đáp ứng; Sơ có ứng với Tứ đúng vị, dùng sức mạnh để cảm hóa sự thuận, đúng chí thì tốt."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Cửu Nhị chú/sớ (dòng 148–153)",
+      "gloss": "Nhị và Ngũ có ứng nhưng cương nhu khác nhau; chỉ thuận mọi lệnh thì mất phẩm chất, đối nghịch hết lại mất cảm ứng. Xét sự việc mà đồng ý hay không, có thể can gián."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Lục Tam chú/sớ (dòng 155–161)",
+      "gloss": "甘 là nịnh hót bằng lời đẹp nhưng sai; không ích. Biết lo trước nguy cơ, sửa cách hành xử, lỗi không kéo dài."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Lục Tứ chú/sớ (dòng 163–168)",
+      "gloss": "Vị trí đúng, sẵn sàng đáp ứng người có sức ở dưới, không e ngại đà lớn lên của họ; không sai dù có chênh vị trí."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Lục Ngũ chú/sớ (dòng 170–176)",
+      "gloss": "Người ở vị trí cao biết tiếp nhận người mạnh có lễ, dùng người theo khả năng, không cản trở họ; có thể làm việc tốt nhờ biết trao trách nhiệm."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Thượng Lục chú/sớ (dòng 178–183)",
+      "gloss": "Ở cực Khôn mà chân hậu, chí giúp người hiền có năng lực (hai dương bên trong); đà mạnh tăng không hại sự chân hậu."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Lâm, quái từ và Thoán (dòng 604–637)",
+      "gloss": "Hai dương đang lớn, hòa thuận với sự chính đáng; khi thịnh đã phải nghĩ suy. Trình tính tám tháng từ Phục đến Độn, khác Khổng; biết phòng bị khi đang thuận có thể tránh nguy."
+    },
+    {
+      "id": "CA",
+      "witnessId": "C",
+      "locator": "Đại Tượng (dòng 638–643)",
+      "gloss": "Bờ đất tiếp giáp nước, chứa và bảo bọc; gần người thì hết lòng dạy dỗ, dung nạp và bảo vệ không giới hạn."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Sơ Cửu (dòng 644–654)",
+      "gloss": "Sơ đúng vị, gặp sự tin nhận/đáp ứng của Tứ nên thi hành được chí chính; 貞吉 phải hiểu tùy ngữ cảnh, ở đây lấy chính đáng làm trọng."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Cửu Nhị (dòng 655–667)",
+      "gloss": "Cương trung cảm ứng với Ngũ, được tin dùng hành chí. 未順命 không phải lợi do chiều lệnh, mà do chân thành, có năng lực và sự tương ứng."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Lục Tam (dòng 668–677)",
+      "gloss": "Không đúng vị, cố dùng ngọt ngào vì bất an trước hai dương; biết lo, khiêm nhường, giữ chính và thành thật tự sửa thì khỏi lỗi."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Lục Tứ (dòng 678–685)",
+      "gloss": "Ở ngay phía trên dưới, gần gũi; có trách nhiệm thích hợp, giữ đúng và tin dùng người hiền ở dưới (Sơ), nên không lỗi."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Lục Ngũ (dòng 686–697)",
+      "gloss": "Một người không thể biết hết mọi việc; biết dùng sự sáng suốt của người khác mới thực sự có trí. Ngũ tin và trao việc cho Nhị có năng lực; hành trung."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Thượng Lục (dòng 698–708)",
+      "gloss": "Địa vị cao mà biết theo người dưới giỏi, lấy điều tốt từ họ, dù không có chính ứng; sự chân hậu hoàn toàn, tốt và không lỗi; không suy ra quá cực ở hào này."
+    },
+    {
+      "id": "B1",
+      "witnessId": "B",
+      "locator": "Đoạn 本義 dưới Sơ (dòng 364 trong Hợp Đính)",
+      "gloss": "Hai dương cùng tiếp cận bốn âm (咸 theo nghĩa bao khắp), Sơ cương đúng vị nên có điều kiện 貞吉; khác cách giảng cảm ứng cá biệt."
+    },
+    {
+      "id": "B2",
+      "witnessId": "B",
+      "locator": "Đoạn 本義 dưới Nhị (dòng 367 trong Hợp Đính)",
+      "gloss": "Nhị cương ở giữa và có thế tiến lên, nên tốt và có lợi; đây là cách giảng riêng của Bản Nghĩa đã đọc."
+    },
+    {
+      "id": "H0",
+      "witnessId": "H",
+      "locator": "Đoạn 謹按 quái từ/Thoán (dòng 354–359)",
+      "gloss": "Lâm Kiến Sửu, tháng mười hai, đảo hình thành Quán ứng tháng tám; cùng hai dương mà thế tăng thành suy, thêm một cách đọc 八月."
+    },
+    {
+      "id": "H2",
+      "witnessId": "H",
+      "locator": "Đoạn 謹按 dưới Nhị (dòng 368–369)",
+      "gloss": "Đọc 未順命 như lời răn không nhận thuận thế một cách thụ động vì mệnh có thể đổi; không đồng nhất với cách nêu của Chính Nghĩa."
+    },
+    {
+      "id": "H6",
+      "witnessId": "H",
+      "locator": "Đoạn 謹按 dưới Thượng (dòng 383–385)",
+      "gloss": "Ở cuối Lâm vẫn dốc chí theo hai dương bên trong, chân hậu bền đến cùng; không phải mặc định suy thoái ở hào cuối."
+    }
+  ],
+  "meaning": {
+    "nature": "Lâm (臨) vừa có nét lớn lên/tiến tới, vừa là sự đến gần, trông nom, tiếp xúc và quản lý. Kinh nêu triển vọng lớn có điều kiện và cảnh báo hung về sau. Thoán diễn giải đà cương đang lớn trong hòa thuận và đáp ứng; Đại Tượng chuyển sang trách nhiệm giáo dưỡng, dung nạp và bảo an không giới hạn của người có vị thế. Không giản lược thành một bài học lắng nghe hoặc thầy-trò.",
+    "movement": "Hai hào dương từ dưới lớn dần (剛浸而長), trong thế Đoài dưới Khôn trên, hòa vui và thuận. Cửu Nhị có trung và ứng với Lục Ngũ, Sơ Cửu ứng Lục Tứ. Sức đi lên có cơ hội phát huy nếu hòa hợp, chính đáng; người ở trên tiếp nhận chứ không dùng uy áp chế. Sự tăng trưởng đi cùng nguy cơ đảo chiều về sau; chuẩn bị trong thời thuận là ứng dụng từ Trình Di, không phải tiên đoán chắc chắn.",
+    "timeAndPosition": "Sơ đúng vị, tương ứng Tứ, chí hành chính; Nhị cương trung tuy không đúng vị chẵn nhưng ứng Ngũ nhu trung, có thực lực và được tin dùng. Tam nhu ở vị dương và trên hai dương, cầu hòa bằng nịnh hót vì bất an, có cửa sửa. Tứ nhu đúng vị, tiếp giáp dưới, chủ động tiếp nhận Sơ. Ngũ nhu trung ở vai chủ, biết tin dùng Nhị; Thượng ở cao và cuối Khôn không có chính ứng với Tam nhưng hướng đến hai dương bên trong. Không đọc sáu hào như sáu giai đoạn bắt buộc; Thượng không mặc định suy do cuối quẻ.",
+    "limits": "Quái từ có cả nguyên hanh, lợi trinh và hung về sau: không chuyển thuận lợi thành đảm bảo. Sơ: chính đáng thì tốt, Nhị: cát/vô bất lợi trong tình thế được mô tả, không phải lợi do phục tùng hết. Tam: vô sở lợi, chỉ khỏi lỗi khi hiểu nguy và thực sửa. Tứ: vô cữu do vị tương xứng, không hứa thành công. Ngũ: cát vì biết dùng người, hành trung; Thượng: cát và vô cữu do chân hậu, hướng về người đáng hỗ trợ. Lời cổ dùng vai quân-thần/dân, ứng dụng hiện đại mở rộng đến trách nhiệm thực có, không cổ súy quyền lực tuyệt đối.",
+    "uncertainty": "八月: Chính Nghĩa Khổng Dĩnh Đạt chọn Lâm→Bĩ (Kiến Sửu→Kiến Thân) và ghi cách đếm khác; Trình Di tính Phục→Độn; Hợp Đính lấy đảo Lâm→Quán ứng tháng tám. Giữ cảnh báo xu thế suy, không dịch thành hạn tám tháng tính từ lúc gieo hay một tháng dương lịch cụ thể. 咸: Vương/Khổng/Trình nhấn cảm ứng 1–4, 2–5; Bản Nghĩa trích tại Hợp Đính giảng hai dương cùng hướng toàn bốn âm; giữ ý kết nối, có sự đáp ứng và thế lớn dần. 未順命: Vương/Khổng nói xét việc, không thuận tất cả lệnh; Trình nói thuận lợi không do chiều lệnh; lời 謹按 Hợp Đính đọc như lời răn đừng chỉ nhận thuận mệnh; chọn ý không phục tùng máy móc, không coi là giải nghĩa duy nhất. 至 có nét gần nhất/đến mức trọn vẹn; giải theo thực hiện trách nhiệm đúng đắn, không biến thành lời khuyên giữ khoảng cách. 志在內 chủ yếu là hướng về hai dương dưới theo hai chú giải trực tiếp, không phải quay vào nội tâm."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "revise",
+      "reason": "Giữ ý đến gần của gốc, bỏ giới hạn vào trí tuệ của riêng người dẫn dắt; báo hàm ý Đại Tượng, đà thuận nêu rõ ở core.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "TA",
+        "CA"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "rewrite",
+      "reason": "Gốc nói đất bao bọc và hướng xuống; tả trực tiếp đất trên đầm, bờ sát nước, không gán chuyển động không có trong Đại Tượng.",
+      "anchorIds": [
+        "TA",
+        "CA"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Gốc gán sức sống phát triển là trung tâm; thêm ý giáo dưỡng lâu dài, dung nạp, bảo an và không cậy uy theo Đại Tượng/chú.",
+      "anchorIds": [
+        "TA",
+        "WA",
+        "CA"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Gốc chỉ có mặt giáo dưỡng và lắng nghe; khôi phục quái từ và Thoán về cương lớn dần, điều kiện chính/hòa/ứng và nối Đại Tượng vào trách nhiệm thực có.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "TA",
+        "W0",
+        "C0",
+        "WA",
+        "C5"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Gốc cảnh báo can thiệp bằng lòng tốt nhưng bỏ hung về sau; phục hồi cảnh báo chủ quan, nịnh và dùng uy, không đặt hạn lịch.",
+      "anchorIds": [
+        "J0",
+        "T1",
+        "C0",
+        "W0",
+        "WA",
+        "J3",
+        "W3",
+        "H0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Giữ câu nguyên bản tự nhiên, kết nối thời thuận, giúp người và chuẩn bị đổi thay đúng Đại Tượng và cảnh báo sớm của Trình Di.",
+      "anchorIds": [
+        "J0",
+        "TA",
+        "CA",
+        "C0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề dễ hiểu về cảm ứng chân thành, phần chi tiết phải nói điều kiện chính đáng.",
+      "anchorIds": [
+        "J1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc tự thêm tình huống trợ giúp thiếu lắng nghe; trả về cảm ứng/tin nhận rồi thi hành chí chính, đồng thời giữ 貞 là điều kiện.",
+      "anchorIds": [
+        "J1",
+        "T2",
+        "W1",
+        "C1",
+        "B1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Phân biệt Sơ với Nhị: có năng lực/được tin nhận nhưng không chỉ thuận mệnh; gốc nói cùng phát triển chưa đủ riêng.",
+      "anchorIds": [
+        "J2",
+        "T3",
+        "W2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ ví dụ thầy trò không có cứ liệu; giữ mặt cát/vô bất lợi và không thuận mệnh theo Chính Nghĩa và Trình, không khuyến khích chống tất cả.",
+      "anchorIds": [
+        "J2",
+        "T3",
+        "W2",
+        "C2",
+        "B2",
+        "H2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Gốc gọi đúng 甘臨 là ngon ngọt nhằm thu phục, cụ thể và dễ đọc.",
+      "anchorIds": [
+        "J3",
+        "W3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ hình ảnh nịnh ngọt của gốc nhưng phục hồi vế 既憂之無咎: nhận ra, sửa thật sự, có thể khỏi lỗi.",
+      "anchorIds": [
+        "J3",
+        "T4",
+        "W3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "至 không chủ yếu là giữ khoảng cách; vị thích hợp, gần và làm trọn trách nhiệm, nâng đỡ người dưới giỏi.",
+      "anchorIds": [
+        "J4",
+        "T5",
+        "W4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc nói không gian/giới hạn có thể đúng đời thường nhưng không phải hàm ý chính của 至臨, phục hồi không kỵ cương lớn và vị đương.",
+      "anchorIds": [
+        "J4",
+        "T5",
+        "W4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Tri tuệ dẫn dắt trực tiếp diễn nôm 知臨, đúng vai Ngũ.",
+      "anchorIds": [
+        "J5",
+        "W5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "revise",
+      "reason": "Gốc không kiểm soát chi tiết đúng hướng; sửa trọng tâm từ đào tạo cấp dưới (không phải ý chính) sang nhận diện, tin dùng, trao việc; thêm hệ quả tốt có điều kiện.",
+      "anchorIds": [
+        "J5",
+        "T6",
+        "W5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Gốc đã diễn đạt đúng 敦臨 là chân hậu, rộng lượng nâng đỡ; giữ.",
+      "anchorIds": [
+        "J6",
+        "W6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc tự suy ra đỉnh cao là không còn cần mình; khôi phục 志在內, tôn trọng tiếp nhận điều tốt từ người bên dưới và cát/vô cữu của sự chân hậu.",
+      "anchorIds": [
+        "J6",
+        "T7",
+        "W6",
+        "C6",
+        "H6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: cảm ứng đang có, hành chí ngay thẳng, thuận có điều kiện; không đồng nhất với Nhị đã có thực lực được tin dùng."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: có thế, được tin và hợp tác; phân biệt chính kiến với chiều lệnh hoặc gây đối đầu; lời thuận của Kinh không là bảo đảm ngoài ngữ cảnh."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: cách lấy lòng không lợi; tự thấy nguy và sửa mới có cơ hội tránh lỗi, khác với thiện ý của Sơ."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: gần gũi thật sự trong vai thích hợp, tin dùng người có năng lực đang lớn; vô cữu không phải hứa đại thành công, không phải lùi lại tạo không gian."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: trách nhiệm cao, trí ở biết dùng năng lực của người khác, điều hòa chứ không tự biết hết; cát có căn cứ ở cách dùng người."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: chân hậu đến cuối, vị cao mà vẫn trọng người dưới và học điều hay, tốt và vô cữu; không phán suy vì hào cuối."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "So từng đường dẫn và sáu vị trí với Kinh, Thoán/Tượng, Chính Nghĩa, Trình Di; phân biệt Bản Nghĩa trích và lời người biên tập Hợp Đính. Phát hiện bản gốc bỏ hẳn điều kiện 元亨利貞 và hung về sau ở core/shadow, giải Nhị thành học hỏi đôi bên, Tam thiếu vế sửa để tránh lỗi, Tứ thành giữ khoảng cách, Ngũ quá thiên về đào tạo, Thượng tự lập và thiếu 志在內. Rà bản nháp, tăng mức cảnh báo shadow từ “có thể tạo ra khó khăn về sau” thành “có thể gặp khó khăn lớn khi tình thế đổi chiều” để tương xứng hung mà không gán thời điểm; sửa “không e ngại họ đang trưởng thành” ở Tứ thành “không e ngại khi họ ngày càng có ảnh hưởng” để giữ ý cương lớn của W4, tránh hàm ý người dưới non nớt. Tách dị giải 八月/咸/未順命 ra uncertainty, không áp thời hạn, không gán hào thành chuỗi tất yếu.",
+    "editorial": "L1 PASS: title và từng đoạn dùng từ phổ thông như tin tưởng, chính kiến, làm tròn trách nhiệm; L2 PASS: không có Hán tự, thuật ngữ quẻ hay tên chú giải trong 18 trường; L3 PASS: core có đà thuận + hòa hợp + điều đúng + nâng đỡ, shadow đổi chiều, Tam tự sửa, Tứ trách nhiệm, Nhị và Ngũ phía nhận/dùng người khác nhau; L4 PASS: bỏ tình huống thầy-trò, lời kết tự lập ngoại suy; sửa bản nháp core “Một đà phát triển thuận lợi đang mở ra” thành “Sự việc đang có đà phát triển thuận lợi”, Ngũ “trao cho họ quyền làm việc theo năng lực” thành “giao việc phù hợp và để họ phát huy khả năng”, Thượng “người ở dưới mình” thành “những người ít quyền hạn hơn”; giữ wisdom và 4 tiêu đề đã đạt; L5 PASS: cả 6 hào đứng riêng và quẻ làm thông điệp độc lập, không hứa lợi, không thêm lĩnh vực. Đối chiếu editorial.coreMeaning (từ dạy dỗ đơn thuần sang đà thuận có điều kiện), lineReadings.2.interpretation (khôi phục điều kiện sửa lỗi), lineReadings.3.interpretation (từ giữ khoảng cách sang trách nhiệm/gần người có tài), editorial.distilledWisdom (giữ). Kiểm bằng mắt từng đoạn và cả bộ theo mẫu Càn; không thể xác minh đọc thành tiếng bằng âm thanh. Xem log 19."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 19,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Quẻ tĩnh: nhận diện đà thuận, sự tiếp cận và trách nhiệm nâng đỡ, đồng thời phải thấy khả năng đổi chiều; không chỉ định hào nào, không tạo quẻ biến hay hạn tám tháng."
+    },
+    {
+      "kind": "main",
+      "main": 19,
+      "changingPositions": [
+        1,
+        3
+      ],
+      "emerging": 46,
+      "observation": "Đảo vị trí 1 và 3: 110000 → 011000 (Thăng 46, theo thứ tự dưới lên). Lâm vẫn nói tình thế thuận đang lớn và cách đến gần; không dùng tên Thăng để biến core thành lời hứa tiến thân; hai hào giữ tín hiệu riêng."
+    },
+    {
+      "kind": "changing-line",
+      "main": 19,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 11,
+      "observation": "Đảo vị trí 3: 110000 → 111000 (Thái 11). Đọc riêng Tam: lấy lòng vô sở lợi, chỉ khi nhận ra và tự sửa mới có thể tránh lỗi. Quẻ Thái không tự xóa điều kiện này."
+    },
+    {
+      "kind": "emerging",
+      "main": 11,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 19,
+      "observation": "Đảo hào 3 của Thái: 111000 → 110000 (Lâm 19). Lâm ở vai xu hướng là khả năng tạo liên hệ, trợ giúp, phát huy đà thuận và sớm chuẩn bị đổi thay; không phải chắc chắn tới tháng nào hoặc hứa mọi việc thành công."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
