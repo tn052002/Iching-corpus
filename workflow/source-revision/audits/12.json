@@ -1,0 +1,551 @@
+{
+  "number": 12,
+  "sourceFile": "12-thien-dia-bi.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch, quẻ 12 否: quái từ, sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh/%E5%91%A8%E6%98%93/%E5%90%A6",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp văn bản Hán trên Wikisource bằng web, không chỉ snippet."
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch, quẻ 否: Thoán, Đại Tượng, sáu Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh/%E5%91%A8%E6%98%93/%E5%90%A6",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp văn bản Hán trên Wikisource bằng web, không chỉ snippet."
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa, thượng kinh quyển hai, 否; Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%98%93%E6%AD%A3%E7%BE%A9/02%E5%90%A6",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp văn bản Hán trên Wikisource bằng web, không chỉ snippet."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Hy, Chu Dịch Bản Nghĩa (Tứ Khố Toàn Thư), quyển 1, quẻ 否",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%E6%9C%AC%E7%BE%A9_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B71",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp văn bản Hán trên Wikisource bằng web, không chỉ snippet."
+    },
+    {
+      "id": "C",
+      "title": "Trình Di, Trình Truyền, các đoạn 否 được dẫn và phân biệt trong Ngự Toản Chu Dịch Chiết Trung (Tứ Khố Toàn Thư), quyển 02",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/%E5%BE%A1%E7%BA%82%E5%91%A8%E6%98%93%E6%8A%98%E4%B8%AD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B702",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp văn bản Hán trên Wikisource bằng web, không chỉ snippet."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "易經 · 卦辭",
+      "gloss": "否之匪人，不利君子貞，大往小來: thời bế tắc trái với sự giao thông hợp đạo của con người, người giữ chính gặp bất lợi, lớn đi nhỏ đến."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "易經 · 初六",
+      "gloss": "拔茅茹以其彙，貞吉，亨: nhổ cỏ tranh, rễ liên đới với cùng loại; giữ chính thì tốt và thông. Khác Thái sơ hào nói 征吉."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "易經 · 六二",
+      "gloss": "包承，小人吉，大人否亨: có sự bao bọc thuận theo; thuận lợi cho tiểu nhân, người lớn đối diện bế tắc mà có nghĩa hanh thông. Cách liên kết chữ 否 và 亨 có các đọc giải khác nhau."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "易經 · 六三",
+      "gloss": "包羞: mang chứa sự hổ thẹn; không có phán hung hay vô cữu minh văn."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "易經 · 九四",
+      "gloss": "有命，无咎，疇離祉: có mệnh, không lỗi, cùng loại được hưởng phúc. Ý của mệnh và phạm vi cùng loại cần đối chiếu các chú giải."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "易經 · 九五",
+      "gloss": "休否，大人吉；其亡其亡，繫于包（苞）桑: đình chỉ hoặc xử lý sự bế tắc, tốt cho người lớn; nhắc đi nhắc lại nguy cơ mất, buộc vào gốc/bụi dâu bền chắc."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "易經 · 上九",
+      "gloss": "傾否，先否後喜: làm nghiêng đổ tình trạng bế tắc, trước bế tắc sau vui; chuyển biến chứ không chỉ trôi qua thời gian."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖曰",
+      "gloss": "Thiên địa không giao nên vạn vật không thông; trên dưới không giao nên trật tự chung tan rã. Âm/nhu/tiểu nhân ở trong, dương/cương/quân tử ở ngoài; đường của tiểu nhân tăng, đường của quân tử giảm."
+    },
+    {
+      "id": "TA",
+      "witnessId": "T",
+      "locator": "象曰 · 大象",
+      "gloss": "天地不交; người có phẩm chất biết thu liễm, tiết chế để tránh nguy, không để bổng lộc làm vinh hiển."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "象曰 · 小象 · hào 1",
+      "gloss": "志在君: chí hướng về việc chính/chủ, không phải tiến thân riêng."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "象曰 · 小象 · hào 2",
+      "gloss": "不亂羣: không để mình hay cộng đồng bị trộn lẫn và đảo lộn bởi nhóm tiểu nhân."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "象曰 · 小象 · hào 3",
+      "gloss": "位不當: vị không thích đáng, cách xử sự bất xứng."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "象曰 · 小象 · hào 4",
+      "gloss": "志行: chí hướng có điều kiện thực hiện."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "象曰 · 小象 · hào 5",
+      "gloss": "位正當: người có phẩm chất ở vị trí xứng đáng."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "象曰 · 小象 · hào 6",
+      "gloss": "否終則傾: khi bế tắc đến cuối có chuyển đảo, không thể kéo dài mãi."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "卦辭疏",
+      "gloss": "Quái từ: Khổng Dĩnh Đạt đọc 匪人 là trái với đạo giao thông giữa người với người; dương chủ sinh đi ra, âm chủ tiêu hao đi vào; chính đạo suy, tiểu nhân thịnh, không phải lỗi do thiếu ý chí."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "初六 注/疏",
+      "gloss": "Sơ: Vương Bật cho rằng trong thời bế tắc, động dễ nhập tà; cùng nhóm không nên tiến, giữ đúng mà không nịnh thì cát và hanh. Khổng sớ giải rễ cỏ kéo nhau và chí hướng không cầu tiến bất chính."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "六二 注/疏",
+      "gloss": "Nhị: sự thuận theo trên đưa tiểu nhân tới lợi; người lớn ngăn con đường bất chính của họ để đạo đạt thông. Tiểu Tượng được đọc là không để họ phá rối nhóm."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "六三 注/疏",
+      "gloss": "Tam: cũng theo lối tiểu nhân để phụng thuận trên nhưng vị không thích đáng, khiến mình chịu hổ nhục."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "九四 注/疏",
+      "gloss": "Tứ: có thể giao mệnh cho Sơ đang giữ chính dù ở dưới; không lỗi nhờ đúng người, Sơ được hưởng ích. 畴 chỉ Sơ (khác Trình/Chu); mệnh không dành tùy tiện cho người theo tà."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "九五 注/疏",
+      "gloss": "Ngũ: có vị xứng đáng để ngăn xu hướng tiểu nhân, nhưng như thế rất gần nguy hiểm; thường tự cảnh giác nguy mất thì mới có sự vững chắc như nhiều rễ dâu giữ chặt."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "上九 注/疏",
+      "gloss": "Thượng: khi đạo bế tắc tận cùng thì có năng lực làm nó đổ nghiêng; trước còn Bĩ, sau thông mới có vui."
+    },
+    {
+      "id": "WA",
+      "witnessId": "W",
+      "locator": "大象疏",
+      "gloss": "Tiết chế để tránh nguy do nhóm tiểu nhân; không nhận quan thưởng quá mức để vinh thân. Với người có quyền cũng không được xa hoa kiêu dật."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "卷1 · 否卦辭本義",
+      "gloss": "Bĩ là đóng nghẽn, trái Thái; 非人道. Không lợi cho chính đạo trong thời ấy. Ghi có thuyết ba chữ 之匪人 là văn dư; không khẳng định dị giải này."
+    },
+    {
+      "id": "ZA",
+      "witnessId": "Z",
+      "locator": "卷1 · 否大象本義",
+      "gloss": "Thu liễm đức, không biểu lộ ra ngoài để tránh nguy của tiểu nhân; không để người khác dùng lộc vị làm mình vinh hiển."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "卷1 · 否初六本義",
+      "gloss": "Ảnh ba âm cùng loại liên kết trong thời Bĩ, nhưng điều xấu ở sơ chưa hiện; khuyên giữ đúng thì cát/hanh, có thể thay đổi thành người chính đáng."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "卷1 · 否六二本義",
+      "gloss": "Tiểu nhân nhu thuận người tốt nên được lợi; người lớn nên an守 bế tắc để đạo mình thông, không bị sự thuận theo của tiểu nhân làm mất điều mình giữ."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "卷1 · 否六三本義",
+      "gloss": "Ở vị dương mà âm, không trung chính; có ý hại người tốt song chưa làm được. Vì chưa phát nên không có lời răn hung/cữu."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "卷1 · 否九四本義",
+      "gloss": "Bĩ đã qua giữa, lúc sắp cứu; dương ở vị âm nên không quá cứng; 命 là thiên mệnh, cùng loại ba dương hưởng phúc."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "卷1 · 否九五本義",
+      "gloss": "Dương cương trung chính ở vị tôn, năng lực đình chỉ Bĩ thuộc người lớn; vẫn phải cảnh giác và lo sợ, như lời Hệ Từ mà Chu dẫn."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "卷1 · 否上九本義",
+      "gloss": "Dương cương ở cực Bĩ có thể đảo ngược thời Bĩ, trước bế tắc sau vui."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "卷02 · 否卦辭 · 程傳",
+      "gloss": "Trên dưới thông và cương nhu hòa hợp là đường chính; Bĩ trái lại, đường chính bị đóng nghẽn, dương đi âm đến. Thái/Bĩ có xu thế chuyển hóa khi tới cực."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "卷02 · 否初六 · 程傳",
+      "gloss": "Cùng hình cỏ tranh với Thái nhưng Bĩ lấy cùng giữ đúng là hanh, không phải cùng tiến. Trong thời bị ngăn cách, người chính và cùng loại giữ tiết tháo để tránh họa."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "卷02 · 否六二 · 程傳",
+      "gloss": "Tiểu nhân thuận trên để tìm lợi cho thân; người lớn không uốn mình làm trái đạo mà chấp nhận bản thân chưa thông, đạo vẫn thông. Trên dưới ngăn cách không loại trừ lòng nịnh của tiểu nhân."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "卷02 · 否六三 · 程傳",
+      "gloss": "Nhu, không trung chính, gần trên; mưu tính sai lệch khi không giữ đạo, đáng hổ thẹn."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "卷02 · 否九四 · 程傳",
+      "gloss": "Có khả năng và ở gần người có quyền; phải hành động theo sự giao phó của người có thẩm quyền, không giành công nắm quyền; mới không lỗi và những người cùng loại cùng hưởng ích."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "卷02 · 否九五 · 程傳",
+      "gloss": "Người lớn có đức trung chính và ở vị phù hợp làm Bĩ ngừng dần; chưa ra khỏi thế Bĩ nên phải nghĩ xa, cảnh giác nó trở lại; củng cố như dâu có rễ sâu chắc."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "卷02 · 否上九 · 程傳",
+      "gloss": "Vật cực có hướng chuyển ngược; Bĩ cực thì Bĩ nghiêng đổ mà đổi, sau có vui. Chiết Trung cũng dẫn Khổng và Vương Tông Truyền nhấn năng lực con người trong việc đảo Bĩ."
+    }
+  ],
+  "meaning": {
+    "nature": "否 (Bĩ) là bế tắc do thiếu giao tiếp và tương trợ giữa những yếu tố vốn phải liên hệ. Không chỉ trở ngại bên ngoài cá nhân: quái từ và Thoán nhấn thời thế bất lợi đối với chính trực, ích kỷ dễ thịnh; đối nghịch Thái.",
+    "movement": "Càn trên, Khôn dưới, đạo trên dưới không giao; dương ra ngoài, âm vào trong (大往小來). Đại Tượng chọn thu liễm tránh nạn chứ không khoe đức/lộc. Dưới ba hào thể hiện các cách giữ chính hoặc thuận sai trước thời thế; từ Tứ có điều kiện tháo gỡ, Ngũ làm ngừng Bĩ nhưng còn nguy, Thượng có khả năng đảo Bĩ. Không dùng như sáu bước phải lần lượt đi qua.",
+    "timeAndPosition": "Sơ âm ở đầu Bĩ: đồng loại liên đới, chí tại quân, giữ chính thay vì cầu tiến; Nhị âm đắc trung chính nhưng dễ bao thuận, tách tiểu nhân đắc lợi và người lớn thủ đạo; Tam âm ở dương vị, bất trung bất chính, gần trên nên 包羞. Tứ dương cư âm vị, qua giữa Bĩ, ứng Sơ được Vương/Khổng nhấn, đồng loại ba dương theo Chu. Ngũ dương trung chính ở vị tôn: có năng lực và trách nhiệm nhưng phải phòng nguy mất. Thượng dương cực Bĩ, chuyển đảo. Không coi vị âm mặc nhiên là người xấu; nghĩa mỗi hào xét theo thời và chú giải.",
+    "limits": "Quái từ 不利君子貞 không bảo từ bỏ điều đúng mà nói thời bất lợi. Sơ có điều kiện 貞吉亨; Nhị tiểu nhân có lợi nhưng không là sự tốt đẹp về đạo; Tam chỉ羞, không phán đại hung; Tứ 有命 mới 无咎, đồng loại hưởng ích; Ngũ 大人吉 kèm cảnh giác mất và giữ chắc; Thượng trước Bĩ sau vui khi Bĩ đảo, không hứa kì hạn hay kết quả tuyệt đối.",
+    "uncertainty": "匪人 được Vương/Khổng, Trình/Chu hiểu là phi nhân đạo, Chu ghi nghi 之匪人 là văn dư. Sơ: Vương/Trình người giữ chính chưa tiến, Chu cũng đọc là đồng loại tiểu nhân ở đầu có thể sửa trước khi điều xấu phát. Nhị: Vương/Khổng ngăn đường xấu của tiểu nhân để đạo thông; Trình/Chu giữ đạo khi thân chịu bế tắc, Chu thêm cảnh báo bị sự thuận theo làm mất điều giữ; bản hiển thị ưu tiên cách đọc Trình/Chu và hàm ý không bị cuốn theo. Tam có glossa nhục vì vị không xứng hoặc ý hại điều tốt chưa phát. Tứ: 命 là mệnh giao Sơ ở Vương/Khổng, là quân mệnh ở Trình, là thiên mệnh/thời thế ở Chu; 疇 theo Sơ hay đồng loại; diễn đạt thời cơ/cơ sở chính đáng và ích chung, không đồng nhất các cách giải. Ngũ 休否 Vương hiểu ngăn tiểu nhân trong thời Bĩ, Trình/Chu dừng Bĩ; 包/苞桑 là biến thể tự dạng, ý vững chắc. Thượng cực biến không phải dự báo ngày giờ, và hàm ý có tác động tháo gỡ ở Vương/Khổng/Chu."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "revise",
+      "reason": "Bỏ “mọi con đường” quá tuyệt đối; nêu thiếu thông suốt thay vì kết luận không còn lối nào.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Trời trên đất dưới đúng bố cục, là câu ảnh ngắn tự nhiên; Đại Tượng về không giao được nói trong symbolic.",
+      "anchorIds": [
+        "TA",
+        "T0"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Gốc nói ngày càng xa, đổi thành không tác động qua lại đúng nghĩa bất giao; nối trực tiếp với sự không hiểu/hỗ trợ và phát triển bị ngăn.",
+      "anchorIds": [
+        "T0",
+        "TA",
+        "W0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Gốc chỉ quy khó khăn cho điều kiện bên ngoài; bổ sung cơ chế thiếu phối hợp và vụ lợi thịnh/chính đạo suy, giữ giới hạn nỗ lực nhưng không khuyên bỏ chính.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "W0",
+        "C0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Gốc chỉ cảnh báo phí sức, thiếu rủi ro nịnh, lộc vị và vẻ vinh hiển. Chuyển 大象 sang tiết chế và tránh đánh đổi nguyên tắc.",
+      "anchorIds": [
+        "TA",
+        "WA",
+        "ZA",
+        "J2",
+        "C2"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Giữ ý đừng cưỡng tiến, chuyển điều đáng quý mơ hồ thành giữ điều đúng khi chưa đổi được hoàn cảnh.",
+      "anchorIds": [
+        "J0",
+        "TA",
+        "J1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Hình rễ cỏ liên đới đúng ý cùng chí hướng; title tự nhiên và không hứa tiến.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc nêu đồng lòng nhưng chưa nói giữ đúng thay vì tiến. Bổ sung sự cùng chưa tiến khi tiến đòi làm sai, ích của giữ chính; không đối lập nhóm một cách hẹp hòi.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "C1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Phân biệt thích nghi và mất lập trường đúng trọng tâm khác biệt với lợi vụ lợi.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "Z2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục hai phía lợi trước mắt của người thuận nịnh và người chính chấp nhận bế tắc để giữ đạo, kể cả khi được nịnh. Không biến hanh thành thắng lợi vật chất.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "Z2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Gốc thành bài học tự nhận lỗi; title mới nêu nguồn gốc hổ thẹn do bám theo điều sai để có chỗ đứng.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ khẳng định liên tục biện hộ hoặc đã phạm lỗi; hào nói bao羞; có thể ý đồ chưa thành theo Chu. Nêu hệ quả hổ thẹn, không thêm hung.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "Z3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Cơ sở chính đáng để hành động giữ nghĩa 有命 không ép vào một cách đọc.",
+      "anchorIds": [
+        "J4",
+        "W4",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc ví dụ tổ chức nhưng mất vô cữu và phúc cùng loại; khôi phục thời cơ và căn cứ/trách nhiệm, tránh sai, lợi cùng chí hướng; bỏ giới hạn vào tổ chức.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Giữ cảnh báo khi tình thế chuyển tốt, đúng 其亡其亡, khác với lời đảm bảo thuận.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "Z5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc chỉ nói sửa lỗi cũ; khôi phục khả năng/phẩm chất/vị trí phù hợp làm Bĩ ngừng, nguy mất vẫn thật, củng cố như gốc dâu; giản dị không nêu ví dụ lĩnh vực.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "Z5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Không vĩnh viễn phù hợp 否終則傾 và vẫn có thể đọc độc lập.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Gốc chỉ nói cơ hội xuất hiện; khôi phục khả năng làm Bĩ đổ và trình tự trước Bĩ sau vui, không đòi thời hạn hay dự báo chắc chắn.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "Z6",
+        "C6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: chọn cùng giữ chính và chưa tiến thay vì cùng cầu tiến; cát/hanh có điều kiện, không đánh đồng với Thái sơ tiến cát."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: lợi của thuận người trên khác với giữ đạo trong nghẽn; không dùng lời như khuyên nịnh hay hứa vật chất."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: vướng hổ thẹn vì theo lối sai/ý đồ chưa phát; không tự thêm đại hung hoặc tâm lý mất hết lương tri."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: có cơ sở/thời cơ và đúng trách nhiệm mới tránh lỗi, cùng người chính hưởng ích; không tự nhận toàn quyền."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: năng lực, phẩm chất, vị thích hợp để ngừng Bĩ; phải giữ cảnh giác trước nguy tái phát và xây sự chắc chắn."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: ở giới hạn bế tắc, có thể đảo ngược; trước khó khăn sau vui khi thông trở lại, không bảo chờ đủ sẽ tự giải."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Rà riêng quái từ/Thoán/Đại Tượng, sáu cặp hào-Tiểu Tượng, Vương/Khổng, Chu, Trình. Bản nháp biểu đạt hình tượng quá thiên về ngày càng xa, Sơ có lợi mơ hồ, Nhị nói điều muốn làm thay vì còn giữ đạo, Tứ ban đầu chỉ nói giao phó, Ngũ thiếu phẩm chất: đã sửa thành bất giao (T0), đồng giữ chính (J1/C1), không đổi điều đúng lấy lợi trước mắt (J2/Z2/C2), thời cơ và cơ sở hành động đúng trách nhiệm (J4/Z4/C4), năng lực/phẩm chất/vị trí và nguy đổ vỡ (J5/T5/C5). Tam chỉ nói hổ thẹn, Thượng có thể đảo Bĩ. Giữ dị giải riêng trong meaning, không xuất ra lời người dùng.",
+    "editorial": "L1 PASS: từng title và đoạn có thể hiểu không tra Hán tự, ví dụ Tứ “có thời cơ và cơ sở chính đáng”. L2 PASS: không còn thuật ngữ nghiên cứu, tên tác giả, bit hay lời cổ; ảnh trời đất duy trì ở natural/symbolic. L3 PASS: cơ chế không tương hỗ và ưu thế của vụ lợi, phân biệt sáu tín hiệu; giữ điều kiện Tứ, nguy Ngũ và hướng chuyển Thượng. L4 PASS: giảm văn dịch và ví dụ lĩnh vực, làm gọn Tam và Ngũ, wisdom cụ thể; đọc bằng mắt từng trường riêng và liên tiếp. L5 PASS: core và từng hào độc lập, không gán kết cục chắc hoặc giai đoạn bắt buộc. Ví dụ editorial.coreMeaning: từ tài năng/ý chí không đủ sang cơ chế không hỗ trợ, chính trực gặp bất lợi (J0/T0); lineReadings.1.interpretation: từ lợi chung chung sang thuận người có quyền versus giữ chính dù đường tiến bị chặn (J2/C2/Z2); editorial.naturalImage giữ nguyên (TA/T0) vì đúng ảnh và không khó hiểu; lineReadings.4.interpretation từ ví dụ tổ chức/mối quan hệ sang người có phẩm chất đúng vị vừa tháo Bĩ vẫn phải giữ nền tảng (J5/T5/C5). Không xác minh được việc đọc thành tiếng bằng âm thanh; đã rà văn bản trực tiếp, câu theo câu, không giả vờ gate kỹ thuật kiểm được giọng văn."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 12,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ đọc title/core/shadow/wisdom: liên hệ không thông, điều đúng khó thực hiện và giữ mình; không viện Sơ hoặc Thượng để dự báo giai đoạn kế tiếp."
+    },
+    {
+      "kind": "main",
+      "main": 12,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 42,
+      "observation": "Quẻ chính đứng độc lập: môi trường thiếu trao đổi khiến chính đạo bất lợi. Biến Sơ và Tứ cho 42 Ích; chỉ kiểm tra đầu vào, không trộn nghĩa Ích vào core hay phán thời cơ đã đến từ riêng core."
+    },
+    {
+      "kind": "changing-line",
+      "main": 12,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 20,
+      "observation": "Tứ là tín hiệu riêng: có thời cơ và cơ sở giao phó đúng, hành động đúng trách nhiệm, ích không riêng mình. Bit thứ tư đảo thành 20 Quán; không đổi điều kiện vô cữu thành phán đoán chắc về kết quả tổng thể."
+    },
+    {
+      "kind": "emerging",
+      "main": 20,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 12,
+      "observation": "Quán đổi hào 4 thành Bĩ (đảo bit 4): Bĩ chỉ là góc nhìn xu hướng có thể xuất hiện thiếu giao tiếp, vụ lợi và sức ép đánh đổi nguyên tắc, không khẳng định sẽ bế tắc vĩnh viễn."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

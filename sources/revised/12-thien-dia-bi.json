@@ -1,0 +1,61 @@
+{
+  "number": 12,
+  "name": "Thiên Địa Bĩ",
+  "shortName": "Bĩ",
+  "chineseName": "否",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Khi mọi sự không còn thông suốt",
+    "artwork": "12.webp",
+    "naturalImage": "Trời ở trên, đất ở dưới.",
+    "symbolicInterpretation": "Trời và đất không còn tác động qua lại. Khi những phía vốn cần đến nhau không còn hiểu và hỗ trợ lẫn nhau, sự phát triển bị ngăn lại.",
+    "coreMeaning": "Khi những người cần phối hợp không còn hiểu và hỗ trợ nhau, điều đúng đắn khó được thực hiện, còn cách hành xử vụ lợi dễ có chỗ đứng. Nỗ lực cá nhân khó xoay chuyển một hoàn cảnh như vậy; giữ điều đúng vẫn quan trọng, dù trước mắt không đem lại lợi thế.",
+    "shadow": "Cố tìm đường tiến trong một hoàn cảnh như vậy dễ khiến mình phải đánh đổi nguyên tắc để lấy vị trí hay lợi ích. Sống giản dị, không phô trương và không chạy theo phần thưởng có thể giúp tránh rắc rối.",
+    "distilledWisdom": "Khi chưa thể thay đổi hoàn cảnh, giữ được điều đúng quan trọng hơn cố tìm đường tiến."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ người đồng chí hướng",
+      "interpretation": "Khi đường tiến có thể khiến mình phải làm điều sai, những người cùng chí hướng có thể chọn chưa tiến và cùng giữ vững điều đúng. Sự đồng lòng như thế giúp họ vượt qua thời khó khăn mà không phải đánh đổi điều mình theo đuổi để lấy lợi ích trước mắt."
+    },
+    {
+      "position": 2,
+      "title": "Đừng nhầm sự thích nghi với đánh mất mình",
+      "interpretation": "Chiều lòng người có quyền có thể đem lại lợi ích cho người chỉ lo phần mình. Người có nguyên tắc chấp nhận chưa được thuận lợi thay vì làm điều sai; cũng không vì được người khác lấy lòng mà bỏ nguyên tắc. Dù đường tiến của mình bị chặn, điều đúng vẫn được giữ vững."
+    },
+    {
+      "position": 3,
+      "title": "Cái giá của việc thuận theo điều sai",
+      "interpretation": "Tìm chỗ đứng bằng cách thuận theo điều sai trái chỉ khiến mình phải mang lấy nỗi hổ thẹn. Ngay cả khi ý đồ ấy chưa thành hành động, đó đã là điều cần nhìn lại."
+    },
+    {
+      "position": 4,
+      "title": "Hành động khi đã có cơ sở chính đáng",
+      "interpretation": "Khi đã có thời cơ và cơ sở chính đáng để bắt tay tháo gỡ sự bế tắc, hành động đúng với trách nhiệm của mình có thể giúp tránh sai lầm. Không cần tranh quyền hay giành công; những người cùng chí hướng cũng có thể được hưởng lợi."
+    },
+    {
+      "position": 5,
+      "title": "Đang thuận lợi vẫn phải nghĩ đến nguy cơ",
+      "interpretation": "Người có năng lực, phẩm chất và vị trí phù hợp có thể chấm dứt tình trạng bế tắc. Nhưng nguy cơ đổ vỡ vẫn còn khi mọi việc vừa ổn định. Nhớ đến những gì có thể mất và củng cố nền tảng là cách giữ cho tình thế mới được vững chắc."
+    },
+    {
+      "position": 6,
+      "title": "Bế tắc không phải trạng thái vĩnh viễn",
+      "interpretation": "Khi bế tắc đã đi đến giới hạn, có cơ hội phá bỏ những điều từng ngăn trở. Niềm vui đến sau thời kỳ khó khăn khi sự thông suốt được khôi phục, không phải chỉ vì mình đã chờ đủ lâu."
+    }
+  ],
+  "source": {
+    "file": "12-thien-dia-bi.md",
+    "sha256": "30531665eed6c2c9c10a397bc053cb470a573a5be38dffec4b2cad16117926e6"
+  }
+}
