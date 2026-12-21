@@ -1,0 +1,61 @@
+{
+  "number": 29,
+  "name": "Thuần Khảm",
+  "shortName": "Khảm",
+  "chineseName": "坎",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Giữ mình vững vàng giữa hiểm trở",
+    "artwork": "29.webp",
+    "naturalImage": "Nước nối tiếp nước, vực sâu chồng lên vực sâu.",
+    "symbolicInterpretation": "Nước vẫn tiếp tục chảy qua những vực sâu, không vì gặp trở ngại mà đổi bản tính. Con người cũng cần giữ cách sống đúng đắn của mình trong nghịch cảnh, rèn luyện đều đặn và kiên nhẫn hướng dẫn những người mình có trách nhiệm chăm lo.",
+    "coreMeaning": "Có những khó khăn nối tiếp nhau, đến mức một lần cố gắng chưa đủ để thoát ra. Giữ lòng thành thật, không đánh mất phương hướng và biết cách ứng xử trước nguy hiểm giúp ta sáng suốt ngay cả khi tình thế chưa được giải quyết. Hành động dựa trên sự vững vàng ấy có thể đem lại kết quả đáng kể.",
+    "shadow": "Khi hiểm nguy bủa vây, ta dễ nóng lòng thoát ra mà hành động thiếu suy xét, hoặc vì sợ hãi mà từ bỏ điều đúng đắn. Không phải mọi trở ngại đều cần phá bỏ; đôi khi những giới hạn và biện pháp phòng ngừa đúng lúc lại giúp bảo vệ mình và người khác.",
+    "distilledWisdom": "Hoàn cảnh có thể đổi thay liên tục, nhưng lòng thành thật và cách hành xử đúng đắn cần được giữ vững. Biết ứng phó với hiểm nguy không có nghĩa là lao vào hiểm nguy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng lún sâu vào nguy hiểm",
+      "interpretation": "Khi khó khăn đã chồng chất, cách ứng xử sai có thể khiến mình rơi vào tình thế sâu hơn và khó tự thoát ra. Đây là một nguy cơ nghiêm trọng; cần nhận ra điều đang đẩy mình đi sai hướng thay vì tiếp tục lặp lại."
+    },
+    {
+      "position": 2,
+      "title": "Giữ mục tiêu vừa sức",
+      "interpretation": "Nguy hiểm vẫn chưa qua và chưa đủ điều kiện để thoát khỏi tình thế. Tuy vậy, vẫn có thể làm được những việc nhỏ trong khả năng của mình. Đừng biến một kết quả nhỏ thành lý do để vội theo đuổi một bước tiến lớn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tiến lui mù quáng",
+      "interpretation": "Tiến lên cũng gặp nguy hiểm, ở lại hay lùi về cũng chưa yên. Khi chưa có lối đi khả thi, cố làm thêm chỉ khiến tình thế dễ lún sâu mà không đem lại kết quả. Đây là lúc chưa nên hành động."
+    },
+    {
+      "position": 4,
+      "title": "Chân thành và giản dị giúp vượt khó",
+      "interpretation": "Trong hoàn cảnh hiểm trở, sự hợp tác có thể bắt đầu từ một cử chỉ giản dị nhưng thật lòng. Không cần câu nệ hình thức khi có thể tìm cách tiếp cận phù hợp với người có khả năng cùng mình xử lý tình thế. Sự tin cậy và cách ứng xử đúng mực ấy có thể giúp tránh được sai lầm về sau."
+    },
+    {
+      "position": 5,
+      "title": "Chưa hết khó khăn, nhưng đã gần lối ra",
+      "interpretation": "Như nước trong vực chưa dâng ngang bờ, trở ngại vẫn chưa được tháo gỡ hoàn toàn. Đã có điều kiện tiến gần lối ra, nhưng chưa thể coi mình là đã thoát hiểm. Chỉ khi đưa tình thế trở lại ổn thỏa mới có thể tránh được lỗi."
+    },
+    {
+      "position": 6,
+      "title": "Sai lầm có thể trói buộc mình lâu dài",
+      "interpretation": "Khi đã đi sai đường đến mức bị ràng buộc chặt chẽ, con người có thể mất tự do lựa chọn trong một thời gian dài. Đây là tình thế nghiêm trọng, không dễ đảo ngược; không thể trông đợi một cách thoát ra nhanh chóng."
+    }
+  ],
+  "source": {
+    "file": "29-thuan-kham.md",
+    "sha256": "04e3cc299936d21c44cc551c456060fac7d0b664a7d18d04f57f0bdafc8b0ca4"
+  }
+}
