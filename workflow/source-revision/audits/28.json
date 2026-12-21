@@ -1,0 +1,584 @@
+{
+  "number": 28,
+  "sourceFile": "28-trach-phong-dai-qua.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 大過 — 易經",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/大過",
+      "accessed": "2026-12-21; mở trực tiếp trang, dòng 120–127"
+    },
+    {
+      "id": "Z",
+      "title": "周易 · 大過 — 彖、象",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/大過",
+      "accessed": "2026-12-21; mở trực tiếp trang, dòng 128–138"
+    },
+    {
+      "id": "W",
+      "title": "王弼注、孔穎達疏 · 周易正義/03大過",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03大過",
+      "accessed": "2026-12-21; mở trực tiếp trang, dòng 126–186"
+    },
+    {
+      "id": "C",
+      "title": "朱熹 · 周易本義 (四庫全書本) 卷1 · 大過",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-21; mở trực tiếp phần 大過 dòng 898–917"
+    },
+    {
+      "id": "L",
+      "title": "李鼎祚 · 周易集解 卷六 · 大過 (ghi rõ người được dẫn)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解_(李鼎祚)/卷六",
+      "accessed": "2026-12-21; đọc trực tiếp đoạn Đại Quá dòng 495–578 qua find mở toàn vùng"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "卦辭 · 棟橈",
+      "gloss": "Đòn nóc cong; có lợi khi có nơi/chỗ để đi, có thể hanh thông. Không phải lời cấm hành động."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初六 · 藉用白茅",
+      "gloss": "Lót cỏ tranh trắng, không có lỗi; hành vi lót trước nhằm phòng hộ."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "九二 · 枯楊生稊",
+      "gloss": "Dương khô nảy lộc; người chồng già có người vợ trẻ; không gì bất lợi trong hình tượng."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "九三 · 棟橈",
+      "gloss": "Đòn nóc cong, hung; nguy cơ thật sự."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "九四 · 棟隆",
+      "gloss": "Đòn nóc vồng/đứng vững, cát; có điều khác (有它) thì lận, đáng tiếc."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "九五 · 枯楊生華",
+      "gloss": "Cây dương khô ra hoa; phụ nữ già có chồng trai tráng; không lỗi nhưng không danh dự/lời khen."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上六 · 過涉滅頂",
+      "gloss": "Vượt nước quá sâu đến ngập đầu: hung, đồng thời vô cữu. Hai đánh giá khác nhau."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "彖 · 大者過、本末弱",
+      "gloss": "Phần mạnh quá mức, hai đầu gốc/ngọn lại yếu; giải nghĩa đòn nóc cong."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "彖 · 剛過而中、巽而說行",
+      "gloss": "Cứng mạnh quá mức nhưng có sự điều hòa, hành động thuận hòa, đi mới có cơ hội thông; thời Đại Quá quan trọng."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "大象 · 澤滅木",
+      "gloss": "Nước đầm tràn ngập cây: vượt quá mức thường. Giữ chính mình, độc lập không sợ; lui khỏi đời không u uất."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "小象 初六",
+      "gloss": "Mềm ở dưới: sự dè dặt và nâng đỡ ngay từ đầu."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "小象 九二",
+      "gloss": "Khác thường mà tương trợ, trao cho nhau điều còn thiếu."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "小象 九三",
+      "gloss": "Đòn nóc cong vì không thể có sự trợ giúp hữu hiệu."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "小象 九四",
+      "gloss": "Cát nhờ không bị bẻ cong bởi bên dưới."
+    },
+    {
+      "id": "Z7",
+      "witnessId": "Z",
+      "locator": "小象 九五",
+      "gloss": "Hoa không thể bền lâu; sự kết hợp kia bị đánh giá là không đẹp/đáng hổ thẹn theo quy ước cổ."
+    },
+    {
+      "id": "Z8",
+      "witnessId": "Z",
+      "locator": "小象 上六",
+      "gloss": "Hung của việc vượt quá sức nhưng không thể quy trách (不可咎)."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "卦名、卦辭 · 疏",
+      "gloss": "Khổng Dĩnh Đạt phân biệt quá thường và đi qua; thời suy nguy đòi năng lực vượt lệ thường để cứu khó, đi để cứu nguy mới thông."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "彖 · 剛過而中 注疏",
+      "gloss": "Vương Bật quy về hào 2: vượt vị trí thông thường để đỡ yếu nhưng không mất sự trung dung; thuận hòa thì khó có thể được giải quyết."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "大象 注疏",
+      "gloss": "Hai nghĩa: sự vật quá mức tự nhiên và người có năng lực vượt thường để cứu nguy. Độc lập/lánh đời không đổi phẩm chất."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "初六 注疏",
+      "gloss": "Trắng sạch, lấy mềm và kính cẩn để làm việc, thận trọng trong thời quá mức thì không lỗi."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "九二 注疏",
+      "gloss": "Sức mạnh vượt phận thông thường cứu cái suy yếu; phân sức mạnh và sự non trẻ để cùng thêm sức. Trọng tâm là cái quá mạnh giúp cái quá yếu."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "九三 注疏",
+      "gloss": "Cứng ở vị cứng, chỉ giữ phần mình, ràng buộc vào một mối ứng; sự hẹp hòi khiến không thể hỗ trợ/cứu nguy."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "九四 注疏",
+      "gloss": "Cứng ở vị mềm, có khả năng cứu cái yếu không bị nó làm cong; nhưng chỉ chăm vào mối ứng với sơ, ý chí không rộng, có lận."
+    },
+    {
+      "id": "W7",
+      "witnessId": "W",
+      "locator": "九五 注疏",
+      "gloss": "Ở vị trí cao, có chút công cứu suy nhưng cứng ở vị cứng nên ích nhỏ: hoa chứ không chồi, không được lâu, chưa đáng khen."
+    },
+    {
+      "id": "W8",
+      "witnessId": "W",
+      "locator": "上六 注疏",
+      "gloss": "Dấn quá sâu khiến gặp họa; ý muốn cứu thời/cứu nguy là đúng nhưng không thành công. Phân biệt kết quả xấu và trách nhiệm đạo nghĩa."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "卦辭、彖",
+      "gloss": "Bốn dương ở giữa quá thịnh, hai âm ngoài không chịu nổi sức nặng; hào 2 và 5 ở giữa, kết hợp thuận hòa cho phép có hướng đi."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "彖 · 大過之時",
+      "gloss": "Thời bất thường chỉ người có tài vượt thường mới có thể cứu giúp; không mặc định ai cũng đủ khả năng."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "大象",
+      "gloss": "Cây bị nước ngập là tượng quá mức; giữ mình không sợ, không u uất là cách hành xử khác thường."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "初六",
+      "gloss": "Mềm ở dưới, thận trọng hơn thường; cỏ tranh trắng sạch, không lỗi."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "九二",
+      "gloss": "Bản Tứ khố chép 梯, giải là rễ; hồi sinh từ dưới rồi sinh trưởng lên trên, liên hệ sơ âm."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "九三",
+      "gloss": "Hào 3 và 4 tượng đòn nóc; 3 quá cứng không chịu nổi tải trọng, nguy."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "九四",
+      "gloss": "Cứng đặt nơi mềm nên vượt thường mà không quá mức; thêm mềm do mối ứng sơ thì lại quá mềm, có lận."
+    },
+    {
+      "id": "C7",
+      "witnessId": "C",
+      "locator": "九五",
+      "gloss": "Quá thịnh đến gần cuối, kề âm ở cuối; đối lập với 2 về cả tượng và lời chiêm."
+    },
+    {
+      "id": "C8",
+      "witnessId": "C",
+      "locator": "上六",
+      "gloss": "Ở cực điểm, sức yếu không đủ giải nguy; xét đạo nghĩa không lỗi. Ví dụ cổ coi trọng giữ nghĩa, không phải khuyến khích sự tự hại."
+    },
+    {
+      "id": "L0",
+      "witnessId": "L",
+      "locator": "卷六 大過 卦辭、彖 · 虞翻、向秀、侯果",
+      "gloss": "Ngu Phiên gán các phép biến và hào 2; Hướng Tú giải hai đầu yếu là khởi đầu/kết thúc; Hầu Quả liên hệ quân thần. Không tuyệt đối hóa một hệ giải."
+    },
+    {
+      "id": "L1",
+      "witnessId": "L",
+      "locator": "初六 · 侯果",
+      "gloss": "Thành kính, cẩn thận đến tột bậc giúp tránh lỗi dù ở vị thế không thuận."
+    },
+    {
+      "id": "L2",
+      "witnessId": "L",
+      "locator": "九二 · 虞翻",
+      "gloss": "稊 là mầm non/lá chưa xòe; kể cả sau suy cạn vẫn có khả năng tái sinh khi có nước."
+    },
+    {
+      "id": "L3",
+      "witnessId": "L",
+      "locator": "九三 · 虞翻",
+      "gloss": "Hai đầu yếu, sự trợ lực không thích hợp còn làm cong thêm; không đơn giản cứ thêm trợ lực là tốt."
+    },
+    {
+      "id": "L4",
+      "witnessId": "L",
+      "locator": "九四 · 虞翻",
+      "gloss": "Dịch chuyển sai vị có thể rơi vào nguy; cách giải 有他 khác với Vương Bật/Chu Hy."
+    },
+    {
+      "id": "L5",
+      "witnessId": "L",
+      "locator": "九五 · 虞翻",
+      "gloss": "Ra hoa nhưng không lâu; bất đồng với cách quy hai hào âm cho nữ/lão phụ, phản ánh tranh luận cấu trúc cổ."
+    },
+    {
+      "id": "L6",
+      "witnessId": "L",
+      "locator": "上六 · 虞翻、九家易",
+      "gloss": "Ngu Phiên giải vô cữu do được vị; Cửu Gia Dịch nhấn mạnh thời khác thường và không quy lỗi cho người làm theo đạo nghĩa."
+    },
+    {
+      "id": "L7",
+      "witnessId": "L",
+      "locator": "序卦 sau Đại Quá · 崔覲",
+      "gloss": "Không thể kéo dài tình trạng quá mức đến tận cùng, cực quá dẫn đến hiểm; đây là giải thích thứ tự quẻ, không phải dự báo tất định."
+    }
+  ],
+  "meaning": {
+    "nature": "Đại Quá = 大者過, dương quá thịnh ở giữa, âm yếu ở hai đầu. Đòn nóc cong là cấu trúc chịu tải mất cân đối; đầm nước ngập cây là ảnh tượng vượt mức. Đây vừa là sự nguy do quá mức, vừa là thời bất thường cần năng lực cứu suy vượt mức thường, không chỉ là mệt mỏi hay tải công việc.",
+    "movement": "Quái từ có lợi đi và thông; Thoán xác định cương quá mà giữ trung, Tốn và Đoài thuận hòa khi hành động. Mạnh phải bổ được cho yếu; không dùng cứng thêm cho cứng hoặc mềm quá mức. Đại Tượng thêm khả năng tự đứng vững và bình thản khi lui khỏi đời; không mâu thuẫn với việc chủ động giải nguy khi phù hợp.",
+    "timeAndPosition": "Từ dưới lên 0,1,1,1,1,0. Sơ yếu/mềm ở dưới, cẩn trọng. 2 dương vị âm ở giữa dưới, kề sơ, có khả năng cứu suy; 3 đạt cực của nội quái, dương vị dương, hẹp và cứng nên không chịu được tải. 4 dương vị âm, đòn nóc nâng, nhưng mối ứng sơ có cảnh báo. 5 dương vị dương, trung và cao nhưng đã cuối thời mạnh, kề thượng, chỉ có hoa không hồi sinh vững. 6 âm ở cực quá, năng lực không đủ, hung nhưng không quy lỗi. Các hào đối chiếu nhau theo tượng, không mặc định là sáu giai đoạn của cùng một người.",
+    "limits": "Quái có hướng đi có lợi, không cam kết mọi hành động hay thắng lợi. Sơ vô cữu không đồng nhất với cát; 2 vô bất lợi trong kết hợp bổ trợ; 3 hung; 4 cát song có nó/điều khác thì lận; 5 vô cữu vô dự; 6 hung vô cữu. Mức độ kết quả và đạo nghĩa khác nhau. Không coi hy sinh đến hủy mình là chuẩn mực; không áp dụng giới/tuổi của ẩn dụ thành chuẩn quan hệ hiện đại.",
+    "uncertainty": "Vương Bật quy 剛過而中 chủ yếu hào 2; Chu Hy xét cả 2 và 5 trung, Ngu Phiên dùng hệ quẻ biến khác. 稊 trong Vương/Khổng là chồi/bông non, Ngu là lá chưa xòe; bản Tứ khố Chu Hy chép 梯 và giải rễ: cùng hướng hồi sinh thực chất. 有它 ở 4: Vương/Khổng thiên lệch vào ứng sơ, Chu Hy quá mềm do sơ, Ngu Phiên cảnh báo biến sai vị; không đóng đinh một người hay việc ngoài cụ thể. 5 đối lập 2 về khả năng hồi sinh, văn cổ đánh giá quan hệ già-trẻ theo quy phạm thời đó; giữ giới hạn, không quy kết quan hệ hiện đại. 6 Vương/Khổng nhấn ý cứu nguy, Chu Hy giữ nghĩa dù tài yếu, Ngu Phiên giải theo vị; không suy mọi việc quá sức đều đúng."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề dễ hiểu về sự quá mức; core bổ sung mặt tích cực của việc vượt lệ thường.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "rewrite",
+      "reason": "Đầm nằm trên cây chỉ tả vị trí; khôi phục nước ngập cây đúng Đại Tượng.",
+      "anchorIds": [
+        "Z2",
+        "W2",
+        "C2"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ giả định áp lực trực tiếp trên thân cây; dùng hai ảnh tượng riêng: nước ngập cây, đòn nóc cong hai đầu yếu.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "Z2",
+        "W2",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "revise",
+      "reason": "Giữ hai câu đời thường; bổ sung quái từ lợi đi, cương trung thuận hòa; hành động để tháo gỡ tình thế không phải gánh thêm.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "Z1",
+        "W0",
+        "W1",
+        "C0",
+        "C1"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Giữ cảnh báo đúng tượng đòn nóc, bỏ từ nối phụ thuộc vào core để đọc riêng; không tất định thất bại.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "Z1",
+        "J3",
+        "J4"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Bản cũ thiếu giáo huấn Đại Tượng; thêm đứng độc lập không sợ và lui mà không buồn, không biến lui thành bỏ cuộc.",
+      "anchorIds": [
+        "Z2",
+        "W2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề giàu hàm ý thận trọng ngay trước lúc bắt đầu.",
+      "anchorIds": [
+        "J1",
+        "Z3",
+        "W3",
+        "C3",
+        "L1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "revise",
+      "reason": "Giữ câu đầu, làm rõ cẩn trọng vượt mức thường và có thể tránh lỗi; không bảo đảm an toàn.",
+      "anchorIds": [
+        "J1",
+        "Z3",
+        "W3",
+        "C3",
+        "L1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề nêu tái sinh thực chất.",
+      "anchorIds": [
+        "J2",
+        "Z4",
+        "W4",
+        "C4",
+        "L2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ ví dụ hẹp về tổ chức; giữ mầm non, tương trợ khác thường hữu ích, không biến thành phán tuổi tác.",
+      "anchorIds": [
+        "J2",
+        "Z4",
+        "W4",
+        "C4",
+        "L2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề về gánh quá sức làm cong đòn nóc.",
+      "anchorIds": [
+        "J3",
+        "Z5",
+        "W5",
+        "C5",
+        "L3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Câu nguyên thiếu hung và không thể được trợ giúp hiệu quả do cứng/hẹp; nêu cả hai, không cho rằng chỉ cần kiên trì.",
+      "anchorIds": [
+        "J3",
+        "Z5",
+        "W5",
+        "C5",
+        "L3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề thể hiện khả năng nâng đỡ.",
+      "anchorIds": [
+        "J4",
+        "Z6",
+        "W6",
+        "C6",
+        "L4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay lời khuyên mở rộng/đa mục tiêu không có căn cứ; rõ cát và cảnh báo lận, liên kết dị giải quá mềm hoặc hẹp vào chỗ dựa.",
+      "anchorIds": [
+        "J4",
+        "Z6",
+        "W6",
+        "C6",
+        "L4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề phân biệt hồi sinh nhất thời.",
+      "anchorIds": [
+        "J5",
+        "Z7",
+        "W7",
+        "C7",
+        "L5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục hoa không bền và vô cữu vô dự; không gán kết quả cho giới/tuổi.",
+      "anchorIds": [
+        "J5",
+        "Z7",
+        "W7",
+        "C7",
+        "L5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề về cái giá, không ca ngợi hy sinh.",
+      "anchorIds": [
+        "J6",
+        "Z8",
+        "W8",
+        "C8",
+        "L6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Làm rõ hung và vô cữu có thể đồng thời, điều kiện đạo nghĩa không phải bất cứ việc liều lĩnh nào, không khuyên tự hại.",
+      "anchorIds": [
+        "J6",
+        "Z8",
+        "W8",
+        "C8",
+        "L6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: lót cỏ trắng, cẩn trọng hơn thường, điều kiện tránh lỗi; không gọi đại cát."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: tái sinh thật nhờ bổ trợ mạnh/yếu khác thường, rất thuận lợi trong tượng; khác Ngũ nở hoa."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: quá cứng, hẹp, mất trợ lực hữu hiệu, sức chịu đựng nguy ngập; giữ hung."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: cứng được điều hòa, đòn nóc nâng vững, cát; điều khác/đối tác quá mềm hay lệ thuộc hẹp vẫn là đáng tiếc; không dự báo cụ thể."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: chỉ ra hoa không bền, ít ích thực; không lỗi song không đáng khen, không diễn thành hung."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: cực quá sâu, sức không đủ, hậu quả nghiêm trọng; động cơ cứu khó đúng nghĩa không nên quy lỗi; không biến vô cữu thành bình an."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Rà từng trường theo J/Z/W/C/L. Sửa hình tượng đầm đè cây thành ngập cây và tách đòn nóc. Bản nháp ban đầu quá nhấn giảm tải: khôi phục lợi có chỗ đi và cương trung thuận hòa. Sửa Tứ từ đề xuất tăng hỗ trợ chung thành sự linh hoạt mà không lệ thuộc; giữ cát/lận. Thêm vô cữu vô dự vào Ngũ và hung vô cữu vào Thượng; không gán đạo nghĩa cho mọi hy sinh. Kiểm đủ sáu hào theo anchors, không thêm biệt từ.",
+    "editorial": "L1 PASS — tiêu đề và trường đọc hiểu bằng ngôn ngữ thường, ví dụ Ngũ hoa không bền. L2 PASS — không thuật ngữ cổ/tên chú giải, chỉ giữ ảnh cây/đòn nóc; nghĩa nghiên cứu ở audit. L3 PASS — đặc trưng vượt tải, vượt lệ thường điều hòa, 2 hồi sinh thật/5 nhất thời; điều kiện tránh lỗi, hung, cát/lận, vô cữu vô dự giữ đủ. L4 PASS — bỏ ví dụ công việc riêng, câu kết lặp; đổi đòn nóc thành thanh xà đỡ mái, bỏ từ nối Nhưng ở shadow để đứng độc lập; core nói cách hành xử, shadow cảnh báo cấu trúc, wisdom giữ độc lập và bình thản. L5 PASS — đọc riêng từng hào, điều kiện rõ, không tiên đoán kết quả. So sánh: editorial.naturalImage “Đầm nằm trên cây” → “Nước đầm dâng cao đến mức nhấn chìm cả cây”; editorial.coreMeaning giữ hai câu, thêm chủ động linh hoạt có chừng mực (J0/Z1); lineReadings.4.interpretation bỏ hai ví dụ về người/tổ chức, thêm không sai nhưng không đáng khen (J5/Z7); lineReadings.5.interpretation thêm phân biệt không đáng trách và tổn thất (J6/Z8). Rà mắt từng trường, không xác minh việc đọc thành tiếng bằng âm thanh."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 28,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Đại Quá tĩnh: nói tình thế quá mức cần giải quyết chủ động, có chừng mực và khả năng đứng riêng; không chèn hào hay quẻ khác. Không phán thất bại hoặc thắng lợi."
+    },
+    {
+      "kind": "main",
+      "main": 28,
+      "changingPositions": [
+        2,
+        4
+      ],
+      "emerging": 39,
+      "observation": "Đại Quá → Kiển: core vẫn xác lập sức nặng quá mức và khả năng tìm cách vượt khó; không suy cơ hội thuận thành chắc chắn; không trộn hai hào hoặc luận Kiển trong source."
+    },
+    {
+      "kind": "changing-line",
+      "main": 28,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 47,
+      "observation": "Đại Quá hào 3 → Khốn: đọc riêng nguy cơ đòn nóc cong, cứng nhắc không nhận trợ lực hữu hiệu; không áp hung lên toàn quẻ."
+    },
+    {
+      "kind": "emerging",
+      "main": 44,
+      "changingPositions": [
+        6
+      ],
+      "emerging": 28,
+      "observation": "Cấu hào 6 → Đại Quá: góc nhìn xu hướng đòi xem sức nặng và cách hành động tương xứng; không phán kết quả sẽ sụp đổ hay được cứu."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
