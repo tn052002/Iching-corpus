@@ -1,6 +1,6 @@
 {
   "version": "source-revision-1.0",
-  "enabled": false,
+  "enabled": true,
   "pauseAfter": 1,
   "hexagrams": [
     {
