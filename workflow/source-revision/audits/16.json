@@ -1,0 +1,548 @@
+{
+  "number": 16,
+  "sourceFile": "16-loi-dia-du.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 豫 — quái từ, hào từ",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/豫",
+      "accessed": "2026-12-20 địa phương (2026-12-21 UTC), mở trang và đọc trực tiếp: 易經 L120–127"
+    },
+    {
+      "id": "T",
+      "title": "周易 · 豫 — Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/豫",
+      "accessed": "2026-12-20 địa phương (2026-12-21 UTC), mở trang và đọc trực tiếp: 彖 L128–129, 象 L131–138"
+    },
+    {
+      "id": "H",
+      "title": "易傳 · 繫辭下 — Hệ Từ Hạ",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/繫辭下",
+      "accessed": "2026-12-20 địa phương (2026-12-21 UTC), mở trang và đọc trực tiếp: chương 2 L147, chương 4 L175"
+    },
+    {
+      "id": "K",
+      "title": "周易正義 · 豫 — Vương Bật chú / Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易正義/02豫",
+      "accessed": "2026-12-20 địa phương (2026-12-21 UTC), mở trang và đọc trực tiếp: L126–177, từng hào và chú/sớ"
+    },
+    {
+      "id": "Z",
+      "title": "周易本義 · 豫 — Chu Hy",
+      "layer": "commentary",
+      "url": "https://www.eee-learning.com/book/juicy16",
+      "accessed": "2026-12-20 địa phương (2026-12-21 UTC), mở trang và đọc trực tiếp: L28–84; quái từ, Thoán/Tượng, đủ sáu hào"
+    },
+    {
+      "id": "ZB",
+      "title": "别本周易本義 · 卷一 — Chu Hy, bản do Thành Củ biên",
+      "layer": "commentary",
+      "url": "https://www.shidianguji.com/zh/book/SK0031/chapter/1l9qjop3e0ap7",
+      "accessed": "2026-12-20 địa phương (2026-12-21 UTC), mở trang và đọc trực tiếp: L25, đối chiếu bản số hóa/OCR; chỉ dùng đoạn đọc rõ"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "quái từ L121",
+      "gloss": "Lợi kiến hầu hành sư: thuận cho lập người giữ trách nhiệm cai quản và huy động lực lượng; lợi cụ thể, không phải lời hứa mọi sự đều cát."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初六 L122",
+      "gloss": "Vui mà kêu vang/phô bày, lời đoán hung."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 L123",
+      "gloss": "Vững như đá, không chờ hết ngày; giữ đúng thì tốt."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "六三 L124",
+      "gloss": "盱豫 dẫn đến hối; chậm trễ cũng có hối. Hai vế không được bỏ."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "九四 L125",
+      "gloss": "Niềm vui có nguồn ở đây, có thu được lớn; đừng nghi ngờ, bạn hữu hợp lại. Bản hiển thị 戠, ghi dị bản 簪."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "六五 L126",
+      "gloss": "Hình ảnh bệnh kéo dài nhưng không chết; không phải bệnh án hay lời bảo đảm y khoa."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上六 L127",
+      "gloss": "Chìm trong vui đến mờ tối; dù đã thành, có thay đổi thì không mắc lỗi."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖 L129",
+      "gloss": "Mạnh được hưởng ứng, chí được thực hiện; thuận mà động. Không đồng nhất với sự hưng phấn cá nhân."
+    },
+    {
+      "id": "T0b",
+      "witnessId": "T",
+      "locator": "彖 L129, 日月/四時/刑罰",
+      "gloss": "Vận động đúng lẽ như nhật nguyệt và mùa tiết, hành động hợp lẽ khiến kỷ cương công bằng và người dân chấp nhận."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "大象 L132",
+      "gloss": "Sấm từ đất bừng lên; tiên vương làm nhạc tôn vinh đức, dùng lễ nhạc kính trời và tổ tiên."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "小象 初六 L133",
+      "gloss": "Chí vui đến cùng cực, là nguyên cớ hung."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "小象 六二 L134",
+      "gloss": "Không hết ngày và chính bền tốt vì ở giữa và đúng."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 六三 L135",
+      "gloss": "Hối vì vị không thích đáng."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 九四 L136",
+      "gloss": "Có thu được lớn vì chí được thi hành rộng."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 六五 L137",
+      "gloss": "Bệnh do cưỡi trên hào mạnh; không chết vì trung chưa mất."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 上六 L138",
+      "gloss": "Niềm vui mờ tối ở chỗ cùng cực, không thể kéo dài."
+    },
+    {
+      "id": "H2",
+      "witnessId": "H",
+      "locator": "chương 2 L147",
+      "gloss": "Truyện liên hệ Dự với phòng bị trước sự xâm nhập; không biến quẻ từ hòa thuận thành nghĩa duy nhất là dự phòng."
+    },
+    {
+      "id": "H4",
+      "witnessId": "H",
+      "locator": "chương 4 L175",
+      "gloss": "Giữ nguyên tắc không nịnh trên, không khinh dưới, thấy dấu hiệu vừa nảy sinh và hành động ngay; chắc như đá nên không cần đợi cuối ngày."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "quái từ sớ L126–128",
+      "gloss": "Dự là dật dự trong hòa thuận mà động không trái lòng người; huy động phù hợp lẽ, không làm hại người vô tội. Hưởng lạc không phải đường dùng lâu dài."
+    },
+    {
+      "id": "K0b",
+      "witnessId": "K",
+      "locator": "Thoán sớ L130–131",
+      "gloss": "Khổng chỉ đích danh Cửu Tứ và Sơ Lục là cương/ứng; nội Khôn thuận, ngoại Chấn động; người theo vì hành động phù hợp, xử lý công bằng không lạm phạt."
+    },
+    {
+      "id": "KI",
+      "witnessId": "K",
+      "locator": "Đại Tượng sớ L132–134",
+      "gloss": "Sấm dấy động khiến muôn vật sinh trưởng; làm nhạc phát huy đức lớn, dùng trong lễ kính trời và tổ tiên."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "Sơ chú/sớ L136–142",
+      "gloss": "Sơ đặc biệt ứng Tứ nên rất đắc chí, vui quá sinh buông thả/phô trương; vui tới cùng tức hung."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "Nhị chú/sớ L143–149",
+      "gloss": "Đắc vị và trung, thuận không theo bừa, vui không quá mức; không nịnh trên hay khinh dưới; thấy dấu hiệu từ đầu thì rời điều xấu, giữ điều đúng ngay."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "Tam chú/sớ L151–156",
+      "gloss": "Tam ở cuối nội quái, sai vị, kề chủ động Dự. Khổng đọc 盱 là vẻ vui cầu dự; theo đuổi vui hoặc chần chừ không theo đều hối, thế tiến lui không đúng chỗ."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "Tứ chú/sớ L158–164",
+      "gloss": "Một dương là nguồn người khác hưởng dự; nếu nghi người, họ cũng nghi lại. Đối đãi với lòng tin thì bạn tụ họp nhanh; chí ý tương đồng là đại đắc."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "Ngũ chú/sớ L166–171",
+      "gloss": "Tứ thực quyền và chế ước, Ngũ không tranh nổi nhưng vẫn có vị tôn và ở trung; kéo dài tình thế khó chịu mà chưa mất vị."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "Thượng chú/sớ L173–177",
+      "gloss": "Đắm vui đến mờ mắt và thành thói, không thể lâu. Chỉ khi tự suy xét và thực sự thay đổi mới tránh lỗi."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "quái từ và Thoán L30–44",
+      "gloss": "Dự là hòa lạc, lòng người đồng thuận hưởng ứng người trên; Tứ được hưởng ứng, động theo thuận; lời chiêm lợi lập người lãnh đạo, huy động lực lượng."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng L46–48",
+      "gloss": "Sấm vọt khỏi đất là hòa tới cực; làm nhạc vừa theo âm thanh vừa theo nghĩa, dùng lễ lớn."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Sơ L50–56",
+      "gloss": "Có người mạnh hỗ trợ nên vui khoe mình; hung. Chu Hy phân biệt cái vui chung ở quái từ/Tứ và cái vui riêng ở các hào khác."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Nhị L58–61",
+      "gloss": "Riêng Nhị trung chính giữa tình thế dễ đắm vui, tĩnh và vững nên thấy được thay đổi rất nhỏ, quyết ngay; như thế thì đúng và tốt."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tam L63–67",
+      "gloss": "盱 là nhìn lên Tứ, đắm vui; cần sớm hối và sửa, trì hoãn sửa mới có hối."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tứ L69–73",
+      "gloss": "Chỗ phát sinh Dự; đại hữu đắc; cần hết lòng thành thực, không nghi, bạn tụ họp nhanh theo về."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Ngũ L75–79",
+      "gloss": "Mềm ở vị cao, say vui và bị sức Tứ áp đảo, người không theo; ở trung nên chưa mất hẳn. 不死 không phải không có nguy."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Thượng L81–84",
+      "gloss": "Dự đến mờ tối, dù sự đã thành vẫn có thể đổi; sửa lỗi thì vô cữu."
+    },
+    {
+      "id": "ZB4",
+      "witnessId": "ZB",
+      "locator": "mục 豫, L25, Cửu Tứ",
+      "gloss": "Bản số hóa giữ 簪 và lời giải tụ/nhanh, nhất trí về thành tín và hội tụ; không dùng phần OCR lược hụt để suy thêm."
+    },
+    {
+      "id": "ZB6",
+      "witnessId": "ZB",
+      "locator": "mục 豫, L25, Thượng Lục",
+      "gloss": "Có thay đổi và bù đắp lỗi thì vô cữu; cách chấm giữa 冥豫 và 成有渝 không đổi điều kiện sửa lỗi."
+    }
+  ],
+  "meaning": {
+    "nature": "豫: hòa lạc/逸豫. Quái từ mang nghĩa cộng đồng (lợi kiến hầu hành sư), không đơn giản là một người đang vui hoặc có động lực. Thoán cho cương được ứng, thuận mà động; Đại Tượng nhạc/lễ phát huy giá trị tốt đẹp, kết nối cộng đồng và sự kính nhớ. Hệ Từ còn liên hệ tượng Dự với chuẩn bị bảo vệ, là lớp triển khai chứ không thay quái từ.",
+    "movement": "Sức động xuất hiện và được hưởng ứng, nếu theo lẽ và lòng người thì có thể tập hợp, giao trách nhiệm và hành động lớn. Tứ một dương ở đầu ngoại quái, là nguồn vui của các hào khác, có sức thực hiện chí; sự hòa vui là điều kiện huy động chứ không phải cứ hứng lên thì thành công. Trái lại các hào riêng mô tả tự mãn, độc lập tỉnh táo, lệ thuộc, áp lực vị thế, mê vui và khả năng sửa. Không mặc định chuỗi tâm lý sáu bước.",
+    "timeAndPosition": "Nội Khôn thuận, ngoại Chấn động. Sơ âm ở vị đầu, chính ứng với Tứ nên có chống lưng và dễ đắc chí; Nhị âm vị chẵn, trung chính, không chính ứng với Ngũ cùng âm, vững không tùy người. Tam âm vị lẻ bất chính, cuối nội quái sát Tứ, dễ cầu vui ở người trên, tiến lui mất chỗ. Tứ dương vị chẵn không chính vị kỹ thuật nhưng là chủ động Dự, được nhiều hưởng ứng; Khổng nói chính ứng Sơ, Chu Hy nói rộng cả trên dưới. Ngũ âm vị lẻ, trung mà không chính, kề/cưỡi Tứ mạnh, vị cao không mất song thực quyền suy. Thượng âm ở cực Dự, lâu thành mê nhưng vẫn trong thể động, còn có thể thay đổi. Không suy diễn chính ứng cho các cặp cùng âm.",
+    "limits": "Quái từ lợi cụ thể cho việc tổ chức/huy động thuận lẽ, không có lời lợi trinh chung; K0 nêu dật lạc không bền. Sơ hung do đắc chí khoe quá; Nhị trinh cát với vững và thấy sớm, không đồng nghĩa cứng nhắc; Tam hối và chậm có hối; Tứ đại đắc gắn tin nhau, không nghi; Ngũ thường chịu khó nhưng chưa mất nền/vị, không dự báo sức khỏe; Thượng không thể kéo dài mê vui, vô cữu khi thực sự đổi và sửa lỗi.",
+    "uncertainty": "Dự trong Kinh không định nghĩa từ nguyên độc nhất, chú truyền thống đọc hòa lạc/逸豫; Hệ Từ lấy thêm tượng phòng bị. Tứ 戠/簪 dị tự, cả Vương/Khổng giải nhanh, Chu Hy tụ và nhanh, giữ hàm ý hợp bạn. Tam 盱 Khổng đọc vẻ vui cầu dự và chần chừ không theo cũng hối; Chu Hy đọc ngước nhìn lên Tứ, hối và phải sửa sớm. Giữ cơ chế phụ thuộc, tiến lui do người khác và nguy chậm điều chỉnh; không khẳng định hai giải đồng nhất. Ngũ 貞疾 hình tượng bệnh dai dẳng: Vương/Khổng nhấn quyền Tứ/vị Ngũ còn; Chu Hy thêm mê vui, người không theo; không tuyên bố bất tử hay lời y khoa. Thượng bản Chu Hy chấm sau 冥豫, Chính Nghĩa chấm sau 成; cả hai cho thấy dù đã thành, đổi mới tránh lỗi. Hình ảnh kiến hầu/hành sư, hình phạt và tế lễ gắn tổ chức xã hội cổ; diễn hàm ý hợp tác đúng lẽ và tôn vinh giá trị chung, không cổ vũ cưỡng ép hay tái lập nghi lễ."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tựa gốc biểu thị đúng năng lực của niềm vui khi trở thành sức chung; phần core bổ sung điều kiện hòa thuận.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Sấm đánh thức sức sống là ảnh Đại Tượng, được sớ giải dấy động muôn vật.",
+      "anchorIds": [
+        "TI",
+        "KI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Giữ sức đánh thức của hình ảnh nhưng thay cảm hứng cá nhân bằng hàm ý lễ nhạc chung tôn vinh đức, kính nhớ.",
+      "anchorIds": [
+        "TI",
+        "KI",
+        "ZI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Bản gốc có cùng mục tiêu nhưng thiếu thuận mà động và lợi của giao trách nhiệm/huy động lớn, cũng như lẽ công bằng. Khôi phục động lực có người hưởng ứng, điều kiện đúng lẽ, ứng dụng rộng, không hứa kết quả.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T0b",
+        "K0",
+        "K0b",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Cảnh báo cảm xúc mạnh của original có căn cứ; nói rõ dật lạc quá mức, và khác biệt niềm vui riêng với lòng người hòa hợp, không chỉ phấn khích vô nền tảng.",
+      "anchorIds": [
+        "J1",
+        "J6",
+        "T1",
+        "T6",
+        "K0",
+        "Z1",
+        "Z2"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Original thiên về mục tiêu ý nghĩa/trách nhiệm nói chung; định rõ cơ chế thuận với lòng người và hành động hợp lẽ.",
+      "anchorIds": [
+        "T0",
+        "T0b",
+        "K0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Tựa nguyên bản giữ đúng cảnh báo minh dự, không phải cấm niềm vui.",
+      "anchorIds": [
+        "J1",
+        "K1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay giả định cơ hội mới và lời coaching bằng có hậu thuẫn nên đắc chí, phô trương và cảnh báo hung thực, không hứa tránh nếu chỉ hành động.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ vững vàng giữa hứng khởi đúng ý vững như đá, không theo bừa.",
+      "anchorIds": [
+        "J2",
+        "K2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Bổ sung không nịnh/khinh và thấy dấu hiệu sớm, kịp rời sai, giữ trinh cát thay gợi một quyết định chung chung.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "H4",
+        "K2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Tựa gốc thu hẹp vào tán thưởng; nhấn lệ thuộc vào người khác khi tiến/lui và chậm có hối.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ sự hướng lên người có ảnh hưởng nhưng phục hồi hối và nguy của chậm trễ; diễn điểm chung của dị giải, không biến thành quy luật tự do/bình an.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Khơi dậy sức chung là đúng nguồn Dự của Tứ.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục đại hữu đắc,勿疑, lòng tin qua lại và bạn tụ nhanh; bỏ nguy sùng bái giả định và quy tắc lãnh đạo không có trong hào.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "Z4",
+        "ZB4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Vị cao mà không tự chủ chính là hình tượng Vương/Khổng và Chu Hy; không ưu tiên địa vị như thành công.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chỉ đề cập tổ chức ổn định bề ngoài; phục hồi vị cao, thực quyền bị người khác chi phối, còn nền/vị chưa mất nhưng khó kéo dài; không phán sức khỏe.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Tựa gốc sát thoát mê vui, không cần thay từ.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thiên về khả năng tỉnh ra; giữ vô cữu có điều kiện thực sự đổi và sửa dù thói đã thành, không chỉ biết nguy.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "Z6",
+        "ZB6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "初六: sự ủng hộ khiến đắc chí, phô vui quá mức, hung; khác với niềm vui chung của quái."
+    },
+    {
+      "position": 2,
+      "observation": "六二: giữa hứng khởi giữ nguyên tắc, nhận ra dấu hiệu từ sớm và hành động không đợi cuối ngày; trinh cát."
+    },
+    {
+      "position": 3,
+      "observation": "六三: kề chủ Dự và lệ thuộc sự vui/ủng hộ từ người trên khiến mất hướng; cả cầu vui lẫn trì hoãn có thể hối, phải kịp điều chỉnh. Không chỉ nhu cầu được khen."
+    },
+    {
+      "position": 4,
+      "observation": "九四: nguồn của lòng vui hưởng ứng, đại đắc; lòng tin làm bạn tụ nhanh, khác phô vui ở Sơ."
+    },
+    {
+      "position": 5,
+      "observation": "六五: vị cao còn nhưng sức chủ động bị người khác chế ước, bất ổn dai dẳng; không đồng nhất với sụp đổ hay lời tiên đoán bệnh."
+    },
+    {
+      "position": 6,
+      "observation": "上六: say mê đến thành thói khó dài, chỉ thực sự thay đổi, sửa lỗi mới vô cữu; không chỉ nhận thức."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu từng trường với J/T/H/K/Z: khôi phục lợi kiến hầu hành sư và điều kiện thuận lý; Đại Tượng giữ nhạc, đức, kính nhớ. Sơ hung không làm nhẹ thành chỉ nên khiêm tốn; Nhị bổ sung tri cơ và không trì hoãn; Tam bảo toàn hai vế hối và sự bất đồng K3/Z3; Tứ thêm đại đắc, tin nhau, hợp bạn; Ngũ giữ áp lực dai dẳng và vị chưa mất thay lời đoán sức khỏe; Thượng nhấn đổi/sửa mới vô cữu. Không bê ngôn ngữ thiết chế/quân sự cổ vào lời khuyên hiện đại.",
+    "editorial": "L1 PASS: tiêu đề và từng đoạn tự hiểu, như Nhị bình tĩnh/nhận dấu hiệu sớm, Ngũ vị cao còn nhưng bị chi phối. L2 PASS: không tên kinh/chú, Hán tự, cấu tạo hay kỹ thuật quẻ biến trong editable; còn sấm và nhạc có nghĩa. L3 PASS: core thuận lòng người, giao trách nhiệm và tập hợp; Sơ/Tứ vui riêng-vui chung, Tam chậm có hối, Ngũ chưa mất vị nhưng bị chi phối, Thượng sửa lỗi có điều kiện. L4 PASS: mỗi trường có vai riêng, bỏ câu coaching/sùng bái và rút câu, giữ 7 field original nếu đã đúng. L5 PASS: mỗi hào độc lập, không phán chắc, không lĩnh vực riêng. Ví dụ editorial.coreMeaning từ cảm hứng chung sang đồng thuận + giao trách nhiệm đúng lẽ (J0/T0/K0); lineReadings.1.interpretation từ quyết định kịp thời chung chung sang thấy dấu hiệu sớm và giữ điều đúng (J2/H4); lineReadings.2.interpretation từ tìm tán thưởng và bình an sang lệ thuộc, tiến lui và chậm hối (J3/K3/Z3); lineReadings.4.interpretation từ bất ổn tổ chức sang vị còn, bị chi phối (J5/K5/Z5). Đã đọc trực quan từng field độc lập và trong chỉnh thể; không thể kiểm chứng đọc thành tiếng bằng âm thanh trong runtime này."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 16,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "000100: chỉ đọc tình thế hòa hợp, thuận cho quy tụ/giao trách nhiệm khi hành động hợp lẽ; không tự suy Sơ hay Tứ là hào biến."
+    },
+    {
+      "kind": "main",
+      "main": 16,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 24,
+      "observation": "000100 đảo 1 và 4 thành 100000 (Phục 24). Core của Dự đứng độc lập; Sơ cảnh báo vui riêng đắc chí, Tứ niềm vui chung và tin nhau. Không gộp thành lời tiên đoán Phục."
+    },
+    {
+      "kind": "changing-line",
+      "main": 16,
+      "changingPositions": [
+        2
+      ],
+      "emerging": 40,
+      "observation": "000100 đảo 2 thành 010100 (Giải 40). Nhị riêng nêu giữ nguyên tắc, thấy dấu hiệu và hành động ngay, không phán toàn cục hay suy rằng mọi khó khăn sẽ được giải."
+    },
+    {
+      "kind": "emerging",
+      "main": 2,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 16,
+      "observation": "000000 đảo 4 thành 000100. Khi Dự là hướng biến, có thể nêu tiềm năng hưởng ứng và tập hợp đúng lẽ, không bảo đảm mọi người sẽ đồng lòng, không viết luận Khôn."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
