@@ -1,0 +1,595 @@
+{
+  "number": 20,
+  "sourceFile": "20-phong-dia-quan.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 觀 — quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/觀",
+      "accessed": "2026-12-20 (giờ địa phương; 2026-12-21 UTC), mở và đọc trực tiếp qua web; mục 易經, L120–127"
+    },
+    {
+      "id": "T",
+      "title": "周易 · 觀 — Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/觀",
+      "accessed": "2026-12-20 (giờ địa phương; 2026-12-21 UTC), mở và đọc trực tiếp qua web; L128–138"
+    },
+    {
+      "id": "K",
+      "title": "周易正義 · 03觀 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03觀",
+      "accessed": "2026-12-20 (giờ địa phương; 2026-12-21 UTC), mở và đọc trực tiếp qua web; L126–177, chú/sớ quái từ, các Truyện và sáu hào"
+    },
+    {
+      "id": "C",
+      "title": "程頤 · 易傳 — Trình Di, mục 觀 trong Chu Dịch Truyền Nghĩa Phụ Lục của Đổng Khải",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義附録_(四庫全書本)/卷04下",
+      "accessed": "2026-12-20 (giờ địa phương; 2026-12-21 UTC), mở và đọc trực tiếp qua web; L119–137, 174–323, phần 傳 và 程氏附録 riêng"
+    },
+    {
+      "id": "Z",
+      "title": "朱熹 · 本義 và 朱氏附録 — Chu Hy, mục 觀 trong Chu Dịch Truyền Nghĩa Phụ Lục",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義附録_(四庫全書本)/卷04下",
+      "accessed": "2026-12-20 (giờ địa phương; 2026-12-21 UTC), mở và đọc trực tiếp qua web; L138–173, 179–201, 208–341; theo nhãn 本義 và 朱氏附録, tách khỏi 傳"
+    },
+    {
+      "id": "L",
+      "title": "李鼎祚 · 周易集解 quyển năm — các chú giải sưu tập, mục 觀",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解_(李鼎祚)/卷五",
+      "accessed": "2026-12-20 (giờ địa phương; 2026-12-21 UTC), mở và đọc trực tiếp qua web; L366–452, chú Mã Dung, Lý Đỉnh Tộ (案), Ngu Phiên, Hầu Quả, Tuân Sảng và Thôi Cận theo tên hiển thị"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "卦辭 L121",
+      "gloss": "盥而不薦, 有孚顒若: cảnh nghi lễ ở lúc thanh tẩy/chưa dâng lễ, có sự thành tín và vẻ kính cẩn; không có lời phán cát/hanh chung."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初六 L122",
+      "gloss": "童觀: cách nhìn non nớt; tiểu nhân vô cữu nhưng quân tử lận. Phân biệt mức đòi hỏi, không phán cùng hậu quả cho mọi người."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 L123",
+      "gloss": "窺觀: nhìn qua khe, chỉ thấy phần hạn chế; lợi nữ trinh là lời có điều kiện trong khuôn khổ nữ giới thời cổ, không phải lợi cho mọi cách nhìn hạn hẹp."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "六三 L124",
+      "gloss": "觀我生, 進退: xét điều phát sinh từ mình rồi cân nhắc tiến hoặc thoái, không chỉ định một hướng."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "六四 L125",
+      "gloss": "觀國之光, 利用賓于王: thấy ánh sáng/thành tựu của nước, có lợi được vào làm khách của vua. Cơ hội tham gia/phụ giúp ở nơi đáng trọng."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "九五 L126",
+      "gloss": "觀我生, 君子无咎: xét điều phát sinh từ mình; có đức quân tử mới vô cữu, không phải lời bảo đảm chung."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九 L127",
+      "gloss": "觀其生, 君子无咎: khác ngôi đại từ so với Ngũ, cùng lời vô cữu gắn với phẩm chất quân tử."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖 L129 phần 大觀 và 下觀而化",
+      "gloss": "Đại quan ở trên; thuận, tốn, trung chính làm gương cho thiên hạ; người dưới quan sát và cảm hóa. Quẻ là cả phía nhìn và phía được nhìn."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "彖 L129 phần 觀天之神道",
+      "gloss": "Bốn mùa không sai lệch dù không thấy sức cưỡng ép; bậc thánh noi theo lập giáo, người đời tự phục. Truyện nói tác động của đức, không phải lời đoán thần bí."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "大象 L132",
+      "gloss": "Gió đi trên đất; vua trước xem xét mọi phương, quan sát dân rồi lập giáo: quan sát thực tế để biết cách hướng dẫn, đồng thời làm gương."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "小象 初六 và 六二 L133–134",
+      "gloss": "Sơ nhìn như trẻ là cách của tiểu nhân; Nhị ngay cả nữ trinh vẫn có chỗ đáng hổ thẹn theo Truyện. Không đồng nhất vô cữu của Sơ và lợi của Nhị."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 六三 L135",
+      "gloss": "Tiến/lui qua việc xét mình chưa mất đạo. Không phải mặc nhiên lùi hoặc phải tiến."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 六四 L136",
+      "gloss": "Thấy ánh sáng đất nước: thượng tân, quý/chuộng việc làm khách của vua, vị có cơ hội đóng góp."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 九五 L137",
+      "gloss": "Quan ngã sinh là quan dân: nhìn tình trạng của những người chịu ảnh hưởng để tự xét hành vi và sự dẫn dắt."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 上九 L138",
+      "gloss": "Chí chưa yên (志未平), không được coi như đã hết điều phải lo dù ở ngoài vị chủ."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "quái từ chú/sớ L126–128",
+      "gloss": "Vương/Khổng lấy lúc lễ 盥 là đáng xem nhất, còn khi dâng lễ đã đơn giản hơn, dừng ở cái lớn chứ không xem chi tiết; người dưới nhìn và nảy lòng tin, kính trọng."
+    },
+    {
+      "id": "KT",
+      "witnessId": "K",
+      "locator": "彖 chú/sớ L130–135 và Đại Tượng L137–138",
+      "gloss": "Không cần dùng uy hình ép người mà dùng phẩm chất tốt để cảm hóa; bốn mùa là hình ảnh vận hành không thấy sức sai khiến. Gió, hiệu lệnh lan khắp; xem phong tục rồi lập giáo."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "初六 chú/sớ L140–144",
+      "gloss": "Xa triều đình, không đủ khả năng hiểu sâu, chỉ thuận theo; người ít điều kiện không bị quy lỗi nhưng người có bổn phận lớn sẽ bị xem là hẹp hòi."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "六二 chú/sớ L146–149",
+      "gloss": "Ở trong, có ứng với Ngũ nên không hoàn toàn mù mờ, thấy hẹp; cổ giải cho rằng lợi trong hạn phận nữ giới, với người có trách nhiệm rộng vẫn xấu hổ."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "六三 chú/sớ L151–155",
+      "gloss": "Ranh giới hai quái, còn có thể tiến hoặc lui; 生 là điều phát ra từ mình; quan sát cơ hội và tự xét để tiến nếu đúng lúc, lui nếu không, chưa mất đạo."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "六四 chú/sớ L156–162",
+      "gloss": "Gần vị tôn, đúng vị, có cơ hội hiểu lễ nghi và sự tốt đẹp của quốc gia; chí mong làm khách ở triều vua."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "九五 chú/sớ L164–170",
+      "gloss": "Chủ của sự quan sát; dân nhìn theo người ở trên như cỏ theo gió. Muốn xét đạo của mình, quan sát phong tục của dân: đức tốt được biểu lộ thì vô cữu. Không chỉ dựa vào sự tự nhận xét nội tâm."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "上九 chú/sớ L172–177",
+      "gloss": "Không còn ngôi chủ nhưng ở nơi thiên hạ nhìn vào; tự xét đức và việc phát ra, cẩn trọng thì có thể vô cữu. Vị khác thường, chí chưa yên, khác Ngũ đang trực tiếp đảm trách."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "序卦 và quái từ 傳 L119–137",
+      "gloss": "Quan có hai chiều: người trên quan dân và đạo, tu đức để dân nhìn theo. Trình dẫn Hồ Dực Chi, lấy sự kính thành ở đầu tế lễ, tránh tâm tản khi nghi thức trở nên nhiều; không phải quy tắc bỏ tế lễ."
+    },
+    {
+      "id": "CT",
+      "witnessId": "C",
+      "locator": "彖 và 大象 傳 L174–208",
+      "gloss": "Đức trung chính, thuận tốn ở trên; quan sát tự nhiên và dân tình. Điều chỉnh cách giáo hóa theo thực trạng phong tục, vừa quan dân vừa làm điều cho dân noi."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "初六 傳 L209–221",
+      "gloss": "Tiểu nhân ở đây là hạ dân, nhìn nông trong điều kiện thiếu access là thường phận, không quy kết lỗi; quân tử như thế thì lận."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "六二 傳 và Tiểu Tượng L222–235",
+      "gloss": "Nhị ứng Ngũ, thấy phần nào chứ chưa thấy đạo lớn; trong phạm vi bị hạn chế, thuận theo mà vẫn giữ đúng là lợi, người có bổn phận rộng mà chỉ nhìn như vậy là đáng xấu hổ. Đây là cách dùng phân vai nam/nữ cổ."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "六三 傳 và Tiểu Tượng L236–241,255–256",
+      "gloss": "我生 là hành vi từ mình; xem hành vi và tùy thời tiến thoái, tuy không chính vị nhưng chưa mất đạo."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "六四 傳 L257–277",
+      "gloss": "Gần Ngũ, thấy quốc gia được trị tốt qua kết quả thực của chính giáo chứ không chỉ nhìn thân vua; người có tài đức muốn vào giúp, đem lợi cho mọi người; cổ lễ đãi người hiền như khách."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "九五 傳 L278–292",
+      "gloss": "Tốt xấu trong phong tục và sự trị là căn cứ xem điều người dẫn dắt thực hiện tốt chưa; nếu dân không theo đạo tốt thì người ở vị ấy chưa thể tự nhận vô cữu."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "上九 傳 và 程氏附録 L293–299,319–332",
+      "gloss": "Người có phẩm chất không nắm chính vị nhưng còn được người đời nhìn làm chuẩn, tự xét công việc và cách ứng xử; không thể vô tâm tự cho rằng ngoài vị thì không liên quan đến thiên hạ."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "本義 quái từ và 朱氏附録 L138–173",
+      "gloss": "Chu Hy phân 盥 rửa tay và 灌 rót rượu; coi hình tượng thanh sạch, không khinh suất tự dụng, sức thành tín đã khiến người dưới tin và ngưỡng trước khi dâng lễ. Bản Nghĩa có hai cách quy chủ thể 有孚顒若, lời sau hợp Thoán hơn."
+    },
+    {
+      "id": "ZT",
+      "witnessId": "Z",
+      "locator": "彖 và 大象 本義/附録 L179–208",
+      "gloss": "Tự nhiên vận hành bốn mùa, người có đức khiến người khác quan cảm; tỉnh phương để quan dân, lập giáo để nêu gương."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "本義 初六 L216–219",
+      "gloss": "Sơ xa Ngũ, nhìn nông, tiểu nhân vô cữu, quân tử xấu hổ; quẻ theo nghĩa nêu gương, hào theo nghĩa nhìn."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "本義 六二 L230–235",
+      "gloss": "Nhìn ra ngoài từ trong, gắn nữ trinh với khuôn phép cổ; lời lợi không áp dụng như nhau cho người được kỳ vọng nhìn rộng."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "本義 và 朱氏附録 六三 L242–254,308–312",
+      "gloss": "Bản Nghĩa nói tự xét việc mình làm thông hay tắc mà tiến lui; lời vấn đáp cũng cân nhắc nhìn Ngũ để tiến lui và sự tiếp nhận từ người khác. Đổng Khải ghi rõ lời này khác Bản Nghĩa. Không ép duy nhất một cách hiểu."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "本義 六四 L269–270",
+      "gloss": "Gần Ngũ nhất, lợi yết kiến và ra làm việc; không nói chắc được thăng chức."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "本義 và 朱氏附録 九五 L284–292,308–315",
+      "gloss": "Người ở vị Ngũ xét mình không chỉ bằng được mất cá nhân mà bằng phẩm chất/trạng thái của dân và cách chính sách được tiếp nhận. Chính trực mới vô cữu."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "本義 và 朱氏附録 上九 L300–318,333–341",
+      "gloss": "Không đương nhiệm nhưng vẫn là người được nhìn, tự xét hành động lời nói tiếp xúc người khác. Chí chưa thể an nhiên quên cảnh giác. Đại từ 其 không bắt buộc là người khác; hào trên khác hẳn bốn hào dưới."
+    },
+    {
+      "id": "L0",
+      "witnessId": "L",
+      "locator": "集解 quái từ L372–377, 虞翻 L389",
+      "gloss": "Mã Dung theo cách đọc rót rượu tế, Ngu Phiên theo rửa tay, Lý Đỉnh Tộ nhấn mạnh thành tín và đức hơn đồ cúng. Có nhiều cách đọc hành vi nghi lễ; điểm chung là lòng thành/kính."
+    },
+    {
+      "id": "L3",
+      "witnessId": "L",
+      "locator": "集解 六三 L419–425, 荀爽",
+      "gloss": "Tuân Sảng đọc 我 chỉ Ngũ, 生 chỉ giáo hóa, Tam muốn tiến quan sát Ngũ song Tứ ở trước nên có thể lui. Dị giải cụ thể với tự xét của Trình/Bản Nghĩa; không khẳng định chỉ tự soi nội tâm."
+    },
+    {
+      "id": "L4",
+      "witnessId": "L",
+      "locator": "集解 六四 L427–433, 崔覲",
+      "gloss": "Thôi Cận nhấn nhiệm vụ tiến cử người tài ở gần vua, coi thượng tân là tôn trọng người hiền; khía cạnh chủ biết đón người có năng lực."
+    },
+    {
+      "id": "L6",
+      "witnessId": "L",
+      "locator": "集解 上九 L444–452, 虞翻 và 王弼",
+      "gloss": "Ngu Phiên liên hệ Thượng với Tam, khác lối đọc Thượng tự xét và được dân quan sát của Vương Bật; không khẳng định tuyệt đối một chủ thể đại từ 其."
+    }
+  ],
+  "meaning": {
+    "nature": "觀 hai nghĩa: quan sát/chiêm ngưỡng và làm điều cho người khác nhìn vào. Lời Kinh lấy hình ảnh 盥而不薦, 有孚顒若, trọng sự thành kính và niềm tin hơn hình thức, không có phán cát chung. Thoán đưa vai của người ở trên có đức thuận tốn trung chính, người dưới nhìn và cảm hóa; Đại Tượng nói quan sát rộng, hiểu dân tình rồi định cách hướng dẫn. Không chỉ là nhìn sâu vào nội tâm.",
+    "movement": "Hai chiều qua lại: nhìn cách đời vận hành và điều tốt ở người khác để định việc làm; tự tu dưỡng khiến hành vi thực thành chuẩn có thể lan ảnh hưởng như gió trên đất, không cần cưỡng ép. Phản hồi từ người chịu ảnh hưởng là căn cứ kiểm tra mình, không phải sự ngưỡng mộ đơn thuần. Tự nhiên vận hành bốn mùa không sai lệch, Truyện nêu sức cảm hóa lặng lẽ. Không có tiến trình tất định từ Sơ đến Thượng.",
+    "timeAndPosition": "Khôn dưới (thuận), Tốn trên (nhập/thuận); bốn âm dưới ngước nhìn hai dương trên; Ngũ dương cư dương, trung chính, chủ của quẻ và là đối tượng được quan sát. Sơ ở xa Ngũ, nhìn nông; Nhị âm cư âm, trung chính, chính ứng Ngũ nhưng còn ở trong và nhìn hẹp; Tam cuối nội quái, âm cư dương, ở ranh giới tiến/lui; Tứ âm cư âm, gần Ngũ, có thể thấy thực tế quốc gia và tham gia; Ngũ tự quan thông qua dân; Thượng vượt chính vị chủ, âm vị dương hào, vẫn có uy tín và phải tự xét. Trình/Chu phân bốn hào dưới chủ yếu là quan sát theo khoảng cách với Ngũ, hai hào trên là làm gương và tự xét. Tam là dị điểm về đối tượng quan sát; không biến sáu hào thành các giai đoạn bắt buộc.",
+    "limits": "Không có lời hứa thành công ở quái từ. Sơ phân vô cữu/lận theo điều kiện hiểu biết và trách nhiệm; Nhị có lợi gắn với nữ trinh theo lịch sử nhưng Tiểu Tượng còn nêu sự đáng thẹn khi nhìn hẹp; Tam có thể tiến/lui và chưa mất đạo, không định hướng cố định; Tứ lợi làm tân, có cơ hội chứ không bảo đảm được nhận; Ngũ và Thượng quân tử mới vô cữu, đều phải tự xét nhưng Ngũ xét hiệu quả qua dân, Thượng không đương nhiệm vẫn phải lưu ý lời/hành. Bốn âm lớn dần là bố cục và dị nghĩa lịch tháng trong Bản Nghĩa; chính Chu Hy lưu ý quái từ không lấy đó làm lời phán hung, không thêm dự báo suy sụp.",
+    "uncertainty": "Vương/Khổng và Mã Dung coi 盥 như phần nghi lễ trọng nhất còn tiến lễ ít đáng xem; Trình theo thời đầu giữ thành kính hơn lúc nghi lễ nhiều; Chu Hy phân rửa tay với rót rượu và đọc đây là ví dụ thanh sạch, không vội tự dụng, không phải phải bỏ dâng lễ. 有孚顒若 có thể chủ ở người biểu hiện thành tín hoặc người dưới ngưỡng tin; Thoán và Chu Hy thiên về người quan sát được cảm hóa. Không khẳng định lễ vật vốn giả tạo. Nhị 女貞 là khuôn phép giới và phân vai cổ, không biến thành quy tắc bất bình đẳng hiện đại; dùng hàm ý hạn chế trách nhiệm/góc nhìn và sự đúng mực có điều kiện, ghi rõ đây là chuyển ngữ ứng dụng chứ không dịch nguyên chữ. Tam Bản Nghĩa/Trình/Vương xét điều phát ra từ mình, Chu Hy trong vấn đáp và Tuân Sảng xét Ngũ và sự tiếp nhận/đáp ứng; bài đọc giữ cả việc mình làm và hoàn cảnh. Tứ 賓 có nghĩa làm khách được trọng đãi/ra giúp vua, Thôi Cận nêu nhiệm vụ tiến hiền. Ngũ/Thượng vẫn dùng 生 là điều phát ra từ mình; 其 có dị cách đọc (Ngu Phiên liên hệ Tam), nhưng Trình/Chu/Vương nhấn tự xét của người được nhìn dù không tại vị. Tiểu Tượng 志未平: chưa yên, không phải bồn chồn bệnh lý hay bất hòa tất định."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "rewrite",
+      "reason": "Original chỉ nêu nhìn sâu; lời mới nêu hai chiều nhìn và sống đáng tin, đúng trọng tâm quái từ và Truyện.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "C0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Gió trên mặt đất đúng Đại Tượng, đủ tự nhiên, không thêm suy diễn cấu tạo.",
+      "anchorIds": [
+        "TI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Giữ câu hình ảnh đầu original, thêm mục đích quan sát thực trạng đời sống trước khi chọn cách hướng dẫn, không chỉ mở rộng tầm nhìn chung chung.",
+      "anchorIds": [
+        "TI",
+        "KT",
+        "CT",
+        "ZT"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original thiếu lòng thành ở đầu tế lễ, chiều được quan sát và cảm hóa. Khôi phục sự tin kính trước dâng lễ, nêu ảnh hưởng không cưỡng ép với từ có thể, không phán kết quả.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T1",
+        "K0",
+        "KT",
+        "C0",
+        "Z0",
+        "L0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Giữ ý nhìn thấy chưa chắc hiểu; sửa câu mở đọc riêng, thêm nguy cơ người có ảnh hưởng quên tự xét thay vì chỉ cảnh báo phán đoán vội.",
+      "anchorIds": [
+        "J1",
+        "J2",
+        "T2",
+        "T5",
+        "T6",
+        "K6",
+        "C6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Original về giới hạn hiểu biết khá đúng nhưng thiếu nêu gương. Kết tinh bằng cách sống thấy được thay vì yêu cầu người khác tin lời.",
+      "anchorIds": [
+        "T0",
+        "T1",
+        "KT",
+        "C0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Tiêu đề nguyên bản hiểu ngay, đúng tượng trẻ thơ nhìn non; phần giải giữ khác biệt trách nhiệm.",
+      "anchorIds": [
+        "J1",
+        "K1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Original hàm ý khác mức trách nhiệm nhưng chưa nói rõ vô cữu/lận. Khôi phục không quy lỗi ở người chưa có điều kiện hiểu xa, người giữ trách nhiệm mà nhìn hời hợt không xứng; không gọi ai tiểu nhân theo nghĩa miệt thị.",
+      "anchorIds": [
+        "J1",
+        "T2",
+        "K1",
+        "C1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Góc nhìn hạn chế là trọng tâm riêng của 窺, không cần thay cách nói dễ hiểu.",
+      "anchorIds": [
+        "J2",
+        "K2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chỉ khuyên mở rộng góc nhìn, mất lời lợi có điều kiện và Tiểu Tượng về đáng thẹn. Giữ ảnh cửa hẹp và đúng mực trong phạm vi hiểu, đối lập khi cần hiểu việc chung. Không dịch vai nữ cổ thành định kiến hiện đại; ghi giới hạn chuyển nghĩa ở audit.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "C2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Nhìn lại cuộc đời mình quá rộng; làm rõ mục đích là chọn tiến/lui chứ không chỉ chiêm nghiệm.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Original đã xét mình và tiến lui, nhưng bổ sung điều kiện đáp ứng từ hoàn cảnh, giải hai hướng đều có thể đúng theo thời, giữ dị giải chủ thể trong audit.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "C3",
+        "Z3",
+        "L3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Nhìn bức tranh lớn còn thiếu lợi dụng tân; đặt ý nhận ra nơi đáng góp sức.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "C4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục vị được quan sát gần, thấy điều tốt thực trong cách cộng đồng được dẫn dắt và cơ hội làm khách/đóng góp; không suy diễn thành đuổi theo hào nhoáng hay bảo đảm công danh.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "C4",
+        "Z4",
+        "L4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Title nguyên bản nêu chính xác việc soi ảnh hưởng của mình, khác Tam xét tiến lui.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original đúng hướng ảnh hưởng nhưng thiếu quan dân và quân tử vô cữu. Đưa cách người chịu ảnh hưởng sống/cư xử làm căn cứ phản hồi và điều kiện chính trực, không quy kết mọi kết quả do một người gây ra.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "C5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Original tưởng Thượng ở vị cao trực tiếp, khác biệt then chốt của Thượng là có ảnh hưởng mà không nắm chính vị chủ.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "C6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ suy diễn xa thực tế ở vị cao; khôi phục người ngoài chức trách vẫn được soi xét và phải tự xét lời/hành, phẩm chất quân tử mới tránh lỗi. Ghi dị giải 其 và chú Ngu Phiên riêng.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "C6",
+        "Z6",
+        "L6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ — 童觀: nhìn nông vì ít hiểu/xa đối tượng; vô cữu đối với người còn ít cơ hội, nhưng lận đối với người mang trách nhiệm. Không gọi trẻ em/địa vị thấp là vô năng."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị — 窺觀: có cái thấy nhưng hạn chế; giữ đúng mực trong phạm vi ấy có lợi nhưng chưa xứng với bổn phận hiểu rộng. Phân biệt với Sơ và ghi giới hạn vận dụng nữ trinh."
+    },
+    {
+      "position": 3,
+      "observation": "Tam — quan mình và hoàn cảnh đáp lại để tùy lúc tiến/lui; chưa mất đạo, không phán phải tiến. Giữ cả hai góc nhìn của dị giải."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ — thấy thực sự điều tốt ở nơi dẫn dắt đúng, có lợi góp tài vào việc chung; khác Tam đang cân nhắc tiến lui và Ngũ đang chịu trách nhiệm."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ — xét chính mình thông qua người chịu ảnh hưởng, xem tác dụng của sự dẫn dắt; chính trực và ảnh hưởng tốt là điều kiện vô cữu, không phải chỉ thiên hạ nhìn mình."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng — không chính vị, vẫn là người khác nhìn vào; tự kiểm lời hành, chí chưa được an nhiên quên trách nhiệm, giữ đạo có thể vô cữu. Không gộp với Ngũ."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đã đối chiếu lần lượt J/T với K/C/Z/L. Sửa draft quái từ từ đối lập phô bày (có thể gán mọi lễ vật là giả) thành lòng thành có thể khơi tin trước khi dâng; Nhị bỏ lời khuyên không vội can dự (chưa có căn cứ cụ thể), thay đúng mực trong phạm vi hiểu và giới hạn với việc chung; Tam thêm hoàn cảnh đáp lại để không chỉ xét mình theo một dị giải; Tứ chuyển từ vẻ tốt chung chung sang thấy ích lợi thực, có cơ hội cộng tác; Thượng phân không chính vị và tự xét lời/hành. Đọc lại tất cả field, bảo toàn vô cữu/lận/lợi có điều kiện, không thêm cát chung, giới/giai cấp cổ giữ ở audit và chuyển hàm ý theo trách nhiệm trong phần đọc.",
+    "editorial": "L1 PASS — title hai chiều, từ thường, hình ảnh cửa hẹp giúp hiểu Nhị; L2 PASS — không nguyên văn/chú giải/thuật ngữ nghiên cứu trong trường hiển thị, giữ gió và buổi lễ hữu ích; L3 PASS — J0/T0 có lòng thành/cảm hóa, Sơ khác Nhị, Tam không bắt tiến, Tứ lợi góp sức, Ngũ quan người chịu ảnh hưởng, Thượng dù không nắm quyền vẫn tự xét; L4 PASS — sửa symbolicInterpretation từ đến với thực tế thành tìm hiểu cuộc sống và hoàn cảnh, core dùng lòng thành/thái độ nghiêm túc thay kính cẩn, bỏ lặp câu kết, Tứ dùng thấy tận mắt, Nhị rút câu cho tự nhiên; L5 PASS — từng đoạn độc lập 2–3 câu, không phán chắc hay tự thêm lĩnh vực. Ví dụ: editorial.coreMeaning từ chỉ nhìn sâu sang lòng thành trước lễ và ảnh hưởng không cưỡng ép (J0/T0/Z0); lineReadings.1.interpretation từ chỉ tìm góc rộng sang lợi có điều kiện và đáng thẹn (J2/T2/C2); lineReadings.5.title từ tự xét ở vị trí cao sang có ảnh hưởng dù không nắm quyền (K6/C6/Z6); editorial.naturalImage giữ đúng TI. Kiểm đọc từng trường bằng mắt và theo nhịp lời thường; không xác nhận độc lập âm thanh đọc thành tiếng. Xem log chi tiết."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 20,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ thông điệp quan sát thực tế, thành tín và làm gương cùng shadow về tầm nhìn và ảnh hưởng; không gán riêng vai Ngũ/Thượng cho người nhận, không tự thêm hào biến hay kết cục."
+    },
+    {
+      "kind": "main",
+      "main": 20,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 25,
+      "observation": "Quán đứng là tình thế về cách nhìn và được nhìn; Sơ cảnh báo nhìn nông không xứng trách nhiệm, Tứ thấy điều tốt thật và có thể góp sức. Quẻ khác chỉ là xu hướng đối chiếu, không sinh lời tổng hợp hay bảo đảm cơ hội."
+    },
+    {
+      "kind": "changing-line",
+      "main": 20,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 53,
+      "observation": "Tam đứng riêng: tự xét việc mình làm, quan sát hoàn cảnh đáp lại và cân nhắc tiến/lùi. Không suy ra cần tiến, lui hay đổi vai từ quẻ toàn thể."
+    },
+    {
+      "kind": "emerging",
+      "main": 23,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 20,
+      "observation": "Từ 23 Sơn Địa Bác đổi vị trí 5 thành 20. Ở vai khả năng phát triển của tình thế, Quán là hướng nhìn rõ đời sống và sống đáng tin hơn, không khẳng định người đọc sẽ được tin theo hay tự động có vị trí."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

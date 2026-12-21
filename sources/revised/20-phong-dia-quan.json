@@ -1,0 +1,61 @@
+{
+  "number": 20,
+  "name": "Phong Địa Quán",
+  "shortName": "Quán",
+  "chineseName": "觀",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Nhìn cho rõ, sống cho đáng tin",
+    "artwork": "20.webp",
+    "naturalImage": "Gió thổi trên mặt đất.",
+    "symbolicInterpretation": "Gió đi qua những vùng đất rộng lớn, chạm tới nhiều nơi khác nhau. Người muốn dẫn dắt người khác cũng cần tìm hiểu cuộc sống và hoàn cảnh của họ trước khi lựa chọn cách hướng dẫn phù hợp.",
+    "coreMeaning": "Quán nhắc ta nhìn kỹ cuộc sống và nhận ra chính mình cũng đang được người khác nhìn vào. Như khi chuẩn bị một buổi lễ, lòng thành và thái độ nghiêm túc có thể khơi dậy niềm tin trước cả khi lễ vật được dâng lên. Cách sống ngay thẳng và nhất quán có thể khiến người khác tự nguyện noi theo mà không cần ép buộc.",
+    "shadow": "Nhìn thấy không đồng nghĩa với hiểu biết. Người có góc nhìn hạn hẹp dễ vội vàng đánh giá; người được nhiều người nhìn vào lại dễ quên rằng chính cách sống của mình đang ảnh hưởng đến họ.",
+    "distilledWisdom": "Muốn người khác tin vào điều mình nói, trước hết hãy để họ thấy điều ấy trong cách mình sống."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng dừng ở cái nhìn non nớt",
+      "interpretation": "Một đứa trẻ có thể chỉ nhận ra điều trước mắt. Với người chưa có điều kiện hiểu xa, cái nhìn ấy chưa phải là lỗi. Nhưng người gánh trách nhiệm lớn mà vẫn nhìn hời hợt thì không xứng với trách nhiệm của mình."
+    },
+    {
+      "position": 2,
+      "title": "Nhận ra giới hạn góc nhìn",
+      "interpretation": "Nhìn sự việc qua một khung cửa hẹp, ta có thể thấy được đôi điều nhưng không thấy toàn cảnh. Xử sự đúng mực trong phạm vi mình hiểu có thể có lợi. Nhưng khi cần hiểu việc chung, bằng lòng với cái nhìn hạn hẹp ấy là điều đáng hổ thẹn."
+    },
+    {
+      "position": 3,
+      "title": "Nhìn lại mình để biết nên tiến hay lui",
+      "interpretation": "Có những lúc, trước khi quyết định, ta cần nhìn lại việc mình đã làm và quan sát xem hoàn cảnh đang đáp lại thế nào. Nếu điều kiện phù hợp thì tiến, nếu chưa phù hợp thì lui. Cả hai lựa chọn đều có thể đúng khi đã tự xem xét và cân nhắc hoàn cảnh."
+    },
+    {
+      "position": 4,
+      "title": "Nhận ra nơi đáng để góp sức",
+      "interpretation": "Khi có dịp thấy tận mắt một cộng đồng được dẫn dắt tốt, người có năng lực có cơ hội đem tài năng của mình vào việc chung. Điều đáng nhìn là những ích lợi thực sự mà người đứng đầu tạo ra cho mọi người. Được cộng tác với người như vậy là có lợi."
+    },
+    {
+      "position": 5,
+      "title": "Nhìn vào ảnh hưởng của chính mình",
+      "interpretation": "Người đang dẫn dắt người khác không thể chỉ tự đánh giá mình qua ý định hay thành tích cá nhân. Hãy nhìn cách những người chịu ảnh hưởng của mình sống và cư xử để biết việc mình làm có đem lại điều tốt hay không. Giữ mình ngay thẳng và tạo ra ảnh hưởng tốt là điều kiện để tránh sai lầm."
+    },
+    {
+      "position": 6,
+      "title": "Có ảnh hưởng dù không nắm quyền",
+      "interpretation": "Ngay cả khi không trực tiếp giữ vai trò dẫn dắt, một người vẫn có thể là tấm gương cho người khác. Vì thế, vẫn cần tự xem lại lời nói, việc làm và cách đối đãi với mọi người. Giữ cách sống ngay thẳng, xứng đáng với niềm tin ấy, mới có thể tránh sai lầm."
+    }
+  ],
+  "source": {
+    "file": "20-phong-dia-quan.md",
+    "sha256": "8a6d02d96dfa5c829199d331529895f18887e2ccba0a9df462c59e03f605bdd7"
+  }
+}
