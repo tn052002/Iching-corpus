@@ -1,0 +1,495 @@
+{
+  "number": 5,
+  "sourceFile": "05-thuy-thien-nhu.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch · 需 — quái từ, sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/需",
+      "accessed": "2026-12-21 UTC — opened directly, read 易經 section lines 120–127 (Wikisource revision 10643261)."
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch · 需 — Thoán, Đại Tượng và sáu Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/需",
+      "accessed": "2026-12-21 UTC — opened directly, read 彖曰 và 象曰 lines 128–138 on same page; separate textual layer."
+    },
+    {
+      "id": "K",
+      "title": "Chu Dịch Chính Nghĩa · quyển 2 · 需 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/02需",
+      "accessed": "2026-12-21 UTC — opened actual page revision 2404946; read lines 126–179 (quái, Thoán, Đại Tượng, all lines and annotations)."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Hy · Chu Dịch Bản Nghĩa, Tứ Khố Toàn Thư bản, quyển 1 · 需",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hans/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-21 UTC — opened actual volume, read lines 363–387, entire Nhu section, including commentary on 上六 position."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ",
+      "gloss": "Có sự thành tín/tin cậy thì có đường hanh thông; giữ đúng là điều kiện tốt, có lợi để vượt việc lớn (hình ảnh qua sông lớn)."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu",
+      "gloss": "Chờ ở vùng ngoại ô xa nước; giữ bền thường có lợi, không lỗi (không hứa đại cát)."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu Nhị",
+      "gloss": "Chờ trên bãi cát; có lời trách nhỏ nhưng kết thúc tốt."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Cửu Tam",
+      "gloss": "Chờ nơi bùn, dẫn đến kẻ gây hại tìm tới; nguy cơ cụ thể, không chỉ suy nghĩ tiêu cực."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục Tứ",
+      "gloss": "Chờ tại chỗ đổ máu/thương tổn, đi ra khỏi hang; đã ở nơi hiểm, không có lời phán cát riêng."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Cửu Ngũ",
+      "gloss": "Chờ với rượu và thức ăn; giữ chính thì cát."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Lục",
+      "gloss": "Vào hang, ba khách không mời đến; kính trọng họ thì về cuối cát."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán · phần giải quẻ",
+      "gloss": "Chờ bởi có hiểm phía trước; sức mạnh không mắc vào hiểm thì không đến đường cùng."
+    },
+    {
+      "id": "T0a",
+      "witnessId": "T",
+      "locator": "Thoán · giải hữu phu và thiệp đại xuyên",
+      "gloss": "Ngũ có vị cao, trung chính; đi qua việc hiểm có công — đích của chờ không phải vĩnh viễn đứng yên."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "Đại Tượng",
+      "gloss": "Mây trên trời; quân tử ăn uống, yến lạc trong thời chờ."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ Cửu",
+      "gloss": "Không tiến vào khó khăn, giữ thường nên không có lỗi."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Cửu Nhị",
+      "gloss": "Rộng rãi, thong thả ở giữa; dù có lời nhỏ, cuối cùng vẫn cát."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Cửu Tam",
+      "gloss": "Tai họa bên ngoài, tự mình khiến kẻ xấu đến; kính cẩn thận trọng có thể không bại."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Lục Tứ",
+      "gloss": "Thuận để nghe theo tình thế, làm rõ nguyên lý thoát hiểm thay vì chống cưỡng."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Cửu Ngũ",
+      "gloss": "Ăn uống và chính cát bởi xử sự trung chính."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng Lục",
+      "gloss": "Khách không mời; cung kính thì cuối cát, dù không đúng vị cũng chưa có sai lầm lớn."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "Quái từ và Thoán, sớ",
+      "gloss": "Tín là nền tảng khi chờ người/vật; không có tín thì không đứng được. Năng lực, chờ hiểm thông mới tiến, và trung chính của Ngũ giải thích lợi vượt hiểm."
+    },
+    {
+      "id": "KI",
+      "witnessId": "K",
+      "locator": "Đại Tượng, sớ",
+      "gloss": "Mây đã lên là hình ảnh mưa sẽ thuận thời mà xuống; lúc này có thể yến ẩm; chưa phải mưa đã đổ."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "Sơ Cửu chú/sớ",
+      "gloss": "Xa Khảm hiểm nhất, kìm sự tiến, giữ thường để tránh lỗi; chưa phải là người nắm cơ hội mà tiến nhanh."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "Cửu Nhị chú/sớ",
+      "gloss": "Gần hiểm nhưng không ép sát; xa vừa đủ để không lỡ thời. Lời nhỏ là trách móc, giữ sự rộng rãi và đợi dịp."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "Cửu Tam chú/sớ",
+      "gloss": "Sát bùn cạnh nước, cứng muốn tiến tự kéo địch đến; hiểm vẫn ở ngoài, đề phòng cẩn trọng có thể tránh bại."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "Lục Tứ chú/sớ",
+      "gloss": "Tam dương muốn tiến, Tứ âm chặn đường, hai bên gần mà hại nhau; Tứ ở đầu hiểm, không thể chống cự, biết tránh/nhường để ra khỏi hang."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "Cửu Ngũ chú/sớ",
+      "gloss": "Chủ quẻ giữ vị cao và trung chính, không có việc phải cưỡng cầu thêm; yến ẩm, trên dưới an ổn."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "Thượng Lục chú/sớ",
+      "gloss": "Ở cuối hiểm, ứng Tam; ba dương phía dưới tới không cần gọi, có thể làm trợ lực. Yếu/không vị mà làm chủ khách, phải kính họ để tránh lỗi lớn và đạt kết tốt."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Quái từ, 本義",
+      "gloss": "Chờ là có sức mà không vội lún vào hiểm. Hữu phu là tín ở trong; tin thì có thể hanh, lại giữ chính mới cát, kể cả việc lớn như vượt sông."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng, 本義",
+      "gloss": "Mây đã trên trời, không còn việc cưỡng làm để mưa đến; ăn uống, yến lạc chờ sự vật tự tới theo điều kiện."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Sơ Cửu, 本義",
+      "gloss": "Xa hiểm, có năng lực ở bền nơi hiện tại; nếu làm như thế mới không lỗi."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Cửu Nhị, 本義",
+      "gloss": "Đến gần hiểm, lời nói gây tổn hại còn nhẹ; có cương trung và biết chờ, rộng rãi không vội tiến thì về cuối tốt."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Cửu Tam, 本義",
+      "gloss": "Gần lún vào hiểm, dương quá cứng và không trung. Lời Tượng về kính cẩn phòng bại bổ sung hướng ứng xử không nêu thẳng trong Kinh."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Lục Tứ, 本義",
+      "gloss": "Máu là chỗ tổn thương, hang là nơi hiểm; Tứ đã vào hiểm, nhưng âm mềm đúng vị, chờ không tiến nên có hình ra khỏi hang."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Cửu Ngũ, 本義",
+      "gloss": "Ăn uống yến lạc là an tâm chờ; Ngũ trung chính ở vị cao, giữ đúng bền thì được cát."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Thượng Lục, 本義",
+      "gloss": "Âm ở cực hiểm nên có tượng lún vào hang; ứng Tam, ba dương cùng tiến, mềm không chống được nhưng thuận và kính khách đến ngoài ý thì cuối tốt. Chu Hy ghi chưa rõ chữ bất đương vị vì âm ở thượng vốn đúng vị."
+    }
+  ],
+  "meaning": {
+    "nature": "需 là chờ đợi vì phía trước có hiểm (Khảm trên Càn), không phải vì trong mình thiếu sức. Quái từ 有孚, 光亨, 貞吉, 利涉大川 nêu tin cậy/chân thành, khả năng hanh thông, điều kiện giữ đúng và lợi vượt việc khó; Thoán giải sức cương kiện có thể chờ mà không bị mắc vào hiểm. Đại Tượng nói mây lên trời, ăn uống yến lạc: chờ còn là trạng thái dưỡng sức, an nhiên, không cưỡng ép điều chưa đến.",
+    "movement": "Có sức tiến và phải đi qua hiểm, nhưng không tự đẩy mình vào hiểm khi thời điểm chưa thích hợp. Mây chưa mưa không vì ta thúc mà rơi; khi việc phải chờ, Chu Hy nhấn mạnh không thêm việc cưỡng làm. Khi điều kiện thích hợp, quái từ và Thoán vẫn đánh giá có lợi khi vượt sông lớn, nên Nhu không chủ trương bỏ cuộc hay trì hoãn vô hạn. Trong mỗi hào có cách xử sự khác nhau theo mức gần hiểm, khả năng chịu đựng và người khác.",
+    "timeAndPosition": "Càn hạ có ba dương lần lượt ở ngoài xa (郊), gần bờ (沙), sát chỗ lầy (泥); Nhị cương trung nên giữ khoảng vừa phải, Tam dương quá cương mà không trung nên tự rước họa. Tứ âm ở đầu Khảm, tiếp giáp Tam, ở chỗ tổn thương; mềm thuận, nhường đường hoặc không cố tiến để ra khỏi hiểm. Ngũ dương trung chính, chủ quẻ, đủ điều kiện an hưởng trong khi chờ. Thượng âm ở cuối hiểm, ứng Tam, ba dương đến khi khó khăn thông; cần cung kính. Vương Bật hiểu thế không có vị tại thượng; Chu Hy lại nêu nghi vấn về 不當位 vì âm ở vị âm. Đây là sáu vị thế độc lập, không phải lộ trình bắt buộc hoặc lịch trình của một người.",
+    "limits": "Hữu phu là điều kiện của quẻ; trinh cát không đồng nghĩa chỉ cần chờ thì luôn tốt. Sơ giữ thường mới vô cữu (không hứa thành công); Nhị có lời nhỏ gây khó chịu nhưng nếu giữ trung thì chung cát; Tam đã tự dẫn nguy cơ từ ngoài, Tượng bổ sung cẩn trọng để tránh bại, không bảo đảm không có tổn thất; Tứ ở trong hiểm/hại, kinh nói ra khỏi hang, Tượng nói thuận nghe, không thêm lời cát/vô cữu tuyệt đối; Ngũ an hưởng với điều kiện trinh chính; Thượng tiếp khách không mời với kính trọng mới chung cát dù vị trí chưa thuận. Không biến nhường bước thành phục tùng cưỡng ép, hay tiếp khách thành tin người vô điều kiện.",
+    "uncertainty": "有孚 có thể đọc như sự thành tín, lòng tin vững bên trong (Chu Hy nói 孚信之在中); giữ cả ý tin cậy và hành xử ngay thẳng, không đồng nhất với lạc quan. 小有言 là lời trách/chê nhỏ, không tất yếu lời đồn thiếu căn cứ. 六四: Vương Bật nhấn Tam tiến, Tứ tránh đối đầu vì đang chặn đường; Chu Hy nhấn Tứ ở trong hiểm, mềm đúng vị và chờ không tiến nên ra được. 上六: Vương Bật/Khổng Dĩnh Đạt xem vào hang như nơi ở có thể giữ được khi ba dương đến hỗ trợ; Chu Hy xem đó là biểu tượng rơi vào chỗ hiểm lúc cực, khách bất ngờ cần kính trọng. Không khẳng định hang là nơi an toàn hay tất yếu bế tắc, giữ tính bất định và điều kiện ứng xử. Vương Bật giải không đúng vị là ở địa vị vô vị; Chu Hy ghi chưa rõ vì âm ở thượng vốn đúng vị. Không gán ba khách cho ba người thật cụ thể; số ba gắn với ba dương trong truyền thống, không dự báo số người."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề đời thường, đúng trục chờ có lý do chứ không phải thiếu năng lực.",
+      "anchorIds": [
+        "T0",
+        "K0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Giữ mây tụ trên cao trước cơn mưa, đúng Đại Tượng và giải thích mưa chưa rơi.",
+      "anchorIds": [
+        "TI",
+        "KI",
+        "ZI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Giữ hình ảnh không ép mưa, bổ sung thực hành ăn uống, nghỉ ngơi, bình thản trong khi chờ thay vì phải làm thêm mọi lúc.",
+      "anchorIds": [
+        "TI",
+        "KI",
+        "ZI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Bản cũ thiếu hiểm ở phía trước, hữu phu, điều kiện giữ chính và lợi vượt việc lớn; phục hồi tất cả bằng ngôn ngữ đời thường, không hứa thành công.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T0a",
+        "K0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Thay giải thích mang tính quy kết người chờ sợ trách nhiệm bằng cơ chế riêng: nóng vội tiến sát hiểm tự rước hại; đối chiếu lợi vượt việc lớn để không nhầm chờ với bỏ cuộc.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "T0",
+        "T0a",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Giữ tinh thần chờ chủ động, bỏ nghĩa ngầm phải luôn chuẩn bị thêm, kết tinh giữ mình trước hiểm và có thể tiến khi phù hợp.",
+      "anchorIds": [
+        "T0",
+        "T0a",
+        "ZI"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Giữ đúng ý xa hiểm.",
+      "anchorIds": [
+        "J1",
+        "T1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ ví dụ dự án và thiếu nguồn lực vốn không được khẳng định trong kinh; khôi phục giữ thường và vô cữu có điều kiện.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Lời nhỏ theo sớ là trách móc, không nhất thiết lời bàn tán thiếu căn cứ; tiêu đề trực tiếp nêu không nóng vội vì lời trách.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Phân biệt gần hiểm nhưng chưa sát nguy, trách móc nhỏ, giữ khoảng vừa phải và cuối tốt có điều kiện; tránh suy luận mọi phản hồi đều thiếu căn cứ.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ cảnh báo đúng cơ chế tự dẫn hiểm.",
+      "anchorIds": [
+        "J3",
+        "T3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ chỉ nói xem lại vị trí; bổ sung hiểm đã có, đối phương/rắc rối đến vì tiến quá gần và điều kiện đề phòng có thể tránh bại.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ hàm ý tìm lối ra trong tình thế đã hiểm.",
+      "anchorIds": [
+        "J4",
+        "K4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay ví dụ tranh luận/bảo toàn điều cốt lõi bằng tổn thương đã có thể xảy ra, nhường bước và thuận nghe; không diễn thành lời hứa an toàn hoặc phải phục tùng người gây hại.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Giữ ngữ nghĩa an tâm khi chờ.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục ăn uống, yến lạc, điều kiện vững/trung chính, không cần làm rối tình thế. Không biến thành lời khuyên hưởng thụ vô điều kiện.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "TI",
+        "K5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Giữ yếu tố khách ngoài dự tính nhưng nêu cụ thể điều kiện quyết định là tôn trọng họ.",
+      "anchorIds": [
+        "J6",
+        "T6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay ví dụ cơ hội chung chung bằng tình thế phải thu mình, người đến bất ngờ, kính trọng và cuối tốt có điều kiện dù vị trí bất lợi; ghi dị giải về hang và ba khách ở research chứ không dự báo số người.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "Z6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Xa hiểm; giữ bền điều thường và không phạm khó để tránh lỗi, không hứa cát hoặc cho rằng người ấy thiếu năng lực."
+    },
+    {
+      "position": 2,
+      "observation": "Gần hơn nhưng chưa sát hiểm, lời trách nhỏ; không nóng tiến hay quá xa dịp, cuối tốt trên cơ sở giữ trung."
+    },
+    {
+      "position": 3,
+      "observation": "Bùn sát hiểm, tự rước rắc rối; Tượng thêm cẩn trọng, phòng ngừa để tránh bại. Không bảo đảm khỏi mọi tổn thất."
+    },
+    {
+      "position": 4,
+      "observation": "Đã ở chỗ có thể tổn thương, thuận nghe và không cố đối đầu; có khả năng ra khỏi hiểm, không thêm phán chắc chắn."
+    },
+    {
+      "position": 5,
+      "observation": "Vị trí đủ vững, ăn uống và an hưởng khi chờ; giữ điều đúng và chừng mực mới phù hợp, không đồng nghĩa trì hoãn vì lười."
+    },
+    {
+      "position": 6,
+      "observation": "Khách không mời đến khi tình thế khó xử, có thể trợ lực; kính trọng là điều kiện cho kết tốt dù vị chưa thuận. Không biến thành định mệnh ba người."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đã đối chiếu toàn bộ quái, hào và Truyện với Vương Bật–Khổng Dĩnh Đạt và Chu Hy. Sửa bản nháp ở Sơ để nhấn giữ thường chứ không thêm công việc, Tam giữ nguy cơ thực và cẩn trọng có thể tránh bại, Tứ vẫn ở hiểm và không bảo đảm thoát, Thượng giữ khách cùng điều kiện kính (không phán cơ hội chắc chắn). Giữ cả hữu phu, chính bền và lợi vượt việc lớn ở core; phân biệt an hưởng của Ngũ và Đại Tượng với vai trò khách của Thượng. Dị giải về hang và vị của Thượng được giữ trong meaning.uncertainty.",
+    "editorial": "L1 PASS: tiêu đề diễn ra bằng từ thường, Nhị nêu lời trách thay vì khái niệm mơ hồ. L2 PASS: mọi trường chỉnh sửa không dùng thuật ngữ cấu tạo quẻ, tên nguồn hay Hán tự. L3 PASS: cụ thể về hiểm, tin, chờ và tiến có điều kiện, sáu tình thế khác nhau; không dùng khuôn mẫu Càn. L4 PASS: các đoạn ngắn, cắt lặp và ví dụ dự án; không ép chiến lược nghề nghiệp. L5 PASS: core và sáu hào đọc độc lập, không cần định danh hào khác; không thêm lĩnh vực hay tiên đoán chắc chắn. Ví dụ: editorial.coreMeaning từ chuẩn bị/chín muồi chung sang chờ trước hiểm + lòng tin và việc lớn (J0/T0/T0a); lineReadings.1.title từ 'lời bàn tán' sang 'lời trách móc' (J2/K2), lineReadings.4.interpretation từ sống trọn hiện tại sang ăn uống nghỉ ngơi an hưởng có chừng mực (J5/Z5); editorial.naturalImage giữ nguyên do TI/KI đúng. Xem review log chi tiết. Đã đọc trực tiếp từng trường văn bản, không xác minh được đọc thành tiếng bằng âm thanh."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 5,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ đọc core về hiểm trước mặt, chân thành/giữ đúng và có thể tiến khi điều kiện thích hợp; không gán một hào, không chọn quẻ biến."
+    },
+    {
+      "kind": "main",
+      "main": 5,
+      "changingPositions": [
+        1,
+        3
+      ],
+      "emerging": 29,
+      "observation": "Hào 1 giữ khoảng cách và thường bền, hào 3 tự dẫn nguy cơ do quá gần, cần đề phòng. Core vẫn là tình thế chung và hợp nghĩa dù có hai chuyển động; không hòa hai hào thành một lời tiên đoán hay tổng hợp quẻ biến."
+    },
+    {
+      "kind": "changing-line",
+      "main": 5,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 60,
+      "observation": "Chỉ đọc hào 3 để nhận ra hiểm ngay gần và điều kiện thận trọng tránh bại; không áp ý hào 1/4/6 hoặc suy ra rằng toàn bộ sự việc sẽ thành công/thất bại."
+    },
+    {
+      "kind": "emerging",
+      "main": 29,
+      "changingPositions": [
+        1,
+        3
+      ],
+      "emerging": 5,
+      "observation": "Nhu xuất hiện như góc nhìn hướng chuyển về chờ đúng lúc, có năng lực nhưng không cưỡng vượt khó trước khi điều kiện phù hợp; không cam kết hiểm sẽ biến mất hay sửa Khảm."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
