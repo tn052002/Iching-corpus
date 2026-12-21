@@ -1,0 +1,61 @@
+{
+  "number": 27,
+  "name": "Sơn Lôi Di",
+  "shortName": "Di",
+  "chineseName": "頤",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Nuôi dưỡng đúng cách",
+    "artwork": "27.webp",
+    "naturalImage": "Sấm động dưới núi, sức sống vận hành trong một giới hạn nhất định.",
+    "symbolicInterpretation": "Sức sống vận động trong giới hạn cũng như việc nuôi dưỡng cần có chừng mực. Điều ấy bắt đầu từ những việc gần gũi: cẩn trọng trong lời nói và điều độ trong ăn uống.",
+    "coreMeaning": "Cần xem mình sống dựa vào điều gì, tìm đến nguồn nuôi dưỡng ấy bằng cách nào và mình đang nâng đỡ ai. Khi biết chăm lo cho bản thân và người khác đúng cách, con người có điều kiện phát triển tốt đẹp. Nâng đỡ những người có năng lực và đáng tin còn giúp ích lợi ấy đến được với nhiều người.",
+    "shadow": "Ham hưởng lợi mà quên khả năng và trách nhiệm của mình có thể làm việc nuôi dưỡng đi chệch hướng. Chạy theo những gì người khác có, hoặc nâng đỡ sai người vì lợi riêng, dễ làm suy yếu cả bản thân lẫn những người mình có trách nhiệm chăm lo.",
+    "distilledWisdom": "Nuôi dưỡng đúng đắn không chỉ là có đủ những gì cần thiết, mà còn là biết điều gì thực sự giúp thân thể, tâm trí và phẩm chất phát triển lành mạnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng đánh mất điều mình đã có",
+      "interpretation": "Khi đã có năng lực và phẩm chất để tự chăm lo mà lại mải chạy theo những gì người khác được hưởng, ta dễ đánh mất chính điều đáng quý của mình. Để ham muốn lôi kéo như vậy có thể dẫn tới hậu quả xấu."
+    },
+    {
+      "position": 2,
+      "title": "Đừng lệ thuộc vào nguồn nuôi dưỡng không phù hợp",
+      "interpretation": "Khi chưa đủ khả năng tự lo, tìm sự hỗ trợ là dễ hiểu. Nhưng nếu đặt việc nuôi dưỡng vào những mối quan hệ không thích hợp, hoặc vì lợi ích mà tìm đến nơi không có sự hưởng ứng thực sự, càng cố tiến càng dễ gặp bất lợi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng nuôi dưỡng điều làm mình suy yếu",
+      "interpretation": "Khi vì muốn có được những gì mình cần mà hành động sai trái, cố làm đến cùng cũng không khiến cách làm ấy trở nên đúng. Tiếp tục như vậy không đem lại lợi ích; hậu quả có thể kéo dài và làm mất cơ hội."
+    },
+    {
+      "position": 4,
+      "title": "Biết tìm nguồn lực để giúp người khác",
+      "interpretation": "Khi có trách nhiệm chăm lo cho người khác mà bản thân chưa đủ khả năng, biết tìm đến người giỏi, kể cả người ở vị trí thấp hơn mình, là điều có lợi. Cần giữ thái độ nghiêm túc, bền bỉ tìm sự hỗ trợ để chăm lo cho mọi người, không vì lợi riêng. Làm được vậy có thể tránh sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Biết giới hạn của khả năng nuôi dưỡng",
+      "interpretation": "Dù đang có trách nhiệm nâng đỡ người khác, khả năng của mình có thể chưa đủ và vẫn phải nhờ người có năng lực hơn. Giữ vững cách làm đúng và tin cậy người phù hợp sẽ có lợi; chưa nên nhận những việc lớn và nhiều rủi ro."
+    },
+    {
+      "position": 6,
+      "title": "Trách nhiệm của người nuôi dưỡng",
+      "interpretation": "Khi nhiều người trông cậy vào sự nâng đỡ của mình, đó là trách nhiệm lớn và có rủi ro thật sự. Nếu đủ năng lực và không quên thận trọng, đây có thể là lúc thuận lợi để gánh vác việc lớn, giúp nhiều người vượt qua khó khăn."
+    }
+  ],
+  "source": {
+    "file": "27-son-loi-di.md",
+    "sha256": "ee4cb9049c16885ff957fbf533e8e759d43a388d89a53a1ab22f4ded88d038e8"
+  }
+}

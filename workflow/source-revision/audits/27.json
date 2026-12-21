@@ -1,0 +1,633 @@
+{
+  "number": 27,
+  "sourceFile": "27-son-loi-di.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch 周易 · 頤, Kinh",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/頤",
+      "accessed": "2026-12-21 UTC — trực tiếp mở và đọc văn bản Hán trên Wikisource; quái từ và đủ sáu hào, L120–127; oldid=10643091."
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch 周易 · 頤, Thoán/Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/頤",
+      "accessed": "2026-12-21 UTC — trực tiếp mở và đọc văn bản Hán trên Wikisource; Thoán, Đại Tượng, sáu Tiểu Tượng, L128–138; cùng trang, khác lớp."
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa 周易正義 · 上經隨傳卷三 頤, Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03頤",
+      "accessed": "2026-12-21 UTC — trực tiếp mở và đọc văn bản Hán trên Wikisource; L126–173, oldid=2692196."
+    },
+    {
+      "id": "C",
+      "title": "Trình Di — 伊川易傳, phần 傳 trong 周易傳義大全 quyển 10",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義大全_(四庫全書本)/卷十",
+      "accessed": "2026-12-21 UTC — trực tiếp mở và đọc văn bản Hán trên Wikisource; mở L586–824, đoạn 傳 được ghi rõ; bản Tứ Khố, oldid=12796769."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Hy — 周易本義 và giải thích được dẫn rõ trong 周易傳義大全 quyển 10",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義大全_(四庫全書本)/卷十",
+      "accessed": "2026-12-21 UTC — trực tiếp mở và đọc văn bản Hán trên Wikisource; L605–609, 621–626, 656, 674–676, 706–707, 722–725, 750–757, 782–786, 808–819; dùng nhãn 本義/朱子曰, oldid=12796769."
+    },
+    {
+      "id": "L",
+      "title": "Lý Đỉnh Tộ — 周易集解 quyển 6, lời Trịnh Huyền, Hầu Quả, Lưu Biểu, Tuân Sảng, Vương Túc, Vương Bật, Ngu Phiên được dẫn tên",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh/周易集解/卷六",
+      "accessed": "2026-12-21 UTC — trực tiếp mở và đọc văn bản Hán trên Wikisource; mở và đọc đoạn 頤 L410–495; ghi tên từng người ở locator."
+    },
+    {
+      "id": "S",
+      "title": "Tô Thức — 東坡易傳, bản không rõ đáy, mục 27 頤",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/東坡易傳_(底本不詳)/27",
+      "accessed": "2026-12-21 UTC — trực tiếp mở và đọc văn bản Hán trên Wikisource; mở L109–166, oldid=14099546; bản có chú thích dị bản."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ",
+      "gloss": "Trinh cát; quan sát việc dưỡng và tự cầu khẩu thực. Có thuận lợi theo điều kiện đúng, không phải chỉ có nhiều đồ để tiêu thụ."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu",
+      "gloss": "Bỏ linh quy mà nhìn đối phương động hàm thèm ăn: bất lợi; đối lập giá trị sẵn có với dục cầu bên ngoài."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục Nhị",
+      "gloss": "Đảo việc nuôi, trái nếp thường, cầu dưỡng ở gò; tiến đi thì hung."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục Tam",
+      "gloss": "Trái đạo dưỡng; trinh hung, mười năm không dùng, không chỗ lợi. Cảnh báo sâu và dài."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục Tứ",
+      "gloss": "Đảo việc nuôi nhưng cát; hình hổ chăm chú, điều cầu nối tiếp; có điều kiện vô cữu; không đồng nhất với Nhị."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục Ngũ",
+      "gloss": "Trái nếp thường, ở yên giữ đúng thì cát; không được vượt sông lớn."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Cửu",
+      "gloss": "Nơi việc nuôi bắt nguồn; nguy/cẩn trọng mà cát; có lợi vượt sông lớn."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán · đầu",
+      "gloss": "Cát nằm ở dưỡng đúng; xem cái/người được dưỡng và cách tự dưỡng."
+    },
+    {
+      "id": "T7",
+      "witnessId": "T",
+      "locator": "Thoán · cuối",
+      "gloss": "Trời đất nuôi vạn vật; người hiền minh chăm lo và nâng đỡ người tài đức để ích lợi tới dân."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "Đại Tượng",
+      "gloss": "Sấm ở dưới núi; cẩn trọng lời nói, tiết độ trong ăn uống. Hai hành vi cụ thể, không luật kiêng ăn."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ",
+      "gloss": "Thèm nhìn cái người khác được hưởng không còn đáng quý."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Nhị",
+      "gloss": "Tiến thì hung do đi sai đối tượng/nhóm thích hợp."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tam",
+      "gloss": "Thời gian không dùng vì cách làm trái hẳn đạo dưỡng."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tứ",
+      "gloss": "Đảo cách dưỡng mà tốt vì người trên có thể ban ích rộng sáng cho dưới."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Ngũ",
+      "gloss": "Ở yên giữ đúng tốt do biết thuận theo người phía trên thực có năng lực."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng",
+      "gloss": "Nơi người khác nhờ dưỡng, trong nguy mà tốt thì đem lại phúc ích lớn."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Khổng sớ quái từ và Thoán, L128–131",
+      "gloss": "Nuôi người có phẩm chất và tự dưỡng cho đúng đều là chính; xét người mình nâng đỡ và tự dưỡng có tiết độ để biết phẩm chất."
+    },
+    {
+      "id": "WI",
+      "witnessId": "W",
+      "locator": "Khổng sớ Đại Tượng, L132–134",
+      "gloss": "Núi trên dừng, sấm dưới động như hàm; nói và ăn đều liên quan đến miệng, cần cẩn trọng và điều độ."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Vương chú/Khổng sớ Sơ, L136–139",
+      "gloss": "Linh quy tượng sáng suốt và phẩm chất; bỏ sự tự giữ liêm tĩnh để tranh bổng lộc do ham muốn, gây bất lợi."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Vương chú/Khổng sớ Nhị, L141–146",
+      "gloss": "Đọc đảo dưỡng là dưỡng xuống Sơ, trái cách thông thường trong hoàn cảnh này; không có ứng ở trên, tiến thì không người hưởng ứng. 丘 đọc là nơi mình thường ở."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Vương chú/Khổng sớ Tam, L148–154",
+      "gloss": "Ở vị không đúng mà nuôi/phụng người trên để nịnh; trái chính nên lâu vẫn bị loại; không có ích."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Vương chú/Khổng sớ Tứ, L155–160",
+      "gloss": "Tứ ở vị đúng trên, ứng Sơ, nuôi người dưới thích hợp. Giữ uy nghiêm mà không dữ, không cầu phần lợi, trọng sự thật; như vậy mới tránh lỗi."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Vương chú/Khổng sớ Ngũ, L162–168",
+      "gloss": "Không ứng dưới mà gần trên; giữ sự đúng và nương người trên, nhưng vấn đề chưa giải quyết đủ để qua hiểm."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Vương chú/Khổng sớ Thượng, L169–173",
+      "gloss": "Là chỗ các âm nương dưỡng, phải nghiêm cẩn vì cao mà không có ngôi tương ứng; có thể vượt việc khó, nhiều người hưởng phúc."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "頤 · 傳 quái từ/Thoán L587–600, 617–640",
+      "gloss": "Dưỡng thân, dưỡng đức, dưỡng người và nhận dưỡng đều phải đúng; người lãnh đạo hỗ trợ người tài đức để người dân được hưởng."
+    },
+    {
+      "id": "CI",
+      "witnessId": "C",
+      "locator": "頤 · 傳 Đại Tượng L645–656",
+      "gloss": "Sấm dưới núi động tới rễ, mầm; trên dừng dưới động như hàm. Lời nói thận trọng dưỡng đức, thói quen ăn uống điều độ dưỡng thân; lời chỉ dẫn và sử dụng nguồn lực cũng cần đúng mức."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "頤 · 傳 Sơ L665–674, 685–690",
+      "gloss": "Có sáng suốt tự giữ mà bị thấy điều ham muốn nơi Tứ lôi kéo; mất mình thì nguy."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "頤 · 傳 Nhị L692–715",
+      "gloss": "Cần nguồn dưỡng nhưng cầu Sơ dưới không ứng hoặc vọng cầu Thượng ở cao mà không quan hệ thích hợp, đều sai hướng; không dạy không bao giờ nhờ người."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "頤 · 傳 Tam L716–730",
+      "gloss": "Vị không đúng và động quá; cầu dưỡng sai đường: con số mười mang ý dài/đến cùng, không lợi. Trinh cát của toàn quẻ không cứu được hào trái đạo."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "頤 · 傳 Tứ L732–749, 766–768",
+      "gloss": "Người có trách nhiệm chưa đủ khả năng nên biết hạ mình tìm người có tài phía dưới, để chăm lo người khác; có sự nghiêm túc và nguồn tiếp nối giúp tránh thất trách."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "頤 · 傳 Ngũ L769–782, 795–797",
+      "gloss": "Vị chịu trách nhiệm nhưng sức chưa đủ, giữ vững sự tin cậy người có khả năng để lo cho mọi người; chỉ có thể giữ việc trong bình thường, chưa chịu được biến cố lớn."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "頤 · 傳 Thượng L799–807, 816–818",
+      "gloss": "Có năng lực được giao trách nhiệm lớn, luôn ý thức nguy, dốc sức vượt khó để chăm lo số đông; ích lợi lớn không phải quyền lợi riêng."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "頤 · 本義 quái từ L605–609; 621–626",
+      "gloss": "Dưỡng phải chính; xem cách dưỡng phẩm chất và cách tự dưỡng thân. Lời Chu Hy được dẫn còn coi cách phân biệt dưỡng người và dưỡng mình của Trình có sức thuyết phục."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "頤 · 本義 Sơ L674–676",
+      "gloss": "Tượng rùa cổ là tự dưỡng, dương ở dưới mà động vì ham muốn; có tài tự nuôi vẫn có thể đánh mất mình."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "頤 · 本義 Nhị L706–707, 714–715",
+      "gloss": "Cầu nguồn dưới đảo trật tự; cầu trên không thích hợp tiến sẽ hung. 丘 là đất cao tượng người trên."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "頤 · 本義 Tam L722–725",
+      "gloss": "Động đến cực trái đạo dưỡng, dù cố giữ vẫn hung; không thể biến kiên trì thành thuốc chữa việc sai."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "頤 · 本義 Tứ L750–757 và lời Chu Hy dẫn tại đó",
+      "gloss": "Tứ đúng vị đúng ứng, nhờ nguồn dưới để trao ích cho dưới; hổ nhìn xuống chuyên nhất, liên tiếp cầu để nguồn chăm lo không cạn; thừa nhận hình tượng khó xác định."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "頤 · 本義 Ngũ L782–786",
+      "gloss": "Vị cao nhưng phải nhờ Thượng để dưỡng người; giữ việc đúng trong yên ổn tốt, tiến vào hiểm thì không."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "頤 · 本義 Thượng L808–811, lời Chu Hy L818–819",
+      "gloss": "Các nguồn dưỡng thông qua Thượng, vị cao trách nhiệm nặng, cần cảnh giác; sức đủ để vượt khó lớn, ba hào trên nghiêng về dưỡng người."
+    },
+    {
+      "id": "L0",
+      "witnessId": "L",
+      "locator": "頤 · Trịnh Huyền dưới quái từ, L412; Hầu Quả L420–426",
+      "gloss": "Hàm trên dừng dưới động; xem người được dưỡng là hiền hay bất tài, và cách cầu nhu yếu để xét liêm hay tham."
+    },
+    {
+      "id": "LI",
+      "witnessId": "L",
+      "locator": "頤 · Lưu Biểu, Tuân Sảng dưới Đại Tượng L441–447",
+      "gloss": "Sấm động dưới núi dừng; lời phát đi tác động người khác, tiết độ là một cách chăm lo nguồn nuôi."
+    },
+    {
+      "id": "L2",
+      "witnessId": "L",
+      "locator": "頤 · Vương Túc dưới Nhị L459–464",
+      "gloss": "丘 chỉ Ngũ, đảo việc dưỡng xuống Sơ trái thường, trên không ứng nên tiến hung; dị giải với Vương Bật và Chu Hy."
+    },
+    {
+      "id": "L4",
+      "witnessId": "L",
+      "locator": "頤 · Vương Bật dưới Tứ L474–478",
+      "gloss": "Đúng vị và ứng, dưỡng người dưới, uy mà không dữ, trọng chân thực; có điều kiện cát vô cữu."
+    },
+    {
+      "id": "S0",
+      "witnessId": "S",
+      "locator": "頤 · Thoán và Đại Tượng L113–127",
+      "gloss": "Xét Thượng là nguồn dưỡng, Sơ tự dưỡng; lời ra và thứ nhận vào không dễ thu trở lại."
+    },
+    {
+      "id": "S2",
+      "witnessId": "S",
+      "locator": "頤 · Nhị L134–143, Tam L145–148",
+      "gloss": "Nhị bỏ đường thích hợp vì cầu lợi, vượt qua quyền vị của Ngũ, Tam hùa với mục tiêu sai dù có quan hệ; không đồng nhất với cách hiểu 丘 đơn thuần là gò."
+    },
+    {
+      "id": "S4",
+      "witnessId": "S",
+      "locator": "頤 · Tứ L150–154",
+      "gloss": "Tứ chăm lo cho Sơ, hiểu hình hổ là ở Sơ khó thu phục; từ vị Tứ việc nâng đỡ là tốt, từ phía Sơ thèm cầu là hung."
+    },
+    {
+      "id": "S6",
+      "witnessId": "S",
+      "locator": "頤 · Ngũ và Thượng L156–166",
+      "gloss": "Ngũ không đủ sự hậu thuẫn nên theo Thượng, không tranh và không vượt hiểm; Thượng có phẩm chất được người khác nhờ, gánh trách nhiệm dù thiếu danh vị."
+    }
+  ],
+  "meaning": {
+    "nature": "Di 頤 là hàm/miệng, từ đó mở nghĩa nuôi dưỡng. Quái từ nêu trinh cát, quan di, tự cầu khẩu thực; Thoán triển khai xem cái/người/cách được nuôi và cách tự nuôi, thiên địa dưỡng vạn vật, thánh nhân dưỡng hiền đến vạn dân. Không chỉ hấp thu thông tin hay tự chăm sóc. Nuôi bản thân và nâng đỡ người khác phải đúng cách, gồm cả phẩm chất và sinh kế; dưỡng người xứng đáng để ích lợi lan rộng.",
+    "movement": "Chấn dưới động, Cấn trên dừng; hình hai nét dương bao bốn âm tương tự hàm cử động phía dưới, phía trên ổn định. Đại Tượng lấy sấm dưới núi, nói cẩn trọng và tiết độ trong ăn uống; Trình Di còn đọc sự sống lên mầm và mở rộng tới lời chỉ dẫn, phân bổ của cải. Sự cần thiết của dưỡng không đồng nghĩa cứ cầu/cứ cung cấp là tốt. Hai hào dương Sơ và Thượng biểu thị khả năng nuôi; Sơ có khả năng tự nuôi mà bị dục lôi, Thượng trở thành nơi cả quẻ nhờ nuôi. Trục đối lập dưới (tự dưỡng nhưng động cầu sai) và trên (dưỡng người, biết tiết độ) nổi bật trong Trình/Chu; không phải sáu bước tất yếu.",
+    "timeAndPosition": "Sơ dương ở đầu Chấn ứng Tứ, có năng lực tự dưỡng nhưng thèm hướng tới Tứ. Nhị âm trung chính, 2–5 đều âm nên không có chính ứng; gần Sơ, hướng Thượng không ứng, vị đúng chưa đủ cứu việc cầu/cho sai chỗ. Tam âm ở vị dương, cuối nội Chấn, tuy ứng Thượng nhưng động quá và đi trái đạo dưỡng; sự tương ứng không làm chính đáng điều sai. Tứ âm đúng vị, đầu Cấn, ứng Sơ; đảo cách dưỡng mà cát vì có thể nhờ/nghĩ đến người dưới để chăm lo rộng hơn và cần chuyên chú, bền bỉ, nghiêm túc. Ngũ âm ở ngôi dương, không ứng Nhị, kề Thượng dương: trách nhiệm lớn hơn thực lực, nhờ người đủ khả năng với sự kiên định, không tiến vào hiểm. Thượng dương trên cùng, được nhiều âm nương tựa, trọng trách và nguy, có lợi vượt đại nạn khi giữ sự cảnh giác và đủ tài đức. Chú giải khác nhau về chiều cho/nhận ở Nhị/Tứ; không biến quy tắc vị thành chuẩn đạo đức phổ quát.",
+    "limits": "Quái từ thuận lợi có điều kiện trinh/chính. Sơ hung vì bỏ phẩm chất tự có mà tham lợi bên ngoài; Nhị chinh hung, đi sai đối tượng/mối liên hệ; Tam trinh hung, thập niên vật dụng, vô sở lợi, sai sâu và kéo dài (không lịch dự báo). Tứ cát và vô cữu có điều kiện: dùng nguồn phù hợp để dưỡng người, giữ tập trung/đứng đắn, liên tục không cầu lợi riêng. Ngũ cư trinh cát nhưng bất khả thiệp đại xuyên; Thượng lệ cát, lợi thiệp đại xuyên, đối lập rõ về khả năng gánh việc lớn. Không hứa kết quả chắc chắn, không coi nhờ vả tự thân là xấu, không đưa chế độ ăn/chữa bệnh.",
+    "uncertainty": "Quan di có thể là nhìn phương cách dưỡng đức (Chu Hy Bản Nghĩa), người/đường dưỡng người (Trình Di; Chu Hy trong ngữ lục do Đại Toàn dẫn cho rằng Trình có phần ưu hơn), hoặc Thượng là đối tượng xem và Sơ là tự dưỡng (Tô Thức). Tự cầu khẩu thực chú vào cách tự lo/sinh dưỡng, không khuyến khích nhịn ăn hay tự lực tuyệt đối. Linh quy ở Vương/Khổng tượng sáng suốt/tự giữ đức, Trình/Chu dùng hình tượng cổ rùa tự dưỡng; không khẳng định động vật không cần ăn. Nhị Vương/Khổng đọc dưỡng người dưới trái trật tự, 丘 là chỗ thường; Trình/Chu đọc cầu dưỡng từ Sơ bên dưới và từ Thượng ở vị cao không ứng; Tô đọc bỏ qua nơi có quan hệ thích hợp để cầu lợi ở Thượng, 丘 gắn Ngũ/chỗ quyền vị mà thiếu đức. Tam Vương/Khổng nhấn nịnh để được tiến, Trình nhấn sai đạo lâu dài, Chu Hy hiểu ngay cả cố giữ cũng hung; '十年' là dấu hiệu dài/đến cùng, không lịch định mệnh. Tứ Vương/Khổng nhấn trên dưỡng dưới, uy mà không dữ và ít mưu lợi; Trình nhấn nhờ người dưới, giữ sự nghiêm túc và nguồn tiếp nối; Chu Hy đọc hổ nhìn xuống chuyên nhất, dục trục trục là cầu liên tục, thừa nhận khó hiểu, Tô Thức quy hình hổ cho Sơ. Không đồng nhất dị giải hoặc khuyên tham lam/đe dọa. Ngũ/Thượng khác nhau về hạn chế đi xa và khả năng đối diện đại nạn, đọc '厲' gồm nguy thực và cảnh giác, không chỉ khắc nghiệt. Kinh/Truyện giữ phân tầng và ngôn ngữ người dùng theo hàm ý chung có căn cứ, không lấy duy nhất một mô hình giai cấp lịch sử."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "revise",
+      "reason": "Original nhấn con người thành điều mình thu nhận; title ngắn hơn nêu trực tiếp điều kiện nuôi dưỡng đúng, hai chiều được nói trong core.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T7",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Ảnh sấm dưới núi và giới hạn đã đúng Đại Tượng, diễn giải tự nhiên trục động/dừng.",
+      "anchorIds": [
+        "TI",
+        "WI",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Original chỉ lặp hình tượng; phục hồi hai việc cụ thể Đại Tượng là lời nói cẩn trọng và ăn uống điều độ, không tạo hướng dẫn ăn kiêng.",
+      "anchorIds": [
+        "TI",
+        "WI",
+        "CI",
+        "LI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original chủ yếu tiếp nhận, thiếu quan sát cách tự dưỡng, dưỡng người, phẩm chất và điều kiện thuận lợi. Thêm nghĩa rộng từ Thoán và điều kiện đúng.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T7",
+        "W0",
+        "C0",
+        "Z0",
+        "L0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original giữ ý xem xét hai chiều nhưng lặp core. Nêu cụ thể dục cầu bên ngoài và nâng đỡ vì lợi riêng làm suy yếu nguồn chăm lo; phục hồi giới hạn đúng đối tượng và mục đích.",
+      "anchorIds": [
+        "J1",
+        "J2",
+        "J3",
+        "T0",
+        "W0",
+        "W1",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Kết tinh từ original: không chỉ có đủ nhu yếu, còn phải thấy điều thực sự bồi dưỡng thân thể, tâm trí, phẩm chất; 'điều đúng' được core làm rõ, không lặp chiều dưỡng người.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "TI",
+        "C0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Đánh mất điều sẵn có trực tiếp diễn giải bỏ linh quy; không cần dịch nguyên ảnh.",
+      "anchorIds": [
+        "J1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Original nhắc so sánh nhưng thiếu dục cầu dẫn tới bỏ phẩm chất/năng lực và cảnh báo hung. Nêu rõ đã có khả năng lẫn điều kiện xấu, tránh chuyện rùa nhịn ăn.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "C1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Nguồn dưỡng không phù hợp là hàm ý chung của hành thất loại, hợp cả cảnh báo cách cầu sai và việc dưỡng trái hướng.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "C2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original dùng ví dụ tìm sự công nhận/nhu cầu tâm lý không có chứng cứ cổ. Diễn giải đảo hướng chăm lo/cầu sai chỗ, thiếu người hưởng ứng và tiến hung; không quy mọi nhận hỗ trợ là sai.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "C2",
+        "Z2",
+        "L2",
+        "S2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Nuôi điều làm mình suy yếu nhất quán với việc trái đạo dưỡng và vô sở lợi; phần diễn giải phục hồi mức độ.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Original giới hạn vào thói quen, tin xấu và khoái cảm; phục hồi cảnh báo kiên trì sai đường vẫn hung, không dùng lâu và không lợi; không định lịch 10 năm.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "C3",
+        "Z3",
+        "S2"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Tìm nguồn lực để giúp người khác thể hiện đúng cách đọc Trình/Chu và chiều ban ích của Tiểu Tượng.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "C4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ hạt nhân original nhờ người khác để giúp người; bỏ ví dụ riêng về nghề, phục hồi dưới/trên, sự bền bỉ chuyên chú, không tư lợi, điều kiện thuận/vô cữu. Không chọn duy nhất nghĩa hổ là uy hay chuyên chú.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "C4",
+        "Z4",
+        "L4",
+        "S4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Biết giới hạn là hàm ý của không vượt sông lớn trong khi ở yên giữ đúng vẫn tốt.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "C5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original gần đúng nhưng thiếu điều kiện cư trinh cát và dứt khoát không thiệp đại xuyên. Nêu sự tin cậy người có khả năng để lo người khác, hạn chế việc lớn.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "C5",
+        "Z5",
+        "S6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Trách nhiệm của người nuôi dưỡng đúng trọng trách từ 由頤.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "C6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original có trách nhiệm nhưng thiếu nguy thực, cát có điều kiện và lợi thiệp đại xuyên trái với Ngũ. Nêu năng lực, cảnh giác và cơ hội gánh việc lớn giúp nhiều người, không dự báo.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "C6",
+        "Z6",
+        "S6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Độc lập: Sơ có năng lực tự dưỡng nhưng ham điều người khác được hưởng và bỏ phẩm chất; hung, không suy nhịn ăn."
+    },
+    {
+      "position": 2,
+      "observation": "Độc lập: Nhị chưa đủ sức, đặt nguồn nuôi/cách chăm lo sai đối tượng và tiến sai không hưởng ứng; chinh hung. Không cấm tìm hỗ trợ đúng."
+    },
+    {
+      "position": 3,
+      "observation": "Độc lập: Tam sai nguyên tắc dưỡng sâu; cố giữ không ích, không nên tiếp tục dùng, mất cơ hội kéo dài. Không ấn định 10 năm."
+    },
+    {
+      "position": 4,
+      "observation": "Độc lập: Tứ biết nhờ năng lực ở vị thấp để làm ích cho người khác; chuyên tâm, duy trì nguồn, không cầu lợi riêng, cát/vô cữu có điều kiện; không đồng nhất Nhị."
+    },
+    {
+      "position": 5,
+      "observation": "Độc lập: Ngũ chưa tự gánh nổi, giữ việc đúng và tin người đủ năng lực thuận nhưng không nên gánh thử thách lớn; không mặc định yếu kém vĩnh viễn."
+    },
+    {
+      "position": 6,
+      "observation": "Độc lập: Thượng là nguồn dưỡng cho nhiều người, trọng trách có nguy; đủ năng lực và thận trọng thì có lợi vượt việc khó lớn, khác hẳn Ngũ."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu đủ sáu hào và các field với Kinh, Truyện rồi truyền thống chú giải. Core bản nháp chỉ nói chọn nguồn và người được hỗ trợ, đã sửa rõ điều kiện đúng, nuôi phẩm chất, ích lan tới số đông (J0/T0/T7/C0). Tượng nháp có giới hạn nhưng lặp ảnh, sửa thêm lời nói và điều độ (TI/CI). Nhị giữ dị giải đường dưỡng/cầu sai chỗ, không chỉ lệ thuộc cảm xúc (W2/C2/Z2); Tam phục hồi hạn dài và vô sở lợi; Tứ bổ sung tập trung, bền bỉ và không tư lợi theo W4/C4/Z4; Ngũ và Thượng rà riêng đối lập không nên và có lợi gánh thử thách lớn (J5/J6). Sau sửa văn phong, rà lại các điều kiện và không biến nhận giúp đỡ thành lỗi chung. Giữ ảnh linh quy trong nghiên cứu, không truyền thuyết cổ làm lời khuyên dinh dưỡng. Rà lại: shadow mới đi từ J1/W1 và J3/W3 (cầu vì lợi riêng sai đường) đến W0 (chọn người được nâng đỡ), không hạ cát của Tứ/Ngũ vì họ nhờ người để giúp người khác.",
+    "editorial": "L1 PASS: title và đoạn người mới hiểu ngay; ví dụ tự nuôi sống/nâng đỡ, chưa đủ khả năng. L2 PASS: mọi field không Hán tự, tên chú giải, thuật ngữ thời vị hoặc quy tắc quẻ biến; hình sấm dưới núi phù hợp. L3 PASS: giữ đặc trưng hai chiều dưỡng đúng, lời nói/điều độ, Nhị khác Tứ, Tam không lợi dài, Ngũ khác Thượng. L4 PASS: chỉnh Tứ từ 'người ít quyền thế' sang 'người ở vị trí thấp hơn mình' và bỏ ví dụ nghề, symbolic tránh lặp naturalImage, đọc từng đoạn 2–3 câu tự nhiên; giữ các title rõ nghĩa và shadow/wisdom tốt. L5 PASS: 6 hào độc lập, không lời đoán chắc hoặc ràng buộc vào lĩnh vực, không biệt từ. Ví dụ trước/sau: editorial.coreMeaning từ nhận lời nói/tri thức/thói quen sang xem cách tự nuôi lẫn nâng người, thuận có điều kiện (J0/T0/T7); lineReadings.1.interpretation từ công nhận/lợi ích bên ngoài sang cảnh báo quan hệ sai và tiến bất lợi (J2/T2); lineReadings.4.interpretation từ chỉ tìm người hỗ trợ sang giữ đúng/tin người giỏi nhưng chưa gánh việc lớn (J5/T5/C5); lineReadings.5.interpretation đối lập với Ngũ nhờ điều kiện thực lực/cảnh giác (J6/T6/C6). Rà lại lần cuối: rút title còn “Nuôi dưỡng đúng cách” (J0), sửa symbolic để không lặp nguyên ảnh, core chuyển thành câu hỏi nguồn/cách/đối tượng, shadow từ lặp lời xem xét thành hệ quả của dục cầu và hỗ trợ sai người. Tam thay khái niệm “đi ngược điều đúng đắn” bằng hành động sai trái vì muốn có điều mình cần (J3/W3); giữ không lợi và hậu quả dài. Giữ naturalImage, wisdom và sáu title hào đã rõ nghĩa."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 27,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Di tĩnh 100001: core nêu cả tự dưỡng và dưỡng người, cách đúng mới thuận; shadow/wisdom đủ riêng. Không tự chỉ định nguồn trợ giúp, hào hoặc quẻ biến."
+    },
+    {
+      "kind": "main",
+      "main": 27,
+      "changingPositions": [
+        2,
+        4
+      ],
+      "emerging": 38,
+      "observation": "Di 100001 đổi 2,4 thành 110101 → 38 Hỏa Trạch Khuê. Core vẫn độc lập: thận trọng cách và đối tượng nuôi dưỡng; Nhị và Tứ là hai dấu hiệu khác dù cùng đảo cách dưỡng, không gộp thành không nên nhờ ai hay phải nhờ ai. Không tổng hợp dự báo Khuê."
+    },
+    {
+      "kind": "changing-line",
+      "main": 27,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 21,
+      "observation": "Di 100001 đổi 4 thành 100101 → 21 Hỏa Lôi Phệ Hạp. Riêng Tứ: tìm người giỏi dù dưới mình để đem ích người khác, duy trì nguồn, nghiêm túc và không tư lợi; hàm ý thuận có điều kiện, không suy từ hào thành kết luận toàn quẻ."
+    },
+    {
+      "kind": "emerging",
+      "main": 23,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 27,
+      "observation": "Bác 000001 đổi 1 thành 100001 → Di 27. Nội dung Di hữu ích để hình dung sự cần thiết xem cách nuôi mình/cách chăm lo người khác đang nổi lên; không bảo đảm Bác đã kết thúc, nuôi dưỡng sẽ thành công, hay bắt buộc áp dụng một hào."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
