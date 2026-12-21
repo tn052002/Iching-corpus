@@ -19,3 +19,10 @@
 - Preserve the first PASS proposal and evidence at commit `936cf41430f61ef282bad131922919cee73274e6`. It was not owner-approved/golden. Retain prior review-log history and append the new run's findings, including an explicit comparison with the earlier candidate. Do not treat the earlier candidate as source evidence; independently audit sources/original again.
 - This is a new owner-authorized round, not a failed retry; start at attempt=0. Follow all eight steps, report actual runtime/model verification limits, run all tests and conclude through the normal worker state machine.
 - Current state: 01 pending, enabled=true, pauseAfter=1. No authorization to begin 02; automatic pause remains mandatory when 01 completes. All other queue entries remain untouched.
+
+## Owner pause — consolidation of GitHub instructions (2026-12-21)
+
+- Owner requested worker pause and migration of all specialized instructions to GitHub. The automation is paused. Queue is disabled with pauseAfter=1 retained; 02–64 remain pending.
+- In-flight claim for rerun 01: `56fe31ac55ea2a7c2c70cafbf7f511c2c10e4cf4`, status in_progress, attempt=0. This owner-authorized pause changes HEAD and revokes that claim's write lease. Do not publish from it, reset it, or consume a rework. The earlier PASS proposal remains in Git history and current output until a valid new round.
+- Read AGENTS.md, editorial/source-revision/AGENTS.md, worker-runbook.md, editorial-standard.md and audit-contract.md at verified HEAD; no source-specific execution rules remain in the task prompt.
+- Next action: wait for owner direction and confirm the old run has ended before owner-controlled claim recovery/rerun. Keep the automation and repository queue paused; do not start 02.

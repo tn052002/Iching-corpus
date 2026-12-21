@@ -1,6 +1,6 @@
 # Hồ sơ đối chiếu ban đầu: 乾 · Thuần Càn
 
-Coordinator đã đối chiếu các nguồn dưới đây ngày 2026-12-21. Worker phải tự đọc, phân tích và ghi rõ nguồn trực tiếp kiểm chứng hoặc được sử dụng qua hồ sơ này. Các ghi chú là định hướng nghiên cứu, không phải văn bản đầu ra.
+Coordinator đã đối chiếu các nguồn dưới đây ngày 2026-12-21. Worker phải tự đọc, phân tích và ghi rõ nguồn trực tiếp kiểm chứng hoặc được sử dụng qua hồ sơ này. Các ghi chú là định hướng nghiên cứu, không phải văn bản đầu ra và không phải bằng chứng tự thân cho việc truy cập của worker. Tuân thủ editorial-standard.md và audit-contract.md: nguồn chỉ được khai đọc trực tiếp khi worker thực sự mở và đọc đúng văn bản/đoạn; ghi rõ phần chỉ biết qua coordinator.
 
 1. [Chu Dịch · Càn (quái/hào từ, Thoán, Tượng)](https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E4%B9%BE).
    - Kinh: 乾，元亨利貞. Hạt nhân mạnh mẽ/sinh thành: hanh thông có điều kiện chính bền; lưu ý cách đọc lời chiêm và cách triển khai bốn đức trong truyện.

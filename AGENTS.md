@@ -1,6 +1,6 @@
 # TOKA · Hợp đồng điều phối
 
-**Nhánh editorial/source-revision:** chỉ áp dụng [AGENTS nguồn](editorial/source-revision/AGENTS.md). Mỗi phiên đúng một quẻ. Không biên tập corpus/vi, corpus/vi-v2.0, corpus/vi-v3.0 hay lifeAreas. Không dùng những corpus đó làm nguồn. Pilot 01 phải dừng để chủ dự án duyệt; không tự bật lại.
+**Nhánh `editorial/source-revision`:** sử dụng duy nhất [AGENTS nguồn](editorial/source-revision/AGENTS.md) và các tài liệu bắt buộc được chỉ dẫn ở đó. Đọc từ chính HEAD đã xác minh của PR điều phối. Không áp dụng quy trình corpus theo lĩnh vực ở phần kế thừa bên dưới. Hướng dẫn thực thi, phạm vi và trạng thái hàng đợi của worker nằm trong GitHub; webhook chỉ đánh thức worker, không cấp thêm quyền.
 
 **Các nhánh corpus cũ:** áp dụng hướng dẫn kế thừa bên dưới.
 

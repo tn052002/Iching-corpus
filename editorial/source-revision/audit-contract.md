@@ -16,3 +16,8 @@ JSON UTF-8, object. Tên file audit là NN.json (ví dụ 01.json).
 
 Ghi thêm các trường nghiên cứu nếu cần. Không chép nguyên văn dài từ bản dịch hiện đại. Không dùng ghi chú nguồn giả định như bằng chứng. Định dạng kiểm được bằng scripts/round_source.py; script không thay thế nhận định biên tập và duyệt của con người.
 
+## Chứng cứ và truy xuất
+
+- `accessed` ghi ngày và cách truy cập thực tế; không khai đọc trực tiếp chỉ từ snippet hoặc kết quả tìm kiếm. Nguồn qua hồ sơ coordinator phải được ghi rõ là gián tiếp và không thay thế witness trực tiếp cần thiết.
+- `witnesses` phải bao phủ Kinh, Truyện và chú giải truyền thống đã kiểm chứng; `anchors` chỉ dẫn tới witness có thật và locator cụ thể. Giữ các dị giải/điểm bất định trong meaning. Mỗi quyết định truy tới anchor thực sự hỗ trợ nhận định.
+- Nhật ký review và handoff ghi model/reasoning nếu xác minh được, hoặc ghi không thể xác minh. Đây là bằng chứng vận hành, không phải thay thế nghiệm thu nội dung. `PASS_WORKER` không đồng nghĩa owner đã duyệt.
