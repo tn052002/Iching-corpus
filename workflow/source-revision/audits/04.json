@@ -1,0 +1,583 @@
+{
+  "number": 4,
+  "sourceFile": "04-son-thuy-mong.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch — Kinh, quẻ Mông 蒙",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/蒙",
+      "accessed": "2026-12-21 UTC — mở trực tiếp mục 易經 (quái từ và sáu hào), Wikisource."
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch — Thoán và Tượng, quẻ Mông 蒙",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/蒙",
+      "accessed": "2026-12-21 UTC — mở trực tiếp mục 彖 và 象 (Đại Tượng cùng sáu Tiểu Tượng)."
+    },
+    {
+      "id": "K",
+      "title": "Chu Dịch Chính Nghĩa — chú Vương Bật, sớ Khổng Dĩnh Đạt, 上經乾傳卷一·蒙",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh/周易正義/01蒙",
+      "accessed": "2026-12-21 UTC — mở trực tiếp quái từ, Thoán, Đại Tượng, sơ đến thượng, cả chú và sớ."
+    },
+    {
+      "id": "C",
+      "title": "Trình Di, Dịch Truyện, trong Chu Dịch Truyền Nghĩa Phụ Lục, quyển 2 hạ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義附録_(四庫全書本)/卷02下",
+      "accessed": "2026-12-21 UTC — mở trực tiếp các đoạn 傳 dưới mục Mông, từ quái từ tới hào Thượng."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Hy, Chu Dịch Bản Nghĩa, trong Chu Dịch Truyền Nghĩa Phụ Lục, quyển 2 hạ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義附録_(四庫全書本)/卷02下",
+      "accessed": "2026-12-21 UTC — mở trực tiếp các đoạn 本義 dưới mục Mông, từ quái từ tới hào Thượng; đọc đoạn 朱氏附録 liên quan để nhận diện giới hạn cách giải."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ (亨; 利貞)",
+      "gloss": "Có khả năng hanh thông từ tình trạng chưa sáng; lợi nếu giữ đúng đắn, không phải mọi sự tự nhiên thuận lợi."
+    },
+    {
+      "id": "J0a",
+      "witnessId": "J",
+      "locator": "Quái từ (童蒙求我)",
+      "gloss": "Người chưa biết chủ động tìm người có thể giải nghi; không phải người thông hiểu đi tìm ép người chưa biết."
+    },
+    {
+      "id": "J0b",
+      "witnessId": "J",
+      "locator": "Quái từ (初筮告; 再三瀆)",
+      "gloss": "Lần hỏi bói đầu được bảo; hỏi lại hai ba lần thành khinh nhờn thì không bảo. Không đồng nhất việc hỏi lại chân thành để hiểu thêm với khinh nhờn."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初六: phát Mông, hình nhân, thoát gông cùm, dĩ vãng lận",
+      "gloss": "Khai mở sự mờ tối; dùng hình phạt/cấm giới khi thích đáng và tháo bỏ ràng buộc; tiếp tục theo cách phạt mãi thì lận."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "九二: bao Mông, nạp phụ, tử khắc gia",
+      "gloss": "Bao dung người còn mờ tối là cát; kết đôi là cát; người con đủ sức đảm nhận việc nhà. Ba vế cùng cần giữ hàm ý."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "六三: vật dụng thú nữ, kiến kim phu, bất hữu cung, vô du lợi",
+      "gloss": "Cảnh báo không lấy người bị hấp dẫn bởi kim phu đến mức không còn giữ mình; quan hệ/hành động như thế không lợi."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "六四: khốn Mông, lận",
+      "gloss": "Mắc kẹt trong sự thiếu hiểu biết, kết quả đáng tiếc/khó xử, không phải kết luận đại hung."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "六五: đồng Mông, cát",
+      "gloss": "Tình trạng non trẻ, chưa hiểu mà tiếp nhận sự dạy bảo đúng cách là thuận lợi."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九: kích Mông, bất lợi vi khấu, lợi ngự khấu",
+      "gloss": "Dùng sức mạnh sửa trị mờ tối; làm kẻ xâm hại thì bất lợi, ngăn kẻ xâm hại thì có lợi. Hai cách dùng sức đối lập."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán: sơn hạ hữu hiểm, hiểm nhi chỉ; thời trung",
+      "gloss": "Nguy bên trong, bên ngoài bị núi ngăn; lúng túng không biết đi đâu. Khai thông khi hành động thích thời và có chừng mực."
+    },
+    {
+      "id": "T0a",
+      "witnessId": "T",
+      "locator": "Thoán: chí ứng, cương trung; dưỡng chính",
+      "gloss": "Lòng người cầu biết và người có năng lực chỉ dẫn tương ứng (Nhị-Ngũ); chỉ dẫn có sự kiên định và điều độ, nuôi điều đúng từ lúc còn chưa hiểu."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "Đại Tượng: 山下出泉; 果行育德",
+      "gloss": "Suối mới vọt ra dưới núi; con người quả quyết thực hành và vun bồi phẩm chất. Không chỉ là hình núi đứng yên."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ: dĩ chính pháp",
+      "gloss": "Cấm giới/hình phạt có mục đích làm rõ quy tắc đúng, không phải để gây tổn thương tuỳ ý."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Nhị: cương nhu tiếp",
+      "gloss": "Tử khắc gia có căn cứ ở sự tiếp hợp giữa mạnh và mềm; hợp tác, tiếp nhận, tin cậy làm năng lực được phát huy."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tam: hành bất thuận",
+      "gloss": "Điều bị cảnh báo là lối hành xử lệch chuẩn, không giữ mình. Bản Bản Nghĩa còn đề nghị đọc thuận thành thận, tức hành xử không cẩn trọng."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tứ: độc viễn thực",
+      "gloss": "Hào này riêng xa cái thực (dương, người có hiểu biết/năng lực khai mở), nên lâm cảnh kẹt."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Ngũ: thuận dĩ tốn",
+      "gloss": "Tính thuận nhận lời dạy và khiêm nhường là lý do của cát, không phải ca ngợi sự thiếu hiểu biết tự thân."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng: thượng hạ thuận",
+      "gloss": "Việc dùng sức để bảo vệ, không xâm hại, hợp với nguyện vọng cả trên và dưới."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "Chú/sớ quái từ và Thoán (trước Đại Tượng)",
+      "gloss": "Người sáng không đi cầu người tối; người cầu biết muốn giải nghi. Vương Bật/Khổng Dĩnh Đạt đặc biệt cảnh báo người dạy giải đáp phân nhánh, do dự hoặc đổi lời tuỳ tiện khiến người hỏi càng rối. Giải nghi đúng lúc, giữ chính."
+    },
+    {
+      "id": "KI",
+      "witnessId": "K",
+      "locator": "Chú/sớ Đại Tượng",
+      "gloss": "Suối mới ra chưa biết hướng; khi được người chưa biết tìm đến thì quả quyết chỉ dẫn, ngoài lúc ấy nuôi phẩm chất, không tự phô bày."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "Chú/sớ 初六 và Tiểu Tượng",
+      "gloss": "Sơ gần Nhị sáng nên có thể khai mở; xét đúng rồi xử phạt hoặc giải tỏa gông. Hình phạt không thể kéo dài; đi tiếp bằng hình phạt thì lận."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "Chú/sớ 九二 và Tiểu Tượng",
+      "gloss": "Nhị cương mà trung, đón nhận không cự tuyệt người cầu biết; kết đôi làm thành đức, trong vị trí nội quái đảm trách công việc; tiếp hợp mềm cứng để người con đảm đương nhà."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "Chú/sớ 六三 và Tiểu Tượng",
+      "gloss": "Vương Bật/Khổng Dĩnh Đạt giải kim phu là Thượng Cửu, người cương; Tam tìm đến trước, theo lễ hôn nhân cổ bị xem là không giữ thân. Không biến quan niệm lễ giới thời cổ thành cấm chủ động tìm hiểu ở hiện đại."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "Chú/sớ 六四",
+      "gloss": "Tứ ở giữa âm, xa Nhị và không gần Thượng, không được người sáng khai mở; bản sớ nhấn mạnh cần gần người hiền."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "Chú/sớ 六五 và Tiểu Tượng",
+      "gloss": "Ngũ ở vị tôn nhưng không cậy thông minh riêng, giao việc cho Nhị có năng lực; khiêm nhường cả bên trong và bên ngoài."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "Chú/sớ 上九 và Tiểu Tượng",
+      "gloss": "Thượng có sức loại bỏ mờ tối, phù hợp nguyện vọng; nếu vì vậy chiếm đoạt/gây hại thì người khác phản lại; chống đỡ ngoại hại thì được ủng hộ."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Truyền dưới quái từ và Thoán",
+      "gloss": "Sau Truân, sự vật mới sinh còn non; Mông có thể được mở. Ngũ thực lòng cầu Nhị là người có năng lực; hỏi nhiều vì không có lòng thành khiến cả hai phía rối; bắt đầu nuôi điều đúng trước khi thành thói xấu."
+    },
+    {
+      "id": "CI",
+      "witnessId": "C",
+      "locator": "Truyền dưới Đại Tượng",
+      "gloss": "Suối bắt đầu ra chưa lưu thông, con người nên quả quyết điều mình làm và nuôi phẩm chất từ khi chưa định hướng."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Truyền dưới Sơ Lục",
+      "gloss": "Lập giới hạn và quy tắc rõ trước, rồi dạy bảo để loại bỏ sự mờ tối; nếu chỉ dựa hình phạt, con người có thể biết sợ mà vẫn không hiểu."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Truyền dưới Cửu Nhị",
+      "gloss": "Người có tài rộng lòng, không chỉ tin vào sự sáng suốt của mình; biết tiếp nhận điều tốt từ người khác, đảm đương được việc khi được tin dùng."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Truyền dưới Lục Tam",
+      "gloss": "Trình Di khác Vương Bật: kim phu là Nhị đang được quy tụ; Tam bỏ ứng Thượng để theo cái hấp dẫn gần, như người vì nhiều tiền mà không giữ mình."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Truyền dưới Lục Tứ",
+      "gloss": "Thiếu người sáng gần để hỗ trợ, không có cách tự mở sự mờ tối; đáng tiếc không gần người hiểu biết."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Truyền dưới Lục Ngũ",
+      "gloss": "Người ở vị cao mà thành ý tin dùng người tài; biết hạ mình cầu người giúp, có thể thành tựu như từ chính mình."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Truyền dưới Thượng Cửu",
+      "gloss": "Sự mờ tối đã cực điểm cần ngăn lại; Thượng quá cương nên phải phân biệt việc phòng chống nguy hại với bạo ngược."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa và Chu thị phụ lục dưới quái từ, Thoán",
+      "gloss": "Giải theo hai vai: người biết thì xét có nên đáp; người chưa biết cầu người biết với lòng thành chuyên nhất. Người hỏi và người đáp đều có thể làm câu hỏi thành khinh nhờn. Hai phía đều cần giữ chính."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa dưới Đại Tượng, Chu thị phụ lục",
+      "gloss": "Suối là nước mới trào ra, vốn sẽ chảy từng bước; hình tượng gợi hành động quả quyết và việc nuôi dưỡng khi còn ở lúc tĩnh."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa dưới Sơ Lục",
+      "gloss": "Sửa nghiêm khi mới phát Mông nhưng sau đó phải nới để quan sát; cứ tiếp tục không buông thì sinh lận."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa dưới Cửu Nhị",
+      "gloss": "Nhị đảm nhận nhiều người tính chất không đồng đều; cương không quá nên bao dung; tiếp nhận phối ngẫu, ở vị thấp mà gánh nổi việc trên. Cát với phẩm chất và việc tương xứng."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa và Chu thị phụ lục dưới Lục Tam",
+      "gloss": "Kim phu có thể là người dùng tiền dụ dỗ; trọng tâm không làm chủ được thân mình. Chu Hy đề nghị Tiểu Tượng đọc 順 thành 慎, nhấn hành vi thiếu thận trọng."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa dưới Lục Tứ",
+      "gloss": "Xa dương, không có chính ứng; nếu tìm người có phẩm chất cương minh và gần gũi thì có thể tránh cảnh lận."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa dưới Lục Ngũ",
+      "gloss": "Ở tôn vị mà mềm, trung, một lòng chưa định kiến để nghe người có năng lực; đúng như thế thì cát."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Bản Nghĩa và Chu thị phụ lục dưới Thượng Cửu",
+      "gloss": "Cứng quá mức, cưỡng cầu và công trị quá sâu trở thành hại; chống sự dụ dỗ từ bên ngoài để bảo toàn tính chân thuần là dùng sự nghiêm đúng chỗ; áp dụng cả tự sửa mình và giúp người."
+    }
+  ],
+  "meaning": {
+    "nature": "Mông là tình thế chưa sáng, non kinh nghiệm, lúng túng giữa nguy bên trong (Khảm) và chặn ở ngoài (Cấn), không biết tiến lui hoặc định hướng. Có khả năng hanh thông thông qua khai mở, không phải ngu muội như tính cách cố định hay trí tuệ tự động nảy sinh. J0/T0/C0.",
+    "movement": "Quái từ vốn dùng ngôn ngữ hỏi bói để quyết nghi; Truyện và chú giải phát triển thành quan hệ cầu biết–chỉ dẫn. Người còn mờ tối thành tâm tìm hiểu, người biết quyết nghi đúng lúc và không nói tuỳ tiện/ép dạy; cả hai nuôi điều đúng khi chưa thành định kiến. Suối ra dưới núi là sự khởi đầu có thể lưu thông dần; Đại Tượng yêu cầu quả hành và dục đức. J0a/J0b/T0a/TI/K0/C0/Z0/ZI.",
+    "timeAndPosition": "Hai dương ở Nhị và Thượng là hai thế khai Mông; Nhị cương trung ở trong, chủ việc khai mở, chính ứng Ngũ (âm trung tôn vị, biết nhờ người sáng); Sơ gần Nhị có thể phát Mông qua giới hạn; Tam âm không trung chính, gần Nhị nhưng ứng Thượng, mất sự tự chủ; Tứ giữa các âm, xa hai dương, âm ứng âm nên không được khai mở; Ngũ khiêm thuận; Thượng cương cực không trung, có sức ngăn hại nhưng dễ quá tay. Đây là các tình thế độc lập, không ép thành sáu bước học tuyến tính. T0a/T1–T6/K1–K6/C3/Z2/Z4/Z6.",
+    "limits": "亨 cùng 利貞: khả năng thông nếu giữ điều đúng và chỉ dẫn có chừng mực. 初筮告 / 再三瀆不可告: không lặp hỏi khi không có thành ý; phía người chỉ dẫn cũng không liên tục đổi lời gây nhiễu. Sơ có lợi ở quy tắc/trừng giới đúng và tháo ràng buộc nhưng kéo dài thì 吝. Nhị hai 吉 và khả năng gánh vác; Tam 無攸利, cảnh báo không kết hợp với người không tự giữ mình; Tứ 吝, không đại hung; Ngũ 吉 có căn cứ khiêm thuận; Thượng bất lợi làm hại và lợi bảo vệ, không hứa thành công bằng cưỡng chế.",
+    "uncertainty": "Kinh có nghĩa hỏi bói ban đầu, không đồng nhất tuyệt đối với lớp giáo dục của Truyện/chú giải. Vương Bật/Khổng Dĩnh Đạt chú trọng người dạy trả lời nhiều hướng sinh loạn; Trình Di chú trọng người hỏi thành ý; Chu Hy cho cả hai vai. Sơ: sớ giải cả xử phạt và tháo gông đúng trường hợp, Trình/Chu giải như cấm giới/sửa lỗi rồi nới để dạy, không tán thành kéo dài. Tam: Vương/Khổng lấy kim phu là Thượng (cương), Trình Di lấy Nhị và ví lợi vật chất, Chu Hy đọc dụ bằng tiền, không bắt buộc giải là cương phu; Chu Hy còn đề nghị 順→慎. Tất cả cùng cảnh báo không giữ được mình và kết hợp bất lợi; không phục hồi lễ lệ giới tính cổ thành chuẩn hiện đại. Lời quẻ không cấm mọi câu hỏi tiếp nối chân thành, cũng không khuyên cho ai chịu đựng bạo lực để học."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "rewrite",
+      "reason": "Bản gốc biến chưa biết thành mệnh đề trí tuệ chung; tập trung đúng tình thế và cách cầu khai mở, không hứa tự có trí tuệ.",
+      "anchorIds": [
+        "J0",
+        "J0a",
+        "T0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "rewrite",
+      "reason": "Bản gốc chỉ có núi; khôi phục hình ảnh chủ đạo là suối mới tuôn ra dưới núi.",
+      "anchorIds": [
+        "TI",
+        "KI",
+        "ZI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Giữ ý chưa rõ lối của original, thêm quả quyết hành động và vun bồi phẩm chất thay vì chỉ mô tả lúng túng.",
+      "anchorIds": [
+        "TI",
+        "KI",
+        "CI",
+        "ZI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Khôi phục hanh thông có điều kiện, sự chủ động cầu biết đối lập áp đặt, người hướng dẫn và điều đúng; giữ ý đẹp của original về giới hạn hiểu biết.",
+      "anchorIds": [
+        "J0",
+        "J0a",
+        "T0",
+        "T0a",
+        "K0",
+        "C0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original có nguy cơ thiên kiến nhưng thiếu trực tiếp cơ chế hỏi lại khinh nhờn, người đáp đổi lời gây rối và giới hạn không đáp; phân biệt với hỏi tiếp chân thành.",
+      "anchorIds": [
+        "J0b",
+        "T0a",
+        "K0",
+        "C0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Câu original diễn tả khiêm nhường nhận thiếu hiểu biết và chủ động cầu hiểu đúng nghĩa của cầu Mông; core đã nói hai vai và dưỡng chính.",
+      "anchorIds": [
+        "J0a",
+        "T0a",
+        "C0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Ngắn, trực diện; đúng cấm giới lúc bắt đầu khai mở, không gọi trừng phạt là mục đích.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "C1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Original đã tránh trừng phạt để phục tùng nhưng thiếu quy tắc đúng và tháo ràng buộc; phục hồi cả hai cùng cảnh báo lận nếu kéo dài, không cổ xúy bạo lực.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "C1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Bao Mông cát: bao dung giúp mở hiểu biết, phù hợp người có trách nhiệm.",
+      "anchorIds": [
+        "J2",
+        "K2",
+        "C2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thu hẹp vào quản lý công việc và thêm kỳ vọng chưa rõ căn cứ. Phục hồi lòng bao dung có năng lực, hai hình ảnh nạp phụ/tử khắc gia và tin cậy cương nhu.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "C2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Original chỉ nói dục vọng làm lệch sự học; khôi phục đối tượng lựa chọn gắn bó và đánh mất mình.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "C3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ nguy cơ bị hấp dẫn đánh mất tự chủ nhưng thêm cảnh báo không chọn sự gắn bó đó và vô du lợi; dị giải kim phu được bảo toàn ở audit, không áp lễ giới tính cổ.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "C3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Nguyên bản quy lỗi khép kín cho chủ thể; hào nói khó khăn bởi xa nguồn hiểu biết, không nhất thiết người đã nhiều kinh nghiệm bướng bỉnh.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "C4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục cảnh không người khai mở, lúng túng (lận) và cách tìm người đáng tin như Bản Nghĩa, không mặc định chủ thể tự cao.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "C4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Tự nhiên và đúng thuận tốn là cơ sở của đồng Mông cát.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "C5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chung về khiêm nhường nhưng thiếu vị thế cao mà không cậy mình, chịu lắng nghe và giao việc cho người có khả năng; khôi phục lợi ích có điều kiện.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "C5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ tương phản ngăn sai trái mà không trở thành kẻ hại, sát bất lợi vi khấu/lợi ngự khấu.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "C6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original hướng vào giáo dục và bất đồng không nhất thiết là trọng tâm. Bổ sung bảo vệ người khỏi ngoại hại, sự quá tay trở thành hại và lý do có thể được đồng lòng, không hứa kết quả.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "C6",
+        "Z6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Giới hạn đúng, sửa và nới; trừng phạt kéo dài thì lận, không nhầm với Thượng ngăn ngoại hại. Không khuyên bạo lực."
+    },
+    {
+      "position": 2,
+      "observation": "Bao dung cương trung để phát Mông; thuận lợi kết đôi, đủ năng lực gánh việc nhà và lớn hơn khi được tin cậy; giữ ba thành phần, không chỉ quản lý người mới."
+    },
+    {
+      "position": 3,
+      "observation": "Thấy hấp dẫn mà không tự giữ mình; cảnh báo lựa chọn kết hợp bất lợi, không quy tội người chủ động tìm hiểu hoặc thành kiến giới."
+    },
+    {
+      "position": 4,
+      "observation": "Mắc kẹt do xa người biết/thiếu hỗ trợ thực, không mặc định tự phụ; lận chứ không đại hung; có thể tìm người sáng."
+    },
+    {
+      "position": 5,
+      "observation": "Người ở tôn vị còn chưa biết, khiêm nhường tiếp nhận và tin người đủ năng lực; cát có điều kiện, khác với Tứ bị cô lập."
+    },
+    {
+      "position": 6,
+      "observation": "Dùng sức để phòng ngăn điều hại thì lợi, nếu trở thành xâm hại thì bất lợi; đồng lòng chứ không cưỡng ép; phân biệt Sơ đặt giới hạn khi mới mở."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "So từng câu hậu kiểm nguồn: core từ 'hiểu biết và phẩm chất cùng trưởng thành' thành nuôi điều đúng ngay từ đầu, khôi phục lợi trinh và dưỡng chính (J0/T0a/C0), không biến học thành đảm bảo. Sơ thêm hệ quả việc dạy khó thành sau khi nới ràng buộc và bỏ lối trừng phạt kéo dài (J1/C1/Z1). Tứ dự thảo 'khó tránh khỏi những sai sót' quá cụ thể so với lận; đổi thành cảnh đáng tiếc vì thiếu lối khai mở, tìm người sáng có thể giúp (J4/T4/Z4). Hào Tam bảo toàn cảnh báo kết hợp bất lợi và mất chủ động, không đưa lễ lệ cổ vào lời phán. Rà lại toàn bộ sáu hào sau vòng editorial; Nhị đủ ba ý, Ngũ cát có căn cứ, Thượng phân biệt phòng hại và tự gây hại. Hậu kiểm Sơ: đổi 'nhắc nhở nghiêm túc' sang xử lý sai phạm đúng mức để giữ hình nhân mà không cổ xúy bạo lực. Ngũ viết rõ giao việc cho người có năng lực (K5).",
+    "editorial": "L1 PASS: title và cả sáu hào đọc được bằng từ phổ thông, ví dụ Tứ 'Mắc kẹt vì thiếu sự chỉ dẫn'. L2 PASS: không Hán tự, tên chú giải, thuật ngữ cấu tạo/hỏi bói kỹ thuật trong 18 trường; suối giữ vì giúp hiểu. L3 PASS: core giữ cầu biết/chỉ dẫn không áp đặt, giữ đúng; shadow hai dạng làm rối; Sơ nới giới hạn, Nhị bao dung/kết đôi/gánh vác, Tam mất tự chủ, Tứ xa người hiểu biết, Ngũ khiêm thuận, Thượng ngăn hại không làm hại. L4 PASS: sửa symbolic bỏ 'lối đi' lặp quá nhiều, Nhị thay văn giải thích quản lý bằng ví dụ gia đình gần Kinh, Ngũ rút còn hai câu có tình thế riêng, không rao giảng. L5 PASS: đọc độc lập 6 hào và core, không đòi biết hào khác, không lời phán chắc chắn/không lĩnh vực. So sánh editorial.naturalImage: từ núi đứng yên sang suối tuôn dưới núi (TI); lineReadings.3.interpretation: bỏ giả định người nhiều kinh nghiệm mà cố chấp, phục hồi thiếu nguồn chỉ dẫn (T4/Z4); editorial.shadow: từ thiên kiến chung sang hỏi lại thiếu thành ý và trả lời đổi lời gây rối (J0b/K0/Z0); giữ editorial.distilledWisdom vì diễn tả đúng sự chủ động cầu biết (J0a). Xem review-log. Sửa cuối shadow thành hỏi thiếu thành ý, không cấm hỏi lại để hiểu; Tứ rút còn hai câu không lặp 'lối đi'; Tam giữ cảnh báo mất tự chủ/không giữ cam kết, không áp lễ giới tính."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 4,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ quẻ Mông: tình thế chưa rõ, có đường khai mở qua cầu biết đúng và chỉ dẫn đúng lúc, nuôi điều đúng; không tự gọi một hào hoặc coi mọi sự thiếu hiểu biết là cát."
+    },
+    {
+      "kind": "main",
+      "main": 4,
+      "changingPositions": [
+        2,
+        5
+      ],
+      "emerging": 20,
+      "observation": "Core độc lập; Nhị là người có năng lực bao dung/gánh vác, Ngũ là người có vị trí mà khiêm nhường tin cậy học hỏi. Hai tín hiệu tương ứng nhưng không gộp thành lời tiên đoán; không viết tổng hợp với Quan."
+    },
+    {
+      "kind": "changing-line",
+      "main": 4,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 64,
+      "observation": "Chỉ hào Tứ như tín hiệu độc lập: khó thoát lúng túng khi xa nguồn chỉ dẫn, có thể tìm người hiểu biết. Không phán mọi việc bế tắc hay tự suy kết quả Vị Tế."
+    },
+    {
+      "kind": "emerging",
+      "main": 41,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 4,
+      "observation": "Ở vai quẻ biến, Mông diễn tả hướng xuất hiện một tình thế chưa rõ cần lời chỉ dẫn và cách học phù hợp; không suy rằng kết quả chắc chắn tốt/xấu, không biên tập Tổn."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
