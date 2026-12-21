@@ -1,0 +1,553 @@
+{
+  "number": 9,
+  "sourceFile": "09-phong-thien-tieu-suc.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch — Tiểu Súc, quái từ và sáu hào từ",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/小畜",
+      "accessed": "2026-12-21 UTC — mở và đọc trực tiếp phần Tiểu Súc trong trang văn bản bằng web research (mục 易經, dòng 120–127)"
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch — Tiểu Súc, Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/小畜",
+      "accessed": "2026-12-21 UTC — mở và đọc trực tiếp phần Tiểu Súc trong trang văn bản bằng web research (dòng 128–138)"
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa — Vương Bật chú, Khổng Dĩnh Đạt sớ, quyển 2 Tiểu Súc",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/02小畜",
+      "accessed": "2026-12-21 UTC — mở và đọc trực tiếp phần Tiểu Súc trong trang văn bản bằng web research (dòng 126–183, gồm cả sớ Thượng)"
+    },
+    {
+      "id": "C",
+      "title": "Chu Dịch Bản Nghĩa — Chu Hy, quyển 1 Tiểu Súc",
+      "layer": "commentary",
+      "url": "https://www.taijizhidian.com/chengxu/liushisigua/3440.html",
+      "accessed": "2026-12-21 UTC — mở và đọc trực tiếp phần Tiểu Súc trong trang văn bản bằng web research (bản Hán văn, dòng 94–166; không dùng lời diễn giải hiện đại)"
+    },
+    {
+      "id": "Y",
+      "title": "Chu Dịch Truyền Nghĩa — Trình Di truyền, Thành Hóa bản quyển 2",
+      "layer": "commentary",
+      "url": "https://www.shidianguji.com/zh/book/NA00027/chapter/1kss4nimofprz",
+      "accessed": "2026-12-21 UTC — mở và đọc trực tiếp phần Tiểu Súc trong trang văn bản bằng web research (đọc riêng phần 傳, dòng 9–46; bản số hóa có chỗ OCR ghép dòng, đối chiếu bản Chu Hy riêng)"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "卦辭",
+      "gloss": "亨; 密雲不雨，自我西郊: thông được nhưng mây dày phía tây chưa thành mưa, hình ảnh khả năng và tác dụng chưa trọn."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初九",
+      "gloss": "復自道，何其咎，吉: trở lại theo chính đường mình; không lỗi và thuận."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "九二",
+      "gloss": "牽復，吉: được kéo/kết nối mà trở về, có lợi."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "九三",
+      "gloss": "車/輿 說輹/輻，夫妻反目: xe mất bộ phận liên kết hoặc bánh, không vận hành; vợ chồng nhìn nhau giận dữ."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "六四",
+      "gloss": "有孚，血去惕出，无咎: có lòng tin, tổn thương/nguy cơ và sợ hãi tiêu tan, không lỗi."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "九五",
+      "gloss": "有孚攣如，富以其鄰: thành tín gắn bó, sự sung túc được dùng cùng hoặc nhờ người lân cận."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九",
+      "gloss": "既雨既處: đã mưa và dừng; 尚得/德載: dị văn tích đầy; 婦貞厲: bền giữ vẫn nguy; 月幾望: gần trăng tròn; 征凶: đi tiếp bất lợi nặng."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "彖傳",
+      "gloss": "柔得位而上下應之: sức mềm có đúng vị trí và được chung quanh đáp ứng. 健而巽, 剛中而志行: mạnh mà thuận, cứng có chừng mực nên có thể thông; còn đi lên nên ân trạch chưa thực hiện."
+    },
+    {
+      "id": "ZA",
+      "witnessId": "Z",
+      "locator": "大象",
+      "gloss": "風行天上; 懿文德: gió trên trời; người có phẩm chất vun bồi văn đức."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初九小象",
+      "gloss": "其義吉也: thuận vì trở về đúng lẽ, không chỉ vì lùi."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "九二小象",
+      "gloss": "在中，亦不自失也: giữ trung, cùng trở về mà không mất mình."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "九三小象",
+      "gloss": "不能正室也: xung đột gắn với việc không giữ được hòa hợp/đúng trật tự trong nhà theo bối cảnh cổ."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "六四小象",
+      "gloss": "上合志也: mối đồng lòng với phía trên giúp giải sợ, không phải sự thành thật đơn độc."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "九五小象",
+      "gloss": "不獨富也: không chỉ một người hưởng sự sung túc."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上九小象",
+      "gloss": "德積載也; 有所疑也: đức/ảnh hưởng tích đầy, sự nghi kỵ khiến tiến thêm bất lợi."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "卦辭及彖疏",
+      "gloss": "Vương/Khổng phân biệt sự đáp ứng của năm hào với khả năng giữ thực tế chủ yếu chỉ Cửu Tam. Sơ, Nhị còn thông nên vân chưa thành vũ; tác dụng chưa lan."
+    },
+    {
+      "id": "WA",
+      "witnessId": "W",
+      "locator": "大象注疏",
+      "gloss": "Chưa thể thi hành ân trạch nên làm đẹp văn đức, chuẩn bị lúc có thể phát huy."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "初九注疏",
+      "gloss": "Sơ và Tứ ứng nhau, Tứ không cự tuyệt; Sơ tiến trở về theo đạo mình, thuận."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "九二注疏",
+      "gloss": "Nhị muốn trở lên với Ngũ, Ngũ chưa thể giữ kín, nhờ liên kết đạt đường trở lại; ở giữa không mất mình."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "九三注疏",
+      "gloss": "Vương giải Thượng ở thế giữ mạnh có thể chặn Tam khiến xe hỏng đường tiến; vợ chồng phản mục là hình ảnh xung đột giữa hai thế."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "六四注疏",
+      "gloss": "Tứ bị Tam áp sát; cùng ý với Thượng, nhờ thành thực và hỗ trợ nên tổn hại/sợ hãi được giải."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "九五注疏",
+      "gloss": "Ngũ ở vị cao, đón Nhị, không độc chiếm; Khổng xác định lân là Nhị, chia phần sung túc."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "上九注疏及小象",
+      "gloss": "Thượng đạt mức thực sự giữ được Tam, nên mưa và yên; ảnh hưởng tích đầy; thế đối địch dễ sinh nghi kỵ, nếu đi thêm sẽ hung. Phân biệt toàn quẻ chưa mưa và một hào riêng đã mưa."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "卦辭本義及彖",
+      "gloss": "Lục Tứ một âm giữ năm dương, có thể ràng buộc nhưng chưa vững; nội kiện ngoại tốn, Nhị và Ngũ cứng mà trung, còn đường hanh; chưa tích đến mức tác dụng lan rộng."
+    },
+    {
+      "id": "CA",
+      "witnessId": "C",
+      "locator": "大象本義",
+      "gloss": "Gió có khí không chất, giữ được mà không lâu. Văn đức là điều có thể trau dồi dù chưa tích dày để ảnh hưởng xa."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "初九本義",
+      "gloss": "Sơ ở dưới được chính, cách xa âm Tứ; biết tự giữ đúng thì không bị giữ, có thể tiến trở lại theo đường mình, cát."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "九二本義",
+      "gloss": "Ba dương cùng chí, Nhị gần âm hơn Sơ, nhờ cứng mà trung nên liên kết Sơ cùng trở về, cát."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "九三本義及小象",
+      "gloss": "Tam cứng mà không trung, gần Tứ nhưng không chính ứng; bị ràng buộc không tiến, lại không bình mà tranh. Dẫn Trình về phần tự mình gây ra bế tắc và phản mục."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "六四本義",
+      "gloss": "Một âm giữ nhiều dương có sẵn nguy bị thương/sợ; hành xử nhu thuận đúng đắn, ở thể Tốn và được hai dương trợ thì có孚, tránh lỗi."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "九五本義",
+      "gloss": "Ba hào Tốn phối hợp giữ Càn; lân là các hào cùng phía, Ngũ có vị thế và nguồn lực lớn để phối hợp người lân cận trên dưới."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "上九本義",
+      "gloss": "Giữ đến mức thành, hai khí hòa nên mưa và dừng; nhu đức tích đầy, dù giữ chính vẫn nguy khi sức âm lấn dương, phía muốn tiến cũng không nên hành động."
+    },
+    {
+      "id": "Y0",
+      "witnessId": "Y",
+      "locator": "卦辭、彖、大象傳",
+      "gloss": "Trình giải dùng mềm thuận điều hòa người/sức cứng, không dùng lực cưỡng chế; giữ nhỏ nên thông trong mức độ; chưa hòa nên chưa mưa; tu dưỡng văn đức khi chưa thể làm việc lớn."
+    },
+    {
+      "id": "Y1",
+      "witnessId": "Y",
+      "locator": "初九傳",
+      "gloss": "Sơ có tài tiến lên và cùng chí với phía trên; trở lên đúng đường, rõ không lỗi và cát."
+    },
+    {
+      "id": "Y2",
+      "witnessId": "Y",
+      "locator": "九二及小象傳",
+      "gloss": "Trình đọc Nhị và Ngũ cùng chí, giúp nhau; ở giữa nên không quá cứng dù muốn tiến."
+    },
+    {
+      "id": "Y3",
+      "witnessId": "Y",
+      "locator": "九三及小象傳",
+      "gloss": "Xe mất bộ phận bánh do bị giữ, hôn phối đối đầu vì Tam không giữ được đạo xử sự. Lối giải đạo gia đình cổ không phải yêu cầu người nữ phục tùng trong hiện tại."
+    },
+    {
+      "id": "Y4",
+      "witnessId": "Y",
+      "locator": "六四及小象傳",
+      "gloss": "Một nhu địch nhiều cương có nguy bị thương; chân thành khiến phía mạnh tin và đồng chí, nhờ vậy có thể tránh lỗi."
+    },
+    {
+      "id": "Y5",
+      "witnessId": "Y",
+      "locator": "九五及小象傳",
+      "gloss": "Người ở cao chia tài lực cho người lân cận và cũng cần sự giúp sức từ dưới; không độc hưởng sự giàu có."
+    },
+    {
+      "id": "Y6",
+      "witnessId": "Y",
+      "locator": "上九及小象傳",
+      "gloss": "Mưa là hòa, dừng là giữ thành; mềm giữ cứng bằng tích lũy lâu dài. Nếu cố duy trì quyền kiểm soát khi gần đầy thì nguy; phía dương động thêm hung; nghi kỵ cần được nhận ra."
+    }
+  ],
+  "meaning": {
+    "nature": "Tiểu Súc là sự hạn chế và tích tụ có quy mô nhỏ: một nhu ở vị thích hợp có thể điều hòa, ràng buộc sức cứng nhưng chưa đủ để giữ chắc. Khác với chỉ nói tiết kiệm hay góp nhặt thói quen; 亨 vẫn là yếu tố cấu thành.",
+    "movement": "Mạnh phía trong, thuận và mềm phía ngoài, cứng biết giữ trung giúp chí có đường thực hiện. Mây dày chưa mưa vì sức gom/giữ và phối hợp chưa thành; còn khả năng tiến nhỏ, tác dụng lớn chưa lan. Thượng riêng biệt đã mưa và yên nhờ tích tụ tới mức thành; không vì vậy suy rằng mọi trường hợp của quẻ tĩnh sẽ thành công.",
+    "timeAndPosition": "Sơ ở xa Tứ và ứng Tứ, Cửu Nhị đắc trung nên có thể liên kết mà trở; Tam gần Tứ, cương không trung và không chính ứng với Tứ theo Chu nên mắc kẹt, Vương nhấn Thượng chặn Tam. Tứ nhu đắc vị nhưng chịu áp lực trực tiếp và cần lòng tin cùng trợ lực. Ngũ cương trung ở vị cao, có nguồn lực gắn kết lân cận. Thượng là chỗ tích tụ gần đầy. Vị trí và quan hệ giải nghĩa từng hào, không khẳng định sáu bước nối tiếp trong đời người.",
+    "limits": "Quái từ nói hanh nhưng tác dụng chưa rộng; Sơ và Nhị cát khi trở đúng đường; Tam bị cản và bất hòa nhưng không có phán cát/hung riêng; Tứ có孚 và đồng chí mới tránh lỗi; Ngũ gắn bó, không độc hưởng; Thượng đã yên nhưng kiên giữ thế áp chế dù đúng vẫn nguy, tiếp tục tiến bị cảnh báo hung. Đại Tượng chọn trau dồi văn đức thay vì cưỡng ép ảnh hưởng lớn.",
+    "uncertainty": "畜 có nghĩa giữ/dừng và tích tụ, không chọn độc nhất tích lũy vật chất. Tây giao: Vương/Khổng coi ân trạch còn xa; Trình/Chu liên tưởng hướng âm và Chu đặt trong hoàn cảnh Văn Vương nhìn Kỳ Chu, là giải thích truyền thống, không lời bói địa lý. Nhị tương trợ Sơ (Chu) hay Ngũ (Trình; Vương có hướng Nhị đến Ngũ), Ngũ lân là Nhị (Vương/Khổng) hoặc nhóm gần trên/dưới (Chu, Trình nhấn tương trợ). Tam 車/輿, 輹/輻, dị văn bộ phận xe không đổi ý xe không thể đi. Tứ 上 là Thượng theo Vương, Ngũ theo Trình, Chu nói hai dương trợ. Thượng 尚得/德載 có dị văn, Tiểu Tượng và các chú giải đọc tích đức/ảnh hưởng đầy; cảnh báo 婦貞厲 có ngữ cảnh phân vai cổ, chuyển thành giới hạn giữ quyền chi phối ngay cả khi tin mình đúng, không biến thành chỉ dẫn giới tính. Đọc mưa/yên theo Trình–Chu là hòa và dừng, Vương nhấn khả năng giữ Tam; không coi hai cách giải hoàn toàn trùng nhau."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "rewrite",
+      "reason": "Tên cũ dễ đồng nhất 小畜 với các thói quen nhỏ. Thế quẻ là sức mềm hạn chế sức mạnh, nhưng chưa đủ để chế ngự hoàn toàn.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "C0",
+        "W0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "revise",
+      "reason": "Giữ hình ảnh gió trên trời của Đại Tượng, bổ sung hướng tây và mây dày từ quái từ; không khẳng định gió làm mây tụ.",
+      "anchorIds": [
+        "J0",
+        "ZA"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Tách hiện tượng tích tụ chưa thành mưa khỏi cơ chế giới hạn của gió; không coi việc chưa đạt kết quả đơn thuần là thiếu thời gian.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "ZA",
+        "C0",
+        "CA"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Khôi phục 亨 (có đường thông), 健而巽, 剛中及懿文德; phân biệt khả năng tiến từng phần với việc tác dụng chưa được triển khai rộng.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "ZA",
+        "W0",
+        "WA",
+        "C0",
+        "CA",
+        "Y0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Giữ câu đầu tự nhiên; bổ sung mặt ngược của quan hệ mềm/ mạnh, tránh quy tất cả thành tích lũy và kiên nhẫn.",
+      "anchorIds": [
+        "J3",
+        "J4",
+        "J6",
+        "Z0",
+        "C3",
+        "C6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Lời kết giữ giới hạn tạm thời và việc tu dưỡng có thể làm ngay; tránh khẩu hiệu trưởng thành chung cho mọi quẻ.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "ZA",
+        "WA",
+        "CA"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Tiêu đề nói đúng 復自道, dễ hiểu độc lập; diễn giải bên dưới làm rõ trở về đường của mình không nhất thiết trước đó đã phạm lỗi.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ giả định đã đi sai do mong được công nhận. Hào sơ chưa bị giữ chắc, giữ đường đúng và có thể trở lại tiến lên; nguyên bản cát và không lỗi.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "C1",
+        "Y1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Tiêu đề giữ cả liên kết 牽復 lẫn đường hướng; đủ phân biệt với tự mình trở về của sơ.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ nhận định không tự nhận ra lệch lạc và cảnh báo ảnh hưởng hai mặt không có căn cứ riêng; phục hồi cùng kéo nhau trở về, cát và không tự mất.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "C2",
+        "Y2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Tiêu đề diễn tả xe mất khả năng tiến và hai bên đối đầu, thay vì khẩu hiệu hòa hợp chung chung.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Phục hồi ảnh tượng xe mất công năng và vợ chồng phản mục; từ cách đọc Trình/Chu giữ phần trách nhiệm của người muốn cưỡng tiến, không gán lỗi cho một giới. Không áp đặt kết quả cát/hung không có trong hào.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "C3",
+        "Y3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Có孚 là điều kiện trung tâm, chữ giúp giữ hàm ý có điều kiện; nội dung làm rõ sự đồng lòng.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay lời khuyên chung bằng tình thế một mềm đối nhiều mạnh, nguy cơ tổn thương, lòng tin và 上合志; không biến vô cữu thành bảo đảm an toàn.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "C4",
+        "Y4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Phục hồi 有孚攣如 và 不獨富; không chỉ tích lũy cá nhân.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay suy diễn về cho đi để được khen bằng lòng tin, gắn bó và không độc chiếm nguồn lực. Giữ nghĩa huy động/ trợ lực hai chiều từ Trình và Chu mà không giả định người nhận là hào cụ thể.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "C5",
+        "Y5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ đúng 既雨既處 và 征凶; nội dung phải bổ sung thành quả tích lũy, nguy cơ kiểm soát và dấu hiệu gần đầy.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ thành tựu và sự dừng, đức tích đầy, 婦貞厲, 月幾望 và 君子征凶. Cảnh báo cả phía đã chế ngự lẫn phía muốn tiến, chuyển hình tượng thứ bậc gia đình cổ thành giới hạn quyền kiểm soát; không chỉ nói nghỉ ngơi sau nỗ lực.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "C6",
+        "Y6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: đúng đường của chính mình, không nhất thiết phạm lỗi trước đó; thuận và không đáng trách, khác Nhị cần sự liên kết."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: cùng chí hướng kéo nhau trở lại/tiến đúng đường, giữ chừng mực và không mất mình; không gán thành lời nhắc của người khôn hơn."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: xe không vận hành và hai bên gắn bó xung đột; người thúc tiến tự góp phần vào bế tắc, không tuyên bố hung tuyệt đối."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: vị yếu trước lực mạnh, nguy cơ tổn hại và lo sợ thực; chân thành và đồng lòng/ trợ lực mới giảm nguy và tránh lỗi."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: thành tín ràng buộc người lân cận theo nghĩa hợp lực, chia nguồn lực chứ không chỉ tăng tài sản cá nhân; không chốt người nhận là hào nào."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: đã mưa, đã dừng, tích đến gần đầy; cố giữ quyền kiểm soát dù nghĩ mình đúng có nguy, bên muốn cưỡng tiến gặp hậu quả nặng; không hứa thành tựu đó ở quẻ tĩnh."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Lượt faithfulness: đối chiếu Kinh, Thoán/Tượng, Vương–Khổng, Trình và Chu từng trường. Sửa core từ tích lũy thụ động sang vừa còn đường thông vừa hạn chế ảnh hưởng; Sơ bỏ tiền đề đã đi lạc, Nhị khôi phục giữ trung và tương trợ, Tam thêm ảnh tượng xe và trách nhiệm không quy giới, Tứ thêm nguy cơ và đồng chí, Ngũ chuyển chia sẻ chung sang tin cậy và nguồn lực hai chiều, Thượng phục hồi mưa/dừng, gần đầy, dù đúng vẫn nguy và tiến hung. Không áp đặt cách xác định người trợ trong dị giải, không lấy Thượng làm kết quả toàn quẻ.",
+    "editorial": "Lượt editorial: L1 PASS lớp người dùng không đòi biết cấu tạo quẻ; L2 PASS thuật ngữ, dị văn, tác giả chỉ trong audit; L3 PASS giữ cơ chế mềm giữ mạnh, giới hạn ảnh hưởng và các điều kiện riêng của sáu hào; L4 PASS câu thông dụng, không lặp châm ngôn; L5 PASS từng hào độc lập, không khẳng định kết cục. Ví dụ editorial.coreMeaning trước thiên về chuẩn bị nhiều chưa có thành quả, sau nói rõ còn đường tiến nhưng ảnh hưởng hạn chế và cách mềm mỏng; lineReadings.2.interpretation trước chỉ nói nền hợp tác rạn nứt, sau khôi phục xe hỏng đường tiến và tự góp phần xung đột; lineReadings.5.interpretation trước nói phục hồi/mở rộng, sau có mưa/dừng, sát đầy và nguy cả khi tin mình đúng. Giữ bốn title dễ hiểu; bỏ câu giáo huấn không có căn cứ. Rà trực tiếp bằng mắt và đọc như văn nói; không xác minh được đọc thành tiếng bằng âm thanh."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 9,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ dùng core/title/ảnh tượng: vẫn còn đường tiến nhưng mức ảnh hưởng hữu hạn, nên mềm mỏng, điều chỉnh và tu dưỡng. Không nhập mưa của Thượng và không dự báo thời điểm thành quả."
+    },
+    {
+      "kind": "main",
+      "main": 9,
+      "changingPositions": [
+        2,
+        5
+      ],
+      "emerging": 22,
+      "observation": "Đảo bit 2,5: 111011 → 101001 (Sơn Hỏa Bí). Core Tiểu Súc tự đứng vững về sự hạn chế và khả năng tiến có chừng mực, không thêm nghĩa của Bí vào source hay mặc định các hào nối tiếp."
+    },
+    {
+      "kind": "changing-line",
+      "main": 9,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 61,
+      "observation": "Đảo bit 3: 111011 → 110011 (Phong Trạch Trung Phu). Chỉ hào Tam riêng cảnh báo xe không tiến và bất hòa khi cưỡng tiến; không đánh đồng sự bế tắc riêng với toàn quẻ hay đoán kết cục từ Trung Phu."
+    },
+    {
+      "kind": "emerging",
+      "main": 1,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 9,
+      "observation": "Đảo bit 4 của Thuần Càn 111111 → 111011. Tiểu Súc ở vai quẻ biến mô tả xu hướng sức mạnh gặp sự điều hòa/giới hạn mềm, cần chăm chút điều có thể làm; không cam kết sẽ kìm được sức mạnh hoặc có mưa."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
