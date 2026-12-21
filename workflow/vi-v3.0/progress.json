@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "enabled": true,
+  "enabled": false,
   "hexagrams": [
     {
       "number": 1,
