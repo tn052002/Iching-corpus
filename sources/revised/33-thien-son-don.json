@@ -1,0 +1,61 @@
+{
+  "number": 33,
+  "name": "Thiên Sơn Độn",
+  "shortName": "Độn",
+  "chineseName": "遯",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết rút lui",
+    "artwork": "33.webp",
+    "naturalImage": "Trời ở trên cao, núi đứng lặng phía dưới.",
+    "symbolicInterpretation": "Núi vươn cao mà trời vẫn ở xa. Khi gặp những người hoặc ảnh hưởng không lành mạnh, ta cũng có thể giữ khoảng cách rõ ràng mà không cần ghét bỏ hay gây đối đầu.",
+    "coreMeaning": "Khi những điều không đúng đắn ngày càng lấn tới, tiếp tục đối đầu có thể khiến ta khó giữ được nguyên tắc và làm điều đúng. Biết rút lui lúc này có thể mở ra lối thoát. Nếu vẫn còn khả năng làm điều có ích, hãy giữ nguyên tắc và chỉ làm những gì trong phạm vi mình có thể đảm đương.",
+    "shadow": "Chần chừ vì quyền lợi riêng hoặc vì còn vướng bận có thể khiến ta bỏ lỡ lúc nên rời đi. Ngay cả khi đang có lợi thế, cũng không nên dựa vào đó để lấn ép người khác.",
+    "distilledWisdom": "Rút lui có trí tuệ không phải tránh mọi thử thách, mà là biết lúc nào nên lùi để không đánh mất điều đúng đắn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khi đã chậm chân, đừng hành động vội",
+      "interpretation": "Cơ hội rút lui thuận lợi có thể đã qua, và nguy cơ đã ở gần. Lúc này chưa nên cố đi thêm vì có thể khiến tình thế tệ hơn. Giữ mình kín đáo có thể giúp tránh tai hại."
+    },
+    {
+      "position": 2,
+      "title": "Giữ vững điều đáng gắn bó",
+      "interpretation": "Hoàn cảnh thay đổi không có nghĩa là phải từ bỏ mọi điều. Hãy vững lòng với quyết định đúng đắn và những cam kết chân thành, đáng tin cậy. Khi có chung chí hướng đúng, sự gắn bó ấy rất khó bị lay chuyển."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để ràng buộc làm mất tự do",
+      "interpretation": "Khi đã đến lúc rút lui mà vẫn bị những mối ràng buộc riêng kéo lại, ta dễ kiệt sức và gặp nguy hiểm. Sự quan tâm dành cho những người thân cận vẫn có thể mang lại điều tốt trong phạm vi nhỏ. Nhưng không nên nhận việc lớn khi chính mình còn bị vướng như vậy."
+    },
+    {
+      "position": 4,
+      "title": "Biết rời đi dù vẫn còn lưu luyến",
+      "interpretation": "Dù vẫn quý điều mình từng gắn bó, nếu đã đến lúc phải rời thì cần đặt điều đúng đắn lên trên tình cảm và lợi ích riêng. Biết tự vượt qua sự lưu luyến để rút lui mà không gieo thêm oán giận là điều có lợi. Nếu cứ để ham muốn riêng giữ chân mình, tình thế sẽ bất lợi."
+    },
+    {
+      "position": 5,
+      "title": "Rút lui đúng thời",
+      "interpretation": "Khi có chí hướng đúng, ta có thể rút lui mà vẫn giữ trọn điều đáng giữ. Biết khi nào nên làm, khi nào nên dừng, và không đổi nguyên tắc vì quyền lợi riêng là cách rút lui có lợi."
+    },
+    {
+      "position": 6,
+      "title": "Tự do khi không còn vướng bận",
+      "interpretation": "Khi đã thực sự rời đi, không còn điều gì khiến mình phải ngoái lại hay do dự, ta có thể sống thong dong hơn. Đó là tình thế rất thuận lợi cho việc rút lui."
+    }
+  ],
+  "source": {
+    "file": "33-thien-son-don.md",
+    "sha256": "651d3423db42d4726c7ef56905d862b1606c05f0069d03e0e1e52b5f219470eb"
+  }
+}

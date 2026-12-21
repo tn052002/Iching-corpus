@@ -1,0 +1,646 @@
+{
+  "number": 33,
+  "sourceFile": "33-thien-son-don.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 遯 — Chu Dịch, quái từ và hào từ",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/遯",
+      "accessed": "2026-12-21, mở/đọc trực tiếp đoạn văn bản qua web (Wikisource); 易經 L120–127"
+    },
+    {
+      "id": "T",
+      "title": "周易 · 遯 — Thoán và Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/遯",
+      "accessed": "2026-12-21, mở/đọc trực tiếp đoạn văn bản qua web (Wikisource); 彖/大象/小象 L128–138"
+    },
+    {
+      "id": "K",
+      "title": "周易正義 · 遯 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/04遯",
+      "accessed": "2026-12-21, mở/đọc trực tiếp đoạn văn bản qua web (Wikisource); L126–194, cả chú và sớ"
+    },
+    {
+      "id": "C",
+      "title": "伊川易傳 (維基文庫點校本) — Trình Di, mục 遁",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/伊川易傳_(維基文庫點校本)",
+      "accessed": "2026-12-21, mở/đọc trực tiếp đoạn văn bản qua web (Wikisource); L777–831 (bản điểm hiệu; quyển III có đoạn sau quẻ này còn thiếu, nhưng toàn mục Độn hiện đủ)"
+    },
+    {
+      "id": "Z",
+      "title": "周易本義通釋 (四庫全書本), quyển 02 — Bản Nghĩa Chu Hy, phần 通曰 của Hồ Bính Văn phân biệt",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷02",
+      "accessed": "2026-12-21, mở/đọc trực tiếp đoạn văn bản qua web (Wikisource); L270–342, mục Độn; bản chữ chưa chấm câu, đối chiếu phần bản nghĩa trước 通曰"
+    },
+    {
+      "id": "G",
+      "title": "周易觀彖 (四庫全書本), quyển 06 — Quan Thoán",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易觀彖_(四庫全書本)/卷06",
+      "accessed": "2026-12-21, mở/đọc trực tiếp đoạn văn bản qua web (Wikisource); L176–206, mục Độn"
+    },
+    {
+      "id": "V",
+      "title": "周易章句證異 (四庫全書本), quyển 02 — Địch Quân Liêm, khảo dị văn",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易章句證異_(四庫全書本)/卷02",
+      "accessed": "2026-12-21, mở/đọc trực tiếp đoạn văn bản qua web (Wikisource); L167–201, mục Độn, ghi dị bản và các lối đọc"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "quái từ L121",
+      "gloss": "遯亨，小利貞: lùi có đường thông; lợi ở trinh được giới hạn hoặc chủ thể là tiểu, cần phân biệt cách đọc."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初六 L122",
+      "gloss": "遯尾: ở đuôi cuộc rút lui, nguy; không nên có chỗ đi tới."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 L123",
+      "gloss": "Buộc/giữ chặt bằng da bò vàng, không thể thắng mà giải; không có lời phán cát/hung riêng."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "九三 L124",
+      "gloss": "Rút lui bị ràng buộc, có tật và nguy; việc nuôi giữ thần thiếp được cát trong ngữ cảnh cổ."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "九四 L125",
+      "gloss": "好遯: người quân tử cát, tiểu nhân phủ; cách đọc 好 có dị giải, giữ đối lập hệ quả."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "九五 L126",
+      "gloss": "嘉遯，貞吉: lui đẹp/đúng, tốt khi giữ chính."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九 L127",
+      "gloss": "肥遯，无不利: cuộc lui rộng rãi, ung dung, không có gì bất lợi trong tình thế này."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖 L129",
+      "gloss": "Thoán giải thông nhờ biết lui; cương đúng vị và ứng, hành động hợp thời; tiểu lợi trinh vì thế đang dần lớn. Tầm quan trọng đặc biệt của thời Độn."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "大象 L132",
+      "gloss": "Dưới trời có núi; quân tử giữ xa tiểu nhân, không ghét mà nghiêm (遠小人，不惡而嚴)."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "小象 初六 L133",
+      "gloss": "Nguy ở đuôi cuộc lui; không vọng đi thì tránh tai hại."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "小象 六二 L134",
+      "gloss": "固志: giữ chí chắc, giải ảnh da bò vàng."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 九三 L135",
+      "gloss": "Bị vướng nên mệt mỏi, nguy; chỉ có thể làm việc nhỏ trong phạm vi chăm giữ thân cận, không làm đại sự."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 九四 L136",
+      "gloss": "Đối lập quân tử làm được việc lui đẹp, tiểu nhân không làm được."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 九五 L137",
+      "gloss": "Chí hướng đúng là căn cứ để lui tốt và trinh cát."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 上九 L138",
+      "gloss": "Không còn nghi ngờ, do dự là điều làm cuộc lui ung dung có lợi."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "quái từ & 彖 chú/sớ L126–144",
+      "gloss": "Âm dần lớn từ dưới, đạo tiểu nhân đang thịnh, chính đạo chưa tiêu hẳn; phải biết tạm tránh mới thông, vẫn có phần nhỏ cho việc giữ chính. Ngũ đắc vị và ứng Nhị, thời điểm chứ không phải bế tắc tuyệt đối."
+    },
+    {
+      "id": "KI",
+      "witnessId": "K",
+      "locator": "大象 chú/sớ L145–151",
+      "gloss": "Núi vươn tới trời nhưng trời cao xa không bị ép; lấy khoảng cách và nghiêm giữ mình, không gây oán hay thân mật suồng sã với người bất chính."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "初六 chú/sớ L153–158",
+      "gloss": "Độn quý đi trước lúc hại chưa đến; Sơ ở sâu trong quẻ, đã bị nguy chạm tới. Nếu vội ra lúc đó còn mắc hại, giữ mình và lời nói thận trọng có thể tránh."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "六二 chú/sớ L160–166",
+      "gloss": "Nhị ở trong, là đối tượng mà người khác muốn tránh; lấy trung hòa và hậu thuận để giữ sự gắn kết, chí không rời; khác cách hiểu tự giữ chí lui của Chu Hy. Chữ 六三 trong sớ L162 là bất nhất vị trí với tiêu mục 六二; không dùng làm căn cứ danh tính."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "九三 chú/sớ L168–173",
+      "gloss": "Tam liền Nhị, không có ứng trên, đáng tránh mà bị luyến níu; không xa được hại, mệt nguy. Mối chăm giữ thân cận có chỗ dùng nhưng đem dùng đại sự thì bất lợi."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "九四 chú/sớ L175–181",
+      "gloss": "Tứ ở ngoài nhưng ứng Sơ ở trong; người có phẩm chất tự thắng lưu luyến mà rời, người tư luyến không làm được; 否 đọc như phủ ở Thái/Phủ."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "九五 chú/sớ L183–188",
+      "gloss": "Độn mà trung chính, còn sức giữ điều đúng phía trong; Nhị theo đáp, Vương/Khổng giải 正志 cũng là giúp chí Nhị ngay, không ghét mà nghiêm."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "上九 chú/sớ L190–194",
+      "gloss": "Ở ngoài cực, không ứng trong, không còn ngoái lại/ngờ vực; 肥 giải từ Tử Hạ truyện là dư dật, rộng rãi, không bị lo lụy. Đây là thế thuận lợi nhất của việc lui."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "mở đầu & quái từ/Thoán L777–794",
+      "gloss": "Trình Di: khí âm bắt đầu lớn chứ chưa tột; người giữ đạo lui để đạo không khuất, tùy thời có thể tiếp tục đóng góp ở mức vừa sức, không nhất định bỏ hết, cũng không hành việc lớn; khen khả năng nhận đúng lúc."
+    },
+    {
+      "id": "CI",
+      "witnessId": "C",
+      "locator": "大象 L796–798",
+      "gloss": "Núi nhô lên nhưng dừng, trời tiến cao mà xa cách; người giữ chính tránh người bất chính bằng cử chỉ đứng đắn nghiêm túc, không dùng sắc mặt/lời ác gây oán."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "初六 L800–805",
+      "gloss": "Thấy dấu hiệu sớm rồi lui là tốt; đã ở đuôi chậm thì nguy, tiến thêm không thích hợp; người ở vị thấp có thể kín đáo chờ để khỏi tai."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "六二 L805–809",
+      "gloss": "Nhị và Ngũ trung chính ứng nhau, trong lúc chia lìa vẫn chung chí hướng, gắn bó chắc bằng thái độ đúng đắn và thuận hòa; 說 giải nói không hết độ chắc, khác 脫."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "九三 L809–814",
+      "gloss": "Trì chậm vì gần gũi riêng tư khiến nguy/kiệt sức; tình cảm thân cận có thể dùng ở việc nhỏ nhưng không đảm đương đại sự. Phân biệt gắn bó có nghĩa với tư tình; không suy mọi trách nhiệm là lỗi."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "九四 L814–820",
+      "gloss": "Có điều yêu thích nhưng nếu việc đúng đòi rời thì tự thắng mong muốn và rời không ngờ; riêng tư lấn điều đúng gây bất thiện."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "九五 L820–825",
+      "gloss": "Ngũ và Nhị tương ứng trung chính, dừng hay đi đều hợp thời, không mắc tư tình. Chí đúng làm điều hành xử đúng, không chỉ khả năng rút sớm."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "上九 L825–831",
+      "gloss": "肥 là dư dả, thong dong; không còn hệ lụy, dù hoàn cảnh hẹp vẫn biết xử nên rộng rãi; không do dự, không còn vướng."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "quái từ mục Độn L271–292",
+      "gloss": "Chu Hy: hai âm dần dài, dương phải lui; Ngũ đúng vị, ứng Nhị, tưởng còn có thể làm nhưng thế không thể không lùi. Người quân tử lui thì thân lui đạo thông; 小 là chỉ tiểu nhân, có lợi giữ chính, không được nhân thế mạnh dần mà ép dương. Phần 通曰 giải riêng cùng hướng."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初六 L293–300",
+      "gloss": "Đã ở sau, nguy; không đi thêm, ẩn kín yên chờ để tránh tai. Phần 通曰 còn đọc cảnh báo cho âm ở Sơ không theo Nhị xâm ép dương."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "六二 L301–308",
+      "gloss": "Bản Nghĩa: lấy trung thuận tự giữ chí lui, người không giải nổi; người chiêm giữ bền như vậy. Phần 通曰 nói Nhị cố kết với Ngũ, đừng đồng nhất hai lời giải."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "九三 L309–316",
+      "gloss": "Bị hai âm gần dưới níu, đang phải lui mà không dứt, có tật nguy; hình tượng nuôi thần thiếp chỉ một việc hạn chế, không đại sự."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "九四 L317–327",
+      "gloss": "Ứng Sơ, có lòng yêu mà đủ cương kiện tự thắng để dứt; quân tử làm được, tiểu nhân không. Không phải khuyên ghét bỏ."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "九五 L328–334",
+      "gloss": "Dương cương trung chính, ứng với Nhị nhu thuận trung chính; mỹ của cuộc lui, tốt với sự chính bền. Phần 通曰 phân biệt với bị níu ở Tam và tự do ở Thượng."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上九 L335–342",
+      "gloss": "Ngoài quẻ, không còn ứng níu, lui xa mà tự nhiên rộng rãi; 肥 trái với mệt mỏi ở Tam (ý phân biệt của 通曰)."
+    },
+    {
+      "id": "G0",
+      "witnessId": "G",
+      "locator": "quái từ/Thoán L177–184",
+      "gloss": "Quan Thoán đọc tiểu lợi trinh như giữ đúng nhưng không trực diện ép được ý mình; nêu khác cách đọc tiểu nhân của Chu Hy. Lúc mới biến xấu đặc biệt khó lựa chọn."
+    },
+    {
+      "id": "GI",
+      "witnessId": "G",
+      "locator": "大象 L185–186",
+      "gloss": "Không cắt đứt quan hệ với mọi người bất chính, nhưng giữ ranh giới nghiêm không để bị xâm phạm."
+    },
+    {
+      "id": "G2",
+      "witnessId": "G",
+      "locator": "六二 L190–192",
+      "gloss": "Nhị có thể là người cùng chí với Ngũ, không nên bỏ đi; vững trung thuận, không thể cởi. Nhị là trường hợp duy nhất không dùng chữ 遯 trong hào từ."
+    },
+    {
+      "id": "G3",
+      "witnessId": "G",
+      "locator": "九三 L193–195",
+      "gloss": "Chưa dứt vướng nên nguy, giữ ranh giới không khơi oán, còn có thể xử việc nhỏ; không đại sự."
+    },
+    {
+      "id": "G4",
+      "witnessId": "G",
+      "locator": "九四 L196–199",
+      "gloss": "Đọc 好 theo nghĩa khéo lui mà không ghét, không tỏ bực bội; khác cách đọc yêu thích của Trình/Chu, không phủ định đòi hỏi rời đúng cách."
+    },
+    {
+      "id": "G5",
+      "witnessId": "G",
+      "locator": "九五 L200–203",
+      "gloss": "Khi đã làm xong việc biết lui khỏi ưu đãi, ý hướng đúng; ví dụ lịch sử là minh họa, không buộc mọi người phải có công rồi mới lui."
+    },
+    {
+      "id": "G6",
+      "witnessId": "G",
+      "locator": "上九 L204–206",
+      "gloss": "Ở ngoài cuộc, tự đủ, rộng rãi không cần tìm kiếm bên ngoài, không còn nghi ngờ."
+    },
+    {
+      "id": "V0",
+      "witnessId": "V",
+      "locator": "quái từ L167–173",
+      "gloss": "Tên 遯 còn ghi 遁/𨔵; khảo dị phân biệt 鄭玄 và nhiều nhà đọc 小 là nhỏ/lớn, Chu Hy đọc tiểu nhân, Lục Hy Thanh dung hợp cả hai."
+    },
+    {
+      "id": "V2",
+      "witnessId": "V",
+      "locator": "六二 L175–182",
+      "gloss": "Đọc 說 là giải thoát/cởi theo Vương/Chu và nhiều nhà; Trình Di đọc lời nói; Dương Thời và Lôi Tư đọc vui theo cách chấm khác. Các dị giải chia nhau ở chủ thể và nghĩa cụ thể, đều gặp hình tượng chắc."
+    },
+    {
+      "id": "V4",
+      "witnessId": "V",
+      "locator": "九四 L186–194",
+      "gloss": "好 có lối đọc tình yêu/thích, hòa hảo hoặc mỹ hảo; 否 có lối phủ Thái/Phủ hoặc không phải, đều giữ đối lập không tốt."
+    },
+    {
+      "id": "V6",
+      "witnessId": "V",
+      "locator": "上九 L196–201",
+      "gloss": "Một số bản dẫn cổ dùng 飛 thay 肥; Tử Hạ truyện và Ngu Phiên ghi 肥; không tự đổi nguyên văn theo dị bản."
+    }
+  ],
+  "meaning": {
+    "nature": "Độn 遯/遁 là lui/tránh khi tình thế đang dần khiến đạo đúng khó thi hành. J0 nói hanh và tiểu lợi trinh, T0 giải chính lui mới thông. Khí âm dần dài ở dưới tượng ảnh hưởng bất chính tăng (K0/C0/Z0); đây là cách dùng đạo đức trong Truyện/chú giải, không đồng nhất âm với điều xấu trong mọi quẻ hay gán sẵn một cá nhân là tiểu nhân. Lui bảo toàn phẩm chất và đường hành xử đúng, không phải mất sạch cơ hội hay tuyệt đối từ bỏ trách nhiệm.",
+    "movement": "Hai âm ở dưới (Sơ, Nhị) đang dần lớn; bốn dương phía trên có thế lui tránh. Nội Cấn dừng, ngoại Càn cao xa; núi vươn nhưng trời không bị ép (C mở đầu, KI/CI). Thoán đặc biệt khen đúng thời, lấy Ngũ đúng vị có ứng với Nhị làm căn cứ vẫn còn chỗ cho cân nhắc và hành động hạn chế; không cố đối đầu hoặc áp đặt khi thế đã chuyển. Đại Tượng giữ khoảng cách với điều/người bất chính không bằng oán ghét mà bằng ranh giới nghiêm. Đây là các hoàn cảnh vị trí, không phải sáu bước bắt người dùng đi lần lượt.",
+    "timeAndPosition": "Sơ âm vị thấp, sau cùng, nguy do chậm, không được vọng đi. Nhị âm trung chính, ứng Ngũ: các nhà chú giải khác nhau liệu đây là giữ chí lui, giữ người khác hay giữ liên kết đúng. Tam dương ở cuối nội quái, gần Nhị, không ứng Thượng (cùng dương), vướng và nguy. Tứ dương vị chẵn ở ngoại quái, ứng Sơ, vẫn có điều yêu nhưng có sức tự thắng. Ngũ dương trung chính, ứng Nhị, chí/việc đúng, lui có điều kiện tốt; khác Tứ thử thách tư luyến, khác Thượng không còn ứng. Thượng dương ở ngoài cùng, không ứng Tam, không còn hệ lụy/hoài nghi. Các vị không mặc định là lịch trình hay chức danh bắt buộc.",
+    "limits": "J0 thuận lợi xuất phát từ lui đúng thời, còn chỗ cho giữ đúng ở phạm vi nhỏ; theo Chu Hy người đang lên cũng phải không xâm ép. Sơ nguy và không vọng tiến, có thể tránh hại bằng kín đáo chờ; Nhị chỉ nói lực giữ bền, không thêm cát; Tam tật/nguy, việc thân cận có thể tốt nhưng không đại sự; Tứ phân biệt người lấy nghĩa chế dục với người tư luyến, tốt hay bất lợi tương ứng; Ngũ cát nếu giữ đúng; Thượng vô bất lợi gắn tình thế không nghi/vướng, không hứa mọi việc khác đều thành công.",
+    "uncertainty": "V0: Độn còn viết 遁/𨔵; 小利貞 được Vương/Khổng, Trình Di và Quan Thoán giải còn phần nhỏ cho giữ chính, Chu Hy giải 小 là tiểu nhân nên tự giữ chính khi thế lớn dần, có chú giải dung cả hai; visible giữ giới hạn chủ yếu và cảnh báo phía đang có lợi không lấn ép. Nhị: Vương/Khổng nói giữ người khác bằng trung hậu, Trình Di nói liên kết Nhị–Ngũ vững chắc, Chu Hy nói chí lui tự giữ; 說 còn có cách đọc cởi, nói hoặc vui (V2). Không áp một đối tượng hoặc khuyên giữ mọi quan hệ. Tam thần thiếp là hình ảnh xã hội cổ của phạm vi thân cận, không áp thứ bậc hay sở hữu người hiện nay; 有疾 theo T3 nói mệt vì mắc vướng, không phải chẩn bệnh. Tứ 好 có lối đọc yêu thích, hòa hảo, đẹp; 否 có dị âm (V4), hai nghĩa hội ở khéo lui không lệ thuộc tư tình/thù ghét. Ngũ 正志 Vương/Khổng chú trọng chỉnh chí Nhị, Trình/Chu đặt trọng tâm chí và hành động đúng của Ngũ/hai bên; không khuyên áp đặt. Thượng 肥/飛 là dị văn (V6), dùng nghĩa rộng rãi không vướng theo bản đang đọc, không hiểu giàu tiền bạc. Không quyết các dị giải là nguyên nghĩa lịch sử duy nhất."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Original tự nhiên, đích là biết lui đúng thời; không biến thành thất bại hay một lời tiên đoán.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Hình trời trên núi dưới đúng Đại Tượng; không cần giải cấu tạo kỹ thuật.",
+      "anchorIds": [
+        "TI",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Original có khoảng cách nhưng bỏ chủ thể đạo đức và không ghét mà nghiêm; trả lại hai vế của Đại Tượng.",
+      "anchorIds": [
+        "TI",
+        "KI",
+        "CI",
+        "GI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original chỉ bảo vệ phẩm giá/nguồn lực cho cơ hội khác; khôi phục thế xấu đang tăng, thông do lui, khả năng đóng góp có hạn, giữ đúng; không đồng nhất lui với tuyệt đối bỏ cuộc.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "K0",
+        "C0",
+        "Z0",
+        "G0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original giải thích lui không thất bại nhưng chưa cảnh báo nguy chậm, mắc tư luyến hoặc phía đang lên xâm ép; bổ sung cả hai vế ứng với cách đọc tiểu lợi trinh.",
+      "anchorIds": [
+        "J1",
+        "J3",
+        "J4",
+        "T1",
+        "T3",
+        "Z0",
+        "K1",
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "revise",
+      "reason": "Giữ khởi câu original nhưng thay tiêu chí chỉ đáng đánh đổi bằng giữ chính và tùy thời; không gán thành tối ưu lợi ích cá nhân.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "C0",
+        "Z0",
+        "TI"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "rewrite",
+      "reason": "Original nêu bất lợi chung; chỉ rõ ở cuối cuộc lui là nguy vì đã muộn.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Gọi đúng nguy thực và không vọng đi; ẩn lặng chờ là lời chú giải trực tiếp, không khuyên cứ ở lại hoặc phán an toàn tuyệt đối.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "K1",
+        "C1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ điều đáng gắn bó bao quát cả chí đúng và liên kết chính đáng, không nêu chủ thể chắc chắn.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "C2",
+        "Z2",
+        "G2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original dễ hiểu nhưng vẫn chung chung, bỏ độ chắc của da bò và固志; lời mới giữ chí tự thân và liên kết có nghĩa, không ép giữ người khác, không thêm phán cát.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "K2",
+        "C2",
+        "Z2",
+        "G2",
+        "V2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Original nói mất tự do đúng cơ chế bị níu; đoạn dưới phân biệt nguy và phạm vi nhỏ.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ ví dụ nghề/mối quan hệ vốn thu hẹp; phục hồi tật nguy, điều kiện cát hẹp và không đại sự từ Tiểu Tượng; chuyển thần thiếp thành chăm lo thân cận, không truyền nghĩa sở hữu người.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "K3",
+        "C3",
+        "Z3",
+        "G3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Original chủ yếu cách kết thúc lịch sự; 好 có tình yêu/ưa thích và/hoặc lui đẹp, title nêu thách thức phân biệt với Tam.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "C4",
+        "Z4",
+        "G4",
+        "V4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục hai kết quả quân tử/tiểu nhân và tự thắng; thêm thái độ không ghét ở cách đọc lui đẹp, không quy thành kết thúc hợp tác.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "K4",
+        "C4",
+        "Z4",
+        "G4",
+        "TI"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Rút lui đúng thời phù hợp 嘉遯 và Trình Di; diễn giải bổ sung chính chí, không chỉ thời điểm.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original nhấn còn lựa chọn và tránh kiệt sức; bổ sung trinh cát và chính chí, mối liên hệ đúng ở Nhị–Ngũ; không lặp Tứ về cảm xúc lưu luyến.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "K5",
+        "C5",
+        "Z5",
+        "G5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Title tự nhiên rất gần nghĩa rộng rãi không hệ lụy; không cần đổi cho khác.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "revise",
+      "reason": "Original nói nhu cầu chứng minh và tranh chấp cũ không có căn cứ riêng; bổ sung đã thực sự lui xa, không ngờ, vô bất lợi trong tình thế chứ không hứa kết quả mọi việc.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "K6",
+        "C6",
+        "Z6",
+        "G6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "J1/T1: chậm rút đã nguy, không vọng đi; tránh tai bằng giữ mình, khác việc rút chủ động ở Tứ, Ngũ."
+    },
+    {
+      "position": 2,
+      "observation": "J2/T2: giữ chắc chí/hợp tác đúng, không hứa cát hay cưỡng giữ; hai cách đọc Nhị được giữ qua chữ quyết tâm và cam kết, không buộc chọn một chủ thể."
+    },
+    {
+      "position": 3,
+      "observation": "J3/T3: bị níu và mệt nguy, lợi hẹp của chăm lo người thân cận, không việc lớn; không đánh đồng với gắn bó đúng ở Nhị."
+    },
+    {
+      "position": 4,
+      "observation": "J4/T4: có điều lưu luyến nhưng vượt tư tình khi nghĩa cần lui, thuận; nếu không tự thắng thì bất lợi. Không thêm cát vô điều kiện."
+    },
+    {
+      "position": 5,
+      "observation": "J5/T5: đúng chí và thời điểm, giữ điều đúng, thuận có điều kiện; khác Tứ ở nền chí đúng và cách hành xử thích hợp, không là quyền lực."
+    },
+    {
+      "position": 6,
+      "observation": "J6/T6: đã lui xa không nghi/vướng, rộng rãi thong dong, rất thuận cho thế lui; không là giàu có hay chắc chắn thành công ở việc khác."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu mỗi câu với J/T trước, sau đó K/C/Z/G; điều chỉnh draft Sơ từ “chờ điều kiện phù hợp” sang giữ kín đáo/no rash action, không suy định mọi nguy đều hết; Nhị bỏ hàm ý giữ mọi cam kết, nói quyết tâm đúng và liên kết chung chí, không thêm cát/cưỡng giữ. Tam bảo toàn tật nguy, lợi hẹp và không đại sự. Ngũ bỏ “bỏ mặc điều vẫn thuộc trách nhiệm” dễ khiến người đọc mặc định phải còn việc, tập trung chính chí, tiến/dừng tùy lúc. Thượng hạn định vô bất lợi vào tình thế rút lui thay vì hứa thoát được mọi khó khăn. Rà lại tiểu lợi trinh hai cách đọc, điều kiện, mức độ phán, vị trí và dị văn; không nhập corpus lĩnh vực.",
+    "editorial": "Mọi trường đã được đọc bằng mắt theo nhịp tiếng Việt, riêng lẻ và trong toàn bài; không có xác minh đọc thành tiếng bằng âm thanh. L1 PASS: title Sơ nói muộn/vội, Tam ràng buộc/tự do, Ngũ đúng lúc; từ phổ thông. L2 PASS: chữ cổ, chú giải, vị trí, quẻ biến chỉ ở audit; hình núi/trời là hình ảnh giải nghĩa. L3 PASS: core thế xấu đang tăng, rút lui đúng thời vẫn còn việc nhỏ; Đại Tượng không ghét mà nghiêm; từng hào giữ độ nguy, điều kiện, hệ quả và khác biệt. L4 PASS: 2–3 câu mỗi đoạn, giữ title tốt, bỏ ví dụ nghề nghiệp, rút Ngũ/Thượng cho trực tiếp; không khẩu hiệu. L5 PASS: mỗi hào và quái từ đứng riêng, không phán chắc, không thêm biệt từ/lĩnh vực. Ví dụ: editorial.symbolicInterpretation từ khoảng cách hai yếu tố sang khoảng cách rõ với ảnh hưởng không lành mạnh mà không ghét; lineReadings.0.title từ bất lợi chung sang chậm chân/vội; lineReadings.2.interpretation từ ví dụ công việc/mối quan hệ sang nguy thực, lợi hẹp và không việc lớn; lineReadings.4.interpretation từ giữ chủ động sang chính chí và tiến/dừng đúng lúc. Xem review-log."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 33,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ dùng core/shadow/wisdom cho tình thế ảnh hưởng không đúng đang tăng và biết lùi; không thêm hào hay mặc định phải ngừng mọi việc."
+    },
+    {
+      "kind": "main",
+      "main": 33,
+      "changingPositions": [
+        1,
+        2
+      ],
+      "emerging": 1,
+      "observation": "Độn 001111 đổi Sơ/Nhị thành 111111 Càn. Core Độn vẫn mô tả thời nên lui, còn Sơ cảnh nguy và Nhị giữ điều đúng khác nhau. Không tổng hợp thành dự báo Càn hay lời chắc chắn sẽ khôi phục sức mạnh."
+    },
+    {
+      "kind": "changing-line",
+      "main": 33,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 12,
+      "observation": "Độn đổi Tam thành 000111 Bĩ. Tam riêng lẻ nhắc nguy thật do mắc vướng, chỉ có lợi hạn chế trong phạm vi thân cận, không việc lớn. Không dùng Tam để thay quái từ hay phán kết cục Bĩ."
+    },
+    {
+      "kind": "emerging",
+      "main": 31,
+      "changingPositions": [
+        6
+      ],
+      "emerging": 33,
+      "observation": "Hàm 001110 đổi Thượng thành 001111 Độn. Khi Độn ở phía biến, mô tả khả năng xuất hiện nhu cầu giữ khoảng cách, không thù ghét mà nghiêm và biết mức còn làm được; không kết luận mối quan hệ chắc chắn đổ vỡ."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
