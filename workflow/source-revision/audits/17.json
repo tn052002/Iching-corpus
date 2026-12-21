@@ -1,0 +1,571 @@
+{
+  "number": 17,
+  "sourceFile": "17-trach-loi-tuy.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch — 隨, phần 易經",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%9A%A8",
+      "accessed": "2026-12-21 UTC (20/12 giờ địa phương); mở trực tiếp trang Hán văn qua web và đọc đoạn được định vị."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch — 隨, Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%9A%A8",
+      "accessed": "2026-12-21 UTC (20/12 giờ địa phương); mở trực tiếp trang Hán văn qua web và đọc đoạn được định vị."
+    },
+    {
+      "id": "K",
+      "title": "Chu Dịch Chính Nghĩa — 03隨, Vương Bật chú và Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E6%AD%A3%E7%BE%A9/03%E9%9A%A8",
+      "accessed": "2026-12-21 UTC (20/12 giờ địa phương); mở trực tiếp trang Hán văn qua web và đọc đoạn được định vị."
+    },
+    {
+      "id": "C",
+      "title": "Trình Di, Dịch Truyện, trong Chu Dịch Truyền Nghĩa Phụ Lục quyển 04 thượng, mục 傳",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E5%82%B3%E7%BE%A9%E9%99%84%E9%8C%B2_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704%E4%B8%8A",
+      "accessed": "2026-12-21 UTC (20/12 giờ địa phương); mở trực tiếp trang Hán văn qua web và đọc đoạn được định vị."
+    },
+    {
+      "id": "X",
+      "title": "Chu Hy, Chu Dịch Bản Nghĩa, cùng quyển, mục 本義 và 朱氏附録",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E5%82%B3%E7%BE%A9%E9%99%84%E9%8C%B2_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704%E4%B8%8A",
+      "accessed": "2026-12-21 UTC (20/12 giờ địa phương); mở trực tiếp trang Hán văn qua web và đọc đoạn được định vị."
+    },
+    {
+      "id": "L",
+      "title": "Lý Đỉnh Tộ, Chu Dịch Tập Giải quyển 5, phần 隨 (các ý được gắn tên tác giả)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E9%9B%86%E8%A7%A3_(%E6%9D%8E%E9%BC%8E%E7%A5%9A)/%E5%8D%B7%E4%BA%94",
+      "accessed": "2026-12-21 UTC (20/12 giờ địa phương); mở trực tiếp trang Hán văn qua web và đọc đoạn được định vị."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ 隨",
+      "gloss": "Có khả năng hanh thông lớn; lợi ở sự đúng đắn, bền lòng; vô cữu có điều kiện, không phải theo vô điều kiện."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Thoán, 剛來而下柔 / 動而說",
+      "gloss": "Mạnh biết hạ mình, hành động khiến phía kia vui lòng; sự tương thuận mở đường."
+    },
+    {
+      "id": "ZT",
+      "witnessId": "Z",
+      "locator": "Thoán, 天下隨時",
+      "gloss": "Đi theo thời thích hợp, không cố giữ cách làm khi hoàn cảnh khác."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng, 澤中有雷; 嚮晦入宴息",
+      "gloss": "Sấm trong đầm; gần tối vào nghỉ ngơi. Thực hành đúng nhịp thời gian."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "Sớ quái từ và Thoán",
+      "gloss": "Theo nhau mà bất chính dễ thành phe nhóm; không vì lợi riêng, theo đúng thời mới thông."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Truyền quái từ và Thoán",
+      "gloss": "Được người khác theo, tự theo người khác và chọn cách xử sự lúc gặp việc đều là Tùy. Người trên biết hạ mình; thuận theo đúng mới tốt."
+    },
+    {
+      "id": "X0",
+      "witnessId": "X",
+      "locator": "Bản Nghĩa quái từ và Thoán",
+      "gloss": "Ta biết tùy người/vật, người/vật theo ta; đôi bên tương thuận thì dễ thông. Dù thông mà theo sai cũng có lỗi; chép dị bản Thoán chữ 時/之."
+    },
+    {
+      "id": "CI",
+      "witnessId": "C",
+      "locator": "Truyền Đại Tượng",
+      "gloss": "Đầm chuyển động theo sấm, ngày hoạt động đêm nghỉ theo thời; không chỉ nói sấm tắt."
+    },
+    {
+      "id": "XI",
+      "witnessId": "X",
+      "locator": "Bản Nghĩa và Chu thị phụ lục Đại Tượng",
+      "gloss": "Sấm ẩn trong đầm theo thời; con người nghỉ lúc trời tối. Chu Hy phân biệt cách hiểu này với Trình."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu 官有渝，貞吉；出門交有功",
+      "gloss": "Thay đổi điều chủ giữ/chức trách; chính thì tốt, ra khỏi cửa giao tiếp có công."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Sơ Cửu",
+      "gloss": "Theo cái đúng thì tốt; giao tiếp bên ngoài không đánh mất điều đúng."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "Chú sớ Sơ Cửu",
+      "gloss": "Quan là điều tâm chủ giữ, có thể thay đổi điều đã giữ; theo đúng thay vì tư dục, giao tiếp thành việc."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Truyền Sơ Cửu",
+      "gloss": "Ra cửa là ra ngoài tình riêng quen thuộc; không lấy yêu ghét cá nhân làm chuẩn đúng sai."
+    },
+    {
+      "id": "X1",
+      "witnessId": "X",
+      "locator": "Bản Nghĩa Sơ Cửu",
+      "gloss": "Quẻ nói vật theo ta, hào nói ta theo vật; thay đổi điều giữ phải đúng, giao tiếp không tư vị."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục Nhị 係小子，失丈夫",
+      "gloss": "Gắn với người nhỏ thì mất người trưởng thành; được/mất của hai đối tượng, không thêm phán hung vào nguyên văn."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Lục Nhị 弗兼與",
+      "gloss": "Không thể cùng gắn cả hai trong tình thế này."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "Chú sớ Lục Nhị",
+      "gloss": "Nhị gần Sơ mà bỏ ứng Ngũ; lựa chọn cái gần làm mất mối tương ứng thích đáng hơn."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Truyền Lục Nhị",
+      "gloss": "Lời răn người có khả năng giữ đúng nhưng dễ bị lôi bởi cái gần; không tất yếu đã phạm."
+    },
+    {
+      "id": "L2",
+      "witnessId": "L",
+      "locator": "Tập Giải Lục Nhị, Ngu Phiên",
+      "gloss": "Gán Tiểu tử cho Ngũ, Trượng phu cho Tứ, khác Vương/Trình/Chu; vẫn có cái được cái mất không thể kiêm."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục Tam 係丈夫，失小子；隨，有求得利，居貞",
+      "gloss": "Đổi sang gắn với người trưởng thành, bỏ người nhỏ; theo có thể được điều cầu, lợi ở giữ đúng (cách ngắt của các bản có khác)."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Lục Tam 志舍下",
+      "gloss": "Chí bỏ người bên dưới, không giữ cả hai."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "Chú sớ Lục Tam",
+      "gloss": "Tam bỏ Sơ đã bị Nhị gắn, gần Tứ và Tứ cũng muốn được theo; không phải chính ứng nên không được hành động càn."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Truyền Lục Tam",
+      "gloss": "Có thể được điều cầu, nhưng không được nịnh bợ, làm sai vì cầu lợi; giữ đúng."
+    },
+    {
+      "id": "X3",
+      "witnessId": "X",
+      "locator": "Bản Nghĩa Lục Tam",
+      "gloss": "Cặp Tam/Tứ không chính ứng; có lợi nhưng có nghi ngại tà mị, do đó phải cư trinh."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Cửu Tứ 隨有獲，貞凶；有孚在道，以明，何咎",
+      "gloss": "Có người theo/có thu được, ngay việc giữ vững cũng nguy; chân thành, đúng đường, sáng suốt thì tránh lỗi."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Cửu Tứ",
+      "gloss": "Cái thu được đã chứa thế nguy theo nghĩa của vị trí; lòng tin đúng đường, sáng tỏ việc làm."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "Chú sớ Cửu Tứ",
+      "gloss": "Ở địa vị phụ tá, được lòng người vốn thuộc người đứng đầu dễ thành chiếm quyền; công tâm, tín thực, có công sáng tỏ tránh lỗi. Đọc 貞凶 theo sự nghịch chính của việc chiếm người."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Truyền Cửu Tứ",
+      "gloss": "Dù chính cũng hung vì ảnh hưởng sát người đứng đầu; thành tín, hành động đúng và minh triết nhằm ích chung, không chuyên quyền, mới tránh cữu."
+    },
+    {
+      "id": "X4",
+      "witnessId": "X",
+      "locator": "Bản Nghĩa Cửu Tứ",
+      "gloss": "Sức ảnh hưởng lấn Ngũ; dù đúng vẫn nguy. Chính trực, chân thành và sáng suốt giữ quan hệ trên dưới yên ổn."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Cửu Ngũ 孚于嘉，吉",
+      "gloss": "Thật lòng tin vào điều tốt đẹp; cát."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Cửu Ngũ 位正中",
+      "gloss": "Vị trí đúng và ở giữa giúp sự tin cậy đi đúng hướng."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "Chú sớ Cửu Ngũ",
+      "gloss": "Được lòng tin vì xử sự đúng, vừa phải, hợp thời; điều tốt đẹp là Gia."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Truyền Cửu Ngũ",
+      "gloss": "Tin vào cái thiện và không quá đà vì thích; chính ứng Nhị. Không giới hạn vào người có chức vị."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Lục 拘係之，乃從維之；王用亨于西山",
+      "gloss": "Buộc giữ rồi lại buộc giữ; vua dùng việc ấy ở núi Tây. 亨 có thể đọc hưởng lễ hoặc hanh thông; không có chữ cát/hung minh thị."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Thượng Lục 上窮",
+      "gloss": "Sự theo đã ở chỗ cùng cực; không thể suy luận mặc định rằng chỉ là tình cảm tốt hoặc xấu."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "Chú sớ Thượng Lục, cách ngắt 拘系之乃從。維之",
+      "gloss": "Đọc như người ở cực trên không theo nên bị buộc mới theo; vua thông qua nơi hiểm Tây Sơn. Cách giải quyền lực cổ, không phải khuyến cáo cưỡng ép ngày nay."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Truyền và Trình thị phụ lục Thượng Lục",
+      "gloss": "Hình tượng gắn bó như buộc chặt là lòng dân theo Thái Vương tới Kỳ Sơn; gắn với việc thiện hoặc lòng người có thể tốt, dùng thái quá ở chỗ khác là quá mức."
+    },
+    {
+      "id": "X6",
+      "witnessId": "X",
+      "locator": "Bản Nghĩa và Chu thị phụ lục Thượng Lục",
+      "gloss": "Sự gắn kết ở cực điểm; thành ý đến mức có thể dâng lễ ở Tây Sơn/Kỳ Sơn, 亨 đọc 享. Không phải tiên báo chung mọi ràng buộc có lợi."
+    },
+    {
+      "id": "L6",
+      "witnessId": "L",
+      "locator": "Tập Giải Thượng Lục, Ngu Phiên",
+      "gloss": "Lý giải tượng dây/giữ, trên không còn chỗ theo, cùng cực. Không đồng nhất với mọi hướng chú giải đời sau."
+    }
+  ],
+  "meaning": {
+    "nature": "Tùy là quan hệ thuận theo và được theo, chọn đối tượng/việc đúng để gắn với nhau, không chỉ thích nghi cá nhân. Quái từ có nguyên hanh lợi trinh vô cữu; điều kiện chính đáng giới hạn mặt thuận lợi.",
+    "movement": "Thoán: Chấn động dưới Đoài duyệt, cương xuống dưới nhu; sức mạnh biết hạ mình khiến người khác sẵn lòng hưởng ứng, đôi bên dễ phối hợp. Theo thời mà biến đổi, không lấy ý riêng ép người. Đại Tượng là sấm trong đầm và lúc tối nghỉ; hình tượng nhịp nghỉ không thay thế cơ chế tương thuận.",
+    "timeAndPosition": "Sơ dương làm chủ Chấn, không chính ứng nên đổi điều chủ giữ và giao ngoài vòng tư vị. Nhị trung chính ứng Ngũ nhưng gần Sơ, dễ vì gần mà mất xa; Tam theo Tứ gần, mất Sơ, hai hào không chính ứng nên lợi ích đòi giữ chính. Tứ sát Ngũ, thu người theo dễ lấn vị trí và nguy dù chính; Ngũ trung chính ứng Nhị, tin vào thiện. Thượng nhu đến cực Tùy, không còn tiến lên theo nữa; các truyền thống hiểu hoặc người không thuận bị ép, hoặc ràng buộc hết sức bền. Đây là sáu tình thế khác nhau, không phải một hành trình chắc chắn.",
+    "limits": "Tùy không phải theo phe hay theo lợi. Sơ đổi với điều kiện đúng; Nhị có chi phí không thể kiêm; Tam có cầu có thể được nhưng lợi cư trinh; Tứ có hung dù được, chỉ thành tín, đúng đường và minh triết mới có thể vô cữu; Ngũ cát do tin đúng đối tượng; Thượng cực độ không có phán cát/hung minh thị. Không chuyển tượng cổ thành quy tắc chọn người theo tuổi/vị thế, dùng ép buộc hoặc cầu thần bảo đảm kết quả.",
+    "uncertainty": "元亨利貞 có cách đọc bốn đức và công thức chiêm, nhưng truyền thống đều gắn vô cữu với chính. Thoán có dị bản 王肅 時/之 theo Chu Hy; giữ cả tùy thời và người theo kẻ làm đúng. Trình hiểu đầm động theo sấm, Chu hiểu sấm ẩn theo mùa; Đại Tượng thống nhất nhịp nghỉ theo thời. 官 là chức trách hoặc điều giữ/chủ định. Ngu Phiên gán Tiểu tử/Trượng phu Lục Nhị khác Vương/Trình/Chu; không quyết đoán tuổi hay thân phận. Lục Tam ngắt 有求得 / 利居貞 so với 有求得利 / 居貞; đều giữ lợi ích và chính trực. Cửu Tứ 貞凶: Trình/Chu nhấn dù đúng vẫn nguy, Vương/Khổng nhấn lấn quyền trái chính; giữ cả nguy thế lẫn điều kiện tránh lỗi. Thượng Lục dị ngắt và dị nghĩa rất lớn: Vương/Khổng đọc ép kẻ không theo, thông Tây Sơn; Trình đọc lòng dân gắn kết cực kỳ như Thái Vương và giới hạn; Chu đọc tế hưởng ở Kỳ Sơn, thành ý cao độ. Bài hiện đại giữ nghĩa cùng cực, cả gắn kết và ràng buộc, nhắc ảnh lễ cổ trung tính (cách đọc Chu), không khuyên ép buộc hoặc tiên đoán. Không thể định một cách đọc độc nhất."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tiêu đề tự nhiên, khái quát thuận theo có chọn lựa; core bổ sung tương thuận hai chiều.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "ZT",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Ảnh đúng Đại Tượng, không chèn giả thuyết vật lý.",
+      "anchorIds": [
+        "ZI",
+        "CI",
+        "XI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Giữ hạt nhân nghỉ theo nhịp, khôi phục hành vi lúc tối và dùng cách Bản Nghĩa về sấm ẩn; không biến mọi Tùy thành tĩnh.",
+      "anchorIds": [
+        "ZI",
+        "CI",
+        "XI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Bản cũ chỉ nói đổi cách làm và nghỉ; thiếu khả năng hanh thông có điều kiện cùng sự hưởng ứng hai chiều.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "ZT",
+        "K0",
+        "C0",
+        "X0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "keep",
+      "reason": "Lời cảnh báo dễ hiểu, giữ chuẩn mực thay vì bị cuốn đi. Hào 2–4 làm cụ thể hóa rủi ro.",
+      "anchorIds": [
+        "J0",
+        "K0",
+        "J2",
+        "J4"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Giữ ý phương hướng song nêu rõ chọn đúng đối tượng, thay vì chỉ thay phương pháp.",
+      "anchorIds": [
+        "ZT",
+        "C0",
+        "X0",
+        "J2"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Giữ đúng chủ đề đổi mà theo chính.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "K1",
+        "C1",
+        "X1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Thiếu xuất môn giao hữu công và hướng đổi theo đúng; phục hồi, không giới hạn vào ví dụ nghề nghiệp.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "K1",
+        "C1",
+        "X1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ ý lựa chọn loại trừ theo Tiểu Tượng, phần luận cụ thể hóa được/mất.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "K2",
+        "C2",
+        "L2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ mạch bỏ người tốt vì thiên vị, làm rõ lợi thế gần và chi phí không thể kiêm; không thêm phán hung.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "K2",
+        "C2",
+        "L2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ tên phù hợp chọn đối tượng, phần luận làm rõ đánh đổi và lợi cầu.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "K3",
+        "C3",
+        "X3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ chủ yếu nói lệ thuộc/tự lập; sửa để giữ bỏ một mối gắn bó, có cầu được, lợi cư trinh và giới hạn nịnh bợ.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "K3",
+        "C3",
+        "X3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ tên phù hợp nguy do được người theo và minh triết.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "K4",
+        "C4",
+        "X4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ nêu tự phụ nhưng thiếu hung ngay cả khi đúng do thế lấn quyền và điều kiện tránh cữu; sửa trực tiếp.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "K4",
+        "C4",
+        "X4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Giữ nghĩa trực tiếp của 孚于嘉.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "K5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ phụ thuộc câu dẫn “nền tảng như vậy”; giữ lòng tin vào cái thiện, vị chính trung và cát; đọc độc lập.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "K5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Tên cũ tự đặt lời răn không ràng buộc, trong khi hào nói mức cực độ với các cách đọc khác nhau; tên mới mô tả tình thế trước khi đánh giá.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "K6",
+        "C6",
+        "X6",
+        "L6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ chỉ khuyên không giữ chặt, bỏ nghĩa cực độ và ảnh vua/Tây Sơn. Dùng hình tượng lễ theo Chu, giữ cả nghĩa tự nguyện và cực hạn/ép buộc từ Trình và Vương, không tiên đoán hay cổ vũ ép người.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "K6",
+        "C6",
+        "X6",
+        "L6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: đổi điều từng chủ giữ, theo chính và giao ngoài thiên vị, được công. Không phải chỉ đổi cách làm."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: gần Sơ bỏ ứng Ngũ; lựa chọn có mất, không thể kiêm. Lời răn, không gán định mệnh."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: bỏ Sơ, theo Tứ, được cầu nhưng phải giữ đúng; khác Nhị ở hướng lựa chọn và điều kiện lợi."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: người khác theo mình, lợi chứa nguy dù đúng vì vị trí/ảnh hưởng; chân thành, đúng và minh mới có thể vô cữu."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: giữa đúng, thực tâm tin thiện, cát; đối lập Tứ về tính phù hợp vị trí và đối tượng."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: cực gắn kết hay bị buộc theo; giữ Tây Sơn và giới hạn, không phán cát/hung không có trong hào."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đã đối chiếu 18 đường dẫn với Kinh, Truyện và chú giải. Sửa lõi từ thích nghi đơn phương thành tương thuận có điều kiện; giữ hai lựa chọn Nhị/Tam khác nhau; bổ sung nguy dù chính và điều kiện vô cữu Tứ; ở Thượng không chọn duy nhất diễn giải ép buộc hay gắn bó tốt: giữ mức cực và hình ảnh Tây Sơn, thể hiện giới hạn. Không thêm cát/hung cho Nhị/Thượng; không đánh đồng lợi của Tam với cát của Ngũ. Trong review đã tách riêng hai ảnh dây buộc và vua dâng lễ ở hào 6 để không suy diễn rằng lễ chính là sự ràng buộc; giữ cả lòng thành và giới hạn.",
+    "editorial": "L1 PASS: tiêu đề và đoạn luận mỗi hào bằng từ đời thường, không cần kiến thức chuyên môn. L2 PASS: giữ sấm/đầm, nhà vua làm lễ ở núi Tây như hình ảnh, không có tên chú giải, Hán văn hoặc chú kỹ thuật. L3 PASS: Nhị có cái mất do lựa chọn; Tam có lợi và giữ đúng, Tứ dù đúng vẫn nguy, Ngũ tin điều thiện, Thượng cực gắn bó; core giữ tương thuận có điều kiện. L4 PASS: bỏ ví dụ nghề/tổ chức ở Sơ, bỏ mở đầu phụ thuộc “Khi có một nền tảng như vậy” của Ngũ, rút kết luận lõi và wisdom không lặp nguyên câu. L5 PASS: mọi hào đọc độc lập, không sinh quẻ biến trong bài, không cam kết. Ví dụ editorial.coreMeaning từ thích nghi/tiến nghỉ thành tương thuận đúng đắn; lineReadings.3.interpretation từ tự phụ thành nguy của ảnh hưởng và điều kiện tránh lỗi; lineReadings.5.title đổi lời khuyên thành tình thế cực độ, đối chiếu review log. Sau đọc lại, thay “cách ta khiến người khác theo” bằng “cách ta có được sự hưởng ứng” để không gợi thao túng; Nhị thay cách nói “dễ chiều theo” bằng “dễ tiếp cận”, giữ ý cái gần; Thượng tách ảnh cổ thành hai câu rõ."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 17,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ dùng thông điệp Tùy: nhận ra điều đáng theo, tương thuận đúng lúc và đúng hướng; không lấy Nhị/Tứ/Thượng làm lời phán riêng, không sinh quẻ khác."
+    },
+    {
+      "kind": "main",
+      "main": 17,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 8,
+      "observation": "Tùy là nền tình thế đang tương thuận hoặc thay đổi; core không hứa nhất định có sự ủng hộ hay thành công. Giữ nguyên tín hiệu riêng Sơ và Tứ; Tỷ là hình thế hình thành, không trộn vào nguồn Tùy."
+    },
+    {
+      "kind": "changing-line",
+      "main": 17,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 3,
+      "observation": "Hào Tứ độc lập cảnh báo được người ủng hộ nhưng nguy khi ảnh hưởng lấn vị trí; sự chân thành, đúng hướng, sáng suốt là điều kiện tránh lỗi. Không dùng core tích cực để xóa cảnh báo của Tứ; không khẳng định quẻ Truân là kết quả đã định."
+    },
+    {
+      "kind": "emerging",
+      "main": 25,
+      "changingPositions": [
+        6
+      ],
+      "emerging": 17,
+      "observation": "Vô Vọng đảo hào 6 dẫn đến Tùy. Đọc Tùy như xu hướng có thể chuyển tới khả năng tương thuận và lựa chọn đúng; không tự đọc hào 6 Tùy, không hứa có sự hợp tác thành công."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

@@ -1,0 +1,61 @@
+{
+  "number": 17,
+  "name": "Trạch Lôi Tùy",
+  "shortName": "Tùy",
+  "chineseName": "隨",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết thuận theo",
+    "artwork": "17.webp",
+    "naturalImage": "Sấm nằm trong lòng đầm.",
+    "symbolicInterpretation": "Sấm ẩn trong lòng đầm, như con người ngừng hoạt động khi trời tối. Có lúc cần hành động, có lúc cần nghỉ ngơi; biết sống theo nhịp của hoàn cảnh là một cách thuận theo tự nhiên.",
+    "coreMeaning": "Thuận theo là biết nhận ra điều đúng trong hoàn cảnh đang thay đổi, rồi điều chỉnh mình cho phù hợp. Khi biết hạ mình, lắng nghe và hành động khiến người khác sẵn lòng hưởng ứng, sự việc có thể tiến triển thuận lợi. Nhưng muốn tránh sai lầm, cả điều ta theo và cách ta có được sự hưởng ứng đều phải chính đáng.",
+    "shadow": "Nhưng thuận theo không phải để mặc mình bị cuốn đi. Sự linh hoạt chỉ có giá trị khi ta vẫn giữ được phương hướng và những giá trị cốt lõi.",
+    "distilledWisdom": "Biết thuận theo không chỉ là biết khi nào cần thay đổi, mà còn là biết mình nên đi theo điều gì."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thay đổi mà không đánh mất nguyên tắc",
+      "interpretation": "Có lúc chính điều mình từng tin hoặc cách mình từng làm cần thay đổi. Thay đổi theo điều đúng là có lợi; bước ra ngoài vòng quen biết và lắng nghe cả những người không thân với mình có thể mở đường cho sự hợp tác tốt đẹp."
+    },
+    {
+      "position": 2,
+      "title": "Không thể đi theo mọi điều",
+      "interpretation": "Gắn mình với người chỉ vì họ gần gũi hoặc dễ tiếp cận có thể khiến ta bỏ lỡ người đáng tin cậy hơn. Trong tình thế này không thể giữ cả hai sự gắn bó; lựa chọn một bên đồng nghĩa chấp nhận điều mình sẽ mất."
+    },
+    {
+      "position": 3,
+      "title": "Chọn đúng người đồng hành",
+      "interpretation": "Rời bỏ một mối gắn bó kém phù hợp để đi cùng người có khả năng giúp mình có thể đem lại điều đang tìm kiếm. Tuy nhiên, có được sự giúp đỡ không đáng để đánh đổi sự ngay thẳng của mình. Đừng chiều lòng người khác bằng mọi giá chỉ để đạt mục đích."
+    },
+    {
+      "position": 4,
+      "title": "Đừng để sự ủng hộ làm mờ sáng suốt",
+      "interpretation": "Có nhiều người ủng hộ là một lợi thế, nhưng khi ảnh hưởng của mình lấn sang trách nhiệm của người khác, ngay cả việc làm đúng cũng có thể gặp nguy hiểm. Sự chân thành, hành động vì lợi ích chung và sự sáng suốt trong cách dùng ảnh hưởng ấy có thể giúp tránh sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Đặt lòng tin vào điều tốt đẹp",
+      "interpretation": "Người có trách nhiệm và cách nhìn công bằng biết đặt lòng tin vào người đáng tin và điều tốt đẹp, thay vì vào những gì làm mình hài lòng nhất thời. Sự tin tưởng đúng chỗ là điều thuận lợi."
+    },
+    {
+      "position": 6,
+      "title": "Khi sự gắn bó đã đến mức khó tách rời",
+      "interpretation": "Sự gắn bó đã đến mức khó tách rời, như những sợi dây được buộc chặt. Hình ảnh nhà vua dâng lễ ở núi phía Tây gợi lòng thành sâu sắc. Sự gắn bó bền chặt với điều tốt là đáng quý, nhưng giữ người khác bằng ép buộc lại là dấu hiệu đã đi quá giới hạn."
+    }
+  ],
+  "source": {
+    "file": "17-trach-loi-tuy.md",
+    "sha256": "bcb6ca910f6705c12a1c5c107e05f4990ef95015ff80819f37dd9fe1a3c016ac"
+  }
+}
