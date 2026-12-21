@@ -1,0 +1,61 @@
+{
+  "number": 11,
+  "name": "Địa Thiên Thái",
+  "shortName": "Thái",
+  "chineseName": "泰",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi trên dưới đồng lòng",
+    "artwork": "11.webp",
+    "naturalImage": "Đất ở trên, trời ở dưới.",
+    "symbolicInterpretation": "Trời và đất giao hòa, những sức mạnh khác nhau gặp gỡ và nâng đỡ lẫn nhau. Sự thuận lợi hình thành từ khả năng phối hợp.",
+    "coreMeaning": "Thái là lúc những điều tốt đẹp có cơ hội phát triển, còn những tính toán nhỏ nhen dần mất ảnh hưởng. Khi người trên và người dưới hiểu nhau, cùng hướng về một mục đích, mọi việc trở nên thông suốt hơn. Sự thuận lợi ấy được tạo nên từ nội lực vững vàng và thái độ cởi mở với bên ngoài.",
+    "shadow": "Thuận lợi kéo dài dễ khiến con người quen an nhàn, bỏ qua điều cần sửa hoặc để mọi việc vượt quá giới hạn. Khi người trên và người dưới không còn lắng nghe và nâng đỡ nhau, nền tảng của sự ổn định sẽ suy yếu.",
+    "distilledWisdom": "Muốn duy trì sự thuận lợi, cần biết tiết chế điều đã quá mức, nâng đỡ điều còn thiếu và chăm lo lợi ích chung."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Cùng nhau tiến lên",
+      "interpretation": "Như nhổ một bụi cỏ có những rễ đan vào nhau, một người tiến lên có thể kéo theo những người cùng chí hướng. Khi hoàn cảnh thuận lợi, cùng những người đáng tin hành động vì một mục đích tốt đẹp là điều có lợi."
+    },
+    {
+      "position": 2,
+      "title": "Rộng lượng và quyết đoán, không thiên vị",
+      "interpretation": "Rộng lòng với những người còn thiếu sót, nhưng vẫn dám sửa những điều đang gây trở ngại. Đừng bỏ quên những người hay vấn đề ở xa tầm mắt, cũng đừng vì quan hệ thân thiết mà thiên vị. Bao dung, quyết đoán và công bằng giúp việc chung đi đúng hướng."
+    },
+    {
+      "position": 3,
+      "title": "Thịnh vượng luôn có giới hạn",
+      "interpretation": "Không có con đường nào bằng phẳng mãi; hoàn cảnh đang thuận lợi cũng có thể đổi chiều. Nếu ngay lúc còn ổn định đã nghĩ đến khó khăn và giữ vững điều đúng đắn, ta có thể tránh sai lầm. Khi vẫn hành xử đáng tin, không cần quá lo rằng người khác sẽ không tin mình; ta vẫn có thể giữ được những điều nuôi dưỡng cuộc sống."
+    },
+    {
+      "position": 4,
+      "title": "Đồng lòng, nhưng đang đi về đâu?",
+      "interpretation": "Khi thời thuận lợi bắt đầu đổi chiều, những người có cùng mong muốn dễ tìm đến và đi theo nhau, không cần dùng tiền bạc hay mệnh lệnh để lôi kéo. Họ có thể thật lòng tin nhau, nhưng sự đồng lòng ấy chưa nói lên rằng họ đang góp phần gìn giữ điều tốt đẹp. Cần nhìn vào hướng mà họ cùng đi."
+    },
+    {
+      "position": 5,
+      "title": "Khiêm nhường để tạo nên hòa hợp",
+      "interpretation": "Như trong một cuộc kết duyên, địa vị cao không nên trở thành rào cản khiến hai bên khó đến với nhau. Người có quyền biết hạ mình, tin cậy và trao việc cho người có năng lực có thể tạo nên sự hòa hợp và đem lại lợi ích lớn."
+    },
+    {
+      "position": 6,
+      "title": "Khi nền tảng của sự ổn định đã mất",
+      "interpretation": "Như tường thành sạt xuống con hào bên dưới khi mất chỗ tựa, một trật tự có thể sụp đổ khi người trên và người dưới không còn nâng đỡ nhau. Lúc ấy không nên dùng sức mạnh để cưỡng ép mọi người; chỉ nên sửa những việc trong phạm vi gần mình còn có thể chăm lo. Dù hành động đúng, vẫn có thể rơi vào tình thế khó xử."
+    }
+  ],
+  "source": {
+    "file": "11-dia-thien-thai.md",
+    "sha256": "e9f00b645ed89ddc94a61e838eb0164786ec53e41f3fd6de13b72034a9f690c8"
+  }
+}
