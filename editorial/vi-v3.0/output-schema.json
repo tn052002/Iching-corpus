@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "view": {
+      "type": "object",
+      "required": [
+        "title",
+        "interpretation"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "pattern": "^\\S[^\\r\\n]*$"
+        },
+        "interpretation": {
+          "type": "string",
+          "pattern": "^\\S[^\\r\\n]*$"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "number",
+    "name",
+    "editorial",
+    "lineReadings",
+    "source"
+  ],
+  "properties": {
+    "number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64
+    },
+    "editorial": {
+      "type": "object",
+      "required": [
+        "lifeAreas"
+      ],
+      "properties": {
+        "lifeAreas": {
+          "type": "object",
+          "required": [
+            "cong-danh",
+            "tien-tai",
+            "tinh-duyen",
+            "gia-dao",
+            "suc-khoe",
+            "hoc-hanh",
+            "muu-su",
+            "xuat-hanh"
+          ],
+          "properties": {
+            "cong-danh": {
+              "$ref": "#/$defs/view"
+            },
+            "tien-tai": {
+              "$ref": "#/$defs/view"
+            },
+            "tinh-duyen": {
+              "$ref": "#/$defs/view"
+            },
+            "gia-dao": {
+              "$ref": "#/$defs/view"
+            },
+            "suc-khoe": {
+              "$ref": "#/$defs/view"
+            },
+            "hoc-hanh": {
+              "$ref": "#/$defs/view"
+            },
+            "muu-su": {
+              "$ref": "#/$defs/view"
+            },
+            "xuat-hanh": {
+              "$ref": "#/$defs/view"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "lineReadings": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6
+    }
+  }
+}
