@@ -1,0 +1,583 @@
+{
+  "number": 14,
+  "sourceFile": "14-hoa-thien-dai-huu.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 大有 — Kinh: quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/大有",
+      "accessed": "2026-12-21 (UTC): mở trực tiếp trang văn bản Wikisource và đọc các đoạn ghi trong locator"
+    },
+    {
+      "id": "ZT",
+      "title": "周易 · 大有 — Thoán, Đại Tượng và Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/大有",
+      "accessed": "2026-12-21 (UTC): mở trực tiếp trang văn bản Wikisource và đọc các đoạn ghi trong locator"
+    },
+    {
+      "id": "ZX",
+      "title": "繫辭上 — đoạn giải Thượng Cửu Đại Hữu, in 周易正義 quyển 7 chương 11",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/07.11",
+      "accessed": "2026-12-21 (UTC): mở trực tiếp trang văn bản Wikisource và đọc các đoạn ghi trong locator"
+    },
+    {
+      "id": "WK",
+      "title": "周易正義 · 上經需傳卷二 · 大有 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh/周易正義/02大有",
+      "accessed": "2026-12-21 (UTC): mở trực tiếp trang văn bản Wikisource và đọc các đoạn ghi trong locator"
+    },
+    {
+      "id": "ZHU",
+      "title": "周易本義 (四庫全書本) quyển 1, quẻ 大有 — Chu Hy",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-21 (UTC): mở trực tiếp trang văn bản Wikisource và đọc các đoạn ghi trong locator"
+    },
+    {
+      "id": "CHENG",
+      "title": "程傳 trích đích danh trong 朱軾 周易傳義合訂 (四庫全書本) quyển 4, Đại Hữu",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義合訂_(四庫全書本)/卷04",
+      "accessed": "2026-12-21 (UTC): mở trực tiếp trang văn bản Wikisource và đọc các đoạn ghi trong locator"
+    },
+    {
+      "id": "SHI",
+      "title": "朱軾 周易傳義合訂 (四庫全書本) quyển 4, lời 謹按, Đại Hữu",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義合訂_(四庫全書本)/卷04",
+      "accessed": "2026-12-21 (UTC): mở trực tiếp trang văn bản Wikisource và đọc các đoạn ghi trong locator"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ: 元亨",
+      "gloss": "Đại Hữu: hanh thông lớn, dấu hiệu thuận lợi mạnh; văn Kinh không thêm lời lợi trinh ở đây."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu: 無交害、匪咎、艱則無咎",
+      "gloss": "Chưa giao tiếp/vướng vào hại, chưa có lỗi; phải ý thức sự khó khăn, thận trọng thì mới tránh được lỗi."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu Nhị: 大車以載、有攸往、無咎",
+      "gloss": "Xe lớn chở được hàng nặng; có chỗ tiến đi, không lỗi."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Cửu Tam: 公用亨于天子、小人弗克",
+      "gloss": "Bậc công hầu có thể thông tới/dâng hiến trước thiên tử; tiểu nhân không đủ sức hoặc phẩm chất đảm đương."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Cửu Tứ: 匪其彭 (bản hiển thị 尫 dị văn 彭)、無咎",
+      "gloss": "Nếu không theo điều gọi là 彭 thì tránh được lỗi; nghĩa chữ còn tranh luận, không phải lời khen chung về sự giàu có."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục Ngũ: 厥孚交如、威如、吉",
+      "gloss": "Thành tín giao kết qua lại cùng uy tín khiến người khác kính nể; điềm tốt."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Cửu: 自天佑之、吉無不利 (佑/右)",
+      "gloss": "Được trời trợ giúp, tốt lành, không gì không thuận; giữ mức tốt mạnh nhưng không áp thành cam đoan thực tế."
+    },
+    {
+      "id": "T0",
+      "witnessId": "ZT",
+      "locator": "Thoán truyện: 柔得尊位、大中、上下應",
+      "gloss": "Một hào mềm ở vị trí tôn quý và đắc trung, các hào trên dưới ứng/hưởng theo; đại hữu không chỉ là sở hữu cá nhân, mà là có sự hội tụ."
+    },
+    {
+      "id": "T1",
+      "witnessId": "ZT",
+      "locator": "Thoán truyện: 剛健而文明、應乎天而時行",
+      "gloss": "Càn cương kiện, Ly sáng rõ; vận động đúng thời, thuận lẽ trời; đó là cơ chế giải thích nguyên hanh."
+    },
+    {
+      "id": "T2",
+      "witnessId": "ZT",
+      "locator": "Đại Tượng: 火在天上、遏惡揚善、順天休命",
+      "gloss": "Lửa trên trời chiếu rộng; người quân tử ngăn điều xấu, phát huy điều tốt, thuận mệnh tốt đẹp của trời."
+    },
+    {
+      "id": "T3",
+      "witnessId": "ZT",
+      "locator": "Tiểu Tượng Sơ: 無交害",
+      "gloss": "Đặc trưng của đầu quẻ: chưa dính vào tổn hại."
+    },
+    {
+      "id": "T4",
+      "witnessId": "ZT",
+      "locator": "Tiểu Tượng Nhị: 積中不敗",
+      "gloss": "Xe chở tích tụ bên trong mà không hỏng; sức chứa ổn định."
+    },
+    {
+      "id": "T5",
+      "witnessId": "ZT",
+      "locator": "Tiểu Tượng Tam: 小人害也",
+      "gloss": "Tiểu nhân có quyền lợi lớn là nguồn gây hại/chính đại hữu gây hại cho họ; không chỉ là khuyết điểm đạo đức trừu tượng."
+    },
+    {
+      "id": "T6",
+      "witnessId": "ZT",
+      "locator": "Tiểu Tượng Tứ: 明辨晰",
+      "gloss": "Sáng suốt phân định rõ ràng là lý do tránh lỗi, dù cách giải chữ 彭 khác nhau."
+    },
+    {
+      "id": "T7",
+      "witnessId": "ZT",
+      "locator": "Tiểu Tượng Ngũ: 信以發志、易而無備",
+      "gloss": "Thành tín khơi dậy chí hướng; cụm cuối có hai cách giải quan trọng về uy và sự đề phòng."
+    },
+    {
+      "id": "T8",
+      "witnessId": "ZT",
+      "locator": "Tiểu Tượng Thượng: 大有上吉、自天佑",
+      "gloss": "Đại Hữu ở trên là tốt, nhấn mạnh sự trợ giúp, không phải lời cảnh báo suy thoái mặc định."
+    },
+    {
+      "id": "X1",
+      "witnessId": "ZX",
+      "locator": "Hệ Từ Thượng, chương 11 bản Chính Nghĩa, đoạn giải lời Thượng Cửu",
+      "gloss": "Trời trợ người thuận lẽ, người trợ người đáng tin; làm đúng chữ tín, nghĩ tới sự thuận và coi trọng người hiền tạo thành lý do được trợ giúp."
+    },
+    {
+      "id": "W0",
+      "witnessId": "WK",
+      "locator": "Quái từ và Thoán, chú/sớ",
+      "gloss": "Sự hanh thông rộng đi đôi khả năng thu nạp nhiều phía; đức mạnh không bế tắc, sáng mà không xâm phạm, hành động không sai thời."
+    },
+    {
+      "id": "W1",
+      "witnessId": "WK",
+      "locator": "Đại Tượng, chú/sớ",
+      "gloss": "Ánh sáng bao trùm là tượng bao dung; xử lý điều xấu và biểu dương điều tốt để trợ sự phát triển đúng lẽ của sự vật."
+    },
+    {
+      "id": "W2",
+      "witnessId": "WK",
+      "locator": "Sơ Cửu, chú/sớ",
+      "gloss": "Ở đầu lúc đã đầy mà khí mạnh dễ vượt mức; chưa có hại hiện tại nhưng nếu kéo dài thì nguy, tự đặt sự thận trọng mới tránh lỗi."
+    },
+    {
+      "id": "W3",
+      "witnessId": "WK",
+      "locator": "Cửu Nhị, chú/sớ",
+      "gloss": "Tài lực mạnh mà có trung hòa, được Ngũ giao việc; gánh nặng không nghiêng đổ, đi xa không mắc kẹt."
+    },
+    {
+      "id": "W4",
+      "witnessId": "WK",
+      "locator": "Cửu Tam, chú/sớ",
+      "gloss": "Ở cực trên nội quái, đúng vị, quyền lực lớn gần với việc của Ngũ, người có phẩm chất thấp không gánh nổi vị trí; sẽ dẫn đến hại."
+    },
+    {
+      "id": "W5",
+      "witnessId": "WK",
+      "locator": "Cửu Tứ, chú/sớ",
+      "gloss": "Vương đọc 彭 như 旁: ở giữa Ngũ và Tam nhiều quyền; không theo Tam mà chuyên tâm phò Ngũ, biết phân biệt thì tránh lỗi."
+    },
+    {
+      "id": "W6",
+      "witnessId": "WK",
+      "locator": "Lục Ngũ, chú/sớ",
+      "gloss": "Ở cao mà mềm, vô tư, thành tín làm người khác đáp lại. Cách giải 易而無備 là chính người lãnh đạo giản dị không nghi kỵ, không cần phòng bị mà vẫn được kính nể."
+    },
+    {
+      "id": "W7",
+      "witnessId": "WK",
+      "locator": "Thượng Cửu, chú/sớ",
+      "gloss": "Giàu có mà không bị địa vị/vật chất trói tâm; nương vào đức tín của Ngũ, nghĩ thuận, trọng người hiền; ba phẩm chất dẫn tới hỗ trợ."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "ZHU",
+      "locator": "Quái từ/Thoán: Đại Hữu, bản nghĩa",
+      "gloss": "Có lớn, ánh lửa chiếu rộng, một âm giữa thượng quái được năm dương hưởng ứng; có đức tương ứng thì đại thiện và thông."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "ZHU",
+      "locator": "Đại Tượng, bản nghĩa",
+      "gloss": "Sở hữu đã lớn, nếu không quản trị, mầm tai hại nảy sinh; ngăn xấu phát huy tốt cả trong bản thân."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "ZHU",
+      "locator": "Sơ Cửu, bản nghĩa",
+      "gloss": "Ở thấp, đầu việc, không có hệ ứng, chưa liên quan tới hại; phải cẩn trọng trước khó khăn để vô cữu."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "ZHU",
+      "locator": "Cửu Nhị, bản nghĩa",
+      "gloss": "Cương trung ở dưới có người ở trên tương ứng; có đức này mới phù hợp với điềm có thể tiến mà không lỗi."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "ZHU",
+      "locator": "Cửu Tam, bản nghĩa",
+      "gloss": "亨 có thể đọc 享 theo Xuân Thu, là triều hiến; cương chính, bậc trên mở lòng với người hiền; người thiếu đức không đảm đương được."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "ZHU",
+      "locator": "Cửu Tứ, bản nghĩa",
+      "gloss": "Chu Hy nói âm nghĩa 彭 chưa chắc; tiếp nhận khả năng giải là vẻ thịnh của Trình Di: gần Ngũ mềm mà cương mạnh dễ tiếm逼, không đẩy thịnh đến cực thì tránh lỗi."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "ZHU",
+      "locator": "Lục Ngũ, bản nghĩa",
+      "gloss": "Mềm trung, hư kỷ ứng Nhị được trên dưới theo; nếu quá mềm thì công việc suy, người khác khinh nhờn không giữ sự kính cẩn; cần uy để bổ trợ."
+    },
+    {
+      "id": "Z7",
+      "witnessId": "ZHU",
+      "locator": "Thượng Cửu, bản nghĩa",
+      "gloss": "Ở trên mà chịu theo Ngũ, thực hành tín, thuận, trọng hiền; đầy nhưng không tràn, do đó điềm tốt."
+    },
+    {
+      "id": "C0",
+      "witnessId": "CHENG",
+      "locator": "Đại Tượng, đoạn gắn nhãn 程傳",
+      "gloss": "Lửa cao soi rõ vạn vật đông nhiều; quản trị sự đông nhiều bằng ngăn ác, khuyến thiện."
+    },
+    {
+      "id": "C1",
+      "witnessId": "CHENG",
+      "locator": "Cửu Nhị, đoạn gắn nhãn 程傳",
+      "gloss": "Xe vững chở nhiều không hư, ví người đủ tài lực để thắng nhiệm vụ lớn."
+    },
+    {
+      "id": "C2",
+      "witnessId": "CHENG",
+      "locator": "Cửu Tam, đoạn gắn nhãn 程傳",
+      "gloss": "Bậc chư hầu tốt dùng dân/tài sản theo trách nhiệm chung với trên; người ích kỷ lại xem là tư hữu để tự chuyên, đại hữu thành hại."
+    },
+    {
+      "id": "C3",
+      "witnessId": "CHENG",
+      "locator": "Lục Ngũ, đoạn gắn nhãn 程傳",
+      "gloss": "Chân thành từ trên tạo sự thành tín đáp lại từ dưới; nếu thiếu uy, người dưới dễ nhờn, không giữ phép."
+    },
+    {
+      "id": "S1",
+      "witnessId": "SHI",
+      "locator": "Cửu Tứ, lời 謹按",
+      "gloss": "Gần người đứng đầu, không nhận phần sở hữu/ảnh hưởng được giao là tư hữu; sáng rõ phân biệt thì giữ được thế đang đầy."
+    },
+    {
+      "id": "S2",
+      "witnessId": "SHI",
+      "locator": "Lục Ngũ, lời 謹按",
+      "gloss": "Đọc như lòng tín và uy tự nhiên cùng phát sinh; giản dị không phòng bị mà không ai xâm phạm."
+    },
+    {
+      "id": "S3",
+      "witnessId": "SHI",
+      "locator": "Thượng Cửu, lời 謹按",
+      "gloss": "Thượng là chỗ tổng kết cả quẻ; coi trọng người hiền, cùng chia sẻ lợi ích; người trợ thì trời trợ."
+    }
+  ],
+  "meaning": {
+    "nature": "Đại Hữu (大有) là có nhiều, có lớn, thời hanh thông lớn, gồm của cải, năng lực, người và sự hưởng ứng, không chỉ tiền bạc hoặc danh vị. Kinh nêu 元亨; Thoán giải cơ chế một âm mềm ở vị tôn trung được năm dương hướng tới. Càn dưới và Ly trên là cương kiện có sáng suốt, sức làm đi cùng khả năng phân định. Đại Tượng đòi hỏi ngăn điều xấu, phát triển điều tốt khi có thể ảnh hưởng rộng.",
+    "movement": "Không phải thêm tài sản bằng mọi giá: biết thu nạp và phối hợp khả năng nhiều người, nhận biết đúng thời mà hành động. Lửa ở trên trời soi rộng làm hình tượng cho điều đang sở hữu lớn và trách nhiệm phân định tốt/xấu. Cái có lớn mà vô tư, đủ sức gánh, không vượt phần, thành tín và biết trọng người hiền có thể giữ được điều thuận lợi. Nguồn lực tập trung ở sai người lại sinh hại. Hào sáu không lặp khuôn thịnh cực tất suy: đỉnh có thể tốt khi đầy mà không tràn.",
+    "timeAndPosition": "Bit 111101 từ dưới lên. Sơ Cửu dương ở thấp, mới vào thời Đại Hữu, không chính ứng Tứ; Nhị dương trung ứng Ngũ âm, trọng tải và sự giao phó; Tam dương đắc vị ở cực nội quái nên có quyền và trách nhiệm lớn, không phải mọi người có tài sản đều gánh nổi; Tứ dương ở vị âm, kề Tam mạnh và Ngũ mềm tôn vị, nguy vì lấn át hoặc dựa sai chỗ; Ngũ âm trung tôn vị, chính ứng Nhị và được các dương hướng về theo Thoán, mềm mà không mất uy; Thượng dương ở ngoài vị quyền mà trên Ngũ, biết nương theo sự chân tín. Sáu tình thế độc lập, không lập trình sáu bậc nhất thiết xảy ra lần lượt.",
+    "limits": "Nguyên hanh là thuận lợi lớn chứ không có lời lợi trinh độc lập ở quái từ. Sơ và Tứ vô cữu có điều kiện; Nhị được tiến đi nếu đủ tài sức và cân bằng; Tam tiểu nhân không thắng nhiệm, có nguy cơ gây hại; Ngũ cát do tín và uy; Thượng là cát vô bất lợi ở mức lời quẻ, Hệ Từ giải bằng tín, thuận, thượng hiền. Không biến hàm ý cổ thành cam kết tài chính, thăng tiến hoặc trời sẽ ban thưởng; không đồng nhất vô cữu với thắng lợi.",
+    "uncertainty": "Sơ: Vương/Khổng nhấn đầy dễ tràn khi tiếp tục; Chu Hy nhấn mới đầu chưa can dự, cùng hội tụ ở 艱 thì vô cữu. Nhị 轝/車 là dị tự cùng tượng tải. Tam 亨/享: Vương/Khổng thông đến thiên tử, Chu Hy dẫn Xuân Thu đọc là triều hiến; Trình Di nhấn nghĩa vụ chư hầu, hiện đại hóa như trách nhiệm công chứ không cổ vũ phục tùng vô điều kiện. Tứ bản Wikisource có dị tự 尫/彭, Vương đọc 旁 (không theo Tam), Chu Hy thừa nhận chưa rõ rồi theo cách hiểu thịnh của Trình; lời 朱軾 phân biệt sở hữu công/tư. Văn hiển thị giữ không lấn quyền và không dựa sai thế lực, không khẳng định duy nhất một dịch tự. Ngũ 易而無備: Vương/Khổng và 朱軾 đọc giản dị không phòng bị nhưng tự nhiên được kính; Trình/Chu đọc nếu quá mềm người dưới khinh nhờn không giữ kính cẩn. Giữ lòng tín đi cùng sự kính trọng, không coi cưỡng ép/sợ hãi là uy. Thượng 佑/右 cùng ý trợ; Vương/Chu quy phẩm chất cho Thượng, 朱軾 dẫn cách giải tổng kết phẩm chất Ngũ/cả quẻ; không định danh ai luôn được trợ. Đây là lớp Truyện/chú giải, không phải Kinh thêm điều kiện bằng nguyên văn."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tiêu đề original trực diện về quy mô sở hữu gắn trách nhiệm; không giả định chỉ vật chất. Core bổ sung nguyên hanh còn thiếu.",
+      "anchorIds": [
+        "J0",
+        "T2",
+        "Z1"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Hình ảnh chính xác với Đại Tượng, lửa ở cao chiếu khắp; câu ngắn tự nhiên.",
+      "anchorIds": [
+        "T2",
+        "W1",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Original nói ảnh hưởng và giá trị lớn nhưng bỏ hành động phân định, ngăn ác dương thiện đặc trưng Đại Tượng; giữ ẩn dụ ánh sáng, dùng từ quen.",
+      "anchorIds": [
+        "T2",
+        "W1",
+        "Z1",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Khôi phục nguyên hanh và hai cơ chế của Thoán (quy tụ nhờ đức mềm trung, cương kiện sáng rõ hợp thời); original chỉ nói tài sản và tạo giá trị. Không coi cơ hội là bảo đảm thành công.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T1",
+        "W0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original đúng nguy cơ kiêu ngạo nhưng 'tạo khoảng cách' mơ hồ. Tái lập nguy cơ đầy tràn Sơ, tiểu nhân Tam, không quản trị sẽ nảy hại và tư hữu hóa trách nhiệm.",
+      "anchorIds": [
+        "J1",
+        "T5",
+        "W2",
+        "Z1",
+        "Z5",
+        "C2"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Original ví von giàu có lớn nhất thành slogan; kết lại trách nhiệm, tự chủ, đầy không tràn từ Đại Tượng và Thượng, không hứa giữ mãi lợi ích.",
+      "anchorIds": [
+        "T2",
+        "J4",
+        "J6",
+        "W7",
+        "Z7",
+        "S1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "rewrite",
+      "reason": "Original gán thành quả đã sinh kiêu ngạo; Sơ chưa vướng hại, điều chính là không coi sự thuận lợi ban đầu là dễ dàng.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "W2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ các ràng buộc và xung đột tự thêm cùng câu kết lạc ý; phục hồi chưa hại và điều kiện艱 mới vô cữu.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "W2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề rõ trách nhiệm gánh vác, phù hợp tượng tải.",
+      "anchorIds": [
+        "J2",
+        "W3",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original nhận ra gánh vác và nền tảng nhưng thu hẹp sang dự án/tổ chức, thiếu tượng xe và hữu du vãng vô cữu. Lấy hình ảnh trực tiếp nói sức tải, vừa sức và có thể đi tới.",
+      "anchorIds": [
+        "J2",
+        "T4",
+        "W3",
+        "Z3",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Ý phục vụ trách nhiệm chung bảo toàn hướng bản nghĩa triều hiến và Trình Di; không giữ nguyên lễ chế cổ.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "Z4",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Original nêu lợi chung nhưng kết bằng phẩm chất chung chung; thêm sự không đủ sức gánh vai trò và hệ quả hại của tiểu nhân. Chuyển quan hệ công hầu/thiên tử thành bổn phận rộng hơn, không xoá trọng lượng trách nhiệm.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "W4",
+        "Z4",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Original nói giới hạn giàu có chưa rõ vị thế nhạy cảm cạnh người đứng đầu; tiêu đề nêu giới hạn ảnh hưởng thực tế.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "W5",
+        "Z5",
+        "S1"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chỉ nói không khoe khoang. Lấy giao điểm của cách giải 彭 là thịnh hoặc 旁 và lời Tiểu Tượng phân biệt: tự kiềm chế trong ảnh hưởng, không ngả theo sai chỗ, vẫn giữ điều kiện vô cữu.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "W5",
+        "Z5",
+        "S1"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "revise",
+      "reason": "Giữ hai vế của original nhưng thay uy nghiêm bằng ý dễ hiểu, tránh gợi đe dọa hoặc quyền lực cưỡng chế.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "W6",
+        "Z6",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original lệ thuộc khung lãnh đạo, dễ đọc lầm uy là quyền lực. Phục hồi lòng tín hai chiều và cân bằng hai dị giải: sự kính nể tự nhiên, không mềm đến mức bị khinh nhờn. Giữ hướng cát có điều kiện.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "W6",
+        "Z6",
+        "C3",
+        "S2"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Original 'đúng đạo' trừu tượng, diễn giải cụ thể đầy không tràn và không mắc vào sở hữu.",
+      "anchorIds": [
+        "J6",
+        "X1",
+        "W7",
+        "Z7"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original đúng không xem thành công là của riêng nhưng thiếu ba phẩm chất và mức điềm tốt mạnh. Đưa tín, thuận, trọng hiền từ Hệ Từ/chú giải vào ngôn ngữ đời thường, bảo toàn khả năng trợ giúp rộng chứ không khẳng định kết quả tất định.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "X1",
+        "W7",
+        "Z7",
+        "S3"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "1: Mới có lợi thế, chưa gặp hại; không nói đã kiêu ngạo hoặc có xung đột, giữ cẩn trọng vì việc khó mới vô cữu (J1 T3 W2 Z2)."
+    },
+    {
+      "position": 2,
+      "observation": "2: Xe chở nặng, có đủ sức và chừng mực nhận trách nhiệm, có chỗ tiến mà không lỗi; không hứa mọi việc đều thành (J2 T4 W3)."
+    },
+    {
+      "position": 3,
+      "observation": "3: Địa vị cao, khả năng dùng nguồn lực cho trách nhiệm rộng; người tư lợi không gánh nổi và sinh hại; khác Nhị ở phẩm chất và nghĩa vụ, không chỉ sức tải (J3 T5 Z4 C2)."
+    },
+    {
+      "position": 4,
+      "observation": "4: Vị thế nhạy cảm giữa nhiều quyền lực; không quá thịnh/lấn quyền, không chạy theo sai thế lực, nhờ phân định mà tránh lỗi; không chỉ lời nhắc khiêm tốn chung (J4 T6 W5 Z5)."
+    },
+    {
+      "position": 5,
+      "observation": "5: Tự nguyện đáp lại lòng tin và sự tôn trọng; nghiêm chính chứ không cưỡng bức, không dễ dãi; hướng tốt lành có căn cứ (J5 T7 W6 Z6)."
+    },
+    {
+      "position": 6,
+      "observation": "6: Ở trên cùng nhưng đầy không tràn, thực hành tín, thuận và trọng hiền, được trợ giúp nhiều phía; đây là cát mạnh chứ không tự đặt cảnh báo thịnh cực (J6 T8 X1 Z7)."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Rà riêng Kinh, Thoán/Tượng, Hệ Từ và các chú giải. Bổ sung nguyên hanh và cơ chế quy tụ, phục hồi ngăn hại/phát huy tốt; thay bản phác H1 'kiêu ngạo' bằng chưa hại và cẩn trọng, H2 bổ sung khả năng đi tới không lỗi, H3 thêm tiểu nhân không gánh nổi/hại. H4 ban đầu viết 'đừng khoe của', đã sửa sang vị thế và phân định không lấn quyền/không theo sai thế lực để giữ cả hai hướng đọc 彭. H5 ban đầu chỉ 'quyền lực' đã đổi sang lòng tin và kính trọng có qua có lại; ghi hai dị giải. H6 không tự suy diễn thịnh cực suy, khôi phục tín/thuận/trọng hiền và điềm trợ giúp rất thuận lợi. Rà lại tất cả sáu hào, không gán chung một bước tiến, không giữ thứ bậc phong kiến như mệnh lệnh hiện đại.",
+    "editorial": "L1 PASS: đổi 'uy nghiêm' ở title 5 thành 'giữ được sự tôn trọng' và 'đúng đạo' ở title 6 thành không để thành quả ràng buộc; người mới hiểu ngay. L2 PASS: tách chữ Hán, tên chú giải, 亨/享, 彭/旁, 易而無備 vào audit, display chỉ có hình ảnh lửa/xe dễ hiểu. L3 PASS: core trước chỉ tài sản và giá trị, sau thêm nguồn lực được quy tụ, sáng suốt và đúng lúc; H1 chưa vướng hại và H4 vị thế nhạy cảm tách biệt; H6 rất thuận lợi có điều kiện. L4 PASS: bỏ ví dụ dự án/tổ chức ở H2 và câu kết tự lặp ở H1; giữ title H2, H3 và naturalImage đã tự nhiên; sửa wisdom bỏ khuôn khẩu hiệu giàu có lớn nhất. L5 PASS: đọc riêng core và từng title/đoạn, không nhắc quẻ biến, không phán chắc hay mặc định lĩnh vực. Ví dụ đối chiếu chi tiết trong review log. Rà lại độ trung thành sau chỉnh ngôn ngữ. Vòng sau đọc lại và sửa H4 từ 'chạy theo thế lực mạnh bên cạnh' thành không bỏ trách nhiệm vì người khác có thế lực (không cấm hợp tác với người mạnh), H5 làm rõ kính trọng không cần đe dọa, H6 chuyển 'giữ được' thành nền tảng cho thuận lợi để không ngụ ý duy trì chắc chắn."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 14,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ đọc core: điều kiện và sự hưởng ứng đang mở triển vọng rất thuận lợi, phải đi cùng sức làm, quy tụ, sáng suốt, đúng lúc. Không lấy bất kỳ hào làm dự đoán hay thêm quẻ biến."
+    },
+    {
+      "kind": "main",
+      "main": 14,
+      "changingPositions": [
+        2,
+        5
+      ],
+      "emerging": 13,
+      "observation": "Đảo hào 2 và 5, 111101 thành 101111 = Đồng Nhân. Core Đại Hữu vẫn nói nguồn lực và sự hưởng ứng lớn; không bị đổi thành luận hợp tác của quẻ 13, không tổng hợp hào."
+    },
+    {
+      "kind": "changing-line",
+      "main": 14,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 26,
+      "observation": "Đảo hào 4, 111101 thành 111001 = Đại Súc. Hào 4 là tín hiệu giới hạn ảnh hưởng và phân biệt chỗ dựa trong thế gần quyền lực; vô cữu có điều kiện, không phán toàn quẻ đã gặp tai họa hay mọi thứ sẽ tốt."
+    },
+    {
+      "kind": "emerging",
+      "main": 1,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 14,
+      "observation": "Đảo hào 5 của Càn, 111111 thành 111101 = Đại Hữu. Đọc Đại Hữu như góc nhìn xu hướng tập hợp được nguồn lực và sự hưởng ứng; không khẳng định Càn nhất định sẽ có của cải, quyền lực hoặc kết quả tốt."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

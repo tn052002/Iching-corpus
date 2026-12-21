@@ -1,0 +1,611 @@
+{
+  "number": 30,
+  "sourceFile": "30-thuan-ly.json",
+  "witnesses": [
+    {
+      "id": "jing",
+      "title": "周易 · 第三十卦 離 · 易經 quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/離",
+      "accessed": "2026-12-21; mở trực tiếp trang Hán văn, đọc đoạn quẻ Ly và locator cột anchors (không chỉ snippet)"
+    },
+    {
+      "id": "zhuan",
+      "title": "周易 · 離 · 彖, 大象, 小象",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/離",
+      "accessed": "2026-12-21; mở trực tiếp trang Hán văn, đọc đoạn quẻ Ly và locator cột anchors (không chỉ snippet)"
+    },
+    {
+      "id": "kong",
+      "title": "周易正義 · 上經隨傳卷三 · 離 · Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03離",
+      "accessed": "2026-12-21; mở trực tiếp trang Hán văn, đọc đoạn quẻ Ly và locator cột anchors (không chỉ snippet)"
+    },
+    {
+      "id": "zhu",
+      "title": "周易本義 · 四庫全書本 卷一 · Chu Hy",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-21; mở trực tiếp trang Hán văn, đọc đoạn quẻ Ly và locator cột anchors (không chỉ snippet)"
+    },
+    {
+      "id": "cheng",
+      "title": "周易傳義附録 · 四庫全書本 卷05下 · Trình Di (傳) và Chu Hy (附錄, ghi riêng trong locator)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義附録_(四庫全書本)/卷05下",
+      "accessed": "2026-12-21; mở trực tiếp trang Hán văn, đọc đoạn quẻ Ly và locator cột anchors (không chỉ snippet)"
+    },
+    {
+      "id": "ji",
+      "title": "周易集解 · Lý Đỉnh Tộ tập hợp chú giải · 卷六 · 離",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解_(李鼎祚)/卷六",
+      "accessed": "2026-12-21; mở trực tiếp trang Hán văn, đọc đoạn quẻ Ly và locator cột anchors (không chỉ snippet)"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "jing",
+      "locator": "易經 · 卦辭, L121",
+      "gloss": "Lợi trinh và hanh; nuôi bò cái cát. Không chỉ là hiểu biết, mà còn điều kiện thuận lợi và hình tượng nuôi dưỡng."
+    },
+    {
+      "id": "J1",
+      "witnessId": "jing",
+      "locator": "初九, L122",
+      "gloss": "Bước đi chưa ổn hoặc cảnh thận, kính thận thì vô cữu."
+    },
+    {
+      "id": "J2",
+      "witnessId": "jing",
+      "locator": "六二, L123",
+      "gloss": "Ánh sáng màu vàng, nguyên cát."
+    },
+    {
+      "id": "J3",
+      "witnessId": "jing",
+      "locator": "九三, L124",
+      "gloss": "Nắng xế; nếu không vui ca với đồ dùng bình thường thì than vì tuổi đã già, hung. Trang ghi dị tự 差/嗟."
+    },
+    {
+      "id": "J4",
+      "witnessId": "jing",
+      "locator": "九四, L125",
+      "gloss": "Bất ngờ ập đến, cháy, chết, bị bỏ. Mức cảnh báo rất nặng, không có lời hứa cứu vãn."
+    },
+    {
+      "id": "J5",
+      "witnessId": "jing",
+      "locator": "六五, L126",
+      "gloss": "Nước mắt đầm đìa, buồn than mà cát; nỗi đau/lo có thực không đồng nghĩa hung."
+    },
+    {
+      "id": "J6",
+      "witnessId": "jing",
+      "locator": "上九, L127",
+      "gloss": "Vua dùng để xuất chinh, có thành quả đánh kẻ đầu sỏ, bắt không thuộc nhóm của chúng; vô cữu. Hình tượng cổ cần giải trong giới hạn trách nhiệm, không chỉ dẫn bạo lực."
+    },
+    {
+      "id": "T0",
+      "witnessId": "zhuan",
+      "locator": "彖, L129, 離麗也",
+      "gloss": "Ly là phụ lệ: nhật nguyệt nương trời, cây cỏ ngũ cốc nương đất; sự tồn tại cần chỗ phụ thuộc thích hợp."
+    },
+    {
+      "id": "T1",
+      "witnessId": "zhuan",
+      "locator": "彖, L129, 重明及柔麗",
+      "gloss": "Ánh sáng kép gắn vào điều đúng có sức giáo hóa; mềm nương trung chính nên hanh, giải ý nuôi bò cái."
+    },
+    {
+      "id": "T2",
+      "witnessId": "zhuan",
+      "locator": "大象, L132",
+      "gloss": "Ánh sáng nối nhau; người có trách nhiệm gìn giữ và tiếp nối sự sáng để soi bốn phương."
+    },
+    {
+      "id": "T3",
+      "witnessId": "zhuan",
+      "locator": "小象 初九, L133",
+      "gloss": "Kính thận để tránh lỗi."
+    },
+    {
+      "id": "T4",
+      "witnessId": "zhuan",
+      "locator": "小象 六二, L134",
+      "gloss": "Nguyên cát vì được đạo trung, không thiên lệch."
+    },
+    {
+      "id": "T5",
+      "witnessId": "zhuan",
+      "locator": "小象 九三, L135",
+      "gloss": "Nắng xế không thể kéo dài."
+    },
+    {
+      "id": "T6",
+      "witnessId": "zhuan",
+      "locator": "小象 九四, L136",
+      "gloss": "Sự ập đến ấy không có chỗ dung nạp."
+    },
+    {
+      "id": "T7",
+      "witnessId": "zhuan",
+      "locator": "小象 六五, L137",
+      "gloss": "Cát vì phụ lệ vào vị của vua công, gắn với trách nhiệm/địa vị."
+    },
+    {
+      "id": "T8",
+      "witnessId": "zhuan",
+      "locator": "小象 上九, L138",
+      "gloss": "Xuất chinh nhằm chính bang, sửa lại trật tự; mục đích không phải xâm chiếm hay tư lợi."
+    },
+    {
+      "id": "K0",
+      "witnessId": "kong",
+      "locator": "卦辭 và 彖, L126–138",
+      "gloss": "Vương/Khổng: giữ đúng mới hanh; bò cái tượng ngoài mạnh trong thuận, không nuôi tính cương mãnh; vật đều có chỗ gắn thích hợp."
+    },
+    {
+      "id": "K1",
+      "witnessId": "kong",
+      "locator": "彖, L138",
+      "gloss": "Nhị âm ở vị Nhị là chính theo âm dương; Ngũ dù âm vị dương nhưng ở trung và vị cao, chính về sự lý; phân biệt chính vị và chính đạo."
+    },
+    {
+      "id": "K2",
+      "witnessId": "kong",
+      "locator": "大象, L140–141",
+      "gloss": "Tiếp nối ánh sáng không gián đoạn, đủ để soi lâu và rộng."
+    },
+    {
+      "id": "K3",
+      "witnessId": "kong",
+      "locator": "初九, L143–146",
+      "gloss": "Mới khởi đầu chưa thành; 錯然 là dáng cảnh thận; kính cẩn với bước đi để tránh lỗi."
+    },
+    {
+      "id": "K4",
+      "witnessId": "kong",
+      "locator": "六二, L148–152",
+      "gloss": "Vàng là màu trung; Nhị vừa đắc trung, đắc vị vừa mềm, có đức văn minh nên nguyên cát."
+    },
+    {
+      "id": "K5",
+      "witnessId": "kong",
+      "locator": "九三, L154–157",
+      "gloss": "Cuối nội quái, ánh sáng sắp tắt; nên giao việc, để mình an nhàn thay vì than tuổi già và muốn kéo dài mãi."
+    },
+    {
+      "id": "K6",
+      "witnessId": "kong",
+      "locator": "九四, L159–163",
+      "gloss": "Bước chuyển giữa sáng cũ và mới, cưỡng tiến gần vị cao và đốt lấn người trên, không ai dung; nguy cơ hủy hoại và bị loại bỏ."
+    },
+    {
+      "id": "K7",
+      "witnessId": "kong",
+      "locator": "六五, L164–170",
+      "gloss": "Vị cao mà yếu trước người mạnh từ dưới tiến lên, nỗi lo sâu; vì ở vị trách nhiệm, có thể được nhiều người giúp mà được cát."
+    },
+    {
+      "id": "K8",
+      "witnessId": "kong",
+      "locator": "上九, L172–177",
+      "gloss": "Sáng đến cực, đã có sự gắn bó; trừ loại gây hại để người dân được yên, công chính thì vô cữu; chú trọng đúng mục đích."
+    },
+    {
+      "id": "C0",
+      "witnessId": "zhu",
+      "locator": "卷一 離 卦辭/彖, L940–945",
+      "gloss": "Hào mềm nương hào mạnh, tượng lửa; điều quý là nơi gắn đúng, bò cái mềm thuận; chính thì hanh."
+    },
+    {
+      "id": "C1",
+      "witnessId": "zhu",
+      "locator": "初九, L946–947",
+      "gloss": "Cương ở thấp và muốn tiến; cần kính thận để khỏi lỗi."
+    },
+    {
+      "id": "C2",
+      "witnessId": "zhu",
+      "locator": "六二, L947–949",
+      "gloss": "Vàng là màu trung; mềm ở giữa và đúng vị, nguyên cát."
+    },
+    {
+      "id": "C3",
+      "witnessId": "zhu",
+      "locator": "九三, L949–951",
+      "gloss": "Giữa hai Ly, ánh sáng trước sắp hết; không an với quy luật thường và tự vui thì không biết tự xử, hung."
+    },
+    {
+      "id": "C4",
+      "witnessId": "zhu",
+      "locator": "九四, L951–953",
+      "gloss": "Lúc ánh sáng sau chuẩn bị tiếp nối, Tứ dùng cương chèn ép; cháy/chết/bị bỏ là không dung nạp."
+    },
+    {
+      "id": "C5",
+      "witnessId": "zhu",
+      "locator": "六五, L953–955",
+      "gloss": "Âm ở ngôi cao, giữa mà không chính vị, bị dương hai phía ép; lo sợ như vậy rồi mới được cát."
+    },
+    {
+      "id": "C6",
+      "witnessId": "zhu",
+      "locator": "上九, L955–957",
+      "gloss": "Cương minh đến xa, uy mà hình không lạm thì vô cữu; mục đích là chính bang."
+    },
+    {
+      "id": "P0",
+      "witnessId": "cheng",
+      "locator": "卷05下 · 離卦辭 · 傳 L770–783",
+      "gloss": "Trình Di: người ta phụ lệ vào người thân cận, đường mình theo, việc mình làm; đúng thì hanh. Nuôi đức thuận theo điều đúng, không chỉ nuôi vật."
+    },
+    {
+      "id": "P1",
+      "witnessId": "cheng",
+      "locator": "彖 · 傳/朱氏附錄 L797–818",
+      "gloss": "Trình giải Nhị/Ngũ nương trung chính, Ngũ chính theo điều để nương; Chu nói Nhị chính, Ngũ không đúng âm-dương vị. Phân biệt."
+    },
+    {
+      "id": "P2",
+      "witnessId": "cheng",
+      "locator": "大象 · 傳/朱氏附錄 L819–830",
+      "gloss": "Trình/Chu: hai lần sáng nối tiếp, như hôm nay mặt trời mọc rồi ngày mai lại mọc; không phải đồng thời hai nguồn hay cứ tăng sáng."
+    },
+    {
+      "id": "P3",
+      "witnessId": "cheng",
+      "locator": "初九 · 傳 L831–843",
+      "gloss": "Trình giải 錯然 là giao tạp bước đi; người mới có chí tiến, gần nóng nảy; thận trọng xét được thời tiến/lui."
+    },
+    {
+      "id": "P4",
+      "witnessId": "cheng",
+      "locator": "九三 · 傳 L853–871",
+      "gloss": "Thịnh có suy, có bắt đầu thì có kết thúc; vui với lẽ thường, có thể tìm người kế tục để nghỉ; chỉ đau buồn trước kết thúc thì hung."
+    },
+    {
+      "id": "P5",
+      "witnessId": "cheng",
+      "locator": "九四 · 傳 và 朱氏附錄 L872–893",
+      "gloss": "Vấn đề kế tục: cần biết nhường và thuận lẽ, không đột ngột xâm phạm bằng uy thế. Chu Hy Phụ Lục ghi cách chấm câu khác nhưng thiên về mạch văn cháy/chết/bỏ."
+    },
+    {
+      "id": "P6",
+      "witnessId": "cheng",
+      "locator": "六五 · 傳 và 朱氏附錄 L894–909",
+      "gloss": "Ở trách nhiệm cao, mềm trong áp lực, biết lo sâu trước nguy thật, giữ được cát; không tự mãn vì thấy mình sáng suốt."
+    },
+    {
+      "id": "P7",
+      "witnessId": "cheng",
+      "locator": "上九 · 傳 và 本義, L910–926",
+      "gloss": "Trình: phải rõ ác và quyết xử lý, nhưng không xét tận mọi người lầm theo; xử lý chủ mưu, tránh tàn bạo. Chu: uy mà hình không lạm. Chính bang là mục đích."
+    },
+    {
+      "id": "P8",
+      "witnessId": "cheng",
+      "locator": "朱氏附錄 L787–795",
+      "gloss": "Chu Hy ghi 離 có cả cách dùng phụ lệ lẫn rời nhau; ở đây chọn nghĩa phụ lệ theo Thoán."
+    },
+    {
+      "id": "I0",
+      "witnessId": "ji",
+      "locator": "離 · 荀爽/虞翻, L694–727",
+      "gloss": "荀爽 giải âm dương phụ nhau và lửa nhờ vật; cũng nhắc nghĩa ly biệt. 虞翻 luận tượng số khác với Vương/Khổng về bò cái và trung chính."
+    },
+    {
+      "id": "I1",
+      "witnessId": "ji",
+      "locator": "大象 · 虞翻 L729–734",
+      "gloss": "Ngu Phiên đọc hai sáng là nhật nguyệt, có thể nhật và hỏa; khác cách tiếp nối ngày sau của Trình/Chu."
+    },
+    {
+      "id": "I2",
+      "witnessId": "ji",
+      "locator": "九四 · L759–765",
+      "gloss": "Chấm câu riêng 突如，其來如; chú 荀爽 diễn bằng thăng giáng vị và mất sự ủng hộ; Tiểu Tượng không chỗ dung."
+    },
+    {
+      "id": "I3",
+      "witnessId": "ji",
+      "locator": "上九 · 虞翻 L779–784",
+      "gloss": "Ngu Phiên đọc 醜 là loại và giải đối chiếu âm dương, không đồng nhất với nghĩa xét trách nhiệm của Trình; vẫn mục đích chính bang."
+    }
+  ],
+  "meaning": {
+    "nature": "離 trong Thoán được giải bằng 麗 (phụ lệ, gắn/nương vào); không phải nghĩa chia lìa trong tiếng hiện đại. Hai mặt cùng cần giữ: sự sáng (明, hình lửa/mặt trời) và chỗ nương đúng của sự sáng ấy. Quái từ lợi trinh, hanh và nuôi bò cái cát: giữ đúng thì có thể thông đạt; truyền thống xem bò cái là hình tượng nuôi dưỡng tính mềm mỏng thuận theo điều đúng (J0/T0/T1/K0/C0/P0).",
+    "movement": "Hai Ly nối nhau: ánh sáng phải được duy trì, tiếp nối sau khi một nguồn sáng suy tàn, không phải hai mặt trời đồng thời hay ngọn lửa cứ cháy lớn hơn. Thoán còn nêu ánh sáng gắn với điều chính góp phần hóa thành thiên hạ; Đại Tượng là tiếp nối sự sáng để soi rộng bốn phương. Sự tiếp nối tốt tương phản với cương nóng, cưỡng ép chiếm vị ở Tứ và nhận thức nguy cơ ở Ngũ (T1/T2/K2/P2/P4/P5).",
+    "timeAndPosition": "Bit từ dưới lên 101101. Hai hào âm ở giữa từng quái: Lục Nhị âm đúng vị chẵn và đắc trung (nguyên cát); Lục Ngũ âm ở vị lẻ cao, đắc trung nhưng không đúng vị theo quy tắc âm dương, chịu hai dương gần kề; Vương/Khổng và Trình nói hợp đạo/vị trách nhiệm, Chu Hy nhấn mạnh bất chính kỹ thuật. Các cặp Sơ–Tứ, Nhị–Ngũ, Tam–Thượng cùng tính âm dương nên không đặt chính ứng âm-dương giả định. Sơ mới bắt đầu; Tam cuối nội quái như nắng xế; Tứ mở ngoại quái, vấn đề kế tục; Ngũ ở giữa trách nhiệm cao; Thượng cực của sáng và quyết đoán. Đây là các tín hiệu theo vị trí, không phải sáu giai đoạn mọi người phải trải qua (K1/K2/K3/K4/K5/K6/C5/P1/P3/P4/P5/P6).",
+    "limits": "Quái chỉ thuận lợi khi giữ sự đúng đắn và nuôi tính thuận mềm; không đồng nghĩa phụ thuộc mù quáng. Sơ kính thận mới vô cữu; Nhị nguyên cát với trung đúng, khác Ngũ cát trong nỗi lo có thực. Tam凶 nếu chỉ than tiếc thay vì chấp nhận lẽ thịnh suy; Tứ cảnh báo nghiêm trọng qua 焚/死/棄, không có phương án được hứa tránh lỗi. Ngũ có cát dù bị áp lực, không phong là đại cát; Thượng vô cữu có điều kiện chính đáng và không lạm phạt. Không bảo đảm kết cục hay khuyến nghị hình phạt cổ (J0–J6/T3–T8/P7/C6).",
+    "uncertainty": "Truyện hiểu 離 là 麗; Chu Hy ở Phụ Lục thừa nhận chữ cổ có hai cách dùng trái nhau, không tuyên bố cách đọc nguyên thủy duy nhất. Kinh chấm 利貞。亨。 khác Chính Nghĩa/Chu Hy nối quan hệ điều kiện. Tập Giải có các tượng số khác nhau về phụ lệ và minh lưỡng tác (Ngu Phiên nhật nguyệt, hoặc nhật hỏa), Đại Tượng theo Vương/Khổng, Trình/Chu lấy minh kế tục. Sơ 錯然: Vương/Khổng đọc dáng cảnh thận; Trình đọc giao tạp dấu bước sắp động. Tam bản Kinh tại trang 離 có 差, dị tự 嗟; Chính Nghĩa/Bản Nghĩa dùng 嗟; Vương/Khổng thêm giao việc cho người khác, Trình/Chu nhấn mạnh an thường và sinh tử. Tứ có cách ngắt 突如，其來如 trong Tập Giải; Chu Hy Phụ Lục ghi cách ngắt khác, không tuyệt đối một cách; Trình/Chu/Vương đọc sức mạnh xâm lấn trong thời kế tục, không chỉ hiện tượng bùng cháy ngẫu nhiên. Ngũ Chính Nghĩa nhấn chỗ dựa ở vị cao và được giúp, Chu/Trình nhấn lo sợ trong áp lực. Thượng 醜 = loại/nhóm, Vương/Khổng đọc trừ phi loại gây hại; Trình minh giải chỉ xử lý kẻ cầm đầu, tránh liên lụy kẻ bị cưỡng theo, Chu Hy nói hình không lạm. Không đồng nhất các diễn nghĩa; nội dung hiện đại lấy ý định chính đáng, phân biệt trách nhiệm, giới hạn xử lý thay vì chỉ dẫn chinh phạt."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Giữ hình ảnh dễ hiểu đúng hai trục minh và phụ lệ, không chuyển Ly thành chia lìa.",
+      "anchorIds": [
+        "T0",
+        "C0",
+        "P0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Giữ hình lửa nối tiếp soi chiếu, đúng Đại Tượng và tự nhiên; không ngụ ý hai mặt trời cùng xuất hiện.",
+      "anchorIds": [
+        "T2",
+        "K2",
+        "P2"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "keep",
+      "reason": "Giữ ẩn dụ phụ lệ bằng ngọn lửa cần thứ nuôi và công dụng soi sáng; đây là diễn nghĩa đời thường, không thay Kinh.",
+      "anchorIds": [
+        "T0",
+        "T2",
+        "C0",
+        "P0",
+        "I0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Bản gốc giới hạn ở tri thức và điều kiện chung; phục hồi lợi trinh/hanh, chỗ nương đúng và sự mềm thuận của bò cái, ảnh hưởng ích lợi rộng và sự tiếp nối.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T1",
+        "T2",
+        "K0",
+        "C0",
+        "P0",
+        "P2"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Bản gốc thiếu nguy cơ phụ sai và nóng cương; làm rõ cơ chế phụ lệ sai và chèn ép, nguồn sáng không duy trì bằng cương quá.",
+      "anchorIds": [
+        "J4",
+        "T1",
+        "T6",
+        "K0",
+        "K6",
+        "P5"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Giữ câu cô đọng nối sáng suốt/chỗ nương đúng, đối lập tự tin quá mức; không lặp hình tượng tự phát triển chung.",
+      "anchorIds": [
+        "T0",
+        "T1",
+        "K0",
+        "P0",
+        "P6"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Giữ đúng tình thế ban đầu và phẩm chất kính thận.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "K3",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "revise",
+      "reason": "Chuyển lời khuyên khiêm nhường học hỏi chung sang nóng lòng tiến, xét bước đi và chỗ nương, nói rõ điều kiện tránh lỗi; giữ giọng từ thường.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "K3",
+        "C1",
+        "P3"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Thay thuật ngữ trung chính bằng ý không thiên lệch, giữ sắc vàng trong audit.",
+      "anchorIds": [
+        "J2",
+        "T4",
+        "K4",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục trung đúng, mềm thuận và nguyên cát; không gán thành dạy người khác hay kiêu ngạo.",
+      "anchorIds": [
+        "J2",
+        "T4",
+        "K4",
+        "C2",
+        "P1"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ ý đón nhận giới hạn của giai đoạn, không biến thành khẳng định về tuổi thọ.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "C3",
+        "P4"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "revise",
+      "reason": "Giữ chấp nhận giới hạn nhưng phục hồi ảnh nắng xế, niềm vui bình dị, trao lại việc khi thời đổi và hệ quả bất lợi thật khi cố níu, than tiếc.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "K5",
+        "C3",
+        "P4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ hình ảnh đặc thù dễ hiểu, sát chữ 焚 và tình thế cương bạo.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "K6",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Thêm bối cảnh kế tục và cưỡng lấn, cảnh báo tổn thất nghiêm trọng và bị bỏ, không làm nhẹ thành dự án thất bại hay phán chết theo nghĩa đen.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "K6",
+        "C4",
+        "P5",
+        "I2"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Giữ đúng nỗi lo ở trách nhiệm cao, không chỉ nói cảm xúc lo âu chung.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "K7",
+        "C5",
+        "P6"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "revise",
+      "reason": "Cụ thể hóa sức ép và đau buồn thật, nhận nguy không tự mãn là điều kiện thuận lợi, được giúp là khả năng theo Chính Nghĩa.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "K7",
+        "C5",
+        "P6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ ánh sáng làm rõ và loại bỏ điều gây hại, đúng mục đích chính bang.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "K8",
+        "C6",
+        "P7"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "revise",
+      "reason": "Khôi phục thẩm quyền/trách nhiệm, quyết đoán và mục đích trật tự; nhấn đúng người có trách nhiệm chính, xử lý có giới hạn để không lạm phạt theo Trình/Chu, không đồng nhất cách đọc 醜 của các nhà chú giải.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "K8",
+        "C6",
+        "P7",
+        "I3"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: mới muốn đi lên khi bước đi chưa ổn; kính thận giúp tránh lỗi, không đồng nhất với Ngũ lo vì trách nhiệm cao."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: vàng/trung, mềm và đúng vị, nguyên cát; khác Ngũ có áp lực và chỉ cát."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: cuối nguồn sáng trước, nắng xế, không trì hoãn kết thúc; biết vui với lẽ thường/giao lại việc; than tiếc có hệ quả bất lợi."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: đầu nguồn sáng kế tục, ép người trên và giành vị quá nóng, cháy/chết/bỏ trong hình tượng nghĩa nặng; khác Tam suy tàn tự nhiên."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: trách nhiệm cao, sức ép thật và lo sâu, biết nguy và có khả năng được trợ giúp, cát có điều kiện; không phán đau buồn luôn tốt."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: có trách nhiệm chính đáng, minh để phân biệt, quyết đoán có giới hạn, không lạm xử; vô cữu khác lời phán thành công tuyệt đối."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu từng hào và trường quẻ với J/T rồi K/C/P. Sửa dự thảo core chỉ “nương vào giá trị tốt” thành chọn đúng người, việc, giá trị và giữ mềm mỏng, thêm ảnh hưởng được tiếp nối (J0/T1/T2/P0). Nhị bỏ ý “giúp người hiểu” không phải nét riêng, dùng không thiên lệch và mức rất thuận lợi (J2/T4/K4). Tam không đồng nhất nắng xế với thất bại, bổ sung khả năng giao việc theo K5/P4, điều kiện/hệ quả theo J3. Tứ sửa “nóng vội có thể thất bại” thành nguy cơ làm hỏng sự tiếp nối, tổn thất nghiêm trọng và mất dung nạp (J4/T6/P5). Ngũ phục hồi áp lực và nỗi buồn có thật, giữ khả năng người giúp theo K7 và cát có điều kiện theo C5. Thượng sửa lời khuyên điều tra chung thành trách nhiệm lập lại trật tự và giới hạn biện pháp theo P7/C6; giữ dị giải I3, không hiện đại hóa cổ hình thành chỉ dẫn bạo lực. Rà lại sau biên tập: đủ điều kiện, không ngụ ý kết quả chắc chắn.",
+    "editorial": "L1 PASS: mọi title và đoạn dùng từ thường, cụ thể Nhị “Sáng suốt mà không thiên lệch”; không cần biết màu trung. L2 PASS: toàn bộ 18 field không Hán tự, tên tác giả/Truyện, quy tắc hào/quẻ biến; hình lửa và nắng xế hữu ích. L3 PASS: chỗ nương đúng, mềm mỏng, nối sáng, sáu tình thế và mức hệ quả giữ khác biệt; không thể thay tùy tiện bằng quẻ khác. L4 PASS: giữ title/ảnh/giọng gốc sát nghĩa; sửa draft “phụ thuộc vào sự đúng đắn” thành từ nương/gắn bó, bỏ diễn giải trùng lặp “ánh sáng” ở Nhị; Tứ ngắn mà không làm nhẹ tổn thất. L5 PASS: mỗi hào tự đứng được, không cần biết các hào khác, không dự báo. Ví dụ: editorial.coreMeaning từ “Tri thức cần điều kiện thích hợp” thành chọn người, việc, giá trị đúng, mềm mỏng và thuận lợi có điều kiện; lineReadings.1.title từ “Ánh sáng trung chính” thành “Sáng suốt mà không thiên lệch”, đoạn giữ nguyên cát; lineReadings.3.interpretation từ ví dụ ý tưởng/thành tựu sang lúc chuyển giao, sức ép, tổn thất và bị quay lưng. lineReadings.5.interpretation thêm điều kiện đúng người chịu trách nhiệm và giới hạn xử lý. Đọc trực tiếp từng field và toàn bộ bằng mắt; không có chứng cứ đọc thành tiếng bằng âm thanh. Rà lần cuối: làm trôi chảy câu core về người đáng tin/việc đáng làm, và đổi Tam từ “hệ quả đáng buồn” thành “rơi vào cảnh khốn khó” để không làm nhẹ hung."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 30,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Thông điệp độc lập về chọn chỗ nương đúng, gìn giữ sự sáng bằng sự mềm mỏng, giúp ích rộng; không tự gán hào Nhị hoặc Tứ khi không biến."
+    },
+    {
+      "kind": "main",
+      "main": 30,
+      "changingPositions": [
+        2,
+        5
+      ],
+      "emerging": 1,
+      "observation": "Core vẫn là Ly, không biến thành sức mạnh Càn. Nhị thiên về sự sáng suốt đã cân bằng, Ngũ đang chịu sức ép nhưng biết lo; không hợp nhất thành dự báo cơ hội chắc chắn hoặc luận chung hai hào."
+    },
+    {
+      "kind": "changing-line",
+      "main": 30,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 22,
+      "observation": "Tứ là cảnh báo riêng về cưỡng tiến khi chuyển giao, tổn thất nặng và bị quay lưng; không gán toàn quẻ Ly đều xấu hay khẳng định quẻ biến sẽ xảy ra."
+    },
+    {
+      "kind": "emerging",
+      "main": 22,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 30,
+      "observation": "Khi Ly là quẻ biến, ý nghĩa chỗ nương đúng và duy trì ánh sáng là góc nhìn về xu thế có thể mở ra, không khẳng định sáng suốt hay thuận lợi chắc chắn, không tự thêm hào của Ly."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

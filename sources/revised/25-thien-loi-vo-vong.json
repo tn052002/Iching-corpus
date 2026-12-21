@@ -1,0 +1,61 @@
+{
+  "number": 25,
+  "name": "Thiên Lôi Vô Vọng",
+  "shortName": "Vô Vọng",
+  "chineseName": "無妄",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Sống chân thực mà không cưỡng cầu",
+    "artwork": "25.webp",
+    "naturalImage": "Tiếng sấm vang dưới bầu trời.",
+    "symbolicInterpretation": "Sấm động làm vạn vật thức dậy và phát triển theo bản tính, theo mùa của mình. Người có trách nhiệm cũng cần tạo điều kiện cho sự sống phát triển đúng lúc, thay vì ép mọi thứ theo mong muốn riêng.",
+    "coreMeaning": "Vô Vọng nói về hành động chân thực, phù hợp với điều kiện thực tế và không vì ham muốn riêng mà bẻ cong sự việc. Khi giữ vững điều đúng, có thể mở ra nhiều thuận lợi. Nhưng ý định tốt chưa đủ: nếu cố tiến khi cách làm không đúng hoặc hoàn cảnh không còn phù hợp, ta có thể tự gây sai lầm.",
+    "shadow": "Không phải mọi bất trắc đều do mình gây ra. Nhưng chính mình có thể gây thêm rắc rối nếu vì muốn xoay chuyển kết quả ngoài dự tính mà vội sửa những điều đang đúng.",
+    "distilledWisdom": "Sống chân thực là hành động hết lòng vì điều đúng đắn mà không để ham muốn kết quả làm sai lệch phương pháp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bước đi với lòng ngay thẳng",
+      "interpretation": "Khi việc định làm thật sự chính đáng và phù hợp với hoàn cảnh, không cần vì muốn chắc chắn hơn mà bày thêm những tính toán không cần thiết. Đây là lúc có thể tiến bước một cách ngay thẳng, với triển vọng thuận lợi."
+    },
+    {
+      "position": 2,
+      "title": "Làm việc mà không chỉ nghĩ đến thành quả",
+      "interpretation": "Có những kết quả tốt đến dù mình không chủ tâm cầu được. Hãy làm điều thực sự cần làm đúng lúc, không bày thêm việc để mưu lợi hay giành hết công lao. Với cách ấy, việc tiến bước có thể thuận lợi."
+    },
+    {
+      "position": 3,
+      "title": "Có những tai họa không do mình gây ra",
+      "interpretation": "Một con bò vốn được buộc lại, người qua đường dắt đi, người trong làng lại chịu rắc rối. Trong đời, đôi khi cái được của người này khiến người khác chịu thiệt dù họ không gây ra chuyện đó. Không nên coi mọi tổn thất là lỗi của người chịu thiệt."
+    },
+    {
+      "position": 4,
+      "title": "Giữ vững điều chính đáng",
+      "interpretation": "Khi cách làm hiện tại có cơ sở đúng đắn, nên giữ vững nó thay vì vội mở thêm việc. Giữ được như vậy có thể tránh sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Đừng vội can thiệp vào mọi bất ổn",
+      "interpretation": "Có những trục trặc đến bất ngờ dù cách làm vốn đúng. Cũng như dùng thuốc không đúng chỗ, vội sửa điều chưa cần sửa có thể làm hỏng những gì đang tốt. Nếu sự việc có thể tự ổn định, không can thiệp vội có thể có lợi hơn. Đây là ẩn dụ về tình thế, không phải lời khuyên chữa bệnh."
+    },
+    {
+      "position": 6,
+      "title": "Đừng biến sự chân thành thành cưỡng cầu",
+      "interpretation": "Khi sự việc đã đến giới hạn, tiến thêm không còn đem lại ích lợi, dù xuất phát từ ý định tốt. Cố hành động khi điều kiện không còn phù hợp có thể gây thêm thiệt hại. Đây là lúc nên dừng lại."
+    }
+  ],
+  "source": {
+    "file": "25-thien-loi-vo-vong.md",
+    "sha256": "0bb7c845ae4c1b81bb527d4c9489b09bdd87e6beb7c6e8f4f556b9cdf351f694"
+  }
+}

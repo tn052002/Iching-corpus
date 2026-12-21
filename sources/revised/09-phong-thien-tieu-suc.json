@@ -1,0 +1,61 @@
+{
+  "number": 9,
+  "name": "Phong Thiên Tiểu Súc",
+  "shortName": "Tiểu Súc",
+  "chineseName": "小畜",
+  "upperTrigram": "Tốn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Mềm mỏng khi sức còn hạn chế",
+    "artwork": "09.webp",
+    "naturalImage": "Gió thổi trên trời, mây dày tụ từ phía tây nhưng mưa chưa xuống.",
+    "symbolicInterpretation": "Gió có thể gom mây nhưng chưa đủ sức giữ chúng lâu. Mây đã dày mà mưa vẫn chưa xuống: những gì tích tụ được chưa đủ để tạo ra tác động rộng lớn.",
+    "coreMeaning": "Có những lúc vẫn có thể tiến lên, nhưng chưa đủ sức tạo ra thay đổi lớn. Sự quyết tâm cần đi cùng cách ứng xử mềm mỏng, biết điều chỉnh và không đi quá đà. Khi ảnh hưởng còn hạn chế, điều thiết thực là trau dồi phẩm chất, khả năng và cách mình ứng xử với người khác.",
+    "shadow": "Nóng lòng muốn thấy kết quả có thể khiến ta cưỡng ép điều chưa đủ điều kiện. Cố kìm giữ hay áp đặt lên người khác khi sức mình còn hạn chế cũng dễ dẫn đến đối đầu.",
+    "distilledWisdom": "Khi chưa thể làm được việc lớn, hãy dùng sức mình đúng mức và vun đắp điều còn thiếu, thay vì cố ép sự việc đi theo ý mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Trở về con đường đúng",
+      "interpretation": "Dù có điều ngăn cản, vẫn còn cơ hội đi theo con đường đúng đắn của mình. Không cần chạy theo sức ép bên ngoài hay miễn cưỡng làm theo người khác. Giữ vững điều đúng và tiến theo cách phù hợp là hướng thuận lợi, không có gì đáng trách."
+    },
+    {
+      "position": 2,
+      "title": "Cùng nhau giữ đúng phương hướng",
+      "interpretation": "Khi hướng đi đúng bị cản trở, những người có cùng chí hướng có thể giúp nhau quay về và tiếp tục. Sự hỗ trợ ấy có lợi nếu mỗi người vẫn giữ được sự chừng mực và không đánh mất điều đúng đắn của mình."
+    },
+    {
+      "position": 3,
+      "title": "Càng cố tiến, càng dễ xung đột",
+      "interpretation": "Như chiếc xe bị lỏng bánh, muốn đi mà không thể đi tiếp. Khi những người vốn gắn bó lại cản trở nhau, cố tiến bằng sức mạnh dễ biến bất đồng thành đối đầu. Cần nhìn nhận cả sự bế tắc lẫn cách mình góp phần tạo ra mâu thuẫn."
+    },
+    {
+      "position": 4,
+      "title": "Lòng thành giúp hóa giải hiểm nguy",
+      "interpretation": "Khi cần ngăn một sức mạnh lớn hơn mình, nguy cơ bị tổn hại và nỗi lo là có thật. Nếu chân thành, ứng xử đúng mực và có được sự đồng lòng của những người có thể hỗ trợ, tình thế có thể bớt nguy hiểm, nỗi sợ được giải tỏa và tránh được sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Chia sẻ nguồn lực để cùng vững mạnh",
+      "interpretation": "Khi có đủ nguồn lực và được người khác tin tưởng, đừng chỉ giữ lợi ích cho riêng mình. Sự tin cậy gắn kết những người xung quanh; chia sẻ phần mình có và cùng góp sức giúp cả hai bên vững vàng hơn."
+    },
+    {
+      "position": 6,
+      "title": "Khi đã đủ, đừng tiếp tục cưỡng cầu",
+      "interpretation": "Mưa đã xuống, những gì vun đắp lâu nay đã phát huy tác dụng và đã đến lúc để mọi việc lắng lại. Nhưng giống như trăng đã gần tròn, ảnh hưởng cũng đang gần tới giới hạn. Cố giữ quyền kiểm soát, dù cho rằng mình đúng, vẫn là điều nguy hiểm; cố tiến thêm trong lúc các bên đã dễ nghi kỵ nhau có thể dẫn đến hậu quả nghiêm trọng."
+    }
+  ],
+  "source": {
+    "file": "09-phong-thien-tieu-suc.md",
+    "sha256": "1658c4557fc639121507011951ea72bd929ab9c0c9c55ba294f374ed4ee54d5e"
+  }
+}

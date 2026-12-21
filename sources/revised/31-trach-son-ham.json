@@ -1,0 +1,61 @@
+{
+  "number": 31,
+  "name": "Trạch Sơn Hàm",
+  "shortName": "Hàm",
+  "chineseName": "咸",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi hai bên thật sự đáp lại nhau",
+    "artwork": "31.webp",
+    "naturalImage": "Đầm ở trên núi.",
+    "symbolicInterpretation": "Nước đầm thấm xuống núi, núi đón lấy dòng nước ấy. Muốn tạo được sự gắn kết với người khác, trước hết cần biết lắng nghe và đón nhận họ, thay vì chỉ giữ ý kiến của mình.",
+    "coreMeaning": "Khi hai bên có thể cảm nhận và đáp lại nhau, sự kết nối có cơ hội mở ra và phát triển. Điều đó chỉ thật sự có ích khi mỗi bên biết giữ điều đúng đắn, tự chủ và không ép bên kia theo ý mình. Việc kết duyên cũng có thể thuận lợi khi cả hai thật lòng muốn đến với nhau.",
+    "shadow": "Khi quá muốn người khác đáp lại mình, ta dễ trở nên nôn nóng, chạy theo họ hoặc cố lấy lòng họ. Những cách ấy có thể tạo ra sự hưởng ứng trước mắt, nhưng khó chạm đến lòng người một cách sâu sắc.",
+    "distilledWisdom": "Sự kết nối sâu sắc đến từ khả năng mở lòng với người khác mà không đánh mất mình hay đòi họ phải đáp lại theo ý mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Rung động vừa khởi",
+      "interpretation": "Một điều hay một người đã bắt đầu thu hút sự chú ý của mình, nhưng cảm nhận ấy còn mới và chưa đủ sâu để quyết định hành động. Hãy nhận ra sự rung động ấy mà chưa vội làm theo."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để cảm xúc lôi kéo",
+      "interpretation": "Sự thôi thúc đã mạnh đến mức muốn tiến tới ngay. Vội hành động theo cảm xúc trong tình thế này dễ gây hậu quả xấu. Ở yên, giữ bình tĩnh và chờ sự đáp lại phù hợp là cách có lợi hơn."
+    },
+    {
+      "position": 3,
+      "title": "Đừng mù quáng chạy theo",
+      "interpretation": "Khi chỉ biết đi theo người khác, ta dần đánh mất khả năng tự quyết, ngay cả khi mình có đủ năng lực để đứng vững. Tiếp tục làm theo họ mà không tự xem xét điều đúng sai dễ khiến ta rơi vào tình thế khó xử và phải hổ thẹn."
+    },
+    {
+      "position": 4,
+      "title": "Đừng cố khiến người khác đáp lại",
+      "interpretation": "Giữ lòng ngay thẳng và vững vàng có thể đem lại thuận lợi và giúp ta không còn phải hối tiếc. Nếu cứ bận lòng tính cách khiến người khác hưởng ứng mình, ta thường chỉ nhận được sự đồng tình từ những người hợp với ý mình. Sự kết nối vì thế trở nên hạn hẹp."
+    },
+    {
+      "position": 5,
+      "title": "Không để sự thiên vị chi phối",
+      "interpretation": "Sự kết nối có thể chưa sâu, chưa lay động được nhiều người. Đừng vì gần gũi hay quý mến một vài người mà để sự thiên vị chi phối cách mình đối xử với những người còn lại. Dù chưa gây được ảnh hưởng rộng, giữ lòng công bằng có thể giúp ta tránh điều phải hối tiếc."
+    },
+    {
+      "position": 6,
+      "title": "Đừng chỉ dựa vào lời nói",
+      "interpretation": "Lời nói có thể tạo ảnh hưởng và lay động người khác, nhưng khả năng nói khéo chưa chắc đi cùng lòng thành. Sức ảnh hưởng của lời nói cần được nhìn nhận cùng sự chân thực của người nói."
+    }
+  ],
+  "source": {
+    "file": "31-trach-son-ham.md",
+    "sha256": "5305725fa10390f4e5c4c73f60be4a9ea71596cd649007d8e4e972571dce9482"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "number": 16,
+  "name": "Lôi Địa Dự",
+  "shortName": "Dự",
+  "chineseName": "豫",
+  "upperTrigram": "Chấn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi niềm vui trở thành sức mạnh",
+    "artwork": "16.webp",
+    "naturalImage": "Sấm vang trên đất, đánh thức sự sống đang lắng yên.",
+    "symbolicInterpretation": "Tiếng sấm đánh thức sự sống đang lắng yên trong đất. Người xưa dùng âm nhạc để khơi dậy niềm vui chung, tôn vinh những phẩm chất đáng quý và bày tỏ lòng kính trọng với trời và tổ tiên.",
+    "coreMeaning": "Khi lòng người hòa hợp và tự nguyện hưởng ứng, việc chung có sức tiến triển. Đây là lúc thuận lợi để giao trách nhiệm, quy tụ mọi người và cùng thực hiện việc lớn. Sức mạnh ấy phát huy khi hành động phù hợp với hoàn cảnh và đối xử công bằng, chứ không chỉ vì mọi người đang hào hứng.",
+    "shadow": "Niềm vui dễ làm con người mất sáng suốt, nhất là khi đang được ủng hộ hoặc đang sống dễ chịu. Nếu chỉ mải tận hưởng, tự mãn hoặc chạy theo người khác, ta có thể bỏ qua những dấu hiệu bất ổn và đi quá xa.",
+    "distilledWisdom": "Niềm vui chung làm nên sức mạnh khi lòng người thực sự hòa hợp và việc đang làm là hợp lẽ."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng phô trương niềm vui",
+      "interpretation": "Được người có ảnh hưởng ủng hộ có thể khiến ta vui đến mức tự mãn, muốn phô trương điều mình đang có. Vui quá mà mất chừng mực là một mối nguy thực sự, có thể chuốc lấy hậu quả nặng nề."
+    },
+    {
+      "position": 2,
+      "title": "Giữ sự vững vàng giữa hứng khởi",
+      "interpretation": "Giữa lúc mọi người đang phấn khởi, hãy giữ sự bình tĩnh và nguyên tắc của mình: không vì lấy lòng ai mà làm điều sai, cũng không coi thường người khác. Khi nhận ra dấu hiệu bất ổn, hãy điều chỉnh ngay thay vì chờ sự việc đi xa hơn. Sự sáng suốt và việc giữ điều đúng đem lại thuận lợi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để người khác quyết định thay mình",
+      "interpretation": "Khi quá trông chờ vào sự ủng hộ của người có ảnh hưởng, ta dễ mất phương hướng: chạy theo họ có thể khiến ta hối tiếc, mà cứ chần chừ cũng vậy. Cần sớm thoát khỏi sự lệ thuộc ấy và điều chỉnh cách hành động."
+    },
+    {
+      "position": 4,
+      "title": "Khơi dậy sức mạnh tập thể",
+      "interpretation": "Khi mình khơi dậy được niềm vui chung, sự hưởng ứng của nhiều người là một lợi thế lớn. Hãy đối đãi với người cùng chí hướng bằng sự chân thành và tin tưởng, thay vì luôn nghi ngờ họ. Nhờ vậy, mọi người có thể nhanh chóng quy tụ và cùng thực hiện điều đã định."
+    },
+    {
+      "position": 5,
+      "title": "Khi địa vị cao vẫn không đem lại tự do",
+      "interpretation": "Có thể vẫn giữ vị trí quan trọng nhưng không còn thực sự nắm quyền quyết định, bởi sức ảnh hưởng đã nghiêng về người khác. Tình trạng bị chi phối có thể kéo dài: dù chưa mất chỗ đứng, khó khăn vẫn chưa qua. Còn trụ được không có nghĩa là đang ở thế thuận lợi."
+    },
+    {
+      "position": 6,
+      "title": "Tỉnh ra khỏi sự say mê",
+      "interpretation": "Khi đã quá say mê một niềm vui, ta có thể không còn nhìn thấy tác hại của nó. Tình trạng ấy không thể kéo dài mãi. Dù đã thành thói quen, vẫn có thể tránh lỗi nếu thực sự thay đổi cách hành xử và sửa điều sai."
+    }
+  ],
+  "source": {
+    "file": "16-loi-dia-du.md",
+    "sha256": "a606dd5138b0445aee3048f43130db1f32df90777baaae8ddca145df40dd9676"
+  }
+}

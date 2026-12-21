@@ -1,0 +1,61 @@
+{
+  "number": 21,
+  "name": "Hỏa Lôi Phệ Hạp",
+  "shortName": "Phệ Hạp",
+  "chineseName": "噬嗑",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi điều cản trở cần được giải quyết",
+    "artwork": "21.webp",
+    "naturalImage": "Sấm vang, chớp sáng.",
+    "symbolicInterpretation": "Sấm gợi sự nghiêm minh, chớp soi rõ điều đang xảy ra. Có vật mắc giữa hai hàm răng thì miệng không thể khép lại; phải cắn qua vật ấy mới hết vướng. Cũng vậy, cần nhìn rõ và tháo gỡ đúng điều đang gây cản trở.",
+    "coreMeaning": "Có những vấn đề không thể giải quyết chỉ bằng nhẫn nhịn. Khi sai phạm hoặc trở ngại khiến mọi việc bế tắc, cần làm rõ sự thật và xử lý theo những nguyên tắc công bằng, rõ ràng. Nếu biết kết hợp sự quyết đoán với khả năng phân xét đúng sai, ta có thể tháo gỡ vật cản và khôi phục trật tự.",
+    "shadow": "Nhưng giải quyết trở ngại không có nghĩa là dùng sức mạnh tùy tiện. Nếu nhận diện sai vấn đề hoặc hành động thiếu công bằng, ta có thể tạo ra tổn thất mới.",
+    "distilledWisdom": "Muốn giải quyết trở ngại bền vững, cần đủ sáng suốt để nhận ra nguyên nhân và đủ quyết đoán để xử lý đúng mức."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Ngăn sai lầm khi còn nhỏ",
+      "interpretation": "Một lỗi nhỏ nếu được nhắc nhở và ngăn lại đúng lúc có thể không phát triển thành sai phạm lớn. Dù phải chịu một hậu quả ban đầu, người biết dừng và sửa lỗi vẫn có thể tránh được sai lầm nghiêm trọng hơn."
+    },
+    {
+      "position": 2,
+      "title": "Xử lý đúng nhưng không hẳn dễ chịu",
+      "interpretation": "Vấn đề có thể đã khá rõ và cách xử lý là hợp lý, nhưng người gây trở ngại vẫn có thể chống đối. Ngay cả khi việc giải quyết có vẻ dễ, nó vẫn có thể gây tổn thất hoặc đòi hỏi biện pháp nghiêm túc hơn dự tính. Nếu xử lý đúng sự việc, với mức cần thiết, khó khăn đó không nhất thiết có nghĩa là mình đã làm sai."
+    },
+    {
+      "position": 3,
+      "title": "Khi việc sửa sai gặp phản ứng",
+      "interpretation": "Khi xử lý một việc khó, ta có thể gặp phản ứng gay gắt, nhất là khi năng lực hoặc vị trí của mình chưa phù hợp với việc đó. Dù có chút khó xử, nếu việc can thiệp thật sự cần thiết và đúng lý, chưa hẳn đã mắc lỗi."
+    },
+    {
+      "position": 4,
+      "title": "Kiên định trước vấn đề khó",
+      "interpretation": "Có những trở ngại rất khó tháo gỡ. Sự cương quyết và ngay thẳng là lợi thế, nhưng vẫn phải nhận thức rõ khó khăn và giữ vững nguyên tắc trong suốt quá trình xử lý. Làm được như vậy mới có cơ hội đạt kết quả tốt."
+    },
+    {
+      "position": 5,
+      "title": "Công bằng khi nắm quyền quyết định",
+      "interpretation": "Người có trách nhiệm phân xử có thể gặp vấn đề khó, cần vừa công tâm vừa đủ cương quyết để giải quyết. Ngay cả khi quyết định đúng, việc xử lý vẫn có rủi ro. Chỉ khi giữ nguyên tắc và luôn thận trọng trước hậu quả, mới có thể tránh được sai lầm."
+    },
+    {
+      "position": 6,
+      "title": "Hậu quả của việc không chịu lắng nghe",
+      "interpretation": "Khi liên tục bỏ qua những cảnh báo và không sửa lỗi, sai phạm có thể tích tụ đến mức không còn giải quyết được bằng một lời nhắc nhở. Đây là tình thế nghiêm trọng: hậu quả có thể rất nặng và cơ hội sửa chữa đã thu hẹp."
+    }
+  ],
+  "source": {
+    "file": "21-hoa-loi-phe-hap.md",
+    "sha256": "9fea83c56a284eb51c7f6d4e5572deba2d996ed0a1d879a8545e9cf3f6d4693f"
+  }
+}

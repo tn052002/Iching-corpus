@@ -1,0 +1,61 @@
+{
+  "number": 8,
+  "name": "Thủy Địa Tỷ",
+  "shortName": "Tỷ",
+  "chineseName": "比",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Sức mạnh của sự gắn kết",
+    "artwork": "08.webp",
+    "naturalImage": "Nước phủ trên mặt đất và lan ra nhiều nơi.",
+    "symbolicInterpretation": "Nước tiếp xúc với đất, làm ẩm những nơi nó đi qua. Một cộng đồng rộng lớn cũng cần sự gắn bó giữa các nhóm người và sự quan tâm của người quy tụ họ.",
+    "coreMeaning": "Khi bất an, con người thường tìm đến nơi có thể nương tựa. Để sự gắn bó và nâng đỡ lẫn nhau thực sự đem lại điều tốt đẹp, cần chọn kỹ người mình muốn đi cùng và tự xét mình có đáng để người khác tin cậy hay không. Khi đã tìm được người phù hợp, chủ động kết nối đúng lúc và giữ vững sự chân thành, ngay thẳng có thể giúp mối quan hệ bền lâu và tránh được sai lầm.",
+    "shadow": "Tập thể có thể rất gắn bó nhưng vẫn đi sai hướng nếu chọn nhầm người hoặc kết bè vì lợi ích riêng. Nếu chần chừ đến lúc người khác đã gắn bó vững chắc với nhau, ta có thể không còn tìm được chỗ dựa.",
+    "distilledWisdom": "Muốn có chỗ dựa lâu dài, cần chọn đúng người và cũng phải trở thành người mà người khác có thể tin cậy."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Lòng thành là nền tảng của quan hệ",
+      "interpretation": "Sự chân thành ngay từ đầu giúp tránh sai lầm trong việc kết giao. Không cần phô trương, nhưng phải hết lòng và trước sau như một. Đó cũng là cách để mở ra thêm những mối gắn bó tốt đẹp."
+    },
+    {
+      "position": 2,
+      "title": "Gắn bó từ sự tự nguyện bên trong",
+      "interpretation": "Sự gắn bó cần xuất phát từ lựa chọn của chính mình, vì nhận ra ở người kia điều đúng đắn đáng để cùng theo đuổi. Đừng hạ thấp mình hay từ bỏ nguyên tắc chỉ để được chấp nhận; giữ được điều ấy, sự gắn bó mới có lợi."
+    },
+    {
+      "position": 3,
+      "title": "Gắn bó nhầm người",
+      "interpretation": "Nếu đang kết giao với những người không phù hợp hoặc không đáng tin, mối quan hệ ấy có thể đem lại tổn thương thay vì sự an ổn ta mong muốn. Đừng vì thiếu chỗ dựa mà chọn nhầm người."
+    },
+    {
+      "position": 4,
+      "title": "Tìm chỗ dựa ngoài vòng quen thuộc",
+      "interpretation": "Không nhất thiết chỉ gắn bó với những người đã quen. Chủ động tìm đến người có năng lực và phẩm chất đáng tin, sẵn sàng đi theo sự dẫn dắt của họ, là điều có lợi nếu vẫn giữ được những nguyên tắc đúng đắn."
+    },
+    {
+      "position": 5,
+      "title": "Quy tụ mà không cưỡng ép",
+      "interpretation": "Người có khả năng quy tụ cần cho mọi người thấy rõ sự công bằng trong cách đối xử. Đón nhận người tìm đến và không cố níu giữ người muốn rời đi. Khi không có sự thiên vị hay ép buộc, những người đã gắn bó có thể an tâm mà không phải dè chừng hay cố làm vừa lòng ai."
+    },
+    {
+      "position": 6,
+      "title": "Gắn kết mà thiếu nền tảng",
+      "interpretation": "Chỉ đến lúc không còn chỗ dựa mới tìm cách gắn bó thì có thể đã quá muộn, bởi những người khác đã có mối gắn bó riêng. Nếu không xây dựng lòng tin ngay từ đầu, khi khó khăn đến mình có thể rơi vào cảnh không còn ai cùng đi tiếp."
+    }
+  ],
+  "source": {
+    "file": "08-thuy-dia-ty.md",
+    "sha256": "687969b78e8c39ef0d34ce7994172689fbdc8df2e676a26a0e3dbb981154ea2c"
+  }
+}

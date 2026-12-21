@@ -1,0 +1,563 @@
+{
+  "number": 15,
+  "sourceFile": "15-dia-son-khiem.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 謙 — Kinh: quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/謙",
+      "accessed": "2026-12-21 (UTC): Mở trực tiếp trang văn bản Wikisource, đọc đoạn được ghi trong locator."
+    },
+    {
+      "id": "T",
+      "title": "周易 · 謙 — Thoán, Đại Tượng, Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/謙",
+      "accessed": "2026-12-21 (UTC): Mở trực tiếp trang văn bản Wikisource, đọc đoạn được ghi trong locator."
+    },
+    {
+      "id": "WK",
+      "title": "周易正義 · 上經需傳卷二 · 謙 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易正義/02謙",
+      "accessed": "2026-12-21 (UTC): Mở trực tiếp trang văn bản Wikisource, đọc đoạn được ghi trong locator."
+    },
+    {
+      "id": "Z",
+      "title": "周易本義 (四庫全書本) quyển 1, quẻ 謙 — Chu Hy",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義_(四庫全書本)/卷1",
+      "accessed": "2026-12-21 (UTC): Mở trực tiếp trang văn bản Wikisource, đọc đoạn được ghi trong locator."
+    },
+    {
+      "id": "C",
+      "title": "程傳 — Trình Di, đoạn được gắn đích danh trong 周易傳義合訂 quyển 4, hào 2",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義合訂_(四庫全書本)/卷04",
+      "accessed": "2026-12-21 (UTC): Mở trực tiếp trang văn bản Wikisource, đọc đoạn được ghi trong locator."
+    },
+    {
+      "id": "S",
+      "title": "周易傳義合訂 (四庫全書本) quyển 4, quẻ 謙 — Chu Thức (朱軾), lời 謹按",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義合訂_(四庫全書本)/卷04",
+      "accessed": "2026-12-21 (UTC): Mở trực tiếp trang văn bản Wikisource, đọc đoạn được ghi trong locator."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ, 謙亨、君子有終 (d.121)",
+      "gloss": "Khiêm có đạo hanh thông; người quân tử giữ được đến cùng, chứ không phải lời bảo đảm vô điều kiện cho mọi dự định."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Lục (d.122)",
+      "gloss": "Khiêm mà lại khiêm, dùng đức ấy để vượt sông lớn, cát. Tượng vượt khó, không chỉ học khi mới thiếu kinh nghiệm."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục Nhị, 鳴謙、貞吉 (d.123)",
+      "gloss": "Khiêm biểu lộ hoặc có tiếng; chính bền thì tốt."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Cửu Tam, 勞謙、君子有終吉 (d.124)",
+      "gloss": "Có công lao/nhọc công mà vẫn khiêm, giữ được đến cùng thì tốt."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục Tứ, 無不利、撝謙 (d.125)",
+      "gloss": "Phát huy/thực hành đức khiêm, không gì không thuận trong điều kiện ấy."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục Ngũ (d.126), 不富以其鄰",
+      "gloss": "Không cần giàu mà có thể dùng sức/hợp tác với láng giềng; lời cổ cho phép chinh phạt, thuận lợi, không phải mệnh lệnh bạo lực phổ quát."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Lục (d.127), 鳴謙、征邑國",
+      "gloss": "Khiêm đã có tiếng; có thể tổ chức lực lượng để chấn chỉnh phạm vi thành ấp/nước. Không có lời cát riêng, khác Ngũ."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán, d.129, 天道下濟、地道卑而上行",
+      "gloss": "Trời hạ xuống giúp, đất dưới thấp mà dâng lên, tương thông; giải tại sao khiêm tạo hanh."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Thoán, d.129, 虧盈而益謙、惡盈而好謙",
+      "gloss": "Trời, đất, thần và người đều được dùng để diễn tả thế đầy quá bị giảm, khiêm nhường được bồi thêm; người cao càng sáng, người thấp không dễ bị vượt."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Đại Tượng, d.132, 裒多益寡、稱物平施",
+      "gloss": "Núi trong đất; cân nhắc sự vật và phân bổ công bằng, giúp bên ít. Theo Chu Hy giảm chỗ cao tăng chỗ thấp; W1 lưu cách đọc khác của Vương/Khổng."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ, d.133",
+      "gloss": "Lấy lòng khiêm để nuôi dưỡng đức của mình."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Nhị, d.134",
+      "gloss": "Khiêm được biểu lộ do thực sự có trong lòng; không là xây dựng danh tiếng."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tam, d.135",
+      "gloss": "Đức khiêm của người có công khiến dân phục; tín nhiệm từ công lao và cách hành xử."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tứ, d.136",
+      "gloss": "Thi hành khiêm phù hợp quy tắc; không phải nhường vô giới hạn."
+    },
+    {
+      "id": "T7",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Ngũ, d.137",
+      "gloss": "Chinh phục đối tượng không phục; trong môi trường cổ, hạn định đối tượng chứ không đánh bừa."
+    },
+    {
+      "id": "T8",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng, d.138",
+      "gloss": "Có tiếng khiêm nhưng chí chưa đạt; chỉ ra phạm vi còn có thể hành động."
+    },
+    {
+      "id": "W0",
+      "witnessId": "WK",
+      "locator": "Quái từ/Thoán, sớ, d.126–129",
+      "gloss": "Hạ mình trước người khác tạo thông thuận; chỉ người thực sự có phẩm chất giữ được lâu. Thế đầy dễ suy giảm, khiêm lại có thêm; không tự thêm lời trinh ở quái từ."
+    },
+    {
+      "id": "W1",
+      "witnessId": "WK",
+      "locator": "Đại Tượng, chú/sớ, d.131–132",
+      "gloss": "Khổng dẫn 裒 nghĩa tụ: nhiều nhờ khiêm càng được tụ, ít nhờ khiêm càng được thêm; phân phối cân theo điều kiện, cao thấp đều nhận phần thích hợp. Khác cách Chu Hy đọc là bớt nhiều để thêm ít."
+    },
+    {
+      "id": "W2",
+      "witnessId": "WK",
+      "locator": "Sơ Lục, chú/sớ, d.133–139",
+      "gloss": "Ở chỗ thấp nhất, khiêm sâu để dưỡng đức, nhờ đó có thể qua nạn lớn."
+    },
+    {
+      "id": "W3",
+      "witnessId": "WK",
+      "locator": "Lục Nhị, chú/sớ, d.141–147",
+      "gloss": "Ở giữa và đúng vị, đức khiêm có tiếng xa; lấy trung hòa làm tâm, chính thì tốt."
+    },
+    {
+      "id": "W4",
+      "witnessId": "WK",
+      "locator": "Cửu Tam, chú/sớ, d.149–155",
+      "gloss": "Một hào dương quy tụ nhiều hào âm, đứng trên nội quái; có vị thế nhưng không an hưởng ngôi tôn, vất vả tiếp người dưới và phụng sự trên, duy trì khiêm đến cùng."
+    },
+    {
+      "id": "W5",
+      "witnessId": "WK",
+      "locator": "Lục Tứ, chú/sớ, d.156–162",
+      "gloss": "Ở trên Tam mà hạ mình với Tam, ở dưới Ngũ mà tôn trọng trách nhiệm đối với Ngũ; cử chỉ hành động có khiêm và hợp lý."
+    },
+    {
+      "id": "W6",
+      "witnessId": "WK",
+      "locator": "Lục Ngũ, chú/sớ, d.164–168",
+      "gloss": "Có quyền mà khiêm thuận nên người bên cạnh tự theo không cần lấy giàu sang mua chuộc. Không phạt người vô tội; chỉ chỉnh trị sự kiêu nghịch không phục."
+    },
+    {
+      "id": "W7",
+      "witnessId": "WK",
+      "locator": "Thượng Lục, chú/sớ, d.170–174",
+      "gloss": "Ở ngoài, không tham gia việc bên trong, có danh nhưng chí lập công chưa đạt; còn thể hành động trong phạm vi thành ấp nhỏ bên ngoài. Khác cách Chu Hy coi là ấp riêng."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Quái từ và Thoán, d.612–617",
+      "gloss": "Có mà không chiếm công, biết dừng/tiết chế bên trong, thuận với bên ngoài. Trước chịu nhún sau được mở rộng, với đức ấy có thể hanh và có kết cục tốt."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Đại Tượng, d.618–619",
+      "gloss": "Bớt chỗ nhiều/cao, bồi chỗ ít/thấp để tiến tới cân bằng, xét mức thích hợp theo từng vật; không phải chia đều máy móc."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Sơ Lục, d.620–621",
+      "gloss": "Ở thấp mà khiêm đến mức sâu; có thể qua gian khó; hàm ý tốt phụ thuộc phẩm chất."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Lục Nhị, d.621–623",
+      "gloss": "Nhu thuận, trung chính, nổi tiếng bởi khiêm; chính và tốt."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Cửu Tam, d.623–624",
+      "gloss": "Có công lao, là chỗ người trên dưới quy tụ, vẫn không tự cao; điều khó đối với con người, nên giữ được kết quả và tốt nếu có đức ấy."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Lục Tứ, d.625–627",
+      "gloss": "Dù ở cao mà biết hạ mình, nhất là ở trên Tam có công, vẫn phải phát huy khiêm và không tự an vị; không làm quá mức."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Lục Ngũ, d.627–629",
+      "gloss": "Người có vị cao mà khiêm, người theo đông không cần giàu; vẫn còn đối tượng không phục, có thể chỉnh trị; thuận lợi trong các việc nếu có đức ấy."
+    },
+    {
+      "id": "Z7",
+      "witnessId": "Z",
+      "locator": "Thượng Lục, d.629–632",
+      "gloss": "Đức khiêm nổi tiếng, được người đồng tình nhưng thiếu vị trí và tài lực, chí chưa thành; chỉ đủ chỉnh đốn ấp của mình, không mở rộng."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Lục Nhị, đoạn 程傳, d.188–189",
+      "gloss": "Đức khiêm tích ở bên trong rồi biểu lộ tự nhiên trong tiếng nói và nét mặt; trung chính là nguồn của điều tốt, không phải phô diễn."
+    },
+    {
+      "id": "S0",
+      "witnessId": "S",
+      "locator": "Quái từ/Thoán và Đại Tượng, 謹按, d.176–182",
+      "gloss": "Liên hệ thế núi được đặt xuống thấp, bớt nhiều thêm ít và xét việc cho công bằng; giải có kết qua sự nhún rồi mới mở."
+    },
+    {
+      "id": "S1",
+      "witnessId": "S",
+      "locator": "Lục Nhị, 謹按, d.190–193",
+      "gloss": "Cùng chữ 鳴 ở Nhị/Thượng nhưng Nhị trong lòng tự nhiên được an, Thượng nói điều còn bất an/có chí chưa đạt; không coi hai hào đồng nghĩa."
+    },
+    {
+      "id": "S2",
+      "witnessId": "S",
+      "locator": "Cửu Tam, 謹按, d.197–198",
+      "gloss": "Công lớn mà không khiêm hiếm giữ được đến cuối; Tam là hào chủ liên hệ quái từ."
+    },
+    {
+      "id": "S3",
+      "witnessId": "S",
+      "locator": "Lục Tứ, 謹按, d.199–202",
+      "gloss": "鳴 biểu lộ bằng lời, 撝 thể hiện bằng thân; Tứ khiêm với Tam có công ở dưới, không quá giới hạn hợp lẽ."
+    },
+    {
+      "id": "S4",
+      "witnessId": "S",
+      "locator": "Lục Ngũ, 謹按, d.206–208",
+      "gloss": "Có người theo nhờ đức không phải của cải; trách nhiệm vẫn cần hành động với điều không phục, không thể chỉ nhún lùi."
+    },
+    {
+      "id": "S5",
+      "witnessId": "S",
+      "locator": "Thượng Lục, 謹按, d.211–214",
+      "gloss": "Chí chưa an ở cuối quẻ; hướng chấn chỉnh phạm vi riêng, không biến khiêm thành phóng đại sức mạnh."
+    }
+  ],
+  "meaning": {
+    "nature": "Khiêm: hữu nhi bất cư, có thực lực/công mà không tự chiếm công hay đặt mình trên người khác. Kinh nói hanh và quân tử hữu chung; Truyện lý giải khiêm được trợ giúp và sự đầy quá bị giảm. Không phải tự ti, không phải không có năng lực.",
+    "movement": "Cấn trong Khôn, núi cao ở trong đất thấp; Chu Hy giải nội chỉ, ngoại thuận: tự tiết chế mà đối đãi hòa thuận. Thoán trời hạ tế/đất dưới tiến lên, liên hệ thế đầy–vơi và tình người. Đại Tượng hướng đến cân nhắc cho thích hợp, bồi thiếu và điều tiết phần thừa (theo Chu Hy); đức khiêm còn tạo sự hưởng ứng không nhờ giàu/uy ép.",
+    "timeAndPosition": "Bit 001000. Sơ vị thấp nhất, khiêm sâu tự dưỡng; Nhị nhu trung chính, đức khiêm từ nội tâm tự biểu lộ; Tam là dương duy nhất, cương đắc chính ở cuối nội quái, chỗ quy phục, có công vẫn nhún; Tứ nhu đắc chính, gần Ngũ, ở trên Tam có công, thực hành khiêm đúng mực; Ngũ nhu cư tôn, có người theo không nhờ của, còn trách nhiệm chấn chỉnh sự không phục; Thượng ở ngoài cùng, vị/tài hạn chế, có tiếng nhưng chí chưa đạt, giới hạn việc có thể làm. Đây là các tình thế riêng chứ không tất yếu là chuỗi sáu giai đoạn.",
+    "limits": "Quái từ có hanh/hữu chung, lợi mang tính điều kiện của quân tử; không có thêm元利貞 ở quái từ. Sơ cát khi khiêm sâu vượt khó; Nhị trinh cát; Tam giữ khiêm trong công lao đến cuối cát; Tứ vô bất lợi khi hành khiêm không trái quy tắc; Ngũ vô bất lợi cùng trách nhiệm chỉnh trị đúng đối tượng; Thượng chỉ còn phạm vi có thể tiến hành, không có chữ cát/ vô bất lợi riêng. Không đồng nghĩa lời bảo đảm mọi việc đều tốt, hay phục tùng vô điều kiện. Các hình ảnh chinh phạt ghi nhận bối cảnh cổ; ứng dụng không cổ vũ bạo lực.",
+    "uncertainty": "Đại Tượng 裒: Vương/Khổng (theo Nhĩ Nhã) đọc tụ nhiều, người có ít được bồi bổ, cả hai nhận phần đúng mức; Chu Hy đọc giảm bớt cao/dư, bồi thấp/thiếu để đạt bình. Nội dung dùng cách Chu Hy, nói cân nhắc phần thích hợp, không tuyên bố chia đều hay coi cách đọc kia sai. 鳴謙 ở Nhị: danh tiếng và sự biểu lộ đức thật (Vương/Khổng, Trình Di); Thượng: Vương/Khổng nhấn danh mà chưa thực thi việc nội bộ, Chu Hy nhấn có tiếng và được người theo nhưng thiếu quyền/tài, Chu Thức nhấn sự bất an khi chí chưa đạt; không kết tội đạo đức giả. 撝 đọc huy/chỉ huy, thực hành cử chỉ khiêm; Chu Thức nêu cách chấm câu không làm đổi tính thuận lợi có điều kiện. Ngũ 不富以其鄰: Vương/Khổng, Chu Hy giải không cần của để có sự giúp đỡ; Chu Thức cũng mở nghĩa lòng trống để tiếp người; không suy diễn chắc nghèo. Thượng 邑國: Vương/Khổng giới hạn còn hành động ở bên ngoài, Chu Hy là chỉnh đốn ấp bản thân; điểm chung là phạm vi và năng lực có hạn, không khẳng định chỉ sửa lỗi nội tâm hoặc mở rộng chinh phạt."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề tự nhiên nêu sự có thực mà không tự chiếm vị thế; phù hợp Khiêm, không lẫn sự yếu kém.",
+      "anchorIds": [
+        "J0",
+        "T1",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Tượng núi ở trong đất đã đúng và cô đọng; phần biểu tượng mới làm rõ cân bằng.",
+      "anchorIds": [
+        "T2",
+        "Z1"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Không dừng ở việc không phô bày; phục hồi nghĩa thực hành công bằng theo Đại Tượng và cách đọc Chu Hy. Cách giải 裒 của Vương/Khổng lưu riêng.",
+      "anchorIds": [
+        "T2",
+        "W1",
+        "Z1",
+        "S0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original chỉ nhấn tự nhận thức và đúng mực, thiếu hanh, hữu chung, cơ chế đầy/khiêm và lòng người. Phục hồi bằng cách giữ mức thuận lợi có điều kiện, không mặc định ai cũng thành công.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T1",
+        "T5",
+        "W0",
+        "Z0",
+        "Z4"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Giữ phân biệt khiêm với tự phủ nhận; bổ sung kiêu đầy bị tổn và điều kiện giới hạn hành động ở Tứ–Ngũ.",
+      "anchorIds": [
+        "T1",
+        "J4",
+        "T6",
+        "W6",
+        "S4"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Giữ câu kết riêng của quẻ: sức mạnh sử dụng đúng mức, chia sẻ lợi ích; phù hợp Đại Tượng và Tam/Ngũ.",
+      "anchorIds": [
+        "T2",
+        "J3",
+        "T5",
+        "Z1",
+        "W6"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Tiêu đề đã giữ đúng lợi vượt khó.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "W2"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ giả định chỉ người thiếu kinh nghiệm; phục hồi khiêm khiêm, tự dưỡng và khả năng vượt đại nạn.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "W2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Original khen phẩm chất tốt nói chung; làm rõ khiêm từ bên trong được thấy ra ngoài.",
+      "anchorIds": [
+        "J2",
+        "T4",
+        "W3",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay sự tận tâm, năng lực và trao trách nhiệm không do hào nói trực tiếp bằng đức khiêm trung chính và tự biểu lộ. Giữ điều kiện trinh cát.",
+      "anchorIds": [
+        "J2",
+        "T4",
+        "W3",
+        "Z3",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Title rõ sự có công mà khiêm, đúng hào chủ.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chuyển sang nguy cơ chủ quan sau thành công, thiếu lao khiêm, vạn dân phục, hữu chung cát. Khôi phục tích cực có điều kiện; không hứa thành quả tự giữ được.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "W4",
+        "Z4",
+        "S2"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Title nêu 撝 là hành động, khác Nhị biểu lộ tự nhiên.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "S3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ ý cụ thể của original nhưng xác định Tứ ở giữa người có công và người có trách nhiệm cao hơn; giới hạn không trái lẽ, triển vọng vô bất lợi.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "W5",
+        "Z5",
+        "S3"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Title đã đúng điểm phân biệt khiêm và thụ động.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "S4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Phục hồi không giàu mà được láng giềng giúp và giới hạn đối tượng chỉnh trị; giữ nguyên lý cứng rắn có trách nhiệm, không cổ vũ cưỡng ép người bất đồng hoặc đánh phạt vô tội.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "W6",
+        "Z6",
+        "S4"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Original thiên tự xét bản thân, thiếu chí chưa đạt và giới hạn phạm vi; title mới không áp độc nhất một cách giải cổ.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "W7",
+        "Z7"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ giới hạn gần/nhỏ (Chu Hy: ấp mình; Vương/Khổng: thành ấp bên ngoài) và hàm ý chí chưa đạt; không chỉ tự vấn nội tâm, không phán cát hoặc cam kết kết quả.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "W7",
+        "Z7",
+        "S1",
+        "S5"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "謙謙, tự dưỡng bằng đặt mình thấp; vượt sông lớn cát, không giả định chưa có kinh nghiệm. Hào độc lập khác Nhị được biết tới."
+    },
+    {
+      "position": 2,
+      "observation": "鳴 từ nội tâm, trinh cát, không chạy theo danh. Hào Nhị có sự an/đúng của tâm; không đồng nghĩa Thượng có chí chưa đạt."
+    },
+    {
+      "position": 3,
+      "observation": "Có công lao và được phục, giữ khiêm đến cuối; phục hồi hữu chung cát, không biến thành lời cảnh cáo sau thành công đơn thuần."
+    },
+    {
+      "position": 4,
+      "observation": "Nhu vị trên người có công, thể hiện khiêm bằng hành vi phù hợp lẽ phải; thuận lợi có điều kiện, không đồng nghĩa né trách nhiệm."
+    },
+    {
+      "position": 5,
+      "observation": "Có quyền và sự hưởng ứng không do giàu; hành động dứt khoát nhưng đúng đối tượng, không trừng phạt vô cớ; khác Thượng quyền/tài hạn chế."
+    },
+    {
+      "position": 6,
+      "observation": "Có tiếng mà chí chưa thành; chủ động chỉnh đốn phạm vi có thể làm, không mở rộng tham vọng. Không đọc thành cát chắc chắn hoặc bắt buộc chỉ tự xét tâm."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "So đối chiếu riêng quái từ, Đại Tượng và sáu hào với J/T và các chú giải. Sửa core từ tự nhận thức sang có mà không tự chiếm công, hanh/hữu chung có điều kiện; symbolic bổ sung bồi thiếu và cân đối phần phù hợp (Chu Hy, khác W1). H1 loại giả định thiếu kinh nghiệm; H2 loại trao trách nhiệm/hám lời khen; H3 phục hồi công lao, tín nhiệm, kết tốt có điều kiện; H4 thêm vị thế và giới hạn; H5 khôi phục hữu lân không do giàu, xử lý sai phạm đúng mức; H6 làm rõ chí chưa thành và phạm vi (khác biệt nội/ngoại giữ audit). Vòng trung thành sửa H5 từ xử lý người không đồng ý thành hành vi gây hại hoặc chống quy tắc chính đáng, không coi mọi bất đồng là sai; H6 thay giới hạn 'việc của mình' bằng phạm vi có thể chịu trách nhiệm, không thu hẹp dị giải. Không có Dụng Cửu/Lục.",
+    "editorial": "L1 PASS: title/hào rõ nghĩa bằng từ thường, không cần hiểu các vị/hào. L2 PASS: 鳴, 撝, 正, 裒, cổ chế chinh phạt giữ trong research, không dồn chữ cổ/tác giả vào display. L3 PASS: core có sự hợp tác và giữ tới cuối; H2 khiêm từ lòng và được nhận ra khác H6 có tiếng/chí chưa thành; H3 có công vs H4 quyền hạn. L4 PASS: bỏ câu chung 'Thành tựu chứng minh...' ở H3; H4 bỏ liệt kê tự nhận khiêm nhưng không nghe/sửa, thay quan hệ quyền hạn; giữ 7 câu/title đúng nghĩa không sửa cho khác. L5 PASS: mỗi đoạn đứng riêng, không nhắc hào/quẻ biến hay phán đoán chắc. Đối chiếu trước/sau core, H3, H5, H6 và keep naturalImage trong review-log. Rà lại cách nói 'không nhận hết công lao về mình', 'quy tắc chính đáng' và 'phạm vi ... có thể chịu trách nhiệm' để giữ giới hạn, không biến khiêm thành tự ti hoặc thụ động."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 15,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Đọc riêng core: có mà không tự cao, tiết chế và tạo hợp tác, giữ đến cuối. Không thêm sự kiện, hào biến hay bảo đảm lợi ích."
+    },
+    {
+      "kind": "main",
+      "main": 15,
+      "changingPositions": [
+        1,
+        5
+      ],
+      "emerging": 63,
+      "observation": "Khiêm vẫn là điểm xuất phát: năng lực và vị thế phải đi với chừng mực, hòa hợp và bền bỉ. Không để quẻ xuất hiện sau hay hai hào riêng thay thế core."
+    },
+    {
+      "kind": "changing-line",
+      "main": 15,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 39,
+      "observation": "Hào 5 riêng: có sự ủng hộ không nhờ mua chuộc, nhưng còn trách nhiệm xử lý sai phạm hợp lý; không biến điều này thành kết luận rằng mọi tình huống Khiêm đều cần cứng rắn."
+    },
+    {
+      "kind": "emerging",
+      "main": 2,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 15,
+      "observation": "Đọc Khiêm ở vị trí xu hướng như góc nhìn chuyển sang giảm phô trương, cân đối điều nhiều/ít và tạo hợp tác, không khẳng định tương lai nhất định thuận lợi."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

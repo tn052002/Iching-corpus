@@ -1,0 +1,569 @@
+{
+  "number": 11,
+  "sourceFile": "11-dia-thien-thai.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch — Kinh văn, quẻ 泰",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E6%B3%B0",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở trực tiếp trang và đọc đoạn chỉ dẫn."
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch — Thoán, Đại Tượng và Tiểu Tượng, quẻ 泰",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E6%B3%B0",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở trực tiếp trang và đọc đoạn chỉ dẫn."
+    },
+    {
+      "id": "W",
+      "title": "Vương Bật chú, Khổng Dĩnh Đạt sớ — Chu Dịch Chính Nghĩa, thượng kinh, quyển 2, 泰",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E6%AD%A3%E4%B9%89/02%E6%B3%B0",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở trực tiếp trang và đọc đoạn chỉ dẫn."
+    },
+    {
+      "id": "C",
+      "title": "Trình Di — Y Xuyên Dịch Truyện, quyển 1, 泰 (Tứ Khố Toàn Thư)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E4%BC%8A%E5%B7%9D%E6%98%93%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B71",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở trực tiếp trang và đọc đoạn chỉ dẫn. Đọc từ ký hiệu quẻ đến ngay trước 否."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Hy — Chu Dịch Bản Nghĩa, quyển 1, 泰",
+      "layer": "commentary",
+      "url": "https://www.taijizhidian.com/chengxu/liushisigua/3442.html",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở trực tiếp trang và đọc đoạn chỉ dẫn. Văn bản chữ Hán, toàn mục quẻ; đối chiếu thêm bản Tứ Khố khác ở Shidianguji."
+    },
+    {
+      "id": "S",
+      "title": "Chu Hy — Biệt bản Chu Dịch Bản Nghĩa, quyển 1, mục 泰 (Tứ Khố, bản số hóa)",
+      "layer": "commentary",
+      "url": "https://www.shidianguji.com/zh/book/SK0031/chapter/1l9qjop3e0ap7",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở trực tiếp trang và đọc đoạn chỉ dẫn. OCR thiếu một số câu chú, chỉ dùng kiểm tra phần chữ còn đủ; không dùng để suy nghĩa đoạn bị khuyết."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ, 小往大來",
+      "gloss": "Cái nhỏ đi, cái lớn đến; tốt và thông. Không phải cam kết mọi điều đều được hay công thức đổi khoản nhỏ lấy khoản lớn."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Cửu, 拔茅茹",
+      "gloss": "Nhổ cỏ tranh có rễ liên lụy cả cụm; đi tới cùng những người đồng loại thì tốt."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu Nhị, 包荒; 馮河; 不遐遺; 朋亡",
+      "gloss": "Dung nạp điều hoang tạp; hình ảnh vượt sông không thuyền; không bỏ xa; không bè phái; phù hợp cách hành xử trung dung."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Cửu Tam, 無平不陂",
+      "gloss": "Đường bằng có lúc dốc, đi có lúc trở lại; giữ đúng trong khó khăn thì không lỗi, đừng lo về sự tin cậy, ăn có phúc."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục Tứ, 翩翩; 不富; 孚",
+      "gloss": "Những người gần nhau nhanh chóng cùng chuyển động; không cần giàu hay răn bảo mà tự có lòng tin. Không có lời phán cát minh thị."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục Ngũ, 帝乙歸妹",
+      "gloss": "Hình tượng Đế Ất gả người nữ trong hoàng tộc; có phúc, rất tốt. Lời cổ không xác định đầy đủ lai lịch."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Lục, 城復于隍; 勿用師; 貞吝",
+      "gloss": "Thành đổ lại hào; không dùng quân, chỉ truyền lệnh từ ấp mình, ngay cả đúng vẫn khó tránh lận trong cách giải truyền thống."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán, 天地交; 上下交; 內健外順",
+      "gloss": "Trời đất giao thông sinh trưởng, trên dưới cùng chí, trong mạnh ngoài thuận, đạo quân tử tăng và tiểu nhân giảm."
+    },
+    {
+      "id": "TA",
+      "witnessId": "T",
+      "locator": "Đại Tượng, 天地交; 財成; 輔相; 左右民",
+      "gloss": "Người cai trị tiết chế và hoàn thành quy luật trời đất, hỗ trợ điều hợp với tự nhiên nhằm giúp dân."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ Cửu, 志在外",
+      "gloss": "Chí hướng ra ngoài, tiến lên cùng người đồng chí."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Cửu Nhị, 以光大",
+      "gloss": "Dung nạp và hợp trung hành làm cho đức hạnh rộng sáng."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Cửu Tam, 天地際",
+      "gloss": "Ranh giữa trời và đất; mấu chốt chuyển từ giao sang tách."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Lục Tứ, 皆失實; 中心願",
+      "gloss": "Cùng mất chỗ vốn thích hợp, cùng hướng trở về, tin nhau vì nguyện vọng thật lòng."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Lục Ngũ, 中以行願",
+      "gloss": "Ở trung, hành theo ý nguyện đúng mực, có phúc."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng Lục, 其命亂",
+      "gloss": "Lệnh đã rối; mất sự phối hợp trên dưới khiến nền thành đổ."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Sớ quái từ và Thoán, mục 泰",
+      "gloss": "Âm lui, dương tăng; thời thông quá mức cũng dễ mất tiết độ. Trên dưới tương giao là sự hòa đồng ý chí."
+    },
+    {
+      "id": "WA",
+      "witnessId": "W",
+      "locator": "Chú/sớ Đại Tượng",
+      "gloss": "Tiết chế điều mất mức, giúp từng sự vật phát triển theo tính và điều kiện vốn phù hợp; mục tiêu là giúp nuôi dân."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Chú/sớ Sơ Cửu",
+      "gloss": "Ba hào dương cùng chí tiến ra ngoài, một hào lên các hào đồng loại theo; trên thuận ứng, không chống cản."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Chú/sớ Cửu Nhị",
+      "gloss": "Vương giải 馮河 là người liều vượt sông không thuyền, Nhị có sức dung nạp cả người ấy; không bỏ người xa, không thiên về bè, phối hợp Ngũ."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Chú/sớ Cửu Tam",
+      "gloss": "Tam ở giao giới trời đất, sắp đổi thời; ở không mất chính, động không mất ứng, giữ đúng trong khó khăn thì vô cữu; tín nghĩa tự rõ."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Chú/sớ Lục Tứ",
+      "gloss": "Ba âm muốn trở về dưới, Tứ dẫn đầu, người gần đi theo vì cùng chí không cần giàu có hoặc lời nhắc; không phán cát."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Chú/sớ Lục Ngũ",
+      "gloss": "Người nữ ở địa vị tôn quý hạ thân ứng Nhị, thuận trung, cảm và tương trợ đúng lễ; nhờ đó phúc lớn."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Chú/sớ Thượng Lục",
+      "gloss": "Đất nền không còn nâng thành, dưới không giúp trên, trên không ban xuống; không dùng quân; lệnh không còn hiệu lực ngoài phạm vi ấp, nên lận."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Quái từ, Thoán",
+      "gloss": "Dương vào trong âm ra ngoài; mạnh bên trong thuận bên ngoài. Trình giải thời Thái có mức lớn nhỏ nên không đồng nhất mọi mức độ tốt đẹp."
+    },
+    {
+      "id": "CA",
+      "witnessId": "C",
+      "locator": "Đại Tượng",
+      "gloss": "Người có trách nhiệm tạo quy củ và giúp dân vận dụng thời trời, lợi đất phù hợp để sinh dưỡng; không chỉ để tự nhiên vận động tùy ý."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Sơ Cửu",
+      "gloss": "Người có phẩm chất khi thời mở cùng đồng chí hỗ trợ nhau tiến, không phải giành phần trước cho riêng mình."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Cửu Nhị",
+      "gloss": "Bốn đức trong thời trị Thái: dung nạp, quả quyết vượt khó và sửa tệ do an nhàn, chu đáo cả việc/người xa, không vướng tư tình bè đảng."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Cửu Tam",
+      "gloss": "Lúc đang thịnh đã phải nghĩ đến nguy và làm đúng vững chắc; có thể gìn giữ sự ổn định và phúc ích, không cần lo quá mức về điều đã kỳ vọng."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Lục Tứ",
+      "gloss": "Quá giữa thời Thái, ba âm muốn đi xuống nhanh, cùng chí nên tự tin nhau không cần tiền và lời răn; chuyển vận đã hiện rõ; tác giả nhấn đạo phản phục."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Lục Ngũ",
+      "gloss": "Trình không xác định chắc Đế Ất là ai, giải hình tượng hạ tôn để thuận người hiền, Ngũ tín nhiệm và dùng năng lực Nhị; lợi ích lớn của việc trị Thái."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Thượng Lục",
+      "gloss": "Thành xây từ đất hào rồi đất đổ trả lại hào; người xa lòng, dùng quân sẽ loạn; chỉ còn bắt đầu từ người gần; dù lệnh đúng vẫn lận vì quá muộn, không phải tất cả lỗi do lệnh."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Quái từ",
+      "gloss": "Thái là thông; nhỏ là âm và lớn là dương, Khôn ra ngoài Càn vào trong; kết quả tốt thuận gắn phẩm chất cứng mạnh, có thêm cách giải biến từ Quy Muội."
+    },
+    {
+      "id": "ZA",
+      "witnessId": "Z",
+      "locator": "Đại Tượng",
+      "gloss": "Tài thành là hạn chế điều quá, phụ tướng là bổ trợ điều thiếu."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Sơ Cửu",
+      "gloss": "Ba dương ở dưới liên kết mà tiến; có phương diện phẩm chất dương cương của người hành động; đi có lợi."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Cửu Nhị",
+      "gloss": "Quyết đoán mạnh mẽ đi cùng khả năng dung nạp, không bỏ xa và không thiên thân bè; Nhị có ứng Ngũ."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Cửu Tam",
+      "gloss": "Thái gần cực Bĩ sắp đến; giữ đúng lúc khó là điều kiện không lỗi và có phúc. 孚 là điều tin/kỳ vọng."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Lục Tứ",
+      "gloss": "Ba âm cùng trở xuống, không đợi giàu hay mệnh lệnh; Chu Hy cảnh giác sự kết bè của tiểu nhân làm hại chính đạo, chứ không xem đây là lời ca ngợi mọi đoàn kết."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Lục Ngũ",
+      "gloss": "Mềm, ở trung, ở địa vị cao mà khiêm nhường, ứng Nhị; Chu xem Đế Ất từng gặp hào này khi gả người nữ; đó là cách hiểu của nhà chú giải, không là sự kiện sử học đã xác minh."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Thượng Lục",
+      "gloss": "Thái cực chuyển Bĩ, không tranh bằng sức, chỉ có thể tự giữ; ngay cả chính cũng không tránh lận, truyền lệnh nhằm sửa sự rối loạn."
+    },
+    {
+      "id": "S0",
+      "witnessId": "S",
+      "locator": "Mục 泰, quái từ, Lục Ngũ, Thượng Lục",
+      "gloss": "Phần OCR còn đọc được xác nhận cách hiểu thông, ở vị tôn mà hạ ứng, không tranh bằng sức và lận dù đúng; không dùng đoạn OCR mất lời."
+    }
+  ],
+  "meaning": {
+    "nature": "Kinh gọi Thái là thời nhỏ đi lớn đến, cát hanh. Thoán triển khai hai mặt: tương giao khiến vạn vật và trên dưới thông suốt; đạo quân tử tăng, tiểu nhân giảm. Không phải lợi tài chính hay trạng thái hòa bình do bỏ qua khác biệt. Đại Tượng chuyển sang trách nhiệm chủ động chăm lo và điều tiết.",
+    "movement": "Càn dưới, Khôn trên: thiên khí xuống và địa khí lên trong chú giải, giao nhau; nội kiện ngoại thuận, tiến có đón nhận. Trình và Chu đọc dương vào/âm ra; đây là cấu trúc tượng trưng, không đồng nhất âm với điều xấu trong mọi quẻ. Thuận lợi đòi đức và việc đúng, không phải càng thông càng tốt. Đại Tượng tài thành/phụ tướng: hạn chế quá mức, bù thiếu, hỗ trợ người dân theo điều kiện tự nhiên. Sang quá trung, quá trình giao thông có thể tan; thành mất nền là mất nâng đỡ hai chiều.",
+    "timeAndPosition": "Ba dương dưới cùng chí, Sơ khởi tiến có người theo; Nhị ở trung, cương ở vị nhu, ứng Ngũ nhu trung ở vị tôn: bổ sung năng lực bằng sự tín nhiệm, không thiên riêng. Tam tại giao giới, điều đang bằng có thể dốc; Tứ đầu thượng thể đã quá trung, âm đồng loại muốn trở về, nên sự đồng lòng không hẳn giữ Thái. Ngũ ở trung của thượng thể vẫn là chủ Thái, giải riêng điều tạo phúc chứ không đồng nhất với nhóm âm theo nghĩa đạo đức của Tứ. Thượng ở cực đề cập thành đổ và lệnh rối, không phải giai đoạn tất yếu của mỗi câu hỏi.",
+    "limits": "Quái từ cát hanh, không ghi nguyên hanh lợi trinh, không thêm lời phán cho mọi hào. Sơ chinh cát; Nhị phù hợp trung hành nhờ các phẩm chất; Tam gian trinh mới vô cữu và có phúc, không bảo đảm giữ thịnh; Tứ không có phán cát hung trực tiếp, Chu cảnh giác liên kết hại chính đạo; Ngũ nguyên cát trong hình tượng kết duyên/phẩm chất; Thượng cấm dùng sư, thu về ấp và dù giữ chính vẫn lận theo Trình/Chu. Không đổi lận thành đại hung, không cam kết cứu vãn.",
+    "uncertainty": "小/大: truyền thống âm/dương, Trình còn diễn nghĩa theo trật tự người trên/dưới và quân tử/tiểu nhân; không áp thành giới tính hay khoản tiền nhỏ/lớn. 馮河: Vương/Khổng nhấn dung nạp người liều qua sông, Trình/Chu nhấn dũng quyết cải tệ cùng bao dung; chọn kết hợp phẩm chất dung người và quyết đoán, không cổ vũ hành vi mạo hiểm. 尚/中行: Vương coi phối với Ngũ, Trình/Chu nhấn hợp cách hành xử trung dung và kết nối Nhị–Ngũ. 孚 tại Tam: Vương tín nghĩa đã rõ, Chu điều kỳ vọng đáng tin, Trình bảo toàn điều cầu; giữ lòng tin đi cùng cách sống đúng, không bảo đảm quyền lợi. Lục Tứ: Vương/Trình nhấn sự tự nguyện cùng chuyển về dưới và chuyển vận; Chu bổ sung nhắc tiểu nhân kết bè, văn hiển thị giữ cảnh giác về mục đích mà không mặc định người hợp tác xấu. Lục Ngũ: Trình không xác định chắc Đế Ất là ai; Chu nêu truyền thống từng được hào khi gả, chỉ là cách đọc chú giải. Hình tượng hạ tôn không phải yêu cầu phục tùng theo giới. Thượng 自邑告命: Vương lệnh không hiệu lực, Trình khởi từ gần nhưng quá muộn, Chu tự giữ rồi sửa rối; đều không dùng lực, ngay cả phù hợp cũng khó tránh lận. 財/裁 là gloss của Chu, không sửa chữ nguồn. Bản số hóa S có đoạn OCR mất chữ; bản Chu trực tiếp Z đủ phần chú, không phục nguyên OCR từ trí nhớ."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "rewrite",
+      "reason": "Tên cũ giữ hình tượng nhưng không nói ngay cơ chế người trên dưới đồng chí; tên mới chuyển Thoán thành tiếng Việt dễ hiểu.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "W0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Giữ hình ảnh vị trí trời đất đúng cấu trúc quẻ, câu ngắn; trường biểu tượng ngay sau giải sự giao hòa.",
+      "anchorIds": [
+        "TA",
+        "T0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "keep",
+      "reason": "Giữ nguyên: giao hòa và nâng đỡ, diễn đạt trực tiếp phối hợp từ Thoán, không thu hẹp nghĩa vào các lĩnh vực.",
+      "anchorIds": [
+        "T0",
+        "C0",
+        "CA"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Cũ thiên về quản lý nguồn lực và kết quả, thiếu tiểu vãng đại lai, đồng chí và nội kiện ngoại thuận. Khôi phục chiều tăng của điều đúng và giảm tư lợi, thuận lợi do hai phía tương giao, không phải bảo đảm thành công.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "W0",
+        "C0",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Thay ví dụ gia đình/tổ chức chung bằng mất tiết độ khi quá thông và nguy cơ mất dựa nhau khi chuyển vận; không biến thời Thái thành thời xấu ngay.",
+      "anchorIds": [
+        "W0",
+        "WA",
+        "C2",
+        "J3",
+        "J6",
+        "W6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Câu cũ nói khác biệt và trật tự nhưng lặp symbolic. Nêu hành động đặc thù từ Đại Tượng: tiết chế quá, bổ phần thiếu, giúp dân/lợi ích chung.",
+      "anchorIds": [
+        "TA",
+        "WA",
+        "CA",
+        "ZA"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Giữ nguyên tiêu đề: cùng loại tiến có lợi, hàm ý chinh cát.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục ảnh rễ kéo nhau và thời đón nhận; bỏ hứa hẹn chung chung trưởng thành. Giữ cùng người có chí và phẩm chất tốt theo Trình.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "C1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Thay chữ trung đạo trừu tượng bằng ba phẩm chất cần nhận ra ngay; quyết đoán và không thiên vị không phải phụ chú.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "C2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ có dung nạp và can đảm nhưng bỏ hẳn bất hà di. Bổ sung không bỏ người/việc xa, dám sửa tệ; dung người không đồng nghĩa dung sai, không cổ vũ liều qua sông.",
+      "anchorIds": [
+        "J2",
+        "W2",
+        "C2",
+        "Z2",
+        "T2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ nguyên: thịnh có giới hạn, đúng đi trở về và đường bằng thành dốc.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục điều kiện gian trinh vô cữu và lòng tin/phúc ích đã mất trong bản cũ. Nêu chuẩn bị lúc còn thuận lợi, giữ đúng; không phán bảo toàn thịnh vô điều kiện.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "C3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Cũ gọi gần gũi với hàm ý tích cực; giữ đồng lòng thật nhưng đặt trong thế đã quá trung và chiều chuyển động cần xét.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "C4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục tự nguyện không vì giàu hoặc mệnh lệnh, nhưng đồng minh đồng chí chưa chắc phục vụ điều đúng; diễn đạt sự mở của Kinh và cảnh báo Chu thay vì mặc định mọi liên kết cát.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "C4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Giữ nguyên tiêu đề: hạ tôn để hòa hợp, trung ứng và thuận nguyện.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục hình tượng kết duyên, người ở vị cao hạ mình và tín nhiệm năng lực của người ứng; có lợi ích lớn theo nguyên cát, không biến lễ hôn nhân cổ thành quy tắc giới.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "C5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Thay chữ hanh thông bằng tình thế mất nền ổn định, sát thành trở về hào.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Cũ nói suy yếu và thu hẹp nhưng nhẹ nghĩa cấm dùng sư, không có ảnh thành đổ hay trinh lận. Nêu không cưỡng ép, sửa từ phạm vi gần và ngay cả đúng vẫn khó xử, không hứa dựng lại trật tự thành công.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "C6",
+        "Z6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Nhổ cỏ/rễ liên lụy: hành động có người cùng chí theo, trong thời thuận là tốt; khác Tứ đồng lòng khi thế đang chuyển."
+    },
+    {
+      "position": 2,
+      "observation": "Giữ cả bốn mặt: dung người/việc chưa tốt, quyết đoán sửa tệ, không bỏ phía xa, không thiên thân; không khuyến khích liều lĩnh."
+    },
+    {
+      "position": 3,
+      "observation": "Đường bằng đổi dốc/đi rồi trở lại; gian trinh là điều kiện tránh lỗi và có phúc, lòng tin không biến thành chắc chắn."
+    },
+    {
+      "position": 4,
+      "observation": "Không giàu, không nhắc mà cùng tin; chuyển về dưới ở quá trung, tính chất việc liên kết cần xét. Không thêm cát/hung."
+    },
+    {
+      "position": 5,
+      "observation": "Hạ khoảng cách địa vị, tin và trao việc người có tài, đúng mực và tự nguyện; nguyên cát, khác việc tìm đồng loại của Sơ/Tứ."
+    },
+    {
+      "position": 6,
+      "observation": "Mất nâng đỡ nền nên thành đổ; không dùng sức, chỉ còn phạm vi gần; trinh lận vẫn còn, không luận thành vô cữu hay đại hung."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu từng trường với Kinh/Truyện và Vương–Khổng, Trình, Chu. Sửa core từ thông thuận do phối hợp chung chung thành tiểu vãng đại lai, đồng chí, nội vững ngoại cởi mở; wisdom có hành động tiết quá bù thiếu. Hào Nhị phục hồi không bỏ người/việc xa, kết hợp dung nạp/kiên quyết không thiên vị. Tứ ban đầu dễ đọc như lời ca ngợi đoàn kết; chỉnh thành sự tự nguyện khi thế đổi chiều và xét hướng, không phán hung tất yếu. Tam và Thượng khôi phục điều kiện khác nhau: giữ đúng có thể vô cữu/hưởng phúc, còn ở cực dù đúng vẫn lận. Giữ hình tượng hôn nhân Ngũ nhưng không đưa nghĩa lệ thuộc giới; tách các dị giải vào meaning.uncertainty. Sáu hào độc lập, không ép thành tiến trình.",
+    "editorial": "L1 PASS: title nói trên dưới đồng lòng, Nhị bỏ trung đạo bằng phẩm chất rõ; Tứ diễn đạt vấn đề trong một câu hỏi rõ nghĩa. L2 PASS: không dẫn nhà chú giải, lời Hán, phân tích hào/quái ở các trường biên tập; giữ trời đất, rễ cỏ, kết duyên, thành đổ vì phục vụ nghĩa. L3 PASS: core không phải chỉ hợp tác, còn giảm tư lợi; wisdom giảm quá/bù thiếu; Tam điều kiện vô cữu và Thượng lận dù chính, đối chiếu J3/J6; Tứ không phải Sơ. L4 PASS: giữ các title ngắn đã đạt, bỏ ví dụ chuyên ngành/khẩu hiệu, diễn đạt điều tiết trực tiếp. L5 PASS: từng hào có tình thế và hàm ý riêng; static/main/emerging không lẫn kết luận của quẻ khác. Ví dụ field path: editorial.coreMeaning chuyển liệt kê tập thể/gia đình/công việc sang cơ chế đặc thù; lineReadings.3.interpretation đổi gần gũi tự nhiên thành tự nguyện nhưng xét hướng; editorial.distilledWisdom đổi trật tự tốt đẹp chung thành tiết quá, nâng phần thiếu và lợi ích chung. Đọc bằng mắt từng trường trong ngữ cảnh và độc lập; không thể xác minh đọc thành tiếng bằng audio. Lượt đọc lại sửa thật ba đoạn: Nhị từ 'dung nạp những điều chưa hoàn thiện' sang dung người còn thiếu sót, nhưng quyết đoán sửa trở ngại; Tam từ 'lo lắng về lòng tin ấy' sang không quá lo người khác không tin mình khi vẫn hành xử đáng tin; Thượng từ 'đổ trở lại hào' và 'lập lại trật tự' sang sạt xuống con hào bên dưới và sửa việc trong phạm vi còn chăm lo để không tạo kỳ vọng phục hồi. Đối chiếu lại J2/W2/C2, J3/W3/Z3, J6/C6/Z6."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 11,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Đọc core của Thái: trên dưới đồng chí, thuận lợi do điều đúng có chỗ phát triển; shadow và wisdom điều tiết quá thiếu. Không chèn hào Tam/Tứ/Thượng như dự báo tất yếu hay nói sẽ sang Bĩ."
+    },
+    {
+      "kind": "main",
+      "main": 11,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 32,
+      "observation": "111000 đảo 1,4 = 011100 (Hằng). Nội dung core Thái vẫn là cơ chế tương giao hiện tại, độc lập với tên Hằng; không cho rằng mọi đồng thuận sẽ bền lâu. Không thêm luận tổng hợp."
+    },
+    {
+      "kind": "changing-line",
+      "main": 11,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 34,
+      "observation": "111000 đảo 4 = 111100 (Đại Tráng). Lục Tứ đọc riêng: nhóm người tự nguyện đi cùng trong thời chuyển, xét mục đích; không lấy phán của Đại Tráng về sức mạnh thay cho hào Tứ, không biến cảnh báo thành hung chắc chắn."
+    },
+    {
+      "kind": "emerging",
+      "main": 19,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 11,
+      "observation": "Lâm 110000 đảo 3 = 111000 (Thái). Thái đọc như hướng có cơ hội mở giao thông, trên dưới phối hợp khi điều kiện và phẩm chất phù hợp; không bảo đảm cuối cùng thuận lợi, không trộn sáu hào của Thái vào quẻ Lâm."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

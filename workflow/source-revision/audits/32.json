@@ -1,0 +1,601 @@
+{
+  "number": 32,
+  "sourceFile": "32-loi-phong-hang.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 恒 · 易經",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/恒",
+      "accessed": "2026-12-21 — trực tiếp mở và đọc đoạn quẻ 恆 trên Wikisource, Hán văn; không dùng bản dịch hiện đại."
+    },
+    {
+      "id": "Z",
+      "title": "周易 · 恒 · 彖、象",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/恒",
+      "accessed": "2026-12-21 — trực tiếp mở và đọc đoạn quẻ 恆 trên Wikisource, Hán văn; không dùng bản dịch hiện đại."
+    },
+    {
+      "id": "WK",
+      "title": "周易正義/04恆 · Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/04恆",
+      "accessed": "2026-12-21 — trực tiếp mở và đọc đoạn quẻ 恆 trên Wikisource, Hán văn; không dùng bản dịch hiện đại."
+    },
+    {
+      "id": "ZHU",
+      "title": "朱熹 · 周易本義（四庫全書本）卷2 · 恆",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義_(四庫全書本)/卷2",
+      "accessed": "2026-12-21 — trực tiếp mở và đọc đoạn quẻ 恆 trên Wikisource, Hán văn; không dùng bản dịch hiện đại."
+    },
+    {
+      "id": "CHENG",
+      "title": "程頤 · 易傳, phần 傳 trong 周易傳義附録（四庫全書本）卷06 · 恆",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義附録_(四庫全書本)/卷06",
+      "accessed": "2026-12-21 — trực tiếp mở và đọc đoạn quẻ 恆 trên Wikisource, Hán văn; không dùng bản dịch hiện đại."
+    },
+    {
+      "id": "ZHANG",
+      "title": "張載 · 橫渠易說（張載集本）下經 · 恆",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/橫渠易說_(張載集本)/下經",
+      "accessed": "2026-12-21 — trực tiếp mở và đọc đoạn quẻ 恆 trên Wikisource, Hán văn; không dùng bản dịch hiện đại."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ",
+      "gloss": "Hanh thông, không lỗi, có lợi khi giữ điều đúng; thuận lợi khi có việc để tiến hành. Không chỉ nói về việc giữ lâu."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Thoán mở đầu",
+      "gloss": "Hằng là lâu bền; cứng mềm, sấm gió phối hợp, thuận mà động, các hào tương ứng; việc bền có tính tương hỗ."
+    },
+    {
+      "id": "ZT1",
+      "witnessId": "Z",
+      "locator": "Thoán, 久于其道",
+      "gloss": "Lâu bền trong chính đạo là căn cứ cho hanh thông và không lỗi; trời đất vận hành liên tục."
+    },
+    {
+      "id": "ZT2",
+      "witnessId": "Z",
+      "locator": "Thoán, 終則有始",
+      "gloss": "Kết thúc rồi lại bắt đầu; mặt trời mặt trăng và sự chuyển mùa minh họa chu kỳ vận hành tạo thành lâu bền; người có đạo giữ đường đúng."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng",
+      "gloss": "Sấm gió; người quân tử đứng vững, không đổi phương hướng đúng."
+    },
+    {
+      "id": "WK0",
+      "witnessId": "WK",
+      "locator": "Sớ quái từ, Chú 利有攸往",
+      "gloss": "Muốn lâu bền phải biến thông theo thời; đạt điều đáng duy trì rồi mới có thể tiến không trái hướng. Sớ chọn cách tính ba việc của Chử thị."
+    },
+    {
+      "id": "WKI",
+      "witnessId": "WK",
+      "locator": "Thoán 雷風相與; Đại Tượng",
+      "gloss": "Sấm gió tương trợ và hoàn thành lẫn nhau; phương là đạo, giữ phương không phải ngưng vận động."
+    },
+    {
+      "id": "C0",
+      "witnessId": "CHENG",
+      "locator": "傳 Thoán, 終則有始",
+      "gloss": "Không có vật bất động mà lâu bền; đổi theo thời chính là thường đạo, cảnh báo sự câu nệ vào cái thường."
+    },
+    {
+      "id": "U0",
+      "witnessId": "ZHU",
+      "locator": "Bản Nghĩa quái từ, Thoán và Đại Tượng",
+      "gloss": "Lâu mà không đúng không phải lâu trong đạo; động tĩnh nối tiếp tuần hoàn, tĩnh làm chủ; cũng nêu cách đọc quẻ biến từ Phong là một cách có thể."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ lục · Hào từ",
+      "gloss": "Đòi hỏi quá sâu ở buổi đầu hoặc với người chưa đáp ứng được, dù kiên trì với đòi hỏi ấy vẫn bất lợi, hung, không có lợi."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Sơ lục · Tiểu Tượng",
+      "gloss": "Nguy vì vừa bắt đầu đã tìm sự sâu xa."
+    },
+    {
+      "id": "W1",
+      "witnessId": "WK",
+      "locator": "Sơ lục · Chú/Sớ",
+      "gloss": "Ở đáy quẻ, muốn tìm đến tận cùng ngay; sự đòi hỏi quá mức làm đối tượng không chịu nổi."
+    },
+    {
+      "id": "U1",
+      "witnessId": "ZHU",
+      "locator": "Sơ lục · Bản Nghĩa",
+      "gloss": "Tương ứng Sơ–Tứ không bảo đảm có thể yêu cầu sâu ngay; Tứ hướng lên, các hào giữa ngăn cách; dù cho là đúng vẫn hung."
+    },
+    {
+      "id": "C1",
+      "witnessId": "CHENG",
+      "locator": "Sơ lục · 傳",
+      "gloss": "Biết điều thường nhưng không biết cân nhắc thế, đòi hỏi quá sâu người phía trên; cố giữ lối ấy là bất lợi."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu nhị · Hào từ",
+      "gloss": "Điều đáng hối tiếc mất đi."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Cửu nhị · Tiểu Tượng",
+      "gloss": "Có thể giữ sự trung hòa, đúng mức lâu dài."
+    },
+    {
+      "id": "W2",
+      "witnessId": "WK",
+      "locator": "Cửu nhị · Chú/Sớ",
+      "gloss": "Dương ở vị âm vốn có điều đáng hối, song ở giữa mà giữ được lâu nên hóa giải."
+    },
+    {
+      "id": "U2",
+      "witnessId": "ZHU",
+      "locator": "Cửu nhị · Bản Nghĩa",
+      "gloss": "Cùng một phân biệt giữa vị không đúng và giữ được sự vừa phải lâu dài."
+    },
+    {
+      "id": "C2",
+      "witnessId": "CHENG",
+      "locator": "Cửu nhị · 傳",
+      "gloss": "Cửu nhị và lục ngũ đều ở giữa, ứng nhau; sự đúng mức có giá trị hơn chỉ xét hình thức vị trí."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Cửu tam · Hào từ",
+      "gloss": "Không bền trong phẩm chất, có thể gặp điều nhục nhã; 貞吝 cảnh báo hệ quả dù đúng hay cứ giữ cách ấy."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Cửu tam · Tiểu Tượng",
+      "gloss": "Người không có phẩm chất nhất quán không có chỗ được dung nhận."
+    },
+    {
+      "id": "W3",
+      "witnessId": "WK",
+      "locator": "Cửu tam · Chú/Sớ",
+      "gloss": "Hành vi tự mâu thuẫn, chí không ổn định; gặp sự khinh chê, không được người khác dung nạp."
+    },
+    {
+      "id": "U3",
+      "witnessId": "ZHU",
+      "locator": "Cửu tam · Bản Nghĩa",
+      "gloss": "Tuy ở vị đúng nhưng quá cứng, không ở giữa và hướng lên hào Thượng; ngay cả đúng mà không bền vẫn đáng xấu hổ; hoặc không rõ ai mang nhục tới."
+    },
+    {
+      "id": "C3",
+      "witnessId": "CHENG",
+      "locator": "Cửu tam · 傳",
+      "gloss": "Tam ở chỗ vốn thích hợp mà chí chạy theo Thượng, không bền tại chỗ đáng giữ; kiên trì ở chính sự không nhất quán là đáng hổ thẹn."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Cửu tứ · Hào từ",
+      "gloss": "Đi săn mà không được thú; không có kết quả."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Cửu tứ · Tiểu Tượng",
+      "gloss": "Lâu ở nơi không phù hợp, sao có thể bắt được thú."
+    },
+    {
+      "id": "W4",
+      "witnessId": "WK",
+      "locator": "Cửu tứ · Chú/Sớ",
+      "gloss": "Lấy săn bắn ví công việc; lâu ở sai vị nên lao lực vô công."
+    },
+    {
+      "id": "U4",
+      "witnessId": "ZHU",
+      "locator": "Cửu tứ · Bản Nghĩa",
+      "gloss": "Dương ở vị âm, lâu sai vị; điều cầu tìm không đạt."
+    },
+    {
+      "id": "C4",
+      "witnessId": "CHENG",
+      "locator": "Cửu tứ · 傳",
+      "gloss": "Việc hợp đạo lâu mới có công; ở nơi không thích hợp thì lâu cũng vô ích."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục ngũ · Hào từ",
+      "gloss": "Giữ phẩm chất, bền chí: trong phân vai cổ, phụ nữ lành, phu tử hung; hai hệ quả đối lập."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Lục ngũ · Tiểu Tượng",
+      "gloss": "Theo một người đến cùng đối lập với trách nhiệm tự phân định điều đúng; Truyện trình bày bằng vai trò giới tính cổ."
+    },
+    {
+      "id": "W5",
+      "witnessId": "WK",
+      "locator": "Lục ngũ · Chú/Sớ",
+      "gloss": "Ở vị chủ quẻ mà chỉ gắn với Nhị, chỉ biết theo thay vì tự quyết sự việc phù hợp; đó là lý do khác biệt giữa hai vai cổ."
+    },
+    {
+      "id": "U5",
+      "witnessId": "ZHU",
+      "locator": "Lục ngũ · Bản Nghĩa",
+      "gloss": "Nhu trung ứng cương trung, sự cố định có thể hợp vai trò được văn bản quy ước nhưng không hợp vai trò người phải quyết định."
+    },
+    {
+      "id": "C5",
+      "witnessId": "CHENG",
+      "locator": "Lục ngũ · 傳",
+      "gloss": "Trình Di nêu rõ lãnh đạo ở vị Ngũ không thể lấy thuận theo làm thường; nghĩa trách nhiệm quyết định là lý do phân biệt, không phải chỉ xét sự bền."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng lục · Hào từ",
+      "gloss": "Xáo động không ngừng làm thành cái thường, hung; dị bản 震/振."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Thượng lục · Tiểu Tượng",
+      "gloss": "Xáo động ở trên, không tạo được công lớn."
+    },
+    {
+      "id": "W6",
+      "witnessId": "WK",
+      "locator": "Thượng lục · Chú/Sớ",
+      "gloss": "Ở đỉnh và cực động; người ở trên đáng giữ sự điềm tĩnh để làm chủ vận động; lấy xáo động làm thường thì vô ích."
+    },
+    {
+      "id": "U6",
+      "witnessId": "ZHU",
+      "locator": "Thượng lục · Bản Nghĩa",
+      "gloss": "Vận động quá nhanh và quá mức, không giữ chắc điều đáng giữ, ở chỗ không an; hung."
+    },
+    {
+      "id": "C6",
+      "witnessId": "CHENG",
+      "locator": "Thượng lục · 傳",
+      "gloss": "Động không tiết chế ở vị trên, không tạo nên thành quả; khác với biến thông có phương hướng."
+    },
+    {
+      "id": "T1",
+      "witnessId": "ZHANG",
+      "locator": "Lời giải Sơ lục",
+      "gloss": "Giao tiếp đúng mức, về lâu dần mới thành; yêu cầu quá sâu với quan hệ tương ứng không thích hợp."
+    },
+    {
+      "id": "T3",
+      "witnessId": "ZHANG",
+      "locator": "Lời giải Cửu tam",
+      "gloss": "Giữ nhất quán phẩm chất là cơ sở được dung nhận; ghi biến thể câu giải về 貞吝."
+    },
+    {
+      "id": "T4",
+      "witnessId": "ZHANG",
+      "locator": "Lời giải Cửu tứ",
+      "gloss": "Săn đúng thời mới có khả năng được thú; ở sai vị lâu khó có công."
+    },
+    {
+      "id": "C0b",
+      "witnessId": "CHENG",
+      "locator": "Phụ lục Chu thị tại 終則有始",
+      "gloss": "Phân biệt Trình Di nhấn mạnh biến rồi mới thường và Chu Hy nhấn mạnh cái thường làm cơ sở cho biến; đoạn phụ lục ghi rõ khác biệt trọng tâm."
+    }
+  ],
+  "meaning": {
+    "nature": "Hằng là lâu bền của điều đáng giữ, không đồng nhất với bất biến hình thức, không phải cứ kéo dài là cát. Quái từ cho thấy khả năng hanh thông/vô cữu, lợi trinh và lợi có việc đi; Chu Hy ràng vào đạo đúng, Vương–Khổng biến thông đúng thời. Ấn tượng sấm gió cùng hỗ trợ nhau, bền chí và tương trợ, không phải chỉ cố gắng riêng lẻ.",
+    "movement": "Thoán có bốn căn cứ: Chấn cương trên, Tốn nhu dưới; sấm gió tương trợ; thuận rồi động; toàn bộ ba cặp âm dương tương ứng. Hết rồi lại bắt đầu như ngày tháng và bốn mùa; không cứng nhắc đứng yên cũng không lấy náo động làm thường. Đại Tượng giữ phương đúng qua biến thiên. Trình Di nhấn biến thông; Chu Hy nhấn tĩnh làm chủ và nguyên lý đúng làm gốc. Không suy ra mọi thay đổi đều tốt.",
+    "timeAndPosition": "Sơ (âm, vị dương) thấp và mới, tương ứng Tứ nhưng chưa thể đòi sâu; Nhị dương vị âm mà trung, ứng Ngũ nên tiêu hối; Tam dương vị dương mà quá cương không trung, chạy theo Thượng nên phẩm chất bất ổn; Tứ dương vị âm, dù lâu sai chỗ vẫn vô công; Ngũ âm trung ở vị trách nhiệm cao, gắn Nhị, ổn định trong việc theo nhưng không đủ cho trách nhiệm tự quyết; Thượng âm ở cực Chấn, động quá mức ở trên. Cả ba cặp Sơ–Tứ, Nhị–Ngũ, Tam–Thượng tương ứng nhưng không tự bảo đảm kết quả tốt; sáu tình thế không phải đường tiến tất định.",
+    "limits": "Hanh, vô cữu, lợi trinh và lợi hữu du vãng có điều kiện; Sơ hung và vô du lợi dù cho là đúng; Nhị hối vong chứ không phải đại cát; Tam có thể bị nhục và trinh lận; Tứ cụ thể không thu hoạch chứ không phán hung; Ngũ phân biệt cát và hung theo vai trò với đối lập rõ ràng; Thượng hung và đại vô công. Hào Ngũ lấy trách nhiệm theo cam kết vs tự định nghĩa vụ làm hàm ý ứng dụng, không biến chuẩn giới tính của xã hội cổ thành quy tắc phổ quát.",
+    "uncertainty": "Bản Kinh Wikisource ghi 震 một bản là 振 ở Thượng; Chính Nghĩa và Bản Nghĩa dùng 振, giải động nhanh/quá mức. Thoán 剛上柔下 có cách giải hai quái trực tiếp hoặc cách biến từ Phong được Chu Hy ghi như khả năng khác. Vương–Khổng đọc 三事 và Sơ tìm sâu theo vị trí; Trình/Chu nhấn đòi hỏi phía ứng Tứ và độ thế. Tam 或: Vương–Khổng nhấn nhục tới nhiều mặt; Trình Di nói khi có lúc tới, Chu Hy nói không rõ nguồn người đem nhục; 貞吝 Trình Di đọc cố chấp trong bất hằng, Chu Hy dù chính vị mà không hằng; chung cảnh báo thiếu nhất quán. Ngũ là lời cổ phân theo phụ nhân/phu tử, Chu thị phụ lục còn phân tượng với chiêm, không mặc định cả hai xảy ra; bản hiện đại không xóa sự đối lập hệ quả nhưng không tái khẳng định vai giới cổ. Thượng kết quả xấu của xáo động, không phải mọi vận động. Không gán lời phán chắc chắn."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Giữ thông điệp dễ hiểu đã phân biệt phương hướng bền với biến đổi.",
+      "anchorIds": [
+        "ZT1",
+        "ZT2",
+        "ZI",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Ảnh sấm gió chuyển động liên tục phù hợp Đại Tượng và Thoán, không thêm biểu tượng tùy tiện.",
+      "anchorIds": [
+        "ZI",
+        "Z0",
+        "WKI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Thay phần lặp naturalImage bằng cơ chế tương trợ, chu kỳ bốn mùa và phương hướng; giữ vận động có trật tự.",
+      "anchorIds": [
+        "Z0",
+        "ZT2",
+        "ZI",
+        "WKI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "revise",
+      "reason": "Bổ sung đủ lợi trinh, hanh/vô cữu có điều kiện và lợi đi tiếp; cụ thể hóa sự phối hợp và thay đổi đúng thời, không chỉ nỗ lực.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "ZT1",
+        "ZT2",
+        "WK0",
+        "C0",
+        "U0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Đưa nguy cơ riêng từ Sơ/Tứ/Thượng vào thay vì chỉ nói chung đổi hình thức.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "J4",
+        "Z4",
+        "J6",
+        "Z6",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Giữ cách nói tự nhiên về giá trị sống qua thay đổi; phù hợp không đổi phương mà đổi theo thời.",
+      "anchorIds": [
+        "ZI",
+        "ZT2",
+        "C0",
+        "U0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Tiêu đề nêu đúng thời điểm đầu, không đòi hỏi lâu bền sớm.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "U1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "revise",
+      "reason": "Giữ ví dụ quan hệ, bổ sung đòi hỏi đáp lại quá sâu và nguy cơ kể cả khi mong muốn chính đáng; không biến thành chỉ lời tập luyện.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "U1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "revise",
+      "reason": "Đổi trung đạo thành đúng mực; giữ tiêu hối thay vì hứa thành công.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "U2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "revise",
+      "reason": "Thêm tình thế có điều đáng hối và điều kiện duy trì vừa phải hóa giải, tránh diễn giải mọi biến đổi như tốt.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "U2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề tự nhiên thể hiện mất tín nhiệm của bất hằng.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "U3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "revise",
+      "reason": "Bổ sung bị chê trách/mất mặt, dù ban đầu có ý định đúng, phù hợp cả cách đọc trinh lận của Chu/Trình.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "U3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ nhận định nỗ lực sai hướng không có kết quả.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "U4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "revise",
+      "reason": "Giữ ảnh săn không thú và vị trí/hoàn cảnh không hợp, thay vì thu hẹp thành kỹ thuật làm việc sai.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "U4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề về vai trò, phù hợp khác biệt hai tình thế.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "U5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "revise",
+      "reason": "Bỏ ghi chú biên tập và lời khuyên giới tính; nêu trung thành có ích nhưng chỉ biết theo khi có trách nhiệm tự phân định là nguy hại, giữ hai hệ quả gốc.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "U5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "revise",
+      "reason": "Làm rõ xáo động thường trực thay cho tâm trạng bất an chưa có căn cứ.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "U6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "revise",
+      "reason": "Nhấn mạnh cực động, không thành công và hệ quả nặng hơn ở vị trách nhiệm, không phủ định biến thông đúng lúc.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "U6",
+        "C6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Mới bắt đầu, đòi sự tin cậy sâu/đáp ứng quá mức; dù ý chính đáng vẫn có nguy cơ, không phải chỉ thiếu thời gian."
+    },
+    {
+      "position": 2,
+      "observation": "Vị chưa hợp có thể sinh hối; giữ vừa phải lâu giải hối, không hứa phần thưởng."
+    },
+    {
+      "position": 3,
+      "observation": "Đức hạnh/lời cam kết thay đổi khiến không được dung nhận và có thể chịu nhục; khác Tứ vô công và Thượng xáo động."
+    },
+    {
+      "position": 4,
+      "observation": "Săn mãi không thú, không đúng nơi/thế, lâu vô hiệu; không đồng nhất với mất uy tín của Tam."
+    },
+    {
+      "position": 5,
+      "observation": "Cam kết trung thành và trách nhiệm tự quyết không giống nhau; dù bền chí, phục tùng trong vai cần tự định có thể nghiêm trọng; không phân phẩm chất theo giới."
+    },
+    {
+      "position": 6,
+      "observation": "Ở cực động và vị trên, xáo động thường trực không tạo được công, hung; khác thích ứng có phương hướng của cả quẻ."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Vòng 1: kiểm từng câu với Kinh/Truyện/chú giải. So original, core thiếu bốn ý quái từ; sửa có điều kiện, phối hợp và khả năng tiến hành việc tiếp. Sơ ban đầu chỉ khuyên xây từng bước, thêm mức hung khi cố đòi sâu; Nhị phục hồi tiêu hối, không thêm cát; Tam thêm nhục/lận chứ không chỉ tin; Tứ phục hồi ảnh săn không thú và sai vị; Ngũ không giữ quy ước giới cổ thành mệnh lệnh, giữ cát/hung theo hai tình thế; Thượng thực sự vô công và hung ở vị trên. Đã bỏ chữ “bất an” gây suy diễn tâm lý; giữ hàm ý vận động theo thời không đối lập với Hằng. Không có biệt từ.",
+    "editorial": "Vòng 2 độc lập: L1 PASS — đổi “trung đạo” thành “sự đúng mực”, mỗi tiêu đề dùng được không cần học vị hào; L2 PASS — bỏ lời dẫn “khi liên hệ hiện đại”, không còn tên chú giải hoặc thuật ngữ nghiên cứu; L3 PASS — core phục hồi điều kiện đúng và khả năng tiến, sáu hào giữ hệ quả phân biệt; L4 PASS — symbolic bỏ lặp ảnh sấm gió, Ngũ bỏ lớp chú thích, Thượng tránh suy diễn bất an; L5 PASS — core và từng hào đứng riêng, không dự đoán chắc chắn. Đối chiếu cụ thể: editorial.coreMeaning từ nỗ lực nhất quán thành điều kiện giữ đúng/phối hợp/đi tiếp (J0,Z0,ZT1,ZT2); lineReadings.1.title “Giữ trung đạo…” → “Giữ sự đúng mực…” (J2,Z2/W2); lineReadings.4.interpretation bỏ “Khi liên hệ hiện đại…” và diễn trực tiếp trách nhiệm tự quyết (J5,Z5,C5); lineReadings.5.title xáo động thay bất an (J6,Z6,U6). Kiểm lại nghĩa sau đơn giản hóa; đọc trực quan từng trường, không xác minh đọc thành tiếng acoustic."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 32,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ dùng thông điệp quẻ: bền điều đúng và thích ứng với hoàn cảnh, có triển vọng tiếp tục. Không thêm lời cảnh báo của một hào cụ thể như dự đoán riêng."
+    },
+    {
+      "kind": "main",
+      "main": 32,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 11,
+      "observation": "Đảo từ dưới lên 1 và 4: 011100 → 111000, Thái. Core của Hằng vẫn là nền hiện tại, hai hào cảnh báo đòi sâu quá sớm và lao lực sai chỗ; không dùng triển vọng Thái để xóa cảnh báo, không tổng hợp AI."
+    },
+    {
+      "kind": "changing-line",
+      "main": 32,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 28,
+      "observation": "011100 → 011110, Đại Quá. Hào Ngũ đọc độc lập: sự phục tùng cố định có hệ quả khác khi trách nhiệm là tự quyết; không lấy Đại Quá làm lý do bổ sung luận đoán vào câu hào."
+    },
+    {
+      "kind": "emerging",
+      "main": 31,
+      "changingPositions": [
+        2,
+        5
+      ],
+      "emerging": 32,
+      "observation": "Hàm 001110 → 011100, Hằng. Dùng thông điệp Hằng như xu hướng cần nuôi dưỡng điều đúng lâu dài sau tình thế cảm ứng; không bảo đảm mối quan hệ sẽ bền, không gán hào Hằng chưa được kích hoạt."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

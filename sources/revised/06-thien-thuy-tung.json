@@ -1,0 +1,61 @@
+{
+  "number": 6,
+  "name": "Thiên Thủy Tụng",
+  "shortName": "Tụng",
+  "chineseName": "訟",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Trí tuệ của người biết dừng tranh",
+    "artwork": "06.webp",
+    "naturalImage": "Trời hướng lên cao, nước chảy xuống thấp.",
+    "symbolicInterpretation": "Trời và nước vận động theo hai hướng khác nhau, như hai bên không còn cùng chung hướng mà nảy sinh tranh chấp. Bởi vậy, ngay từ khi bắt đầu một việc, cần làm rõ thỏa thuận và trách nhiệm của mỗi bên.",
+    "coreMeaning": "Khi hai bên bất đồng mà vẫn cương quyết đối đầu, tranh chấp khó tránh. Ngay cả khi mình có lý nhưng bị ngăn trở, thận trọng và biết dừng tranh đúng lúc có thể đem lại kết quả tốt; cố tranh đến cùng dễ chuốc lấy tai họa. Tìm đến người công tâm có khả năng phân xử là điều có lợi. Không nên dấn thân vào việc lớn nhiều rủi ro trong lúc tranh chấp chưa được giải quyết.",
+    "shadow": "Sự cố chấp dễ biến việc bảo vệ lẽ phải thành cuộc tranh giành hơn thua. Khi chỉ còn quan tâm đến phần thắng, ngay cả quyền lợi và danh dự vừa giành được cũng có thể nhanh chóng mất đi.",
+    "distilledWisdom": "Lẽ phải cần được bảo vệ, nhưng không phải bằng mọi giá và không nhất thiết bằng cách kéo dài tranh chấp đến cùng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng kéo dài bất đồng nhỏ",
+      "interpretation": "Bất đồng mới nảy sinh, đôi khi phải lên tiếng để làm rõ sự việc. Có thể vẫn còn vài lời trách móc, nhưng đừng kéo dài tranh chấp; biết dừng khi sự việc đã rõ có thể đem lại kết quả tốt."
+    },
+    {
+      "position": 2,
+      "title": "Biết rút lui khi không thể thắng",
+      "interpretation": "Khi không thể thắng được người đang ở thế mạnh hơn, cố tiếp tục tranh chấp dễ đem tai họa đến cho cả mình và những người liên quan. Rút lui hẳn, bằng lòng với phần nhỏ của mình thay vì tìm thêm thế lực để đối đầu, có thể giúp tránh được hậu quả ấy."
+    },
+    {
+      "position": 3,
+      "title": "Giữ điều đã có, không tranh công",
+      "interpretation": "Giữa lúc tranh chấp, hãy giữ gìn những gì mình đã có được một cách chính đáng, không cố giành thêm. Dù giữ đúng vẫn có rủi ro, nhưng không tranh phần hơn có thể giúp tình thế kết thúc tốt. Nếu tham gia việc do người khác đứng ra đảm nhận, hãy làm tròn phần mình, không cố làm chủ công việc hay trông chờ vào thành tích riêng."
+    },
+    {
+      "position": 4,
+      "title": "Thay đổi lập trường khi nhận ra điều đúng",
+      "interpretation": "Khi đã tranh chấp mà không thể thắng, hãy nhìn lại điều mình cố bảo vệ và trở về với lẽ phải. Biết từ bỏ ý định đối đầu, không tiếp tục gây khó cho đối phương, rồi bình thản giữ điều đúng đắn là cách để tình thế có thể tốt lên."
+    },
+    {
+      "position": 5,
+      "title": "Công minh là nền tảng giải quyết tranh chấp",
+      "interpretation": "Tranh chấp có thể được giải quyết tốt khi người có quyền phân xử biết lắng nghe công bằng và phán xét theo lẽ phải. Nếu mình có lý, gặp được người như vậy là cơ hội để điều đúng được sáng tỏ."
+    },
+    {
+      "position": 6,
+      "title": "Phần thắng do tranh giành khó giữ lâu",
+      "interpretation": "Có thể thắng một cuộc tranh chấp và được trao quyền lợi hay sự công nhận. Nhưng thứ đạt được chỉ nhờ cố tranh đến cùng có thể liên tiếp bị lấy lại trong thời gian ngắn. Đó không phải là thành quả đáng kính trọng."
+    }
+  ],
+  "source": {
+    "file": "06-thien-thuy-tung.md",
+    "sha256": "fba70fb3b066bca5a35382ce1c743c6061b24b5170aa2bf36ab0c3c5be603cbf"
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "number": 8,
+  "sourceFile": "08-thuy-dia-ty.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 比 — Kinh",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/比",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; đã mở và đọc trực tiếp đoạn văn bản Hán cổ qua web; L120–127: quái từ, sáu hào."
+    },
+    {
+      "id": "T",
+      "title": "周易 · 比 — Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/比",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; đã mở và đọc trực tiếp đoạn văn bản Hán cổ qua web; L128–138: Thoán, Đại Tượng và sáu Tiểu Tượng."
+    },
+    {
+      "id": "W",
+      "title": "周易正義 · 上經需傳卷二 比 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/02比",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; đã mở và đọc trực tiếp đoạn văn bản Hán cổ qua web; L126–178: toàn quẻ, chú và sớ từng đoạn."
+    },
+    {
+      "id": "B",
+      "title": "朱熹 · 周易本義, trong 胡炳文 周易本義通釋 (四庫全書本) 卷01, mục 比",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; đã mở và đọc trực tiếp đoạn văn bản Hán cổ qua web; L834–917: phân biệt Bản Nghĩa (trước 通曰) và lời Hồ Bính Văn."
+    },
+    {
+      "id": "C",
+      "title": "程頤 · 伊川易傳 (四庫全書本) 卷1, 比",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/伊川易傳_(四庫全書本)/卷1",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; đã mở và đọc trực tiếp đoạn văn bản Hán cổ qua web; L1058–1197: toàn mục quẻ Tỷ."
+    },
+    {
+      "id": "S",
+      "title": "蘇軾 · 東坡易傳 (底本不詳)/08",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hans/東坡易傳_(底本不詳)/08",
+      "accessed": "2026-12-20 địa phương / 2026-12-21 UTC; đã mở và đọc trực tiếp đoạn văn bản Hán cổ qua web; L113–163: trực tiếp đọc toàn mục, ghi khác biệt ở quái và Thượng."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "卦辭 L121",
+      "gloss": "Tỷ tốt; phải xét kỹ việc kết thân và có căn cứ tốt đẹp, chính đáng, lâu bền thì không lỗi. Người bất an tìm đến; người đến chậm gặp điều xấu. Không phải mọi sự liên kết đều tốt."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初六 L122",
+      "gloss": "Có thành tín mà gắn bó thì không lỗi; lòng thành đầy như bình đựng; sau cùng có thêm điều tốt ngoài mối gắn bó ban đầu."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 L123",
+      "gloss": "Gắn bó từ bên trong, giữ đúng thì tốt."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "六三 L124",
+      "gloss": "Kết thân với người không phù hợp/không xứng đáng; không ghi chữ hung trực tiếp."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "六四 L125",
+      "gloss": "Gắn bó với phía bên ngoài, giữ đúng thì tốt."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "九五 L126",
+      "gloss": "Gắn bó rõ ràng; hình ảnh vua săn theo phép ba phía/ba lần, để mất con vật phía trước; người trong ấp không phải cảnh giới, tốt. Hình thức săn có dị giải."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上六 L127",
+      "gloss": "Gắn bó mà vô thủ, hung; có cách đọc thiếu khởi đầu, đến muộn hoặc không đủ khả năng đứng đầu."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖 L129",
+      "gloss": "Tỷ nghĩa là giúp đỡ, những người dưới thuận theo; cương trung ở Ngũ là điểm quy tụ. Người chưa yên hưởng ứng, đến muộn thì đường kết giao cùng quẫn."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "大象 L132",
+      "gloss": "Nước trên đất; xưa vua dựng các cộng đồng/chư quốc và thân cận người đứng đầu mỗi nơi. Ý liên kết các nhóm trong một trật tự, không phải ai cũng phải lệ thuộc."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "小象 初六 L133",
+      "gloss": "Thành tín ban đầu còn dẫn tới điều tốt ngoài dự tính ban đầu."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "小象 六二 L134",
+      "gloss": "Gắn bó từ bên trong thì không tự đánh mất mình."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 六三 L135",
+      "gloss": "Gắn bó với người không xứng đáng là điều đáng tổn thương/đáng thương, không phải mối quan hệ chỉ khác sở thích."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 六四 L136",
+      "gloss": "Kết thân với người có phẩm chất/năng lực ở bên ngoài, theo người ở trên."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 九五 L137",
+      "gloss": "Cát của hiển tỷ gắn với vị chính trung; bỏ/giữ tùy hướng đi của thú, và người trong ấp không cảnh giới vì cách trên sử dụng người trung chính."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 上六 L138",
+      "gloss": "Không có đầu/khởi đầu thì không có chỗ kết thúc; mối liên kết không đi đến cùng."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Quái từ, Thoán: chú/sớ L126–138",
+      "gloss": "Khổng đọc nguyên là xét tới căn bản, phán quyết việc kết thân; đôi bên đều cần phẩm chất chính đáng và lâu bền. Vương cảnh báo kết bè không theo điều chính là đường xấu, nếu không gặp người chủ đáng tin thì ngay cả bền lòng cũng chưa đủ tránh lỗi. Người có chỗ yên là nơi người nguy tìm đến; người chỉ đến sau khi các mối gắn bó đã thành có thể bị xa lánh. Hậu phu có dị giải từ phu là trợ từ hoặc người nam/trượng phu."
+    },
+    {
+      "id": "WI",
+      "witnessId": "W",
+      "locator": "Đại Tượng chú/sớ L140–141",
+      "gloss": "Việc lập các nước và kết thân các chư hầu tương tự nước lưu thông, thấm ướt và nuôi dưỡng sự vật trên đất."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Sơ lục chú/sớ L143–146",
+      "gloss": "Thành tín là nền tảng từ đầu, nếu thiếu thì tai họa lớn. Lòng không thiên tư, như vật đầy trong bình giản dị không tô vẽ; sự tin cậy nhất quán có thể thu hút nhiều người, không chỉ một mối ứng."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Lục nhị chú/sớ L148–154",
+      "gloss": "Ở vị trung chính, chính ứng với Ngũ từ nội quái; giữ đúng quan hệ có căn cứ, không tự đánh mất chỗ ứng; không phải cứ tìm thêm quan hệ như Sơ."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Lục tam chú/sớ L155–157",
+      "gloss": "Gần không tương đắc, xa không có ứng, những người định kết thân đều không phù hợp với mình; đáng tổn thương."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Lục tứ chú/sớ L159–165",
+      "gloss": "Tứ ở ngoại quái, đứng đúng vị, gần Ngũ xứng đáng; kết thân với người có phẩm chất ở trên chứ không mở rộng vô điều kiện."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Cửu ngũ chú/sớ L166–170",
+      "gloss": "Vương/Khổng cho hiển tỷ ứng riêng Nhị nên phạm vi còn hẹp: săn thả con thú tiến về mình, bắt con bỏ đi; luận đây không phải đạo rộng của đại nhân, nhưng đối xử có phép tắc với người thân, không phạt vô cớ khiến dân không phải đề phòng. Sớ bàn cả ba lần săn và ba phía. Không đồng nhất hoàn toàn với Trình/Chu."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Thượng lục chú/sớ L172–178",
+      "gloss": "Vô thủ liên hệ kẻ đến sau: mọi người đã kết thân, riêng mình đến muộn, không thể là đầu mối, bị xa lánh và không có ai cùng đi đến cuối."
+    },
+    {
+      "id": "B0",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa L834–841; phân biệt 通曰 L841–860",
+      "gloss": "Chu Hy giải nguyên là tái, muốn được nhiều người quy tụ phải tự xét lại mình có đủ thiện, bền và chính hay không; từ phía muốn gắn bó cũng xét người được quy tụ. Người chậm đến khi mối liên hệ đã chắc thì gặp bất lợi. Hồ Bính Văn phân hai góc nhìn người được quy tụ/người tìm đến."
+    },
+    {
+      "id": "B1",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa L861–863",
+      "gloss": "Thành tín ngay từ khởi đầu để vô cữu, nếu sung thực thì còn có điều tốt khác."
+    },
+    {
+      "id": "B2",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa L869–875",
+      "gloss": "Nhị nhu thuận trung chính, ứng với Ngũ; kết từ trong ra ngoài và đúng chỗ, giữ chính thì tốt."
+    },
+    {
+      "id": "B3",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa L876–885",
+      "gloss": "Tam không trung chính, gần và ứng đều âm nên sở tỷ không đúng người. Chu Hy diễn mức nặng hiển nhiên, không phải nguyên văn hào có chữ đại hung."
+    },
+    {
+      "id": "B4",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa L886–890",
+      "gloss": "Tứ âm ở vị âm, gắn với Ngũ bên ngoài, được chính. Hồ Bính Văn bổ sung không bám theo quan hệ ứng cũ khi không có người thích hợp."
+    },
+    {
+      "id": "B5",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa L891–907",
+      "gloss": "Ngũ ở vị tôn trung chính; gắn bó rõ ràng, không tư riêng: như vua không vây kín, người đến không khước từ, người đi không đuổi bắt, cả người thân cận cũng không phải cảnh giới vì không tìm cách giữ cho bằng được. Bản chép đầu đoạn có 六五, kiểm lại Kinh/Truyện và nguồn khác là 九五; không sửa metadata."
+    },
+    {
+      "id": "B6",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa L908–917",
+      "gloss": "Chu Hy nhìn Thượng nhu ở trên không đủ khả năng để người dưới quy tụ; Hồ Bính Văn phân biệt với kẻ đến sau của Vương và giải cả hai liên thông khi không đủ tài đứng đầu mà không chịu hạ mình tìm chỗ gắn bó."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Quái từ L1058–1083; Thoán L1084–1105",
+      "gloss": "Gắn bó là thân thiết và nâng đỡ, đôi bên cần nhau để an ổn. Trình Di giải nguyên筮 là xét định người đáng gắn bó, không nhất thiết bói lại; phẩm chất người đứng đầu, lâu bền và đúng đường. Người tìm và người được tìm đều cần các điều kiện đó; chớ chậm trễ đến lúc không còn ai muốn gắn bó."
+    },
+    {
+      "id": "CI",
+      "witnessId": "C",
+      "locator": "Đại Tượng L1106–1109",
+      "gloss": "Nước trên đất là tiếp xúc mật thiết; việc kết nối dân trong các nước, thân cận và chăm lo các chư hầu là ứng dụng chính trị xưa."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Sơ lục L1110–1122",
+      "gloss": "Thành tín từ trong lòng đầy đặn như bình thô, không tô điểm bên ngoài để cầu thân; được những người khác tin mà tìm đến, khởi đầu thành tín đối lập Thượng không có khởi đầu tốt."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Lục nhị L1123–1134",
+      "gloss": "Tự nội là từ chính mình: chọn gắn bó khi nhận ra người trên phù hợp đạo; không hạ chí/nhục thân cầu thân mà đánh mất mình. Đây khác sự chậm trễ vì tự cậy ở lời quẻ; tự rèn cũng là cách tìm người xứng đáng."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Lục tam L1135–1142",
+      "gloss": "Tìm chỗ an ổn nhưng thân với người không xứng đáng thì dễ chuốc hối tiếc và tổn thương; cảnh báo chọn sai nơi gắn bó."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Lục tứ L1143–1152",
+      "gloss": "Thân với người hiền minh ở bên ngoài và theo người có vị trên là điều tốt nếu vẫn giữ đúng đạo; không phải theo người ở trên bất kể họ là ai."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Cửu ngũ L1153–1188",
+      "gloss": "Hiển rõ cách kết thân bằng thành ý, công bằng, không xu nịnh để cầu thân. Hình ảnh vây ba mặt chừa đường thoát: không đuổi người đi. Người trong ấp không phải được dặn riêng để thiên tư, trên dùng người công bình. Trình mở rộng sang bạn bè, thân tộc và người khác; không bắt buộc mọi người đáp lại mình."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Thượng lục L1189–1197",
+      "gloss": "Thủ là bắt đầu. Không có khởi đầu đúng thì khó có kết thúc tốt, dù có khởi đầu vẫn có thể không giữ được đến cuối. Ở cực hiểm thì không thể giữ được chung cuộc."
+    },
+    {
+      "id": "S0",
+      "witnessId": "S",
+      "locator": "Quái từ/Thoán L113–124",
+      "gloss": "Tô Thức đọc nguyên là tái, xét cẩn thận trước khi theo vì cam kết lâu dài; thân nhầm người có thể tốt trước mắt nhưng về sau có lỗi. Khi cùng quẫn mới tìm kết thân, ai muốn thân?"
+    },
+    {
+      "id": "S6",
+      "witnessId": "S",
+      "locator": "Thượng lục L159–163",
+      "gloss": "Vô thủ như không có nền từ trước, chỉ cùng quẫn mới tìm kết thân; không có chỗ kết thúc."
+    }
+  ],
+  "meaning": {
+    "nature": "比 = 親輔: thân cận và tương trợ khi cần an ổn. Quái chỉ rõ cát nếu có liên kết đúng, không vô điều kiện. Ngũ dương trung chính là chỗ nhiều người tìm đến; phía được tìm cũng cần phẩm chất, phía tìm phải xét người đúng. Đại Tượng nước trên đất, xây các nước và thân chư hầu; hàm ý cộng đồng, không đơn giản lời khuyên có bạn.",
+    "movement": "Từ sự bất an tìm về chỗ có thể nương tựa và sự hưởng ứng hai chiều. Thoán nói dưới thuận theo, nơi đã yên khiến nơi chưa yên tìm đến; không phải cưỡng ép tất cả. Phải xét căn cơ trước kết thân, kết nối kịp lúc và giữ đúng lâu bền. Sơ chân thành có thể có thêm mối quan hệ; Nhị giữ chỗ ứng; Tam sai người; Tứ tìm người hiền bên ngoài; Ngũ quy tụ công minh; Thượng không đến đúng lúc/không có đầu mối. Không phải sáu bước bắt buộc.",
+    "timeAndPosition": "Khôn dưới, Khảm trên, bit từ dưới lên 000010; chỉ Cửu Ngũ là dương, ở vị lẻ và giữa ngoại quái (trung, chính), chủ của quẻ. Thoán 'trên dưới hưởng ứng' là mô tả tập hợp quanh Ngũ, không phải năm chính ứng theo kỹ thuật. Sơ âm ở vị lẻ, không ứng dương với Tứ, không chuyên vào một người; Nhị âm ở vị chẵn, trung chính và chính ứng với Ngũ; Tam âm ở vị lẻ, bất trung bất chính, gần Nhị/Tứ âm, xa Thượng đồng âm; Tứ âm vị chẵn, gần và thuận Ngũ ở ngoài, khác chính ứng Nhị. Thượng âm vị chẵn ở cực ngoại quái, sau Ngũ, không có ứng dương; vị chính không bù được đến muộn/không có đầu mối (W6, B6, C6).",
+    "limits": "Cát của Tỷ phụ thuộc đúng chỗ, đúng sự xét định, nguyên/thiện, vĩnh/lâu bền, trinh/đúng. Không ép phải kết thân cấp tốc bất chấp chọn sai người. Hào 1 vô cữu và thêm cát với thành tín đầy đặn; Nhị/Tứ trinh cát có điều kiện; Tam không ghi trực tiếp hung nhưng Tượng cảnh báo tổn thương, Chu Hy đọc nghiêm. Ngũ cát khi cách quy tụ trung chính và người đã gắn bó an tâm; Thượng hung vì thiếu đầu mối, không thể cùng hoàn tất/đến muộn. Không gộp Tam/Thượng thành chuyện không hợp đơn thuần, cũng không phán chắc cô lập.",
+    "uncertainty": "原筮: Khổng/Trình đọc xét căn nguyên rồi định người có thể thân (Trình không xem nhất thiết là dùng cỏ thi, rùa); Chu Hy/Tô Thức đọc tái bói để tự xét/chọn kỹ; nguyên 元 được giải là lớn/thiện/phẩm chất đứng đầu/khởi đầu, không chọn độc nhất nghĩa lịch sử. Điểm chung là xét kỹ trước khi gắn bó, giữ đúng chính bền; không hướng dẫn người dùng bói lại. 後夫: Khổng ghi phu có thể trợ từ hoặc người đến sau, Trình đọc kể cả người cứng cỏi; chung là đến chậm đường kết thân cùng quẫn. Nhị tự nội là nội quái ứng Ngũ theo Vương/Chu; Trình đọc thêm lựa chọn từ chính mình, không hạ thân. Ngũ 三驅 và hướng thú là dị giải quan trọng: Vương/Khổng thả thú hướng tới mình và bắn thú rời đi, coi phạm vi hiển tỷ có giới hạn, chỉ tốt như sự đối xử có phép tắc, không đồng nhất đại công; Trình/Chu đọc chừa đường thoát, không đuổi người đi, không tư riêng, không ép mọi người theo. Chọn cách đọc truyền thống Trình/Chu cho đoạn hiển thị, nhưng không giả định đó là nghĩa duy nhất; điểm chung là cách quy tụ công minh, không bắt trọn mọi đối tượng và người trong ấp yên ổn. Bản Thông Thích chép đầu Cửu Ngũ thành 六五, không theo lỗi chép khi Kinh/Truyện, Chính Nghĩa, Trình đều ghi 九五. Thượng 無首: Vương/Khổng đến muộn, Tô không có nền trước, Trình thiếu khởi đầu đúng; Chu Hy ở trên mà không đủ khả năng quy tụ người dưới, Hồ Bính Văn nối với không chịu hạ mình thân người. Chọn nhấn nền từ đầu và đến quá muộn; không gán thiếu lãnh đạo là nghĩa duy nhất hoặc đồng nhất với vô thủ cát của Càn."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Title original tự nhiên, nêu đúng điều tốt của việc thân thiết, nâng đỡ; các điều kiện được bổ sung ở core.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "revise",
+      "reason": "Original thêm tụ thành dòng; giữ hình nước trên mặt đất, lan ra nhằm sát Đại Tượng và không lẫn với Sư (nước trong đất).",
+      "anchorIds": [
+        "TI",
+        "WI",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Không chỉ những cá thể rời rạc tìm chỗ dựa; Đại Tượng liên kết cộng đồng và người có vai trò quy tụ/nuôi dưỡng. Diễn ý trực tiếp, không áp mô hình phong kiến cho ngày nay.",
+      "anchorIds": [
+        "TI",
+        "WI",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original nói nhu cầu quan hệ nói chung, thiếu điều kiện xét trước, hai phía đáng tin, sự chính đáng bền lâu, đến đúng lúc và người bất an tìm chỗ dựa. Khôi phục đầy đủ bằng lời thường, không đưa dị giải nguyên筮 hoặc nghi thức vào prose.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "W0",
+        "B0",
+        "C0",
+        "S0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original cảnh báo lệ thuộc, sợ cô độc. Cảnh báo riêng từ Thoán và Vương là kết bè sai đường, chọn nhầm người; thêm đến chậm đường cùng.",
+      "anchorIds": [
+        "J0",
+        "J3",
+        "J6",
+        "T0",
+        "W0",
+        "C0",
+        "S0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Chuyển từ nhận định chung về không đánh mất mình sang cốt lõi hai chiều: tìm đúng chỗ dựa và xứng đáng được người khác tìm đến, tạo quan hệ lâu bền.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "W0",
+        "B0",
+        "C0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Title original đúng cốt lõi hào đầu: thành tín.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Original khuyên kiểm chứng người khác; hào nhấn lòng thành của chính chủ thể ngay từ đầu, vô cữu, sự thành tín đầy đặn không tô vẽ và thu hút thêm mối gắn bó tốt.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ lời tự nhiên về tự nguyện; Trình Di giải tự nội là phát từ chính mình, không cầu thân bằng mất phẩm giá.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thiên về nhóm cùng giá trị, hợp tác không bị ép; phục hồi chọn đúng từ mình, giữ điều đúng đắn và không đánh mất mình để cầu thân, lợi có điều kiện.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "B2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "rewrite",
+      "reason": "Đổi lời khuyên phòng ngừa chung thành trạng thái kết thân nhầm người, là tín hiệu đặc trưng của hào.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ ví dụ nhóm bạn/tổ chức; trực tiếp nêu không phù hợp/không đáng tin, hậu quả tổn thương thay cho sự an ổn, không thêm lời phán hung vốn không ghi trong Kinh hào này.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "B3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Chỉ mở rộng mối quan hệ là chưa đủ; làm rõ tìm chỗ dựa ngoài vòng quen thuộc, rồi nêu người xứng đáng ở đoạn luận.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Original nói liên kết người khác biệt cùng điều tốt; hào là gắn bó bên ngoài với người đáng tin và theo sự dẫn dắt, giữ đúng nguyên tắc mới tốt. Không ép luôn phải rời quan hệ cũ.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "B4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Title original phù hợp cách đọc Trình/Chu: bày tỏ rõ, không săn đuổi để giữ người; đối chiếu sự khác biệt Vương/Khổng trong audit.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "B5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original có trục tự nguyện tốt, nhưng thiếu hiển rõ, công bằng, để người đi và sự an tâm của người trong ấp. Chọn diễn nghĩa Trình/Chu; giữ dị giải Vương/Khổng trong audit, tránh diễn nghi thức săn bắn để thuần hóa con người.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "B5",
+        "C5",
+        "W5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ title nguyên bản vì Trình/Tô đọc vô thủ là thiếu khởi đầu đúng/căn bản có từ trước.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "C6",
+        "S6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original nêu giá trị/trách nhiệm/giải quyết bất đồng chung, chưa có hậu phu/vô thủ và vô sở chung. Khôi phục đến sau khi mọi người đã gắn kết, thiếu nền từ đầu, nguy cơ bị bỏ lại. Giữ nghĩa Chu Hy về không đủ sức quy tụ trong uncertainty.",
+      "anchorIds": [
+        "J0",
+        "J6",
+        "T6",
+        "W6",
+        "B6",
+        "C6",
+        "S6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Khởi đầu bằng chính thành tín của mình, đủ đầy không tô vẽ, có thể tránh lỗi và đem thêm mối gắn bó tốt; không giới hạn ở thẩm định lòng tin của người khác."
+    },
+    {
+      "position": 2,
+      "observation": "Tự lựa chọn quan hệ đúng, không tự đánh mất mình để cầu thân; khác Sơ với lòng thành rộng, khác Tứ ở chỗ gắn kết từ bên trong có căn cứ."
+    },
+    {
+      "position": 3,
+      "observation": "Đang kết thân sai người, không phải chỉ khác ý kiến; sự tổn thương đảo ngược mục tiêu tìm an ổn, không thêm lời phán cụ thể về tai họa."
+    },
+    {
+      "position": 4,
+      "observation": "Biết tìm bên ngoài người xứng đáng và chấp nhận sự dẫn dắt, điều kiện giữ đúng; không tìm rộng để lấy số lượng, khác Nhị."
+    },
+    {
+      "position": 5,
+      "observation": "Người có vai trò quy tụ công minh, để người ta đến/đi theo cách đọc Trình/Chu, người đã gắn bó không cần đề phòng; dị giải Vương/Khổng lưu riêng, không biến thành lời hứa được tất cả yêu mến."
+    },
+    {
+      "position": 6,
+      "observation": "Thiếu nền từ đầu, đến tìm chỗ gắn bó khi người khác đã liên kết thì có nguy cơ không còn ai cùng đi đến cuối. Không đồng nhất với Dụng Cửu, giữ mức cảnh báo nặng mà không phán chắc."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu từng field với Kinh rồi Thoán/Tượng và bản chú/sớ Vương–Khổng, Trình/Chu, kiểm Tô ở quái/Thượng. Sửa draft core vốn chỉ nói gắn bó dài thành khả năng nương tựa + hai phía xét đúng + chủ động đúng lúc + tránh lỗi (J0/W0/B0/C0); shadow nêu kết bè, đến muộn khi mối gắn bó đã thành. Sơ thêm trước sau như một và mối gắn bó khác (J1/W1/C1); Tam chuyển từ lời khuyên chung thành tổn thương thực do gắn bó nhầm người; Ngũ làm rõ công bằng/cởi mở, an tâm của người đã gắn bó và không níu giữ (J5/T5/C5/B5), không tô thành chân lý duy nhất vì dị giải W5; Thượng thêm đến muộn và không ai đi cùng đến cuối (J6/T6/W6/C6/S6). Kiểm lần cuối sau sửa ngôn ngữ: giữ chính đáng lâu bền, mức độ thuận lợi và rủi ro; không có lời hứa chắc chắn.",
+    "editorial": "L1 PASS: toàn 18 path đọc hiểu bằng tiếng Việt thường, title nói tình thế trực tiếp; L2 PASS: nguyên筮, vô thủ, phép săn, các thuật ngữ trung chính/chính ứng và tên nguồn chỉ ở audit; L3 PASS: xét kỹ đúng người/đáng tin, kết nối đúng lúc, 6 tín hiệu riêng và đầy đủ điều kiện; L4 PASS: core 3 câu, hào 2–3 câu, bỏ ví dụ lĩnh vực và điểm lặp; L5 PASS: từng hào độc lập, không ép các hào nối tiếp hay hứa trước kết quả. Đối chiếu original: editorial.coreMeaning từ nói chung 'Không ai có thể tự mình đáp ứng mọi nhu cầu...' sang điều kiện tự xét, chọn đúng, kết nối kịp lúc (J0/B0/C0); lineReadings.0.interpretation từ kiểm chứng người khác sang thành tín của mình ngay từ đầu và thêm quan hệ tốt (J1/W1/C1); lineReadings.3.title từ 'Mở rộng sự gắn kết đúng đắn' sang 'Tìm chỗ dựa ngoài vòng quen thuộc' + phẩm chất người dẫn dắt, không mở rộng vô điều kiện (J4/T4/C4); lineReadings.5.interpretation từ giá trị/trách nhiệm chung sang hậu quả đến quá muộn, thiếu nền từ đầu (J6/W6/C6/S6). Giữ title quẻ và hào 1,2,5,6 có căn cứ. Rà trực tiếp theo nhịp câu bằng mắt; không có xác minh acoustic read-aloud."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 8,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ đọc core Tỷ: sự gắn kết có lợi khi chọn kỹ đúng người, tự xét và đến đúng lúc, gìn giữ lâu dài; không mặc định hào Ngũ hoặc thông điệp Thượng."
+    },
+    {
+      "kind": "main",
+      "main": 8,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 17,
+      "observation": "Tỷ 000010 đảo 1,4 thành 100110 Tùy 17; core Tỷ vẫn là nền. Sơ cho thấy thành tín ban đầu, Tứ tìm chỗ dựa phù hợp ngoài vòng quen; không tự tổng hợp thành lời khuyên theo người bên ngoài."
+    },
+    {
+      "kind": "changing-line",
+      "main": 8,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 2,
+      "observation": "Tỷ 000010 đảo 5 thành 000000 Khôn 02; Cửu Ngũ riêng nêu quy tụ công bằng, không níu kéo, người gắn bó an tâm; không thể từ một hào khẳng định mọi quan hệ nên thay đổi."
+    },
+    {
+      "kind": "emerging",
+      "main": 2,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 8,
+      "observation": "Khôn 000000 đảo 5 thành 000010 Tỷ. Tỷ mô tả xu hướng tìm được chỗ gắn bó/cộng đồng, phụ thuộc xét đúng, kịp lúc và lòng tin, không bảo đảm sự trợ giúp hay kết quả."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

@@ -1,0 +1,61 @@
+{
+  "number": 28,
+  "name": "Trạch Phong Đại Quá",
+  "shortName": "Đại Quá",
+  "chineseName": "大過",
+  "upperTrigram": "Đoài",
+  "lowerTrigram": "Tốn",
+  "lines": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Khi sức mạnh vượt quá sức chịu đựng",
+    "artwork": "28.webp",
+    "naturalImage": "Nước đầm dâng cao đến mức nhấn chìm cả cây.",
+    "symbolicInterpretation": "Nước vốn nuôi cây, nhưng khi dâng quá mức lại nhấn chìm cây. Như thanh xà đỡ mái nhà bị cong vì hai đầu nâng đỡ đã yếu, tình thế trở nên nguy hiểm khi sức nặng vượt quá sức chịu đựng.",
+    "coreMeaning": "Trách nhiệm và sức ép có thể vượt khỏi mức mà con người hoặc một tổ chức có thể gánh vác. Trong tình thế đặc biệt, cách xử lý thông thường có thể không còn đủ. Chủ động tìm lối giải quyết là điều có lợi, nhưng cần dùng sức mạnh một cách có chừng mực, linh hoạt và biết phối hợp với người khác.",
+    "shadow": "Sức ép lớn không nhất thiết dẫn đến thất bại. Điều nguy hiểm là không nhận ra giới hạn cho đến khi sức nặng làm gãy chính điều đang nâng đỡ nó.",
+    "distilledWisdom": "Giữ vững điều đúng đắn ngay cả khi phải đứng một mình. Nếu hoàn cảnh buộc mình phải rút lui, cũng không vì thế mà buồn bực."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thận trọng trước việc lớn",
+      "interpretation": "Khi đứng trước trách nhiệm lớn, những biện pháp bảo vệ nhỏ có thể ngăn tổn thất đáng kể. Trong tình thế dễ xảy ra sai sót, cẩn thận hơn mức thông thường có thể giúp tránh được lỗi."
+    },
+    {
+      "position": 2,
+      "title": "Sức sống có thể trở lại từ điều cũ",
+      "interpretation": "Như cây đã khô lại đâm chồi, điều tưởng đã suy kiệt vẫn có thể lấy lại sức sống khi gặp được sự hỗ trợ phù hợp. Sự kết hợp tưởng chừng khác thường rất có lợi khi hai bên thực sự bổ sung cho nhau và giúp tạo nên sức sống mới."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để trách nhiệm làm gãy nền tảng",
+      "interpretation": "Tình thế đã rất nặng nề, nhưng một người vẫn cố gánh theo cách cũ, quá cứng nhắc và không biết tiếp nhận sự trợ giúp phù hợp. Như thanh xà đỡ mái đã cong, sức chịu đựng có thể không còn đủ; nguy cơ đổ vỡ rất lớn."
+    },
+    {
+      "position": 4,
+      "title": "Củng cố để gánh vác đúng mức",
+      "interpretation": "Khi biết dùng sức mạnh linh hoạt, con người có thể giữ cho nền tảng đứng vững trước sức ép lớn. Đó là dấu hiệu thuận lợi. Tuy nhiên, nếu vì quá lệ thuộc vào một chỗ dựa hoặc bị ràng buộc bởi lợi ích riêng mà mất đi sự vững vàng, điều đáng tiếc vẫn có thể xảy ra."
+    },
+    {
+      "position": 5,
+      "title": "Đừng nhầm vẻ ngoài hồi sinh với sức sống thực sự",
+      "interpretation": "Cây khô có thể nở hoa mà vẫn không lấy lại được sức sống lâu dài. Một sự kết hợp có vẻ đem lại điều mới mẻ nhưng chỉ giúp cải thiện tình thế trong chốc lát. Điều đó không nhất thiết là sai, nhưng cũng chưa phải thành tựu đáng khen."
+    },
+    {
+      "position": 6,
+      "title": "Đừng xem nhẹ cái giá của sự hy sinh",
+      "interpretation": "Có lúc một người dấn thân để giải quyết khó khăn chính đáng nhưng tình thế vượt quá khả năng của họ. Hậu quả có thể rất nghiêm trọng, dù người ấy không đáng bị trách vì động cơ và việc làm đúng đắn. Không đáng trách không có nghĩa là tránh được tổn thất."
+    }
+  ],
+  "source": {
+    "file": "28-trach-phong-dai-qua.md",
+    "sha256": "86520fcd644ececf61d93a35d149f47fb5b327a10253f2bfe20d9446987a3fc0"
+  }
+}

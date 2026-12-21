@@ -1,0 +1,61 @@
+{
+  "number": 5,
+  "name": "Thủy Thiên Nhu",
+  "shortName": "Nhu",
+  "chineseName": "需",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Trí tuệ của sự chờ đợi",
+    "artwork": "05.webp",
+    "naturalImage": "Mây nước tụ trên trời, báo hiệu cơn mưa nhưng chưa đổ xuống.",
+    "symbolicInterpretation": "Mây đã tụ nhưng mưa chưa xuống. Dù nóng lòng đến đâu, con người cũng không thể khiến mưa rơi theo ý muốn. Có những lúc việc cần làm là ăn uống, nghỉ ngơi và bình thản chờ điều kiện thay đổi.",
+    "coreMeaning": "Khó khăn đang ở phía trước, nhưng đường đi chưa hẳn đã bế tắc. Khi chưa thể tiến một cách an toàn, hãy giữ lòng tin và sự chân thành, kiên trì với điều đúng đắn. Khi điều kiện thích hợp, bước tiếp để vượt qua thử thách lớn có thể đem lại thuận lợi.",
+    "shadow": "Vì nóng lòng muốn thấy kết quả, ta dễ tiến quá sát nguy hiểm và tự kéo thêm rắc rối về phía mình. Nhưng chờ đợi không có nghĩa là từ bỏ điều muốn làm hay để nỗi lo chi phối mình.",
+    "distilledWisdom": "Biết chờ là biết giữ vững mình khi chưa thể tiến, để có thể bước tiếp khi điều kiện thích hợp."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Giữ khoảng cách với hiểm nguy",
+      "interpretation": "Khó khăn còn ở xa, chưa cần tiến sát để thử sức. Hãy giữ vững nếp sống và những việc đang làm, không vội bước vào chỗ nguy hiểm; như vậy có thể tránh được sai lầm."
+    },
+    {
+      "position": 2,
+      "title": "Đừng để lời trách móc làm mình nóng vội",
+      "interpretation": "Đã đến gần nơi khó khăn hơn, có thể nghe lời trách móc hoặc gặp bất đồng nhỏ. Hãy bình tĩnh chờ thời điểm thích hợp, không tiến quá sớm cũng không lùi xa vì những lời ấy. Giữ được sự điềm tĩnh đó, tình thế cuối cùng có thể chuyển theo hướng tốt."
+    },
+    {
+      "position": 3,
+      "title": "Đừng tự đưa mình vào nguy hiểm",
+      "interpretation": "Khi đã tiến quá sát nguy hiểm, chính sự nóng vội có thể khiến người khác gây khó dễ hoặc kéo thêm rắc rối về phía mình. Nguy cơ đã có thật, nhưng vẫn còn cách ứng phó: đề phòng, hành động thận trọng và không cố tiến thêm có thể giúp tránh thất bại."
+    },
+    {
+      "position": 4,
+      "title": "Bình tĩnh tìm lối thoát",
+      "interpretation": "Mâu thuẫn đã gây tổn thương, hoặc mình đã thực sự rơi vào thế nguy hiểm. Cố đối đầu chỉ để giữ nguyên vị trí dễ khiến mọi việc tệ hơn. Biết lắng nghe, nhường bước và chờ dịp thoát ra có thể giúp mình vượt qua nguy hiểm."
+    },
+    {
+      "position": 5,
+      "title": "An nhiên khi chưa đến thời",
+      "interpretation": "Khi đã có điều kiện vững vàng để chờ đợi, hãy ăn uống, nghỉ ngơi và tận hưởng thời gian bên người khác. Giữ sự chừng mực, làm điều đúng đắn và đừng làm xáo trộn tình thế vì nôn nóng; như vậy việc chờ đợi có thể đem lại thuận lợi."
+    },
+    {
+      "position": 6,
+      "title": "Tôn trọng người đến bất ngờ",
+      "interpretation": "Trong lúc khó khăn phải thu mình lại, có thể có người không hẹn trước tìm đến. Đừng vội coi họ là mối đe dọa: họ cũng có thể là người giúp mình. Đối đãi với họ bằng sự tôn trọng có thể giúp mọi việc chuyển biến tốt, dù vị trí của mình chưa thuận lợi."
+    }
+  ],
+  "source": {
+    "file": "05-thuy-thien-nhu.md",
+    "sha256": "44cb4ff095bbc11fff634fe12f26b72b61c6af1baffafea736306848e7f34b56"
+  }
+}

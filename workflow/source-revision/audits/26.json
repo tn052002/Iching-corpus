@@ -1,0 +1,687 @@
+{
+  "number": 26,
+  "sourceFile": "26-son-thien-dai-suc.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 大畜 · 易經",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/大畜",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; quái từ và 6 hào L120–127, chú dị văn"
+    },
+    {
+      "id": "T",
+      "title": "周易 · 大畜 · 彖、象",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/大畜",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; Thoán, Đại/Tiểu Tượng L128–138"
+    },
+    {
+      "id": "W",
+      "title": "周易正義 · Vương Bật chú / Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03大畜",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; L126–178, đủ quái và sáu hào"
+    },
+    {
+      "id": "Z",
+      "title": "Chu Hy 周易本義 trong 周易本義通釋",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; phần Bản Nghĩa L2238–2296, đủ quái và sáu hào"
+    },
+    {
+      "id": "H",
+      "title": "Hồ Bính Văn 周易本義通釋 · 通曰",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; phần 通曰 L2245–2300"
+    },
+    {
+      "id": "C",
+      "title": "Trình Di 程傳 trích rõ trong 周易傳義合訂",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易傳義合訂_(四庫全書本)/卷05",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; L298–315 (Đại Tượng, Sơ, Tam)"
+    },
+    {
+      "id": "Y",
+      "title": "Ngu Phiên, Thục Tài (được ghi tên trong 周易集解 của Lý Đỉnh Tộ)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解/卷六",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; đoạn 大畜 L304–395, theo lời từng tác giả"
+    },
+    {
+      "id": "K",
+      "title": "Thôi Cận 崔覲 trong 周易集解",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解/卷六",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; L376–385 六五"
+    },
+    {
+      "id": "P",
+      "title": "Trình Di được ghi tên và lời 萊按 trên 文淵閣四庫全書 0042冊/135",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0042冊.djvu/135",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; L107–135, chép trang chưa hiệu đính; dùng bổ trợ đối chiếu, không làm chứng cứ duy nhất"
+    },
+    {
+      "id": "D",
+      "title": "周易傳義合訂 · ý kiến người biên soạn 謹按",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易傳義合訂_(四庫全書本)/卷05",
+      "accessed": "2026-12-21 · trực tiếp mở và đọc đoạn Hán văn qua web retrieval; L290–301, L329–338"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "j0",
+      "witnessId": "J",
+      "locator": "quái từ 大畜",
+      "gloss": "Ba nhận định: ngay chính có lợi; ăn ngoài nhà là tốt; thuận lợi vượt trở ngại lớn. Không giản lược thành tích tiền hay chỉ chờ."
+    },
+    {
+      "id": "j1",
+      "witnessId": "J",
+      "locator": "初九",
+      "gloss": "有厲 và lợi dừng: thực có nguy, không nên cố tiến."
+    },
+    {
+      "id": "j2",
+      "witnessId": "J",
+      "locator": "九二",
+      "gloss": "Xe tháo bộ phận giữ trục/bánh; dị bản 輹/腹. Tượng không đi tiếp."
+    },
+    {
+      "id": "j3",
+      "witnessId": "J",
+      "locator": "九三",
+      "gloss": "Ngựa tốt chạy nhanh; biết khó và giữ chính có lợi, bản này có 吉; luyện phương tiện và phòng hộ thì lợi tiến."
+    },
+    {
+      "id": "j4",
+      "witnessId": "J",
+      "locator": "六四",
+      "gloss": "Hình tượng bảo vệ khỏi sừng bò non; 牿/告; 元吉 là rất thuận lợi."
+    },
+    {
+      "id": "j5",
+      "witnessId": "J",
+      "locator": "六五",
+      "gloss": "Hình tượng nanh lợn đã được chế ngự; 吉, không phải 元吉 như Tứ."
+    },
+    {
+      "id": "j6",
+      "witnessId": "J",
+      "locator": "上九",
+      "gloss": "Đường trời rộng mở, 亨."
+    },
+    {
+      "id": "t0a",
+      "witnessId": "T",
+      "locator": "Thoán: 剛健篤實",
+      "gloss": "Sức mạnh bền bỉ kết hợp chất thực và hậu, đức ngày càng mới."
+    },
+    {
+      "id": "t0b",
+      "witnessId": "T",
+      "locator": "Thoán: 尚賢 / 養賢",
+      "gloss": "Tôn trọng người có tài đức, có nguồn lực nuôi dưỡng họ, giải nghĩa không ăn ở nhà."
+    },
+    {
+      "id": "t0c",
+      "witnessId": "T",
+      "locator": "Thoán: 能止健 / 應乎天",
+      "gloss": "Khả năng giữ được sức mạnh cần sự ngay chính; khả năng vượt việc khó khi hợp đạo."
+    },
+    {
+      "id": "ta",
+      "witnessId": "T",
+      "locator": "Đại Tượng",
+      "gloss": "Trời ở trong núi; học lời người xưa và việc đã làm, tích đức."
+    },
+    {
+      "id": "t1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng 初九",
+      "gloss": "Dừng để không lao vào tai họa."
+    },
+    {
+      "id": "t2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng 九二",
+      "gloss": "Đắc trung, biết dừng nên không lỗi."
+    },
+    {
+      "id": "t3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng 九三",
+      "gloss": "Có lợi khi tiến vì đồng chí hướng với bên trên."
+    },
+    {
+      "id": "t4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng 六四",
+      "gloss": "Ngăn từ đầu nên có niềm vui lớn."
+    },
+    {
+      "id": "t5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng 六五",
+      "gloss": "Kết quả tốt, có sự đáng mừng."
+    },
+    {
+      "id": "t6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng 上九",
+      "gloss": "Đường lối có thể thực hiện, mở rộng."
+    },
+    {
+      "id": "w0",
+      "witnessId": "W",
+      "locator": "quái từ, Thoán L126–142",
+      "gloss": "Cấn ở trên giữ Càn ở dưới; chỉ chính mới giữ được sức mạnh. Nguồn lực đủ dùng để nuôi hiền; trọng hiền và đúng đạo giúp vượt khó."
+    },
+    {
+      "id": "wa",
+      "witnessId": "W",
+      "locator": "Đại Tượng L143–145",
+      "gloss": "Tích lũy trong mình lời dạy, cách làm của người trước để phẩm chất không tiêu tán."
+    },
+    {
+      "id": "w1",
+      "witnessId": "W",
+      "locator": "初九 L147–151",
+      "gloss": "Tứ ngăn Sơ, tiến gặp nguy, thôi tiến tránh tai họa."
+    },
+    {
+      "id": "w2",
+      "witnessId": "W",
+      "locator": "九二 L153–156",
+      "gloss": "Ngũ đang có sức giữ lớn; tiến bừa như xe hỏng. Nhị ở giữa biết dừng, không đi liều, do đó không lỗi."
+    },
+    {
+      "id": "w3",
+      "witnessId": "W",
+      "locator": "九三 L158–161",
+      "gloss": "Tam hợp chí với Thượng, đường thông; dù gặp khó và trở ngại, được bảo hộ khi tiến đúng lúc đúng vị. 閑 giải là ngăn, 衛 là bảo vệ."
+    },
+    {
+      "id": "w4",
+      "witnessId": "W",
+      "locator": "六四 L163–167",
+      "gloss": "Nhu ngăn cương từ ban đầu, không trực tiếp tranh bằng sừng, ngăn xung đột mạnh nên rất tốt."
+    },
+    {
+      "id": "w5",
+      "witnessId": "W",
+      "locator": "六五 L169–172",
+      "gloss": "Ngũ vị tôn, dùng nhu chế bạo, ngăn cương đang tiến. Sớ đọc 豶 như ngăn hay giảm nanh, không nhất thiết loại bỏ thật răng."
+    },
+    {
+      "id": "w6",
+      "witnessId": "W",
+      "locator": "上九 L174–178",
+      "gloss": "Khi sự giữ đã tới cực, không còn phải giữ, đường lớn thông; 何 là lời nói mang ý còn giữ gì nữa."
+    },
+    {
+      "id": "z0",
+      "witnessId": "Z",
+      "locator": "quái từ L2238–2244",
+      "gloss": "Sự chứa lớn đến từ Cấn giữ Càn, sức mạnh và dày thực; giải bất gia thực là người có phẩm chất nhận bổng lộc bên ngoài. Nhu biến theo thuyết Chu, Ngũ trọng hiền, lợi vượt khó."
+    },
+    {
+      "id": "z1",
+      "witnessId": "Z",
+      "locator": "初九 L2250–2252",
+      "gloss": "Sơ bị Tứ giữ, tiến nguy nên nên dừng."
+    },
+    {
+      "id": "z2",
+      "witnessId": "Z",
+      "locator": "九二 L2257–2259",
+      "gloss": "Nhị bị Ngũ giữ, nhờ đắc trung mà tự ngừng không tiến."
+    },
+    {
+      "id": "z3",
+      "witnessId": "Z",
+      "locator": "九三 L2265–2269",
+      "gloss": "Hai hào dương ở cực của hai quái không giữ nhau, cùng tiến; quá cương dễ vội, cần biết khó, giữ chính và luyện thường xuyên; đọc 曰 thành 日."
+    },
+    {
+      "id": "z4",
+      "witnessId": "Z",
+      "locator": "六四 L2277–2280",
+      "gloss": "Ngăn ở lúc sừng chưa phát, ít sức hơn, lợi rất lớn."
+    },
+    {
+      "id": "z5",
+      "witnessId": "Z",
+      "locator": "六五 L2285–2287",
+      "gloss": "Đã phát mạnh thì khó dừng hơn Sơ; Ngũ nhu ở giữa, có vị, tìm đúng cơ hội điều tiết, cát nhưng không nguyên cát."
+    },
+    {
+      "id": "z6",
+      "witnessId": "Z",
+      "locator": "上九 L2294–2296",
+      "gloss": "Cảm thán về sự thông đạt vô ngại khi sức tích đã đến lúc phát."
+    },
+    {
+      "id": "h0",
+      "witnessId": "H",
+      "locator": "quái từ 通曰 L2245–2249",
+      "gloss": "Phân biệt ba mệnh đề quái từ; tích nhiều mà không chính thì rộng mà thiếu cốt yếu, không phải cứ nhiều là tốt."
+    },
+    {
+      "id": "h2",
+      "witnessId": "H",
+      "locator": "九二 通曰 L2259–2264",
+      "gloss": "Sơ cần lời khuyên dừng, Nhị tự biết dừng vì ở giữa và biết thời; phân biệt phụ kiện xe với Tiểu Súc."
+    },
+    {
+      "id": "h3",
+      "witnessId": "H",
+      "locator": "九三 通曰 L2269–2276",
+      "gloss": "Hào Tam có thể tiến nhưng đừng hăm hở quá mức; thường xuyên luyện phương tiện và bảo vệ."
+    },
+    {
+      "id": "h5",
+      "witnessId": "H",
+      "locator": "六五 通曰 L2288–2293",
+      "gloss": "Ngăn sau khi cương đã tiến khó hơn lúc chưa phát; biết cách ngăn chỗ gây hại, kết quả cát."
+    },
+    {
+      "id": "h6",
+      "witnessId": "H",
+      "locator": "上九 通曰 L2296–2300",
+      "gloss": "Không chỉ ra làm quan mà còn ví học lâu đến lúc hiểu thông suốt; không giữ rồi phát tản mạn."
+    },
+    {
+      "id": "ca",
+      "witnessId": "C",
+      "locator": "Đại Tượng 程傳 L298–299",
+      "gloss": "Nghe nhiều lời và hành vi tiền nhân, xét việc làm và tìm tâm ý, biến thành phẩm chất của mình."
+    },
+    {
+      "id": "c1",
+      "witnessId": "C",
+      "locator": "初九 程傳 L302–303",
+      "gloss": "Phải đánh giá thế thực; hành động ngay khi có nguy dễ gặp tai họa."
+    },
+    {
+      "id": "c3",
+      "witnessId": "C",
+      "locator": "九三 程傳 L313–316",
+      "gloss": "Dù tài năng mạnh và được người trên cùng chí, không được quên chuẩn bị cẩn trọng, thường xuyên luyện cách làm và phòng vệ, giữ chính."
+    },
+    {
+      "id": "y0",
+      "witnessId": "Y",
+      "locator": "Thoán 大畜 L304–333",
+      "gloss": "Ngu Phiên và Thục Tài có giải quẻ từ Đại Tráng; Ngu Phiên đọc 能健止, không đồng ý trật thứ tự 能止健; Tập Giải vẫn nêu nuôi hiền."
+    },
+    {
+      "id": "y2",
+      "witnessId": "Y",
+      "locator": "九二 L351–359",
+      "gloss": "Các dị bản 腹, 輻; lời án hiểu tháo phụ kiện giữ trục và đợi thời, không tiến cưỡng lại người đang giữ."
+    },
+    {
+      "id": "y3",
+      "witnessId": "Y",
+      "locator": "九三 L360–366",
+      "gloss": "Bản Tập Giải có 吉 và 日; Ngu Phiên giải là tập luyện xe và bảo hộ, tiến khi hợp chí."
+    },
+    {
+      "id": "y4",
+      "witnessId": "Y",
+      "locator": "六四 L368–374",
+      "gloss": "Ngu Phiên giải 告 là vật chắn ngang sừng để ngăn gây hại; Hầu Quả giải bò non không sừng, ngăn từ lúc đầu."
+    },
+    {
+      "id": "y6",
+      "witnessId": "Y",
+      "locator": "上九 L387–395",
+      "gloss": "Ngu Phiên giải 何 là 当; đường đi nhiều hướng, thuận lợi; Vương ghi giữ cực thì thông."
+    },
+    {
+      "id": "k5",
+      "witnessId": "K",
+      "locator": "六五 L376–385, 崔覲曰",
+      "gloss": "Lợn vốn mạnh và hung, khi tính hung được điều tiết thì dù còn nanh cũng không gây hại, có thể chế ngự."
+    },
+    {
+      "id": "p4",
+      "witnessId": "P",
+      "locator": "六四, 程傳 L107–118",
+      "gloss": "Ngăn điều xấu lúc chưa phát, đỡ việc phải trấn áp khi đã thành; rất đáng mừng."
+    },
+    {
+      "id": "p5",
+      "witnessId": "P",
+      "locator": "六五, 程子曰 và 萊按 L119–135",
+      "gloss": "Dùng bạo lực để chế từng việc không thắng, cần nắm đúng chỗ cốt yếu. Lời án ghi cách đọc giảm xung lực hung của vật và dị giải cọc buộc; bản chép chưa hiệu đính, đối chiếu k5/z5."
+    },
+    {
+      "id": "d0",
+      "witnessId": "D",
+      "locator": "quái/Đại Tượng 謹按 L290–301",
+      "gloss": "Giữ và tích liên hệ với nhau, khi đầy phải phát; học cần thể hiện trong tâm và hành động, không chỉ tăng hiểu biết."
+    },
+    {
+      "id": "d5",
+      "witnessId": "D",
+      "locator": "六五 謹按 L329–331",
+      "gloss": "Đọc 牙 là cọc giữ vật; dù tính đã hiền vẫn cần biện pháp ngăn ngừa thích hợp, không phải chỉ chống một biểu hiện."
+    }
+  ],
+  "meaning": {
+    "nature": "大畜 là sự kiềm giữ sức mạnh lớn, nuôi dưỡng người có tài đức và tích lũy đức bằng việc học. Quái từ nêu ba điều: giữ chính, không ăn ở nhà là cát, lợi vượt sông lớn. Lớp Thoán giải bằng sức mạnh đi với đôn hậu, thực chất và đổi mới đức, trọng hiền, nuôi hiền; không chỉ tích lũy của cải hay tài năng cho cá nhân. Đại Tượng đưa việc học lời nói và hành động tiền nhân vào tu dưỡng thực tế.",
+    "movement": "Càn mạnh muốn tiến gặp Cấn có sức dừng; dừng để chứa và nuôi, không phải triệt tiêu sức mạnh. Sơ và Nhị là bên bị kiềm giữ; Tứ và Ngũ là bên có thể ngăn sức mạnh dưới; Tam và Thượng cùng chí nên đường thông. Khi được sử dụng đúng, sức tích lũy và sự nâng đỡ người hiền làm việc khó khả thi. Không đồng nhất quẻ với chờ đợi hoặc khích lệ hành động bất kể điều kiện.",
+    "timeAndPosition": "Trong Vương–Khổng/Chu Hy: 1–4 và 2–5 có quan hệ ứng nhưng ở thời Đại Súc trở thành quan hệ ngăn giữ. Sơ cương ở đầu, cần được cảnh tỉnh; Nhị cương cư nhu và đắc trung, có khả năng tự dừng. Tam cương cư cương ở cuối Càn, Thượng cương ở cuối Cấn: cùng ý, không phải chính ứng âm dương thường lệ; đường mở song cần biết khó, giữ chính, tập luyện/phòng bị. Tứ nhu đúng vị, ngăn ở lúc mới nảy sinh; Ngũ nhu trung ở vị tôn, xử lý lực đã mạnh bằng cách thích hợp; Thượng là lúc sự giữ đã tới giới hạn và có thể thông. Không đọc sáu hào thành sáu giai đoạn bắt buộc của một người.",
+    "limits": "利貞 không phải cứ tích nhiều là tốt; 利涉大川 là thuận lợi làm việc khó, không bảo đảm kết quả. Sơ có nguy thực, dừng có lợi; Nhị trung nên không lỗi nếu tự dừng, không phải dự báo hỏng xe; Tam chỉ lợi tiến khi giữ chính, biết khó và chuẩn bị, lại có sự đồng tâm. Tứ 元吉 mạnh hơn Ngũ 吉, do ngăn hại trước khi phát dễ hơn khi đã mạnh. Thượng 亨, không hứa thành tựu cụ thể hoặc thời điểm. Hình tượng vật nuôi chỉ minh họa cơ chế, không chuyển thành lời khuyên chăn nuôi hay cưỡng ép người khác.",
+    "uncertainty": "不家食: nghĩa chữ không ăn ở nhà, Chu Hy giải nhận bổng lộc ở triều, Thoán/Vương–Khổng nhấn vai trò nuôi hiền của bên có nguồn lực; diễn đạt hai phía, không bảo bỏ nhà. Cách giải quẻ biến: Chu Hy từ Nhu, Ngu Phiên/Thục Tài trong Tập Giải dùng Đại Tráng (không chọn một thuyết làm nghĩa tất yếu). Thoán có dị văn 能健止 mà Ngu Phiên nói bản đọc 能止健 sai, nhưng hai cách đều nêu sức mạnh và biết dừng. Nhị có 輹/腹/輻; Vương–Khổng hình ảnh xe hư nếu cố tiến, Chu Hy tự dừng, Tập Giải có tháo bộ phận giữ trục đợi thời. Tam bản Chu Dịch/Tập Giải có 吉 và 日, Chính Nghĩa/Bản Nghĩa thường 曰 và không 吉 riêng; Chu Hy đọc 曰 là 日, Trình Di hiểu luyện thường xuyên, Vương–Khổng hiểu 閑 là ngăn và 衛 là bảo hộ; cùng giữ điều kiện khi tiến. Tứ 牿/告 và cách gọi bê chưa có sừng, vật chắn sừng (không phải chỉ là tập tục chăn nuôi). Ngũ 豶 và 牙 có giải là loại bỏ/ngăn răng (Vương–Khổng), làm lợn bớt hung dù còn nanh (Thôi Cận/Trình Di), hay cọc buộc (Hợp Đính và chú giải trong trang scan chưa hiệu đính). Thượng 何 Vương coi là lời hỏi còn gì phải giữ; Chu Hy là lời cảm thán; Ngu Phiên giải 当. Không cụ thể hóa tranh luận từ vựng thành chỉ thị hành động; giữ điểm chung của điều tiết và thời điểm."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tích lũy là trục lớn; tiêu đề original rõ, ngắn, không tự nó bảo chỉ tích tài sản. Core/symbolic bổ sung nghĩa kiềm giữ và dưỡng hiền.",
+      "anchorIds": [
+        "j0",
+        "t0a",
+        "t0c",
+        "w0",
+        "z0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "rewrite",
+      "reason": "Original mô tả vận động bên trong núi; Đại Tượng nói trời ở trong núi. Viết hình ảnh chứa cả bầu trời, không diễn giải động học trong trường ảnh.",
+      "anchorIds": [
+        "ta",
+        "wa",
+        "ca"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Original có ý giữ sức nhưng thiếu mục đích Đại Tượng là học và tích đức; sửa rõ biết giữ và biến bài học tiền nhân thành phẩm chất.",
+      "anchorIds": [
+        "ta",
+        "wa",
+        "ca",
+        "t0a",
+        "d0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original tích tri thức và nguồn lực nhưng thiếu chính, trọng hiền/nuôi hiền và lợi vượt sông lớn. Bổ sung hai phía hỗ trợ người có tài đức, tham gia đóng góp, việc lớn có thể thuận lợi. Không phán chắc chắn.",
+      "anchorIds": [
+        "j0",
+        "t0a",
+        "t0b",
+        "t0c",
+        "w0",
+        "z0",
+        "h0",
+        "y0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Giữ mệnh đề tích không phải chỉ để giữ; bổ sung nguy cơ tiến khi bị cản (Sơ) và thiếu phương hướng đúng (quái từ, Hồ), lúc thông cần dùng sức.",
+      "anchorIds": [
+        "j0",
+        "j1",
+        "j6",
+        "t0c",
+        "h0",
+        "w1",
+        "w6",
+        "d0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Original kết tinh đúng điều tích là nhằm làm việc đáng làm, không phải sở hữu tối đa; bổ trợ core, không thay cho quái từ.",
+      "anchorIds": [
+        "j0",
+        "t0b",
+        "t0c",
+        "ta",
+        "z0",
+        "h0",
+        "d0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Biết dừng trước nguy hiểm gọi đúng điều nên làm, không hạ thấp nguy cơ.",
+      "anchorIds": [
+        "j1",
+        "t1",
+        "w1",
+        "c1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Không có căn cứ bắt buộc thiếu nguồn lực hoặc cơ hội hấp dẫn. Trở ngại có sức ngăn ở Tứ, phải dừng để tránh nguy.",
+      "anchorIds": [
+        "j1",
+        "t1",
+        "w1",
+        "z1",
+        "c1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ ý chấp nhận sự kiềm giữ, phù hợp Nhị chủ động dừng khi có trở lực.",
+      "anchorIds": [
+        "j2",
+        "t2",
+        "w2",
+        "z2",
+        "h2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Không suy luận người tài chưa gặp môi trường hoặc buộc củng cố phần thiếu. Giữ xe bị tháo bộ phận giữ bánh và điều kiện tự dừng để không lỗi; không phán sự cố xe thật.",
+      "anchorIds": [
+        "j2",
+        "t2",
+        "w2",
+        "z2",
+        "h2",
+        "y2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Nêu đúng yếu tố luyện tập để có thể đi, đoạn mới nói rõ đã mở đường và điều kiện tiến.",
+      "anchorIds": [
+        "j3",
+        "t3",
+        "z3",
+        "c3",
+        "h3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bổ sung điều kiện đồng chí hướng, biết khó, chính trực, rèn luyện/phòng bị và lợi tiến; không chỉ nói cơ hội tương lai.",
+      "anchorIds": [
+        "j3",
+        "t3",
+        "w3",
+        "z3",
+        "c3",
+        "h3",
+        "y3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ diễn đạt original về giới hạn từ khi sức mạnh còn nhỏ, đúng ngăn hại trước khi phát.",
+      "anchorIds": [
+        "j4",
+        "t4",
+        "w4",
+        "z4",
+        "p4",
+        "y4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ danh sách ví dụ hiện đại rời nhau, giữ cốt lõi ngăn hại sớm, mềm thay đối đầu và mức rất tốt của 元吉.",
+      "anchorIds": [
+        "j4",
+        "t4",
+        "w4",
+        "z4",
+        "p4",
+        "y4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "revise",
+      "reason": "Original nói hung hăng cũng sát một cách giải; mở sang nguồn gây hại khi đã mạnh, phân biệt với Tứ phòng từ lúc đầu.",
+      "anchorIds": [
+        "j5",
+        "t5",
+        "w5",
+        "z5",
+        "k5",
+        "p5",
+        "d5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ tinh thần tìm nguyên nhân, thêm bối cảnh đã khó chế, cách khống chế đúng điểm và quyền hạn/đúng mức; cát có điều kiện, không cho rằng chỉ đổi môi trường sẽ đủ. Không hiện đại hóa chăn nuôi hay trừng phạt.",
+      "anchorIds": [
+        "j5",
+        "t5",
+        "w5",
+        "z5",
+        "h5",
+        "k5",
+        "p5",
+        "d5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ hình ảnh đường lớn mở ra, dễ hiểu và đúng Thượng.",
+      "anchorIds": [
+        "j6",
+        "t6",
+        "w6",
+        "z6",
+        "h6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Nhấn lúc kiềm giữ đã hết và đường thông để dùng những gì đã tích; tránh lý giải duy nhất bằng nguồn lực vững hoặc bảo đảm thành tựu.",
+      "anchorIds": [
+        "j6",
+        "t6",
+        "w6",
+        "z6",
+        "h6",
+        "y6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "初九: bị Tứ ngăn lúc mới tiến; có nguy, dừng có lợi và tránh họa. Khác Nhị là lời cảnh tỉnh trước khi cố tiến (j1,t1,w1,z1)."
+    },
+    {
+      "position": 2,
+      "observation": "九二: bị Ngũ giữ nhưng ở giữa biết tự dừng. Hình tượng xe ngừng, có thể không mắc lỗi; khác Sơ ở khả năng tiết chế đã có (j2,t2,w2,z2,y2)."
+    },
+    {
+      "position": 3,
+      "observation": "九三: cùng chí với Thượng, đường đã khả dụng; biết khó giữ chính, luyện và phòng vệ là điều kiện để lợi tiến. Không chỉ chờ kỹ năng tương lai (j3,t3,z3,c3,y3)."
+    },
+    {
+      "position": 4,
+      "observation": "六四: phía ngăn, phòng sớm khi cương còn nhỏ, không cần cưỡng chế mạnh, rất có lợi (j4,w4,z4,p4)."
+    },
+    {
+      "position": 5,
+      "observation": "六五: phía ngăn, lực đã mạnh; vị thế và phương pháp hợp lý ngăn gây hại, cát nhưng không đồng cấp nguyên cát như Tứ (j5,w5,z5,k5,p5)."
+    },
+    {
+      "position": 6,
+      "observation": "上九: thời giữ đã đến cực, đường thông, có thể thực hành và phát huy những gì đã tích; không phải dục vọng tiến bất kể giới hạn (j6,t6,w6,z6,h6)."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu độc lập từng trường với kinh, Thoán/Tượng, Vương–Khổng, Chu, Hồ, Trình và Tập Giải. Sửa draft Sơ từ mô tả tự chủ chung thành thực có trở lực và dừng có lợi; bỏ thiếu nguồn lực như điều kiện bắt buộc. Nhị giữ xe tháo bộ phận, tự dừng và điều kiện không lỗi; Tam bổ sung sự đồng chí, thực sự lợi đi khi biết khó, chính, rèn và phòng bị. Tứ giữ nguyên cát bằng mức rất tốt; Ngũ sửa tiêu đề từ hóa giải sức mạnh thành ngăn điều gây hại để không coi mọi sức mạnh là xấu, và giữ khác biệt ngăn trước/đã phát. Thượng giữ thông đạt, không hứa thành tựu. Core khôi phục trọng/nuôi hiền và vượt việc khó; naturalImage bỏ diễn tả động học không có trong Đại Tượng. Đối chiếu các dị giải ở meaning.uncertainty; không thêm sự kiện hay tiên đoán.",
+    "editorial": "L1 PASS: title, hình ảnh, 6 đoạn tự đủ nghĩa không cần biết cấu tạo quẻ. L2 PASS: tên nhà chú, trích Hán và thuật ngữ nghiên cứu chỉ ở audit/log. L3 PASS: kiểm 18 đường dẫn với anchor, 6 hào có cơ chế khác nhau, độ nguy/cát và điều kiện giữ đủ, Ngũ khác Tứ. L4 PASS: đã sửa naturalImage từ “Hình ảnh bầu trời rộng lớn được núi bao chứa” thành “Bầu trời rộng lớn nằm trong lòng núi”; Sơ bỏ câu kết lặp để nói dừng có lợi; Ngũ bỏ “Đây là cách tạo ra” và làm rõ nguồn gây hại, các đoạn gọn; giữ 7 trường original sát nghĩa. L5 PASS: kiểm quẻ tĩnh và từng hào độc lập, bốn vai, không phán chắc hay gắn lĩnh vực. Đối chiếu field paths: editorial.coreMeaning (original chỉ tích lũy tri thức/năng lực, nay khôi phục dưỡng hiền và lợi việc lớn j0/t0b); lineReadings.1.interpretation (original củng cố phần thiếu, nay tự dừng như xe ngừng để tránh lỗi j2/t2/z2); editorial.symbolicInterpretation (original chỉ tích sức, nay học lời và việc người đi trước ta/ca); lineReadings.3.title giữ vì ngăn hại từ đầu z4. Đọc bằng mắt từng trường và cả bộ, không xác minh được đọc thành tiếng bằng âm thanh; không tuyên bố gate máy chứng nhận."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 26,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "26 [111001] không đổi: chỉ đọc title/core/shadow/wisdom. Tích lũy có hướng đúng, học và nuôi người tài, có sức làm việc khó; không tự gán rằng phải dừng vì Sơ hay đã mở đường như Thượng."
+    },
+    {
+      "kind": "main",
+      "main": 26,
+      "changingPositions": [
+        1,
+        3
+      ],
+      "emerging": 4,
+      "observation": "26 [111001] lật 1,3 → [010001] = 04 Sơn Thủy Mông. Core đứng độc lập: giữ sức, tích phẩm chất, trọng người có tài. Sơ cảnh báo tiến lúc nguy, Tam nói tiến có điều kiện trong tình thế khác nhau; không chuyển core thành lời phán, không tổng hợp thay người dùng."
+    },
+    {
+      "kind": "changing-line",
+      "main": 26,
+      "changingPositions": [
+        2
+      ],
+      "emerging": 22,
+      "observation": "26 [111001] lật 2 → [101001] = 22 Sơn Hỏa Bí. Chỉ đọc Nhị như tín hiệu biết tự dừng khi bị ngăn để tránh lỗi, không suy diễn toàn bộ tương lai, cũng không thay bằng Sơ hay Thượng."
+    },
+    {
+      "kind": "emerging",
+      "main": 9,
+      "changingPositions": [
+        5
+      ],
+      "emerging": 26,
+      "observation": "09 [111011] lật 5 → [111001] = 26 Sơn Thiên Đại Súc. Dùng core 26 như một hướng có thể hình thành: khả năng kiềm giữ và nuôi tích lớn hơn, tạo điều kiện phát huy phẩm chất; không khẳng định đã đủ lực hoặc kết quả chắc chắn."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

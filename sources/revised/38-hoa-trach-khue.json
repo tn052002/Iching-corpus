@@ -1,0 +1,61 @@
+{
+  "number": 38,
+  "name": "Hỏa Trạch Khuê",
+  "shortName": "Khuê",
+  "chineseName": "睽",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Khi khác biệt không nhất thiết là chia cách",
+    "artwork": "38.webp",
+    "naturalImage": "Lửa ở trên bốc lên, nước đầm ở dưới chảy xuống.",
+    "symbolicInterpretation": "Lửa và nước cùng hiện diện mà vận động theo hai hướng trái ngược. Con người có thể cùng chung một hoàn cảnh nhưng không còn hướng về cùng một mục đích.",
+    "coreMeaning": "Có những lúc người ta ở gần nhau nhưng nhìn nhận sự việc khác nhau, thậm chí muốn đi theo hai hướng trái ngược. Khi chưa có đủ sự đồng thuận, việc nhỏ vẫn có thể thuận lợi nếu biết nói chuyện mềm mỏng, nhìn rõ vấn đề và tìm được phần có thể hợp tác. Những việc lớn cần nhiều người đồng lòng thì chưa phải lúc thúc đẩy.",
+    "shadow": "Khác biệt dễ trở thành chia cách nếu mỗi người chỉ nhìn từ phía mình. Cố buộc mọi người đồng ý hoặc làm việc lớn khi chưa có đủ sự đồng lòng có thể khiến bất hòa trầm trọng hơn.",
+    "distilledWisdom": "Trí tuệ trước khác biệt không nằm ở việc buộc mọi người giống mình, mà ở khả năng tìm sự hòa hợp mà không phủ nhận những điều riêng có."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đừng cưỡng ép điều đã rời xa",
+      "interpretation": "Khi có điều rời xa, không nhất thiết phải vội đuổi theo; biết để yên có thể cho nó cơ hội tự trở lại và giúp ta bớt hối tiếc. Nếu buộc phải tiếp xúc với người có ác ý, hãy giữ thái độ đúng mực để tránh chuốc thêm rắc rối, không vì thế mà tin cậy họ."
+    },
+    {
+      "position": 2,
+      "title": "Tìm lối khác để gặp người có thể hỗ trợ",
+      "interpretation": "Khi những cách tiếp cận thông thường không giúp hai bên gặp nhau, một lối khác ít câu nệ hình thức có thể đưa mình đến với người có khả năng hỗ trợ và cùng chí hướng. Biết linh hoạt mà không làm trái nguyên tắc giúp tránh sai lầm."
+    },
+    {
+      "position": 3,
+      "title": "Khó khăn ban đầu chưa phải kết cục",
+      "interpretation": "Việc đang làm bị cản từ nhiều phía, thậm chí mình đã phải chịu tổn hại. Khởi đầu khó khăn không có nghĩa là mọi cố gắng đều vô ích. Nếu giữ vững điều đúng đắn và có được sự hỗ trợ phù hợp, việc ấy vẫn có thể đi đến kết quả tốt."
+    },
+    {
+      "position": 4,
+      "title": "Tìm người đáng tin giữa sự cô lập",
+      "interpretation": "Giữa cảnh không có người hỗ trợ, gặp được người cùng chí hướng là cơ hội thoát khỏi sự cô lập. Lòng tin phải có từ cả hai phía. Tình thế vẫn có rủi ro, nhưng sự chân thành và thận trọng khi cùng nhau hành động có thể giúp tránh sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Vượt qua rào cản để đến gần",
+      "interpretation": "Người thực sự đồng lòng đã giúp mở đường vượt qua trở ngại ngăn hai bên đến với nhau. Khi đã có sự hỗ trợ như vậy, chủ động tiến đến hợp tác có thể đem lại điều tốt đẹp và giúp xóa đi nỗi hối tiếc."
+    },
+    {
+      "position": 6,
+      "title": "Đừng để nghi kỵ biến người khác thành kẻ thù",
+      "interpretation": "Khi nghi ngờ đến mức tự cô lập mình, ta có thể xem người muốn đến gần là mối đe dọa, thậm chí tưởng ra điều không có. Nếu nhận ra mình đã hiểu lầm, có thể thôi phòng vệ và mở đường cho sự hòa hợp. Chỉ khi những nghi ngờ thật sự được giải tỏa, việc tiến đến với nhau mới trở nên thuận lợi."
+    }
+  ],
+  "source": {
+    "file": "38-hoa-trach-khue.md",
+    "sha256": "6c60b5ad8b4be8382860b45ff13797b01506186190482c2d2a8512144397dc1f"
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "number": 34,
+  "sourceFile": "34-loi-thien-dai-trang.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易/大壯 — Kinh",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/大壯",
+      "accessed": "2026-12-21; mở trang và đọc trực tiếp quái từ và cả sáu hào, dòng 120–127 qua web."
+    },
+    {
+      "id": "Z",
+      "title": "周易/大壯 — Thoán và Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/大壯",
+      "accessed": "2026-12-21; mở trang và đọc trực tiếp Thoán, Đại Tượng và sáu Tiểu Tượng, dòng 128–138 qua web."
+    },
+    {
+      "id": "WK",
+      "title": "周易正義/04大壯 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/04大壯",
+      "accessed": "2026-12-21; mở trang và đọc trực tiếp toàn mục Đại Tráng, dòng 126–185 qua web."
+    },
+    {
+      "id": "ZH",
+      "title": "Chu Hy 本義 trong 周易本義通釋 quyển 02",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷02",
+      "accessed": "2026-12-21; mở trang và đọc trực tiếp mục Đại Tráng, dòng 343–416; phân biệt phần 本義 và phần 通曰 qua web."
+    },
+    {
+      "id": "HT",
+      "title": "Hồ Bính Văn 通釋 trong 周易本義通釋 quyển 02",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷02",
+      "accessed": "2026-12-21; mở trang và đọc trực tiếp phần 通曰 tại từng hào và quái từ, dòng 346–416 qua web."
+    },
+    {
+      "id": "CY",
+      "title": "Trình Di 程傳 trích trong 周易孔義集說 quyển 09",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易孔義集說_(四庫全書本)/卷09",
+      "accessed": "2026-12-21; mở trang và đọc trực tiếp các đoạn ghi 程傳 tại quái từ, Sơ, Nhị, Tam, dòng 173–179; không nhận là đã đọc toàn bộ Trình Truyện độc lập qua web."
+    },
+    {
+      "id": "YZ",
+      "title": "Chu Hy 朱子語類/072 — 大壯",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/朱子語類/072",
+      "accessed": "2026-12-21; mở trang và đọc trực tiếp mục Đại Tráng, dòng 205–220 qua web."
+    },
+    {
+      "id": "KY",
+      "title": "周易孔義集說 quyển 09 — tập thuyết và lời 按",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易孔義集說_(四庫全書本)/卷09",
+      "accessed": "2026-12-21; mở trang và đọc trực tiếp mục Đại Tráng dòng 171–186, chú ý lời 按 của người tập giải và các tác giả ghi tên qua web."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ — 利貞",
+      "gloss": "Chỉ nêu lợi khi giữ đúng; không nêu lợi vô điều kiện hay mọi việc đều hanh thông."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Thoán — 大者壯、剛以動、正大",
+      "gloss": "Cái lớn đang mạnh lên, cứng mạnh bên trong kết hợp với vận động; sức mạnh chân chính gắn với lẽ đúng."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng — 雷在天上、非禮弗履",
+      "gloss": "Sấm trên trời; người có phẩm chất không thực hiện việc trái khuôn phép chính đáng."
+    },
+    {
+      "id": "WK0",
+      "witnessId": "WK",
+      "locator": "Quái từ/Thoán, sớ dòng 128–136",
+      "gloss": "Bốn hào dương lớn dần; Càn cương kiện và Chấn động; cái lớn được chính; không đồng nhất uy thế với sức mạnh chân chính."
+    },
+    {
+      "id": "WKI",
+      "witnessId": "WK",
+      "locator": "Đại Tượng, chú/sớ dòng 138–143",
+      "gloss": "Cực thịnh dễ kiêu ngạo quá mức; trái lễ sẽ làm mất chính sức mạnh đang có."
+    },
+    {
+      "id": "ZH0",
+      "witnessId": "ZH",
+      "locator": "Quái từ, dòng 344–346",
+      "gloss": "Dương đã thịnh, tiềm năng hanh thông được cho là dễ thấy nhưng điều kiện chính vẫn là giữ đúng và vững."
+    },
+    {
+      "id": "CY0",
+      "witnessId": "CY",
+      "locator": "Quái từ, 程傳 dòng 173",
+      "gloss": "Sức mạnh không được định hướng đúng chỉ còn là sự mạnh bạo, không phải đạo người có phẩm chất."
+    },
+    {
+      "id": "YZ0",
+      "witnessId": "YZ",
+      "locator": "Đại Tượng, dòng 209–215",
+      "gloss": "Chu Hy giải theo hướng tự thắng mình, dứt hành vi không đúng bằng sự quyết đoán; không phải áp lực lên người khác."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初九 — 壯于趾、征凶、有孚",
+      "gloss": "Mạnh ở ngón chân, tiến sẽ gặp hung; chữ 有孚 có thể liên hệ sự chắc chắn của cảnh báo."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Sơ Tiểu Tượng — 其孚窮也",
+      "gloss": "Xu thế tiến bằng sức ở dưới cùng dẫn đến bế tắc, không phải dấu hiệu tin cậy dẫn đến thành công."
+    },
+    {
+      "id": "WK1",
+      "witnessId": "WK",
+      "locator": "Sơ, chú/sớ dòng 145–151",
+      "gloss": "Vị thấp mà dùng sức lấn phạm, bước tiến ấy đáng tin là sẽ khốn cùng."
+    },
+    {
+      "id": "ZH1",
+      "witnessId": "ZH",
+      "locator": "Sơ, dòng 356–359",
+      "gloss": "Chân là vật tiến động, dương cứng ở dưới; tiến bằng sức trong thời đang mạnh là bất lợi nghiêm trọng."
+    },
+    {
+      "id": "HT1",
+      "witnessId": "HT",
+      "locator": "Sơ 通曰 dòng 359–365",
+      "gloss": "So với Bí, cũng là chân nhưng thời khác; nhấn mạnh nguy hại của việc nhất định tiến và cách hiểu 有孚 là hung có thể tin chắc."
+    },
+    {
+      "id": "KY1",
+      "witnessId": "KY",
+      "locator": "Sơ, lời 按 dòng 175",
+      "gloss": "Ghi các cách quy chữ 孚 về hào bốn, hai hoặc nhóm dương; tập giải nghiêng cách cũ là nhấn mạnh hậu quả, vẫn lưu nghi."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "九二 — 貞吉",
+      "gloss": "Tốt nếu giữ đúng, không có lời chủ động tiến."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Nhị Tiểu Tượng — 以中也",
+      "gloss": "Điều tốt do giữ mức cân bằng."
+    },
+    {
+      "id": "WK2",
+      "witnessId": "WK",
+      "locator": "Nhị, chú/sớ dòng 153–157",
+      "gloss": "Dương cư âm ở giữa, khiêm nhường không tự nâng mình, không vượt điều đúng."
+    },
+    {
+      "id": "ZH2",
+      "witnessId": "ZH",
+      "locator": "Nhị, dòng 366–369",
+      "gloss": "Không đắc chính theo vị nhưng có trung; tận dụng trung để đạt chính mới có cát."
+    },
+    {
+      "id": "YZ2",
+      "witnessId": "YZ",
+      "locator": "Nhị so Tứ, dòng 216",
+      "gloss": "Nhị giữ mình, chưa tiến; phía trước còn hai hào dương chắn."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "九三 — 用壯 / 用罔、貞厲、觸藩羸角",
+      "gloss": "Hình dê đực húc rào, sừng mắc lại; sự cứng mạnh quá độ mang nguy hiểm, kể cả trong tình thế tự thấy đúng."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tam Tiểu Tượng — 小人用壯、君子罔",
+      "gloss": "Phân biệt phản ứng của người ưa dùng lực và người có phẩm chất với chữ 罔 còn đa nghĩa."
+    },
+    {
+      "id": "WK3",
+      "witnessId": "WK",
+      "locator": "Tam, chú/sớ dòng 159–164",
+      "gloss": "罔 là lưới tự vướng, người có phẩm chất nhận ra cái mà kẻ ưa sức mạnh xem là ưu thế cũng chính là bẫy."
+    },
+    {
+      "id": "ZH3",
+      "witnessId": "ZH",
+      "locator": "Tam, dòng 371–375",
+      "gloss": "罔 đọc là không coi chướng ngại ra gì, quá dũng; dù chính vẫn nguy, 羸 là khốn."
+    },
+    {
+      "id": "CY3",
+      "witnessId": "CY",
+      "locator": "Tam, 程傳 dòng 179",
+      "gloss": "Người ưa sức dùng bạo lực, người chí cương có thể xem thường mọi trở ngại, cả hai đều có thể vì quá cứng mà gặp hại."
+    },
+    {
+      "id": "KY3",
+      "witnessId": "KY",
+      "locator": "Tam, lời 按 dòng 180",
+      "gloss": "Có lối đọc không dùng sức; tập giải dựa 貞厲 và ảnh tượng chung thiên về hai đối tượng cùng mắc lỗi quá mạnh."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "九四 — 貞吉悔亡、藩決不羸、大輿之輹/腹",
+      "gloss": "Giữ đúng thì thuận lợi và hết hối; rào mở, không vướng, bộ phận dưới xe lớn vững."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tứ Tiểu Tượng — 尚往",
+      "gloss": "Có thể tiếp tục tiến, khác hẳn điều chỉ nên tự giữ của Nhị."
+    },
+    {
+      "id": "WK4",
+      "witnessId": "WK",
+      "locator": "Tứ, chú/sớ dòng 166–171",
+      "gloss": "Cứng mà ở vị mềm, giữ khiêm; không mất sức mạnh, đường phía trước không cản; bộ phận giữ xe đủ chắc để đi."
+    },
+    {
+      "id": "ZH4",
+      "witnessId": "ZH",
+      "locator": "Tứ, dòng 382–386",
+      "gloss": "Rào mở vì phía trước là hai âm; lực không quá cứng, sức đủ dùng cho bước tiến; giữ chính là điều kiện."
+    },
+    {
+      "id": "HT4",
+      "witnessId": "HT",
+      "locator": "Tứ, 通曰 dòng 388–393",
+      "gloss": "Khác Đại Súc xe mất chốt vì bị ngăn: ở đây không bị cản và bộ phận xe chịu lực vững."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "六五 — 喪羊于易、無悔",
+      "gloss": "Mất dê ở nơi dễ dàng/ở đồng biên, không hối; không nói cát hay thắng lợi."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Ngũ Tiểu Tượng — 位不當",
+      "gloss": "Vị không tương xứng; mất cái mạnh trong một hoàn cảnh không phù hợp."
+    },
+    {
+      "id": "WK5",
+      "witnessId": "WK",
+      "locator": "Ngũ, chú/sớ dòng 173–178",
+      "gloss": "Mềm ở vị cứng, không nên ngăn sức đang tiến; chủ động bỏ thế cứng trước khi bị ép, giao việc cho người có khả năng (Nhị), không hối."
+    },
+    {
+      "id": "ZH5",
+      "witnessId": "ZH",
+      "locator": "Ngũ, dòng 394–398",
+      "gloss": "Mềm ở giữa không húc; mất sức mạnh mà không hối. 易 nghĩa dễ/không hay biết hoặc địa giới, hai cách đọc đều được ghi."
+    },
+    {
+      "id": "HT5",
+      "witnessId": "HT",
+      "locator": "Ngũ, 通曰 dòng 399–407",
+      "gloss": "Một số nhà giải dê là nhóm dương; Chu Hy giải là chính Ngũ mất sức mạnh, không tranh; vô hối không phải lời khen cao."
+    },
+    {
+      "id": "YZ5",
+      "witnessId": "YZ",
+      "locator": "Ngũ, dòng 216",
+      "gloss": "Chu Hy trong ngữ lục nghiêng cách đọc 易 là 疆埸, khác nhấn mạnh dễ dàng trong Bản Nghĩa."
+    },
+    {
+      "id": "KY5",
+      "witnessId": "KY",
+      "locator": "Ngũ, các tập thuyết và lời 按 dòng 183–184",
+      "gloss": "Có ý xem mất phần cứng của chính mình, có ý nhấn thiếu năng lực tại vị cao; ở giữa giúp vô hối chứ không mặc định mất sức là thành công."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上六 — 不能退、不能遂、無攸利、艱則吉",
+      "gloss": "Dê mắc rào, không tiến không lùi, không có lợi; biết đối diện khó khăn thì mới có khả năng tốt."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Thượng Tiểu Tượng — 不詳、咎不長",
+      "gloss": "Tình trạng lưỡng nan do thiếu cân nhắc; xử lý đúng trước gian nan giúp lỗi không kéo dài."
+    },
+    {
+      "id": "WK6",
+      "witnessId": "WK",
+      "locator": "Thượng, chú/sớ dòng 179–185",
+      "gloss": "Có ứng với Tam nhưng sợ lực đang tăng, tiến thoái không dứt; nghi ngờ không quyết không có lợi; xác định phần việc và giữ chí giúp lo lắng tiêu."
+    },
+    {
+      "id": "ZH6",
+      "witnessId": "ZH",
+      "locator": "Thượng, dòng 408–411",
+      "gloss": "Tráng và động đã đến cùng, nhưng bản chất còn mềm nên nếu nhận biết và xử lý gian nan, vẫn có cơ hội tốt."
+    },
+    {
+      "id": "HT6",
+      "witnessId": "HT",
+      "locator": "Thượng, 通曰 dòng 411–416",
+      "gloss": "Cùng hình dê với Tam nhưng Tam quá cứng tự mắc, Thượng còn khả năng đổi vì mềm và thời tráng đã cùng."
+    },
+    {
+      "id": "YZ6",
+      "witnessId": "YZ",
+      "locator": "Thượng, dòng 216",
+      "gloss": "Dù không có đường tiến lùi ngay, điều kiện gian nan mới dẫn đến cơ hội đi tiếp."
+    },
+    {
+      "id": "KY6",
+      "witnessId": "KY",
+      "locator": "Thượng, 項平甫 dòng 186",
+      "gloss": "Vội động thiếu xét kỹ thì tiến thoái mất căn cứ; coi việc khó mà xét kỹ mới tránh lỗi."
+    }
+  ],
+  "meaning": {
+    "nature": "Đại Tráng là thế dương đang lớn mạnh, không phải Càn thuần tạo dựng. Kinh chỉ nói lợi trinh; Thoán xác lập cương kết hợp động và cái lớn phải chính; Tượng chuyển sức mạnh vào việc tự chế và không làm trái phép.",
+    "movement": "Bốn dương tiến lên dưới hai âm; thế mạnh bên trong đã phát ra hành động bên ngoài. Nhị có trung và tự giữ; Tứ trước hai âm có đường mở mà vẫn khiêm; Sơ/Tam cứng ở vị cứng dẫn đến hung/nguy; Ngũ mềm có thể mất thế cứng không hối; Thượng ở cực động, tiến thoái kẹt nhưng xử lý gian nan còn lối chuyển.",
+    "timeAndPosition": "Hào thứ nhất chưa ở vị nên tiến bằng lực, Nhị giữa hạ quái không chính vị nhưng trung, Tam ở cuối hạ quái và ngay trước Tứ cứng, Tứ ở vị mềm bắt đầu ngoại quái, hai âm phía trên không tạo cùng trở lực, Ngũ ở vị dương nhưng âm và trung liên hệ Nhị, Thượng ở cực động, ứng Tam. Không suy cát hung chỉ từ chính vị, không coi sáu hào là một diễn tiến bắt buộc.",
+    "limits": "Quái từ: lợi nếu giữ điều đúng; Sơ hung khi tiến; Nhị cát khi trinh; Tam nguy dù kiên định/đúng ý nếu quá lực; Tứ cát hết hối nếu trinh; Ngũ vô hối chứ không phán thắng; Thượng không có lợi trong thế lưỡng nan, chỉ khi nhận diện và xử lý gian nan mới có khả năng tốt.",
+    "uncertainty": "Sơ 有孚: sớ và Bản Nghĩa xem là nhấn tính chắc chắn của hung; tập giải lưu dị giải quan hệ ứng/tin cậy. Tam 罔: Vương/Khổng xem là lưới tự vướng được người có phẩm chất nhận ra; Trình/Chu đọc thái quá coi thường chướng ngại; có cách đọc không dùng sức (tập giải ghi và phản biện). Tứ 轝/輿, 腹/輹 dị bản: chung hình xe lớn và phần chịu lực, không khẳng định một chi tiết cơ khí. Ngũ 易 có thể nghĩa dễ dàng, không hay biết, hoặc vùng biên; Chu Hy ngữ lục nghiêng nghĩa sau. Dê có thể là sức của chính Ngũ hoặc thế mạnh khác được nhường, không đồng nhất mất quyền với thành tựu. Thượng 不詳 được chú sớ đọc gần 不祥, các nhà khác giải thiếu xem xét kỹ; WK khai triển do dự và ứng Tam, Chu Hy nhấn động cực mà còn mềm. Không chuyển định thời thành dự báo lịch."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tiêu đề đời thường nêu đúng giới hạn sử dụng sức mạnh, phù hợp lợi trinh và không làm điều trái.",
+      "anchorIds": [
+        "J0",
+        "ZI",
+        "WKI"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Giữ đúng ảnh sấm trên trời và thế sức mạnh đang lớn.",
+      "anchorIds": [
+        "ZI",
+        "Z0"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Bỏ lặp hình tượng đơn thuần, bổ sung cứng mạnh kết hợp hành động và tự chế, đúng Đại Tượng.",
+      "anchorIds": [
+        "Z0",
+        "ZI",
+        "WKI",
+        "YZ0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original nói năng lực và nguồn lực, chưa giữ điều kiện lợi trinh; khôi phục thế sức mạnh đã lớn và chỉ thuận lợi khi hướng đúng, không hứa công việc lớn thành công.",
+      "anchorIds": [
+        "J0",
+        "Z0",
+        "WK0",
+        "ZH0",
+        "CY0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "keep",
+      "reason": "Câu tự nhiên, phân biệt có thể làm và nên làm, không hứa hậu quả cụ thể.",
+      "anchorIds": [
+        "ZI",
+        "WKI",
+        "J3",
+        "J6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Kết tinh tự giữ trong giới hạn chính đáng, không phủ nhận bản lĩnh hành động.",
+      "anchorIds": [
+        "J0",
+        "ZI",
+        "YZ0"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Thể hiện ngay chưa đúng lúc dùng sức, giữ lời cảnh báo Sơ.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "WK1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Không suy năng lực chưa được kiểm chứng hay tham vọng; nhấn vị còn thấp, vội tiến bằng sức là hung và dễ bế tắc.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "WK1",
+        "ZH1",
+        "HT1",
+        "KY1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "revise",
+      "reason": "Trung đạo là thuật ngữ; nói trực tiếp cách giữ mức vừa phải.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "WK2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục điều kiện chính thì cát; Nhị tự giữ thay vì chủ trương tiến; không thêm khoe sức là điều kiện duy nhất.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "WK2",
+        "ZH2",
+        "YZ2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Phản ánh hiểm nguy do quá cương, khác với việc tiến lúc thích hợp.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "ZH3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Thêm tương phản của hai cách dùng lực, dù động cơ đúng vẫn nguy; giữ dê mắc sừng thay câu chung chung.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "WK3",
+        "ZH3",
+        "CY3",
+        "KY3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Nêu điều kiện đúng hướng và khả năng mở đường.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "WK4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "revise",
+      "reason": "Khôi phục lời trinh cát hối vong, khả năng tiến thật; hình xe vững làm rõ sức đủ để đi.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "WK4",
+        "ZH4",
+        "HT4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "revise",
+      "reason": "Buông sự cứng không phù hợp rộng hơn hung hăng và không nhầm vô hối với thắng.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "WK5",
+        "ZH5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Giữ mất/nhường sức và vô hối thay vì hứa giữ giá trị tốt hơn; nêu khả năng không còn phù hợp và nhường trước cưỡng ép theo WK, không bắt buộc một nghĩa của 易.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "WK5",
+        "ZH5",
+        "HT5",
+        "YZ5",
+        "KY5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ ảnh húc và mắc kẹt, rõ ngay đối với người mới.",
+      "anchorIds": [
+        "J6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục cả hai phía bế tắc, hiện không có lợi, điều kiện艱 mới có triển vọng tốt; không chỉ dừng hay sáng suốt chung chung.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "WK6",
+        "ZH6",
+        "HT6",
+        "YZ6",
+        "KY6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Trọng tâm Sơ là vị thấp vội tiến, cảnh báo hung mạnh, không quy về thiếu năng lực hay có danh tiếng."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị ở giữa tự giữ và điều hòa, cát có điều kiện; khác Tứ có đường tiến."
+    },
+    {
+      "position": 3,
+      "observation": "Tam sức quá độ thành bẫy, nguy kể cả với người có chủ ý đúng; không xóa dị giải của 罔."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ rào mở và xe vững, có thể tiến nhờ đủ lực mà không quá cương; thuận lợi/hết hối phụ thuộc trinh."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ mất hoặc nhường sức mạnh khi vị không phù hợp; không hối, không gán cát hay thắng."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng thực sự tiến thoái không được, vô lợi hiện tại, phải xử trí khó khăn mới có cơ hội tốt; khác Tam còn tự mắc do quá cứng."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "So từng quyết định với Kinh, Truyện và chú thích. So với original, core chuyển từ năng lực/nguồn lực làm việc lớn sang thế mạnh đang có khả năng hành động với điều kiện giữ đúng; Sơ bỏ suy đoán thiếu kiểm chứng, giữ nguy cơ hung rõ. Nhị bổ sung không nhất thiết tiến (YZ2). Tam không chỉ gán hậu quả cho người hung hăng mà thêm người có ý tốt cũng có thể khinh suất; Tứ nêu điều kiện đúng và hết hối; sửa câu vụng về “những điều khiến mình hối tiếc có thể được giải tỏa” thành “ta có thể tiến thuận lợi mà không còn phải hối tiếc”; Ngũ bỏ khẳng định đạt kết quả tốt hơn, giữ mất/nhường mà vô hối; Thượng thêm hiện vô lợi và điều kiện đối diện gian nan; sau đọc lại sửa “khó lùi lại” thành “không lùi được” để không giảm độ nghiêm trọng của lời hào. Các điểm dị giải ghi riêng; 18 paths đối chiếu dữ liệu gốc.",
+    "editorial": "Đọc từng trường như người mới, so mẫu Càn v1.1 về độ cô đọng (không lấy nghĩa Càn). L1 PASS: “Giữ trung đạo giữa sức mạnh” → “Giữ sức mạnh ở mức vừa phải”. L2 PASS: không Hán tự, thuật ngữ hay dẫn nguồn trong trường đọc. L3 PASS: editorial.coreMeaning bổ sung điều kiện giữ đúng, lineReadings.4.interpretation chuyển kết quả tốt hơn thành mất/nhường mà không hối theo J5. L4 PASS: bỏ lặp tiếng sấm và ý khẩu hiệu, giữ nguyên shadow/wisdom hay, Thượng thay lời khuyên chung về sáng suốt bằng “bình tĩnh xem xét kỹ và kiên nhẫn xử lý từng vướng mắc”. L5 PASS: mỗi hào độc lập; Nhị tự giữ, Tứ có thể tiến, Tam và Thượng đều kẹt nhưng khác điều kiện và hàm ý; không phán chắc kết quả. Soát lại các điều kiện theo faithfulness. Review bằng mắt; không thể xác minh đọc thành tiếng bằng âm thanh."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 34,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ dùng thông điệp quẻ: sức mạnh đã lớn, hành động thuận lợi có điều kiện giữ điều đúng. Không tự thêm ảnh mắc sừng của hào Tam hoặc phán chắc thành công."
+    },
+    {
+      "kind": "main",
+      "main": 34,
+      "changingPositions": [
+        3,
+        4
+      ],
+      "emerging": 19,
+      "observation": "111100 đảo vị 3,4 thành 110000 (Địa Trạch Lâm). Core Đại Tráng đứng độc lập: năng lực đang chuyển thành hành động, không phải mọi bước tiến đều thích hợp. Không kết nối thành lời dự báo kết quả hay mâu thuẫn với phần Lâm."
+    },
+    {
+      "kind": "changing-line",
+      "main": 34,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 54,
+      "observation": "111100 đảo vị 3 thành 110100 (Lôi Trạch Quy Muội). Riêng hào Tam là cảnh báo lạm sức và coi thường trở ngại, cả khi có ý tốt; không mặc định toàn quẻ Đại Tráng hung hay suy diễn về một lĩnh vực từ quẻ biến."
+    },
+    {
+      "kind": "emerging",
+      "main": 11,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 34,
+      "observation": "111000 đảo vị 4 thành 111100 (Lôi Thiên Đại Tráng). Khi Đại Tráng là quẻ biến, dùng thông điệp như xu hướng sức mạnh và khả năng hành động tăng, cần giữ điều đúng; không khẳng định xu hướng chắc xảy ra hoặc chọn hào của quẻ biến."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

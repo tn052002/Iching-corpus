@@ -1,0 +1,572 @@
+{
+  "number": 22,
+  "sourceFile": "22-son-hoa-bi.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 賁 — Kinh, quái từ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/賁",
+      "accessed": "2026-12-20 (ngày địa phương; 2026-12-21 UTC), mở và đọc trực tiếp văn bản qua web; L120–127"
+    },
+    {
+      "id": "T",
+      "title": "周易 · 賁 — Thoán và Đại/Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/賁",
+      "accessed": "2026-12-20 (ngày địa phương; 2026-12-21 UTC), mở và đọc trực tiếp văn bản qua web; L128–138"
+    },
+    {
+      "id": "K",
+      "title": "周易正義 · 上經隨傳卷三 賁 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03賁",
+      "accessed": "2026-12-20 (ngày địa phương; 2026-12-21 UTC), mở và đọc trực tiếp văn bản qua web; L126–179, chú và sớ"
+    },
+    {
+      "id": "Z",
+      "title": "周易本義通釋 · 卷01 賁 — Chu Hy Bản Nghĩa (trong bản tập chú của Hồ Bính Văn)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-20 (ngày địa phương; 2026-12-21 UTC), mở và đọc trực tiếp văn bản qua web; L1961–2025; phần trước chữ 通曰"
+    },
+    {
+      "id": "H",
+      "title": "周易本義通釋 · 卷01 賁 — Hồ Bính Văn Thông Thích",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-20 (ngày địa phương; 2026-12-21 UTC), mở và đọc trực tiếp văn bản qua web; L1961–2025; các đoạn 通曰"
+    },
+    {
+      "id": "C",
+      "title": "周易傳義合訂 · 卷04 賁 — trích Trình Di 程傳, Chu Hy 本義 và lời án trong hợp đính",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易傳義合訂_(四庫全書本)/卷04",
+      "accessed": "2026-12-20 (ngày địa phương; 2026-12-21 UTC), mở và đọc trực tiếp văn bản qua web; L476–550; phân biệt nhãn 程傳, 本義, 謹按"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "quái từ L121",
+      "gloss": "Bí hanh thông; chỉ có lợi ở sự tiến hành nhỏ (小利有攸往), không phải mở rộng vô hạn."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初九 L122",
+      "gloss": "Trang sức bàn chân: bỏ xe mà đi bộ; đối lập phương tiện có vẻ sang và bước đi bằng mình."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 L123",
+      "gloss": "Trang điểm râu; hình ảnh một phần phụ thuộc khuôn mặt, không có lời cát/hung tường minh."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "九三 L124",
+      "gloss": "Vẻ đẹp rạng rỡ và nhuần thấm; giữ đúng bền lâu thì tốt (永貞吉)."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "六四 L125",
+      "gloss": "Trang sức và trắng mộc, ngựa trắng; nghi có giặc nhưng liên quan đến hôn phối. Không dùng như tiên đoán hôn nhân."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "六五 L126",
+      "gloss": "Trang sức nơi gò vườn, bó lụa 戔戔; có điều hẹp/đáng ngại (吝), cuối cùng tốt."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九 L127",
+      "gloss": "Trang sức bằng trắng mộc (白賁), không lỗi."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖 L129, phần giải hanh và tiểu lợi",
+      "gloss": "Mềm làm đẹp/bổ sung cho cứng nên thông; cứng lên bổ sung mềm nên chỉ lợi ở bước tiến nhỏ."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "彖 L129, 天文 và 人文",
+      "gloss": "Cứng mềm đan xen thành vẻ tự nhiên; sáng rõ mà có chừng mực thành văn hóa con người; quan sát tự nhiên hiểu thời biến, quan sát cách ứng xử và trật tự để giáo hóa."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "大象 L132",
+      "gloss": "Lửa dưới núi: làm sáng tỏ các việc quản trị thông thường, không dám phán quyết án ngục bằng cách ấy."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 初九 L133",
+      "gloss": "Không cưỡi xe vì không hợp nghĩa, không phải chỉ tiết kiệm chi phí."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 六二 L134",
+      "gloss": "Cùng với phía trên mà khởi lên; hình thức phải theo chỗ gắn kết."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 九三 L135",
+      "gloss": "Giữ chính bền thì tốt, rốt cuộc không bị lấn át."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 六四 L136",
+      "gloss": "Đúng vị mà nghi; không phải giặc, hướng hôn phối, cuối cùng không có điều đáng trách."
+    },
+    {
+      "id": "T7",
+      "witnessId": "T",
+      "locator": "小象 六五 L137",
+      "gloss": "Cuối cát, có niềm vui; không xóa chữ lận trước đó."
+    },
+    {
+      "id": "T8",
+      "witnessId": "T",
+      "locator": "小象 上九 L138",
+      "gloss": "Trắng mộc không lỗi; đạt được chí hướng."
+    },
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "quái từ và Thoán L128–142",
+      "gloss": "Vương/Khổng hiểu cương nhu giao sức, giải hạn chế bước tiến từ vị không trung; giải từ Thái, văn hóa cảm hóa bằng văn minh thay bạo lực, quan sát bốn mùa và lễ nhạc."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "大象 L144–146",
+      "gloss": "Ánh lửa tỏa lên núi, dùng sự sáng rõ để trị việc thường; không dùng quyết đoán bừa để xử án; văn hóa không đồng nghĩa uy hình."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "初九 L147–151",
+      "gloss": "Ở đầu và chưa có vị; từ bỏ xe không hợp nghĩa, tự đi bộ giữ chí, không ham vinh dự phương tiện."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "六二 L153–157",
+      "gloss": "Nhị và Tam đều không có chính ứng; kề nhau mà cùng dấy lên, râu phụ nơi mặt giống Nhị theo Tam."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "九三 L159–162",
+      "gloss": "Tam đúng vị cùng Nhị đều chính, bổ sung nhuần thấm; cần bảo toàn chính lâu dài để không bị lấn át."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "六四 L164–170",
+      "gloss": "Tứ chính ứng Sơ nhưng Tam cản, muốn tiến lại ngại; lúc muốn trang sức lúc ưa mộc; Vương/Khổng hiểu ngựa trắng đợi, chỉ khi không có trở ngại mới kết hợp và tránh lỗi."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "六五 L171–173",
+      "gloss": "Tại vị cao mà tiết chế, không dùng của cải tô điểm xa hoa; Khổng diễn 戔戔 là nhiều lụa còn lại do không phí, bác việc bắt buộc hiểu là lễ mời hiền sĩ. Lận do dè sẻn, cuối tốt."
+    },
+    {
+      "id": "K7",
+      "witnessId": "K",
+      "locator": "上九 L175–179",
+      "gloss": "Cuối việc tô đẹp trở lại chất mộc; không cần thêm vẻ trang sức, giữ chí và bản tính nên không lỗi."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "quái từ L1961–1966",
+      "gloss": "Giải quẻ từ Tổn hoặc Ký Tế theo mô hình chuyển hào; Ly sáng trong, Cấn dừng ngoài; hanh nhưng chỉ lợi nhỏ."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初九 L1972–1974",
+      "gloss": "Tự trau chuốt cách hành xử ở vị dưới, bỏ xe trái đạo và an với đi bộ."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "六二 L1982–1984",
+      "gloss": "Nhị trung chính, Tam cũng chính, đều không ứng; Nhị gắn với Tam mà động."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "九三 L1988–1990",
+      "gloss": "Một dương giữa hai âm được làm đẹp/nhuần thấm, nhưng không được chìm đắm vào sự dễ chịu; giữ chính lâu dài."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "六四 L1994–1998",
+      "gloss": "Tứ–Sơ muốn hỗ trợ nhau, bị Tam ngăn; ngựa/chí muốn đi như bay; Tam chính nên không phải kẻ giặc, cũng tìm hôn phối."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "六五 L2009–2013",
+      "gloss": "Nhũn mà trung là chủ Bí, coi trọng gốc và thực; bó lụa mỏng, giản dị đến mức có thể thấy ngại, lễ thà kiệm hơn xa hoa nên cuối tốt."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上九 L2019–2020",
+      "gloss": "Trang sức đến cực trở về gốc, không màu, có thể sửa lỗi và không mắc lỗi."
+    },
+    {
+      "id": "H0",
+      "witnessId": "H",
+      "locator": "quái từ L1967–1971",
+      "gloss": "Không có gốc không lập được, thiếu hình thức khó tiến hành; gốc lớn, văn nhỏ."
+    },
+    {
+      "id": "H3",
+      "witnessId": "H",
+      "locator": "九三 L1990–1993",
+      "gloss": "Cùng hình ảnh nhuần thấm có thể thành sa đắm; giữ chính phân biệt hỗ trợ và bị cuốn chìm."
+    },
+    {
+      "id": "H5",
+      "witnessId": "H",
+      "locator": "六五 L2013–2018 và 上九 L2021–2025",
+      "gloss": "Ưu tiên gốc/thực/kiệm, thượng là trở lại chất mộc; không coi tô đẹp là mục đích vô hạn."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "程傳 quái từ L480–500",
+      "gloss": "Hình thức cần thiết để việc thuận và giá trị hiện rõ, nhưng tô đẹp không thể làm tăng thực chất; giải cương nhu theo hai quái tự Càn/Khôn, không đồng ý nhất thiết từ Thái."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "本義 và lời án Đại Tượng L510–514",
+      "gloss": "Ánh lửa không chiếu xa, sáng bên trong, dừng bên ngoài. Quản việc nhỏ khác xử việc lớn; xử án cần tình thực chứ không theo văn sức."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "程傳, 本義, lời án Sơ/Nhị L515–526",
+      "gloss": "Giữ nghĩa trong từng bước; râu gắn mặt, lễ dáng tùy thực chất, cùng chuyển động theo nơi gắn kết."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "lời án 六四 L533–541",
+      "gloss": "Đọc ngựa trắng là Sơ đến Tứ, nghi Sơ có hướng khác; chưa rõ thì giữ chính, đến khi lòng ngay rõ thì không lỗi. Đây là cách giải khác Vương và Chu."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "lời án 六五–上九 L542–550",
+      "gloss": "Quay về chất mộc, có thể bị xem quá tiết kiệm, cuối tốt; bề ngoài đủ dùng trở vào thực chất."
+    }
+  ],
+  "meaning": {
+    "nature": "Bí 賁 là trang sức, văn (hình thức và trật tự biểu hiện) bổ trợ cho chất, không chỉ trang điểm cá nhân. Quái từ hanh, tiểu lợi hữu du vãng. Thoán giải cương nhu tương văn, thiên văn nhận biết thời biến, nhân văn dùng sáng rõ có giới hạn để giáo hóa. Trình Di phân biệt văn làm thực chất hiện rõ nhưng không tăng thực chất; Thông Thích coi bản là lớn, văn nhỏ. [J0,T0,T1,K0,Z0,H0,C0]",
+    "movement": "Nội Ly sáng, ngoại Cấn dừng; mềm làm rõ cứng, cứng bổ sung mềm, có sự hài hòa và tiếp cận thuận lợi nhưng cần giới hạn. Đại Tượng lửa dưới núi chiếu sáng có phạm vi; làm rõ việc thường, không lấy văn sức thay thực tình và xét đoán trọng đại. Từ các hào dưới chú trọng bước chân, phụ trợ và nhuần thấm đến các hào trên xem trở ngại, tiết chế, trở về mộc; đây là quan hệ cấu trúc/tình thế chứ không bắt buộc chuỗi thời gian. [T0,T1,T2,K1,C1,Z0]",
+    "timeAndPosition": "Sơ cương đúng vị, thấp chưa có địa vị, bỏ xe vì nghĩa. Nhị âm trung chính, Tam dương đúng vị, không có chính ứng ở cả hai, lại kề nên cùng tô điểm; Tam giữa hai âm nên nhuần thấm đồng thời dễ sa đắm. Tứ âm đúng vị ứng Sơ nhưng có chướng ngại và nghi; Ngũ âm trung tôn vị, chủ Bí, ưu gốc/thực và gần Thượng; Thượng cương ở cuối Cấn, văn đến cực trở về chất mộc. Không coi nhị phụ thuộc mù quáng vào người hơn chức, không gán Ngũ là nhất thiết tuyển hiền. [K2,K3,K4,K5,K6,K7,Z2,Z3,Z4,Z5,Z6,C4]",
+    "limits": "Hanh và tiểu lợi không phải hứa thành công lớn; văn sức không đủ phân xử án hay quyết định nghiêm trọng, cần xét thực. Sơ/Nhị không có lời đoán cát/hung tường minh; Tam cát có điều kiện giữ chính lâu, không bị lấn; Tứ cuối vô尤 gắn với giải nghi và liên kết chính đáng; Ngũ có lận nhưng cuối cát, không bỏ ngại vì lễ đơn sơ hay tiết kiệm; Thượng vô cữu không phải đại cát. [J0–J6,T2–T8,K1,K5,K6,Z3,Z5]",
+    "uncertainty": "Kinh vắn tắt không nói một cách diễn giải độc nhất. Vương/Khổng gắn quẻ với Thái, Chu Hy từ Tổn hoặc Ký Tế, Trình Di giải hai quái có nguồn Càn/Khôn; đây là mô hình chú giải, không là chỉ dẫn quẻ biến của TOKA. 須 đọc râu gắn mặt theo các chú. 濡 là nhuần thấm, Chu/Hồ cảnh báo sa đắm. Tứ 皤 trắng/mộc; Vương/Khổng thiên về ngựa trắng chờ, 翰 chỉ sắc trắng và Tam cản, nếu không bị hại mới kết hợp Sơ; Chu Hy thiên về chí muốn đến như bay, Tam là người cầu kết hôn không phải giặc; hợp đính lại quy ngựa về Sơ. Giữ sự do dự, thiện ý và điều kiện tránh lỗi, không xác định chủ thể hay tốc độ dứt khoát. Ngũ 戔戔 Khổng đọc nhiều lụa dành lại do tiết kiệm, Chu Hy đọc mỏng/ít, ý tuyển người hiền là cách hiểu được Khổng nêu nhưng bác như nghĩa Vương Bật; giữ tiết chế, vẻ đơn sơ, ngại rồi thuận, không khẳng định lượng lụa, số tiền hay nhất thiết mời hiền. 白賁 là trở lại mộc, không phủ định mọi giá trị của văn. [K0,K3,K5,K6,Z0,Z3,Z4,Z5,C0,C4,C5]"
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Giữ cách gọi đời thường về vẻ đẹp cần chiều sâu, không thu hẹp Bí thành trang điểm hay mỹ phẩm.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Ảnh lửa dưới chân núi soi đường nét đúng Đại Tượng và chú; giữ câu ngắn sát ảnh.",
+      "anchorIds": [
+        "T2",
+        "K1",
+        "C1"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Bỏ lặp ảnh hoàn toàn; làm rõ ánh sáng hữu hạn và giới hạn hiểu biết, không chỉ vẻ đẹp.",
+      "anchorIds": [
+        "T2",
+        "K1",
+        "C1",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Khôi phục hanh nhưng tiểu lợi, cương nhu tương văn, nhân văn và tác dụng giới hạn; bỏ cách hiểu chỉ thẩm mỹ.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T1",
+        "K0",
+        "Z0",
+        "H0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "revise",
+      "reason": "Giữ cảnh báo cũ và phục hồi giới hạn Đại Tượng không dám chiết ngục, nói thành nguyên tắc xét việc trọng đại; không cho lời khuyên pháp lý.",
+      "anchorIds": [
+        "T2",
+        "K1",
+        "C1",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Câu cốt yếu giữ chất là gốc, văn làm hiện rõ, không đối lập sạch hình thức và chân thực.",
+      "anchorIds": [
+        "T0",
+        "H0",
+        "C0",
+        "K7"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "rewrite",
+      "reason": "Sơ không chủ yếu chọn thiết kế đơn giản, mà từ bỏ lợi thế bề ngoài trái nghĩa.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "K2",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Phục hồi hình ảnh xe/đi bộ, vị thấp và lý do nghĩa không cưỡi; không phát minh lời đoán cát.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "K2",
+        "Z1",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Tựa phụ thuộc nội dung nắm quan hệ râu/mặt, dễ hiểu.",
+      "anchorIds": [
+        "J2",
+        "T4",
+        "K3",
+        "Z2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay ví dụ viết/giao tiếp bằng chính hình tượng gắn kết và sự hỗ trợ cùng khởi, không biến thành phục tùng cấp trên.",
+      "anchorIds": [
+        "J2",
+        "T4",
+        "K3",
+        "Z2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Tựa giữ cảnh báo không bị văn đẹp lấn nguyên tắc, đúng lời giữ chính lâu.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "Z3",
+        "H3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Đưa lại sự nhuần thấm thực sự là thuận, cảnh báo sa đắm và điều kiện vĩnh trinh cát, không bị lấn át.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "K4",
+        "Z3",
+        "H3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Tựa cũ nói chung về chân thành, chưa nêu đúng vị mà nghi và trở ngại kết hợp.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "K5",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục cặp nghi/thiện ý, mong kết nối mà chưa thuận, cuối vô尤 có điều kiện; không định danh người hoặc cam kết kết hôn do dị giải.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "K5",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Tựa mới chỉ rõ ưu gốc và lận–chung cát, không gán lòng thành là nghĩa duy nhất hoặc buộc đọc lễ mời hiền.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "K6",
+        "Z5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Nêu lận thật và chung cát gắn tiết chế; dùng lễ vật đơn sơ nhưng không khẳng định số lượng lụa vì bất đồng 戔戔.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "K6",
+        "Z5",
+        "H5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Tránh tuyệt đối hóa chân thực là vẻ đẹp cao nhất; nêu văn đến cực trở về chất mộc.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "K7",
+        "Z6",
+        "H5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục trắng mộc, vô cữu và đắc chí; không biến thành lời phán đại cát hay phủ nhận hình thức.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "K7",
+        "Z6",
+        "H5",
+        "C5"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: tự giữ phẩm cách khi thấp/chưa có vị; đủ điều kiện nghĩa, chịu bất tiện thay vì đạt vẻ vang bất chính. Không suy đoán cát/hung."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: hình thức phụ trợ, cùng khởi với thực chất/người phù hợp, không đồng nhất với cảnh báo Tam; không lời cát/hung."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: nhuần thấm và dễ chịu là mặt tích cực hiện thời; giữ chính lâu mới duy trì tốt và tránh bị lấn, không chỉ bài học chống được khen."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: nghi đúng lúc, trở ngại trước kết nối, có khả năng hiểu nhầm thiện ý; kết nối khi sáng tỏ và chính đáng thì tránh điều đáng trách. Không dự báo tình duyên hay chọn độc nhất chủ thể."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: chủ trì thực chất, tiết chế dù bị xem dè sẻn hoặc thấy ngại; kết quả tốt về sau vẫn là điều kiện chứ không lời hứa. Không gán số lượng lụa."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: cuối trang sức trở về chất mộc, đạt chí và tránh lỗi do văn quá; không thêm lời đại cát."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Rà riêng quái từ và từng hào với J/T/K/Z/C. Phục hồi tiểu lợi (J0/T0), sáng rõ có chừng mực và giới hạn xét việc nghiêm trọng (T2/C1), Sơ nghĩa không cưỡi (T3), Nhị cùng khởi (T4), Tam nhuần thấm/vĩnh trinh (J3/T5), Tứ giữ nghi và điều kiện vô尤 (T6), Ngũ lận rồi cát với dị giải 戔戔 (J5/K6/Z5), Thượng trở mộc vô cữu (J6/K7). Sửa lời nháp về việc vừa sức thành bước nhỏ, bỏ khẳng định người nghi ngờ chắc chắn có thiện ý; không đồng nhất 戔戔 với số lượng ít. Không thêm lời đoán vào Sơ/Nhị; không thêm lifeAreas, giữ bất biến.",
+    "editorial": "L1 PASS: title và 18 trường dùng tiếng Việt thường, Sơ minh họa đi bộ; Nhị nói râu và mặt thay thuật ngữ ứng. L2 PASS: Hán tự, chú giải và dị giải chỉ ở audit; hình ảnh lửa/râu/xe hữu ích. L3 PASS: tiểu lợi trong core, giới hạn quyết đoán shadow, vị thấp/đúng nghĩa Sơ, phụ trợ Nhị, nhuần thấm có điều kiện Tam, nghi và kết nối Tứ, lận rồi tốt Ngũ, mộc/vô cữu Thượng. L4 PASS: bỏ ví dụ lan man, đọc từng đoạn và cắt lặp; naturalImage giữ nguyên vì đã sát hình, dòng Tứ đổi tựa từ chung chung sang mâu thuẫn cụ thể, Ngũ rút việc dạy đạo đức thành ngại thật và tiết chế. L5 PASS: mỗi hào độc lập, không nêu quẻ biến hay phán chắc kết quả, không thu hẹp lĩnh vực. Ba đối chiếu: editorial.coreMeaning từ lời khuyên về chăm hình thức sang thêm giới hạn bước nhỏ và trật tự ứng xử (J0,T1,C0); lineReadings.0.interpretation thay sản phẩm giản đơn bằng từ bỏ xe trái nghĩa (J1,T3,K2); editorial.naturalImage giữ nguyên vì đúng lửa dưới núi (T2,K1); lineReadings.4.interpretation phục hồi lận và chung cát (J5,T7,Z5). Đọc trực quan theo nhịp tự nhiên; không có bằng chứng đọc âm thanh. Chỉnh thêm sau khi đọc ứng viên: core dùng “hỗ trợ những bước tiến nhỏ” tránh hiểu nền tảng có thể làm văn trở thành điều kiện đủ cho việc lớn; Nhị chuyển câu “hỗ trợ điều đó cùng phát triển” sang cách diễn đạt tự nhiên; Tam rút còn hai câu, làm rõ thuận lợi/sa đắm; Tứ nói do dự trước khi tiến và Thượng sửa câu “không mắc lỗi vì quá chăm chút” dễ hiểu ngược thành “tránh sai lầm do tô điểm quá mức”. Đối chiếu lại T0, C0, T4, T5, T6 và T8, không mất điều kiện hoặc ý riêng."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 22,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Quẻ tĩnh: hiểu Bí là hình thức làm điều vốn có hiện rõ và thông hơn, lợi ở bước nhỏ; không tự chọn hào hay suy đoán kết quả."
+    },
+    {
+      "kind": "main",
+      "main": 22,
+      "changingPositions": [
+        1,
+        4
+      ],
+      "emerging": 56,
+      "observation": "Bí làm quẻ chính, hai hào biến: core vẫn độc lập với Sơ giữ nghĩa và Tứ đang nghi; không tổng hợp lời đoán từ quẻ Lữ."
+    },
+    {
+      "kind": "changing-line",
+      "main": 22,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 30,
+      "observation": "Chỉ hào Tứ đổi: tín hiệu riêng về nghi và trở ngại kết nối; cần nhận rõ thiện ý, không kết luận đối phương chắc tốt hay bắt buộc tiến lên."
+    },
+    {
+      "kind": "emerging",
+      "main": 30,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 22,
+      "observation": "Ly là quẻ chính đổi hào 4 thành Bí: thông điệp Bí đọc như hướng chú ý cách biểu hiện, sự chừng mực và nền tảng, không bảo đảm tình thế sẽ thuận hoặc giải đoán Ly."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

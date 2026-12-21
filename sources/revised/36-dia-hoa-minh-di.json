@@ -1,0 +1,61 @@
+{
+  "number": 36,
+  "name": "Địa Hỏa Minh Di",
+  "shortName": "Minh Di",
+  "chineseName": "明夷",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Giữ sự sáng suốt trong hoàn cảnh bất lợi",
+    "artwork": "36.webp",
+    "naturalImage": "Mặt trời đã khuất dưới đường chân trời; ánh sáng bị đất che lấp.",
+    "symbolicInterpretation": "Bị che khuất không có nghĩa là ánh sáng đã biến mất. Con người cũng có thể giữ sự sáng suốt bên trong mà không cần bộc lộ hết những gì mình biết. Khi đối diện với nhiều người, không nhất thiết phải soi xét đến từng điều nhỏ mới hiểu được tình thế.",
+    "coreMeaning": "Có những hoàn cảnh mà sự sáng suốt và điều đúng đắn không chỉ không được nhìn nhận, mà còn có thể bị chèn ép. Khi ấy, điều có lợi là cư xử mềm mỏng, kín đáo mà vẫn giữ được điều mình biết là đúng, ngay cả trong khó khăn từ người hoặc nơi rất gần mình. Giữ mình không phải là từ bỏ nguyên tắc.",
+    "shadow": "Không phải lúc nào cũng thích hợp để bộc lộ hết suy nghĩ hay đối đầu trực diện. Tuy vậy, giữ mình không có nghĩa là đánh mất sự sáng suốt và điều mình tin là đúng.",
+    "distilledWisdom": "Có lúc cần giấu bớt sự sáng suốt để bảo vệ nó; điều không nên đánh mất là khả năng nhận ra và giữ vững điều đúng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết rời đi trước khi bị tổn hại thêm",
+      "interpretation": "Khi đã nhận ra dấu hiệu nguy hiểm, có lúc cần lặng lẽ rời đi dù phải chịu thiếu thốn hoặc bị người khác trách móc. Không nhất thiết chờ đến khi mọi người hiểu và đồng tình mới quyết định. Điều quan trọng là không đánh đổi phẩm chất lấy sự thuận tiện trước mắt."
+    },
+    {
+      "position": 2,
+      "title": "Tìm cách thoát khỏi tổn hại",
+      "interpretation": "Tổn hại đã xảy ra nhưng chưa đến mức không thể xoay xở. Cần tìm cách tự cứu hoặc nhờ sự hỗ trợ đủ sức để thoát khỏi khó khăn trước khi thiệt hại nặng thêm. Biết mềm mỏng mà không đánh mất nguyên tắc là điều có lợi trong tình thế này."
+    },
+    {
+      "position": 3,
+      "title": "Xử lý nguồn gốc của bất ổn",
+      "interpretation": "Đã có khả năng nhắm đúng và xử lý nguồn chính gây tổn hại. Đó là một bước chuyển quan trọng, nhưng những điều sai lệch đã ăn sâu không thể sửa ngay lập tức. Cần thay đổi từng bước, với mục đích loại bỏ điều gây hại chứ không phải tranh phần hơn."
+    },
+    {
+      "position": 4,
+      "title": "Hiểu điều đang diễn ra từ bên trong",
+      "interpretation": "Khi đã ở gần nơi gây ra khó khăn, cần hiểu được ý đồ thật sự bên trong, chứ không chỉ những gì đang diễn ra trước mắt. Nếu nhận ra mối nguy, vẫn có thể tìm cách rời đi. Nhưng sự thấu hiểu ấy không nên trở thành phương tiện lấy lòng người có quyền để làm điều sai trái."
+    },
+    {
+      "position": 5,
+      "title": "Giữ ánh sáng trong lòng",
+      "interpretation": "Khó khăn đến từ rất gần, có khi từ chính người hoặc môi trường mà mình chưa dễ rời bỏ. Trong hoàn cảnh ấy, có thể phải giấu bớt khả năng và suy nghĩ của mình để tránh bị tổn hại, nhưng không được vì áp lực mà từ bỏ điều mình biết là đúng. Giữ được sự chính trực trong gian khó là điều có lợi."
+    },
+    {
+      "position": 6,
+      "title": "Khi quyền lực đánh mất ánh sáng",
+      "interpretation": "Một người từng ở vị trí có thể đem lại điều tốt đẹp cho nhiều người, nhưng nếu dùng quyền lực để che lấp sự thật và làm tổn hại người khác, họ cũng tự đánh mất sự sáng suốt của mình. Sự sa sút bắt nguồn từ việc đánh mất những nguyên tắc đã giúp họ đứng vững, chứ không đơn thuần vì hoàn cảnh bên ngoài."
+    }
+  ],
+  "source": {
+    "file": "36-dia-hoa-minh-di.md",
+    "sha256": "524ec0269a527996514be0b6c94e18b6da85193b3eae9360bb3e129313f277a1"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "number": 3,
+  "name": "Thủy Lôi Truân",
+  "shortName": "Truân",
+  "chineseName": "屯",
+  "upperTrigram": "Khảm",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "editorial": {
+    "title": "Gian nan của sự khởi đầu",
+    "artwork": "03.webp",
+    "naturalImage": "Sấm động dưới những tầng mây nước.",
+    "symbolicInterpretation": "Sấm đã vang lên giữa những tầng mây. Sự sống bắt đầu chuyển động, nhưng mọi thứ còn ngổn ngang; cần sắp xếp lại để sự việc có thể dần thành hình.",
+    "coreMeaning": "Truân nói về một sự việc vừa hình thành đã gặp trở ngại. Dù có triển vọng phát triển, lúc này cần giữ vững điều đúng đắn, chưa nên vội tiến xa. Điều cần làm là gây dựng trật tự và quy tụ những người có khả năng gánh vác để ổn định tình thế.",
+    "shadow": "Nóng lòng thoát khỏi khó khăn có thể khiến ta lao theo mục tiêu khi chưa biết đường đi, hoặc chấp nhận một mối quan hệ chưa phù hợp. Những bước đi ấy có thể làm tình thế càng thêm bế tắc.",
+    "distilledWisdom": "Khởi đầu sáng suốt không phải là tránh mọi khó khăn, mà là biết xây dựng nền tảng cần thiết để vượt qua chúng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Chậm lại để gây dựng nền tảng",
+      "interpretation": "Khi mới bắt đầu mà đã gặp nhiều trở ngại, chưa nên vội tiến. Hãy giữ vững điều đúng đắn, gây dựng chỗ dựa và quy tụ người có khả năng gánh vác. Người có năng lực nhưng biết khiêm nhường, gần gũi với người khác sẽ dễ có được sự ủng hộ."
+    },
+    {
+      "position": 2,
+      "title": "Đừng vội cam kết khi chưa đúng thời",
+      "interpretation": "Một người đến ngỏ ý kết thân chưa hẳn có ý xấu, nhưng chưa chắc đã phù hợp. Đừng vì sức ép trước mắt mà vội cam kết trái với điều mình biết là đúng. Có thể phải chờ rất lâu, đến khi trở ngại qua đi, mới có điều kiện gắn bó với người phù hợp."
+    },
+    {
+      "position": 3,
+      "title": "Đừng theo đuổi khi thiếu người dẫn đường",
+      "interpretation": "Đuổi theo con hươu vào rừng mà không có người biết đường, ta dễ chỉ đi sâu vào rừng chứ không đạt được mục đích. Khi nhận ra con đường đang theo đuổi thiếu căn cứ, tốt hơn hết là biết dừng. Cố đi tiếp có thể dẫn đến hối tiếc và bế tắc."
+    },
+    {
+      "position": 4,
+      "title": "Biết tìm người đồng hành",
+      "interpretation": "Khi muốn đi tiếp mà không thể tự mình làm được, hãy chủ động tìm đến người phù hợp để cùng tháo gỡ. Khi hiểu rõ tình thế và biết mình đã tìm đúng người, tiến tới hợp tác là điều có lợi."
+    },
+    {
+      "position": 5,
+      "title": "Có nguồn lực nhưng chưa thể phát huy rộng",
+      "interpretation": "Có nguồn lực nhưng sự hỗ trợ chưa đến được nhiều người. Giữ đúng mực trong việc nhỏ có thể đem lại kết quả tốt; nhưng gánh vác việc lớn khi chỉ có thể giúp đỡ trong phạm vi hẹp, ngay cả khi giữ đúng nguyên tắc, vẫn có nguy cơ dẫn đến hậu quả nghiêm trọng."
+    },
+    {
+      "position": 6,
+      "title": "Bế tắc đến mức không thể kéo dài",
+      "interpretation": "Muốn tiến không có đường, ở lại cũng không yên, lại không còn ai hỗ trợ. Nỗi đau và sự bế tắc đã đến mức không thể cứ kéo dài như vậy."
+    }
+  ],
+  "source": {
+    "file": "03-thuy-loi-truan.md",
+    "sha256": "f0b8953e00f717c91a58dcbe323526ffac892df5eb862e70144a4fe1a4359602"
+  }
+}

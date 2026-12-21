@@ -1,0 +1,597 @@
+{
+  "number": 2,
+  "sourceFile": "02-thuan-khon.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch — Khôn, quái từ, lục hào và Dụng Lục",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9D%A4",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp bản Hán văn qua web, trang 周易/坤, dòng 119–129"
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch — Thoán truyện và Tượng truyện quẻ Khôn",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9D%A4",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp bản Hán văn qua web, trang 周易/坤, dòng 131–143"
+    },
+    {
+      "id": "V",
+      "title": "Chu Dịch — Văn Ngôn, phần Khôn",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9D%A4",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp bản Hán văn qua web, trang 周易/坤, dòng 144–151"
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa — Vương Bật chú, Khổng Dĩnh Đạt sớ, 上經乾傳卷一·坤",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%E6%AD%A3%E7%BE%A9/01%E5%9D%A4",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp bản Hán văn qua web, trang 周易正義/01坤, dòng 128–232"
+    },
+    {
+      "id": "C",
+      "title": "Chu Dịch Truyền Nghĩa Phụ Lục, quyển 2 — Trình Di (傳), Đổng Giai tập",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E5%82%B3%E7%BE%A9%E9%99%84%E9%8C%B2_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B702",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp bản Hán văn qua web, trang quyển 2, các đoạn Khôn, dòng 118–315, 316–493"
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch Truyền Nghĩa Phụ Lục, quyển 2 — Chu Hy (本義 và 朱氏附錄), Đổng Giai tập",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93%E5%82%B3%E7%BE%A9%E9%99%84%E9%8C%B2_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B702",
+      "accessed": "2026-12-20 PST / 2026-12-21 UTC; mở và đọc trực tiếp bản Hán văn qua web, trang quyển 2, các đoạn Khôn, dòng 136–315, 316–493, 649–668"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ, dòng 120–122",
+      "gloss": "Quẻ có ý hanh thông lớn; sự bền vững như ngựa cái là có lợi. Đi trước dễ lạc, đi sau có hướng; được bạn ở tây nam, mất bạn ở đông bắc; an định và giữ chính thì tốt."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ lục, dòng 123",
+      "gloss": "Dẫm sương thì băng cứng sắp đến; dấu hiệu nhỏ báo sự tích tụ mạnh hơn; không có lời phán cát/hung tách riêng."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục nhị, dòng 124",
+      "gloss": "Ba phẩm chất trực, phương, đại; không phải học tập/gượng làm mà không gì không lợi. Điều kiện phẩm chất phải được giữ."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục tam, dòng 125",
+      "gloss": "Ẩn chứa tài đẹp và có thể giữ chính. Nếu theo việc vua, không tự nhận thành tích nhưng có kết thúc; chữ hoặc đặt điều kiện."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục tứ, dòng 126",
+      "gloss": "Thắt miệng túi: không lỗi và không tiếng khen, hai vế đồng thời."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục ngũ, dòng 127",
+      "gloss": "Áo dưới màu vàng, rất tốt; hình ảnh khác với sự phô trương địa vị."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng lục, dòng 128",
+      "gloss": "Rồng giao chiến nơi đồng hoang, máu màu trời và đất; xung đột gây thương tổn, không chỉ là hối tiếc."
+    },
+    {
+      "id": "J7",
+      "witnessId": "J",
+      "locator": "Dụng Lục, dòng 129",
+      "gloss": "Có lợi khi giữ sự chính bền lâu; lời riêng, không thuộc một trong sáu hào."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán, dòng 132",
+      "gloss": "Muôn vật nhờ Khôn mà sinh, Khôn tiếp nhận trời; rộng dày chở vật, giúp các loài hanh thông. Ngựa cái nhu thuận mà đi xa."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Thoán, dòng 133–134",
+      "gloss": "Đi trước mất nẻo, sau thuận thì được lẽ thường; được bạn là đi với đồng loại, mất bạn vẫn có thể có niềm vui về sau; an định giữ chính có lợi."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Đại Tượng, dòng 136",
+      "gloss": "Thế đất là Khôn; lấy phẩm chất dày dặn để chở và dung nạp sự vật."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng sơ lục, dòng 137",
+      "gloss": "Âm bắt đầu ngưng kết; thuận đà tích dần đến băng cứng."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng lục nhị, dòng 138",
+      "gloss": "Hành động ngay thẳng và đúng mực; thuận lợi do phát huy phẩm chất sáng rộng của đất."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng lục tam, dòng 139",
+      "gloss": "Biểu lộ tài đúng thời; không giành thành quả là hiểu rộng."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng lục tứ, dòng 140",
+      "gloss": "Giữ kín và cẩn thận nên tránh bị hại."
+    },
+    {
+      "id": "T7",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng lục ngũ, dòng 141",
+      "gloss": "Điều tốt đẹp nằm bên trong là cơ sở của lời rất tốt."
+    },
+    {
+      "id": "T8",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng thượng lục, dòng 142",
+      "gloss": "Giao chiến vì đường vận động Khôn đã đến chỗ cùng."
+    },
+    {
+      "id": "T9",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Dụng Lục, dòng 143",
+      "gloss": "Giữ chính lâu dài để có kết thúc lớn."
+    },
+    {
+      "id": "V0",
+      "witnessId": "V",
+      "locator": "Văn Ngôn mở đầu, dòng 145",
+      "gloss": "Cực mềm nhưng khi vận động có sức mạnh, tĩnh mà phẩm chất đúng đắn; có phương hướng, thuận thời và nuôi dưỡng vạn vật."
+    },
+    {
+      "id": "V1",
+      "witnessId": "V",
+      "locator": "Văn Ngôn sơ lục, dòng 146",
+      "gloss": "Điều thiện và bất thiện tích lũy có hệ quả; hiểm họa phát sinh từ từ, vì không phân biệt từ sớm."
+    },
+    {
+      "id": "V2",
+      "witnessId": "V",
+      "locator": "Văn Ngôn lục nhị, dòng 147",
+      "gloss": "Kính để lòng ngay thẳng, nghĩa để hành xử đúng mực; phẩm chất không đơn độc, nên không còn nghi ngờ việc mình làm."
+    },
+    {
+      "id": "V3",
+      "witnessId": "V",
+      "locator": "Văn Ngôn lục tam, dòng 148",
+      "gloss": "Đạo đất không tự khởi lập/chiếm công, mà thay trời hoàn tất; văn cảnh cổ dùng quan hệ vợ/chồng, tôi/vua để minh họa."
+    },
+    {
+      "id": "V4",
+      "witnessId": "V",
+      "locator": "Văn Ngôn lục tứ, dòng 149",
+      "gloss": "Khi trời đất giao thông cây cỏ phát triển; lúc bế tắc người hiền ẩn mình. Hào đặc biệt nhấn thận trọng."
+    },
+    {
+      "id": "V5",
+      "witnessId": "V",
+      "locator": "Văn Ngôn lục ngũ, dòng 150",
+      "gloss": "Phẩm chất hài hòa trong lòng lan ra thân thể và công việc; cái đẹp bên trong có biểu hiện thực tế."
+    },
+    {
+      "id": "V6",
+      "witnessId": "V",
+      "locator": "Văn Ngôn thượng lục, dòng 151",
+      "gloss": "Âm lớn ngang/nghi với dương thì chiến; sắc đen vàng là sắc trời đất hòa lẫn trong máu."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Quái từ và Thoán, dòng 128–135",
+      "gloss": "Vương/KHổng: Khôn không tự xướng, thuận đón lực bổ trợ; cùng loại không đủ; rời nhóm để đến với lực khác có thể tốt. Quá cứng hoặc quá mềm tròn đều khó an; bền chính là giới hạn của nhu thuận."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Sơ lục, dòng 144–149",
+      "gloss": "Tích nhỏ thành lớn; áp dụng vào việc người thì có thể can thiệp từ đầu, không bị quy định bởi tất định của thời tiết."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Lục nhị, dòng 151–160, 206–207",
+      "gloss": "Âm ở vị âm, trung và chính, phẩm chất và hành động nhất quán; không giả tạo/cầu công, tự nhiên thuận lợi vì có đủ đức."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Lục tam, dòng 161–166, 209–210",
+      "gloss": "Đợi đúng lúc đáp ứng, không tự làm chủ công thành mà phụng hành đến cuối; không đồng nghĩa bất tài hoặc thất bại."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Lục tứ, dòng 168–174, 212–214",
+      "gloss": "Âm trùng âm, không trung, bế tắc; giữ kín, không tranh với vật, tránh hại mà không được khen, không phải cách xử thế lúc thông suốt."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Lục ngũ, dòng 175–181, 216–217",
+      "gloss": "Vàng tượng trung, xiêm là áo dưới; ở vị cao mà điềm đạm và không cậy uy quyền, tâm và việc hợp lý."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Thượng lục, dòng 183–186, 219–232",
+      "gloss": "Khôn cực thịnh chiếm phần vốn để lực dương đến, hai lực giao chiến, đều bị thương. Khổng Dĩnh Đạt phân biệt cách đọc của Trang thị (nhấn một phía chịu thương tổn) và Vương Bật (hai phía)."
+    },
+    {
+      "id": "W7",
+      "witnessId": "W",
+      "locator": "Dụng Lục và Văn Ngôn mở, dòng 188–201",
+      "gloss": "Lời bao quát sáu hào; nhu thuận không thể thuần nhu, cần bền giữ chính. Địa đạo tuy mềm nhưng hoạt động sinh thành mạnh."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Quái từ, Thoán, dòng 119–135, 193–215",
+      "gloss": "Trình Di: nhu thuận mà khỏe bền như ngựa cái; đọc tiên mê/hậu đắc tách khỏi chủ lợi, rời đồng loại đến với lực bổ trợ để hoàn thành công nuôi dưỡng."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Quái từ, Thoán, dòng 136–169, 216–250",
+      "gloss": "Chu Hy: đọc lợi 牝馬之貞 liền nhau; thuận nhưng khỏe và kiên quyết giữ sự thuận đúng. Tiên mê/hậu đắc và được/mất bạn là giới hạn của tính nhu thuận; mất bạn rồi trở về phương thuận thì có mừng. Không cùng cách Vương/Trình về đường đi của đông bắc."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Đại Tượng, dòng 251–266",
+      "gloss": "Thế cao thấp của mặt đất tiếp nối, đất dày nên có thể mang đỡ; không phải hai quả đất riêng rẽ."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Lục nhị, dòng 347–360",
+      "gloss": "Chu Hy ghi điều kiện người nhận quẻ phải có đủ ba đức mới có lời thuận; học tập đơn thuần không bảo đảm."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Lục tam, dòng 383–395",
+      "gloss": "Không phải giữ mãi không dùng, cần thời điểm thích hợp để xuất mà làm việc."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Lục tứ, dòng 409–415",
+      "gloss": "Có việc cần kín đáo hoặc có thời cần ẩn; đây không phải nguyên tắc luôn im lặng."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Lục ngũ, dòng 430–452",
+      "gloss": "Đức trung thuận đầy bên trong hiện ra ngoài; cát lớn có điều kiện phẩm chất. Chu Hy từ chối việc gán cứng các mô hình chính trị ngoài văn bản vào hào."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Thượng lục và Dụng Lục, dòng 453–482, 657–668",
+      "gloss": "Trình và Chu đều giữ nghĩa hai phía bị thương; Chu Hy khi cả sáu hào Khôn đổi sang dương dùng lời Dụng Lục, mềm cần khả năng giữ chính bền và kết thúc lớn."
+    }
+  ],
+  "meaning": {
+    "nature": "Khôn gồm sáu hào âm; thuận, tiếp nhận, mang đỡ, làm thành hình và nuôi dưỡng. Quái từ nguyên/hành (亨), lợi ở sự trinh của ngựa cái; Thoán giải nhu thuận và có sức đi không cùng, Văn Ngôn nhấn cực nhu mà động cương. Không phải bất động/tuân phục mù quáng, không phải bản chất của riêng giới nào.",
+    "movement": "Càn khởi đầu và Khôn đáp ứng, phát triển thành sự việc. Tiên mê/hậu đắc: vị trí thích hợp là nhận ra hướng hoạt động rồi cùng thực hiện, không tự tranh quyền dẫn hướng. Được bạn ở tây nam/mất bạn ở đông bắc là hai tình thế có và mất đồng loại, mất bạn không đóng lại triển vọng theo Thoán. Tích nhỏ thành lớn thấy rõ hào đầu; quá lớn tranh phần lực bổ trợ thì xung đột ở hào cuối. Không suy diễn mỗi người luôn ở vai cấp dưới.",
+    "timeAndPosition": "Index 000000 từ dưới lên. Hào 2 âm ở vị âm, trung chính, thể hiện đặc trưng Khôn; hào 5 âm ở vị dương, trung nhưng không đồng nhất với chính vị hào 2, vị cao mà đức trung thuận. Hào 3 âm ở vị dương, cuối nội quái, có khả năng nhưng đợi thời; hào 4 âm ở vị âm, đầu ngoại quái, không trung, thời bế tắc cần kín. Hào 1 là dấu hiệu bắt đầu tích lũy; hào 6 là cực thịnh rồi tranh, không phải khẳng định sáu hào là một trình tự phải trải qua. Các cặp 1–4, 2–5, 3–6 đều cùng âm, không tự dựng chính ứng khác tính.",
+    "limits": "An định giữ chính là tốt; nhu phải bền, không mất nguyên tắc hoặc quá cứng tranh vị. Hào 1 cảnh báo từ ảnh tượng, không phán hung. Hào 2 thuận lợi có điều kiện phẩm chất, không bảo đảm mọi việc hay cấm học. Hào 3 có thể giữ chính và nếu theo việc thì không chiếm công nhưng hoàn tất. Hào 4 vô cữu và vô dự cùng lúc; hào 5 nguyên cát với điều kiện trung thuận, không phải mọi ý định đều tốt. Hào 6 có thương tổn hai phía, không hạ nhẹ thành lời khuyên đặt giới hạn cá nhân. Dụng Lục lợi vĩnh trinh, Tiểu Tượng hướng đến kết thúc lớn chứ không hứa thành công chắc.",
+    "uncertainty": "Cách ngắt câu tiên mê hậu đắc chủ/lợi 牝馬之貞 và số đức có dị biệt Trình/Chu; Thoán ổn định nghĩa không tranh tiên, thuận rồi được thường. Vương/Trình coi mất đồng loại để đến với dương là bổ trợ có ích; Chu Hy coi đi đông bắc là mất bạn và cuối cùng có mừng khi trở về tây nam. Giữ mức mở về mất nhóm quen thuộc, không chỉ dẫn phương địa lý hoặc bảo cứ bỏ bạn là tốt. Lục ngũ không đồng nhất cách gán vai chính trị/giới tính thời cổ; giữ điều kiện phẩm chất và vị trí. Chính Nghĩa ghi dị giải Trang thị về máu huyền hoàng so với Vương giải cả hai đều thương; chọn cách hai phía theo Văn Ngôn, Vương, Trình, Chu, không tự phán chữ hung trong Kinh. Dụng Lục là biệt từ; toàn sáu hào biến là phương pháp Chu Hy, không tuyên bố quái từ tự quy định thuật toán. Bản dịch đời thường là tầng ứng dụng từ các lớp này, không phải dịch chữ nào nghĩa nấy."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tiêu đề nêu sức nâng đỡ đúng Thoán/Đại Tượng, dễ hiểu và riêng Khôn; không cần thay.",
+      "anchorIds": [
+        "T0",
+        "T2"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "rewrite",
+      "reason": "Đất nối tiếp đất mơ hồ; thế đất cao thấp liên tiếp, diễn giải cụ thể theo Đại Tượng và Bản Nghĩa.",
+      "anchorIds": [
+        "T2",
+        "Z1"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Ẩn dụ hạt cây có ích nhưng câu phủ định đất quyết định dáng cây dễ mất nghĩa đất thừa nhận tác động của trời và giúp thành hình; đưa lại nâng đỡ, nuôi dưỡng và lòng rộng dày.",
+      "anchorIds": [
+        "T0",
+        "T2",
+        "V0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original thu hẹp vào giúp người trưởng thành, thiếu nguyên hanh, nhu thuận có sức, tiên mê hậu đắc, được/mất bạn và an trinh. Khôi phục cơ chế quẻ, dùng ý nghĩa chung không chỉ một lĩnh vực, giữ cách mở ở dị giải phương hướng.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T1",
+        "W0",
+        "Z0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original tập trung kiệt sức/gánh hộ không có điểm tựa trực tiếp; sửa thành mất chính vì quá thuận, hoặc lấn át lực bổ trợ sinh tranh.",
+      "anchorIds": [
+        "W0",
+        "V0",
+        "J6",
+        "W6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Không chỉ giúp người tự đứng vững; nêu đóng góp bằng tiếp nhận và thực hiện đến cuối, khác Càn chủ khởi.",
+      "anchorIds": [
+        "T0",
+        "J3",
+        "V3",
+        "J7"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Nhận ra hiểm từ dấu hiệu nhỏ diễn đúng sự tích tụ; không đổi.",
+      "anchorIds": [
+        "J1",
+        "V1",
+        "W1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "revise",
+      "reason": "Giữ ý điều chỉnh sớm, trả lại ảnh sương/băng và mối liên tục tích tụ; không cần ví dụ rải nhiều lĩnh vực.",
+      "anchorIds": [
+        "J1",
+        "T3",
+        "V1",
+        "W1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Ngay thẳng bên trong hợp Văn Ngôn, ngắn và trực tiếp; phần luận sẽ bổ sung rộng lượng, đúng mực bên ngoài.",
+      "anchorIds": [
+        "J2",
+        "V2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chỉ nói nguyên tắc/phẩm chất bồi đắp lâu; thiếu phương/đại và bất tập vô bất lợi. Viết sự nhất quán nội ngoại, rộng lòng và hành động tự nhiên có lợi nếu sẵn đức.",
+      "anchorIds": [
+        "J2",
+        "T4",
+        "V2",
+        "W2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Có tài mà không tranh công sát含章/無成有終.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "W3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bỏ cảnh báo bị lợi dụng không có trong hào; thêm dấu hiệu năng lực kín đáo, phát đúng thời, có việc thì làm đến cùng, không nhận công về mình.",
+      "anchorIds": [
+        "J3",
+        "T5",
+        "V3",
+        "W3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giữ mình khi tình thế chưa rõ nói cụ thể hơn hình túi thắt; phải diễn rõ thời bế tắc trong nội dung.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "V4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thiếu vô dự và thêm lời khuyên tránh thụ động; đi thẳng vào thời bế tắc, thận trọng để tránh lỗi và cái giá là không được khen.",
+      "anchorIds": [
+        "J4",
+        "T6",
+        "V4",
+        "W4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "keep",
+      "reason": "Cao quý không phô trương hợp ảnh xiêm vàng và nội đức; dễ hiểu.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "W5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "revise",
+      "reason": "Giữ khiêm nhường khi có vị thế, làm rõ phẩm chất hiển hiện trong hành xử, không dùng uy lấn át; phục hồi nguyên cát có điều kiện.",
+      "anchorIds": [
+        "J5",
+        "T7",
+        "V5",
+        "W5",
+        "Z5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Nhẫn nhịn đi đến cực điểm lệch cơ chế âm thịnh ngang dương, không phải chỉ chịu đựng quá; nêu phối hợp biến thành đối đầu.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "V6",
+        "W6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original lý giải thiếu giới hạn cá nhân và không nói chiến; đưa lại việc một lực lấn át lực bổ trợ, nếu tranh đến cùng thì hai phía có nguy cơ chịu tổn thất. Không dán nhãn hung trong Kinh hay lên án việc tự bảo vệ chính đáng.",
+      "anchorIds": [
+        "J6",
+        "T8",
+        "V6",
+        "W6",
+        "Z6"
+      ]
+    },
+    {
+      "path": "specialReading.title",
+      "decision": "keep",
+      "reason": "Giữ đức bền bỉ trực nghĩa vĩnh trinh, không trộn vào hào thứ bảy.",
+      "anchorIds": [
+        "J7",
+        "T9"
+      ]
+    },
+    {
+      "path": "specialReading.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thiên về danh sách giá trị hiện đại; giữ linh hoạt nhưng phải thêm sức kiên định làm đến cùng, với điều kiện chứ không tiên đoán.",
+      "anchorIds": [
+        "J7",
+        "T9",
+        "W7",
+        "Z6"
+      ]
+    },
+    {
+      "path": "specialReading.distilledWisdom",
+      "decision": "keep",
+      "reason": "Câu original phân biệt rõ thích nghi và giữ chính qua thay đổi, phù hợp với vĩnh trinh và chú giải.",
+      "anchorIds": [
+        "J7",
+        "W7",
+        "Z6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Manh nha và tích lũy; sương/băng là báo trước, không định đoạt kết quả con người; không lẫn với xung đột đã tới cực điểm ở 6."
+    },
+    {
+      "position": 2,
+      "observation": "Đức trực-phương-đại là nền tảng tự nhiên ở trung chính; khác hào 5 có địa vị và kết quả hiện ra ngoài."
+    },
+    {
+      "position": 3,
+      "observation": "Chứa tài và phát đúng lúc, theo việc thì hoàn thành nhưng không chiếm công; khác 4 là hoàn cảnh bế tắc cần giữ kín."
+    },
+    {
+      "position": 4,
+      "observation": "Biết thu mình và tránh lỗi, không có lời khen; không ngầm hứa vẫn được công nhận hoặc khuyên im lặng mãi."
+    },
+    {
+      "position": 5,
+      "observation": "Vị cao mà giữ trung thuận; phẩm chất bộc lộ qua hành động, thuận lợi lớn có điều kiện; không phải lời đảm bảo cho bất kỳ ý đồ nào."
+    },
+    {
+      "position": 6,
+      "observation": "Đến cực điểm muốn lấn phần lực bổ trợ, sinh đối đầu và hai bên cùng tổn thất; không biến thành bài học nhẫn nhịn hoặc hối tiếc như Càn 6."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đã đọc lại quái từ, Thoán, Đại/Tiểu Tượng, Văn Ngôn, Chính Nghĩa và Truyền Nghĩa Phụ Lục. Bản đầu diễn mất bạn như luôn được lợi khi tìm đối tác bổ trợ; sửa core thành chưa hẳn bất lợi về lâu dài do khác cách Vương/Trình và Chu. Hào 2 bổ sung điều kiện phẩm chất (không phải phủ định học tập); hào 4 phục hồi không khen bên cạnh tránh lỗi; hào 6 chuyển từ nhẫn nhịn sang tranh và tổn thương hai phía; Dụng Lục đưa lại nghĩa đến cùng. Không biến phương hướng thành chỉ dẫn địa lý. Rà lại toàn bộ câu theo anchors, không ép dị giải học thuật vào product.",
+    "editorial": "L1 PASS: tiêu đề và đoạn người mới đọc hiểu ngay, cụ thể hóa thế đất và sương/băng. L2 PASS: tên tác phẩm, hào từ Hán, âm/dương, phương vị và thuật ngữ kỹ thuật ở audit; trong hiển thị chỉ Khôn và hình ảnh thường. L3 PASS: core giữ tiếp nhận, hướng đúng và mất bạn còn mở; hào 3 phát đúng lúc, 4 thận trọng không khen, 6 hai phía thương tổn. L4 PASS: bỏ lời khuyên kiệt sức/bị lợi dụng và câu kết chung, giữ title tự nhiên; sửa câu dài chứng cứ quái từ ra bốn câu đời thường. L5 PASS: từng hào và biệt từ có thông điệp đứng riêng, đủ điều kiện và không cam kết kết cục. So sánh: editorial.naturalImage đất nối tiếp đất → mặt đất trải rộng, cao thấp tiếp nối (T2/Z1); lineReadings.3.interpretation thêm cái giá không được ghi nhận (J4/T6); editorial.shadow đổi giới hạn gánh hộ thành quá thuận mất chính hoặc lấn át (W0/W6). Đọc tuần tự lại các trường bằng mắt như lời nói cho người mới; không xác minh âm thanh đọc thành tiếng, ghi giới hạn kiểm tra ở log."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 2,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Chỉ đưa sức tiếp nhận và hướng đi đúng, tự đứng độc lập. Không tự gắn một lời hào hay Dụng Lục."
+    },
+    {
+      "kind": "main",
+      "main": 2,
+      "changingPositions": [
+        1,
+        6
+      ],
+      "emerging": 27,
+      "observation": "Đảo bit 1 và 6: 100001 → 27 Sơn Lôi Di. Khôn vẫn nói về nhận hướng và nuôi dưỡng, không lẫn ý nghĩa quẻ 27 hoặc tự tổng hợp hai hào."
+    },
+    {
+      "kind": "changing-line",
+      "main": 2,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 15,
+      "observation": "Đảo bit 3: 001000 → 15 Địa Sơn Khiêm. Hào 3 làm rõ chờ đúng lúc và hoàn tất phần việc, không chiếm công; không suy thành rằng kết quả chắc chắn tốt hay phán cả quẻ."
+    },
+    {
+      "kind": "emerging",
+      "main": 24,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 2,
+      "observation": "24 Phục 100000 đảo hào 1 → 000000, Khôn. Dùng core Khôn như chiều hướng đón nhận, tạo điều kiện và bền bỉ, không khẳng định rằng đương sự sẽ thất bại nếu chủ động, không dùng Dụng Lục."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

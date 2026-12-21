@@ -1,0 +1,67 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Sức mạnh tạo dựng",
+    "artwork": "01.webp",
+    "naturalImage": "Bầu trời vận động mạnh mẽ không ngừng.",
+    "symbolicInterpretation": "Trời vận động không ngừng, duy trì sự sống và sự phát triển của vạn vật. Con người cũng vậy: cần bền bỉ rèn luyện phẩm chất và năng lực của mình.",
+    "coreMeaning": "Càn tượng trưng cho sức mạnh khởi đầu và tạo dựng. Sức mạnh ấy có thể mở ra nhiều thuận lợi, nhưng muốn đi đến cùng cần bền bỉ giữ điều đúng đắn. Sức mạnh đó phát huy đúng nghĩa khi ta biết hành động phù hợp với hoàn cảnh, giúp sự việc và những người xung quanh phát triển hài hòa.",
+    "shadow": "Khi đã có sức mạnh, ta dễ cho rằng cứ tiến thêm là tốt. Cố ép mọi việc theo ý mình hoặc chỉ biết tiến mà không biết lùi có thể làm mất đi sự hòa hợp và dẫn đến hối tiếc.",
+    "distilledWisdom": "Sức mạnh đích thực không chỉ giúp con người tiến xa, mà còn giúp họ nhận ra giới hạn và hành động đúng lúc."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết ẩn mình khi thời chưa đến",
+      "interpretation": "Dù đã có năng lực, nếu hoàn cảnh chưa thích hợp thì chưa nên đem năng lực ấy ra sử dụng. Hãy giữ vững phẩm chất và chí hướng của mình ngay cả khi chưa được người khác nhìn nhận."
+    },
+    {
+      "position": 2,
+      "title": "Khi năng lực bắt đầu được nhìn nhận",
+      "interpretation": "Năng lực đã bắt đầu được nhìn nhận và đem lại ích lợi cho người khác, dù mình chưa ở vị trí cao. Gặp được những người giỏi và đáng tin là điều có lợi; chính mình cũng có thể là người mà người khác cần tìm đến. Giữ lời, làm việc cẩn trọng và không kể công là cách để phẩm chất ấy được thể hiện."
+    },
+    {
+      "position": 3,
+      "title": "Càng dốc sức, càng cần tỉnh táo",
+      "interpretation": "Tình thế đang có rủi ro thật sự, nên nỗ lực thôi chưa đủ. Dù đã dốc sức cả ngày, vẫn cần tỉnh táo nhìn lại những gì đang diễn ra, nhận ra lúc nên bắt đầu hay kết thúc. Sự cẩn trọng ấy có thể giúp tránh sai lầm."
+    },
+    {
+      "position": 4,
+      "title": "Cân nhắc trước bước chuyển lớn",
+      "interpretation": "Một bước chuyển đang đến gần, nhưng chưa rõ có nên tiến hay không. Có thể thử sức và đánh giá tình thế, không vì nóng lòng hay muốn có lợi cho riêng mình mà vội quyết định. Tiến khi điều kiện phù hợp, lùi khi chưa đủ, đều có thể giúp tránh sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Có vị trí để phát huy năng lực",
+      "interpretation": "Khi năng lực và phẩm chất tương xứng với vị trí đang đảm nhận, con người có điều kiện tạo ra ảnh hưởng lớn hơn. Gặp những người giỏi và đáng tin là điều có lợi: họ có thể nhận ra giá trị của nhau và cùng phát huy khả năng."
+    },
+    {
+      "position": 6,
+      "title": "Biết dừng trước khi đi quá xa",
+      "interpretation": "Khi lên quá cao, con người có thể không còn chỗ dựa hoặc người hỗ trợ. Nếu vẫn cố tiến khi đã đến giới hạn, điều đạt được có thể khó giữ và ta dễ phải hối tiếc."
+    }
+  ],
+  "specialReading": {
+    "type": "dungCuu",
+    "title": "Có sức mạnh mà không tranh đứng đầu",
+    "interpretation": "Những con rồng đều mạnh, nhưng không con nào giành vị trí đứng đầu. Đó là hình ảnh của sức mạnh được dùng đúng cách: khi nhiều người đều có năng lực, họ có thể cùng phát huy khả năng mà không tranh phần hơn hay bắt mọi việc theo ý mình. Biết linh hoạt và nhường nhịn là điều có lợi.",
+    "distilledWisdom": "Người thực sự mạnh mẽ không cần luôn đứng ở trung tâm để tạo ra giá trị."
+  },
+  "source": {
+    "file": "01-thuan-can.md",
+    "sha256": "253b0979432af133b9a93d6645f219c3bde4908fed3865efd024fce9a78be1ee"
+  }
+}

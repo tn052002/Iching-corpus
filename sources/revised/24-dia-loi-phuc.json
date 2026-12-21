@@ -1,0 +1,61 @@
+{
+  "number": 24,
+  "name": "Địa Lôi Phục",
+  "shortName": "Phục",
+  "chineseName": "復",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Chấn",
+  "lines": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Khi sự sống tìm đường trở lại",
+    "artwork": "24.webp",
+    "naturalImage": "Sấm nằm sâu trong lòng đất.",
+    "symbolicInterpretation": "Sau một thời kỳ tĩnh lặng, sức sống bắt đầu chuyển động sâu trong lòng đất. Một thay đổi nhỏ có thể mở đầu cho quá trình hồi phục. Lúc ấy, giảm bớt xáo động giúp sức sống mới có điều kiện lớn lên.",
+    "coreMeaning": "Sau một thời kỳ suy giảm, sức sống bắt đầu trở lại, dù lúc đầu còn rất yếu. Khi biết nương theo sự chuyển biến ấy, việc tiến lui có thể bớt trở ngại và người cùng chí hướng có thể tìm đến hỗ trợ. Đó là cơ hội để đưa sự việc tiến lên, từng bước.",
+    "shadow": "Đừng nhầm dấu hiệu hồi phục với việc đã phục hồi hoàn toàn. Nóng vội làm quá nhiều khi điều kiện còn yếu, hoặc vẫn cố đi theo hướng đã sai, có thể làm hỏng cơ hội trở lại.",
+    "distilledWisdom": "Trở về với điều đúng đắn mở ra cơ hội bắt đầu lại. Điều vừa được khôi phục cần được gìn giữ để có thể phát triển."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra sai lệch và sớm quay lại",
+      "interpretation": "Khi nhận ra mình đang đi sai hướng, quay lại sớm giúp tránh những tổn thất không cần thiết. Đó là cơ hội rất tốt để tránh hối tiếc lớn về sau."
+    },
+    {
+      "position": 2,
+      "title": "Biết học điều tốt từ người khác",
+      "interpretation": "Khiêm tốn học hỏi những người có phẩm chất tốt và làm theo điều đúng ở họ là cách giúp mình tìm lại hướng đi. Sự trở về ấy vừa đáng quý vừa thuận lợi."
+    },
+    {
+      "position": 3,
+      "title": "Vấp ngã nhiều lần vẫn có thể sửa mình",
+      "interpretation": "Liên tục đi sai rồi quay lại cho thấy sự thay đổi còn thiếu vững chắc; đó là tình thế có rủi ro. Nhưng sai ở chỗ cứ đi chệch hướng, không phải ở việc quay lại sửa."
+    },
+    {
+      "position": 4,
+      "title": "Giữ phương hướng giữa đám đông",
+      "interpretation": "Có lúc những người xung quanh vẫn đi theo hướng cũ, nhưng mình nhận ra điều cần sửa và chọn quay lại một mình. Đó là việc đúng đắn, dù sự lựa chọn ấy chưa chắc mang lại kết quả thuận lợi."
+    },
+    {
+      "position": 5,
+      "title": "Vững vàng trở về với điều đúng",
+      "interpretation": "Không cần đợi người khác nhắc nhở, ta có thể tự nhìn lại mình và kiên định trở về với điều đúng đắn. Làm được như vậy giúp tránh hối tiếc, ngay cả khi chưa đạt được thành quả lớn."
+    },
+    {
+      "position": 6,
+      "title": "Khi không còn nhận ra con đường trở về",
+      "interpretation": "Nếu đã đi sai mà vẫn không nhận ra cần quay lại, sai lầm có thể kéo theo những hậu quả nghiêm trọng. Càng cố dùng sức để theo đuổi hướng sai, nguy cơ thất bại nặng nề càng lớn, nhất là khi quyết định của mình ảnh hưởng đến nhiều người. Tổn thất có thể khiến ta mất khả năng tiến bước trong một thời gian dài."
+    }
+  ],
+  "source": {
+    "file": "24-dia-loi-phuc.md",
+    "sha256": "418ab8c21d8f551e5e8aafaf0294cf532954429cba93f469afa1eb182628871d"
+  }
+}

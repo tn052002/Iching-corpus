@@ -1,0 +1,61 @@
+{
+  "number": 30,
+  "name": "Thuần Ly",
+  "shortName": "Ly",
+  "chineseName": "離",
+  "upperTrigram": "Ly",
+  "lowerTrigram": "Ly",
+  "lines": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Ánh sáng cần một nơi để nương tựa",
+    "artwork": "30.webp",
+    "naturalImage": "Lửa nối tiếp lửa, ánh sáng lan tỏa và tiếp tục soi chiếu.",
+    "symbolicInterpretation": "Ánh lửa tiếp nối ánh lửa, soi rõ những gì chìm trong bóng tối. Nhưng ngọn lửa luôn cần thứ để nương vào mới có thể tiếp tục cháy.",
+    "coreMeaning": "Ly nói về sự sáng suốt và những gì ta nương vào để duy trì nó. Chọn người đáng tin, việc đáng làm để gắn bó, giữ vững điều đúng mà vẫn mềm mỏng là cách tạo điều kiện cho sự việc tiến triển thuận lợi. Sự sáng suốt được gìn giữ và tiếp nối còn có thể đem lại lợi ích cho nhiều người.",
+    "shadow": "Nếu nương vào sai người, sai mục đích hoặc dùng sự hiểu biết để áp đặt, ta có thể biến ánh sáng thành nguồn gây hại. Như ngọn lửa bùng lên rồi tắt, sự sáng suốt không thể bền lâu nếu chỉ dựa vào sức mạnh và sự nóng vội.",
+    "distilledWisdom": "Sáng suốt không chỉ là nhìn thấy rõ, mà còn là biết mình cần nương tựa vào những giá trị nào để không bị chính sự tự tin làm lạc hướng."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Thận trọng khi mới bắt đầu",
+      "interpretation": "Khi mới bắt đầu, có thể ta đã muốn tiến nhanh dù chưa nắm rõ mình nên làm gì và dựa vào đâu. Cân nhắc từng bước với thái độ cẩn trọng, biết tôn trọng hoàn cảnh, có thể giúp tránh sai lầm."
+    },
+    {
+      "position": 2,
+      "title": "Sáng suốt mà không thiên lệch",
+      "interpretation": "Khi nhìn rõ sự việc mà vẫn giữ được sự mềm mỏng, bình tĩnh và công bằng, ta có thể lựa chọn điều đúng mà không cần áp đặt. Đây là một tình thế rất thuận lợi, bởi sự sáng suốt đã có chỗ dựa đúng đắn."
+    },
+    {
+      "position": 3,
+      "title": "Đón nhận giới hạn của một giai đoạn",
+      "interpretation": "Như mặt trời đã ngả về chiều, một giai đoạn đang đi đến hồi kết và không thể kéo dài như trước. Biết trao lại những việc cần trao, trân trọng niềm vui còn có thể hưởng giúp ta đón nhận sự đổi thay. Cố níu giữ thời đã qua và chỉ than tiếc khi sức lực suy giảm có thể khiến mình rơi vào cảnh khốn khó."
+    },
+    {
+      "position": 4,
+      "title": "Ngọn lửa bùng lên quá mạnh",
+      "interpretation": "Trong lúc cái cũ đang chuyển giao sang cái mới, lao vào giành lấy vị trí bằng sức ép và sự nóng vội giống như lửa bùng lên quá mạnh. Cách tiến ấy có thể phá hỏng chính điều mình muốn tiếp nối, gây tổn thất nghiêm trọng và khiến người khác quay lưng."
+    },
+    {
+      "position": 5,
+      "title": "Biết lo nghĩ trước trách nhiệm",
+      "interpretation": "Ở vị trí có trách nhiệm nhưng chịu sức ép lớn, người ta có thể thật sự đau buồn và lo mình không đủ sức đảm đương. Nhận ra nguy cơ, không tự mãn và thận trọng trước sức ép là điều có lợi: ta cũng có cơ hội nhận được sự hỗ trợ cần thiết."
+    },
+    {
+      "position": 6,
+      "title": "Dùng ánh sáng để loại bỏ điều gây hại",
+      "interpretation": "Khi có trách nhiệm lập lại trật tự, sự sáng suốt phải đi cùng khả năng xử lý dứt khoát điều gây hại. Cần xác định đúng người chịu trách nhiệm chính và đặt giới hạn cho biện pháp xử lý, không quy kết hay trừng phạt bừa bãi những người khác. Như vậy mới có thể bảo vệ mọi người và tránh sai lầm do quá tay."
+    }
+  ],
+  "source": {
+    "file": "30-thuan-ly.md",
+    "sha256": "2c5c1a309fbf60b55215651e4d2132cdf8d000c6cb3b5d224c6e6c52dcf9801e"
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "number": 23,
+  "sourceFile": "23-son-dia-bac.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch · Bác (周易/剝) — Kinh",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/剝",
+      "accessed": "2026-12-21 UTC — mở trang văn bản trực tiếp và đọc đoạn chỉ định bằng web open, không dùng snippet. Dòng 120–127; đối chiếu chính văn trong Chính Nghĩa."
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch · Thoán và Đại/Tiểu Tượng quẻ Bác",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/剝",
+      "accessed": "2026-12-21 UTC — mở trang văn bản trực tiếp và đọc đoạn chỉ định bằng web open, không dùng snippet. Dòng 128–138."
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa · Thượng kinh Tùy truyện quyển 3, Bác — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/03剝",
+      "accessed": "2026-12-21 UTC — mở trang văn bản trực tiếp và đọc đoạn chỉ định bằng web open, không dùng snippet. Dòng 126–175, toàn quẻ."
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch Bản Nghĩa của Chu Hy trong Chu Dịch Bản Nghĩa Thông Thích (Tứ Khố toàn thư), quyển 1",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-21 UTC — mở trang văn bản trực tiếp và đọc đoạn chỉ định bằng web open, không dùng snippet. Dòng 2026–2085; chỉ quy cho Chu Hy phần trước 通曰."
+    },
+    {
+      "id": "H",
+      "title": "Hồ Bính Văn · Chu Dịch Bản Nghĩa Thông Thích (Tứ Khố toàn thư), quyển 1 — phần 通曰",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易本義通釋_(四庫全書本)/卷01",
+      "accessed": "2026-12-21 UTC — mở trang văn bản trực tiếp và đọc đoạn chỉ định bằng web open, không dùng snippet. Dòng 2026–2085; phần 通曰 tách Bản Nghĩa."
+    },
+    {
+      "id": "S",
+      "title": "Tô Thức · Đông Pha Dịch Truyện, quẻ 23 (bản không rõ đáy bản)",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/東坡易傳_(底本不詳)/23",
+      "accessed": "2026-12-21 UTC — mở trang văn bản trực tiếp và đọc đoạn chỉ định bằng web open, không dùng snippet. Dòng 127–176; đọc cả chú sửa văn tự."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ 剝，不利有攸往 (đối chiếu W quái từ)",
+      "gloss": "Bác là bóc rụng, không lợi khi tiến hành việc mới. Dòng Kinh trên Wikisource chấm ngắt không nhất quán; hai bản chú đọc liền thành lời bất lợi cho việc đi tới."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Lục · 剝牀以足; 蔑貞凶",
+      "gloss": "Hình giường bị bóc từ chân — phá chỗ nâng đỡ; gắn lời cảnh báo nguy hại với việc làm mất điều đúng."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục Nhị · 以辨; 蔑貞凶",
+      "gloss": "Sự bóc phá đã đến bộ phận thân/khung giường cao hơn; cùng cảnh báo phá mất điều đúng sẽ nguy."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Lục Tam · 剝之，无咎",
+      "gloss": "Ở giữa tình thế bóc rụng nhưng có cách hành xử không mắc lỗi; bản Kinh rất ngắn, cần đối chiếu Tiểu Tượng."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục Tứ · 以膚，凶",
+      "gloss": "Sự hủy hoại chạm da/thân, nguy hại trực tiếp; không còn vế điều kiện giống Sơ và Nhị."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục Ngũ · 貫魚，以宮人寵，无不利",
+      "gloss": "Cá xâu nối có thứ tự và sự ưu ái dành cho người trong cung; có lợi khi đặt quan hệ này đúng cách. Không đọc thành lời bảo đảm chung."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Cửu · 碩果不食; 得輿 / 德車; 剝廬",
+      "gloss": "Quả lớn chưa bị ăn; hai kết cục đối lập: người quân tử được xe nâng chở, kẻ tiểu nhân bóc phá chỗ che chở."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "Thoán · 柔變剛, 小人長",
+      "gloss": "Sự tăng lên của phần lấn át và làm mất cái cứng vững; thế người xấu lấn lên, nên không có lợi tiến tới."
+    },
+    {
+      "id": "T00",
+      "witnessId": "T",
+      "locator": "Thoán · 順而止之, 消息盈虛",
+      "gloss": "Nhìn tình thế rồi thuận thời mà dừng, hiểu lúc suy và thịnh thay đổi; không đồng nghĩa đầu hàng điều sai."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "Đại Tượng · 山附地上; 厚下安宅",
+      "gloss": "Núi tựa trên đất. Người ở trên bồi đắp người ở dưới, để nơi nương tựa được an ổn."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ · 以滅下也",
+      "gloss": "Phá hủy phần dưới, chỗ nâng đỡ."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Nhị · 未有與也",
+      "gloss": "Chưa có sự đồng hành hoặc ủng hộ; tác nhân làm sai không có trợ lực thực sự theo Chính Nghĩa."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tam · 失上下也",
+      "gloss": "Rời sự liên kết với những vị ở dưới và trên mình, không theo phe cùng loại đang làm hư hại."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tứ · 切近災也",
+      "gloss": "Tai họa đã rất sát, không chỉ dấu hiệu xa."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Ngũ · 終无尤也",
+      "gloss": "Khi đặt quan hệ ưu ái đúng giới hạn thì cuối cùng không lỗi."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng · 民所載; 終不可用",
+      "gloss": "Người có đức được dân nâng đỡ; kẻ phá nơi che chở không thể dùng vào vị trí trách nhiệm."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Quái từ / Thoán, dòng 126–131",
+      "gloss": "Âm trưởng dương tiêu; thời rối ren thì cứng đối cứng dễ tổn mình mà công việc không thành. Lượng thời thay cách ứng xử, dừng đúng lúc."
+    },
+    {
+      "id": "WI",
+      "witnessId": "W",
+      "locator": "Đại Tượng, dòng 132–134",
+      "gloss": "Bóc rụng bắt đầu từ dưới; trị Bác bằng bồi hậu ở dưới và bảo đảm nơi nương tựa. Trên không vững nếu bỏ mặc dưới."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Sơ Lục, dòng 136–142",
+      "gloss": "Giường là nơi người an ổn; chân giường bị mất làm nền tảng tiêu và làm hao mòn điều đúng, nguy."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Lục Nhị, dòng 144–147",
+      "gloss": "辨 là chỗ phân cách chân và thân giường. Hư hại tiến lên sâu hơn; người lấy việc cắt bỏ điều đúng làm đức thì bị người khác bỏ, chẳng ai trợ giúp."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Lục Tam, dòng 149–154",
+      "gloss": "Tam riêng có ứng với Thượng Cửu, không đi theo tập thể đang phá dương; tuy ở thời Bác mà có thể không mắc lỗi."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Lục Tứ, dòng 156–162",
+      "gloss": "Giường đã bị phá đến thân người; không chỉ trật tự đúng bị suy yếu mà người cũng trực tiếp nguy hại."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Lục Ngũ, dòng 164–168",
+      "gloss": "Ngũ đứng đầu đám âm; nếu ban ân cho những người cùng nhóm nhưng giới hạn như sự ưu ái trong nội cung, không để hại công việc đúng, tránh lỗi và có lợi. Cá xâu nối ví nhiều đối tượng theo thứ tự."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Thượng Cửu, dòng 169–175",
+      "gloss": "Còn một quả nguyên vẹn. Người có đức che chở người dưới thì được họ nâng đỡ; kẻ dùng ngôi cao phá chỗ che chở của người dưới không đáng được giao trách nhiệm."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Quái từ, dòng 2027–2031 trước 通曰",
+      "gloss": "Năm âm đang lớn, một dương sắp hết. Lượng thời mà dừng, không thuận tiến tới. Tháng chín là cách phối lịch tượng số, không dự báo lịch cá nhân."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Sơ Lục, dòng 2036–2037 trước 通曰",
+      "gloss": "Bóc phá từ dưới; nếu diệt chính thì hung. 蔑 đọc là diệt, lời cảnh báo tác nhân đang phá."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Lục Nhị, dòng 2041–2042 trước 通曰",
+      "gloss": "辨 giải là khung/thân giường, tình hình tiến cao hơn."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Lục Tam, dòng 2045–2047 trước 通曰",
+      "gloss": "Rời phe mình để theo điều đúng, là con đường tránh lỗi; không chỉ chịu đựng thụ động."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Lục Tứ, dòng 2054–2055 trước 通曰",
+      "gloss": "Họa đã chạm thân, nên không lặp điều kiện 蔑貞 mà nói hung trực tiếp."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Lục Ngũ, dòng 2059–2062 trước 通曰",
+      "gloss": "Người đứng đầu những người cùng nhóm dẫn họ trở về dưới sự điều tiết của điều đúng; cách ấy có lợi, không phải chia lại nguồn lực đơn thuần."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Thượng Cửu, dòng 2071–2075 trước 通曰",
+      "gloss": "Một dương chưa tận, còn khả năng sinh lại; người đúng được chúng nâng, kẻ xấu làm mất cả chỗ mình nương. Hai điều kiện khác nhau."
+    },
+    {
+      "id": "H1",
+      "witnessId": "H",
+      "locator": "Sơ/Nhị, dòng 2037–2044 通曰",
+      "gloss": "Cảnh báo người đang phá nền tảng: việc hư hại chưa nhất thiết đã diệt hết chính đạo, cần thấy hậu quả trước khi tới cực điểm."
+    },
+    {
+      "id": "H3",
+      "witnessId": "H",
+      "locator": "Lục Tam, dòng 2047–2053 通曰",
+      "gloss": "Không theo phe sai, mở cửa sửa lỗi; không hứa cát hay thành tựu."
+    },
+    {
+      "id": "H5",
+      "witnessId": "H",
+      "locator": "Lục Ngũ, dòng 2062–2070 通曰",
+      "gloss": "Lời Ngũ chuyển từ lần lượt gây hại sang lần lượt hỗ trợ điều đúng; mở cơ hội đổi sai thành đúng. Phân vai lời quái bất lợi tiến và lời Ngũ có lợi."
+    },
+    {
+      "id": "H6",
+      "witnessId": "H",
+      "locator": "Thượng Cửu, dòng 2075–2085 通曰",
+      "gloss": "Quả còn nhân sinh; lấy việc giường nhờ dưới và nhà nhờ trên làm hai chiều nâng đỡ, phá người khác đến tận cùng cũng mất chỗ mình nương."
+    },
+    {
+      "id": "S0",
+      "witnessId": "S",
+      "locator": "Thoán/Đại Tượng, dòng 129–137",
+      "gloss": "Chỉ động khi thấy có thể; ổn định bản thân và giữ sự đồng lòng của dân thay vì hơn thua với kẻ bóc phá."
+    },
+    {
+      "id": "S12",
+      "witnessId": "S",
+      "locator": "Sơ/Nhị, dòng 139–146",
+      "gloss": "Sơ/Nhị còn khoảng để người làm sai chuyển hướng nếu điều đúng chưa bị diệt hết; Nhị thiếu người cùng làm sai, không kết luận mọi tổn hại đã không thể cứu."
+    },
+    {
+      "id": "S4",
+      "witnessId": "S",
+      "locator": "Lục Tứ, dòng 154–158",
+      "gloss": "Đã chạm đến chính mình, không còn giống mức nguy có thể cảm hóa như trước."
+    },
+    {
+      "id": "S5",
+      "witnessId": "S",
+      "locator": "Lục Ngũ, dòng 160–163",
+      "gloss": "Không dễ loại sạch mọi thiên vị; phân ưu ái ở phạm vi không chi phối việc chung, giảm mức gây hại. Không phải hợp thức hóa đặc quyền vô giới hạn."
+    },
+    {
+      "id": "S6",
+      "witnessId": "S",
+      "locator": "Thượng Cửu, dòng 165–169",
+      "gloss": "Tô Thức khác Chu Hy: quả lớn không ăn được là thứ không nên bám, người có đức rời chỗ trên danh nghĩa để được dân thật lòng nâng đỡ; kẻ bóc phá mất nơi che chở."
+    }
+  ],
+  "meaning": {
+    "nature": "剝 là bóc rụng: phần nâng đỡ hao mòn và những lực làm hại điều đúng đang lấn lên, không đơn thuần là quá trình tinh giản hữu ích. Kinh bất lợi có việc đi tới; Truyện giải tiểu nhân trưởng, người có trách nhiệm cần củng cố phần dưới.",
+    "movement": "Năm âm dưới một dương trên, âm trưởng dương tiêu; Khôn thuận và Cấn dừng, biết quan sát thế thật, không chống đối cứng nhắc trong thế yếu; thịnh/suy thay đổi. Hình giường mô tả mức từ chân, khung đến thân người ở Sơ/Nhị/Tứ, nhưng Tam và Ngũ mở hai cách tránh cùng tham gia phá hại. Thượng là phần còn lại với hai cách sử dụng ảnh hưởng; không coi sáu hào là chuỗi tất định hoặc chuyển xấu thành tốt chắc chắn.",
+    "timeAndPosition": "Sơ ở đáy biểu thị nền bị tước; Nhị giữa nội quái không ứng với Ngũ (đều âm), Tiểu Tượng nói chưa có người cùng; Tam âm vị lẻ ở trên nội quái, chính ứng Thượng dương, khác đám âm trên/dưới; Tứ ở ngay dưới Ngũ, đầu ngoại quái và họa gần thân theo Tiểu Tượng; Ngũ âm giữa ngoại quái, liền kề Thượng Cửu, có vai trò điều hướng chúng âm; Thượng dương duy nhất, sức còn lại có thể che chở hoặc bị dùng để phá nốt. Không đánh đồng bản chất âm với xấu trong mọi quẻ; đây là tương quan của riêng Bác.",
+    "limits": "Không lợi chủ động tiến/mở việc trong thế suy; không đồng nghĩa bất động hay buông bỏ mọi giá trị. Sơ/Nhị hung gắn với việc tước điều đúng; Tứ báo hung trực tiếp. Tam vô cữu vì rời phe làm suy đồi, không phải cát. Ngũ vô bất lợi và chung vô vưu với điều kiện đổi hướng quan hệ, không để thiên vị hại điều đúng. Thượng quân tử được nâng, tiểu nhân phá lều mất chỗ che chở. Không chuyển thành dự báo y tế, lịch tháng chín hay đảm bảo tái sinh.",
+    "uncertainty": "Trang Kinh có dấu chấm giữa 不利 và 有攸往; Chính Nghĩa, Tô Thức và Bản Nghĩa đọc cả cụm là không lợi có việc đi. 蔑貞: Vương/Khổng giải削正, Nhị mức sâu hơn; Chu Hy giải 蔑 là 滅, nếu diệt chính thì hung; Hồ và Tô thấy vẫn còn khả năng tránh đi đến cực điểm. 辨 (Nhị) là phần nối thân/chân theo Khổng, khung giường theo Chu Hy. Tam 剝之 ngắn: Vương/Khổng và Chu giải rời phe đang bóc dương qua ứng Thượng; Hồ bàn khả năng hiểu âm bóc âm. Ngũ hình 貫魚/宮人寵: Vương/Khổng và Tô nhấn giới hạn ân sủng không hại chính sự; Chu/Hồ nhấn người đứng đầu dẫn nhóm về phục vụ điều đúng. Không dùng hình ảnh cung đình thành chuẩn giới tính hiện đại. Thượng trang Kinh ghi 德車 dị bản 得輿; cả Chính Nghĩa và Bản Nghĩa đọc được nâng chở. W nhấn phần nguyên vẹn và người dưới được che chở; Z/H nhấn khả năng sinh lại và tự mất nơi nương nếu bóc quá mức; S đọc quả không nên ăn và rời vị trí danh nghĩa, không đồng nhất với lời hứa phục hồi. Phần hiển thị giữ nghĩa giao nhau và khả năng (không tất định)."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Tiêu đề original dễ hiểu và nêu rơi rụng của sự vững chắc, đúng tên quẻ; không cần thay chỉ để khác văn.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "W0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Núi trên đất đúng ảnh Đại Tượng; giữ câu ngắn thay vì thêm cấu tạo.",
+      "anchorIds": [
+        "TI",
+        "WI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Chuyển trọng tâm từ đá rơi khỏi núi sang quan hệ giữa phần trên và chỗ dựa bên dưới trong Đại Tượng/Chính Nghĩa; còn hình tự nhiên và giọng original.",
+      "anchorIds": [
+        "TI",
+        "WI",
+        "T1"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Original nói hao hụt chung và chọn giữ/buông; thiếu lời quái bất lợi có việc tiến, thế điều sai lấn điều đúng và Đại Tượng chăm lo phía dưới. Phục hồi cả ba, không suy thành không được làm gì.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T00",
+        "TI",
+        "W0",
+        "WI",
+        "Z0",
+        "S0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original quá chung về giữ và buông. Cảnh báo đúng cơ chế cứng đối cứng trong thế bất lợi theo chú Thoán, khác core và wisdom.",
+      "anchorIds": [
+        "J0",
+        "T00",
+        "W0",
+        "S0"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Giữ nghĩa trị Bác của Đại Tượng là bồi hậu dưới, an nơi nương tựa, không thu quẻ thành lọc bỏ hình thức.",
+      "anchorIds": [
+        "TI",
+        "WI",
+        "W6",
+        "H6"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Title chỉ đúng tổn hại bắt đầu từ nền móng, dễ đọc.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "revise",
+      "reason": "Khôi phục ảnh giường/chân và mức hung gắn với việc làm hư điều đúng; original có nền móng tốt nhưng chưa giữ điều kiện. Không nói tổn hại đã toàn diện.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "Z1",
+        "H1",
+        "S12"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "rewrite",
+      "reason": "Original title ngụ ý không ngăn chặn gây thói quen; chọn đúng mức tăng sâu từ chân đến khung giường.",
+      "anchorIds": [
+        "J2",
+        "W2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Original thói quen xấu diễn giải chung, thiếu hình mức sâu hơn, hung và chưa có người trợ. Giữ chủ thể những người gây hại theo W, không quy người đọc vào bị cô lập tất yếu.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "Z2",
+        "H1",
+        "S12"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Tách mình khỏi suy đồi chính là hướng ứng với phần đúng, title đã đạt.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "Z3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "revise",
+      "reason": "Original giữ nguyên tắc tốt, bổ sung ý tách liên kết trên dưới và chủ động theo đúng để vô cữu; không thêm cát hay thành tựu.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "Z3",
+        "H3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Original chỉ nói tổn thất đến gần, chưa đủ ý 及身 của chú; làm rõ nguy đã rất sát/thực.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Loại ví dụ sức khỏe thu hẹp lĩnh vực và giải pháp tự thêm; giữ nguy trực tiếp, không hứa còn cách miễn lỗi.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "Z4",
+        "S4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Original tìm lại trật tự còn rộng; title diễn đạt vai người dẫn nhóm thay đổi hướng.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "Z5",
+        "H5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Original tổ chức nguồn lực thiếu việc chỉnh hướng các quan hệ: lấy nghĩa Chu/Hồ về dẫn nhóm và giới hạn ưu ái của Vương/Khổng/Tô, kết quả có điều kiện vô bất lợi/chung vô vưu. Không bê chế độ cung đình.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "Z5",
+        "H5",
+        "S5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Hạt giống tương lai là hàm ý quả lớn chưa ăn của Chu/Hồ; giữ title quen thuộc, nhưng cả hai hệ quả và dị giải giữ rõ ở nội dung/audit.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "H6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Original chỉ nhấn giữ hạt giống; phục hồi hai kết cục điều kiện, dân nâng đỡ/người xấu phá nhà và khả năng sinh lại theo Z/H, không khẳng định trở lại tất yếu hay bám vị thế theo khác biệt S.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "Z6",
+        "H6",
+        "S6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Chân giường: tổn hại khởi từ phần dưới và cảnh báo phá điều đúng dẫn hung. Độc lập, không hứa sửa được ngay."
+    },
+    {
+      "position": 2,
+      "observation": "Khung giường: mức sâu hơn Sơ, thiếu người hỗ trợ người gây hại, vẫn giữ hung có điều kiện và không bình thường hóa xuống cấp."
+    },
+    {
+      "position": 3,
+      "observation": "Riêng Tam liên kết Thượng và rời nhóm làm sai, có thể mất đồng tình nhưng tránh lỗi; không hứa thắng hay bảo đảm thuận lợi."
+    },
+    {
+      "position": 4,
+      "observation": "Đã sát thân, nguy trực tiếp; không lặp lời điều kiện Sơ/Nhị hoặc biến thành khuyên chữa bệnh."
+    },
+    {
+      "position": 5,
+      "observation": "Có thể đổi hướng cả nhóm, ưu ái không hại điều đúng; khác Tam chỉ tự tách. Vô bất lợi/chung vô vưu có điều kiện."
+    },
+    {
+      "position": 6,
+      "observation": "Quả còn nguyên; hai khả năng tùy cách dùng ảnh hưởng, che chở được nâng và phá hại mất nơi nương; không mặc định sau cùng phải hồi phục."
+    }
+  ],
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 23,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Quẻ Bác tĩnh, chỉ đọc lời quẻ: thế suy, không thuận tiến, củng cố nền. Không suy ra mặc định có hào Thượng hoặc hồi phục."
+    },
+    {
+      "kind": "main",
+      "main": 23,
+      "changingPositions": [
+        1,
+        6
+      ],
+      "emerging": 24,
+      "observation": "Quẻ chủ Bác vẫn là hiện trạng bóc mòn và không thuận tiến, độc lập với hai hào đổi. Sơ và Thượng khác điều kiện; dù index cho quẻ Phục, không nâng hình quả thành lời hứa phục hồi."
+    },
+    {
+      "kind": "changing-line",
+      "main": 23,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 52,
+      "observation": "Riêng Tam nêu tách khỏi người cùng gây hư hại và đứng về điều đúng, tránh lỗi. Không thể kết luận toàn bộ Bác cát hoặc tiên đoán tình thế khác ngay."
+    },
+    {
+      "kind": "emerging",
+      "main": 27,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 23,
+      "observation": "Bác là tình thế có thể hình thành khi những chỗ dựa suy yếu, cần hiểu nguy cơ và củng cố chúng. Không coi bóc rụng đã định sẵn, không gán hào riêng Bác khi ở vai xu hướng."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "So từng câu với J/T/W/Z/H/S. Draft core đầu “cắt bỏ điều cũ” bị loại: J0/T0 không dạy chọn loại bỏ mà chỉ ra bất lợi tiến và thế xấu lấn lên; thêm củng cố dưới từ TI/WI. Sơ/Nhị trả lại cảnh báo hung có điều kiện, Nhị bổ sung chưa có người trợ; tránh đọc thành cả hai đều tai họa đã đến. Tứ bỏ ví dụ sức khỏe, đổi “tổn thất đã đến gần” thành hại chạm đến mình, không thêm miễn lỗi. Ngũ draft “sắp xếp lại người và nguồn lực” thiếu nghĩa dẫn nhóm và giới hạn ân sủng nên phục hồi cả hai cách giải. Thượng trước chỉ giữ hạt giống; thêm người che chở được nâng, người trục lợi mất chỗ nương, không hứa hồi sinh. Rà lại sau editorial review giữ các mức hung, vô cữu, vô bất lợi, hai cách Thượng và bất định ở meaning.",
+    "editorial": "L1 PASS: từng title và đoạn ngắn dùng từ thường như nền móng, chỗ dựa, không cần biết cấu tạo quẻ. L2 PASS: không trích chữ Hán/tên cổ/qui tắc quẻ biến; giường, núi, quả giữ vì trực tiếp minh họa. L3 PASS: rõ không thuận tiến, điều xấu lấn điều tốt, bồi đắp dưới; sáu tín hiệu và điều kiện khác biệt, Tứ nguy trực tiếp khác Nhị; Ngũ không cho phép thiên vị. L4 PASS: core ba câu, đoạn hào hai/ba câu; bỏ ví dụ nghề/sức khỏe, khẩu hiệu, lặp lại giữ/buông; wisdom một câu, shadow nêu nguy đối đầu. L5 PASS: mỗi đoạn tự đứng, không nhắc hào khác hoặc dự định lĩnh vực; không dự đoán chắc chắn. Đối chiếu editorial.coreMeaning original “nguồn lực suy giảm ... phân biệt những gì cần buông” → thế điều xấu lấn, không thuận tiến và chăm chỗ dựa (J0/T0/TI); lineReadings.3.interpretation từ ví dụ sức khỏe → tổn hại đến chính mình, nguy thực (J4/T4/W4); lineReadings.4.interpretation từ sắp xếp nguồn lực → điều hướng nhóm và hạn chế ưu ái (W5/Z5); editorial.naturalImage giữ nguyên vì đúng TI và dễ hình dung. Xem review log. Rà nhịp câu lần cuối trên bản đã tạo: core thay “điều xấu lấn át những gì tốt đẹp” bằng cách hành xử gây hại lấn điều đúng, kết bằng người/điều kiện nâng đỡ ổn định chung; Ngũ thay “không để lại sai phạm” bằng lợi từ phối hợp và tránh thêm lỗi do thiên vị; Thượng thay “người còn khả năng che chở” bằng người còn có vị thế biết che chở, giữ điều kiện được người dưới nâng. Đã kiểm đọc bằng mắt từng trường độc lập và liền mạch; không xác minh được đọc thành tiếng bằng âm thanh."
+  },
+  "acceptance": "PASS_WORKER"
+}

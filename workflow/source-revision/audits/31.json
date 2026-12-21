@@ -1,0 +1,632 @@
+{
+  "number": 31,
+  "sourceFile": "31-trach-son-ham.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch, Hạ kinh, quẻ 31 Hàm — quái từ và lục hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/咸",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán qua web, đọc các đoạn được định vị; dòng 120–127, cả dị bản 拇/母"
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch, Thoán truyện và Đại/Tiểu Tượng quẻ Hàm",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/咸",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán qua web, đọc các đoạn được định vị; dòng 128–138"
+    },
+    {
+      "id": "X",
+      "title": "Hệ Từ hạ, phần dẫn hào Cửu Tứ Hàm và đoạn nhật nguyệt, co duỗi tiếp theo",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh/繫辭傳",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán qua web, đọc các đoạn được định vị; dòng 350–364, tiết 2–5 của cách chia chương 13 trên trang"
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa — Vương Bật chú, Khổng Dĩnh Đạt sớ, quyển 4, Hàm",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/周易正義/04咸",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán qua web, đọc các đoạn được định vị; dòng 126–194"
+    },
+    {
+      "id": "Z",
+      "title": "Chu Hy, Chu Dịch Bản Nghĩa, Tứ Khố Toàn Thư, quyển 2, Hàm",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh/周易本義_(四庫全書本)/卷2",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán qua web, đọc các đoạn được định vị; dòng 118–143"
+    },
+    {
+      "id": "C",
+      "title": "Trình Di, Trình Truyện — các đoạn ghi 程傳 trong Ngự Toản Chu Dịch Chiết Trung, quyển 5",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/御纂周易折中_(四庫全書本)/卷05",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán qua web, đọc các đoạn được định vị; dòng 119–136, 140–157, 168–187, 209–217"
+    },
+    {
+      "id": "Q",
+      "title": "Ngự Toản Chu Dịch Chiết Trung, quyển 5, Hàm — ấn ngữ, tập thuyết, tổng luận",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/御纂周易折中_(四庫全書本)/卷05",
+      "accessed": "2026-12-21 — mở trực tiếp trang văn bản Hán qua web, đọc các đoạn được định vị; dòng 158–164, 190–206, 212–228; chỉ quy thuộc ý theo nhãn thực tế"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ, 亨，利貞，取女吉",
+      "gloss": "Hanh thông; có lợi nếu giữ đúng đắn/bền vững; lấy vợ/kết hôn là việc thuận lợi. Lời hôn nhân là điểm cụ thể, không thể xóa thành thành công cá nhân."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Lục, 咸其拇",
+      "gloss": "Cảm ở ngón chân cái, nơi xa trung tâm; mới biểu hiện rất nhỏ, không ghi cát hung."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Lục Nhị, 咸其腓，凶，居吉",
+      "gloss": "Cảm ở bắp chân; hung khi bị cuốn vào chuyển động, ở yên thì cát; giữ đối lập có hậu quả thực."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Cửu Tam, 咸其股，執其隨，往吝",
+      "gloss": "Cảm ở đùi, bám vào việc đi theo; tiến theo như thế thì lận, tình thế đáng hổ thẹn/khó xử, không nâng thành đại hung."
+    },
+    {
+      "id": "J4a",
+      "witnessId": "J",
+      "locator": "Cửu Tứ, 貞吉悔亡",
+      "gloss": "Đúng và bền thì thuận lợi, hối tiếc có thể hết; không phải hễ có cảm xúc là thuận."
+    },
+    {
+      "id": "J4b",
+      "witnessId": "J",
+      "locator": "Cửu Tứ, 憧憧往來，朋從爾思",
+      "gloss": "Tâm/việc qua lại bồn chồn lo toan; bạn bè/những người cùng nhóm đáp theo điều nghĩ của mình. Cần đọc cùng Tượng vì sự hưởng ứng có giới hạn."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Cửu Ngũ, 咸其脢，无悔",
+      "gloss": "Cảm nơi phần thịt lưng/gần trên tim theo các cách giải; không hối, không ghi đại cát hay sức lan tỏa rộng."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Lục, 咸其輔，頰，舌",
+      "gloss": "Cảm ở hàm, má, lưỡi — bộ phận nói; không có từ phán cát/hung rõ ràng."
+    },
+    {
+      "id": "T0a",
+      "witnessId": "T",
+      "locator": "Thoán, 咸，感也；柔上而剛下，二氣感應以相與",
+      "gloss": "Hàm là cảm, hai bên cứng mềm tác động và đáp lại, cùng tiếp nhận nhau; tính hai chiều tạo nên thông."
+    },
+    {
+      "id": "T0b",
+      "witnessId": "T",
+      "locator": "Thoán, 止而說，男下女",
+      "gloss": "Dừng/giữ mình mà vui lòng đáp ứng; nam hạ mình trước nữ trong bối cảnh kết hôn cổ. Ý khiêm hạ, chân thành, không ép buộc; không là quy định địa vị giới hiện đại."
+    },
+    {
+      "id": "T0c",
+      "witnessId": "T",
+      "locator": "Thoán, 天地感而萬物化生；聖人感人心而天下和平；觀其所感",
+      "gloss": "Từ cảm ứng trời đất mà sự vật hóa sinh, từ cảm được lòng người mà hòa bình; nhìn cái mà mỗi bên đáp ứng để thấy tình thực của sự vật. Mở rộng ngoài tình yêu."
+    },
+    {
+      "id": "TA",
+      "witnessId": "T",
+      "locator": "Đại Tượng, 山上有澤；君子以虛受人",
+      "gloss": "Trên núi có đầm; người có phẩm chất biết để lòng trống/rộng mà đón nhận người khác, không cố chấp vào ý mình."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Sơ, 志在外也",
+      "gloss": "Chí hướng đã hướng ra bên ngoài (ứng hào 4 trong chú giải); động ý chưa đồng nghĩa đã hành động."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Nhị, 雖凶，居吉，順不害也",
+      "gloss": "Dù có nguy cơ xấu, biết thuận theo đúng hoàn cảnh, ở yên, không gây hại."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tam, 亦不處也；志在隨人，所執下也",
+      "gloss": "Không tự yên; chí đặt vào theo người, thứ bám giữ thấp kém; mất tự chủ chứ không chỉ phân tích sự hấp dẫn của đối tượng."
+    },
+    {
+      "id": "T4a",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tứ, 貞吉悔亡，未感害也",
+      "gloss": "Đúng đắn ngay từ khi chưa bị cảm ứng sai gây hại sẽ tránh hoặc dứt hối tiếc."
+    },
+    {
+      "id": "T4b",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Tứ, 憧憧往來，未光大也",
+      "gloss": "Loay hoay mong cầu đáp ứng thì chưa sáng rộng/không lan tỏa rộng."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Ngũ, 志末也",
+      "gloss": "Chí ở chỗ ngọn/cuối, cách giải chính Vương/Khổng và Chu Hy nhấn giới hạn độ sâu; Trình Di nhấn thiên tư và chữa bằng quay lưng với ý riêng."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "Tiểu Tượng Thượng, 滕口說也",
+      "gloss": "Dồn vào lời nói, miệng lưỡi; không lấy lời khéo làm chứng của lòng thật."
+    },
+    {
+      "id": "X4",
+      "witnessId": "X",
+      "locator": "Dẫn 憧憧往來 và 天下何思何慮; 殊塗/百慮",
+      "gloss": "Đặt lo toan cầu đáp ứng cạnh con đường khác nhau cùng quy về một lẽ; không phủ định việc suy xét điều đúng mà cảnh báo tính toán đáp trả."
+    },
+    {
+      "id": "XG",
+      "witnessId": "X",
+      "locator": "日往則月來…屈信相感而利生焉 và đoạn co-duỗi tiếp",
+      "gloss": "Ngày đêm, lạnh nóng, co duỗi chuyển đổi và đáp ứng thuận tự nhiên; lợi phát sinh từ tương tác, không cần cưỡng ép. Không suy thành dự báo lịch."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Quái từ sớ và Thoán, dòng 127–145",
+      "gloss": "Người và vật tương cảm thì thông, nếu tương thông bằng đường tà gây hại; hôn phối là hình ảnh người hạ mình trước người kia rồi mới được đáp. Tương cảm cả trời đất, nhân tâm."
+    },
+    {
+      "id": "WA",
+      "witnessId": "W",
+      "locator": "Đại Tượng chú/sớ, dòng 147–149",
+      "gloss": "Nước đầm chảy xuống làm ẩm, núi ở dưới tiếp nhận. Lòng không tự đầy, thu nhận người và vật; cảm ứng đến từ tiếp nhận."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Sơ chú/sớ và Tiểu Tượng, dòng 151–156",
+      "gloss": "Ngón chân nhỏ động nhưng chân chưa đi; cảm nông, ý mới khởi hướng đến 4, chưa phá sự tĩnh; không ghi cát hung."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Nhị chú/sớ, dòng 158–163",
+      "gloss": "Bắp chân chuyển động nóng vội; vừa bị cảm liền tiến là con đường gây xấu; ở yên, không nôn nóng thì thuận và tránh hại."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Tam chú/sớ, dòng 165–169",
+      "gloss": "Đùi tùy theo chân, tiến không chế được động, lui không tĩnh được; chỉ muốn theo người nên giữ điều thấp, tiếp tục thì lận."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Tứ chú/sớ, dòng 171–180",
+      "gloss": "Ở khoảng thân tương ứng tâm thần; mới giao cảm nên giữ đúng trước khi hại. Chỉ sau khi vận dụng suy nghĩ loay hoay mới có đồng loại theo, chưa đến mức cảm ứng tự nhiên rộng lớn."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Ngũ chú/sớ, dòng 182–187",
+      "gloss": "脢 ở trên tim dưới miệng; sớ đối chiếu Tử Hạ, Mã Dung, Trịnh Huyền, Vương Túc về lưng/thịt cạnh sống lưng. Độ sâu không bằng tâm, không hoàn toàn vô chí; chỉ vô hối, không đủ đại cảm."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Thượng chú/sớ, dòng 189–194",
+      "gloss": "Hàm/má/lưỡi là dụng cụ nói; giao cảm tận ngọn bằng lời mỏng. 滕 có cách giải tranh nói, Trịnh Huyền đọc 媵 (đưa/gửi lời); xếp cả hai về lời thiếu thực tâm."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Quái từ và Thoán, dòng 119–125",
+      "gloss": "Cảm lẫn nhau; nội Cấn dừng cho chuyên, ngoại Đoài vui mà ứng. Hanh có điều kiện trinh; cách giải cấu thể hoặc tùy quẻ biến từ Lữ đều được ghi."
+    },
+    {
+      "id": "ZA",
+      "witnessId": "Z",
+      "locator": "Đại Tượng, dòng 126",
+      "gloss": "Đầm trên núi; nhờ để lòng rỗng/rộng, không tự đầy mà thông. Không đòi giải thích địa chất theo nghĩa đen."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Sơ, dòng 127–128",
+      "gloss": "Cảm còn nông, muốn tiến chưa thể; không xác định cát hung; cả quẻ chủ cảm nhưng các hào chú trọng tĩnh, không vọng động."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Nhị, dòng 129–131",
+      "gloss": "Dễ nóng vội, song ở giữa và đúng vị có thể giữ vị trí; động thì hung, tĩnh thì cát."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tam, dòng 131–134",
+      "gloss": "Theo hai hào dưới muốn động; Tam vốn dương ở cuối Cấn đáng tĩnh mà lại không tự giữ, tiến thì lận."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tứ, dòng 135–138",
+      "gloss": "Tứ tượng tim ở giữa ba dương; dương cư âm khó tự giữ, cần chính cố, cát và hối vong; tư cảm chỉ đồng loại theo, không lan xa."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Ngũ, dòng 139–141",
+      "gloss": "Thịt lưng quay khỏi tim; không thể cảm vật rộng, nếu không vướng tư hệ thì tuy không cảm được nhiều vẫn vô hối; Tượng志末 là khả năng cảm vật hạn chế."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Thượng, dòng 141–143",
+      "gloss": "Đoài chủ miệng, dùng lời cảm người thiếu thực; tác giả suy ra nguy cơ hung cữu nhưng kinh không ghi phán cụ thể; 滕/騰 thông dùng."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "Quái từ 程傳, dòng 131–136",
+      "gloss": "Hàm có nghĩa mọi bên cùng cảm; mở rộng từ đôi lứa đến gia đình, vua tôi, bạn bè và mọi việc; nịnh hót hay tư dục cũng có thể gây cảm nhưng không đúng nên không tốt."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Sơ 程傳, dòng 140–141",
+      "gloss": "Ở đầu, cảm ít và chưa lay động người; nhận biết độ sâu, hoàn cảnh trước khi hành động."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Nhị 程傳, dòng 148–151",
+      "gloss": "Có ứng với Ngũ nhưng không nên tự động nóng vội cầu người trên; an vị mà đợi đúng lúc/đúng sự đáp lại thì cát."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Tam 程傳, dòng 155–157",
+      "gloss": "Có năng lực tự chủ mà do ứng Thượng, cảm theo cái làm mình vui nên mất tự chủ; đi theo như thế đáng lận."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Tứ 程傳, dòng 168–187",
+      "gloss": "Không nêu tim trong kinh nhưng cảm là tâm. Trinh là lòng rộng không thiên tư; dùng tư tâm cầu cảm ứng thì chỉ người nằm trong phạm vi tính toán hưởng ứng. Không phải ngừng mọi suy nghĩ."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Ngũ 程傳, dòng 209–211",
+      "gloss": "Người có vị trí cao, ứng Nhị và gần Thượng, có thể vướng thiên tư. Quay lưng với riêng tư, không chỉ tác động người ưa thích, thì đúng và không hối."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Thượng 程傳, dòng 216–217",
+      "gloss": "Không dùng chí thành mà chỉ phô ra miệng lưỡi; khó động lòng người thật sự. Bỏ hàm ý định kiến xã hội lịch sử, giữ sự phân biệt lời và thực."
+    },
+    {
+      "id": "Q3",
+      "witnessId": "Q",
+      "locator": "Chiết Trung ấn ngữ Tam, dòng 161–164",
+      "gloss": "So sánh Chu Hy theo dưới, Trình Di theo trên; ấn ngữ nghi Tam theo Tứ (tâm). Dù hướng nào, không nên mất chủ động, phụ họa bừa."
+    },
+    {
+      "id": "Q4",
+      "witnessId": "Q",
+      "locator": "Chiết Trung tập thuyết Tứ, dòng 190–206, Chu Tử ngữ loại và Lâm Hi Nguyên",
+      "gloss": "Chu Hy nói không cấm suy nghĩ điều nghĩa, chỉ đừng bồn chồn tính lợi/đòi người đáp; Lâm nhấn làm trọn điều của mình, không bắt người khác đáp. Giữ phản ứng tự nhiên thay mưu cầu."
+    },
+    {
+      "id": "Q5",
+      "witnessId": "Q",
+      "locator": "Chiết Trung tập thuyết Ngũ, dòng 211–213",
+      "gloss": "Chép nhiều định vị 脢; Vương Tông Truyền nhấn xa sự thân cận lời khéo ở Thượng, tránh hối do quá gần gũi."
+    },
+    {
+      "id": "QG",
+      "witnessId": "Q",
+      "locator": "Chiết Trung tổng luận Hàm, dòng 221–228",
+      "gloss": "Trịnh Nhữ Hài phân biệt quẻ hợp luận nguyên lý rộng, lục hào phân luận từng cảm thiên lệch; Dịch Phất nhận Tứ là tâm không nói bộ phận. Không xem 6 hào là chuỗi thành công tuyến tính."
+    }
+  ],
+  "meaning": {
+    "nature": "Hàm là giao cảm hai chiều, khác với một cảm xúc nội tâm hay một phía chủ động thuyết phục. Quái từ nêu hanh, lợi trinh, hôn phối cát; Thoán từ sự tiếp xúc cứng/mềm, Cấn chỉ và Đoài duyệt, nam hạ nữ, mở rộng đến trời đất tạo hóa và lòng người hòa bình. Đạo cảm không phân biệt chỉ tình yêu: mối kết nối chính đáng, có chiều đáp ứng tự nhiên, mở ra khả năng cùng tiến triển. Đại Tượng lấy núi đón nước đầm mà dạy hư thụ nhân, lòng không tự đầy. Sơ đồ ý đời thường: hai bên đáp lại, giữ lòng ngay thẳng và tự chủ, biết lắng nghe.",
+    "movement": "Động không phải mục tiêu duy nhất: cảm sinh hướng động, nhưng càng vội muốn được đáp lại hoặc càng chạy theo người khác càng mất khả năng đáp ứng đúng. Sơ mới động ý; Nhị có lực thôi thúc nhưng giữ vị mới thuận; Tam bị kéo theo, tiến lận. Tứ ở vùng tim, có con đường đúng để hết hối và con đường mưu cầu chỉ được đồng loại theo; Ngũ ở lưng, không cảm rộng hoặc được khuyên bớt thiên tư để khỏi hối; Thượng còn lời mà thiếu thực. Đây là sáu vị trí/hình thức cảm khác nhau, không tự coi là sáu giai đoạn tăng trưởng.",
+    "timeAndPosition": "Cấn dưới (chỉ), Đoài trên (duyệt), nhu trên cương dưới; bit 001110 từ dưới lên. Sơ Lục đáp Cửu Tứ; Nhị Lục giữa và đúng vị ứng Cửu Ngũ; Tam Cửu ở cuối Cấn ứng Thượng Lục, thiếu trung nên cần tự chủ. Cửu Tứ dương cư âm ở giữa ba dương (tượng tâm), chính ứng Sơ nhưng tư hệ có thể giới hạn phạm vi. Ngũ Cửu trung chính, ứng Nhị đồng thời kề Thượng; Trình Di lấy nguy cơ thiên tư nơi hai phía làm lời răn. Thượng Lục hết Đoài, hàm má lưỡi. Cấu tạo làm rõ điều kiện diễn giải không phải thông điệp hiển thị.",
+    "limits": "Hanh và lợi trinh không là lời đảm bảo có kết nối hay hôn nhân; hôn phối cát trong bối cảnh hai bên đáp lại và đúng đắn. Sơ/Thượng không có phán cát hung riêng; Nhị hung đối lập cư cát; Tam lận chứ không đại hung; Tứ trinh cát hối vong có điều kiện, nhưng riêng tư chỉ nhóm gần hưởng ứng; Ngũ vô hối không phải đại cát hay nhất định cảm hóa. Lời khéo có thể khiến người ta đáp ứng bề mặt, không đồng nghĩa thật lòng. Không chuyển thành cấm suy xét, cấm mọi hành động hoặc phán chắc về tình cảm.",
+    "uncertainty": "拇/母 là dị tự ghi ở bản Chu Dịch; Vương/Khổng và Chu Hy giải là ngón cái, Sơ có ý nhưng chưa đi. Chu Hy chấp nhận thêm cách giải nhu lên/cương xuống từ Lữ, không bắt buộc suy ra lịch sử quẻ. Tam đối tượng đi theo: Vương/Khổng nói chung, Chu Hy theo hai hào dưới, Trình Di theo Thượng, Chiết Trung ấn ngữ nghi theo Tứ; dùng mẫu số mất tự chủ. Tứ Vương/Khổng nói chưa đạt vô tư tự nhiên, Chu Hy/Trình Di nhấn tư tâm khiến vòng hưởng ứng hẹp; Hệ Từ không chủ trương ngừng tư duy về nghĩa. Ngũ 脢 có nhiều vị trí giải phẫu cổ; Vương/Khổng nhìn cảm nông, Chu Hy giữ vô hối nhưng không có đại cảm; Trình Di đưa lời khuyên thoát tư hệ để cảm rộng. Không đồng nhất các cách giải hay biến thành quan hệ trưởng thành nhất. Thượng 滕/媵/騰 khác cách giải chữ, cùng nhấn lời nói thiếu sự thật; không gán lời hung của chú giải thành nguyên văn kinh. Hôn phối là ví dụ lịch sử cụ thể, không áp đặt địa vị hay vai trò giới ngày nay."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "revise",
+      "reason": "Bản cũ có nét chân thành nhưng giao cảm chưa dễ hiểu và chưa làm rõ tính hai chiều; nhấn hai bên cùng hưởng ứng, không quy về một cảm xúc đơn phương.",
+      "anchorIds": [
+        "T0a",
+        "J0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Đúng nguyên ảnh tượng núi dưới đầm trên, câu tự nhiên cô đọng.",
+      "anchorIds": [
+        "TA",
+        "WA"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ dùng hơi nước và khí núi hòa nhau, không làm rõ núi nhận sự thấm xuống của đầm và bài học khiêm nhường, mở lòng. Khôi phục hình tượng của Tượng và cách giải Chính Nghĩa.",
+      "anchorIds": [
+        "TA",
+        "WA",
+        "ZA"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Bản cũ giữ khả năng cảm nhận lẫn nhau và lắng nghe nhưng thiếu hanh/lợi trinh, dừng-vui, hôn phối cụ thể và độ bao quát của Thoán. Đưa quan hệ hai chiều và phẩm chất đúng đắn, không cưỡng cầu, ví dụ kết duyên thuận lòng.",
+      "anchorIds": [
+        "J0",
+        "T0a",
+        "T0b",
+        "T0c",
+        "C0",
+        "Z0",
+        "W0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Bản cũ thu chủ đề thành sức bền tình yêu. Nguy chính là cảm sai hướng, nôn nóng phản ứng, phụ họa hoặc dụng tư tâm/lời nói; có thể tạo được phản hồi nhưng phạm vi hạn hẹp.",
+      "anchorIds": [
+        "J2",
+        "J3",
+        "J4b",
+        "T4b",
+        "T6",
+        "C0",
+        "Q4"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "revise",
+      "reason": "Giữ tinh thần cởi mở, bỏ giao cảm chưa giải nghĩa và thêm không đòi đáp lại nhằm nêu riêng cơ chế của Hàm.",
+      "anchorIds": [
+        "TA",
+        "WA",
+        "X4",
+        "Q4"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Rung động vừa khởi mô tả đúng Sơ, không phán tốt/xấu.",
+      "anchorIds": [
+        "J1",
+        "W1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "revise",
+      "reason": "Bản cũ đúng chưa vội hành động nhưng thiếu hướng ra ngoài và chưa đủ lực tiến; thêm ý bắt đầu chú ý, chưa khẳng định đã có sự đáp lại.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Nêu đúng mối nguy bị thôi thúc lôi đi.",
+      "anchorIds": [
+        "J2",
+        "W2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ chỉ nói có thể quyết định quá sớm và cần thời gian, bỏ đối lập hung/cư cát. Thêm hại của vọng động và điều kiện ở yên có lợi theo Nhị trung chính.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "Z2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Đã đúng nguy cơ thiếu tự chủ mà theo người.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Ví dụ quan hệ và xu hướng trong bản cũ chỉ nói vật hấp dẫn có thể không phù hợp; Tam nói chính bản thân phụ thuộc vào người khác, không còn chí tự giữ và đi theo thì lận; không quyết hướng theo trong dị giải.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "Z3",
+        "C3",
+        "Q3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "rewrite",
+      "reason": "Phải biểu đạt đối lập tâm chính và nóng lòng cầu người đáp, chứ không chỉ nhất quán cảm xúc.",
+      "anchorIds": [
+        "J4a",
+        "J4b",
+        "T4b",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ bỏ trinh cát hối vong và phần bằng hữu tòng nhĩ tư, chưa quang đại. Khôi phục điều kiện thuận lợi/hết hối và vòng hưởng ứng giới hạn khi tư tâm lo toan.",
+      "anchorIds": [
+        "J4a",
+        "J4b",
+        "T4a",
+        "T4b",
+        "W4",
+        "Z4",
+        "C4",
+        "X4",
+        "Q4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "revise",
+      "reason": "Bản cũ nói cảm ứng không bị chi phối, dễ đọc thành mức giao cảm trưởng thành nhất. Chuyển sang giữ mình khỏi thiên vị, đồng thời phần giải nói giới hạn.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "Z5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ nêu tôn trọng tự do, lòng tin ổn định nhưng không có vô hối và không ghi giới hạn khả năng cảm; cân bằng Vương/Chu với lời khuyên Trình Di, không coi Ngũ là đại cát.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "Z5",
+        "C5",
+        "Q5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "revise",
+      "reason": "Bỏ cảm ứng như thuật ngữ dùng cho người mới; giữ nguy cơ chỉ dựa vào lời.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "keep",
+      "reason": "Bản cũ dễ hiểu, đúng phân biệt miệng lưỡi có thể ảnh hưởng với lòng thật, không gán cát hung mới. Không cần thêm kết luận được lặp lại.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "Z6",
+        "C6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ: chí hướng ra ngoài, nhẹ như ngón chân mới động; chưa đủ để tiến, kinh không cát hung. Không đồng nhất với Nhị đang muốn bước."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị: thôi thúc đã có thể đưa vào hành động thật; vọng động hung, ở yên và thuận thì cát, không chỉ trì hoãn vô hạn."
+    },
+    {
+      "position": 3,
+      "observation": "Tam: vấn đề bám theo người/mất tự chủ, tiến lận; không chọn một đối tượng đi theo làm duy nhất trong dị giải, không biến lận thành hung."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ: tâm là nơi cảm; chính cố thì cát/hối vong đối chiếu mưu cầu đáp lại và chỉ bạn đồng ý theo, chưa quang đại. Không cấm suy nghĩ đúng đắn."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ: không hối nhưng không được gọi đại cát; giữ giới hạn cảm chưa sâu theo Khổng/Chu và lời răn vô tư của Trình, không gán thành gắn bó hoàn hảo."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng: cảm bằng miệng lưỡi, có thể gây chú ý nhưng lời khéo không chứng minh lòng thành; kinh không nêu hung/cát. Khác Tứ lo tính và Ngũ thiên tư."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "So lần đầu với từng chữ quyết định hệ quả. Bản nháp định diễn Ngũ là cảm sâu mà không bị chi phối: bỏ diễn giải quá mức, thay bằng giới hạn sức lay động và bớt thiên tư, vẫn chỉ vô hối (J5,T5,W5,Z5,C5). Bản nháp Tứ chỉ nói nhất quán, bỏ vế 朋從爾思: phục hồi đối lập trinh cát/hối vong và hưởng ứng hẹp (J4a,J4b,T4a,T4b). Nhị đã sửa nguy cơ rõ và ở yên có lợi, Tam lận không đại hung, Sơ/Thượng không thêm lời phán; đưa hôn phối trở lại core cùng cơ chế đôi bên, không hạn quẻ vào tình duyên hay vai giới. Đọc lại tất cả sáu hào với từng nhóm anchor; không bắt sáu hào tiến triển tuyến tính. Sau khi đọc lại bản nháp đã ghi ra file, chỉnh Nhị từ 'không tự đẩy mình vào việc chưa đúng lúc' thành ở yên/chờ sự đáp lại thích hợp, để không mất chữ 居吉 (J2,C2). Chỉnh Tam từ 'điều gì thật sự đúng với mình' thành tự xét điều đúng sai, tránh biến chính trực thành sở thích; chỉnh Ngũ từ khả năng hiểu và lay động thành giới hạn kết nối và lay động.",
+    "editorial": "L1 PASS: title hai bên đáp lại, hình đầm núi và sự thôi thúc muốn tiến tới được diễn ra ngay bằng lời quen thuộc, không cần biết cấu tạo. L2 PASS: không Hán tự/tên truyện/chú giải/thuật ngữ chưa diễn nghĩa trong mọi trường sửa; naturalImage đúng nguyên ảnh và metadata giữ nguyên. L3 PASS: phân biệt Sơ mới hướng, Nhị vọng động, Tam phụ họa, Tứ cầu ứng hạn hẹp, Ngũ giới hạn và không hối, Thượng miệng lưỡi; core có hôn phối và liền điều kiện đúng, Đại Tượng mở lòng. L4 PASS: bỏ câu trừu tượng 'giao cảm' ở title/wisdom và các ví dụ nghề/xu hướng không cần thiết, rút Ngũ còn 3 câu, không công thức sách vở; giữ các câu nguyên gốc đã tự nhiên. L5 PASS: đọc riêng từng title/đoạn và core/ảnh, mỗi đoạn tự mang điều kiện và cảnh báo, không tạo quẻ biến/tiên đoán. Ví dụ editorial.symbolicInterpretation: bỏ hơi khí giao hòa, nói núi đón nước rồi mở lòng (TA,WA); lineReadings.1.interpretation: từ chờ hiểu rõ thành rõ hậu quả vội hành động và ưu thế ở yên (J2,T2); lineReadings.3.interpretation: từ nhất quán thành chính trực và vòng đồng tình hẹp do mưu cầu (J4a,J4b,Z4); lineReadings.5.interpretation giữ vì đúng khác biệt lời/thực và không phán. Đọc toàn bộ bằng mắt, không xác minh đọc thành tiếng bằng âm thanh. Lượt sau khi đọc bản nháp: thay 'tác động' trong hình tượng bằng gắn kết/lắng nghe; đổi 'việc kết duyên là điều thuận lợi' thành 'cũng có thể thuận lợi' để không thành phán chắc; đổi câu shadow 'không đem lại sự thấu hiểu rộng và sâu' thành 'khó chạm đến lòng người một cách sâu sắc'. Rà lại J0, T0b, TA, T4b sau sửa; Nhị vẫn trực diện và đủ hai vế, Tam tự xét đúng sai, Ngũ không hối có điều kiện."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 31,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "31 tĩnh: title/core nói sự đáp lại hai phía; giữ điều đúng, không ép, kết duyên được xét theo sự đồng lòng; Đại Tượng giúp đọc hướng mở lòng. Không gọi Sơ hay Tứ là hào biến, không gán kết quả tình yêu."
+    },
+    {
+      "kind": "main",
+      "main": 31,
+      "changingPositions": [
+        2,
+        4
+      ],
+      "emerging": 48,
+      "observation": "31 [2,4] -> 48 Thủy Phong Tỉnh (001110 -> 011010). Core của Hàm tự đứng, cho biết bản chất cảm ứng qua lại, không cần chờ đọc hào/48; các cảnh báo Nhị/Tứ độc lập về vọng động và tính toán được đọc riêng, không trộn lời Tỉnh vào nguồn."
+    },
+    {
+      "kind": "changing-line",
+      "main": 31,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 39,
+      "observation": "31 hào 4 -> 39 Thủy Sơn Kiển (001110 -> 001010). Tứ phân biệt chính trực và mong cầu người khác theo, điều kiện thuận và hối vong; không thay toàn bộ Hàm bằng cảnh báo hay phán trước kết quả Kiển."
+    },
+    {
+      "kind": "emerging",
+      "main": 39,
+      "changingPositions": [
+        4
+      ],
+      "emerging": 31,
+      "observation": "39 hào 4 -> 31 (001010 -> 001110). Khi Hàm là xu thế đến, chỉ mở góc nhìn khả năng nối lại đáp ứng hai bên có điều kiện qua tự chủ/mở lòng, không tuyên bố mọi trở ngại chắc chắn biến thành kết nối, không tạo lời tổng hợp AI."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

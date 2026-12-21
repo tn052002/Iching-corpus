@@ -1,0 +1,630 @@
+{
+  "number": 37,
+  "sourceFile": "37-phong-hoa-gia-nhan.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "周易 · 家人 (Kinh)",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/周易/家人",
+      "accessed": "2026-12-21 — mở trực tiếp và đọc quái từ và cả sáu hào, dòng 120–127 qua web."
+    },
+    {
+      "id": "T",
+      "title": "周易 · 家人 (Thoán, Đại Tượng, Tiểu Tượng)",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/周易/家人",
+      "accessed": "2026-12-21 — mở trực tiếp và đọc dòng 128–138 về Thoán và toàn bộ Tượng qua web."
+    },
+    {
+      "id": "W",
+      "title": "周易正義 · 下經卷四 家人 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易正義/04家人",
+      "accessed": "2026-12-21 — mở trực tiếp và đọc dòng 126–187; toàn quẻ, Thoán, Đại Tượng, từng hào và sớ qua web."
+    },
+    {
+      "id": "Z",
+      "title": "别本周易本義 · 家人 — Chu Hy, bản Thành Củ biên",
+      "layer": "commentary",
+      "url": "https://www.shidianguji.com/zh/mid-page/7547826218600333339",
+      "accessed": "2026-12-21 — mở trực tiếp và đọc đoạn Gia Nhân ở dòng 7, từ quái từ đến thượng cửu; bản trang này lược lời chú một số đoạn qua web."
+    },
+    {
+      "id": "C",
+      "title": "伊川易傳 (四庫全書本) 卷3 · 家人 — Trình Di",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/伊川易傳_(四庫全書本)/卷3",
+      "accessed": "2026-12-21 — mở trực tiếp và đọc dòng 815–924, từ dẫn nhập, quái từ, Thoán, Đại Tượng đến sáu hào qua web."
+    },
+    {
+      "id": "L",
+      "title": "周易集解 (李鼎祚) 卷八 · 家人 — các chú được Lý Đỉnh Tộ tập hợp",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易集解/卷八",
+      "accessed": "2026-12-21 — mở trực tiếp và đọc dòng 114–199, đối chiếu dị giải của Hám Khang Bá, Ngu Phiên, Mã Dung, Tuân Sảng, Lục Tích và Cửu gia Dịch qua web."
+    },
+    {
+      "id": "S",
+      "title": "序卦傳 · từ Minh Di sang Gia Nhân (bản dẫn trong 周易集解 卷八)",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易集解/卷八",
+      "accessed": "2026-12-21 — mở trực tiếp và đọc dòng 114 và 201, phân biệt lời Tự Quái với chú dưới mỗi dòng qua web."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "卦辭 (利女貞)",
+      "gloss": "Quái từ đặc biệt nêu lợi cho sự trinh chính/bền vững của nữ; không có lời phán nguyên hanh hay lợi tiến. Bối cảnh là việc giữ đúng đạo trong nhà, không phải lời xác quyết chỉ phụ nữ chịu trách nhiệm."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "初九 閑有家，悔亡",
+      "gloss": "Phòng giữ nề nếp nhà từ đầu; nhờ vậy hối mất. Không nói đại cát."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "六二 无攸遂，在中饋，貞吉",
+      "gloss": "Không tự chuyên việc; ở trong chăm lo ăn uống/sinh hoạt nhà, giữ chính thì cát. Nghĩa thực hành phải mang tính điều kiện, không phải lệnh giới tính hiện đại."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "九三 家人嗃嗃，悔厲吉；婦子嘻嘻，終吝",
+      "gloss": "Hai tình cảnh bất đối xứng: nghiêm gắt, hối và nguy mà còn cát; cười vui buông thả thiếu tiết độ thì cuối cùng lận. Không biến thành lời khen hà khắc hay lên án tiếng cười."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "六四 富家，大吉",
+      "gloss": "Làm giàu/sung túc cho nhà, đại cát; giữ giá trị vật chất thực trong nghĩa chứ không quy toàn bộ thành giàu tinh thần."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "九五 王假有家，勿恤，吉",
+      "gloss": "Vua đạt tới việc có nhà/đạo nhà; không cần lo, cát. Hình ảnh quyền vị và đạo đức của người có trách nhiệm trong nhà, không hứa chắc một cuộc hôn nhân hay thành công."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "上九 有孚威如，終吉",
+      "gloss": "Có thành tín, có uy đáng kính, kết cục cát; cuối quẻ nhưng không tự động tốt nếu thiếu các điều này."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖 女正位乎內，男正位乎外",
+      "gloss": "Thoán giải nữ nội/nam ngoại và cả hai chính vị theo cấu trúc Nhị–Ngũ; ý nền nếp bắt đầu bên trong và mỗi vai giữ chính. Đây là mô hình gia đình cổ cần phân tầng rõ."
+    },
+    {
+      "id": "T0b",
+      "witnessId": "T",
+      "locator": "彖 父母之謂也；父父…而家道正；正家而天下定矣",
+      "gloss": "Cha mẹ là người giữ nghiêm nề nếp, quan hệ cha-con, anh-em, vợ-chồng mỗi bên giữ trách nhiệm; từ chính gia đến ổn định xã hội theo tư tưởng Truyện. Không phải chỉ người dưới phải phục tùng."
+    },
+    {
+      "id": "Timg",
+      "witnessId": "T",
+      "locator": "大象 風自火出",
+      "gloss": "Gió từ lửa mà ra; ảnh từ trong phát ra ngoài."
+    },
+    {
+      "id": "Tact",
+      "witnessId": "T",
+      "locator": "大象 言有物，而行有恆",
+      "gloss": "Lời có thực chất/căn cứ và hành động thường xuyên nhất quán; cơ chế tự giữ lời việc gần rồi ảnh hưởng xa."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "小象 初九 志未變也",
+      "gloss": "Phòng giữ khi ý hướng người nhà còn chưa biến đổi, không đợi thói quen lệch rồi sửa."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "小象 六二 順以巽也",
+      "gloss": "Thuận và nhún nhường trong vị trí đang đảm nhận; hợp tác không tự chuyên."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 九三 未失也；失家節也",
+      "gloss": "Nghiêm quá nhưng chưa mất đạo nhà; vui quá mà bỏ quy củ mới là mất tiết độ. Hai vế không tương đương."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 六四 順在位也",
+      "gloss": "Thuận hợp với vị trí/trách nhiệm; đại cát gắn với cách giữ vị, không phải mọi sự kiếm tiền."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 九五 交相愛也",
+      "gloss": "Người nhà yêu thương lẫn nhau; tương hỗ thực, không chỉ việc người đứng đầu bắt người khác phục tùng."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 上九 反身之謂也",
+      "gloss": "Uy tốt vì biết quay về xét và giữ mình trước; không phải áp uy từ bên ngoài."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "卦辭 注疏 (dòng 126–132)",
+      "gloss": "Vương Bật/KDĐ nhấn mạnh tu đạo trong nhà, lấy bên trong làm gốc; giải nhị–ngũ đúng vị. Cụ thể hóa nền tảng trước việc bên ngoài, không mở rộng vô điều kiện."
+    },
+    {
+      "id": "W0b",
+      "witnessId": "W",
+      "locator": "彖 父母、父父… (dòng 134–135)",
+      "gloss": "Cha mẹ là chủ nhà cần được tôn trọng; từng quan hệ không mất đạo của mình; hiệu ứng từ nhà tới thiên hạ. Khuôn thứ bậc lịch sử không đồng nghĩa nguyên tắc áp đặt hôm nay."
+    },
+    {
+      "id": "Wi",
+      "witnessId": "W",
+      "locator": "大象 注疏 (dòng 137–143)",
+      "gloss": "Lửa nhờ gió mà mạnh, khi lửa mạnh lại sinh gió; trong ngoài tương thành. Vật là việc có thực, hằng là thường đạo hành vi; tu ở gần nhỏ để ảnh hưởng xa."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "初九 注疏 (dòng 144–150)",
+      "gloss": "Phép và giáo bắt đầu từ lúc đầu; sau khinh nhờn/rối loạn rồi trị nghiêm sẽ có hối. Hối mất nhờ phòng ngừa trước khi lòng đổi."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "六二 注疏 (dòng 152–158)",
+      "gloss": "Âm nhu ở giữa và chính, ứng dương Ngũ; không cố chuyên làm, trách nhiệm trung quỹ là cung cấp đồ ăn, tế tự. Chú cổ giới hạn vai nữ, nghĩa chuyển dụng là giữ trách nhiệm thiết yếu, không tự ý lấn việc."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "九三 注疏 (dòng 159–165)",
+      "gloss": "Dương cư dương, chủ phần trong, có cương nghiêm quá mức. Tuy có hối về sự nghiêm khắc và nguy/tổn, còn giữ đạo; nếu dung túng sự ham vui mất lễ tiết mới cuối cùng lận."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "六四 注疏 (dòng 167–173)",
+      "gloss": "Phúc lộc và điều kiện vật chất thêm thịnh; không chỉ có tiền là đủ đại cát: nhu thuận đúng vị, gần và nâng đỡ người trên nên có thể giữ được phúc lộc."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "九五 注疏 (dòng 174–180)",
+      "gloss": "Giả = đến; ở vị cao, chính mà có ứng, biết đạo nhà và đối đãi thuận; người dưới cảm hóa, lục thân hòa mục yêu thương. Vô ưu là hiệu quả có điều kiện."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "上九 注疏 (dòng 182–187)",
+      "gloss": "Giữ đạo nhà đến cuối cần tín và uy kính. Quá mạnh thiếu ân, quá yêu thiếu uy; mình được kính thì cũng kính người, phản thân biết cách đối đãi với người khác."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "卦辭 本義 (dòng 7)",
+      "gloss": "Cửu Ngũ và Lục Nhị trong ngoài đều chính; chủ đích tiên chính hồ nội. Không phải một lời hứa chung về mọi hành động."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初九 本義/象 (dòng 7)",
+      "gloss": "Răn dự phòng khi ý hướng chưa thay đổi; lời hào mang tính điều kiện thực hành."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "六二 本義 (dòng 7)",
+      "gloss": "Âm nhu trung chính; nữ chính ở trong. Trung quỹ và trinh cát được giữ, không diễn thành tiến công độc lập."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "九三 本義 (dòng 7)",
+      "gloss": "Quá cứng do dương cư dương mà không trung; hối/nguy mà cát, chiều vui là mặt trái và nẻo dẫn lận. Hai lời tùy đức người gặp, không cùng lúc bắt buộc xảy ra."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "六四 本義 (dòng 7)",
+      "gloss": "Vị trên thích hợp, có năng lực làm cho gia đình sung túc. Không phủ định lợi vật chất."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "九五 本義 (dòng 7)",
+      "gloss": "Có khả năng thuận lợi trong việc nạp hậu phi theo chú; mở cho người có đức phù hợp. Đây là lớp giải theo chiêm cổ, không tự áp vào mọi người nhận quẻ."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上九 本義 (dòng 7)",
+      "gloss": "Vị cuối, đạo chính gia lâu dài cần thành tín và uy nghiêm, khi có mới kết tốt."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "家人 dẫn nhập & 卦辭 (dòng 815–832)",
+      "gloss": "Quan hệ thân thuộc, ân nghĩa và nề nếp; từ thân mình đến nhà, từ nhà sang xã hội. Nữ chính giữ vai nhà trong mô hình cổ; nam chính thân mình, hai bên liên hệ."
+    },
+    {
+      "id": "Ci",
+      "witnessId": "C",
+      "locator": "大象 (dòng 844–848)",
+      "gloss": "Lời có sự thật/căn cứ, hành có quy tắc bền; chính thân là gốc chính gia; từ trong ra ngoài."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "初九 (dòng 849–859)",
+      "gloss": "Phòng ngay ban đầu tránh hại tình thân khi sửa muộn; không nói vô hối sẵn mà hối mất do biết phòng giữ."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "六二 (dòng 860–871)",
+      "gloss": "Không tự thành/chuyên việc khác, đảm trách trung quỹ, giữ trung chính. Trình Di cho rằng nhu yếu trị nhà dễ vì tình át lý; diễn giải cổ không phải chân lý giới tính."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "九三 (dòng 872–888)",
+      "gloss": "嗃嗃 chữ nghĩa không hoàn toàn rõ, gợi tiếng kêu/thúc ép; quá nghiêm tổn thương tình cốt nhục, hối và nguy nhưng còn chính nề nếp; tiếng cười mất tiết gây lận, chưa phán hung."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "六四 (dòng 889–897)",
+      "gloss": "Bản chép phần hào có 富貴 nhưng Tiểu Tượng/giải vẫn 富家; thuận đúng vị, giữ được giàu có sẵn là đại cát; không hứa giàu bất kể cách."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "九五 (dòng 898–910)",
+      "gloss": "Giả là đến mức tột đạo gia; Ngũ tự cung kính, Nhị chính ở trong. Không chỉ khiến người khác thuận theo, cần lòng thành hợp và yêu nhau; tự sửa và đặt phép mà nhà chưa thực lòng thì chưa đạt."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "上九 (dòng 911–924)",
+      "gloss": "Chí thành là gốc giữ bền, không để tình át nghĩa, uy cần thi hành ở mình trước; nếu chỉ nghiêm với người khác, người ta oán và không phục. Phản thân giải điều kiện kết tốt."
+    },
+    {
+      "id": "L0",
+      "witnessId": "L",
+      "locator": "卦辭 Ngu Phiên/Mã Dung (dòng 118–122)",
+      "gloss": "Ngu Phiên đọc biến Độn sơ sang tứ, hai nữ Ly/Tốn và hai–bốn đắc chính; Mã Dung coi nữ chủ trong nhà. Khác nhấn nhị–ngũ của Vương Bật/Chu Hy."
+    },
+    {
+      "id": "L1",
+      "witnessId": "L",
+      "locator": "初九 Tuân Sảng (dòng 160–162)",
+      "gloss": "Đọc 閑 như quen/tập thói việc nhà, chưa làm quốc sự, trị gia tốt rồi chuyển sang quan việc. Khác phòng giữ của Vương Bật/Trình Di nhưng đều trọng việc nhà ban đầu."
+    },
+    {
+      "id": "Limg",
+      "witnessId": "L",
+      "locator": "大象 Mã Dung, Tuân Sảng (dòng 153–158)",
+      "gloss": "Mộc sinh hỏa, gió giúp lửa thịnh; vợ chồng cần nhau. Lời theo đúng chức phận, việc giữ hằng — giải tượng bổ sung tính tương thành."
+    },
+    {
+      "id": "L5",
+      "witnessId": "L",
+      "locator": "九五 Lục Tích và Ngu Phiên (dòng 185–191)",
+      "gloss": "Lục Tích giải 假 là lớn, coi thiên hạ làm nhà; Ngu Phiên giải giao tương yêu qua ứng Nhị. Không quyết 假 chỉ một nghĩa hay bỏ biểu tượng vua."
+    },
+    {
+      "id": "L6",
+      "witnessId": "L",
+      "locator": "上九 (dòng 193–199)",
+      "gloss": "Bản 集解 có 威加 ở lời hào nhưng lời chú và Tượng vẫn 威如; Ngu Phiên dùng đổi hào để giải, không ép thành quy tắc ứng dụng hiện đại."
+    },
+    {
+      "id": "S0",
+      "witnessId": "S",
+      "locator": "序卦 (dòng 114, 201)",
+      "gloss": "Bị tổn thương bên ngoài thì trở về nhà; đạo nhà đến cùng đường sinh bất hòa (sang Khuê). Là lớp trình tự quẻ, không phải điều kiện bắt buộc của quái từ."
+    }
+  ],
+  "meaning": {
+    "nature": "家人 là đạo của những người trong một nhà: quái từ lợi nữ trinh, nói tới sự chính bền ở bên trong. Thoán mở ra cha mẹ, cha-con, anh-em, vợ-chồng mỗi bên giữ đạo và quan hệ bên trong là gốc cho trật tự rộng hơn. Giữ nhấn nữ trong bản hiện đại nhưng không biến mô hình nam ngoại nữ nội thành quy định phân vai theo giới.",
+    "movement": "巽 trên 離 dưới; ảnh gió từ lửa phát ra, gió lại làm hỏa thịnh. Đại Tượng phát huy tự mình (lời có thực chất, hành nhất quán) từ gần đến xa; chính thân rồi chính gia, lấy nề nếp và lòng tương ái nâng đỡ nhau. Tự Quái nêu thương ngoài quay về nhà, nhà cùng thì bất hòa; đây là thứ tự Truyện, không biến thành câu chuyện dự báo.",
+    "timeAndPosition": "Sáu bit 101011 dưới lên. Sơ dương chính ở đầu (phòng sớm); Nhị âm cư âm, trung chính ứng Ngũ dương trung chính (trách nhiệm bên trong và người dẫn dắt tương hỗ); Tam dương cư dương ở cực nội, không trung (nghiêm quá mức); Tứ âm cư âm đúng vị, gần Ngũ (giữ/phát triển cái giàu nhà); Ngũ ở tôn vị nhưng phải có tình tương ái; Thượng dương ở cuối, điều kiện duy trì lâu dài là thành tín và uy do phản thân. Hai vị 2–5 là chính ứng; 1–4 cũng âm dương đối nhau, 3–6 đều dương, không áp diễn giải quan hệ máy móc. Sáu hào là sáu tình thế khác biệt, không phải sáu giai đoạn tất yếu.",
+    "limits": "Không gán nguyên hanh/cát cho quái từ ngoài lợi nữ trinh. Sơ hối mất có điều kiện phòng giữ; Nhị trinh cát; Tam hối/nguy vẫn có cát nếu chưa mất nề nếp, trái với cuối lận do buông thả, không coi hà khắc là tốt tuyệt đối; Tứ đại cát, cụ thể ích vật chất/giữ được sung túc; Ngũ vô ưu và cát chỉ khi thực sự đạt đạo nhà; Thượng chung cát khi có phu và uy, phản thân trước. Không bảo chứng sự giàu có, quan hệ hay gia đình phải tuân theo bất bình đẳng.",
+    "uncertainty": "利女貞 được giải theo vai nội/ngoại cổ chứ không thể tách thành luận định năng lực hay phẩm chất của mọi giới; cách hiểu rộng là bền lòng chính đáng trong chăm lo bên trong, giữ nữ là nhấn minh văn. Ngu Phiên giải Độn sơ→tứ, Nhị/Tứ đắc chính; Vương Bật/Chu Hy nhấn Nhị–Ngũ. 閑 có cách đọc phòng giữ (Vương Bật, Trình Di, Chu Hy) và thói quen học việc nhà (Tuân Sảng). 无攸遂 có sắc thái không tự chuyên/không có điều tự thành (chú cổ), không được suy ra phụ nữ không có quyền quyết định ngoài nhà. 嗃嗃 chưa rõ chính xác theo Trình Di; nghĩa nghiêm gắt/tiếng kêu và đối cực 嘻嘻 quá tiết độ được giữ. 富貴 tại tiêu đề hào bản Tứ Khố Trình Di vs 富家 trong Kinh/Tượng; lời giải chung về giàu/giữ giàu. 假 là tới/đạt (Vương Bật, Trình Di, Chu Hy) hoặc 大 (Lục Tích); Chu Hy bản Thành Củ có ý chiêm nạp hậu phi, không coi là duy nhất. 威加/威如 dị bản ở 集解, Tượng phản thân là chứng cứ chung. Hiện đại hóa vai trò không xóa văn bản cổ; các hào dùng lời có điều kiện, không cam kết kết quả."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "keep",
+      "reason": "Nêu gia đình là nơi đạo đức bắt đầu; hợp Tượng và chiều từ chính thân tới chính gia, không cần đặt tên Hán học.",
+      "anchorIds": [
+        "T0b",
+        "Tact",
+        "C0",
+        "Ci"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Gió sinh từ lửa là ảnh chính xác Đại Tượng, phần hơi ấm lan ngoài là minh họa tự nhiên không thay nghĩa.",
+      "anchorIds": [
+        "Timg",
+        "Wi"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "revise",
+      "reason": "Bản cũ mới nhắc ảnh lửa và lan xa; bổ sung gió/hỏa tương thành và cơ chế lời có căn cứ, hành có hằng.",
+      "anchorIds": [
+        "Timg",
+        "Tact",
+        "Wi",
+        "Ci",
+        "Limg"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "rewrite",
+      "reason": "Bản nguồn chỉ nói ổn định/trách nhiệm/tôn trọng chung, bỏ nhấn lợi nữ trinh và cha mẹ làm gương. Khôi phục vai nữ minh văn trong ngữ cảnh chăm lo nhà và trách nhiệm mọi người; không tuyên bố phân vai giới cố định.",
+      "anchorIds": [
+        "J0",
+        "T0",
+        "T0b",
+        "W0",
+        "W0b",
+        "Z0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Bản cũ thiếu mâu thuẫn riêng của quẻ: tình thân che lỗi và uy không bắt đầu từ chính thân. Chuyển nguy cơ sang nể tình mà bỏ nguyên tắc, đặt quy tắc không làm gương.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "T6",
+        "C2",
+        "C3",
+        "C6"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Câu gốc đã kết hợp tình thương và nhất quán lời/hành, tự nhiên và đặc trưng Tượng cùng lòng tương ái.",
+      "anchorIds": [
+        "Tact",
+        "T5",
+        "W6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Nêu đúng điều quan trọng là đặt phép từ đầu.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục thời điểm trước chí biến, hối mất có điều kiện, sửa muộn làm hại tình; tránh nói chỉ thấu hiểu kỳ vọng là đủ.",
+      "anchorIds": [
+        "J1",
+        "T1",
+        "W1",
+        "Z1",
+        "C1",
+        "L1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Giữ trách nhiệm hàng ngày phù hợp trung quỹ, diễn đạt không đóng khung giới.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục vô du toại (không tự chuyên ngoài trách nhiệm), bữa ăn trung quỹ, sự phối hợp và trinh cát. Bản cũ bỏ điều không tự chuyên và thuận lợi có điều kiện.",
+      "anchorIds": [
+        "J2",
+        "T2",
+        "W2",
+        "Z2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề dễ hiểu của bản gốc; phân biệt bất đối xứng ở diễn giải, không ca ngợi hà khắc.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ cân xứng hai quá mức, thiếu hối/nguy vẫn có thể cát vs vui mất tiết cuối lận. Khôi phục khác biệt, không bình thường hóa tổn thương.",
+      "anchorIds": [
+        "J3",
+        "T3",
+        "W3",
+        "Z3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "revise",
+      "reason": "Làm rõ 富家 là giúp nhà sung túc thay vì chăm lo nền tảng chung.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ chuyển của cải thành giàu tinh thần; khôi phục giá trị vật chất/duy trì của cải, đại cát và đúng trách nhiệm, không hứa lợi nhuận.",
+      "anchorIds": [
+        "J4",
+        "T4",
+        "W4",
+        "Z4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "revise",
+      "reason": "Nhấn tương ái thật sự chứ không chỉ lòng tin vào người dẫn dắt, để khác Thượng.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "C5",
+        "L5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Vua đạt đạo nhà, cơ chế người dẫn dắt làm đúng và mọi người yêu nhau, vô ưu cát có điều kiện. Bỏ lời khuyên công bằng/lắng nghe không có anchor trực tiếp.",
+      "anchorIds": [
+        "J5",
+        "T5",
+        "W5",
+        "Z5",
+        "C5",
+        "L5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "rewrite",
+      "reason": "Nêu điều kiện uy như cát là phản thân/làm gương thay từ trừu tượng nghiêm chính.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "Z6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Bản cũ chỉ nêu hai thái cực tình thương/kỷ luật; khôi phục phu và uy kính, tự thực hiện phép trước người khác và chung cát có điều kiện.",
+      "anchorIds": [
+        "J6",
+        "T6",
+        "W6",
+        "Z6",
+        "C6",
+        "L6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ — phòng giữ trước chí biến, gây dựng nguyên tắc khi mới bắt đầu; tránh hối tiếc nhờ điều kiện ấy, không phải tín hiệu giữ hiện trạng vô điều kiện."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị — không tự chuyên vượt phận, chăm việc thiết yếu như bữa ăn, mềm mỏng phối hợp và bền làm đúng; cát có điều kiện, khác Tứ sung túc vật chất."
+    },
+    {
+      "position": 3,
+      "observation": "Tam — hai đường riêng: nghiêm gắt có thật hối/nguy mà còn có thể tốt nếu nề nếp chưa mất; vui quá bỏ tiết thì cuối lận. Không cân xứng hai vế, không phán hung hay biện hộ cho bạo lực."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ — làm gia đình sung túc và giữ nguồn lực, đại cát ở cách đảm trách thích hợp. Không biến thành giàu tình cảm thuần túy hoặc dự báo tiền bạc."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ — người dẫn dắt chính và đạt tương ái thật, không nhất thiết tạo sự phục tùng; khi đạt điều kiện không cần lo, cát. Khác Thượng vì nhấn sự yêu thương lẫn nhau."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng — dứt ý bằng thành tín và uy kính lâu bền, uy bắt đầu tự giữ mình; chung cát có điều kiện, không chỉ thêm tình thương/kỷ luật chung."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu Kinh trước, rồi Tượng/Thoán và chú. Draft core quá nhẹ chữ lợi → nhấn bền lòng, đúng đắn và nền tảng thuận lợi; thêm trách nhiệm cha mẹ/các bên thay gán một giới. Draft symbolic lời nói thật chưa đủ 言有物 → lời có căn cứ, việc làm nhất quán. Sơ đổi ngăn bất đồng thành tránh hối tiếc có điều kiện; Nhị thêm phối hợp (順以巽) và không tự chuyên ngoài phần việc; Tam thêm nguy thật, hổ thẹn cuối của buông thả và phân biệt còn giữ nề nếp. Ngũ làm rõ không chỉ thuận theo, tương ái thật; Thượng không chỉ chân thành lời nói mà thành tín và uy kính do tự giữ mình. Rà sau biên tập: Tứ vẫn đại cát/ích vật chất; Ngũ vẫn vô ưu cát; Thượng chung cát có điều kiện. Không ép lịch sử nam ngoại nữ nội vào hiện đại.",
+    "editorial": "L1 PASS: các title nêu hàm ý, đọc hiểu ngay; bữa ăn/việc thiết yếu thay trung quỹ. L2 PASS: 18 trường không chữ Hán, tên nguồn hoặc thuật ngữ vị hào; ảnh gió/lửa giữ ở naturalImage/symbolic. L3 PASS: nữ trinh giữ ở core, lời/hành ở Tượng; Sơ hối mất; Nhị có điều kiện; Tam bất đối xứng hối/nguy vs cuối lận; Tứ vật chất/đại cát; Ngũ tương ái/vô ưu; Thượng uy từ mình/chung cát. L4 PASS: bỏ lặp từ “gia đình” ở core draft, “vì là người thân, ta dễ vì tình cảm” ở shadow, rút Nhị từ 3 thành 2 câu, đổi Ngũ thành “Khi gia đình thật sự đồng lòng”, Thượng thành “Muốn được kính trọng, hãy làm gương”; rà cả 18 field, không lạm dụng câu kết chung. L5 PASS: từng hào đứng riêng, không nhắc hào khác/quẻ biến, không dự đoán. Trước/sau: editorial.coreMeaning từ ổn định/trách nhiệm chung → coi trọng nữ trinh, mỗi người đúng trách nhiệm, cha mẹ làm gương (J0,T0b,C0); lineReadings.2.interpretation từ hai thái cực cân xứng → nghiêm gắt gây hối/nguy còn có thể tốt, vui bỏ nguyên tắc cuối hổ thẹn (J3,T3,C3); lineReadings.3.interpretation từ “sung túc không chỉ nằm ở tiền bạc” → thêm sung túc và giữ của cải nhờ trách nhiệm phù hợp (J4,T4,W4,C4); giữ naturalImage và wisdom vì sát Timg,Tact. Xem review log."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 37,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "101011 đứng tĩnh: chỉ dùng core về xây nền nếp, trách nhiệm và nữ trinh, ảnh gió-lửa, shadow nể tình/bất nhất; không tự chọn hào 5 hay kết luận gia đình sẽ giàu."
+    },
+    {
+      "kind": "main",
+      "main": 37,
+      "changingPositions": [
+        2,
+        5
+      ],
+      "emerging": 26,
+      "observation": "101011 đổi 2,5 thành 111001, 26 Sơn Thiên Đại Súc. Core Gia Nhân vẫn nói nề nếp bắt đầu bên trong; hai hào có vai độc lập Nhị đảm trách, Ngũ tương ái. Không viết synthesis quẻ biến hay coi 26 là kết quả bắt buộc."
+    },
+    {
+      "kind": "changing-line",
+      "main": 37,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 42,
+      "observation": "101011 đổi riêng 3 thành 100011, 42 Phong Lôi Ích. Chỉ dùng hào Tam phân biệt nghiêm gắt còn khả năng tốt nhưng đã căng thẳng/hối, buông thả cuối lận; không biến thành phán tổng thể cứ nghiêm là sẽ tốt."
+    },
+    {
+      "kind": "emerging",
+      "main": 53,
+      "changingPositions": [
+        1
+      ],
+      "emerging": 37,
+      "observation": "53 Phong Sơn Tiệm 001011 đổi 1 trở thành 101011, 37. Gia Nhân là hướng có thể cần xây nền nếp thân thuộc và trách nhiệm, không bảo đảm hôn nhân, giàu có hay thành tựu gia đạo."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

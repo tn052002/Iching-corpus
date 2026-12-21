@@ -1,0 +1,61 @@
+{
+  "number": 10,
+  "name": "Thiên Trạch Lý",
+  "shortName": "Lý",
+  "chineseName": "履",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Ứng xử đúng mực giữa hiểm nguy",
+    "artwork": "10.webp",
+    "naturalImage": "Trời ở trên, đầm ở dưới.",
+    "symbolicInterpretation": "Trời ở trên, đầm ở dưới, mỗi bên có vị trí riêng. Khi mọi người hiểu rõ vai trò và trách nhiệm của mình, họ có thể ứng xử đúng mực với nhau và tránh gây rối ren.",
+    "coreMeaning": "Lý tượng trưng cho tình thế phải bước đi bên cạnh một sức mạnh có thể gây hại cho mình, như giẫm phải đuôi hổ. Vẫn có thể vượt qua hiểm nguy mà không bị tổn hại nếu biết ứng xử hòa nhã mà không đánh mất nguyên tắc. Người nắm quyền cũng cần hành động công bằng, đúng mực.",
+    "shadow": "Khi chưa đủ khả năng mà hành xử như người có toàn quyền, ta dễ chuốc lấy tổn hại. Ngay cả khi quyền quyết định thuộc về mình và mục đích đúng đắn, sự quả quyết không có chừng mực vẫn chứa nguy cơ.",
+    "distilledWisdom": "Mỗi bước đi cần tương xứng với năng lực, vị trí và hoàn cảnh của mình."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Bước đi giản dị, không cầu danh",
+      "interpretation": "Khi mới bắt đầu, giữ ý hướng chân thành của mình, không vì danh vị hay vẻ bề ngoài mà thay đổi cách sống. Nếu giữ được sự giản dị ấy, ta có thể tiến lên mà tránh được sai lầm."
+    },
+    {
+      "position": 2,
+      "title": "Giữ lòng bình thản trên con đường rộng",
+      "interpretation": "Con đường đang bằng phẳng. Không cần tranh giành để được chú ý; dù sống lặng lẽ, giữ lòng ngay thẳng, khiêm nhường và bình thản vẫn là điều có lợi."
+    },
+    {
+      "position": 3,
+      "title": "Đừng để sự tự tin vượt quá năng lực",
+      "interpretation": "Nhìn được một phần không có nghĩa là đã thấy rõ tình thế; đi được vài bước không có nghĩa là đủ sức vượt qua hiểm nguy. Nếu vẫn tự cho mình đủ khả năng, muốn nắm quyền và dùng sức ép với người khác, sự liều lĩnh ấy có thể dẫn đến tổn hại nghiêm trọng."
+    },
+    {
+      "position": 4,
+      "title": "Thận trọng mà vẫn dám tiến",
+      "interpretation": "Đang ở rất gần một sức mạnh có thể làm mình tổn thương, nên sự lo ngại là có cơ sở. Nếu biết giữ mình, cư xử khiêm nhường và cẩn trọng trước mỗi bước đi, vẫn có thể đi đến một kết quả tốt."
+    },
+    {
+      "position": 5,
+      "title": "Ngay cả quyết định đúng cũng có rủi ro",
+      "interpretation": "Khi nắm quyền quyết định, ta có thể hành động dứt khoát mà không gặp ai cản trở. Nhưng ngay cả khi việc định làm là đúng, cách quyết định quá cứng rắn và không biết tự kiềm chế vẫn chứa nguy cơ."
+    },
+    {
+      "position": 6,
+      "title": "Nhìn lại con đường đã đi",
+      "interpretation": "Khi một chặng đường kết thúc, hãy nhìn lại những việc mình đã làm và xem chúng đã đem đến điều gì. Nếu trước sau đều xử sự đúng mực, đó là cơ sở cho một kết quả rất tốt."
+    }
+  ],
+  "source": {
+    "file": "10-thien-trach-ly.md",
+    "sha256": "392872356b1b165868ac09533c105ae46fe6763721cc767849392089051039f0"
+  }
+}

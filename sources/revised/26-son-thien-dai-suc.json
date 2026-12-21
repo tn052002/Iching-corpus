@@ -1,0 +1,61 @@
+{
+  "number": 26,
+  "name": "Sơn Thiên Đại Súc",
+  "shortName": "Đại Súc",
+  "chineseName": "大畜",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người biết tích lũy",
+    "artwork": "26.webp",
+    "naturalImage": "Bầu trời rộng lớn nằm trong lòng núi.",
+    "symbolicInterpretation": "Núi bao chứa sức vận động lớn của trời, gợi khả năng giữ và tích lũy sức mạnh. Học từ lời nói và việc làm của những người đi trước giúp con người biến hiểu biết thành phẩm chất thực sự của mình.",
+    "coreMeaning": "Đại Súc nói về khả năng kiềm giữ và tích lũy sức mạnh lớn, không ngừng bồi đắp phẩm chất và năng lực theo hướng đúng đắn. Biết trân trọng, nâng đỡ người có tài và phẩm chất tốt, để họ có cơ hội đóng góp, cũng là cách tạo nên sức mạnh chung. Khi có nền tảng ấy, việc đảm đương những thử thách lớn trở nên thuận lợi hơn.",
+    "shadow": "Có sức mạnh mà cố tiến bất chấp hoàn cảnh dễ dẫn đến nguy hiểm. Tích lũy nhiều hiểu biết hay nguồn lực cũng không có ích nếu thiếu phương hướng đúng, hoặc chỉ giữ lại mà không biết đem ra sử dụng khi điều kiện đã phù hợp.",
+    "distilledWisdom": "Mục đích của tích lũy không phải là sở hữu nhiều nhất, mà là đủ năng lực và sự sáng suốt để thực hiện những điều đáng làm."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết dừng trước nguy hiểm",
+      "interpretation": "Có trở ngại thực sự đang ngăn cản bước tiến. Dù cảm thấy mình đủ sức và muốn làm ngay, cố vượt qua lúc này có thể gặp nguy hiểm. Dừng lại là lựa chọn có lợi hơn."
+    },
+    {
+      "position": 2,
+      "title": "Chấp nhận sự kiềm giữ cần thiết",
+      "interpretation": "Giống như chiếc xe không thể đi tiếp khi bộ phận giữ bánh đã được tháo ra, tình thế đang buộc mình phải dừng. Nếu biết chủ động chấp nhận giới hạn đó thay vì cố tiến, ta có thể tránh được sai lầm."
+    },
+    {
+      "position": 3,
+      "title": "Rèn luyện để sẵn sàng tiến lên",
+      "interpretation": "Con đường tiến lên đã mở và có người cùng chí hướng. Dù có khả năng tiến nhanh, vẫn cần nhìn nhận những khó khăn, giữ điều đúng đắn, thường xuyên rèn luyện và chuẩn bị cách ứng phó với rủi ro. Với sự chuẩn bị như vậy, tiến lên là có lợi."
+    },
+    {
+      "position": 4,
+      "title": "Đặt giới hạn từ khi sức mạnh còn nhỏ",
+      "interpretation": "Đặt giới hạn khi một xu hướng có hại mới nảy sinh dễ hơn rất nhiều so với đợi nó trở thành vấn đề lớn. Ngăn từ sớm bằng cách hợp lý, không cần đối đầu gay gắt, có thể tránh tranh chấp và đem lại kết quả rất tốt."
+    },
+    {
+      "position": 5,
+      "title": "Ngăn điều gây hại từ gốc",
+      "interpretation": "Khi một xu hướng gây hại đã trở nên mạnh và khó kiểm soát, chống lại từng biểu hiện của nó sẽ tốn nhiều công sức. Thay vì dùng sức mạnh để đối đầu, hãy tìm đúng chỗ cần tác động và dùng quyền hạn phù hợp để ngăn điều gây hại từ gốc. Đó là cách xử lý có lợi ngay cả khi vấn đề đã phát triển."
+    },
+    {
+      "position": 6,
+      "title": "Khi con đường lớn mở ra",
+      "interpretation": "Đã đến một tình thế mà sức mạnh không còn bị kiềm giữ như trước: con đường mở rộng và năng lực có thể phát huy. Những điều được vun bồi lâu nay có cơ hội trở thành việc làm có ích, thay vì tiếp tục bị giữ lại."
+    }
+  ],
+  "source": {
+    "file": "26-son-thien-dai-suc.md",
+    "sha256": "5f6cc2d93d60e1a9cb1670793239cc3d05f5a1eb7a28ee77915af588df40f043"
+  }
+}

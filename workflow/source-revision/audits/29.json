@@ -1,0 +1,584 @@
+{
+  "number": 29,
+  "sourceFile": "29-thuan-kham.json",
+  "witnesses": [
+    {
+      "id": "K",
+      "title": "Chu Dịch, quẻ 29 坎 — Kinh (quái từ và sáu hào từ)",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E5%9D%8E",
+      "accessed": "2026-12-21; mở trực tiếp trang văn bản Hán trên Wikisource và đọc đoạn chỉ định"
+    },
+    {
+      "id": "T",
+      "title": "Chu Dịch, quẻ 29 坎 — Thoán, Đại Tượng và sáu Tiểu Tượng",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E5%9D%8E",
+      "accessed": "2026-12-21; mở trực tiếp trang văn bản Hán trên Wikisource và đọc đoạn chỉ định"
+    },
+    {
+      "id": "W",
+      "title": "Chu Dịch Chính Nghĩa, thượng kinh quyển 3 坎 — Vương Bật chú, Khổng Dĩnh Đạt sớ",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%98%93%E6%AD%A3%E7%BE%A9/03%E5%9D%8E",
+      "accessed": "2026-12-21; mở trực tiếp trang văn bản Hán trên Wikisource và đọc đoạn chỉ định"
+    },
+    {
+      "id": "Z",
+      "title": "Chu Dịch Bản Nghĩa, quyển 1 — Chu Hy, bản Tứ Khố Toàn Thư, mục 坎",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh/%E5%91%A8%E6%98%93%E6%9C%AC%E7%BE%A9_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B71",
+      "accessed": "2026-12-21; mở trực tiếp trang văn bản Hán trên Wikisource và đọc đoạn chỉ định"
+    },
+    {
+      "id": "C",
+      "title": "Trình Di — các đoạn ghi 程傳 trong Chu Dịch Truyền Nghĩa Hợp Đính quyển 05, mục 坎",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%E5%82%B3%E7%BE%A9%E5%90%88%E8%A8%82_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705",
+      "accessed": "2026-12-21; mở trực tiếp trang văn bản Hán trên Wikisource và đọc đoạn chỉ định"
+    },
+    {
+      "id": "H",
+      "title": "Chu Dịch Truyền Nghĩa Hợp Đính quyển 05, mục 坎 — các đoạn 謹按 của người biên soạn",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%E5%82%B3%E7%BE%A9%E5%90%88%E8%A8%82_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705",
+      "accessed": "2026-12-21; mở trực tiếp trang văn bản Hán trên Wikisource và đọc đoạn chỉ định"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "K0",
+      "witnessId": "K",
+      "locator": "易經 卦辭, L120",
+      "gloss": "Hiểm trở lặp lại; có lòng thành/tín, trong lòng có sự thông suốt; hành động như vậy đáng trọng, có triển vọng."
+    },
+    {
+      "id": "K1",
+      "witnessId": "K",
+      "locator": "初六, L121",
+      "gloss": "Rơi vào chỗ sâu nhất của hố trong tình thế vốn đã hiểm: hung."
+    },
+    {
+      "id": "K2",
+      "witnessId": "K",
+      "locator": "九二, L122",
+      "gloss": "Vẫn gặp hiểm; có thể tìm một thành quả nhỏ, không nói đã thoát hiểm."
+    },
+    {
+      "id": "K3",
+      "witnessId": "K",
+      "locator": "六三, L123",
+      "gloss": "Qua lại đều gặp hiểm, không có chỗ yên; rơi vào hố sâu, chớ dùng/hành động."
+    },
+    {
+      "id": "K4",
+      "witnessId": "K",
+      "locator": "六四, L124",
+      "gloss": "Rượu, thức ăn, đồ gốm giản dị, đưa vào qua cửa sổ; cuối cùng vô cữu. Có hai cách ngắt câu trong bản trang."
+    },
+    {
+      "id": "K5",
+      "witnessId": "K",
+      "locator": "九五, L125",
+      "gloss": "Hố chưa đầy; khi đã ngang bằng thì vô cữu; dị thể 禔/祗. Không nói đã thoát hiểm ngay."
+    },
+    {
+      "id": "K6",
+      "witnessId": "K",
+      "locator": "上六, L126",
+      "gloss": "Bị dây trói và giam tại nơi rào gai, ba năm chưa được thoát; hung."
+    },
+    {
+      "id": "T0",
+      "witnessId": "T",
+      "locator": "彖 L129 — 重險",
+      "gloss": "Hai lớp hiểm; nước chảy mà không tràn đầy, đi qua hiểm mà không mất sự đáng tin."
+    },
+    {
+      "id": "T01",
+      "witnessId": "T",
+      "locator": "彖 L129 — 剛中 / 往有功",
+      "gloss": "Sự thông suốt trong lòng do sức vững ở giữa; đi đúng cách có thể thành công. Không phải mệnh lệnh tiến bất kể từng hào."
+    },
+    {
+      "id": "T02",
+      "witnessId": "T",
+      "locator": "彖 L129 — thiên hiểm, địa hiểm, thiết hiểm",
+      "gloss": "Cái hiểm cũng có tác dụng bảo vệ: địa hình tự nhiên và biện pháp phòng vệ của người trị nước; phải dùng đúng thời."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "大象 L132",
+      "gloss": "Nước liên tiếp đến; giữ đức hạnh thường xuyên và thực tập/củng cố việc dạy dỗ, không bỏ bê trong nghịch cảnh."
+    },
+    {
+      "id": "T1",
+      "witnessId": "T",
+      "locator": "小象 1, L133",
+      "gloss": "Lạc đường nên hung."
+    },
+    {
+      "id": "T2",
+      "witnessId": "T",
+      "locator": "小象 2, L134",
+      "gloss": "Thành quả nhỏ vì còn ở giữa hiểm."
+    },
+    {
+      "id": "T3",
+      "witnessId": "T",
+      "locator": "小象 3, L135",
+      "gloss": "Qua lại trong hiểm không có công."
+    },
+    {
+      "id": "T4",
+      "witnessId": "T",
+      "locator": "小象 4, L136",
+      "gloss": "Sức cứng và sự mềm hỗ trợ/giao tiếp với nhau."
+    },
+    {
+      "id": "T5",
+      "witnessId": "T",
+      "locator": "小象 5, L137",
+      "gloss": "Ở giữa nhưng tác dụng chưa rộng lớn."
+    },
+    {
+      "id": "T6",
+      "witnessId": "T",
+      "locator": "小象 6, L138",
+      "gloss": "Đi sai đường, hung kéo dài ba năm."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "卦名 và 卦辭 L126–135",
+      "gloss": "習 mang cả nghĩa hiểm lặp lại và tập quen cách ứng phó; nội tâm cương chính sinh thành tín, bên ngoài mềm thuận, hành động qua hiểm mới đáng trọng."
+    },
+    {
+      "id": "W01",
+      "witnessId": "W",
+      "locator": "彖 L137–161",
+      "gloss": "Nước không thể lấp vực cực sâu; thành quả thuộc cách hành động phù hợp; phòng hiểm do con người đặt ra chỉ dùng khi cần, không là lối thường ngày."
+    },
+    {
+      "id": "WI",
+      "witnessId": "W",
+      "locator": "大象 L163–168",
+      "gloss": "Hiểm chưa phẳng không phải lý do bỏ đức hạnh và việc giáo hóa; tập thành nếp để không bị khốn bởi tình thế."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "初六 L170–174",
+      "gloss": "Vị thấp nhất trong hiểm kép, không có hào ứng giúp, không tự cứu được; sai hướng nên càng sâu, hung."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "九二 L176–180",
+      "gloss": "Cương ở trung vị dù thất vị; trên không có ứng, sự hỗ trợ cạnh bên yếu; chỉ đạt điều nhỏ, chưa ra khỏi hiểm."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "六三 L181–185",
+      "gloss": "Nằm giữa hai Khảm, vị không thích hợp, đi cũng hiểm, ở cũng hiểm; 枕 là tựa mà chẳng yên, dùng sức vô ích."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "六四 L187–192",
+      "gloss": "Tứ mềm đúng vị gần Ngũ cứng đúng vị, không có ứng riêng, có thể nâng đỡ nhau bằng tín nhiệm thực chất; đồ dâng giản dị cũng được chấp nhận, cuối cùng vô cữu."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "九五 L194–199",
+      "gloss": "Chủ của hiểm nhưng thiếu ứng trợ, hố chưa đầy nên hiểm chưa hết. Chỉ khi hiểm được san bằng thì mới vô cữu; trung mà chưa phát huy rộng."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "上六 L201–205",
+      "gloss": "Cực hiểm, phạm điều nghiêm cấm nên bị giam; ba năm chưa được ra; hướng chú giải cho rằng sau thời dài có thể tìm sửa mình, không bảo đảm giải thoát."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "坎 卦辭/彖 L918–924",
+      "gloss": "Dương ở trong âm, trong thực ngoài hư; sự chân thật và thông suốt thuộc nội tâm; có điều kiện mà đi mới có công."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "大象 L925–926",
+      "gloss": "Tu dưỡng mình và hướng dẫn người khác đều cần thực hành lặp lại để trở nên thuần thục, an định."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "初六 L926–927",
+      "gloss": "Âm mềm ở đáy của hiểm kép, sự chìm sâu tăng; hung."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "九二 L928–929",
+      "gloss": "Chưa tự ra khỏi hiểm, nhưng cương và trung giúp cầu được chút kết quả."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "六三 L929–931",
+      "gloss": "Âm mềm không trung không chính giữa hiểm kép; trước hiểm sau tựa không yên; không thể dùng."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "六四 L932–936",
+      "gloss": "Theo cách ngắt của Triều thị, 貳 là thêm vào: lễ mỏng nhưng bổ bằng thành tâm; tiến kết từ lối không thông thường là cửa sổ, ban đầu có ngăn trở mà cuối cùng vô cữu. Tiểu Tượng có dị văn thiếu 貳."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "九五 L936–937",
+      "gloss": "Vẫn ở trong hiểm, có cương trung chính và ngôi tôn; thời đã gần ra khỏi hiểm, trung đức chưa phát huy hết."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "上六 L938–939",
+      "gloss": "Âm mềm ở cuối cực hiểm, hung, lâu chưa thoát."
+    },
+    {
+      "id": "C0",
+      "witnessId": "C",
+      "locator": "程傳 đoạn quái từ/Thoán L463–464",
+      "gloss": "Tâm thật thành và trung chính là cơ sở thông suốt; hành động hợp lẽ có thể cứu hiểm, nếu dừng luôn thì vẫn trong hiểm (không phủ định riêng hào Tam)."
+    },
+    {
+      "id": "CI",
+      "witnessId": "C",
+      "locator": "程傳 đoạn Đại Tượng L474–477",
+      "gloss": "Nước theo thế chảy xuống đều đặn, đức hạnh cần thường hằng; giáo dục phải giúp người nghe quen và hiểu, không vội đòi nghe theo bằng cưỡng bức."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "程傳 đoạn 上六 L513–515",
+      "gloss": "Ba năm và mười năm biểu thị sự lâu dài theo tình thế; hào này mắc hiểm cực độ nên khó thoát lâu dài, không dùng như lịch dự báo."
+    },
+    {
+      "id": "H2",
+      "witnessId": "H",
+      "locator": "謹按 九二 L484–487",
+      "gloss": "Cứ giải quyết được phần nào thì làm phần đó; nóng lòng thoát ngay dễ gặp thất bại. Không hứa thành quả lớn."
+    },
+    {
+      "id": "H3",
+      "witnessId": "H",
+      "locator": "謹按 六三 L490–492",
+      "gloss": "來/往 đều hiểm vì hào giữa hai Khảm; tựa mà chờ thời là cách duy nhất, hành động không có ích."
+    },
+    {
+      "id": "H4",
+      "witnessId": "H",
+      "locator": "謹按 六四 L499–506",
+      "gloss": "Vật dâng đơn giản qua cửa sổ, bỏ nghi thức không cần thiết trong lúc khẩn; trọng tín nhiệm và sự tương trợ, không tự gán năng lực trị hiểm lớn cho Tứ."
+    },
+    {
+      "id": "H5",
+      "witnessId": "H",
+      "locator": "謹按 九五 L507–510",
+      "gloss": "Phân biệt đầy tràn (ra khỏi hố) và ngang bờ; mới tới mức ngang bằng, khi ổn thì gần thoát, chưa phải vượt xa hiểm."
+    },
+    {
+      "id": "H6",
+      "witnessId": "H",
+      "locator": "謹按 上六 L516–524",
+      "gloss": "Giam giữ là hình ảnh hiểm cực; kỳ hạn biểu thị sự lâu, có thể hướng tới sửa mình sau thời gian ấy, không phải bảo đảm."
+    }
+  ],
+  "meaning": {
+    "nature": "習坎 là hiểm/trũng lặp thành hai lớp; khác với khó khăn nhất thời. Quái từ hữu phu, duy tâm hanh, hành hữu thượng là cơ sở đạo lý trong hiểm: thành tín, nội tâm vững và sáng, hành động khi hợp cảnh. Thoán đồng thời cho biết hiểm có công dụng phòng vệ đúng lúc; không phải mọi trở ngại đều cần phá bỏ.",
+    "movement": "Nước đến liên tiếp, chảy theo thế mà không vì vực sâu mất tính thường; hành trong hiểm mà không mất tín. Đại Tượng chuyển sang giữ đức hạnh thường hằng và thực hành việc giáo hóa đều đặn, chứ không tô đẹp gian khổ. Ứng phó linh hoạt dựa trên nội lực/trung chính khác với thấy nguy liền cố tiến. Tứ dùng sự chân thành, giản dị nuôi hợp tác; Ngũ tiến gần ổn định; Nhị chỉ cầu điều nhỏ và Tam bất khả dụng.",
+    "timeAndPosition": "Bit sơ→thượng 010010, hai Khảm đều dương ở giữa âm. Sơ âm ở đáy, không ứng Tứ; Nhị dương đắc trung nhưng không chính, không ứng Ngũ, có sự gắn kết yếu với hai âm liền kề. Tam âm thất vị ở giữa hai tầng Khảm, ra/vào đều hiểm. Tứ âm đắc vị cạnh Ngũ dương trung chính, cả hai không có chính ứng riêng, tương trợ qua cận tỷ; Tứ không tự có đủ năng lực cứu hiểm. Ngũ có vị và sức hơn Nhị, nhưng thiếu ứng, hiểm chưa hết. Thượng âm ở cực hiểm, không ứng Tam, hậu quả lâu dài. Sáu hào là vị thế độc lập, không nhất thiết sáu giai đoạn một người sẽ trải qua.",
+    "limits": "Quái từ hướng hành hữu thượng có điều kiện hữu phu và tâm hanh; không vượt cảnh báo cụ thể. Sơ, Thượng hung, không làm nhẹ nguy cơ; Nhị tiểu đắc, chưa ra khỏi hiểm; Tam vật dụng, không công; Tứ chung vô cữu nhờ thành tín và cách phối hợp thích hợp; Ngũ chỉ vô cữu khi hiểm thực được bình, không mặc định đã thành công. Hiểm dùng làm phòng ngừa theo thời, không cổ vũ tự đặt mình vào nguy hay dùng cưỡng chế. Không hứa kết quả hay định thời hạn.",
+    "uncertainty": "習 có nghĩa lặp và tập quen theo Vương/Khổng, Chu Hy mở theo 重習; 維心亨 thuộc trong lòng, không phải thuận lợi vật chất. Tam 枕 được giải là tựa không yên; Hợp Đính đọc 來之 như đi lại, một số cách diễn đạt nhấn vào ở/ra; cả hai đều không có lối nên lời luận không buộc một hướng di chuyển. Tứ cách ngắt 尊酒簋，貳用缶/樽酒簋貳，用缶, 內/納, Tiểu Tượng 濟/際; Vương/Khổng đọc hai bát, Chu Hy theo Triều thị đọc thêm bằng đồ đất, cửa sổ là đường giản tiện/không theo nghi thức, kết luận thành tâm thay hình thức, cứng mềm gặp nhau. Ngũ 禔/祗, Vương/Khổng nhấn điều kiện bình mới vô cữu; Chu Hy nhấn thời gần ra, Hợp Đính phân biệt mặt nước ngang bờ với tràn; không tuyên bố vượt hiểm xong. Thượng 三歲不得: Kinh nêu hình tượng giam và thời gian, Trình Di coi là thời lâu tùy việc, Vương/Khổng kỳ vọng khả năng tự sửa sau đó; không dự báo đúng ba năm hoặc bảo đảm ra khỏi cảnh ràng buộc. Tứ/Thượng hình tượng cổ không phải hướng dẫn nghi lễ, uống rượu hay trừng phạt hiện đại."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "rewrite",
+      "reason": "Bỏ quan điểm lãng mạn rằng hiểm tự thân là con đường tới trí tuệ; nhấn tình thế hiểm lặp và nền tảng giữ mình.",
+      "anchorIds": [
+        "K0",
+        "T0",
+        "W0"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "keep",
+      "reason": "Ảnh nước nối tiếp và vực sâu chồng lên nhau đúng với Đại Tượng/Thoán; gần tiếng Việt đời thường.",
+      "anchorIds": [
+        "TI",
+        "T0",
+        "WI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Giữ dòng nước nhưng thay hàm ý tìm đường theo điều kiện bằng không mất bản tính, thêm giữ đức và bền bỉ luyện/dạy, theo Đại Tượng.",
+      "anchorIds": [
+        "TI",
+        "T0",
+        "WI",
+        "ZI",
+        "CI"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "revise",
+      "reason": "Giữ khó khăn lặp; làm rõ hữu phu, tâm hanh và hành hữu thượng có điều kiện. Không đánh đồng nội tâm hanh với tình thế bên ngoài đã ổn.",
+      "anchorIds": [
+        "K0",
+        "T0",
+        "T01",
+        "W0",
+        "Z0",
+        "C0"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Giữ thận trọng; thêm cái hiểm có công dụng bảo vệ đúng lúc và hậu quả của tiến thiếu suy xét, giữ chuẩn mực trong hiểm.",
+      "anchorIds": [
+        "T02",
+        "W01",
+        "T0",
+        "K3",
+        "WI"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "rewrite",
+      "reason": "Tách giữ tín và ứng xử đúng khỏi câu chung chung về sợ; không cổ vũ tìm hiểm để trưởng thành.",
+      "anchorIds": [
+        "K0",
+        "T0",
+        "W0",
+        "TI"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Tiêu đề nói đúng nguy cơ lún xuống đáy hiểm.",
+      "anchorIds": [
+        "K1",
+        "T1",
+        "W1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục mức hung, sai hướng và khó tự cứu; bỏ giả định động cơ chỉ cố thoát khó khăn vốn không có trong hào.",
+      "anchorIds": [
+        "K1",
+        "T1",
+        "W1",
+        "Z1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Mục tiêu vừa sức tương ứng cầu tiểu đắc.",
+      "anchorIds": [
+        "K2",
+        "T2",
+        "Z2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Chưa ra khỏi hiểm là điều kiện bắt buộc; thành quả nhỏ không đồng nghĩa khởi đầu hồi phục chắc chắn.",
+      "anchorIds": [
+        "K2",
+        "T2",
+        "W2",
+        "Z2",
+        "H2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Giữ lời cảnh báo tiến lui mù quáng sát 來之坎坎.",
+      "anchorIds": [
+        "K3",
+        "T3",
+        "W3",
+        "H3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Thay giả định muốn thoát cảm giác bế tắc bằng cấu trúc thực sự không có lối đi, khôi phục vật dụng và vô công.",
+      "anchorIds": [
+        "K3",
+        "T3",
+        "W3",
+        "Z3",
+        "H3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Giản dị và chân thành đúng với lễ mỏng trong lúc hiểm.",
+      "anchorIds": [
+        "K4",
+        "T4",
+        "W4",
+        "Z4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "revise",
+      "reason": "Bảo toàn tính giản dị, thêm đường tiếp cận phù hợp và người tương trợ, kết vô cữu có điều kiện thay cho lời hứa vượt khó.",
+      "anchorIds": [
+        "K4",
+        "T4",
+        "W4",
+        "Z4",
+        "H4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Không có yêu cầu giải quyết từng phần; vị thế gần thoát nhưng chưa vượt hiểm mới là khác biệt với Nhị.",
+      "anchorIds": [
+        "K5",
+        "T5",
+        "W5",
+        "Z5",
+        "H5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Khôi phục nước chưa đầy, khả năng đi tới bình và điều kiện hết hiểm mới vô cữu; không nhầm với lời cầu tiểu đắc Nhị.",
+      "anchorIds": [
+        "K5",
+        "T5",
+        "W5",
+        "Z5",
+        "H5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "revise",
+      "reason": "Đảo quan hệ ngữ pháp của title cũ: sai hướng dẫn đến ràng buộc và cản trở tự do lâu dài, không phải hậu quả của chính việc mất tự do. Tránh phán mọi người nhận quẻ sẽ bị giam.",
+      "anchorIds": [
+        "K6",
+        "T6",
+        "W6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Nêu rõ hiểm cực, bị ràng buộc lâu và hung mà không ấn định ngày; không gán hành vi cụ thể hoặc bảo đảm đường thoát.",
+      "anchorIds": [
+        "K6",
+        "T6",
+        "W6",
+        "Z6",
+        "C6",
+        "H6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Âm ở đáy hiểm kép, thất đạo, nguy cơ hung khó tự cứu; không đọc là thói quen vượt khó có ích."
+    },
+    {
+      "position": 2,
+      "observation": "Đắc trung ở tầng dưới nhưng chưa có ứng viện đủ; còn hiểm, chỉ cầu tiểu đắc."
+    },
+    {
+      "position": 3,
+      "observation": "Nằm giữa hai tầng, tiến lui đều hiểm, không đạt công; phân biệt giới hạn này với hành hữu thượng có điều kiện của toàn quẻ."
+    },
+    {
+      "position": 4,
+      "observation": "Cận tỷ Tứ–Ngũ chính vị; lòng thành qua hình thức giản tiện và hỗ trợ thực sự, chung vô cữu, không khẳng định cứu hết hiểm."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ trung chính nhưng chưa có ứng và chưa bình, gần ra hơn Nhị song chỉ vô cữu khi hiểm thực sự ổn."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng cực hiểm, thất đạo, bị ràng buộc dài và hung; không mặc định hết hạn, không làm nhẹ sự khác biệt Sơ mới rơi sâu so với Thượng bị giam."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "Đối chiếu độc lập tất cả 18 trường với quái/hào từ và Thoán/Tượng; tách phần bình chú. Phát hiện original chuyển quẻ thành thông điệp trí tuệ, thích nghi và sợ hãi, thiếu hữu phu, tâm hanh, hành hữu thượng, thường đức/habitual teaching và công dụng phòng vệ của hiểm. Đã thay core/title/wisdom, shadow và symbolic; giữ naturalImage. Sơ/Thượng giữ mức hung thực, Nhị chưa thoát hiểm, Tam vật dụng/vô công, Tứ chung vô cữu nhờ tín nhiệm và cận tỷ, Ngũ vô cữu có điều kiện bình. Lượt rà sửa bản thô Ngũ từ 'đã dần thoát' sang 'chưa được giải quyết hoàn toàn' cùng điều kiện ổn thỏa; bỏ ý 'làm quen với hiểm thì không còn nguy' vì T0/W01 không cho phép; thêm giới hạn không phải cứ hành động vào wisdom. Kiểm lại các dị văn/điểm bất đồng, giữ ở nghiên cứu, không đưa vào phần đọc. Soát trực tiếp bản viết: Hào Ngũ ban đầu dùng 'nguy cơ thực sự được san bằng' và lặp từ 'ổn thỏa'; đổi sang đưa tình thế trở lại ổn thỏa mới tránh lỗi. Giữ điều kiện bình của W5 và hướng gần ra của Z5; không kết luận đã thắng. Shadow từ 'không phải lúc nào cố vượt qua trở ngại cũng có ích' thành 'không phải mọi trở ngại đều cần phá bỏ' để giữ công dụng phòng vệ T02/W01 rõ hơn.",
+    "editorial": "L1 PASS: title và mọi đoạn có chủ thể/tình thế quen thuộc, không cần biết tám quái; Nhị nói rõ còn hiểm và việc nhỏ. L2 PASS: không trích kinh văn, tên học giả, thuật ngữ vị/hào/trung chính trong trường hiển thị; nước và vực sâu là hình tượng giúp hiểu. L3 PASS: cơ chế hiểm lặp, giữ lòng thành, luyện đều và ranh giới phòng vệ; giữ hung, tiểu đắc, vật dụng, chung vô cữu/bình, thời lâu khác nhau. L4 PASS: bỏ tiêu đề văn dịch/giọng lãng mạn; cắt bản thô Tứ 'dâng những thứ rất nhỏ nhưng đúng nghi thức qua cửa sổ' thành 'một cử chỉ giản dị nhưng thật lòng', không nhắc lễ cổ; giảm sự lặp của original Ngũ về giải quyết từng phần. L5 PASS: mỗi đoạn tự đứng vững; Tam chỉ chưa nên hành động lúc không có lối, không phủ định core; không có lời dự báo hoặc lĩnh vực. Ví dụ 1 editorial.title: 'Khi hiểm trở trở thành con đường của trí tuệ' → 'Giữ mình vững vàng giữa hiểm trở' (K0/T0/W0). Ví dụ 2 lineReadings.4.title: 'Giải quyết hiểm nguy từng phần' → 'Chưa hết khó khăn, nhưng đã gần lối ra' (K5/W5/Z5). Ví dụ 3 editorial.naturalImage giữ nguyên (TI/T0) vì ảnh tượng sáng rõ; ví dụ 4 lineReadings.2.interpretation chuyển suy đoán tâm lý thành cả tiến/lui chưa ổn và không công (K3/T3/W3). Đọc trực quan từng trường và toàn bộ; không xác minh độc lập được đọc thành tiếng bằng audio. Rà lại anchors sau sửa. Không coi validator là chứng cứ tự động về giọng văn. Sửa trực tiếp Tứ 'người có khả năng phối hợp cùng mình' → 'người có khả năng cùng mình xử lý tình thế', 'giúp cuối cùng tránh được sai lầm' → 'giúp tránh được sai lầm về sau'; Ngũ bỏ lặp 'ổn thỏa'; title Thượng 'Hậu quả của việc mất tự do vì sai lầm' → 'Sai lầm có thể trói buộc mình lâu dài' (K6/T6/C6). Rà lại nghĩa sau các sửa này."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 29,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Đọc title/core/shadow/wisdom: hiểm nối tiếp, giữ lòng thành, nội tâm vững, luyện cách ứng phó và dùng ranh giới đúng lúc. Không tự kể rằng hào Tam ngăn tiến hoặc Thượng bị giam."
+    },
+    {
+      "kind": "main",
+      "main": 29,
+      "changingPositions": [
+        1,
+        3
+      ],
+      "emerging": 5,
+      "observation": "Đảo bit 1,3 từ 010010 thành 111010 (Nhu). Core Khảm vẫn tự nói hiểm lặp và cách giữ mình; không trộn kết luận chờ đợi của quẻ 05 hay biến hai hào thành phán đoán. Hào Sơ/Tam được xem riêng."
+    },
+    {
+      "kind": "changing-line",
+      "main": 29,
+      "changingPositions": [
+        2
+      ],
+      "emerging": 8,
+      "observation": "010010→000010, quẻ 08. Chỉ hào Nhị nói còn hiểm mà có thể làm việc nhỏ; không gán kết quả liên kết quẻ 08 vào lời hào hay khẳng định đã ra khỏi hiểm."
+    },
+    {
+      "kind": "emerging",
+      "main": 5,
+      "changingPositions": [
+        1,
+        3
+      ],
+      "emerging": 29,
+      "observation": "111010→010010, Khảm ở phía xu hướng. Core diễn tả khả năng tình thế đối mặt trở ngại liên tiếp và cách giữ tín, không khẳng định tai họa tất yếu; không tự áp sáu hào Khảm hoặc tổng hợp AI."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}

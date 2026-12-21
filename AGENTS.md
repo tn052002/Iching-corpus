@@ -1,3 +1,11 @@
+# TOKA · Hợp đồng điều phối
+
+**Nhánh `editorial/source-revision`:** sử dụng duy nhất [AGENTS nguồn](editorial/source-revision/AGENTS.md) và các tài liệu bắt buộc được chỉ dẫn ở đó. Đọc từ chính HEAD đã xác minh của PR điều phối. Chuẩn v1.1 bắt buộc tách nghiên cứu chuyên sâu khỏi lời diễn giải tiếng Việt đời thường, theo language-guide.md được AGENTS nguồn dẫn chiếu. Không áp dụng quy trình corpus theo lĩnh vực ở phần kế thừa bên dưới. Hướng dẫn thực thi, phạm vi và trạng thái hàng đợi của worker nằm trong GitHub; webhook chỉ đánh thức worker, không cấp thêm quyền.
+
+**Các nhánh corpus cũ:** áp dụng hướng dẫn kế thừa bên dưới.
+
+---
+
 # TOKA · Hợp đồng biên tập
 
 Mỗi lần nhận việc chỉ biên tập **một quẻ, đủ sáu lĩnh vực**, bằng tiếng Việt. Dừng sau khi ghi kết quả. GitHub Actions chịu trách nhiệm đánh thức phiên kế tiếp.
@@ -30,3 +38,4 @@ Chạy `python scripts/round.py signal` để xác nhận trạng thái. Cập n
 ## Áp dụng v1.1 từ quẻ 04
 
 Đọc cả editorial/negative-references/04-son-thuy-mong-v1.0/README.md. Đặt source.editorialVersion bằng "1.1" cho cả sáu JSON mới. Không sửa golden 01–03, mẫu âm hay mã nguồn. Rà đủ G1–G8 theo editorial/quality-checklist.md. Chỉ gọi finish khi log có bằng chứng và tám dòng G1 PASS đến G8 PASS rồi dòng PASS. Nếu còn tiêu chí không đạt, dùng fail theo quy trình làm lại. Tôn trọng pauseAfter, không tự bật lại hàng đợi.
+

@@ -1,0 +1,67 @@
+{
+  "number": 2,
+  "name": "Thuần Khôn",
+  "shortName": "Khôn",
+  "chineseName": "坤",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Khôn",
+  "lines": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người biết nâng đỡ",
+    "artwork": "02.webp",
+    "naturalImage": "Mặt đất trải rộng, chỗ cao chỗ thấp nối tiếp nhau.",
+    "symbolicInterpretation": "Đất đón nhận những gì trời mang đến, nuôi dưỡng và nâng đỡ muôn loài. Con người cũng vậy: cần có lòng rộng rãi và nền tảng vững chắc để giúp những gì mình đón nhận có điều kiện phát triển.",
+    "coreMeaning": "Khôn tượng trưng cho sức mạnh tiếp nhận và làm cho những gì đã khởi đầu trở thành hiện thực. Cố đi đầu khi chưa có phương hướng phù hợp dễ khiến mình lạc lối; biết thuận theo hướng đi đúng rồi bền bỉ thực hiện sẽ có lợi hơn. Đồng hành với người cùng chí hướng là một thuận lợi, nhưng việc phải rời xa nhóm quen thuộc chưa hẳn là bất lợi về lâu dài. Giữ sự bình tĩnh và kiên định với điều đúng là cách để sự việc tiến triển tốt.",
+    "shadow": "Biết thuận theo không có nghĩa là phó mặc mình cho hoàn cảnh. Nếu chỉ chiều theo người khác mà không giữ được điều đúng, ta dễ mất phương hướng. Ngược lại, khi đã có ảnh hưởng mà cố lấn át những người mình cần phối hợp, sự nâng đỡ có thể biến thành xung đột.",
+    "distilledWisdom": "Không nhất thiết phải là người khởi xướng mới có thể làm nên việc. Biết tiếp nhận và bền bỉ đưa việc đến cùng cũng là một sức mạnh."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Nhận ra nguy cơ từ những dấu hiệu nhỏ",
+      "interpretation": "Lớp sương giá đầu tiên báo hiệu cái lạnh sẽ còn tăng, cho đến khi nước đóng băng. Một vấn đề nhỏ nếu cứ tích tụ có thể trở thành hậu quả nghiêm trọng. Nhận ra và điều chỉnh từ sớm, trước khi sự việc trở nên khó xoay chuyển."
+    },
+    {
+      "position": 2,
+      "title": "Ngay thẳng từ bên trong",
+      "interpretation": "Khi lòng mình ngay thẳng, cách đối xử với người khác đúng mực và rộng lượng, hành động sẽ tự nhiên phù hợp mà không cần gượng ép. Sự thuận lợi đến từ những phẩm chất thực sự đã có ấy, chứ không phải từ việc cố tỏ ra đúng."
+    },
+    {
+      "position": 3,
+      "title": "Có tài mà không tranh công",
+      "interpretation": "Có năng lực không có nghĩa là phải thể hiện ngay. Hãy giữ gìn khả năng của mình và phát huy đúng lúc. Khi được giao một việc, hãy đưa việc ấy đến cùng mà không cần giành công lao hay vị trí dẫn đầu về mình."
+    },
+    {
+      "position": 4,
+      "title": "Biết giữ mình khi hoàn cảnh chưa rõ",
+      "interpretation": "Có những lúc tình thế bế tắc, lời nói hoặc hành động dễ gây thêm rắc rối. Tạm thời giữ kín ý định và tránh can dự không cần thiết có thể giúp mình tránh sai lầm. Đổi lại, có thể sẽ không nhận được lời khen hay sự ghi nhận nào."
+    },
+    {
+      "position": 5,
+      "title": "Cao quý mà không phô trương",
+      "interpretation": "Khi đã có vị thế và ảnh hưởng, vẫn có thể giữ thái độ khiêm nhường, làm việc đúng mực và không lấn át người khác. Phẩm chất tốt đẹp bên trong được thể hiện qua cách hành xử và những việc mình làm, không phải qua sự phô trương. Đây là một tình thế rất thuận lợi nếu giữ được phẩm chất ấy."
+    },
+    {
+      "position": 6,
+      "title": "Khi sự phối hợp biến thành đối đầu",
+      "interpretation": "Khi một bên đã lớn mạnh đến mức muốn lấn át bên kia, mối quan hệ vốn dựa trên sự phối hợp có thể biến thành tranh chấp. Nếu vẫn cố tranh giành quyền quyết định thay vì nhận ra giới hạn, cả hai phía đều có nguy cơ chịu tổn thất."
+    }
+  ],
+  "specialReading": {
+    "type": "dungLuc",
+    "title": "Giữ đức bền bỉ",
+    "interpretation": "Biết tiếp nhận và thích nghi là điều có ích, nhưng sự mềm mỏng cần đi cùng khả năng giữ vững điều đúng đắn qua thời gian. Khi hoàn cảnh thay đổi, cần đủ kiên định và sức mạnh để thực hiện đến cùng. Đó là điều giúp những gì đã bắt đầu có thể đi đến một kết quả tốt đẹp.",
+    "distilledWisdom": "Biết thuận theo hoàn cảnh là sự linh hoạt. Giữ được điều chính đáng qua những đổi thay là sức mạnh."
+  },
+  "source": {
+    "file": "02-thuan-khon.md",
+    "sha256": "4baa55148bd801030be7dd459d576ccf157c266fa84c99e5bc68441708909385"
+  }
+}

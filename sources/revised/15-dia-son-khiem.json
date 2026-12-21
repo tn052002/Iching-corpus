@@ -1,0 +1,61 @@
+{
+  "number": 15,
+  "name": "Địa Sơn Khiêm",
+  "shortName": "Khiêm",
+  "chineseName": "謙",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Cấn",
+  "lines": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người không cần tỏ ra lớn lao",
+    "artwork": "15.webp",
+    "naturalImage": "Núi cao nằm trong lòng đất, không phô bày độ cao của mình.",
+    "symbolicInterpretation": "Núi vốn cao nhưng nằm trong lòng đất. Hình ảnh ấy gợi cách đưa những gì đang quá nhiều về mức vừa phải, bồi đắp những gì còn thiếu, để mỗi bên nhận được phần phù hợp.",
+    "coreMeaning": "Khiêm nhường là có năng lực, thành quả hoặc vị thế mà không tự coi mình hơn người. Khi biết tiết chế phần mình và dành chỗ cho người khác, ta dễ nhận được sự hợp tác, làm cho sự việc thuận lợi hơn. Giữ được phẩm chất ấy ngay cả khi đã có vị thế và công lao lớn là cách để đi đến kết quả tốt đẹp và giữ gìn những gì đã gây dựng.",
+    "shadow": "Khi thành công khiến ta tự đặt mình cao hơn người khác, sự ủng hộ có thể dần mất đi. Nhưng khiêm nhường cũng không phải tự hạ thấp mình hay nhượng bộ trước điều sai trái. Giữ đúng giới hạn của mình và của người khác quan trọng hơn việc tỏ ra khiêm tốn.",
+    "distilledWisdom": "Khiêm nhường không làm sức mạnh nhỏ đi, mà giúp sức mạnh được sử dụng đúng mức và đem lại lợi ích rộng hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Khiêm nhường để vượt qua khó khăn",
+      "interpretation": "Khi đứng trước thử thách lớn, người biết mình không phải lúc nào cũng đúng sẽ sẵn lòng học hỏi và đón nhận sự giúp đỡ. Giữ mình khiêm nhường trong hoàn cảnh ấy giúp ta rèn luyện phẩm chất và có thể vượt qua khó khăn."
+    },
+    {
+      "position": 2,
+      "title": "Khi sự khiêm nhường đến từ bên trong",
+      "interpretation": "Khi sự khiêm nhường xuất phát từ lòng mình, người khác có thể nhận ra qua lời nói và cách cư xử. Không cần cố tạo tiếng tốt. Giữ thái độ chân thành và đúng mực là điều có lợi."
+    },
+    {
+      "position": 3,
+      "title": "Có công mà không kiêu ngạo",
+      "interpretation": "Người đã bỏ nhiều công sức, có thành tựu và được người khác tin tưởng vẫn cần biết gánh vác trách nhiệm mà không nhận hết công lao về mình. Giữ được sự khiêm nhường ấy đến cùng giúp duy trì sự ủng hộ và có thể đưa sự việc đến kết quả tốt đẹp."
+    },
+    {
+      "position": 4,
+      "title": "Khiêm nhường phải thể hiện qua hành động",
+      "interpretation": "Khi có quyền hạn, cần làm tròn trách nhiệm của mình, đồng thời biết nhìn nhận xứng đáng công lao của người khác, kể cả người ở vị trí thấp hơn. Sự khiêm nhường được thể hiện qua hành động đúng mực như vậy sẽ tạo điều kiện thuận lợi cho nhiều việc."
+    },
+    {
+      "position": 5,
+      "title": "Khiêm nhường không loại trừ sự cứng rắn",
+      "interpretation": "Người có trách nhiệm với tập thể có thể nhận được sự ủng hộ mà không cần dùng tiền bạc hay địa vị để lôi kéo. Khi vẫn còn hành vi gây hại hoặc chống lại những quy tắc chính đáng, cần xử lý dứt khoát và công bằng, không vì muốn tỏ ra mềm mỏng mà bỏ qua. Có được lòng người và hành động đúng mực mở ra nhiều thuận lợi."
+    },
+    {
+      "position": 6,
+      "title": "Chấn chỉnh trong phạm vi mình có thể đảm đương",
+      "interpretation": "Sự khiêm nhường có thể đã được người khác biết đến, nhưng điều ta mong muốn vẫn chưa thực hiện được. Lúc này, đừng vì có tiếng tốt mà cho rằng mình đủ sức đảm đương việc lớn hơn. Nên chủ động chỉnh đốn những việc thuộc phạm vi mình có thể chịu trách nhiệm."
+    }
+  ],
+  "source": {
+    "file": "15-dia-son-khiem.md",
+    "sha256": "557ac3bd33ab04a6b77ac42d3f326e4b58930f396f5c9f4615c6234b60be17e1"
+  }
+}

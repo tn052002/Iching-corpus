@@ -1,0 +1,61 @@
+{
+  "number": 4,
+  "name": "Sơn Thủy Mông",
+  "shortName": "Mông",
+  "chineseName": "蒙",
+  "upperTrigram": "Cấn",
+  "lowerTrigram": "Khảm",
+  "lines": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "editorial": {
+    "title": "Tìm lời chỉ dẫn khi chưa rõ đường",
+    "artwork": "04.webp",
+    "naturalImage": "Mạch suối vừa tuôn ra dưới chân núi.",
+    "symbolicInterpretation": "Mạch suối mới chảy ra, chưa tìm được đường đi rõ ràng. Khi mới học một điều, con người cũng cần quyết tâm thực hành điều đúng và dần rèn luyện phẩm chất của mình.",
+    "coreMeaning": "Khi tình thế còn mơ hồ và ta chưa biết nên đi đâu, vẫn có thể tìm được lối ra. Người chưa hiểu cần thật lòng tìm đến người hiểu biết; người chỉ dẫn cần trả lời rõ ràng, đúng lúc, không áp đặt. Cả hai cần giữ điều đúng đắn ngay từ đầu để sự học không chỉ đem lại hiểu biết mà còn rèn luyện phẩm chất.",
+    "shadow": "Hỏi đi hỏi lại mà không thật lòng muốn hiểu chỉ làm sự việc thêm rối. Người chỉ dẫn cũng có thể khiến người học hoang mang hơn nếu liên tục đổi lời. Lúc ấy, tiếp tục đưa ra câu trả lời không còn có ích.",
+    "distilledWisdom": "Trí tuệ bắt đầu khi con người đủ khiêm nhường để thừa nhận điều mình chưa biết và đủ chủ động để tìm cách hiểu rõ hơn."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Học cần có kỷ luật",
+      "interpretation": "Khi người ta chưa phân biệt được đúng sai, những quy tắc rõ ràng và việc xử lý sai phạm đúng mức có thể giúp họ nhận ra giới hạn. Sau đó cần nới bớt ràng buộc để họ có cơ hội tự điều chỉnh. Cứ trừng phạt mãi dễ khiến người ta biết sợ mà vẫn không hiểu điều đúng."
+    },
+    {
+      "position": 2,
+      "title": "Bao dung để giúp người trưởng thành",
+      "interpretation": "Người có hiểu biết cần đủ vững vàng và rộng lòng để chỉ dẫn cho những người chưa biết, thay vì đòi họ phải giống mình. Biết đón nhận nhau khi kết đôi là điều tốt; người có năng lực, dù đang ở vị trí thấp hơn, cũng có thể gánh vác việc lớn khi được tin cậy, như người con đảm đương việc nhà."
+    },
+    {
+      "position": 3,
+      "title": "Đừng đánh mất mình vì điều hấp dẫn",
+      "interpretation": "Không nên gắn bó với người dễ chạy theo sức hút hay lợi ích trước mắt đến mức đánh mất sự tự chủ và không giữ được những cam kết của mình. Chính mình cũng cần tránh hành động như vậy. Một sự gắn kết như thế không đem lại lợi ích."
+    },
+    {
+      "position": 4,
+      "title": "Mắc kẹt vì thiếu sự chỉ dẫn",
+      "interpretation": "Khi thiếu sự chỉ dẫn đáng tin, ta có thể mãi loay hoay trong những điều mình chưa hiểu. Tìm đến người thực sự có hiểu biết có thể giúp thoát khỏi tình thế đáng tiếc ấy."
+    },
+    {
+      "position": 5,
+      "title": "Khiêm nhường là nền tảng của học hỏi",
+      "interpretation": "Dù ở vị trí được người khác coi trọng, ta vẫn có thể chưa hiểu hết tình thế. Sẵn lòng lắng nghe và giao việc cho người có năng lực, thay vì cậy vào hiểu biết của riêng mình, là điều có lợi."
+    },
+    {
+      "position": 6,
+      "title": "Ngăn điều sai mà không trở thành kẻ gây hại",
+      "interpretation": "Đôi khi cần đủ cương quyết để ngăn sự thiếu hiểu biết dẫn đến điều gây hại. Điều có ích là bảo vệ người khác khỏi ảnh hưởng xấu, chứ không dùng sức mạnh để ép buộc hay làm tổn thương chính người mình đang giúp. Sự nghiêm khắc nhằm bảo vệ thay vì lấn át mới dễ nhận được sự đồng lòng."
+    }
+  ],
+  "source": {
+    "file": "04-son-thuy-mong.md",
+    "sha256": "fe061f4e64bdea0269b026b94ca6959a192758bd10634d3c7419269868984718"
+  }
+}

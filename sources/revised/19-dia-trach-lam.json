@@ -1,0 +1,61 @@
+{
+  "number": 19,
+  "name": "Địa Trạch Lâm",
+  "shortName": "Lâm",
+  "chineseName": "臨",
+  "upperTrigram": "Khôn",
+  "lowerTrigram": "Đoài",
+  "lines": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "editorial": {
+    "title": "Đến gần và nâng đỡ",
+    "artwork": "19.webp",
+    "naturalImage": "Đất ở phía trên, kề sát mặt đầm.",
+    "symbolicInterpretation": "Bờ đất vừa ở sát đầm, vừa ôm lấy mặt nước. Hình ảnh ấy gợi cách chăm lo cho con người: gần gũi để hướng dẫn, rộng lòng để đón nhận và bảo vệ, thay vì dựa vào quyền lực để ép buộc.",
+    "coreMeaning": "Sự việc đang có đà phát triển thuận lợi. Sức mạnh đang lớn lên có thể phát huy khi đi cùng sự hòa hợp, hợp tác và giữ vững điều đúng đắn. Người đang có ảnh hưởng hoặc trách nhiệm có cơ hội đến gần, nâng đỡ người khác và tạo điều kiện để họ phát huy khả năng.",
+    "shadow": "Thời thuận lợi không kéo dài mãi. Nếu quá tin vào đà đang lên, chủ quan trước dấu hiệu suy yếu hoặc dùng vị thế để lấy lòng hay áp đặt, ta có thể gặp khó khăn lớn khi tình thế đổi chiều.",
+    "distilledWisdom": "Người dẫn dắt sáng suốt biết tận dụng thời kỳ thuận lợi để giúp người khác trưởng thành và chuẩn bị cho những thay đổi về sau."
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Đến gần bằng lòng chân thành",
+      "interpretation": "Khi bắt đầu có sự tin tưởng và đáp lại từ người khác, hãy dùng cơ hội ấy để thực hiện điều đúng đắn. Sự gần gũi chỉ thật sự có lợi khi ý định và hành động đều ngay thẳng."
+    },
+    {
+      "position": 2,
+      "title": "Được tin tưởng mà vẫn giữ chính kiến",
+      "interpretation": "Khi có năng lực và nhận được sự tin tưởng, con người có điều kiện thuận lợi để thực hiện việc mình theo đuổi. Sự hợp tác tốt không đòi hỏi phải đồng ý với mọi yêu cầu: biết phân biệt điều nên làm và điều không nên làm mới giữ được giá trị của sự tin tưởng ấy."
+    },
+    {
+      "position": 3,
+      "title": "Đừng dùng lời ngọt ngào để thu phục",
+      "interpretation": "Dùng lời khen, sự chiều chuộng hay hứa hẹn để lấy lòng người khác không đem lại lợi ích thật sự. Nếu nhận ra nguy cơ, thành thật xem lại động cơ và sửa cách hành xử, vẫn có thể tránh được sai lầm."
+    },
+    {
+      "position": 4,
+      "title": "Đến gần và làm tròn trách nhiệm",
+      "interpretation": "Khi đang ở vị trí có thể trực tiếp nâng đỡ người khác, hãy đến gần và tin dùng những người có năng lực, không e ngại khi họ ngày càng có ảnh hưởng. Làm đúng trách nhiệm của mình và hết lòng hỗ trợ họ là cách tránh được sai lầm."
+    },
+    {
+      "position": 5,
+      "title": "Dẫn dắt bằng trí tuệ",
+      "interpretation": "Người có trách nhiệm lớn không thể tự mình biết và quán xuyến mọi việc. Biết nhận ra người giỏi, tin tưởng, giao việc phù hợp và để họ phát huy khả năng là cách dẫn dắt sáng suốt. Nhờ đó công việc có điều kiện tiến triển tốt mà không cần một người quyết định thay tất cả."
+    },
+    {
+      "position": 6,
+      "title": "Nâng đỡ bằng lòng rộng lượng",
+      "interpretation": "Ngay cả khi có vị thế cao, vẫn biết trân trọng và học hỏi điều tốt từ những người ít quyền hạn hơn. Lòng rộng lượng thể hiện ở sự nâng đỡ chân thành, bền bỉ dành cho người có khả năng đóng góp. Đó là cách tạo nên điều tốt đẹp và tránh được sai lầm."
+    }
+  ],
+  "source": {
+    "file": "19-dia-trach-lam.md",
+    "sha256": "5f098fee0a2c0c06c4f72fce0af6f1e554992851e3e05abf36c1aa2e607b98e5"
+  }
+}

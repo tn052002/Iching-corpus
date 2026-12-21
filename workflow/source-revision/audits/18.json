@@ -1,0 +1,581 @@
+{
+  "number": 18,
+  "sourceFile": "18-son-phong-co.json",
+  "witnesses": [
+    {
+      "id": "J",
+      "title": "Chu Dịch — quẻ 蠱, lời quẻ và sáu hào",
+      "layer": "jing",
+      "url": "https://zh.wikisource.org/wiki/周易/蠱",
+      "accessed": "2026-12-21 UTC (20-12-2026 giờ địa phương); mở trang văn bản và đọc các đoạn chỉ định qua web; L120–127"
+    },
+    {
+      "id": "Z",
+      "title": "Thoán và Đại/Tiểu Tượng, quẻ 蠱",
+      "layer": "zhuan",
+      "url": "https://zh.wikisource.org/wiki/周易/蠱",
+      "accessed": "2026-12-21 UTC (20-12-2026 giờ địa phương); mở trang văn bản và đọc các đoạn chỉ định qua web; L128–138"
+    },
+    {
+      "id": "W",
+      "title": "Vương Bật chú, Khổng Dĩnh Đạt sớ — Chu Dịch Chính Nghĩa",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/wiki/周易正義/03蠱",
+      "accessed": "2026-12-21 UTC (20-12-2026 giờ địa phương); mở trang văn bản và đọc các đoạn chỉ định qua web; L126–181; ghi riêng chú trong ngoặc và sớ"
+    },
+    {
+      "id": "B",
+      "title": "Chu Hy, Chu Dịch Bản Nghĩa, trích nguyên văn có nhãn 本義 trong Ngự Toản Chu Dịch Chiết Trung quyển 03",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/御纂周易折中_(四庫全書本)/卷03",
+      "accessed": "2026-12-21 UTC (20-12-2026 giờ địa phương); mở trang văn bản và đọc các đoạn chỉ định qua web; L394–398, 414–415, 426–427, 441, 449, 456, 464"
+    },
+    {
+      "id": "C",
+      "title": "Trình Di, Dịch Truyện, trích nguyên văn có nhãn 程傳 trong Ngự Toản Chu Dịch Chiết Trung quyển 03",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/御纂周易折中_(四庫全書本)/卷03",
+      "accessed": "2026-12-21 UTC (20-12-2026 giờ địa phương); mở trang văn bản và đọc các đoạn chỉ định qua web; L398–405, 416–419, 427–434, 441–443, 450–451, 456–459, 464–470"
+    },
+    {
+      "id": "T",
+      "title": "Điền Gian Dịch Học (田間易學), quyển 03: tổng hợp cách đọc quẻ Cổ và lời Đại Tượng",
+      "layer": "commentary",
+      "url": "https://zh.wikisource.org/zh-hant/田間易學_(四庫全書本)/卷03",
+      "accessed": "2026-12-21 UTC (20-12-2026 giờ địa phương); mở trang văn bản và đọc các đoạn chỉ định qua web; L219–303; phân biệt lời được dẫn có nhãn 本義/程傳/火傳 và lời 今按; không gán chung cho một tác giả"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "J0",
+      "witnessId": "J",
+      "locator": "Quái từ · L121 · 元亨；利涉大川",
+      "gloss": "Khả năng hanh thông lớn, có lợi khi vượt trở ngại lớn; không phải chỉ tránh việc khó."
+    },
+    {
+      "id": "Jt",
+      "witnessId": "J",
+      "locator": "Quái từ · L121 · 先甲三日，後甲三日",
+      "gloss": "Trước và sau mốc Giáp ba ngày; mô thức chú trọng cả lúc chuẩn bị lẫn duy trì sau việc mới. Cách hiểu mốc cụ thể khác nhau ở chú giải."
+    },
+    {
+      "id": "J1",
+      "witnessId": "J",
+      "locator": "Sơ Lục · L122 · 幹父之蠱，有子，考無咎，厲終吉",
+      "gloss": "Đảm nhận chỉnh sửa sự hỏng của cha/người trước; có người kế tục có khả năng thì cha tránh lỗi; thực sự nguy nhưng có khả năng tốt về cuối."
+    },
+    {
+      "id": "J2",
+      "witnessId": "J",
+      "locator": "Cửu Nhị · L123 · 幹母之蠱，不可貞",
+      "gloss": "Sửa hỏng của mẹ/người trên trong quan hệ thân tình; không thể cố chấp dùng một cách cứng nhắc. Không suy diễn thành từ bỏ chính nghĩa."
+    },
+    {
+      "id": "J3",
+      "witnessId": "J",
+      "locator": "Cửu Tam · L124 · 小有悔，無大咎",
+      "gloss": "Sửa điều hỏng do cha để lại; có chút hối tiếc nhưng không phải lỗi lớn. Không bỏ một vế để thành phán hẳn xấu hoặc hẳn tốt."
+    },
+    {
+      "id": "J4",
+      "witnessId": "J",
+      "locator": "Lục Tứ · L125 · 裕父之蠱，往見吝",
+      "gloss": "Khoan dung/nương tay với việc hỏng của cha; nếu cứ đi theo hướng này sẽ gặp điều đáng tiếc/khó xử."
+    },
+    {
+      "id": "J5",
+      "witnessId": "J",
+      "locator": "Lục Ngũ · L126 · 幹父之蠱，用譽",
+      "gloss": "Đảm nhận sửa việc hỏng của cha thành cách có thanh danh, được khen. Chủ thể tiếng tốt không nhất thiết chỉ người sửa."
+    },
+    {
+      "id": "J6",
+      "witnessId": "J",
+      "locator": "Thượng Cửu · L127 · 不事王侯，高尚其事",
+      "gloss": "Không phụng sự vua chúa; coi việc và chí hướng cao quý của mình là trọng. Không mô tả một vụ bỏ trách nhiệm còn phải làm."
+    },
+    {
+      "id": "Z0",
+      "witnessId": "Z",
+      "locator": "Thoán · L129 · 剛上而柔下，巽而止",
+      "gloss": "Cương ở trên, nhu ở dưới; thuận theo mà dừng. Truyền thống có hai cách giải cơ chế: nguyên nhân trì trệ hoặc năng lực trị hỏng; xem W0, B0."
+    },
+    {
+      "id": "Zt",
+      "witnessId": "Z",
+      "locator": "Thoán · L129 · 天下治；往有事；終則有始",
+      "gloss": "Hanh thông theo nghĩa khôi phục trật tự nhờ có việc làm, cuối một chu kỳ mở đầu chu kỳ khác; không bảo đảm thành công nếu không hành động."
+    },
+    {
+      "id": "ZI",
+      "witnessId": "Z",
+      "locator": "Đại Tượng · L132 · 山下有風；振民育德",
+      "gloss": "Dưới núi có gió; người có phẩm chất khơi dậy dân và nuôi dưỡng đức. Tự sửa và gây dựng lại con người, không chỉ chữa một lỗi kỹ thuật."
+    },
+    {
+      "id": "Z1",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Sơ · L133 · 意承考",
+      "gloss": "Tiếp nối chí/ý của cha, không nhất thiết sao chép mọi cách làm trước."
+    },
+    {
+      "id": "Z2",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Nhị · L134 · 得中道",
+      "gloss": "Đạt mức cân bằng trong chỉnh sửa việc mẹ, không hạ chuẩn về điều đúng cũng không áp đặt quá cương."
+    },
+    {
+      "id": "Z3",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tam · L135 · 終无咎",
+      "gloss": "Cuối cùng không lỗi; cần hiểu cùng hối tiếc nhỏ và không lỗi lớn trong Kinh."
+    },
+    {
+      "id": "Z4",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Tứ · L136 · 往未得",
+      "gloss": "Cứ tiến theo cách ấy chưa đạt được; không phải khẳng định mọi hành động đều thất bại."
+    },
+    {
+      "id": "Z5",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Ngũ · L137 · 承以德",
+      "gloss": "Kế thừa bằng phẩm chất, đức độ, không chỉ bằng quyền lực hoặc sức ép."
+    },
+    {
+      "id": "Z6",
+      "witnessId": "Z",
+      "locator": "Tiểu Tượng Thượng · L138 · 志可則",
+      "gloss": "Chí hướng của người không mắc vào việc phục vụ quyền thế đáng lấy làm gương."
+    },
+    {
+      "id": "W0",
+      "witnessId": "W",
+      "locator": "Sớ Thoán · L131",
+      "gloss": "Giải cương trên có khả năng quyết đoán, nhu dưới có thể thi hành, thuận và tĩnh hỗ trợ có việc làm; dẫn Chử thị: mê loạn dẫn tới hỏng phải trị. Không đồng nhất hoàn toàn với Chu Hy."
+    },
+    {
+      "id": "Wt",
+      "witnessId": "W",
+      "locator": "Chú và sớ Thoán · L137–138",
+      "gloss": "Vương chú Giáp là lệnh mới; cần dặn kỹ trước và sau khi ban để người dân hiểu, không dùng chuẩn cũ để trách. Khổng phân biệt Trịnh đọc Giáp là ngày, tường giải việc thông báo."
+    },
+    {
+      "id": "WI",
+      "witnessId": "W",
+      "locator": "Chú/sớ Đại Tượng · L140–142",
+      "gloss": "Lúc có việc cần người đủ năng lực; đem lợi ích và đức tới dân, nuôi dưỡng phẩm chất; liên hệ gió lan tỏa và núi ở trên."
+    },
+    {
+      "id": "W1",
+      "witnessId": "W",
+      "locator": "Chú/sớ Sơ · L143–149",
+      "gloss": "Sơ mới được giao việc, nếu đủ khả năng mới đưa cha ra khỏi lỗi; vì lúc đầu nên nguy. Ý thừa khảo là cân nhắc tăng giảm theo tình thế, không nhất nhất làm theo lệnh cũ; 考 cũng có thể chỉ cha còn sống."
+    },
+    {
+      "id": "W2",
+      "witnessId": "W",
+      "locator": "Chú/sớ Nhị · L151–156",
+      "gloss": "Cứng mà biết bớt cứng, vừa làm vừa thuận, đạt trung đạo; lý giải cổ dựa giả định giới tính, chỉ chuyển nguyên lý xử sự chứ không áp định kiến."
+    },
+    {
+      "id": "W3",
+      "witnessId": "W",
+      "locator": "Chú/sớ Tam · L158–160",
+      "gloss": "Cương, không chính ứng với Thượng gây hối; dương cư dương đúng vị khiến việc sửa vẫn có cơ sở đúng nên không đại cữu."
+    },
+    {
+      "id": "W4",
+      "witnessId": "W",
+      "locator": "Chú/sớ Tứ · L162–166",
+      "gloss": "Nhu ở vị nhu có thể khoan hòa tiếp nối nhưng không ứng trợ; nếu đi làm việc vượt sức thì không hợp, chưa đạt."
+    },
+    {
+      "id": "W5",
+      "witnessId": "W",
+      "locator": "Chú/sớ Ngũ · L168–173",
+      "gloss": "Nhu ở ngôi tôn, có trung và ứng; dùng đức trung hòa chứ không dùng uy lực để tiếp nối, nên có danh tiếng."
+    },
+    {
+      "id": "W6",
+      "witnessId": "W",
+      "locator": "Chú/sớ Thượng · L175–181",
+      "gloss": "Ở trên việc, không bị vị trí ràng buộc; không coi phục vụ quyền quý là trọng, giữ chí hướng thanh cao có thể làm gương."
+    },
+    {
+      "id": "B0",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa, lời quẻ · L394–398",
+      "gloss": "Hỏng đến mức cần có việc; trên dưới không giao, dưới thuận quá, trên dừng mãi gây hỏng. Loạn đến cực có lý trở về trị; nghĩa Giáp là đầu việc."
+    },
+    {
+      "id": "Bt",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa, lời quẻ · L396–398",
+      "gloss": "Giáp là đầu ngày/việc; trước 3 là Tân (辛, gợi tự tân), sau 3 là Đinh (丁, gợi dặn kỹ). Đề phòng hỏng sớm, chấn chỉnh và giữ gìn việc mới."
+    },
+    {
+      "id": "B1",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa, Sơ · L414–416",
+      "gloss": "Hỏng chưa sâu, còn dễ cứu; có người kế tục đủ sức, cha không lỗi. Cần nhận ra nguy và cảnh giác để có kết tốt."
+    },
+    {
+      "id": "B2",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa, Nhị · L426–427",
+      "gloss": "Cửu Nhị cương trung ứng Lục Ngũ nhu trung; lấy cương sửa nhu, nên mềm mỏng để có thể đi vào, không kiên cố cố chấp."
+    },
+    {
+      "id": "B3",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa, Tam · L441–443",
+      "gloss": "Quá cương không trung gây hối nhỏ, thuộc Tốn và được chính vị nên không lỗi lớn."
+    },
+    {
+      "id": "B4",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa, Tứ · L448–449",
+      "gloss": "Âm ở âm, không đủ sức hành động, khoan dung để trị hỏng khiến hỏng ngày càng sâu; tiếp tục thì lận."
+    },
+    {
+      "id": "B5",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa, Ngũ · L455–456",
+      "gloss": "Nhu trung giữ vị tôn, Cửu Nhị tiếp sức bằng đức, nhờ vậy việc chỉnh sửa được tiếng tốt."
+    },
+    {
+      "id": "B6",
+      "witnessId": "B",
+      "locator": "Bản Nghĩa, Thượng · L463–464",
+      "gloss": "Dương cương ở trên, ngoài phạm vi công việc; hình tượng và lời răn được thể hiện cùng nhau."
+    },
+    {
+      "id": "Ct",
+      "witnessId": "C",
+      "locator": "Trình Truyện, lời quẻ · L398–405",
+      "gloss": "Giáp là điểm khởi đầu việc; xét đến trước để tìm nguyên nhân và cách cứu; xét đến sau để dự phòng và giữ ích lợi lâu dài. Không phải lời hẹn thời hạn đúng ba ngày cho hành động hiện đại."
+    },
+    {
+      "id": "C1",
+      "witnessId": "C",
+      "locator": "Trình Truyện, Sơ · L416–419",
+      "gloss": "Vị thấp phải gánh việc trên; có đủ sức thì không làm cha thêm lỗi, cảnh giác thì có thể đi tới tốt. Không coi hào là sẵn có bảo đảm năng lực."
+    },
+    {
+      "id": "C2",
+      "witnessId": "C",
+      "locator": "Trình Truyện, Nhị · L427–434",
+      "gloss": "Người có sức giúp người trên mềm yếu cần uyển chuyển, không dùng hết cương trực mà đòi họ làm điều vượt sức. Quan hệ trên dưới/cha mẹ là tượng, không quy định bản tính nữ."
+    },
+    {
+      "id": "C3",
+      "witnessId": "C",
+      "locator": "Trình Truyện, Tam · L441–443",
+      "gloss": "Cương tài sửa được việc nhưng quá cương gây hối; vẫn đúng vị và có sự thuận, nên không lỗi lớn."
+    },
+    {
+      "id": "C4",
+      "witnessId": "C",
+      "locator": "Trình Truyện, Tứ · L450–451",
+      "gloss": "Có thể duy trì việc thường bằng nhu thuận, nhưng khi phải làm việc khó hơn, không có ứng trợ, không đủ sức và gặp lận."
+    },
+    {
+      "id": "C5",
+      "witnessId": "C",
+      "locator": "Trình Truyện, Ngũ · L456–459",
+      "gloss": "Người nắm trách nhiệm có tính nhu, biết giao việc cho người tài cương, có thể tiếp nối cơ nghiệp và được tiếng tốt; không tự nhận sức sáng lập lớn."
+    },
+    {
+      "id": "C6",
+      "witnessId": "C",
+      "locator": "Trình Truyện, Thượng · L464–470",
+      "gloss": "Không gặp thời, ngoài phạm vi việc, không chịu bẻ cong điều đúng để thuận thời; tự giữ phẩm chất và chí tiết, biết tiến lui đúng đạo. Các cách tự giữ mình có giá trị khác nhau."
+    },
+    {
+      "id": "TI",
+      "witnessId": "T",
+      "locator": "Đại Tượng và các lời có nhãn 本義/火傳 · L251–255",
+      "gloss": "Gió dưới núi bị uất mà không tỏa, tạo tượng hỏng; bản nghĩa gọi khơi dậy dân và dưỡng đức là trị người và trị mình; không coi câu gió bị cản là nguyên văn Kinh."
+    },
+    {
+      "id": "Tt",
+      "witnessId": "T",
+      "locator": "Lời quẻ, lời 今按 · L234–237",
+      "gloss": "Ghi khác biệt Vương chú Giáp là lệnh mới; Trịnh là ngày; Trình thiên về đầu việc, Chu dùng Tân/Đinh. Đồng quy vào chuẩn bị, giải thích và duy trì."
+    }
+  ],
+  "meaning": {
+    "nature": "Cổ 蠱 là tình thế sự hư hỏng, rối loạn tích tụ, thường gắn việc được người trước để lại; có việc cần người có năng lực chỉnh đốn. Kinh mở bằng nguyên hanh, lợi thiệp đại xuyên; Thoán cụ thể hóa khôi phục trật tự, không coi bản thân sự hỏng là điềm thuận tự nhiên.",
+    "movement": "Tốn dưới, Cấn trên; theo Chu Hy, dưới quá thuận và trên cứ dừng, thiếu giao thông khiến lệ xấu tích lại; theo Vương–Khổng, bố cục cương/nhu cũng được đọc theo khả năng có việc mà trị. Động lực chuyển hỏng sang trị: có người nhận việc, tiến hành chấn chỉnh kể cả qua khó lớn, xét nguyên nhân trước và duy trì/phòng ngừa sau (tiên Giáp hậu Giáp). Đại Tượng thêm chấn dân dục đức, không chỉ sửa vật/việc.",
+    "timeAndPosition": "Sơ âm ở đầu việc (ứng Tứ cùng âm nên không hỗ trợ theo Trình): có điều kiện sửa sớm nhưng nguy vì trách nhiệm mới. Nhị cương trung ở dưới, ứng Ngũ nhu trung, phải mềm dẻo. Tam cương cư cương, không trung, không ứng Thượng, quá cương hối nhỏ nhưng đúng vị. Tứ nhu cư nhu không ứng Sơ, sức sửa hạn chế/lận. Ngũ nhu ở trung ngôi tôn, ứng Nhị, dùng người có năng lực, tiếp nối bằng đức. Thượng dương đứng ngoài việc, không ứng Tam, giữ chí không cầu quyền thế. Đây là các vai/điều kiện, không bắt buộc sáu bước tuyến tính.",
+    "limits": "Nguyên hanh và lợi vượt khó là cơ hội nhờ trị hỏng, không cam kết tự lành. Sơ nguy thật, cuối tốt nếu đủ sức và cảnh giác; Nhị bất khả trinh theo chú giải là không cố cương chứ không bất chính; Tam hối nhỏ/vô đại cữu; Tứ lận/chưa đạt; Ngũ uy tín khi dùng đức, có trợ lực; Thượng không đoái quyền vị, không suy ra tự ý bỏ trách nhiệm. Không dùng nghĩa y học, đầu tư hay phán định kết cục.",
+    "uncertainty": "蠱 được đọc là sự hư hoại dẫn đến có việc, không đồng nhất nghĩa gốc với 事; khác nhau giữa Vương–Khổng đọc cấu trúc như khả năng định việc và Chu đọc nguyên nhân hư hoại. Giáp có cách hiểu lệnh mới (Vương) hoặc ngày và Tân/Đinh (Trịnh/Chu); Trình đọc đầu việc và xét sâu trước/sau. 有子考無咎 có cách ngắt: có người con, cha vô cữu; 考 có thể cha đã mất hoặc còn sống. Nhị cổ điển lấy mẹ/nhu làm tượng; ứng dụng không bản chất giới. 裕 ở Tứ có sắc thái khoan hòa (Vương) hoặc quá buông lỏng (Chu); cùng cảnh báo nếu cứ theo cách ấy chưa được việc. Ngũ 用譽 có danh tiếng, có thể cả người sau và trước, không đơn thuần khen nịnh. Thượng có thể là người đứng ngoài sau khi việc hoàn thành hoặc không gặp thời; không áp thành mọi người cần từ chức."
+  },
+  "decisions": [
+    {
+      "path": "editorial.title",
+      "decision": "rewrite",
+      "reason": "Bỏ “chữa lành” dễ chuyển sang tâm lý/chữa bệnh; gọi rõ việc sửa điều hỏng và cần hành động.",
+      "anchorIds": [
+        "J0",
+        "B0",
+        "Zt"
+      ]
+    },
+    {
+      "path": "editorial.naturalImage",
+      "decision": "revise",
+      "reason": "Tách hình ảnh sát Đại Tượng khỏi diễn nghĩa gió bị cản; cụm “bị ngăn” đặt trong symbolic, không phải nguyên văn.",
+      "anchorIds": [
+        "ZI",
+        "TI"
+      ]
+    },
+    {
+      "path": "editorial.symbolicInterpretation",
+      "decision": "rewrite",
+      "reason": "Giữ tượng trì trệ được hỗ trợ bởi chú giải; thêm chấn dân dục đức bị bỏ sót, dùng lời thường.",
+      "anchorIds": [
+        "ZI",
+        "WI",
+        "TI",
+        "B0"
+      ]
+    },
+    {
+      "path": "editorial.coreMeaning",
+      "decision": "revise",
+      "reason": "Giữ nguyên câu đầu sát nghĩa, khôi phục nguyên hanh/lợi thiệp và điều kiện xét trước, theo dõi sau.",
+      "anchorIds": [
+        "J0",
+        "Jt",
+        "Zt",
+        "B0",
+        "Bt",
+        "Ct",
+        "Wt"
+      ]
+    },
+    {
+      "path": "editorial.shadow",
+      "decision": "rewrite",
+      "reason": "Original phân biệt giá trị quá khứ đúng hướng nhưng chưa chỉ nguy riêng; thêm nương tay, chữa phần ngọn và bỏ hậu kiểm.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "B4",
+        "Ct"
+      ]
+    },
+    {
+      "path": "editorial.distilledWisdom",
+      "decision": "keep",
+      "reason": "Kết tinh sát ý xét nguyên nhân và phòng hệ quả; giữ câu vì tự nhiên và có căn cứ.",
+      "anchorIds": [
+        "Jt",
+        "Ct",
+        "Bt"
+      ]
+    },
+    {
+      "path": "lineReadings.0.title",
+      "decision": "keep",
+      "reason": "Nghĩa tiếp nhận và chỉnh sửa việc hỏng của đời trước rõ.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1"
+      ]
+    },
+    {
+      "path": "lineReadings.0.interpretation",
+      "decision": "rewrite",
+      "reason": "Bảo toàn sự kế thừa, phục hồi có điều kiện đủ khả năng/cảnh giác, cả cha tránh lỗi và kết quả có thể tốt.",
+      "anchorIds": [
+        "J1",
+        "Z1",
+        "W1",
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "path": "lineReadings.1.title",
+      "decision": "keep",
+      "reason": "Mềm mại cụ thể hóa bất khả trinh/trung đạo, không có thuật ngữ cần tra.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "B2"
+      ]
+    },
+    {
+      "path": "lineReadings.1.interpretation",
+      "decision": "rewrite",
+      "reason": "Đặt vào sửa việc của người gần gũi/người trên, tránh áp đặt; không biến linh hoạt thành bỏ điều đúng hoặc dựa định kiến giới.",
+      "anchorIds": [
+        "J2",
+        "Z2",
+        "W2",
+        "B2",
+        "C2"
+      ]
+    },
+    {
+      "path": "lineReadings.2.title",
+      "decision": "keep",
+      "reason": "Câu cảnh báo đúng tình thế quá cương.",
+      "anchorIds": [
+        "J3",
+        "B3"
+      ]
+    },
+    {
+      "path": "lineReadings.2.interpretation",
+      "decision": "rewrite",
+      "reason": "Bổ sung hối tiếc nhỏ và không lỗi lớn ngay cả khi cách làm hơi cứng; tránh khuyến cáo chung chung.",
+      "anchorIds": [
+        "J3",
+        "Z3",
+        "W3",
+        "B3",
+        "C3"
+      ]
+    },
+    {
+      "path": "lineReadings.3.title",
+      "decision": "keep",
+      "reason": "Tiêu đề diễn đúng cảnh báo của裕 ở cách đọc Bản Nghĩa.",
+      "anchorIds": [
+        "J4",
+        "B4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.3.interpretation",
+      "decision": "rewrite",
+      "reason": "Loại ví dụ lĩnh vực, nói rõ càng nương tay vấn đề càng sâu và đi tiếp khó đạt/lận.",
+      "anchorIds": [
+        "J4",
+        "Z4",
+        "W4",
+        "B4",
+        "C4"
+      ]
+    },
+    {
+      "path": "lineReadings.4.title",
+      "decision": "rewrite",
+      "reason": "Khôi phục thừa dĩ đức, không chỉ phục hồi chung chung.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5"
+      ]
+    },
+    {
+      "path": "lineReadings.4.interpretation",
+      "decision": "rewrite",
+      "reason": "Thêm nhờ người đủ năng lực, đức thay uy lực và tiếng tốt; tránh ví dụ chỉ gia đình.",
+      "anchorIds": [
+        "J5",
+        "Z5",
+        "W5",
+        "B5",
+        "C5"
+      ]
+    },
+    {
+      "path": "lineReadings.5.title",
+      "decision": "keep",
+      "reason": "Giữ tiêu đề trực diện, phù hợp không sự vương hầu.",
+      "anchorIds": [
+        "J6",
+        "W6",
+        "C6"
+      ]
+    },
+    {
+      "path": "lineReadings.5.interpretation",
+      "decision": "rewrite",
+      "reason": "Không mặc định rút lui là né trách nhiệm; làm rõ vị ngoài việc hoặc không gặp thời, không hạ chí vì quyền thế, có việc riêng đáng trọng.",
+      "anchorIds": [
+        "J6",
+        "Z6",
+        "W6",
+        "B6",
+        "C6"
+      ]
+    }
+  ],
+  "lineChecks": [
+    {
+      "position": 1,
+      "observation": "Sơ khác Tam: trách nhiệm mới nhận, nguy ban đầu, năng lực và thận trọng mới giúp kết tốt và tránh cha mang lỗi (J1,W1,B1)."
+    },
+    {
+      "position": 2,
+      "observation": "Nhị khác Tứ: vẫn sửa điều sai, nhưng biết giảm sự cứng nhắc đối với người mình kính trọng; Tứ lại không thực sự sửa đủ (J2,Z2,B2,C2)."
+    },
+    {
+      "position": 3,
+      "observation": "Tam khác Sơ/Nhị: việc đúng nhưng cách quá cương gây hối tiếc nhỏ; không lỗi lớn, không gọi vô sự (J3,Z3,W3)."
+    },
+    {
+      "position": 4,
+      "observation": "Tứ khác Nhị: tiếp tục nương tay khiến hỏng sâu và chưa đạt; không phải khuyên mọi sửa sai cần cứng rắn (J4,Z4,B4)."
+    },
+    {
+      "position": 5,
+      "observation": "Ngũ khác Sơ: có vị gánh việc, đức và người trợ giúp, được tiếng tốt; không áp đặt tự lực hoặc tranh công (J5,Z5,B5,C5)."
+    },
+    {
+      "position": 6,
+      "observation": "Thượng khác năm hào dưới: ngoài phạm vi chỉnh đốn, chọn chí và việc đáng trọng hơn danh vị; không phán nên bỏ trách nhiệm (J6,Z6,C6)."
+    }
+  ],
+  "reviews": {
+    "faithfulness": "So từng câu với J/Z và chú giải. Sửa symbolic để nguyên ảnh trong naturalImage, phục hồi chấn dân dục đức; core không mất khó lớn và tiên/hậu Giáp; chỉnh Tam từ cảnh báo quá tay sang hối nhỏ nhưng không đại cữu; Ngũ nói uy tín và trợ lực thay uy lực; Thượng giữ việc ngoài quyền vị. So Nhị/Tứ: mềm mà vẫn làm khác dung dưỡng. Các dị giải được tách ở meaning. Không gán giới tính hoặc định mệnh.",
+    "editorial": "L1 PASS: tiêu đề chỉ hành động/tình thế, Nhị nói “không nên cố ép”, Tứ nói “khó đạt”. L2 PASS: chữ Giáp, trung ứng, tên tác giả, chữ Hán chỉ ở audit; naturalImage là hình ảnh thường. L3 PASS: core giữ xét trước và theo dõi sau, Tam giữ hối nhỏ/không lỗi lớn, Ngũ giữ sự trân trọng có điều kiện. L4 PASS: xóa ví dụ tổ chức/gia đình ở Tứ, rút Ngũ và Thượng về câu có nghĩa trực tiếp, giữ distilledWisdom vì đúng và cô đọng. L5 PASS: sáu hào độc lập, không kết quả chắc, không lĩnh vực. Ví dụ editorial.naturalImage từ “Gió chuyển động dưới chân núi nhưng bị ngăn lại” sang “Gió thổi dưới chân núi” (ZI/TI); lineReadings.2.interpretation từ khuyên tránh tổn thương chung chung sang hối tiếc đôi chút/không nhất thiết sai lầm lớn (J3/Z3); editorial.coreMeaning giữ câu đầu, thêm điều khó và trước/sau; lineReadings.4.interpretation bỏ ví dụ gia đình, đưa về dùng người và đức thay quyền lực (J5/Z5/C5). Đọc toàn bộ bằng mắt; không thể xác minh âm thanh đọc thành tiếng."
+  },
+  "scenarios": [
+    {
+      "kind": "static",
+      "main": 18,
+      "changingPositions": [],
+      "emerging": null,
+      "observation": "Core độc lập: việc hư hỏng cần bàn tay sửa chữa có cân nhắc trước/sau. Không tự thêm hào hay quẻ biến."
+    },
+    {
+      "kind": "main",
+      "main": 18,
+      "changingPositions": [
+        2,
+        4
+      ],
+      "emerging": 56,
+      "observation": "Cổ (011001) đổi Nhị và Tứ thành 001101 (Lữ). Core vẫn là cơ hội chỉnh đốn; Nhị là mềm dẻo mà vẫn chữa, Tứ là nương nhẹ không đủ lực. Không tổng hợp thành lời đoán chung hoặc gán Lữ làm kết quả chắc."
+    },
+    {
+      "kind": "changing-line",
+      "main": 18,
+      "changingPositions": [
+        3
+      ],
+      "emerging": 4,
+      "observation": "Cổ (011001) đổi Tam thành 010001 (Mông). Đọc riêng Tam: xử lý việc cũ có thể hối vì quá cứng, không lỗi lớn nếu việc đi đúng hướng. Không suy Tam thành toàn quẻ khuyên tiến hay lùi."
+    },
+    {
+      "kind": "emerging",
+      "main": 52,
+      "changingPositions": [
+        2
+      ],
+      "emerging": 18,
+      "observation": "Cấn (001001) đổi Nhị thành 011001 (Cổ). Cổ ở vai xu hướng: khả năng phải đối diện điều hỏng, xem nguyên nhân và duy trì cách sửa; không hứa chắc việc đã hỏng hoặc đã được chỉnh đốn."
+    }
+  ],
+  "acceptance": "PASS_WORKER"
+}
