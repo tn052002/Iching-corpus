@@ -13,3 +13,9 @@
 - Next action: owner manual review. Only explicit owner approval and resume may permit 02.
 - Acceptance: this is a worker proposal, not owner approval and not golden.
 
+## Owner-authorized pilot rerun — 2026-12-21
+
+- Owner explicitly requested an independent rerun of **01 Thuần Càn only**, following the new GPT-6.2/high reasoning instruction in editorial/source-revision/AGENTS.md.
+- Preserve the first PASS proposal and evidence at commit `936cf41430f61ef282bad131922919cee73274e6`. It was not owner-approved/golden. Retain prior review-log history and append the new run's findings, including an explicit comparison with the earlier candidate. Do not treat the earlier candidate as source evidence; independently audit sources/original again.
+- This is a new owner-authorized round, not a failed retry; start at attempt=0. Follow all eight steps, report actual runtime/model verification limits, run all tests and conclude through the normal worker state machine.
+- Current state: 01 pending, enabled=true, pauseAfter=1. No authorization to begin 02; automatic pause remains mandatory when 01 completes. All other queue entries remain untouched.

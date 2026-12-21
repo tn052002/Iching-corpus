@@ -1,10 +1,10 @@
 {
   "version": "source-revision-1.0",
-  "enabled": false,
+  "enabled": true,
   "hexagrams": [
     {
       "number": 1,
-      "status": "completed",
+      "status": "pending",
       "reworks": 0
     },
     {
@@ -322,5 +322,6 @@
       "status": "pending",
       "reworks": 0
     }
-  ]
+  ],
+  "pauseAfter": 1
 }
