@@ -1,3 +1,9 @@
+# Quy trình theo nhánh
+
+Trên editorial/vi-v3-source hoặc khi nhận TOKA_V3_, chỉ áp dụng [hợp đồng vi-v3.0](editorial/vi-v3.0/AGENTS.md). Dùng duy nhất JSON gốc của quẻ làm nguồn biên tập. Các chỉ dẫn dưới đây chỉ dùng cho nhánh editorial/run.
+
+---
+
 # TOKA · Hợp đồng biên tập
 
 Mỗi lần nhận việc chỉ biên tập **một quẻ, đủ sáu lĩnh vực**, bằng tiếng Việt. Dừng sau khi ghi kết quả. GitHub Actions chịu trách nhiệm đánh thức phiên kế tiếp.

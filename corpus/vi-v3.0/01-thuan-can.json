@@ -1,0 +1,101 @@
+{
+  "number": 1,
+  "name": "Thuần Càn",
+  "shortName": "Càn",
+  "chineseName": "乾",
+  "upperTrigram": "Càn",
+  "lowerTrigram": "Càn",
+  "lines": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "editorial": {
+    "title": "Sức mạnh của người biết tự cường",
+    "artwork": "01.webp",
+    "naturalImage": "Trời nối tiếp trời.",
+    "symbolicInterpretation": "Trời vận động không ngừng, nhưng vẫn có ngày đêm, bốn mùa, lúc sinh trưởng và khi thu mình. Sức mạnh cũng cần có nhịp điệu.",
+    "coreMeaning": "Con người có thể chủ động mở đường, rèn luyện năng lực và chịu trách nhiệm về lựa chọn của mình. Sự trưởng thành đến từ khả năng không ngừng làm mới bản thân.",
+    "shadow": "Nhưng nỗ lực không có nghĩa là hành động bằng mọi giá. Ta có thể làm việc không ngừng mà chẳng tiến bộ, hoặc đạt nhiều thành tựu mà vẫn bị nỗi sợ thất bại chi phối.",
+    "distilledWisdom": "Sức mạnh đích thực không chỉ giúp con người tiến xa, mà còn giúp họ nhận ra giới hạn và hành động đúng thời.",
+    "lifeAreas": {
+      "cong-danh": {
+        "title": "Khi nào nên bước lên nhận việc lớn?",
+        "interpretation": "Có lúc bạn cần lùi lại để học nghề. Có lúc chính việc đứng ra nhận trách nhiệm mới giúp bạn trưởng thành. Hãy nhìn vào phần việc mình đã làm chủ và những hệ quả mình sẵn sàng gánh lấy, rồi quyết định có nên bước lên."
+      },
+      "tien-tai": {
+        "title": "Đừng để một lần thắng lớn làm mình quá tay",
+        "interpretation": "Khi việc làm ăn thuận lợi, bạn dễ tin rằng mình đã nắm chắc cách kiếm tiền. Chính lúc ấy, hãy nghe kỹ những lời cảnh báo từng giúp bạn tránh sai lầm thuở ban đầu. Thành quả càng lớn, cái giá của một lần quá tự tin càng đáng cân nhắc."
+      },
+      "tinh-duyen": {
+        "title": "Can đảm nói điều mình mong muốn",
+        "interpretation": "Mở lời trước cũng là chấp nhận nghe một câu trả lời trái với điều mình mong đợi. Hãy nói rõ tình cảm của bạn và để người kia tự quyết định. Sự vững vàng của bạn thể hiện cả ở cách bạn đón nhận lời đáp ấy."
+      },
+      "gia-dao": {
+        "title": "Người đứng ra lo việc nhà cũng cần biết lùi",
+        "interpretation": "Khi trong nhà có việc khó, bạn đứng ra thu xếp để mọi người yên lòng. Đến khi người thân đã đủ sức tự lo, hãy trả lại cho họ quyền quyết định. Có những lúc nhường chỗ cũng cần bản lĩnh như lúc đứng ra gánh vác."
+      },
+      "suc-khoe": {
+        "title": "Giữ sức cho cả những ngày sau",
+        "interpretation": "Trời vận động không ngừng mà vẫn có ngày và đêm. Bạn cũng cần một nhịp sống có chỗ cho cả lúc dốc sức lẫn lúc nghỉ ngơi. Nếu ngày nào cũng phải gồng mình để theo kịp, đã đến lúc xem lại điều bạn đang đòi hỏi ở bản thân."
+      },
+      "hoc-hanh": {
+        "title": "Muốn tiến bộ, hãy tìm người chỉ ra chỗ sai",
+        "interpretation": "Khi đã làm tốt những gì quen thuộc, bạn dễ tưởng mình đã hiểu đến nơi. Hãy đem điều mình học được ra thực hành trước người đủ sức nhận ra thiếu sót. Một lời chỉ đúng chỗ có thể giúp bạn tiến xa hơn nhiều lần luyện lại điều đã thuộc."
+      },
+      "muu-su": {
+        "title": "Đừng để sự chuẩn bị kéo dài mãi",
+        "interpretation": "Một dự định còn nhiều điều chưa rõ cần được thử trước khi dốc sức. Nhưng khi đã kiểm chứng những điều cốt yếu và hiểu cái giá của lựa chọn, hãy quyết định. Chờ đến khi hết mọi lo ngại dễ khiến bạn bỏ lỡ thời điểm thuận lợi."
+      },
+      "xuat-hanh": {
+        "title": "Đã lên đường vẫn cần biết đổi hướng",
+        "interpretation": "Đi xa đòi hỏi sự quả quyết khi rời nơi quen thuộc và cả sự tỉnh táo khi đường đi khác với dự tính. Hãy lắng nghe người am hiểu nơi bạn đến. Đừng để lòng tự ái buộc mình đi tiếp theo một lộ trình đã mất an toàn."
+      }
+    }
+  },
+  "lineReadings": [
+    {
+      "position": 1,
+      "title": "Biết ẩn mình khi thời chưa đến",
+      "interpretation": "Một người mới bước vào nghề cần tích lũy kinh nghiệm. Một dự định lớn cần thời gian kiểm chứng trước khi triển khai. Ẩn mình không phải vì sợ hãi, mà vì hiểu rằng tài năng chỉ phát huy trọn vẹn khi gặp đúng thời. Biết mình có thể làm gì là năng lực."
+    },
+    {
+      "position": 2,
+      "title": "Bước ra và học hỏi",
+      "interpretation": "Một người có tài không thể trưởng thành chỉ bằng sự tự tin. Họ còn cần người chỉ ra thiếu sót, mở rộng tầm nhìn và giúp nhận ra những điều bản thân chưa biết. Sự học hỏi không làm giảm giá trị của tài năng. Trái lại, nó giúp tài năng được sử dụng đúng hướng. Tài năng giúp con người bắt đầu."
+    },
+    {
+      "position": 3,
+      "title": "Nỗ lực đi cùng tự xét",
+      "interpretation": "Người làm việc có trách nhiệm không chỉ hỏi mình đã đạt được gì, mà còn xem xét điều gì đang bị bỏ qua, quyết định nào cần điều chỉnh và giới hạn nào không nên vượt qua. Sự thận trọng ấy không nhằm nuôi dưỡng lo âu, mà giúp con người tránh sai lầm khi đang tiến bộ. Nỗ lực giúp ta tiến lên."
+    },
+    {
+      "position": 4,
+      "title": "Can đảm trước bước chuyển lớn",
+      "interpretation": "Có những bước tiến đòi hỏi lòng can đảm. Nhưng can đảm không phải là xem nhẹ rủi ro, mà là hiểu điều mình lựa chọn và sẵn sàng chịu trách nhiệm. Bước nhảy đáng giá không phải bước nhảy lớn nhất, mà là bước nhảy được thực hiện đúng lúc."
+    },
+    {
+      "position": 5,
+      "title": "Quyền lực đi cùng trách nhiệm",
+      "interpretation": "Ngay cả khi ở vị trí cao, con người vẫn cần những người có đức hạnh để cùng trao đổi và sửa mình. Đỉnh cao của sức mạnh không phải là đứng trên người khác, mà là có khả năng nâng đỡ những điều lớn hơn chính mình."
+    },
+    {
+      "position": 6,
+      "title": "Nhận ra giới hạn của thành công",
+      "interpretation": "Sức mạnh từng giúp vượt qua khó khăn nay có thể khiến ta xem nhẹ những lời cảnh báo. Có lúc rút lui, trao quyền hoặc thay đổi phương hướng là cách tốt nhất để bảo vệ điều đã đạt được. Người biết tiến có thể lên đến đỉnh cao."
+    }
+  ],
+  "specialReading": {
+    "type": "dungCuu",
+    "title": "Có sức mạnh mà không tranh đứng đầu",
+    "interpretation": "Khi có đủ năng lực, con người không còn cần mọi việc diễn ra theo ý mình hay mọi thành tựu mang tên mình. Họ có thể dẫn dắt mà không kiểm soát tất cả, hợp tác mà không tranh công, trao quyền mà không cảm thấy vị thế bị đe dọa.",
+    "distilledWisdom": "Người thực sự mạnh mẽ không cần luôn đứng ở trung tâm để tạo ra giá trị."
+  },
+  "source": {
+    "file": "01-thuan-can.md",
+    "sha256": "253b0979432af133b9a93d6645f219c3bde4908fed3865efd024fce9a78be1ee"
+  }
+}

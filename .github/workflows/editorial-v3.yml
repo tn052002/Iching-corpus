@@ -1,0 +1,39 @@
+name: TOKA vi-v3.0
+on:
+  push:
+    branches: [editorial/vi-v3-source]
+    paths: [workflow/vi-v3.0/progress.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: toka-v3
+  cancel-in-progress: false
+jobs:
+  relay:
+    if: github.ref == 'refs/heads/editorial/vi-v3-source'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install jsonschema==4.23.0
+      - run: python3 -m unittest discover -s tests -p 'test_vi_v3.py'
+      - name: Check completed files and wake the next worker
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          signal=$(python3 scripts/round_v3.py signal)
+          echo "$signal" >> "$GITHUB_STEP_SUMMARY"
+          [[ "$signal" != TOKA_V3_WAIT* ]] || exit 0
+          pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head editorial/vi-v3-source --state open --json number,headRefOid,isCrossRepository --jq ".[] | select(.isCrossRepository == false and .headRefOid == \"$GITHUB_SHA\") | .number")
+          [[ "$pr" =~ ^[0-9]+$ ]] || exit 0
+          body="$signal sha=$GITHUB_SHA"
+          if [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]]; then
+            comments=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$pr/comments" --jq '.[] | select(.user.login=="github-actions[bot]") | .body')
+            if grep -Fxq "$body" <<< "$comments"; then exit 0; fi
+          fi
+          gh pr comment "$pr" --repo "$GITHUB_REPOSITORY" --body "$body"
